@@ -5,20 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <meta name="robots" content="index,follow">
-  <title>Privacy Policy — Mikoloy Apps</title>
-  <meta name="description" content="Our commitment to user privacy and data protection.">
-  <link rel="canonical" href="https://mikoloyapps.com/privacy">
-  
-  <!-- Open Graph -->
-  <meta property="og:title" content="Privacy Policy — Mikoloy Apps">
-  <meta property="og:description" content="Our commitment to user privacy and data protection.">
-  <meta property="og:url" content="https://mikoloyapps.com/privacy">
-  <meta property="og:type" content="website">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Privacy Policy — Mikoloy Apps">
-  <meta name="twitter:description" content="Our commitment to user privacy and data protection.">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <title data-delivered>Privacy Policy — Mikoloy Apps</title>
+  <meta name="title" content="Privacy Policy — Mikoloy Apps" data-delivered>
+  <meta name="description" content="Our commitment to user privacy and data protection." data-delivered>
+  <link rel="canonical" href="https://mikoloyapps.com/privacy" data-delivered>
+  <meta property="og:type" content="website" data-delivered>
+  <meta property="og:url" content="https://mikoloyapps.com/privacy" data-delivered>
+  <meta property="og:title" content="Privacy Policy — Mikoloy Apps" data-delivered>
+  <meta property="og:description" content="Our commitment to user privacy and data protection." data-delivered>
+  <meta property="og:image" content="https://mikoloyapps.com/assets/og-image.png" data-delivered>
+  <meta property="og:site_name" content="Mikoloy Apps" data-delivered>
+  <meta name="twitter:card" content="summary_large_image" data-delivered>
+  <meta name="twitter:url" content="https://mikoloyapps.com/privacy" data-delivered>
+  <meta name="twitter:title" content="Privacy Policy — Mikoloy Apps" data-delivered>
+  <meta name="twitter:description" content="Our commitment to user privacy and data protection." data-delivered>
+  <meta name="twitter:image" content="https://mikoloyapps.com/assets/og-image.png" data-delivered>
   
   <style>
     /* Reset & Base */
@@ -58,6 +60,7 @@
       --line-height-tight: 1.25;
       
       /* Effects */
+      --radius-md: 0.625rem;
       --radius-lg: 12px;
       --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
     }
@@ -76,6 +79,30 @@
       max-width: 900px;
       margin: 0 auto;
       padding: var(--space-8) var(--space-4);
+    }
+    
+    /* Logo, as in the site's menu */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      width: fit-content;
+      margin-bottom: var(--space-8);
+      text-decoration: none;
+    }
+    
+    .logo__image {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-md);
+      flex-shrink: 0;
+    }
+    
+    .logo__text {
+      font-size: var(--font-size-lg);
+      font-weight: 700;
+      letter-spacing: 0.025em;
+      color: var(--color-text-primary);
     }
     
     .page-header {
@@ -133,6 +160,7 @@
     }
     
     .privacy-section a {
+      overflow-wrap: break-word;
       color: var(--color-accent-blue);
       text-decoration: underline;
       transition: color 0.2s ease;
@@ -142,7 +170,7 @@
       color: var(--color-accent-blue-hover);
     }
     
-    .privacy-section a:focus-visible {
+    a:focus-visible {
       outline: 2px solid var(--color-focus-ring);
       outline-offset: 2px;
       border-radius: 2px;
@@ -171,69 +199,79 @@
 <body>
   <div class="container">
     <header class="page-header">
+      <a href="/" class="logo">
+        <img src="/assets/logo-small.png" alt="" class="logo__image">
+        <span class="logo__text">Mikoloy Apps</span>
+      </a>
       <h1 class="page-title">Privacy Policy</h1>
+      <p>Mikoloy Apps</p>
     </header>
     
     <main class="card">
       <section class="privacy-section">
-        <h2>Introduction</h2>
-        <p>Our privacy policy will help you understand what information we collect at Mikoloy Apps, how Mikoloy Apps uses it, and what choices you have. Mikoloy Apps built the apps as free. This SERVICE is provided by Mikoloy Apps at no cost and is intended for use as is.</p>
-        <p>If you choose to use our Service, then you agree to the collection and use of information in relation with this policy. The Personal Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.</p>
-        <p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible in our website, unless otherwise defined in this Privacy Policy.</p>
+        <p>This policy covers the apps and the website of Mikoloy Apps.</p>
       </section>
 
       <section class="privacy-section">
-        <h2>Information Collection and Use</h2>
-        <p>For a better experience while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to users name, email address, gender, location, pictures. The information that we request will be retained by us and used as described in this privacy policy.</p>
-        <p>The app does use third party services that may collect information used to identify you.</p>
-      </section>
-
-      <section class="privacy-section">
-        <h2>Cookies</h2>
-        <p>Cookies are files with small amount of data that is commonly used an anonymous unique identifier. These are sent to your browser from the website that you visit and are stored on your devices's internal memory.</p>
-        <p>This Services does not uses these "cookies" explicitly. However, the app may use third party code and libraries that use "cookies" to collection information and to improve their services. You have the option to either accept or refuse these cookies, and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.</p>
-      </section>
-
-      <section class="privacy-section">
-        <h2>Location Information</h2>
-        <p>Some of the services may use location information transmitted from users' mobile phones. We only use this information within the scope necessary for the designated service.</p>
-      </section>
-
-      <section class="privacy-section">
-        <h2>Device Information</h2>
-        <p>We collect information from your device in some cases. The information will be utilized for the provision of better service and to prevent fraudulent acts. Additionally, such information will not include that which will identify the individual user.</p>
-      </section>
-
-      <section class="privacy-section">
-        <h2>Service Providers</h2>
-        <p>We may employ third-party companies and individuals due to the following reasons:</p>
+        <h2>What data is collected</h2>
+        <p>Many of our apps work without an account. If a feature needs details from you, such as a name or an email address, the app asks you for them.</p>
+        <p>When you use an app, some data is collected automatically:</p>
         <ul>
-          <li>To facilitate our Service;</li>
-          <li>To provide the Service on our behalf;</li>
-          <li>To perform Service-related services; or</li>
-          <li>To assist us in analyzing how our Service is used.</li>
+          <li>identifiers of your device or of the app on it, such as the advertising ID</li>
+          <li>technical data, such as the device model, system version, language and crash reports</li>
+          <li>your rough location, worked out from the IP address</li>
+          <li>how you use the app, for example what you open, watch, rate or buy</li>
         </ul>
-        <p>We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.</p>
+      </section>
+
+      <section class="privacy-section">
+        <h2>What it is used for</h2>
+        <p>The data is used to run the apps, to handle purchases, to find and fix errors, to see how the apps are used and improve them, and to show and measure ads, including personalised ads.</p>
+      </section>
+
+      <section class="privacy-section">
+        <h2>Who receives it</h2>
+        <p>Our apps use services of other companies, for example for content, measuring, purchases and advertising. These services collect much of the data directly through their software in the app, and they may store or read data on your device, for example with cookies or similar technology. They use it under their own privacy policies, also for their own purposes, such as advertising.</p>
+        <p>We measure how our apps are used with Google Analytics. How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+        <p>Some of our apps show videos through YouTube API Services. The Google Privacy Policy applies: <a href="https://www.google.com/policies/privacy">https://www.google.com/policies/privacy</a></p>
+        <p>Payments are handled by the app store. We do not receive your card details.</p>
+      </section>
+
+      <section class="privacy-section">
+        <h2>Your choices</h2>
+        <p>Where it is required, the app shows you a consent form about ads. In the settings of your phone you can also reset or delete the advertising ID, or stop apps from tracking you. This limits personalised ads. It does not end all ads or the measuring of how the app is used.</p>
+      </section>
+
+      <section class="privacy-section">
+        <h2>How long data is kept, and deletion</h2>
+        <p>We keep data for as long as we need it for the purposes above. Other companies keep it for as long as their own policies say.</p>
+        <p>You can ask us by email to delete data about you. We delete what we can match to you; without an account this is not always possible. Deleting data does not cancel a subscription, you do that in the app store.</p>
+        <p>Depending on where you live, you may have more rights, for example to see or correct data about you, to object to its use, or to complain to a data protection authority.</p>
+      </section>
+
+      <section class="privacy-section">
+        <h2>Children</h2>
+        <p>Our apps do not address anyone under the age of 13. If you are a parent or guardian and think that your child has given us personal information, please write to us.</p>
       </section>
 
       <section class="privacy-section">
         <h2>Security</h2>
-        <p>We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+        <p>We use reasonable means to protect data, but no way of sending or storing it is completely secure.</p>
       </section>
 
       <section class="privacy-section">
-        <h2>Children's Privacy</h2>
-        <p>This Services do not address anyone under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.</p>
+        <h2>This website</h2>
+        <p>Our website sets no cookies, shows no ads and does not measure visits. The company that hosts it logs the IP address of visitors for security.</p>
       </section>
 
       <section class="privacy-section">
-        <h2>Changes to This Privacy Policy</h2>
-        <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.</p>
+        <h2>Changes to this policy</h2>
+        <p>We may change this policy. The current version is always on this page.</p>
       </section>
 
       <section class="privacy-section">
-        <h2>Contact Us</h2>
-        <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.</p>
+        <h2>Contact</h2>
+        <p>If you have a question about this policy or about your data, please write to us.</p>
         <p><strong>Contact Information:</strong><br>Email: <a href="mailto:info@mikoloyapps.com">info@mikoloyapps.com</a></p>
       </section>
     </main>

@@ -1,0 +1,63 @@
+PRIVACY POLICY
+Mikoloy Apps
+
+This policy covers the apps and the website of Mikoloy Apps.
+
+WHAT DATA IS COLLECTED
+
+Many of our apps work without an account. If a feature needs details from you, such as a name or an email address, the app asks you for them.
+
+When you use an app, some data is collected automatically:
+
+- identifiers of your device or of the app on it, such as the advertising ID
+- technical data, such as the device model, system version, language and crash reports
+- your rough location, worked out from the IP address
+- how you use the app, for example what you open, watch, rate or buy
+
+WHAT IT IS USED FOR
+
+The data is used to run the apps, to handle purchases, to find and fix errors, to see how the apps are used and improve them, and to show and measure ads, including personalised ads.
+
+WHO RECEIVES IT
+
+Our apps use services of other companies, for example for content, measuring, purchases and advertising. These services collect much of the data directly through their software in the app, and they may store or read data on your device, for example with cookies or similar technology. They use it under their own privacy policies, also for their own purposes, such as advertising.
+
+We measure how our apps are used with Google Analytics. How Google uses information from sites or apps that use its services: https://policies.google.com/technologies/partner-sites
+
+Some of our apps show videos through YouTube API Services. The Google Privacy Policy applies: https://www.google.com/policies/privacy
+
+Payments are handled by the app store. We do not receive your card details.
+
+YOUR CHOICES
+
+Where it is required, the app shows you a consent form about ads. In the settings of your phone you can also reset or delete the advertising ID, or stop apps from tracking you. This limits personalised ads. It does not end all ads or the measuring of how the app is used.
+
+HOW LONG DATA IS KEPT, AND DELETION
+
+We keep data for as long as we need it for the purposes above. Other companies keep it for as long as their own policies say.
+
+You can ask us by email to delete data about you. We delete what we can match to you; without an account this is not always possible. Deleting data does not cancel a subscription, you do that in the app store.
+
+Depending on where you live, you may have more rights, for example to see or correct data about you, to object to its use, or to complain to a data protection authority.
+
+CHILDREN
+
+Our apps do not address anyone under the age of 13. If you are a parent or guardian and think that your child has given us personal information, please write to us.
+
+SECURITY
+
+We use reasonable means to protect data, but no way of sending or storing it is completely secure.
+
+THIS WEBSITE
+
+Our website sets no cookies, shows no ads and does not measure visits. The company that hosts it logs the IP address of visitors for security.
+
+CHANGES TO THIS POLICY
+
+We may change this policy. The current version is always on this page.
+
+CONTACT
+
+If you have a question about this policy or about your data, please write to us.
+
+Contact Information: Email: info@mikoloyapps.com
