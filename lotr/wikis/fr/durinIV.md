@@ -7,6 +7,6 @@
 
 ![](durinIV/2.jpg)
 
-#### Owain Arthur incarne Durin IV dans Le Seigneur des Anneaux : Les Anneaux de Pouvoir
+#### Owain Arthur incarne Durin IV dans Le Seigneur des Anneaux : Les Anneaux de pouvoir
 
-<53>Durin IV était le descendant des trois rois précédents portant le nom de Durin, et comme eux fut considéré par beaucoup comme la réincarnation de Durin I, lui ressemblant grandement en manières et en apparence. Il portait l'anneau de pouvoir donné à son ancêtre Durin III, et pourrait avoir régné en tant que roi durant la Guerre de la Dernière Alliance.
+<53>Durin IV était le descendant des trois précédents rois à avoir porté le nom de Durin et, comme eux, il était considéré par beaucoup comme la réincarnation de Durin Ier, auquel il ressemblait grandement par ses manières et son apparence. Il portait l'Anneau de Pouvoir donné à son ancêtre Durin III, et il est possible qu'il ait été le roi régnant durant la Guerre de la Dernière Alliance.

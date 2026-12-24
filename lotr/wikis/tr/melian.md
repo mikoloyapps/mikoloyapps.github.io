@@ -2,7 +2,7 @@
 
 #### Maia Melian
 
-<53>**"Maia" Melian**, Yavanna'nın Maiar soyundan gelen bir Ainu, Kral Elu Thingol'ün karısı, Doriath Kraliçesi ve Lúthien Tinúviel'in annesiydi. Melian, Maiar'ın en büyük dördüncüsü ve en güçlülerinden biriydi. Orta Dünya'da hem bilgelik, hem güzellik, hem de büyülü şarkı söyleme konusunda eşsizdi.
+<53>**"Maia" Melian**, Maiar soyundan bir Ainu, Kral Elu Thingol'ün karısı, Doriath Kraliçesi ve Lúthien Tinúviel'in annesiydi. Melian, Maiar'ın en güçlülerinden biriydi. Orta Dünya'da bilgelikte, güzellikte ve büyülü şarkılar söylemekte eşi benzeri yoktu.
 
 # Tarihçe
 ---
@@ -11,22 +11,22 @@
 
 #### Melian ve Thingol
 
-<53>Orta Dünya'ya gelmeden önce Melian hem Vána'ya hem de Estë'ye hizmet etti ve Irmo Bahçeleri'nde yetişen ağaçlarla ilgilenerek Lórien'de yaşadı. Kendi halkı arasında hiç kimse (Ilmarë, Arien, Olórin ve Uinen hariç) Melian'dan daha bilge, daha güzel veya büyüleyici şarkılar söylemede daha yetenekli değildi. Büyük ağaçların derin gölgelerini severdi. İki Ağaç'ın ışığı birbirine karıştığında Melian şarkı söyler, Valar ise işlerini bırakıp onu dinlerdi. Gittiği her yere bülbüller onunla giderdi ve onlara şarkılarını o öğretti. Tüm Valar arasında en çok Yavanna'ya yakındı. Elfler Cuiviénen kıyılarında uyandığında Valinor'dan ayrılıp Orta Dünya'ya gitti ve oradaki sessizliği kendi şarkılarıyla ve kuşlarının şarkılarıyla doldurdu.
+<53>Orta Dünya'ya gelmeden önce Melian hem Vána'ya hem de Estë'ye hizmet eder, Lórien'de yaşar ve Irmo'nun Bahçeleri'nde yetişen ağaçlara bakardı. Bütün Lórien halkı arasında Melian'dan daha bilge, daha güzel ya da büyüleyici şarkılar söylemekte daha hünerli kimse yoktu. Büyük ağaçların derin gölgelerini severdi. İki Ağaç'ın ışıkları birbirine karıştığında Melian şarkı söyler, Valar da işlerini bırakıp onu dinlerdi. Gittiği her yere bülbüller de onunla giderdi; onlara şarkılarını o öğretmişti. Tüm Valar arasında en çok Yavanna'ya yakındı. Elfler Cuiviénen kıyısında uyandığında Valinor'dan ayrılıp Orta Dünya'ya gitti ve oranın sessizliğini kendi şarkılarıyla ve kuşlarının şarkılarıyla doldurdu.
 
 ![](melian/3.jpg)
 
 #### Melian ve Thingol
 
-<53>Nan Elmoth ormanındayken Elf kralı Elu Thingol ile tanışıp ona aşık oldu ve daha sonra onun yanında Doriath krallığını yönetti. Binlerce yıl boyunca güçlerini Melian Kuşağı adlı bir koruma büyüsüyle krallığı korumak ve savunmak için kullandı, ancak bir gün bir kişinin bu savunmayı aşacağını öngördü. Kuşak, Doriath'a girmeye çalışan herkesin aklını karıştırmaya yarıyordu ve o kadar etkiliydi ki Ungoliant bile onu aşmayı başaramadı. Eşiyle Lúthien adında bir kız çocukları oldu. Doriath'taki kalışı sırasında Galadriel'in arkadaşı ve akıl hocası oldu. Melian, Ñoldor'un sürülme nedenini öğrenmek istiyordu. Galadriel ona hikayeyi sadece kısaca anlattı; Finwë'nin ölümünü, Alqualondë'deki Akraba Kıyımı'nı ve Losgar'daki gemilerin yakılmasını dışarıda bıraktı. Ancak sonunda o ve Thingol gerçeği öğrendiler.
+<53>Nan Elmoth ormanındayken Elf Kralı Elu Thingol ile tanışıp ona âşık oldu ve daha sonra onun yanında Doriath krallığını yönetti. Yüzyıllar boyunca güçlerini, Melian'ın Kuşağı adlı bir koruma büyüsüyle krallığı koruyup savunmak için kullandı, ancak bir gün bir kişinin bu savunmayı aşacağını öngördü. Kuşak, Doriath'a girmeye çalışan herkesin aklını karıştırmaya yarıyordu ve o kadar etkiliydi ki Ungoliant bile onu aşmayı başaramadı. Melian ile kocasının Lúthien adında bir kızları oldu. Doriath'ta yaşadığı dönemde Galadriel'in dostu ve akıl hocası oldu. Melian, Noldor'un Sürgünü'nün nedenini öğrenmek istiyordu. Galadriel ona hikâyeyi yalnızca kısaca anlattı; Fëanor'un Yemini'ne, Alqualondë Akraba Kıyımı'na ve Losgar'da Gemilerin Yakılması'na değinmedi. Ancak sonunda Melian da Thingol de gerçeği öğrendi.
 
 ![](melian/4.jpg)
 
 #### Melian, Nan Elmoth ormanlarında Elwë ile karşılaşıyor
 
-<53>Melian'ın soyu Yarı-Elflere uzanan ana hattı oluşturuyordu ve kızı aracılığıyla Maia kanı hem Elflere hem de İnsanlara geçti. Beren kehanet edildiği gibi geldiğinde, Thingol'ü Beren'i bir Silmaril için göndermemesi konusunda uyardı; bu görev sonunda Doriath'ın yıkımına yol açacaktı. İnsanlığın bir dostu olarak, Túrin'i Doriath'ta ağırlayarak Húrin'in ailesine de yardım etti ve daha sonra Túrin'i ararken Beleg Cúthalion'a Lembas vererek yardım etti. Húrin yaşlı bir halde ve üzerinde büyük bir keder ve sefalet taşıyarak Doriath'a geldiğinde, Melian onun dertlerinin ötesini görmesine yardımcı oldu. Thingol'ün ölümünden sonra Doriath'tan ayrıldı, bir süreliğine Beren ve Lúthien'i ziyaret ederek onları Cücelerin ihaneti ve Mîm'in hazinesindeki lanet konusunda uyardı. Kısa bir süre sonra Valinor'a geri döndü ve geldiği yer olan Lórien bahçelerinde acıları üzerine derin düşüncelere daldı.
+<53>Melian'ın soyu esas olarak Yarımelfler üzerinden sürdü ve kızı aracılığıyla Maia kanı hem elflere hem de insanlara geçti. Beren, önceden bildirildiği gibi çıkageldiğinde Melian, Thingol'e onu bir Silmaril'in peşine göndermemesini öğütledi; bu arayış sonunda Doriath'ın yıkımına yol açacaktı. İnsanların dostu olan Melian, Túrin'i Doriath'ta ağırlayarak Húrin'in ailesine de yardım etti; daha sonra Túrin'i arayan Beleg Cúthalion'a da lembas vererek destek oldu. Húrin yaşlanmış, büyük bir keder ve ıstırap yüklenmiş halde Doriath'a geldiğinde, Melian onun dertlerinin ötesini görmesine yardımcı oldu. Thingol'ün ölümünden sonra Doriath'tan ayrıldı; bir süreliğine Beren ile Lúthien'i ziyaret ederek onları cücelerin ihaneti ve Mîm'in hazinesinin üzerindeki lanet konusunda uyardı. Kısa bir süre sonra Valinor'a döndü ve bir zamanlar ayrıldığı Lórien bahçelerinde kederleri üzerine derin düşüncelere daldı.
 
 # Etimoloji
 
 ---
 
-<53>Melian, kökleri mel (sevgi) ve anna (hediye) olan Quenya dilindeki Melyanna'dan gelen Sindarin bir isimdir. İsim "sevgili hediye" anlamına gelir. Melian'ın isminin önceki versiyonları **Gwenniel** veya **Gwenethlin** idi. Nadir bulunan unvan-ismi Tóril, "kraliçe" anlamına geliyordu.
+<53>Melian, Quenya dilindeki Melyanna'dan gelen Sindarin bir addır; Melyanna'nın kökleri mel (sevgi) ve anna (armağan) sözcükleridir. Ad, "sevgili armağan" anlamına gelir. Melian'ın adının önceki biçimleri **Gwenniel** veya **Gwenethlin** idi. Nadiren kullanılan unvan adı Tóril ise "kraliçe" anlamına geliyordu.

@@ -1,15 +1,16 @@
 ![](glorfindel/1.jpg)
 
-> *"Glorfindel era alto y erguido; su cabello era de oro resplandeciente, su rostro hermoso, joven, intrépido y lleno de alegría; sus ojos eran brillantes y claros, y su voz como la música; en su frente se asentaba la sabiduría, y en su mano había fuerza."* >> \- La Comunidad del Anillo
+> *"Glorfindel era alto y erguido; su cabello era de oro resplandeciente; su rostro, hermoso, joven, intrépido y lleno de alegría; sus ojos eran brillantes y penetrantes, y su voz, como la música; en su frente se asentaba la sabiduría, y en su mano había fuerza."* 
+>> \- La Comunidad del Anillo
 
-<53>**Glorfindel** estaba entre los más poderosos de los Elfos, y fue una vez el señor de la Casa de la Flor Dorada en Gondolin. Después de su muerte en la Primera Edad, fue reencarnado por los Valar para actuar como emisario, y regresó a la Tierra Media milenios después.
+<53>**Glorfindel** fue uno de los más poderosos de los Elfos, y en otro tiempo señor de la Casa de la Flor Dorada en Gondolin. Tras su muerte en la Primera Edad, los Valar lo reencarnaron para que actuara como emisario, y regresó a la Tierra Media milenios después.
 
 # Historia
 ---
 
 ## **Años de los Árboles**
 
-<53>Glorfindel nació en Tirion en algún momento durante el Mediodía de Valinor, y descendía de una casa de príncipes. Siguió a la Casa de Fingolfin durante la Huida de los Noldor, pero no participó en la Matanza de los Hermanos en Alqualondë.
+<53>Glorfindel era uno de los Noldor de Valinor y descendía de una casa de príncipes. Siguió a la Casa de Fingolfin durante la Huida de los Noldor, pero no participó en la Matanza de los Hermanos en Alqualondë.
 
 ## **Primera Edad**
 
@@ -17,11 +18,11 @@
 
 #### Estandarte de Glorfindel
 
-<53>En el exilio, Glorfindel luchó en la Batalla de Lammoth, siguiendo a la Casa de Fingolfin, y estuvo en la hueste de Turgon en la Dagor Aglareb. Después de la batalla siguió a Turgon a Gondolin, donde fue nombrado Señor de la Casa de la Flor Dorada y uno de los capitanes del Rey. Era popular y muy querido por los Gondolindrim.
+<53>En el exilio, Glorfindel luchó en la Batalla de Lammoth, pues seguía a la Casa de Fingolfin, y estuvo en la hueste de Turgon en la Dagor Aglareb. Después de la batalla siguió a Turgon a Gondolin, donde fue nombrado señor de la Casa de la Flor Dorada y uno de los capitanes del rey. Era popular y muy querido por los Gondolindrim.
 
-<53>Cuando Aredhel deseó partir de Gondolin para buscar a los Hijos de Fëanor, Turgon designó a Glorfindel, Ecthelion y Egalmoth como sus escoltas. Se les negó la entrada a Doriath y, en su lugar, se dirigieron al norte, donde la escolta perdió a Aredhel cerca de Nan Dungortheb. Más tarde regresaron a Gondolin sin ella.
+<53>Cuando Aredhel quiso partir de Gondolin para buscar a los Hijos de Fëanor, Turgon designó a Glorfindel, Ecthelion y Egalmoth como sus escoltas. Se les negó la entrada a Doriath y entonces se dirigieron al norte, donde la escolta perdió a Aredhel cerca de Nan Dungortheb. Más tarde regresaron a Gondolin sin ella.
 
-<53>Junto con el Rey Turgon, Glorfindel luchó en la Nírnaeth Arnoediad, defendiendo los flancos del Rey mientras se retiraban hacia el Paso del Sirion.
+<53>Junto con el rey Turgon, Glorfindel luchó en la Nirnaeth Arnoediad, defendiendo los flancos del rey mientras se retiraban hacia el Paso del Sirion.
 
 ## Caída de Gondolin
 
@@ -29,28 +30,28 @@
 
 #### Glorfindel y Ecthelion
 
-<53>En la PE 510, las fuerzas de Melkor atacaron Gondolin con la ayuda de la traición de Maeglin. Glorfindel y los últimos de sus seguidores defendieron el Gran Mercado de los Orcos, con la intención de emboscar a los enemigos. Sin embargo, ellos mismos fueron emboscados y lucharon hasta que llegó un gran dragón de fuego. Glorfindel y su gente se abrieron paso, pero fueron perseguidos por los orcos. La Casa del Arpa llegó para ayudar tras desobedecer a su engañoso señor, Salgant. La Casa de la Flor Dorada se reagrupó en la Plaza del Palacio y fue una de las últimas casas en combatir.
+<53>En el año 510 de la Primera Edad, las fuerzas de Melkor atacaron Gondolin con ayuda de la traición de Maeglin. Glorfindel y los últimos de sus seguidores defendieron el Gran Mercado contra los orcos, con la intención de tender una emboscada a los enemigos. Sin embargo, fueron ellos los emboscados, y lucharon hasta que llegó un dragón de fuego. Glorfindel y su gente se abrieron paso, pero fueron perseguidos por los orcos. La Casa del Arpa acudió en su ayuda tras desobedecer a su pérfido señor, Salgant. La Casa de la Flor Dorada se reagrupó en la Plaza del Palacio y fue una de las últimas Casas en combatir.
 
-<53>Glorfindel se unió a Tuor en la defensa de la Plaza, hasta que llegó Egalmoth y Ecthelion cayó durante su lucha con Gothmog. Cuando el Rey Turgon también fue asesinado, los Gondolindrim escaparon a través del Camino Secreto de Idril, con Glorfindel defendiendo la retaguardia valientemente y perdiendo a más de sus seguidores allí.
+<53>Glorfindel se unió a Tuor en la defensa de la Plaza, hasta que llegó Egalmoth, y Ecthelion cayó durante su combate con Gothmog. Cuando también cayó el rey Turgon, los Gondolindrim escaparon por el Camino Secreto de Idril, mientras Glorfindel defendía con valentía la retaguardia y perdía allí a otros de sus seguidores.
 
 ![](glorfindel/4.jpg)
 
 #### Glorfindel y el Balrog
 
-<53>Mientras escapaban por Cirith Thoronath, uno de los Balrogs cayó sobre los refugiados. Glorfindel saltó hacia adelante para enfrentarse al Balrog, mientras sus seguidores observaban desde lejos. Se defendió del látigo y las garras del Balrog, y logró hendir su yelmo de hierro. En el último momento, atravesó el vientre del Balrog y este cayó hacia atrás por el acantilado, pero agarró a Glorfindel por el cabello y ambos cayeron al profundo abismo. Su cuerpo fue recogido más tarde por Thorondor, Rey de las Águilas, quien voló hacia el abismo para rescatar el cuerpo destrozado de Glorfindel, devolviéndolo a su pueblo, que lo enterró en lo alto de los riscos de las montañas que rodeaban Gondolin. Se decía que crecían flores amarillas (posiblemente celidonia) en su túmulo, a pesar de su ubicación rocosa.
+<53>Mientras escapaban por Cirith Thoronath, uno de los Balrogs se abalanzó sobre los refugiados. Glorfindel saltó hacia delante para enfrentarse al Balrog, mientras sus seguidores observaban desde lejos. Se defendió del látigo y las garras del Balrog, y logró hendirle el yelmo de hierro. En el último momento, atravesó el vientre del Balrog y este cayó de espaldas por el precipicio, pero agarró a Glorfindel por el cabello y ambos se hundieron en el profundo abismo. Su cuerpo fue sacado de allí más tarde por Thorondor, Rey de las Águilas, que descendió volando al abismo para rescatar los restos destrozados de Glorfindel y los devolvió a su pueblo, que lo enterró en lo alto de los riscos de las montañas que rodeaban Gondolin. Se decía que en su túmulo crecían flores amarillas (posiblemente celidonias), a pesar de lo rocoso del lugar.
 
 
 ## **Segunda Edad**
 
 ## Regreso a la Tierra Media
 
-<53>El espíritu de Glorfindel partió a las Estancias de Mandos, donde pasó un tiempo breve. Debido a sus nobles acciones que habían salvado a muchos Elfos en la Caída de Gondolin, fue reencarnado y habitó en Valinor.
+<53>El espíritu de Glorfindel partió a las Estancias de Mandos, donde pasó un tiempo breve. Por sus nobles acciones, que habían salvado a muchos elfos en la Caída de Gondolin, fue reencarnado y habitó en Valinor.
 
-<53>Muchos años después, en la SE 1600, Manwë lo envió de regreso a la Tierra Media como emisario de los Valar y le concedió poderes casi tan fuertes como los de los Maiar.
+<53>Muchos años después, en el año 1600 de la Segunda Edad, Manwë lo envió de regreso a la Tierra Media como emisario de los Valar y le concedió poderes casi tan grandes como los de los Maiar.
 
 ## **Tercera Edad**
 
-<53>Es posible que Glorfindel permaneciera por un tiempo en Lindon junto a otros Elfos nobles, como Gil-galad, Círdan y Elrond, descendiente de Tuor e Idril. Sin embargo, a mediados de la Tercera Edad habitaba en Rivendel.
+<53>Es posible que, en la Segunda Edad, Glorfindel permaneciera un tiempo en Lindon junto a los demás elfos nobles, como Gil-galad, Círdan y Elrond, descendiente de Tuor e Idril. Sin embargo, a mediados de la Tercera Edad ya habitaba en Rivendel.
 
 ![](glorfindel/5.jpg)
 
@@ -58,56 +59,56 @@
 
 ## Batalla de Fornost
 
-> *"¡No lo persigáis! No volverá a esta tierra. Su destino está todavía lejos, y no caerá por la mano de ningún hombre."*
+> *"¡No lo persigáis! No volverá a esta tierra. Su destino está todavía lejos, y no caerá por mano de hombre."*
 >> \- Profecía de Glorfindel sobre el Rey Brujo
 
-<53>En la Batalla de Fornost, Glorfindel cambió las tornas contra el Rey Brujo de Angmar y su hueste. Una vez finalizada la batalla, y tras la huida del Rey Brujo, fue Glorfindel quien predijo que ningún hombre mortal destruiría jamás al Rey Brujo. Esta predicción se cumplió mil años después en la Batalla de los Campos del Pelennor, cuando Éowyn de Rohan y Meriadoc Brandigamo, un hobbit, mataron al Rey Brujo.
+<53>En la Batalla de Fornost, Glorfindel inclinó la balanza en contra del Rey Brujo de Angmar y su hueste. Terminada la batalla, y tras la huida del Rey Brujo, fue Glorfindel quien predijo que ningún hombre mortal lo destruiría jamás. Esta predicción se cumplió mil años después en la Batalla de los Campos del Pelennor, cuando Éowyn de Rohan y Meriadoc Brandigamo, un hobbit, mataron al Rey Brujo.
 
 ## Guerra del Anillo
 
-> *"De pronto apareció abajo un caballo blanco que brillaba en las sombras, corriendo velozmente. En el crepúsculo, el bocado parpadeaba y destellaba como si estuviera tachonado de gemas como estrellas vivas. La capa del jinete ondeaba tras él y llevaba la capucha echada hacia atrás; sus cabellos dorados fluían resplandecientes en el viento de su velocidad... parecía que una luz blanca brillaba a través de la forma y las vestivuras del jinete, como a través de un velo fino."*
+> *"De pronto apareció abajo un caballo blanco que brillaba en las sombras y corría velozmente. En el crepúsculo, la cabezada centelleaba y relampagueaba como si estuviera tachonada de gemas semejantes a estrellas vivas. La capa del jinete ondeaba tras él, y llevaba la capucha echada hacia atrás; sus cabellos dorados flotaban resplandecientes en el viento de la carrera... parecía que una luz blanca brillaba a través de la forma y las vestiduras del jinete, como a través de un velo fino."*
 >> \- El Señor de los Anillos, La Comunidad del Anillo
 
 ![](glorfindel/6.jpg)
 
 #### Glorfindel y los Nazgûl
 
-<53>Casi mil años después, en la TE 3018, Glorfindel fue enviado por el Señor Elrond a buscar a Frodo Bolsón y sus compañeros. Atacó a algunos de los Nazgûl y los alejó del Puente Último, persiguiéndolos por un tiempo. Luego encontró y guio a la compañía durante días, deteniéndose solo brevemente para dejar descansar a los hobbits. Cuando los Nazgûl se acercaron de nuevo, Glorfindel puso a Frodo en su caballo blanco Asfaloth y le ordenó al caballo que llevara a Frodo a Rivendel. Asfaloth superó en velocidad a los caballos negros de los Nazgûl y logró cruzar el Vado de Bruinen que conducía a Rivendel. Un Frodo gravemente debilitado, consciente pero delirante debido a la herida del puñal de Morgul, se volvió para desafiar a los jinetes que le imploraban que fuera con ellos. Los Nazgûl entraron en el vado poco profundo, pero allí fueron derribados de sus caballos y arrastrados por un torrente de agua encantada que custodiaba la entrada a Imladris, cargada con el poder del Medio Elfo y de Gandalf el Gris. Más tarde guio al herido Frodo y al resto de la compañía a salvo hasta Rivendel.
+<53>Más de mil años después, en el año 3018 de la Tercera Edad, Glorfindel fue enviado por el Señor Elrond a buscar a Frodo Bolsón y sus compañeros. Atacó a algunos de los Nazgûl y los alejó del Último Puente, persiguiéndolos durante un tiempo. Después encontró a la compañía y la guio durante días, deteniéndose solo brevemente para dejar descansar a los hobbits. Glorfindel montó a Frodo en su caballo blanco, Asfaloth, y cuando los Nazgûl se acercaron de nuevo, ordenó al caballo que lo llevara a Rivendel. Asfaloth superó en velocidad a los caballos negros de los Nazgûl y logró cruzar el Vado del Bruinen, que conducía a Rivendel. Frodo, gravemente debilitado, consciente pero delirante a causa de la herida del puñal de Morgul, se volvió para desafiar a los Jinetes, que le suplicaban que fuera con ellos. Los Nazgûl entraron en el vado poco profundo, pero allí fueron derribados de sus monturas y arrastrados por un torrente de agua encantada que guardaba la entrada a Imladris, cargado con el poder del Medio Elfo y también con el de Gandalf el Gris. Más tarde, Glorfindel condujo al herido Frodo y al resto de la compañía a la seguridad de Rivendel.
 
 ![](glorfindel/9.jpg)
 
-#### Glorfindel, Elrond y el rey humano Earnur se unen contra el Rey Brujo de Angmar
+#### Glorfindel, Elrond y Eärnur de Gondor se unen contra el Rey Brujo de Angmar (juego)
 
-<53>En el Concilio de Elrond, Glorfindel ocupó un lugar de honor junto a Elrond y Gandalf. Sugirió que el Anillo Único debía ser enviado a Tom Bombadil o arrojado a las profundidades del Mar, pero Gandalf creía que el Único volvería a salir a la superficie después de cien o mil años. Fue considerado brevemente como miembro de la Comunidad del Anillo, pero más tarde fue descartado: su poder no sería de utilidad en una misión secreta a Mordor.
+<53>En el banquete previo al Concilio de Elrond, Glorfindel ocupó un lugar de honor junto a Elrond y Gandalf. En el Concilio sugirió que el Anillo Único fuera arrojado a las profundidades del Mar, pero Gandalf advirtió de que allí no estaría a salvo para siempre. Se pensó brevemente en él como miembro de la Comunidad del Anillo, pero más tarde fue descartado: su poder no sería de utilidad en una misión secreta a Mordor.
 
 ![](glorfindel/7.jpg)
 
 #### Glorfindel
 
-## Después de la Guerra
+## Después de la guerra
 
-<53>Tras la destrucción del Anillo, Glorfindel, junto con Erestor y los hijos de Elrond, presenció la boda de Aragorn y Arwen. No se conoce su destino final, pero es razonable suponer que finalmente zarpó hacia Valinor con el resto de sus parientes.
+<53>Tras la destrucción del Anillo, Glorfindel, junto con Erestor y los hijos de Elrond, presenció la boda de Aragorn y Arwen. No se conoce su destino final, pero es razonable suponer que con el tiempo zarpó hacia Valinor con el resto de los suyos.
 
 # Carácter
 
 ---
 
-<53>Glorfindel era conocido por sus cabellos dorados, descritos en algún momento como amarillos. Era un Elfo de gran fuerza física y heroísmo. Los Gondolindrim lo amaban entrañablemente y lloraron al presenciar su muerte en Cirith Thoronath. Fue un líder capaz, como se vio cuando dirigió su Casa durante la Caída, y leal a su Rey y a sus compañeros de armas. Fue muy valiente y atento con los refugiados de Gondolin mientras escapaban; eligió proteger a los Gondolindrim que huían (especialmente a Tuor e Idril), pero "los habría defendido aunque hubieran sido fugitivos de cualquier rango". Mostró más de su poder y coraje cuando, milenios después, se enfrentó a los Nueve Jinetes para salvar a Frodo.
+<53>Glorfindel era conocido por sus cabellos dorados, descritos en algún momento como amarillos. Era un elfo de gran fuerza física y heroísmo. Los Gondolindrim lo amaban profundamente y lloraron al presenciar su muerte en Cirith Thoronath. Fue un líder capaz, como demostró al dirigir a su Casa durante la Caída, y leal a su rey y a sus compañeros de armas. Fue muy valiente y estuvo pendiente de los refugiados de Gondolin mientras escapaban; eligió proteger a los Gondolindrim que huían (especialmente a Tuor e Idril), pero "los habría defendido aunque hubieran sido fugitivos de cualquier condición". Dio nuevas muestras de su poder y su valor cuando, milenios después, se enfrentó a los Nueve Jinetes para salvar a Frodo.
 
 ![](glorfindel/8.jpg)
 
-#### Glorfindel en El Señor de los Anillos: La Batalla por la Tierra Media II
+#### Glorfindel en El Señor de los Anillos: La batalla por la Tierra Media II
 
 # Poderes
 
 ---
 
-<53>Glorfindel era un luchador muy capaz, con gran resistencia; luchó durante horas durante la Caída de Gondolin y logró enfrentarse a un Balrog por su cuenta.
+<53>Glorfindel era un luchador muy capaz, de gran resistencia; combatió durante horas en la Caída de Gondolin y logró enfrentarse él solo a un Balrog.
 
-<53>Tras su reencarnación, Manwë le había otorgado a Glorfindel poderes casi iguales a los de los Maiar para ayudarlo en su misión en la Tierra Media. Era considerado uno de los Elfos más poderosos de Rivendel, dada su presencia poderosa y casi "angelical", que había hecho huir a los Jinetes Negros muchas veces. También tenía conocimientos medicinales, como se vio cuando atendió las heridas de Frodo.
+<53>Tras su reencarnación, Manwë había otorgado a Glorfindel poderes casi iguales a los de los Maiar para ayudarlo en su misión en la Tierra Media. Era considerado uno de los elfos más poderosos de Rivendel, dada su presencia poderosa y casi "angelical", que había hecho huir a los Jinetes Negros más de una vez. También tenía conocimientos de medicina, como se vio cuando atendió las heridas de Frodo.
 
 # Etimología
 
 ---
 
-<53>Se dice que su nombre original fue Laurefindil, Quenya para "Cabello Dorado" de laurë ("dorado") y findilë ("cabellera"). Glorfindel es simplemente la traducción al Sindarin de Laurefindil, de glaur ("dorado") y fîn o find ("mechón de cabello").
+<53>Se dice que su nombre original era Laurefindil, que en quenya significa "de cabellos dorados", de laurë ("dorado") y findilë ("cabellera"). Glorfindel es simplemente la traducción al sindarin de Laurefindil, de glaur ("dorado") y fîn o find ("mechón de cabello").

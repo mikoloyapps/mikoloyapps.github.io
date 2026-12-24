@@ -1,9 +1,9 @@
 ![](elrond/1.jpg)
 
-> *"Elrond'un yüzü yaşsızdı, ne yaşlı ne gençti; gerçi yüzünde hem neşeli hem de kederli birçok şeyin anısı yazılıydı. Saçları alacakaranlığın gölgeleri kadar koyuydu ve üzerinde gümüşten bir taç vardı; gözleri berrak bir akşam kadar griydi ve içlerinde yıldızların ışığına benzer bir ışık vardı. Pek çok kışla taçlanmış bir kral gibi saygıdeğer görünüyordu, ancak gücünün doruğunda olan denenmiş bir savaşçı kadar da dinçti. Ayrıkvadi'nin Lorduydu ve hem Elfler hem de İnsanlar arasında kudretliydi."*
+> *"Elrond'un yüzü yaşsızdı, ne yaşlı ne gençti; yine de bu yüzde hem sevinçli hem kederli pek çok şeyin anısı yazılıydı. Saçları alacakaranlığın gölgeleri kadar koyuydu ve başında gümüşten ince bir taç vardı; gözleri berrak bir akşam kadar griydi ve içlerinde yıldızların ışığına benzer bir ışık vardı. Nice kışlarla taçlanmış bir kral gibi saygıdeğer, ama gücünün doruğundaki sınanmış bir savaşçı kadar da dinç görünüyordu. Ayrıkvadi Efendisi'ydi ve hem elfler hem de insanlar arasında kudretliydi."*
 >> \- Yüzük Kardeşliği
 
-<53>Yarı-Elf, Ayrıkvadi'nin Lordu **Elrond** (Sindarin: "Yıldız-kubbesi"), Birinci Çağ'dan Dördüncü Çağ'ın başlarına kadar Orta Dünya'da yaşamış eski zamanların kudretli bir Elf hükümdarıydı. Elladan, Elrohir ve daha sonra Aragorn II Elessar'ın eşi olan Arwen Undómiel'in babasıydı.
+<53>Ayrıkvadi Efendisi Yarımelf **Elrond** (Sindarin dilinde "Yıldız Kubbesi"), Birinci Çağ'dan Dördüncü Çağ'ın başlarına kadar Orta Dünya'da yaşamış, eski zamanların kudretli bir elf hükümdarıydı. Elladan, Elrohir ve sonradan II. Aragorn Elessar'ın eşi olacak Arwen Undómiel'in babasıydı.
 
 # Tarihçe
 ---
@@ -12,72 +12,72 @@
 
 ![](elrond/2.jpg)
 
-#### Maglor, Elrond'u büyütüyor
+#### Maglor, Elrond'u büyütürken
 
-<53>Yarı-Elf Elrond, Eärendil ve Elwing'in oğlu, Lúthien'in ise torununun çocuğuydu. Birinci Çağ'ın sonlarında, Fëanor'un Oğulları tarafından yağmalanmasından kısa bir süre önce, Beleriand'daki Sirion Limanları sığınağında doğdu. Elrond ve ikiz kardeşi Elros esir alındılar ve Fëanor'un bir oğlu olan Maglor tarafından büyütüldüler. Başlangıçta aralarında büyük bir sevgi olmasa da, zamanla Maglor onlara acıdı, üzerlerine titredi ve sonunda onları sevmeye başladı. Birinci Çağ'ın ve Öfke Savaşı'nın sonunda, Fëanor'un Oğulları yine yalnız başlarına hareket ediyorlardı, bu da o zamana kadar Elrond ve Elros'un görünürdeki esaretlerinden ayrılıp Lindon'a yolculuk ettiklerini düşündürmektedir.
+<53>Yarımelf Elrond, Eärendil ile Elwing'in oğlu, Lúthien'in ise torununun oğluydu. Birinci Çağ'ın sonlarında, Beleriand'daki Sirion Limanları sığınağında, burası Fëanor'un Oğulları tarafından yağmalanmadan kısa bir süre önce doğdu. Elrond ile ikiz kardeşi Elros, Fëanor'un oğullarından Maglor tarafından esir alınıp büyütüldü. Başlangıçta aralarında büyük bir sevgi olmasa da Maglor zamanla onlara acıdı, üzerlerine titredi ve sonunda onları sevmeye başladı. Birinci Çağ'ın ve Gazap Savaşı'nın sonuna gelindiğinde Fëanor'un Oğulları yine tek başlarına hareket ediyordu; bu da Elrond ile Elros'un o sırada sözde esaretlerinden çıkıp Lindon'a gitmiş olduklarını düşündürmektedir.
 
 ## **İkinci Çağ**
 
-<53>Elrond ve Elros'a Birinci Çağ'ın sonunda İnsanlar veya Elfler arasında sayılma seçeneği sunuldu. Elros İnsanların Kaderi'ni seçti ve Númenor'un ilk Kralı olan Elros Tar-Minyatur oldu. Elrond Elfler arasında sayılmayı seçti ve Noldor'un Yüce Kralı Gil-galad'ın komutanı ve habercisi olarak Lindon'da kaldı.
+<53>Birinci Çağ'ın sonunda Elrond ile Elros'a, insanlardan mı yoksa elflerden mi sayılacaklarını seçme hakkı tanındı. Elros İnsanların Kaderi'ni seçti ve Númenor'un ilk kralı Elros Tar-Minyatur oldu. Elrond ise elflerden sayılmayı seçti ve Noldor'un Yüce Kralı Gil-galad'ın komutanı ve habercisi olarak Lindon'da kaldı.
 
 ![](elrond/3.jpg)
 
-#### Elrond, Son İttifak Savaşı sırasında savaşta
+#### Elrond, Son İttifak Savaşı'nda çarpışırken
 
-<53>İ.Ç. 1695'te Elfler ve Sauron arasındaki Savaş'ın başlamasıyla Elrond, Eregion'u Sauron'un işgalci güçlerinden koruma umuduyla Gil-galad tarafından Eregion'a gönderildi. Ne yazık ki, Elrond'un ordusu çok geç geldi ve tek başına Sauron'un ordusunu yenecek kadar büyük değildi. Celeborn'un da aralarında bulunduğu Eregion mültecileriyle birlikte kuzeye çekildi ve sadece Durin III'ün kuvvetleri Sauron'un ordusuna arkadan saldırdığı için kaçabildi. Sonraki iki yıl boyunca (İ.Ç. 1697) Elrond, Dumanlı Dağlar'ın eteklerinde bir sığınak ve kale olarak Ayrıkvadi'yi kurdu. Sonraki dört yıl boyunca Ayrıkvadi Sauron'un güçleri tarafından kuşatıldı.
+<53>İkinci Çağ'ın 1695 yılında Elfler ile Sauron'un Savaşı başlayınca Gil-galad, Sauron'un istilacı kuvvetlerinden korumaya çalışması için Elrond'u Eregion'a gönderdi. Ne yazık ki Elrond'un ordusu çok geç vardı ve tek başına Sauron'un ordusunu yenecek kadar büyük değildi. Elrond, aralarında Celeborn'un da bulunduğu Eregion mültecileriyle birlikte kuzeye çekildi ve ancak III. Durin'in kuvvetleri Sauron'un ordusuna arkadan saldırdığı için kurtulabildi. İzleyen iki yıl içinde de (İ.Ç. 1697) Dumanlı Dağlar'ın eteklerinde, hem sığınak hem kale olarak Ayrıkvadi'yi kurdu. Ayrıkvadi sonraki dört yıl boyunca Sauron'un kuvvetlerinin kuşatması altında kaldı.
 
-<53>Númenóreanların gelişiyle birlikte Ayrıkvadi'yi kuşatan ordu, Gil-galad ve Elrond'un güçleri arasında kalıp yok edildi. Elrond Ayrıkvadi'de kaldı ve Galadriel'in de katıldığı ilk Ak Divan'a ev sahipliği yaptı; burada Elrond'un evi olan Son Dost Ev'in Dumanlı Dağlar'ın batısındaki son kale olarak kalmasına ve o dönemde Gil-galad ve Galadriel tarafından tutulan Üç Yüzük'ün gizli kalmasına karar verildi. Bir anlatıya göre Gil-galad o dönemde Mavi Yüzük Vilya'yı Elrond'a vermiştir, ancak diğer anlatılarda Gil-galad hem Narya'yı hem de Vilya'yı İkinci Çağ'ın sonuna kadar elinde tutmuştur. Ayrıca Elrond'un, Celeborn ve Galadriel'in kızı Celebrían ile ilk tanıştığı yer de burasıdır.
+<53>Númenorluların gelişiyle birlikte Ayrıkvadi'yi kuşatan ordu, Gil-galad ile Elrond'un kuvvetleri arasında sıkışıp yok edildi. Elrond Ayrıkvadi'de kaldı ve Galadriel'in de katıldığı ilk Ak Divan'a ev sahipliği yaptı. Bu toplantıda, Elrond'un evi olan Son Sıcak Yuva'nın Eriador'un doğusunda bir elf kalesi olarak korunmasına ve o sırada Gil-galad ile Galadriel'in elinde bulunan Üç Yüzük'ün gizli kalmasına karar verildi. Bir anlatıya göre Gil-galad, Mavi Yüzük Vilya'yı Elrond'a bu dönemde vermiştir; başka anlatılarda ise hem Narya'yı hem de Vilya'yı İkinci Çağ'ın sonuna kadar elinde tutmuştur. Elrond, Celeborn ile Galadriel'in kızı Celebrían'la da ilk kez burada tanıştı.
 
 ![](elrond/4.jpg)
 
 #### Elrond, Erebor Görevi sırasında Ayrıkvadi'de
 
-<53>İkinci Çağ'ın sonlarına doğru Elrond, İ.Ç. 3431'de Ayrıkvadi'den Mordor'a doğru yola çıkan Elflerin ve İnsanların Son İttifakı'nda Gil-galad'ın yanında at sürdü. Elrond, Sauron'a karşı verilen savaşta Gil-galad'ın habercisiydi. Aralarında Lothlórien Elfleri, Arnor ve Gondor İnsanları ile muhtemelen Durin IV liderliğindeki Cücelerin de bulunduğu İttifak, Dagorlad Savaşı'nda Sauron'un ordusunu mağlup etti ve yedi yıl boyunca Barad-dûr'u kuşattı. Sonunda Sauron bizzat Elendil ve Gil-galad tarafından mağlup edildi, bu da Isildur'un Tek Yüzük'ü Sauron'un parmağından kesip kendisine almasına olanak tanıdı.
+<53>İkinci Çağ'ın sonlarına doğru Elrond, aynı çağın 3434 yılında Ayrıkvadi'den Mordor'a doğru yola çıkan Elfler ve İnsanların Son İttifakı'nda Gil-galad'ın yanında at sürdü. Sauron'a karşı verilen savaş boyunca Gil-galad'ın habercisiydi. Aralarında Lothlórien'den elflerin, Arnor ve Gondor'dan insanların ve muhtemelen IV. Durin'in önderliğindeki cücelerin de bulunduğu İttifak, Dagorlad Savaşı'nda Sauron'un ordusunu yendi ve Barad-dûr'u yedi yıl boyunca kuşattı. Sonunda Elendil ile Gil-galad, Sauron'un kendisini alt etti; böylece Isildur, Tek Yüzük'ü Sauron'un parmağından kesip alabildi ve ona sahip çıktı.
 
-<53>Savaş hem Elflerin hem de İnsanların güçlerine ağır bir bedel ödetti. Gil-galad, Elendil ve küçük oğlu Anárion kuşatmada öldürüldü. Elflerin komutanları olarak yalnızca Elrond ve Círdan kaldı, Isildur ise Sürgündeki Krallıkların Yüce Kralı oldu. Isildur'un Tek Yüzük'ü kendisine aldığını öğrenen Elrond, Isildur'u Yüzük'ü Hüküm Dağı'nın ateşlerine atması için ikna etmeye çalıştı, ancak Yüzük'ün cazibesi Isildur'un reddetmesine neden oldu. Isildur Yüzük'ü babası ve kardeşi için bir diyet olarak sahiplendi ve Elrond (belki de Tek Yüzük'ün doğasını tam olarak anlamadan) onun bu hak iddiasını kabul etti. Savaşın sonunda Elrond Ayrıkvadi'ye geri döndü.
+<53>Savaş hem elflerin hem de insanların kuvvetlerine ağır kayıplar verdirdi. Gil-galad, Elendil ve Elendil'in küçük oğlu Anárion kuşatmada öldürüldü. Geriye elflerin komutanları olarak yalnızca Elrond ile Círdan, Sürgündeki Diyarlar'ın Yüce Kralı olarak da Isildur kaldı. Isildur'un Tek Yüzük'e sahip çıktığını öğrenen Elrond, Yüzük'ü Hüküm Dağı'nın ateşlerine atması için ona ısrar etti, ancak Yüzük'ün ayartısına kapılan Isildur bunu reddetti. Isildur, Yüzük'ü babası ile kardeşinin kan bedeli olarak sahiplendi; Elrond ile Círdan onu bundan vazgeçiremedi. Savaşın sonunda Elrond Ayrıkvadi'ye döndü.
 
 ## **Üçüncü Çağ**
 
 ![](elrond/5.jpg)
 
-#### Elrond Orta Dünya'dan ayrılıyor
+#### Elrond, Orta Dünya'dan ayrılırken
 
-<53>Ü.Ç. 109 yılında Elrond, Celebrían ile evlendi. Ü.Ç. 130 yılında ikizler Elladan ve Elrohir, Ü.Ç. 241 yılında ise kızları Arwen Undómiel doğdu. Elrond, Ü.Ç. 2510'da Dumanlı Dağlar'ı geçerken Orkların pususuna düşen ve iyileşemeyerek Ölümsüz Diyarlar'a giden bir gemiye binen Celebrían'ı kaybetti.
+<53>Elrond, Üçüncü Çağ'ın 109 yılında Celebrían'la evlendi. Aynı çağın 130 yılında ikizleri Elladan ile Elrohir, 241 yılında da kızları Arwen Undómiel doğdu. Elrond, Üçüncü Çağ'ın 2510 yılında Celebrían'ı kaybetti: Celebrían bir yıl önce Dumanlı Dağlar'ı geçerken orkların pususuna düşmüştü ve iyileşemeyince bir gemiye binip Ölümsüz Topraklar'a gitti.
 
-<53>Sonraki yıllarda, soy devam ettiği sürece Isildur'un varislerine sığınak sağlanmasında etkili oldu; bu insan oğullarının en ünlüsü, babası Arathorn II'nin Ü.Ç. 2933'te ölmesinin ardından kendi oğlu gibi himayesine alıp büyüttüğü Aragorn II idi. Elrond, çocuğun zorlu geleceğini öngörerek ona Sindarin dilinde umut anlamına gelen Estel adını verdi. Aragorn Imladris'te büyüdü ve Elrond, ancak o erişkinlik yaşına ulaştığında ona kraliyet soyundan geldiğini söyledi.
+<53>Elrond sonraki yıllarda, soyları sürdüğü müddetçe Isildur'un vârislerinin barındırılmasında önemli bir rol oynadı. Bu insanoğullarının en ünlüsü, babası II. Arathorn'un Üçüncü Çağ'ın 2933 yılında ölmesinin ardından yanına alıp kendi oğlu gibi büyüttüğü II. Aragorn'du. Çocuğu zorlu bir geleceğin beklediğini öngören Elrond, ona Sindarin dilinde umut anlamına gelen Estel adını verdi. Aragorn, kraliyet soyundan geldiğini bilmeden Imladris'te büyüdü; bunu ona, erişkinliğe ulaştığında Elrond söyledi.
 
-<53>Ayrıca sıklıkla Ayrıkvadi'de toplanan Ak Divan'ın bir üyesiydi ve Boz Gandalf'ın çok iyi bir dostuydu. Thorin II Meşekalkan'ın Yalnız Dağ'ı geri alma seferine, Thorin'in haritasındaki Ay Yazılarını keşfedip çevirerek yardımcı oldu.
+<53>Elrond ayrıca sık sık Ayrıkvadi'de toplanan Ak Divan'ın bir üyesiydi ve Gri Gandalf'ın çok iyi bir dostuydu. II. Thorin Meşekalkan'ın Yalnız Dağ'ı geri alma seferine, Thorin'in haritasındaki ay yazısını keşfedip çevirerek yardımcı oldu.
 
 ![](elrond/6.jpg)
 
 #### Hobbit: Beş Ordunun Savaşı'nda göründüğü haliyle Elrond
 
-<53>Elrond, Ü.Ç. 2980'de Aragorn ve Arwen'in nişanlandığını öğrendiğinde kederlendi; kızının ölümlü olmayı seçtiğini bildiğinden, böyle bir bedel karşılığında onun Arnor ve Gondor Kralı'ndan daha aşağı bir adamla evlenemeyeceğine hükmetti.
+<53>Elrond, Aragorn ile Arwen'in Üçüncü Çağ'ın 2980 yılında nişanlandığını öğrendiğinde kederlendi; kızının ölümlü olmayı seçtiğini bildiğinden, böyle bir bedel karşılığında onun Arnor ve Gondor Kralı'ndan daha aşağı bir adamla evlenemeyeceğine hükmetti.
 
-<53>Frodo'nun Tek Yüzük ile Shire'dan ayrılmasının ardından Elrond, onu güvenle Ayrıkvadi'ye getirmelerine yardımcı olmaları için süvariler gönderdi. Bunlardan biri olan Glorfindel, Frodo'yu başarıyla buldu ve Ayrıkvadi'ye ulaşmasına yardım etti. 25 Ekim 3018'de, Tek Yüzük'ü yok etme girişiminde bulunulmasına karar verilen Divan'ı topladı. Frodo ve Sam dışındaki Kardeşlik üyelerini onun seçtiği anlaşılmaktadır.
+<53>Frodo'nun Tek Yüzük'le birlikte Shire'dan ayrılmasının ardından Elrond, Ayrıkvadi'ye ulaşması için ona yol göstermek üzere atlılar gönderdi. Bunlardan biri olan Glorfindel, Frodo'yu bulmayı başardı ve Ayrıkvadi'ye ulaşmasına yardım etti. Elrond, 25 Ekim 3018'de, Tek Yüzük'ü yok etmeye çalışma kararının alındığı Divan'ı topladı. Frodo ve Sam dışındaki Kardeşlik üyelerini onun seçtiği anlaşılmaktadır.
 
-<53>Beş ay sonra Elrond, oğulları Elladan ve Elrohir'i Kuzey'in Kolcuları ile birlikte Rohan'a gönderdi. Elrond oğulları aracılığıyla Aragorn'a Ölülerin Yolları'nı tutmasını tavsiye etti.
+<53>Yaklaşık dört ay sonra Elrond'un oğulları Elladan ile Elrohir, Kuzey Kolcuları'yla birlikte at sürerek Rohan'a gitti. Elrond, oğulları aracılığıyla Aragorn'a Ölülerin Yolları'nı tutmasını öğütledi.
 
 ![](elrond/7.jpg)
 
-#### Amazon'un "Yüzüklerin Efendisi: Güç Yüzükleri"nde Elrond
+#### Amazon'un "Yüzüklerin Efendisi: Güç Yüzükleri" dizisinde Elrond
 
-<53>Elrond, Tek Yüzük'ün ve Sauron'un yok edilmesine kadar Ayrıkvadi'de kaldı; ardından Annúminas Asası'nı Kral Elessar'a teslim etmek ve kızı Arwen Undómiel'i evlendirmek için Minas Tirith'e gitti. 29 Eylül 3021'de Elrond, diğer Yüzük Taşıyıcılarıyla birlikte denizaşırı topraklara gitmek üzere Orta Dünya'dan ayrıldı ve bir daha geri dönmedi.
+<53>Elrond, Tek Yüzük ve Sauron yok edilene kadar Ayrıkvadi'de kaldı; ardından Annúminas Asası'nı Kral Elessar'a teslim etmek ve kızı Arwen Undómiel'i gelin etmek için Minas Tirith'e gitti. 29 Eylül 3021'de, diğer Yüzük Taşıyıcıları'yla birlikte denizin ötesine geçmek üzere Orta Dünya'dan ayrıldı ve bir daha geri dönmedi.
 
-# Karakteri
+# Karakter
 
 ---
 
-<53>Elrond savaşta yetenekli bir savaşçıydı ve Son İttifak da dahil olmak üzere çeşitli Elf ordularını komuta etmişti. Liderlikte de bir o kadar etkiliydi ve çokça bilgece tavsiyelerde bulunurdu. Ayrıkvadi'den çok uzaklardaki toprakları ve olayları görebildiği bir öngörü yeteneğine sahipti. Ayrıca, tıbbi bilgi yoluyla mı yoksa büyüyle mi olduğu bilinmese de, başkalarını iyileştirme konusunda da ustaydı. İkincisi daha muhtemel olabilir zira Elrond, kara büyüyle ilişkisi nedeniyle neredeyse her zaman ölümcül olan bir Morgul yarasını iyileştirmeyi başarmıştı. Elrond'un diğer Elf Lordlarına kıyasla tam olarak ne kadar güçlü olduğu bilinmese de, meleksi Maia Melian'ın soyundan geldiği ve güç yüzüğü Vilya'yı kullandığı için kesinlikle muazzam bir potansiyele sahipti. Bunun kayda değer bir gösterisi, Elrond'un Nazgûl'leri süpürmek için Bruinen Nehri'nde büyük bir sel çağırmasıydı. Elrond ayrıca başkalarının zihnine girme yeteneği olan ósanwe'ye de aşinaydı. Tek Yüzük'ün yok edilmesinden sonra Elrond, Minas Tirith'ten dönüş yolculuklarında Galadriel ve Gandalf ile zihinsel olarak iletişim kurdu.
+<53>Elrond savaş meydanında usta bir savaşçıydı; Eregion'da elf kuvvetlerine komuta etmiş ve Son İttifak'ta savaşmıştı. Önderlikte de bir o kadar başarılıydı ve pek çok bilgece öğüt vermişti. Ayrıkvadi'nin çok uzağındaki diyarları ve olayları görmesini sağlayan bir öngörü yeteneğine sahipti. Başkalarını iyileştirmekte de ustaydı, ancak bunu tıp bilgisiyle mi yoksa büyüyle mi yaptığı bilinmemektedir. İkincisi daha muhtemel olabilir, zira Elrond, kara büyüyle bağlantısı nedeniyle neredeyse her zaman ölümcül olan bir Morgul yarasını iyileştirmeyi başarmıştı. Diğer elf beylerine kıyasla tam olarak ne kadar güçlü olduğu bilinmese de, meleksi bir Maia olan Melian'ın soyundan geldiği ve Güç Yüzüğü Vilya'yı taşıdığı için kuşkusuz muazzam bir potansiyele sahipti. Bunun kayda değer bir örneği, Nazgûlleri sürükleyip götürmesi için Bruinen Nehri'nde büyük bir taşkın çıkarmasıydı. Elrond, başkalarının zihnine girme becerisi olan ósanwe'ye de aşinaydı. Tek Yüzük'ün yok edilmesinden sonra, Minas Tirith'ten dönüş yolculuklarında Galadriel ve Gandalf'la zihin yoluyla iletişim kurdu.
 
 ![](elrond/8.jpg)
 
-#### Elrond ve Celebrimbor Khazad-dûm'un Batı-kapısına yaklaşıyor
+#### Elrond ve Celebrimbor, Khazad-dûm'un Batı Kapısı'na yaklaşırken (Güç Yüzükleri)
 
-<53>Elrond, Orta Dünya'daki en dürüst liderlerden biriydi. Aragorn, Saruman'ın konuşma gücüne tamamen direnebilen az sayıdaki kişi arasında Elrond, Galadriel ve Gandalf'ın olduğunu düşünüyordu. Elrond ayrıca Sauron'un Elflerle ortaklık teklifini de reddetmiş ve ona karşı çıkmıştır.
+<53>Elrond, Orta Dünya'nın önderleri arasında yoldan çıkarılması en güç olanlardan biriydi. Aragorn, Saruman'ın sözlerinin gücüne tamamen direnebilecek az sayıdaki kişi arasında Elrond, Galadriel ve Gandalf'ın bulunduğunu düşünüyordu. Elrond ayrıca, elflere ortaklık teklif ettiğinde Sauron'u geri çevirmiş ve ona karşı çıkmıştı.
 
 # Etimoloji
 
 ---
 
-<53>Elrond, el ("Elf" veya birbirinin yerine geçebilecek şekilde "yıldız") ve rond ("mağara, kubbe") kelimelerinden türeyen, "Yıldız-kubbesi" veya "Mağara Elfi" anlamına gelen Sindarin bir isimdir.
+<53>Elrond, "Yıldız Kubbesi" veya "mağara elfi" anlamına gelen Sindarin dilinde bir addır; el ("elf" veya "yıldız", birbirinin yerine kullanılabilir) ve rond ("mağara, tonoz") sözcüklerinden oluşur.

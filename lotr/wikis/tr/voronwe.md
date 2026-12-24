@@ -2,27 +2,27 @@
 
 #### Gemisinin batmasının ardından deniz kenarında oturan Voronwë
 
-<53>**Aranwion** olarak da adlandırılan **Voronwë**, Turgon tarafından Valar'dan yardım istemek için gönderilen birkaç geminin mürettebatından biri olan Gondolinli Noldor Elfi bir denizciydi. Ancak Mandos'un Hükmü bu tür tüm girişimleri nafile kıldı ve hayatta kalan tek kişi Voronwë oldu.
+<53>**Voronwë** ya da diğer adıyla **Aranwion**, Turgon'un Valar'dan yardım istemek için gönderdiği birkaç geminin mürettebatında yer alan, Gondolinli bir Noldor Elfi denizciydi. Ancak Mandos'un Hükmü bu tür girişimlerin hepsini nafile kılıyordu ve hayatta kalan tek kişi Voronwë oldu.
 
 # Tarihçe
 ---
 
 ![](voronwe/2.jpg)
 
-#### Gondolinli Voronwe
+#### Gondolinli Voronwë
 
-<53>Voronwë, Valinor yerine Orta Dünya'da (ve özellikle Nevrast'ta) doğmuş olduğu için Elf ölçülerine göre nispeten gençti. Babası bir Noldo olan Aranwë idi, ancak annesi Falas'ın Sindar Elflerindendi ve Círdan'ın akrabasıydı. Kendisini "Fingolfin Hanedanı'ndan" olarak adlandırırdı; ki bu durum, kan bağından ziyade o hanedanın bir takipçisi olduğu anlamına gelir.
+<53>Voronwë, Valinor'da değil Orta Dünya'da (daha doğrusu Nevrast'ta) doğduğu için elflerin ölçülerine göre nispeten gençti. Babası Aranwë bir Noldo'ydu; annesi ise Falas'ın Sindar Elflerindendi ve Círdan'ın akrabasıydı. Voronwë kendisinden "Fingolfin Hanedanı'ndan" diye söz ederdi; bu ifade burada kan bağını değil, o hanedana bağlı olmayı anlatır.
 
-<53>Voronwë, sırf Tuor'u Gondolin'e götürmesi amacıyla Ulmo tarafından kurtarıldı ve o da bunu yaptı.
+<53>Ulmo, Voronwë'yi sırf Tuor'u Gondolin'e götürmesi için kurtardı; o da bu görevi yerine getirdi.
 
-<53>Gondolin'in Düşüşü sırasında Tuor, Voronwë'den Idril'i korumasını istedi. Gizli yoldan Tuor ve Idril'i takip ederek yağmadan kaçtı. Onlara Sirion'a kadar rehberlik etti ve nehrin ötesindeki bölgeleri bilmediği için daha fazla devam etmediler.
+<53>Gondolin'in Düşüşü sırasında Tuor, Voronwë'den Idril'i korumasını istedi. Voronwë, gizli yoldan Tuor ile Idril'in ardından giderek şehrin yağmasından kurtuldu. Onlara Sirion'a kadar yol gösterdi; sürgünler daha sonra yollarına devam edip nehrin ağızlarına gittiler.
 
-<53>Voronwë'nin Vingilot'ta Eärendil ile birlikte batıya yelken açtığı söylenirdi.
+<53>Öykünün ilk versiyonlarında Voronwë, Eärendil ile birlikte Vingilot'la batıya yelken açar.
 
 # Etimoloji
 
 ---
 
-<53>İsminin kökeni Quenya'dır. Voronwë "sarsılmaz" anlamına gelir ve soyadı Aranwion "Aranwë'nin oğlu" demektir. Voronwë ismi aynı zamanda Mardil Voronwë örneğinde olduğu gibi çeşitli başka karakterlerin epessë'si (onursal unvanı) olarak da görünür.
+<53>Adının kökeni Quenya'dır. Voronwë "sarsılmaz" anlamına gelir, soyadı Aranwion ise "Aranwë'nin oğlu" demektir. Voronwë adı, Mardil Voronwë örneğinde olduğu gibi, başka çeşitli karakterlerin epessësi (onursal unvanı) olarak da geçer.
 
-<53>Kendisine, adının Sindarince versiyonu olan Bronweg derdi. Bu da "sarsılmaz" anlamına gelmektedir.
+<53>İlk yazılarda, adının Gnomca biçimi olan Bronweg ile de anılır. Bu ad da "sarsılmaz" anlamına gelir.

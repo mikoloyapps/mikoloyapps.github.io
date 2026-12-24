@@ -1,22 +1,22 @@
 ![](angrod/1.jpg)
 
-<53>**Angrod** bir Noldor Elfi, Finarfin'in ikinci oğlu ve Dorthonion Noldor'unun efendisiydi. Orodreth'in babası ve dolayısıyla meşhur Gil-galad'ın büyükbabasıydı.
+<53>**Angrod** Noldorin bir elf, Finarfin'in ikinci oğlu ve Dorthonion'daki Noldor'un efendisiydi. Orodreth'in babası ve dolayısıyla meşhur Gil-galad'ın büyükbabasıydı.
 
 # Tarihçe
 ---
 
-<53>Angrod, Galadriel ve Aegnor'un ağabeyi, Finrod Felagund'un ise küçük kardeşiydi. B.Ç. 6'da, Thingol'ün krallığı dışındaki Beleriand topraklarında kendi krallıklarını kurmak için iznini istemek üzere Doriath'ta Kral Thingol tarafından kabul edildi.
+<53>Angrod, Galadriel ve Aegnor'un ağabeyi, Finrod Felagund'un ise küçük kardeşiydi. B.Ç. 6'da Doriath'ta Kral Thingol'ün huzuruna kabul edildi; Beleriand'da, Thingol'ün diyarının dışında krallıklar kurmak için onun iznini istiyordu.
 
 ![](angrod/2.jpg)
 
 #### Dorthonion'da Angrod
 
-<53>Aegnor ile birlikte Dorthonion yaylalarının kuzey yamaçlarını Morgoth'a karşı savundu. Her ikisi de Dagor Bragollach'ta öldürüldü. Kardeşleriyle birlikte, Alqualondëli anneleri Eärwen sayesinde Doriath'a girebilen Batı'nın nadir prenslerindendiler.
+<53>Aegnor ile birlikte Dorthonion yaylalarının kuzey yamaçlarını Morgoth'a karşı savundu. Her ikisi de Dagor Bragollach'ta öldürüldü. Erkek kardeşleri ve kız kardeşiyle birlikte, anneleri Alqualondëli Eärwen sayesinde Doriath'a girebilen az sayıdaki Batı prenslerindendiler.
 
-<53>Eldalótë (Sindarin dilinde Edhellos) adında bir Noldor hanımıyla evlendi. Oğlu Orodreth'ti.
+<53>Eldalótë (Sindarin dilinde Edhellos) adında Noldorin bir hanımla evlendi. Oğlu Orodreth'ti.
 
 # Etimoloji
 
 ---
 
-<53>Angrod kelimesi, "Şampiyon" anlamına gelen Teleri Quenyası'ndaki adı Angaráto'nun Sindarin formuydu.
+<53>Angrod kelimesi, Telerin Quenyası'ndaki adı olan ve "Demir Şampiyon" anlamına gelen Angaráto'nun Sindarin biçimiydi.

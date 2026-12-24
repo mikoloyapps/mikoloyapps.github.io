@@ -2,21 +2,21 @@
 
 #### Rúmil (à direita) e seus irmãos
 
-<53>**Rúmil** era um Elfo de Lórien e irmão de Orophin e Haldir, o principal Guardião das Fronteiras de Lórien, durante a Terceira Era.
+<53>**Rúmil** era um elfo de Lórien e irmão de Orophin e Haldir, um Guardião da Fronteira de Lórien, durante a Terceira Era.
 
 # História
 ---
 
-<53>Rúmil era um guardião das fronteiras de Lórien e um dos que guardavam a fronteira da parte ocidental da floresta, junto com seus irmãos. Estava presente no primeiro encontro da Sociedade do Anel com os Galadhrim.
+<53>Rúmil era um guardião da fronteira de Lórien e um dos que vigiavam os limites da parte ocidental da floresta, junto com seus irmãos. Estava presente no primeiro encontro da Sociedade do Anel com os Galadhrim.
 
 ![](rumilOfLorien/2.jpg)
 
-#### Guardião das Fronteiras de Lothlórien
+#### Guardião da Fronteira de Lothlórien
 
-<53>Mais tarde, ele e Haldir guiaram a Sociedade até Caras Galadhon. Rúmil falava muito pouco oestron e, por isso, não pôde interagir significativamente com a Sociedade quando ele e seus irmãos os encontraram na floresta.
+<53>Mais tarde, ele e Haldir guiaram a Sociedade até a travessia do Veio de Prata, de onde Rúmil voltou ao Nimrodel para montar guarda. Rúmil falava muito pouco westron e, por isso, não pôde interagir muito com a Sociedade quando ele e seus irmãos a encontraram na floresta.
 
 # Etimologia
 
 ---
 
-<53>Segundo Robert Foster, o nome Rúmil é Quenya.
+<53>Segundo Robert Foster, o nome Rúmil é quenya.

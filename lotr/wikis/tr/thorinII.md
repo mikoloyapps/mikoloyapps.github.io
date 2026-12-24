@@ -1,48 +1,48 @@
 ![](thorinII/1.jpg)
 
-> *"Eğer içimizden daha çoğu yığılmış altından çok yemek, neşe ve şarkıya değer verseydi, dünya çok daha neşeli bir yer olurdu. Ama, üzgün ya da neşeli, onu şimdi terk etmeliyim. Elveda."*
+> *"İçimizden daha fazla kişi yemeğe, neşeye ve şarkıya istiflenmiş altından çok değer verseydi, dünya daha neşeli bir yer olurdu. Ama kederli de olsa neşeli de olsa, artık ondan ayrılmam gerek. Elveda."*
 >> \- *Hobbit*, Dönüş Yolculuğu
 
-<53>**Thorin II «Meşekalkan»**, zamanla **Dağ Altındaki Kral** ya da **Dağ Kralı** olarak anıldı; Thráin II'nin oğlu, Frerin ve Dís'in büyük kardeşi, Kral Thrór'un torunu ve Fíli ile Kíli'nin amcasıydı. Thorin, Smaug'dan geri almak için kayıp Dağ Altı Krallığı'na sızan bir topluluğun önderi olarak yaptıklarıyla ve Beş Ordunun Muharebesi'nde İnsanlar, Cüceler ve Elflerden oluşan bir ittifakı yönetmesiyle tanınırdı.
+<53>Sonunda **Dağın Altındaki Kral** ya da **Dağ Kralı** olarak anılan **II. Thorin "Meşekalkan"**, II. Thráin'in oğlu, Frerin ve Dís'in ağabeyi, Kral Thrór'un torunu, Fíli ile Kíli'nin de dayısıydı. Thorin en çok, kayıp Dağın Altındaki Krallık'ı Smaug'dan geri almak için oraya gizlice giren topluluğun önderi olarak yaptıklarıyla ve Beş Ordunun Savaşı'nda insanların, cücelerin ve elflerin kurduğu ittifaktaki rolüyle tanınırdı.
 
-# Tarih
+# Tarihçe
 ---
 
-## **Erken Yaşam**
+## **Erken Dönem Yaşamı**
 
 ![](thorinII/2.jpg)
 
-#### Prens Olarak Thorin
+#### Prens Thorin
 
-<53>Thorin II, İ.Ç. 2746'da Yalnız Dağ kentinde Cüce prens Thráin II'nin oğlu olarak doğdu. Gençliğinin başında, İ.Ç. 2770'de ejderha Smaug nedeniyle o ve Yalnız Dağ'ın diğer Cüceleri kaçmak zorunda kaldı. Sürgünde geçen yıllarda hızla yetenekli bir savaşçıya dönüştü. Bu, İ.Ç. 2799'da Azanulbizar Savaşı'na katılmasıyla kanıtlandı. Moria'nın Doğu Kapısı'nın aşağısında Cüce ordularından biriyle savaştı. Çarpışmanın bir noktasında kalkanı kırıldı; yerde bulduğu bir meşe dalını kalkan olarak kullandığından «Meşekalkan» lakabını kazandı ve bu lakap ölümünde bile onunla kaldı.
+<53>II. Thorin, Üçüncü Çağ'ın 2746 yılında Yalnız Dağ'daki şehirde, cüce prensi II. Thráin'in oğlu olarak dünyaya geldi. Daha gençliğinin başındayken, Üçüncü Çağ'ın 2770 yılında, ejderha Smaug yüzünden Yalnız Dağ'ın diğer cüceleriyle birlikte kaçmak zorunda kaldı. Sürgündeyken kısa sürede yetenekli bir savaşçı olup çıktı. Bunu, Üçüncü Çağ'ın 2799 yılında Azanulbizar Savaşı'na katıldığında gösterdi. Moria'nın Doğu Kapısı'nın aşağısında, cüce ordularından birinin saflarında savaştı. Çarpışmanın bir anında kalkanı kırıldı; baltasıyla kestiği bir meşe dalını kalkan olarak kullanınca, ölümünde bile onunla kalacak olan "Meşekalkan" lakabını kazandı.
 
-<53>Thorin, babasının kaybolmasının ardından İ.Ç. 2850'de Durin'in Halkı'nın Sürgündeki Kralı oldu; babası Dol Guldur'un zindanlarında hayatını kaybetti.
+<53>Thorin, babasının kaybolup Dol Guldur zindanlarında ölmesinin ardından, Üçüncü Çağ'ın 2850 yılında Durin'in Halkı'nın Sürgündeki Kralı oldu.
 
-## **Yalnız Dağ Arayışı**
+## **Yalnız Dağ Görevi**
 
 ![](thorinII/3.jpg)
 
 #### Azanulbizar Savaşı'nda Thorin
 
-<53>İ.Ç. 2941'de Gri Gandalf, Bree'deki Pırıldayan Midilli'de Thorin'i buldu ve dağı geri almak için bir plan harekete geçirdi. Thráin'in ölmeden önce Dol Guldur'da kendisine verdiği haritayı ve anahtarı Thorin'e teslim etti. Thorin bunun üzerine on iki Cücelik bir birliği Bilbo Baggins'i ziyarete götürdü; amaç onu görev için kiralık bir hırsız olarak tutmaktı. Thorin, Yalnız Dağ'a sızarak hazineyi Smaug'dan geri almayı planlıyordu.
+<53>Üçüncü Çağ'ın 2941 yılında Gri Gandalf, Bree'de Thorin'le karşılaştı ve dağı geri almaya yönelik bir planı harekete geçirdi. Bunun üzerine Thorin, görevleri için hırsız olarak tutmak istediği Bilbo Baggins'i on iki cücelik bir grupla ziyarete gitti. Gandalf orada Thorin'e, Thráin'in ölmeden önce Dol Guldur'da kendisine verdiği haritayı ve anahtarı teslim etti. Thorin, Yalnız Dağ'a gizlice girip hazineyi Smaug'dan geri almayı amaçlıyordu.
 
-<53>Cüceler, Bilbo ve Gandalf Yalnız Dağ'a giden yolda pek çok tehlikeyle karşılaştı; Troller, Orklar, Varglar ve Örümceklerden sağ kurtuldular. Thorin, bir troll hazinesinde Glamdring ile birlikte efsanevi Orcrist kılıcını buldu. Yıldırımkaya'da topluluk dinlendi ve Elrond, Thrór'un Haritası'ndaki ay harflerini çözdü. Karanlık Orman'daki yolculukları sırasında Thorin ve topluluğu örümceklerle karşılaştı ve ardından Elf Kral Thranduil tarafından hapsedildi. Fıçılarda kaçtılar ve ırmaktan Göl-köy'e ulaştılar.
+<53>Cüceler, Bilbo ve Gandalf, Yalnız Dağ'a giden yolda pek çok tehlikeyle karşılaştı; trollerden, orklardan, warglardan ve örümceklerden sağ kurtuldular. Thorin, bir trol hazinesinde Glamdring ile birlikte efsanevi kılıç Orcrist'i buldu. Topluluk Ayrıkvadi'de dinlendi ve Elrond, Thrór'un Haritası'ndaki ay harflerini çevirdi. Kuyutorman'daki yolculukları sırasında Thorin, Elf Kralı Thranduil'e esir düştü; topluluğunun geri kalanı ise örümceklerle karşılaştı ve daha sonra onlar da hapsedildi. Fıçıların içinde kaçıp Göl Kasabası'na kadar indiler.
 
 ![](thorinII/4.jpg)
 
-#### Hobbit: Beş Ordunun Muharebesi Filminde Thorin II Meşekalkan'ın Ölümü
+#### Hobbit: Beş Ordunun Savaşı Filminde II. Thorin Meşekalkan'ın Ölümü
 
-<53>Thorin ve topluluğu Göl-köy halkı tarafından sıcak bir şekilde karşılandı ve Dağ Altındaki Kral'ın dönüşü olarak selamlandı. Yalnız Dağ'a kısa sürede ulaştılar ve Cüceler yeni uyanmış Smaug ile konuşmak üzere Bilbo'yu içeri gönderdiler. Göl-köy halkının izinsiz girenlere yardım etmiş olduğunu anlayan öfkeli Smaug, intikam almak için Göl-köy'e doğru uçtu. Orada, Bard Okçu tarafından Kara Ok ile Smaug'un sol göğsündeki açık noktası delinerek öldürüldü.
+<53>Thorin ve Ortakları, Göl Kasabası halkı tarafından sıcak bir şekilde karşılandı; gelişleri Dağın Altındaki Kral'ın dönüşü olarak selamlandı. Kısa süre sonra Yalnız Dağ'a ulaştılar ve cüceler Bilbo'yu içeri gönderdi; Bilbo burada yeni uyanmış olan Smaug'la konuştu. Davetsiz misafirlere Göl İnsanlarının yardım etmiş olması gerektiğini anlayan Smaug, öfkeyle, intikam almak için Göl Kasabası'na doğru uçtu. Orada, Kara Ok'uyla Smaug'un sol göğsündeki açık noktayı delen Okçu Bard tarafından öldürüldü.
 
-<53>Smaug'un ölümünün ardından Göl-köy halkı Thorin'den hazineden pay istedi; evlerinin yıkılmasına tazminat, Smaug'un hazinesinin eski şehirlerinden gelen kısmı ve Smaug'u öldüren ölümcül oku Göl-köy'den bir adamın attığı gerekçesiyle. Aile zenginliklerini geri kazandıktan sonra hırsa kapılan ve Thranduil'in varlığından öfkelenen Thorin, hazineyi herhangi bir şekilde paylaşmayı reddetti. Bunun yerine akrabası Dáin Demiraya, geri alınan dağ kentini güvence altına almak üzere bir Cüce asker kuvveti yollaması için bir kuzgun gönderdi. Bu arada Thorin yoldaşlarını hazine yığınlarının içinde Arkenstone'u aramakla görevlendirdi ve Bilbo'ya cesareti karşılığında bir mithril gömlek hediye etti. Ne var ki Bilbo, Arkenstone'u çoktan bulmuş ve onu pazarlık kozu olarak kullanmak üzere gizlice Bard ile Thranduil'e götürmüştü. Thorin bunu öğrenince öfkeden kudurdu ve eski yoldaşını hain ilan etti.
+<53>Smaug'un ölümünün ardından Göl Kasabası halkı Thorin'den hazineden pay istedi; çünkü yıkılan yuvaları için tazminat bekliyorlardı, Smaug'un hazinesinin bir bölümü eski şehirlerinden geliyordu ve Smaug'u öldüren oku atan da Göl Kasabası'ndan bir adamdı. Ailesinin servetine yeniden kavuşunca açgözlülüğe kapılan ve Thranduil'in orada bulunmasına öfkelenen Thorin, hazinenin hiçbir bölümünü paylaşmaya yanaşmadı. Akrabası Dáin Demirayak'tan yardım istemek için çoktan kuzgunlar göndermişti; Dáin de geri alınan dağ şehrini güvence altına almak üzere cüce askerlerden oluşan bir kuvvetle yola çıkmıştı. Bu arada Thorin, yoldaşlarını hazine yığınının içinde Arkentaşı'nı aramakla görevlendirdi ve Bilbo'ya cesareti karşılığında bir mithril gömlek hediye etti. Ne var ki Bilbo, Arkentaşı'nı çoktan bulmuştu; sonra da onu pazarlık kozu olarak kullanılması için gizlice Bard ile Thranduil'e götürdü. Thorin bunu öğrenince öfkeden deliye döndü ve eski yoldaşını hain ilan etti.
 
 ![](thorinII/5.jpg)
 
 #### Thorin'in Defni
 
-<53>Cüceler, Elfler ve İnsanlar arasında büyüyen hazine anlaşmazlığı kan dökülmesine yol açmak üzereydi; ancak goblin ve varg ordularının yaklaşmasıyla birdenbire önlendi; bunun yerine hepsi güçlerini birleştirerek ortak düşmanlarını yendi; bu savaş daha sonra Beş Ordunun Muharebesi olarak anıldı. Muharebe sırasında Thorin, önderlik gücünü kanıtlayan bir saldırı yönetti; dağdan çıkarak goblinlerin müttefiklerini ezmek üzere olduğu kritik anlarda hayati destek sağladı. Yiğitçe savaştı; ancak muharebede ölümcül biçimde yaralandı ve Beorn onu güvenli bir yere taşımak zorunda kaldı.
+<53>Cüceler, elfler ve insanlar arasında hazine yüzünden giderek büyüyen ve kan dökülmesiyle sonuçlanacak gibi görünen çatışmanın önüne, goblin ve warg ordularının yaklaşmasıyla birdenbire geçildi. Bunun yerine hepsi, sonradan Beş Ordunun Savaşı olarak anılacak çarpışmada ortak düşmanlarını yenmek için güçlerini birleştirdi. Savaş sırasında Thorin, önder olarak gücünü kanıtlayan bir hücuma öncülük etti; dağdan dışarı atılıp goblinlerin ezip geçmek üzere olduğu müttefiklerine hayati bir destek sağladı. Yiğitçe savaştı, ancak ölümcül bir yara aldı ve Beorn'un onu güvenli bir yere taşıması gerekti.
 
-<53>Ölmeden önce Hobbit'in cesaretini ve iyi karakterini överek, şimdi yoldaşının özünde iyi niyetli güdülerini fark ettiğinden ötürü sert sözleri için özür dileyerek Bilbo ile barıştı. Son sözleri şuydu: "Eğer içimizden daha çoğu yığılmış altından çok yemek, neşe ve şarkıya değer verseydi, dünya çok daha neşeli bir yer olurdu. Ama, üzgün ya da neşeli, onu şimdi terk etmeliyim. Elveda."
+<53>Ölmeden önce Bilbo'yla barıştı: Hobbitin cesaretini ve iyi karakterini övdü, yoldaşının özünde iyi niyetle hareket ettiğini artık anladığı için sert sözlerinden dolayı özür diledi. Son sözleri şunlardı: "İçimizden daha fazla kişi yemeğe, neşeye ve şarkıya istiflenmiş altından çok değer verseydi, dünya daha neşeli bir yer olurdu. Ama kederli de olsa neşeli de olsa, artık ondan ayrılmam gerek. Elveda."
 
 # Kişilik
 
@@ -50,11 +50,11 @@
 
 ![](thorinII/6.jpg)
 
-<53>Thorin zekiydi, gururluydu, cesurdu, anlayışlıydı, kindar ve biraz inatçıydı. Zarif ve soylu biriydi; ancak müttefiklerine eşit muamele etme eğilimindeydi. Orta Dünya genelinde pek çok kişi tarafından saygı görürdü.
+<53>Thorin zeki, gururlu, cesur, akıllı, kindar ve biraz da inatçıydı. Görgülü ve soylu biriydi, ama müttefiklerine genellikle eşiti gibi davranırdı. Orta Dünya'nın dört bir yanında pek çok kişiden saygı görürdü.
 
-<53>Başlangıçta ailesinin hırsını paylaşıyor ve altına büyük bir sevgi besliyordu; ancak başkalarının refahını da önemsiyordu. Son derece cesurdu ve haklı bir dava için kendini feda etmeye hazırdı; ta ki Ejderha hastalığı onu ele geçirene dek.
+<53>Başlangıçta ailesinin açgözlülüğünü paylaşsa ve altına büyük bir sevgi beslese de başkalarının iyiliğini de önemserdi. Son derece cesurdu ve ejderha hastalığına yakalanana dek haklı bir dava uğruna kendini feda etmeye hazırdı.
 
-<53>Ejderha hastalığına yenik düştükten sonra zalim, inatçı ve kibirli görünmeye başladı ve Erebor'un hazinesini aşırı yüksek değerlendirdi. Ailesinin yadigarı ve Dağ'ın bir parçası olduğundan Arkenstone'a sahip olmak konusunda saplantılıydı. Bununla birlikte, muharebeden sonraki son anlarında gerçek soylu benliği geri döndü ve Bilbo'dan af diledi. Ölümü Bilbo üzerinde derin bir etki bıraktı; zira Bilbo, Thorin'i büyük bir dost ve kardeş olarak görmüştü.
+<53>Ejderha hastalığına yenik düştükten sonra zalim, inatçı ve kibirli biri gibi görünmeye başladı ve Erebor'un hazinesine gereğinden fazla değer verdi. Arkentaşı'na sahip olmayı saplantı haline getirmişti; çünkü bu taş hem ailesinin yadigârı hem de Dağ'ın bir parçasıydı. Ancak savaştan sonraki son anlarında gerçek, soylu benliği geri döndü ve Bilbo'dan kendisini bağışlamasını istedi. Ölümü Bilbo'yu derinden etkiledi; çünkü Bilbo, Thorin'i büyük bir dost ve kardeş olarak görmüştü.
 
 # Silahlar
 
@@ -64,6 +64,6 @@
 
 #### Kılıcı Orcrist ile Thorin
 
-<53>Thorin, tipik Cüce baltaları, yay ve kılıçların yanı sıra Gri Gandalf tarafından kendisine verilen Orcrist adlı Elf kılıcıyla savaşırdı (Gandalf bunu bir troll mağarasında bulmuştu). Thranduil'in hapisliği döneminde, bu kılıç Orman Elfleri tarafından müsadere edilmişti.
+<53>Thorin, cücelere özgü baltaların, yayın ve kılıçların yanı sıra bir trol mağarasından aldığı Orcrist adlı elf kılıcıyla da savaşırdı. Thranduil'in tutsağıyken bu kılıca Orman Elfleri el koymuştu.
 
-<53>Thorin'in defni sırasında Thranduil, onu Arkenstone ile birlikte Thorin'in mezarına koymayı daha uygun buldu ve öyle yaptı.
+<53>Thorin'in defni sırasında Thranduil, kılıcı Thorin'in mezarının üzerine koymanın daha uygun olacağına karar verdi ve öyle de yaptı; Bard ise Arkentaşı'nı Thorin'in göğsüne yerleştirdi.

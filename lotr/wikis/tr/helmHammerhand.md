@@ -1,30 +1,30 @@
 ![](helmHammerhand/1.jpg)
 
-<53>**Helm Tokmakel**, Rohan'ın dokuzuncu Kralı ve Krallarının ilk hanedan kolunun sonuncusuydu. Hükümdarlığı, Rohan üzerindeki otoritesini gasbetmeye çalışan Dunlandlılarla yapılan savaşlarla sarsıldı.
+<53>**Miğfer Tokmakel**, Rohan'ın dokuzuncu Kralı ve Kralların ilk soyunun sonuncusuydu. Hükümdarlığı, Rohan üzerindeki egemenliğini gasbetmeye çalışan Dunlandlılarla yapılan savaşların gölgesinde geçti.
 
-# History
+# Tarihçe
 ---
 
-<53>Helm, Ü.Ç. 2691 yılında doğdu ve Gram'ın oğluydu. Ele geçirilen Isengard kalesini üs tutan Dunlandlılarla yıllarca süren açık savaşın ardından Gram öldüğünde, Ü.Ç. 2741'de elli yaşında kral oldu.
+<53>Miğfer, Ü.Ç. 2691'de doğdu ve Gram'ın oğluydu. Ele geçirdikleri Isengard kalesini üs edinen Dunlandlılarla yıllarca süren açık savaşın ardından Gram ölünce, Ü.Ç. 2741'de elli yaşında kral oldu.
 
-<53>Hükümdarlığı sırasında Kral Helm, Freca adında kibirli ve güçlü bir toprak sahibiyle çatışmaya girdi. Freca, Rohirrim kanı taşıyan bir Dunlandlıydı; Rohan Kralı Fréawine'in soyundan geldiğini iddia ediyordu. Freca, Kral Helm'i hem hor görüyor hem de ona küçümsemeyle bakıyordu; Helm ise Freca'ya güvenmiyor ve ona karşı temkinli yaklaşıyordu.
+<53>Hükümdarlığı sırasında Kral Miğfer, Freca adında kibirli ve güçlü bir toprak sahibiyle çatışmaya girdi. Freca'nın damarlarında bolca Dunland kanı aktığı söylenirdi, ama o, Rohan Kralı Fréawine'nin soyundan geldiğini iddia ediyordu. Freca, Kral Miğfer'i hem hor görüyor hem de küçümsüyordu; Miğfer ise Freca'ya güvenmiyor ve ona karşı temkinli davranıyordu.
 
 ![](helmHammerhand/2.jpg)
 
-#### Peter Jackson'ın İki Kule filmindeki Helm Tokmakel heykeli
+#### Peter Jackson'ın İki Kule filmindeki Miğfer Tokmakel heykeli
 
-<53>Ü.Ç. 2754 yılında Freca, Kral Helm'i korkutarak kızı ile Freca'nın oğlu Wulf arasındaki anlaşmalı evliliğe onay ve rıza vermesi için zorlamaya çalıştı. Freca, Kral'ı taleplerine uyması için tehdit etmeyi planlayarak çok sayıda adamıyla Edoras'taki bir divan toplantısına yürüdü. Çıkan kavgada Helm Tokmakel, Freca'yı yumruğunun tek bir darbesiyle yere serdi. Darbe o kadar şiddetliydi ki Freca kısa süre sonra öldü. Öfkelenen Freca'nın adamları Edoras'ı terk etti ve Kral Helm, Wulf ve soyunu Kral'ın düşmanları ilan etti.
+<53>Ü.Ç. 2754'te Freca, oğlu Wulf ile Miğfer'in kızı arasında ayarlanmış bir evliliğe onay ve rıza vermesi için Kral Miğfer'in gözünü korkutup onu zorlamaya kalkıştı. Kral'ı tehdit ederek isteklerine boyun eğdirmeyi planlayan Freca, maiyetindeki çok sayıda adamla Edoras'taki bir divan toplantısına yürüdü. Çıkan kavgada Miğfer Tokmakel, Freca'ya yumruğuyla tek bir darbe indirdi. Darbe o kadar şiddetliydi ki Freca kısa süre sonra öldü. Bunun üzerine Kral Miğfer, Wulf'u ve akrabalarını Kral'ın düşmanı ilan etti.
 
-<53>Dört yıl sonra, Ü.Ç. 2758'de, Wulf'un önderliğindeki Dunlandlılar, Umbar Korsanları ve Doğululardan oluşan birleşik bir güç Rohan'ı istila etti. Helm, Isen Geçitleri'ndeki savaşta mağlup oldu ve (daha sonra onun onuruna yeniden adlandırılan) Miğfer Dibi'ndeki Borukent'e çekildi. Orada uzun bir kuşatmaya göğüs gerdi.
+<53>Dört yıl sonra, Ü.Ç. 2758'de, Wulf'un önderliğindeki Dunlandlılardan, Umbar Korsanları'ndan ve Doğululardan oluşan birleşik bir güç Rohan'ı istila etti. Miğfer, Isen Geçitleri'nde yapılan savaşta yenildi ve (sonradan onun onuruna bu adı alan) Miğfer Dibi'ndeki Boruşehir'e çekildi. Orada uzun bir kuşatmaya göğüs gerdi.
 
 ![](helmHammerhand/3.jpg)
 
-#### Helm ve kızı, Middle-earth: Shadow of War oyununda görüldüğü haliyle
+#### Middle-earth: Shadow of War'da Miğfer ve kızı
 
-<53>Kral Helm ve küçük oğlu Prens Háma Borukent'te kuşatılmışken, Wulf önderliğindeki bir Dunland gücü de Edoras'ı kuşattı. Kral Helm'in büyük oğlu Prens Haleth, Edoras'ın savunmasını yönetti. Altın Konak'ın kapılarını savunurken düşen son kişi oldu.
+<53>Kral Miğfer ve küçük oğlu Prens Háma Boruşehir'de kuşatma altındayken, Wulf'un önderliğindeki bir Dunlandlı birliği de Edoras'ı kuşattı. Kral Miğfer'in büyük oğlu Prens Haleth, Edoras'ın savunmasını yönetti. Altın Konak'ın kapılarını savunurken son düşen o oldu.
 
-<53>2758 Yule (Kış Gündönümü) festivalinden kısa bir süre sonra, Prens Háma yanındaki küçük bir birlikle yiyecek aramak için dışarı çıktı, ancak o ve adamları bir tipide kayboldular ve bir daha hiç görülmediler. Súthburg kalesinde büyük bir savaş borusu vardı ve her çalındığında Helm, Dunland saflarını yararak geçer ve onların adamlarından birçoğunu katlederdi. Helm'in düşmanları bu süre zarfında ondan çok korkmaya başladılar ve onun o kadar amansız ve dehşet verici hale geldiğine inanılıyordu ki, çoğunu çıplak elleriyle öldürüyordu. Ayrıca acıktığında ve yiyecek bulamadığında insan yediğine de inanılıyordu; keder ve açlığın Helm'i daha vahşi hale getirdiği söylenirdi.
+<53>2758 yılındaki Yule'dan kısa bir süre sonra Prens Háma, yanında küçük bir birlikle yiyecek aramaya çıktı, ancak o ve adamları bir tipide kayboldular ve bir daha hiç görülmediler. Miğfer'in büyük bir borusu vardı; onu her çaldığında Dunlandlıların saflarını yarar, adamlarının birçoğunu öldürürdü. Bu süre zarfında düşmanları Miğfer'den çok korkar oldu; onun, birçoğunu çıplak elleriyle öldürecek kadar amansız ve korkunç bir hale geldiğine inanılıyordu. Acıktığında ve yiyecek bulamadığında insan yediğine de inanılırdı; gerçi keder ve açlığın Miğfer'i daha da vahşileştirdiği söylenirdi.
 
-<53>Bir huruç (kuşatmayı yarma çıkışı) sonrası Helm savaşmaya gitti ve geri dönmedi; cesedi ertesi sabah karda donmuş halde, hala ayakta, ölmüş, gözleri açık ve savaşmaya hazır bir şekilde bulundu. Bu durum, Rohirrim ve Dunlandlılar arasında, ölümünden sonra bile Helm Tokmakel'in tayfının hala Rohan'da dolaştığı ve Borukent'i savunduğu inancına yol açtı. Helm, Ü.Ç. 2759'da altmış sekiz yaşında öldü. Dunlandlıları mağlup eden yeğeni Fréaláf Hildeson, Helm'in yerine geçti.
+<53>Bir gece Miğfer savaşmak için dışarı çıktı ve geri dönmedi; cesedi ertesi sabah karda donmuş, hâlâ ayakta, dizleri bükülmemiş halde bulundu. Bu durum, Rohirrim ile Dunlandlılar arasında, ölümünden sonra bile Miğfer Tokmakel'in tayfının hâlâ Rohan'da dolaştığı ve Boruşehir'i savunduğu inancına yol açtı. Miğfer, Ü.Ç. 2759'da altmış sekiz yaşında öldü. Yerine, Dunlandlıları mağlup eden yeğeni Hild oğlu Fréaláf geçti.
 
-<53>Helm'e, yumruklarındaki muazzam güç ve maharet nedeniyle 'Tokmakel' deniyordu: Çıplak elleriyle dövüşmesiyle tanınırdı. Bu durum bazen, "eğer hiç silah kullanmazsa, hiçbir silahın onu yaralayamayacağına (ısıramayacağına)" dair bir batıl inanca bağlanır.
+<53>Miğfer'e, büyük gücü ve yumruklarını kullanmaktaki ustalığı nedeniyle Tokmakel denirdi: Çıplak elle dövüşmesiyle tanınırdı. Bu durum bazen "silah taşımazsa hiçbir silah ona işlemez" şeklindeki bir batıl inanca bağlanır.

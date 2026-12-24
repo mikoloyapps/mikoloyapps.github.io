@@ -1,18 +1,18 @@
 ![](amarie/1.jpg)
 
-<53>**Amarië** war eine Vanyar-Elbin aus Valinor in Aman.
+<53>**Amarie** war eine Vanyar-Elbin aus Valinor in Aman.
 
 # Geschichte
 ---
 
-<53>Amarië folgte ihrer Liebe, Finrod, nicht auf seiner Reise nach Mittelerde. Sie und Finrod waren verlobt, aber er heiratete nie, während er in Mittelerde weilte. Im Leithian-Lied wird angemerkt, dass Finrod bald ins Leben in Valinor zurückkehren durfte und „nun bei Amarië weilt“, sodass sie wahrscheinlich später heirateten – im Silmarillion gibt es jedoch keine derartigen Informationen.
+<53>Amarie folgte ihrem Geliebten Finrod nicht auf seiner Reise nach Mittelerde. Finrod liebte sie, doch er heiratete nie, während er in Mittelerde weilte. Im Lied von Leithian wird angemerkt, dass Finrod in Valinor bald ins Leben zurückkehren durfte und „nun bei Amarie weilt“, sodass sie wahrscheinlich später heirateten – im Silmarillion findet sich darüber jedoch nichts.
 
 ![](amarie/2.jpg)
 
-#### Amarië von den Vanyar
+#### Amarie von den Vanyar
 
 # Etymologie
 
 ---
 
-<53>Die Bedeutung des Namens Amarië ist unklar. Es ist möglich, dass ihr Name von dem Quenya-Wort már stammt, was „Heimat“ bedeutet, und sich vielleicht auf ihre Heimat in Aman bezieht. Es ist auch möglich, dass ihr Name von den Quenya-Wörtern mára, was „gut“ bedeutet, und ien, einer weiblichen Endung, abgeleitet ist.
+<53>Die Bedeutung des Namens Amarie ist unklar. Möglicherweise stammt ihr Name von dem Quenya-Wort már, das „Heimat“ bedeutet, und bezieht sich vielleicht auf ihre Heimat in Aman. Es ist auch möglich, dass ihr Name auf die Quenya-Wörter mára, das „gut“ bedeutet, und ien, eine weibliche Endung, zurückgeht.

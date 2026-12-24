@@ -2,11 +2,11 @@
 
 #### Die Kinder Finarfins
 
-<53> Das **Haus Finarfin** war ein Adelshaus der Ñoldor-Elben.
+<53> Das **Haus Finarfins** war ein Adelshaus der Noldor-Elben.
 
 # Geschichte
 ---
 
-<53>Das Haus wurde von Finarfin, dem Sohn Finwës, nach seiner Heirat mit Eärwen, der Tochter Olwës, im Jahr 1280 J.d.B. (Jahre der Bäume) gegründet. Das Paar hatte vier (oder fünf) Kinder: Finrod, (Orodreth), Aegnor, Angrod und Galadriel. Während der Revolte der Ñoldor folgten Finarfin und sein Haushalt dem Haus Fëanor ins Exil. Der Sippenmord von Alqualondë ließ Finarfin jedoch davor zurückschrecken, weiterzuziehen. Schließlich bereute Finarfin bei der Verkündung des Spruchs des Mandos, kehrte nach Aman zurück und bat die Valar um Vergebung. Er kehrte zurück, aber seine Kinder kamen nicht mit, was zur Gründung des Hauses Finrod in Mittelerde führte. In Aman ging das Hochkönigtum der Elben auf Finarfin über.
+<53>Das Haus wurde von Finarfin, dem Sohn Finwes, nach seiner Heirat mit Earwen, der Tochter Olwes, 1280 J. B. gegründet. Das Paar hatte vier (oder fünf) Kinder: Finrod, (Orodreth), Aegnor, Angrod und Galadriel. Während der Rebellion der Noldor folgten Finarfin und die Seinen dem Haus Feanors in die Verbannung. Nach dem Sippenmord von Alqualonde widerstrebte es Finarfin, weiterzuziehen. Als schließlich der Spruch des Mandos verkündet wurde, bereute Finarfin und kehrte um nach Valinor, wo er die Valar um Vergebung bat. Er kehrte zurück, seine Kinder aber kamen nicht mit, was zur Gründung des Hauses Finrods in Mittelerde führte. In Aman ging die Königswürde der verbliebenen Noldor auf Finarfin über.
 
-<53>Das Haus ist an dem goldenen Haar seiner Mitglieder erkennbar, was auf ihre halb-vanyarische Abstammung durch Finarfins Mutter Indis zurückzuführen ist.
+<53>Das Haus ist am goldenen Haar seiner Mitglieder zu erkennen, das auf ihr Vanyarin-Erbe durch Finarfins Mutter Indis zurückgeht.

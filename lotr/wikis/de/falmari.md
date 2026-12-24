@@ -1,30 +1,30 @@
 ![](falmari/1.jpg)
 
-#### Ossë und die Teleri
+#### Osse und die Teleri
 
-<53>Die **Falmari**, auch als **See-Elben** bekannt, waren jene der Teleri, die Mittelerde verließen und in den Westen zogen, wo sie blieben.
+<53>Die **Falmari**, auch als **Meerelben** bekannt, waren diejenigen Teleri, die Mittelerde verließen und in den Westen zogen, wo sie blieben.
 
 # Geschichte
 ---
 
 ## **Ursprünge**
 
-<53>Während der Großen Wanderung der Elben von Cuiviénen hatten die Teleri zwei Herren: Elwë Singollo und seinen Bruder Olwë. Bei der Durchquerung von Beleriand verirrte sich Elwë jedoch in den Wäldern, weshalb sich viele der Teleri weigerten, weiter nach Westen zu ziehen.
+<53>Während der Großen Wanderung der Elben von Cuiviénen hatten die Teleri zwei Herren: Elwe Singollo und seinen Bruder Olwe. Bei der Durchquerung von Beleriand verirrte sich Elwe jedoch in den Wäldern, weshalb sich viele der Teleri weigerten, weiter nach Westen zu ziehen.
 
 ![](falmari/2.jpg)
 
 #### Die von Schwänen gezogenen Schiffe der Teleri
 
-<53>Als Ulmo mit einer Insel zu ihnen kam, hatten die Teleri bereits begonnen, das Meer zu lieben. Die Insel wurde in Richtung der Bucht von Eldamar gebracht. Sie ließen sich auf Tol Eressëa (der ehemaligen Inselfähre) nieder und später in Alqualondë, das sie an den Küsten Amans zwischen der Calacirya und Araman erbauten.
+<53>Als Ulmo mit einer Insel zu ihnen kam, hatten die Teleri das Meer bereits lieb gewonnen. Die Insel wurde in Richtung der Bucht von Eldamar gebracht. Sie ließen sich auf Tol Eressea (der ehemaligen Inselfähre) und später in Alqualonde nieder, das sie an den Küsten Amans zwischen der Calacirya und Araman erbauten.
 
-<53>Der Hochkönig der Falmari war Olwë, und die Prinzessin der Falmari war Eärwen, Olwës Tochter.
+<53>Der Hochkönig der Falmari war Olwe, und die Prinzessin der Falmari war Earwen, Olwes Tochter.
 
-## **Rebellion der Ñoldor**
+## **Rebellion der Noldor**
 
-<53>Während der Rebellion der Ñoldor unter der Führung Fëanors weigerten sich die See-Elben, sich der Rebellion anzuschließen und ihre Schwäne-Schiffe herauszugeben. Dies führte zum Sippenmord in Alqualondë.
+<53>Während der von Feanor angeführten Rebellion der Noldor weigerten sich die Meerelben, sich dieser anzuschließen und ihre Schwanenschiffe herauszugeben. Dies führte zum Sippenmord von Alqualonde.
 
 # Etymologie
 
 ---
 
-<53>Der Name Falmari bedeutet "Wellenvolk", von den Quenya-Begriffen fala ("Schaum") und falma ("Welle, wenn sie bricht").
+<53>Der Name Falmari bedeutet „Wellenvolk“, von den Quenya-Wörtern falle („Schaum“) und falma („Welle, die sich bricht“).

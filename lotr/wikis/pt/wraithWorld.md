@@ -5,6 +5,6 @@
 # História
 ---
 
-<53>O Um Anel podia atrair qualquer Portador do Anel para o mundo dos espectros, permitindo que seus habitantes fossem totalmente vistos. Ele permitia ao portador utilizar poderes estranhos e aguçava os sentidos olfativos e auditivos. Qualquer espectro dentro do reino veria o Portador do Anel, e vice-versa, e o portador poderia ser submetido às armas desse mundo, como a lâmina de Morgul. Além disso, ao usar o Anel, o portador tornava-se invisível para todos, exceto para os próprios espectros e para o Lorde das Trevas, Sauron.
+<53>O Um Anel podia atrair qualquer Portador do Anel para o mundo dos espectros, permitindo que os habitantes desse mundo fossem vistos por completo. Ele permitia ao portador utilizar poderes estranhos e aguçava sua audição. Qualquer espectro que estivesse nesse reino via o Portador do Anel, e vice-versa, e o portador podia ficar sujeito às armas daquele mundo, como a lâmina de Morgul. Além disso, ao colocar o Anel, o portador tornava-se invisível para todos, exceto para os próprios espectros, para Sauron, o Senhor do Escuro, e para Tom Bombadil.
 
-<53>Aqueles que estavam no mundo dos espectros também podiam ver a forma brilhante e resplandecente dos Altos-Elfos conhecidos por existir do outro lado do limiar do Invisível: Frodo Bolseiro viu Glorfindel nesta forma enquanto estava ferido pela lâmina de Morgul.
+<53>Aqueles que estavam no mundo dos espectros também podiam ver a forma brilhante e resplandecente dos altos elfos, que, como se sabia, existiam do outro lado do limiar do Invisível: Frodo Bolseiro viu Glorfindel nessa forma quando estava ferido pela lâmina de Morgul.

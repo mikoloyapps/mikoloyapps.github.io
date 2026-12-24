@@ -1,24 +1,24 @@
 ![](finarfin/1.jpg)
 
-<53>**Finarfin** war ein Ñoldorin-Elb aus Valinor.
+<53>**Finarfin** war ein Elb der Noldor aus Valinor.
 
-<53>Es hieß, er sei der schönste und weiseste von Finwës Söhnen gewesen. Wie alle Söhne Finwës gründete Finarfin sein eigenes königliches Haus. Einzigartig unter den Ñoldor hatten er und seine Nachkommen goldenes Haar, das sie von seiner Vanyarin-Mutter Indis geerbt hatten, weshalb sein Haus manchmal "Das Goldene Haus von Finarfin" genannt wurde.
+<53>Es hieß, er sei der schönste und weiseste von Finwes Söhnen gewesen. Wie alle Söhne Finwes gründete Finarfin sein eigenes Königshaus. Ungewöhnlich für die Noldor war, dass er und seine Nachkommen goldenes Haar hatten, ein Erbe seiner Mutter Indis aus dem Volk der Vanyar; deshalb wurde sein Haus manchmal „das Goldene Haus Finarfins“ genannt.
 
 # Geschichte
 ---
 
-<53>Finarfin war das jüngste Kind und der dritte Sohn von Finwë, dem Hochkönig der Ñoldor in Aman, und seiner zweiten Frau Indis von den Vanyar. Seine älteren Geschwister waren Findis, Fingolfin und Írimë; sein älterer Halbbruder war der berüchtigte Ñoldorin-Hochprinz Fëanor, der Sohn von Finwë und seiner ersten Frau Míriel. Im Jahr 1280 der Jahre der Bäume heiratete Finarfin Eärwen, die Tochter von Olwë, dem König der Teleri, was ihn mit Thingol, dem König von Doriath und Olwës Bruder, verwandt machte. Zusammen hatten sie vier (oder fünf) Kinder: Finrod Felagund, Orodreth (laut dem veröffentlichten Silmarillion), Angrod, Aegnor und eine einzige Tochter, Galadriel, die das jüngste Kind war.
+<53>Finarfin war das jüngste Kind und der dritte Sohn von Finwe, dem Hochkönig der Noldor in Aman, und seiner zweiten Frau Indis von den Vanyar. Seine älteren Geschwister waren Findis, Fingolfin und Írime; sein älterer Halbbruder war der berüchtigte Hochfürst der Noldor, Feanor, der Sohn von Finwe und seiner ersten Frau Míriel. Im Jahr 1280 J. B. heiratete Finarfin Earwen, die Tochter von Olwe, dem König der Teleri, und wurde dadurch mit Olwes Bruder Thingol, dem König von Doriath, verwandt. Zusammen hatten sie vier (oder fünf) Kinder: Finrod Felagund, Orodreth (nach dem veröffentlichten „Silmarillion“), Angrod, Aegnor und als einzige Tochter Galadriel, die das jüngste Kind war.
 
 ![](finarfin/2.jpg)
 
-#### Finarfin und Eärwen
+#### Finarfin und Earwen
 
-<53>Nach dem Tod von Finwë war Finarfin anwesend, als Fëanor seine zornige Rede vor den Ñoldor von Tirion hielt; als er den hastigen Worten zuhörte, versuchte er vergeblich, die Ñoldor zu überreden, innezuhalten und nicht unüberlegt zu handeln. Dennoch brach er mit seinen Brüdern nach Mittelerde auf. Er kehrte um, als Mandos den Schicksalsspruch der Ñoldor verkündete. Finarfin und sein Volk wurden von den Valar begnadigt, und er wurde König der verbliebenen Ñoldor in Aman und regiert vermutlich immer noch von Tirion auf Túna.
+<53>Nach dem Tod Finwes war Finarfin dabei, als Feanor vor den Noldor von Tirion seine zornige Rede hielt. Als er die übereilten Worte hörte, versuchte er vergeblich, die Noldor dazu zu bewegen, innezuhalten und nicht unüberlegt zu handeln. Dennoch brach er mit seinen Brüdern nach Mittelerde auf. Er kehrte um, als Mandos den Spruch der Noldor verkündete. Finarfin und sein Volk wurden von den Valar begnadigt; er wurde König der in Aman verbliebenen Noldor und herrscht vermutlich noch immer von Tirion auf Túna aus.
 
-<53>Finarfin nahm am Krieg des Zorns teil, indem er die verbliebenen Ñoldor aus Aman anführte.
+<53>Finarfin nahm am Krieg des Zorns teil, indem er die verbliebenen Noldor aus Aman anführte.
 
 # Etymologie
 
 ---
 
-<53>Sein Vatername ist Arafinwë, der "Edle Finwë", vom Quenya-Wort ara ("edel, hoch, königlich"). Sein amilessë (Muttername) ist Ingoldo ("der Ñoldo").
+<53>Sein Vatername ist Arafinwe, der „Edle Finwe“, vom Quenya-Wort ara („edel, hoch, königlich“). Sein amilessë (Muttername) ist Ingoldo („der Noldo“).

@@ -1,28 +1,28 @@
 ![](finduilas/1.jpg)
 
-#### Nargothrond - Turin e Finduilas
+#### Nargothrond - Túrin e Finduilas
 
-<53>**Finduilas** foi uma princesa Élfica Ñoldor da Primeira Era, filha de Orodreth, governante do reino oculto de Nargothrond, sobrinha de Galadriel e irmã de Gil-galad.
+<53>**Finduilas** foi uma princesa élfica dos Noldor na Primeira Era, filha de Orodreth, governante do reino oculto de Nargothrond, sobrinha de Galadriel e, na genealogia posterior de Tolkien, irmã de Gil-galad.
 
 # História
 ---
 
-<53>Finduilas era filha de Orodreth e de sua esposa inominada, uma senhora dos Sindar do Norte. A sua data e local de nascimento são desconhecidos. Ela estava noiva de Gwindor, que a chamou de Faelivrin.
+<53>Finduilas era filha de Orodreth e de sua esposa, cujo nome não é mencionado, uma senhora dos Sindar do Norte. Sua data e seu local de nascimento são desconhecidos. Ela era noiva de Gwindor, que lhe deu o nome de Faelivrin.
 
-<53>Em 472 da Primeira Era, Gwindor foi capturado durante a Nírnaeth Arnoediad por Morgoth, e quando regressou na P.E. 490 veio com um companheiro que se chamava a si mesmo de Agarwaen filho de Umarth (o Manchado de Sangue, filho do Mau Destino). Sem o conhecimento de Finduilas, este era na verdade Túrin, filho de Húrin. Apesar dos seus antigos sentimentos por Gwindor, Finduilas apaixonou-se por Túrin, mas Túrin recusou-a em respeito ao seu amigo. Gwindor percebeu isto, e revelou o nome de Túrin a Finduilas e tentou que Túrin se apaixonasse por ela, já que percebeu que Finduilas amava Túrin em vez dele.
+<53>Em 472 da Primeira Era, Gwindor foi capturado por Morgoth durante a Nirnaeth Arnoediad e, quando regressou, no ano 490 da Primeira Era, veio com um companheiro que dizia chamar-se Agarwaen, filho de Umarth (o Manchado de Sangue, filho do Mau Destino). Sem que Finduilas soubesse, tratava-se na verdade de Túrin, filho de Húrin. Apesar de seus antigos sentimentos por Gwindor, Finduilas apaixonou-se por Túrin, mas Túrin não percebeu. Gwindor deu-se conta disso, revelou a Finduilas o nome de Túrin e a advertiu contra esse amor, embora compreendesse que ela amava Túrin, e não a ele.
 
 ![](finduilas/2.jpg)
 
 #### Finduilas em Nargothrond
 
-<53>Após o fracasso da Batalha de Tumhalad, Glaurung e um exército de Orcs saquearam Nargothrond. Gwindor foi morto e quando Túrin regressou a Nargothrond ele foi pego em transe pelo dragão que lhe falou sobre os seus parentes em Hithlum, deixando-o surdo aos gritos de Finduilas enquanto um grupo de Orcs a arrastava por ele como uma cativa destinada a Angband.
+<53>Após a derrota na Batalha de Tumhalad, Glaurung e um exército de orcs saquearam Nargothrond. Gwindor foi morto e, quando Túrin regressou a Nargothrond, foi posto em transe pelo dragão, que lhe falou de seus parentes em Hithlum, deixando-o surdo aos gritos de Finduilas enquanto um bando de orcs a arrastava diante dele, como cativa destinada a Angband.
 
-<53>O engano de Glaurung fez com que Túrin abandonasse Finduilas e fosse para Hithlum em busca da sua família. Quando ele finalmente foi procurar por Finduilas ela estava morta, pois havia sido morta quando os Orcos que a guardavam foram emboscados pelos Haladin de Brethil nos Vaus do Taeglin. Antes de serem derrotados, os Orcos mataram todos os seus cativos, pregando Finduilas a uma árvore com uma lança. O povo de Haladin enterrou-a num túmulo que chamaram de Haudh-en-Elleth, o Túmulo da Donzela-élfica.
+<53>O ardil de Glaurung fez com que Túrin abandonasse Finduilas e fosse, em vez disso, para Hithlum em busca de seus parentes. Quando ele finalmente foi procurar Finduilas, ela já estava morta, pois fora assassinada quando os orcs que a vigiavam foram emboscados pelos Haladin de Brethil nas Travessias do Teiglin. Antes de serem derrotados, os orcs mataram todos os seus cativos, pregando Finduilas a uma árvore com uma lança. O povo de Haleth enterrou-a num túmulo que chamou de Haudh-en-Elleth, Túmulo da Donzela Élfica.
 
 # Etimologia
 
 ---
 
-<53>O nome Finduilas vem dos elementos Sindarin fin ("cabelo"), um prefixo comum na Casa de Finwë, duil, que pode ter vindo de ethuil ("primavera"), e las ("folha").
+<53>O nome Finduilas vem dos elementos do sindarin fin ("cabelo"), um prefixo comum na Casa de Finwë, duil, que pode ter vindo de ethuil ("primavera"), e las ("folha").
 
-<53>O seu epessë Faelivrin significa "Brilho do Sol nas Lagoas de Ivrin" do Sindarin fael ("brilho, resplendor").
+<53>Seu epessë, Faelivrin, significa "Brilho do Sol nas Lagoas de Ivrin", do sindarin fael ("brilho, resplendor").

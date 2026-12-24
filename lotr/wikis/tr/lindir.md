@@ -1,19 +1,19 @@
 ![](lindir/1.jpg)
 
-#### Hobbit filmlerinde Bret McKenzie tarafından canlandırılan Lindir
+#### Hobbit filmlerinde Bret McKenzie'nin canlandırdığı Lindir
 
-> *"İki ölümlü arasındaki farkı söylemek bizim için kolay değildir."*
+> *"İki ölümlüyü birbirinden ayırt etmek bizim için kolay değil."*
 >> \- Lindir'den Bilbo Baggins'e
 
-<53>**Lindir**, Frodo Ü.Ç. 3018'de Bilbo ile orada karşılaştığında Ayrıkvadi'de ikamet eden, bilinmeyen bir soydan gelen bir Elfti.
+<53>**Lindir**, Frodo Üçüncü Çağ'ın 3018 yılında Ayrıkvadi'de Bilbo ile buluştuğunda orada yaşayan, hangi soydan geldiği bilinmeyen bir elfti.
 
 # Tarihçe
 ---
 
-<53>Lindir, Bilbo'nun Ayrıkvadi'deki şiir okumalarından birinde dinleyiciydi. Adının da ima ettiği üzere bir ozan (ozan/şarkıcı) olmuş olabilir. Bilbo, Eärendil'in Şarkısı'nı okumayı bitirdikten sonra Lindir; hangi kısımları Aragorn'un, hangi kısımları Bilbo'nun yazdığını söyleyemeyeceğini, çünkü bütün ölümlülerin Elflere aynı göründüğünü belirtti.
+<53>Lindir, Bilbo'nun Ayrıkvadi'deki şiir dinletilerinden birinde dinleyiciler arasındaydı. Adının da ima ettiği üzere bir ozan olabilir. Bilbo, Eärendil Şarkısı'nı okumayı bitirdikten sonra Lindir, hangi bölümleri Aragorn'un, hangi bölümleri Bilbo'nun yazdığını ayırt edemediğini, çünkü bütün ölümlülerin elflere birbirine benzer göründüğünü söyledi.
 
 # Etimoloji
 
 ---
 
-<53>Lindir kelimesi, Sindarin dilindeki lind ("şarkı, şakımak") terimiyle bağlantılı olabilir.
+<53>Lindir kelimesi, Sindarin dilindeki lind ("ezgi okumak, şarkı söylemek") terimiyle bağlantılı olabilir.

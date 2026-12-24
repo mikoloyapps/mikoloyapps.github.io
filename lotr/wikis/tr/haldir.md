@@ -1,36 +1,36 @@
 ![](haldir/1.jpg)
 
-#### "Cüce o kadar gürültülü nefes alıyordu ki onu karanlıkta bile vurabilirdik"
+#### "Cüce o kadar gürültülü nefes alıyor ki onu karanlıkta vurabilirdik"
 
-<53>**Haldir**, Lothlórien Elflerinden biriydi, muhtemelen bir Orman Elf'iydi ve ormanın kuzey sınırlarını koruyan bir sınır muhafızıydı. Yüzük Kardeşliği Lórien'e vardığında, Caras Galadhon'a kadar onlara rehberlik etti. O ve yoldaşları gri, kukuletalı pelerinler giyerlerdi ve platformlarda veya "flet" (ağaç platformlar) üzerinde yaşarlardı.
+<53>**Haldir**, Lothlórienli bir elfti; muhtemelen Silvan Elflerindendi ve ormanın kuzey sınırlarını koruyan bir sınır muhafızıydı. Yüzük Kardeşliği Lórien'e vardığında, Caras Galadhon'a kadar onlara rehberlik etti. O ve yoldaşları gri, kukuletalı pelerinler giyer, "seki" denen platformlarda yaşarlardı.
 
-<53>Haldir'e kardeşleri Rúmil ve Orophin eşlik ediyordu; ancak onlar Haldir'in aksine Ortak Dil'i pek bilmedikleri için Kardeşlik ile az etkileşim kurdular. Haldir, Lothlórien dışına sık sık seyahat ettiği için bu dili akıcı bir şekilde konuşabiliyordu. Kardeşleri hakkında çok az şey bilinmektedir.
+<53>Haldir'e kardeşleri Rúmil ve Orophin eşlik ediyordu; ancak onlar Haldir'in aksine Ortak Lisan'ı pek bilmedikleri için Kardeşlik'le az konuştular. Haldir ise sık sık Lothlórien dışına yolculuk ettiğinden bu dili akıcı bir şekilde konuşabiliyordu. Kardeşleri hakkında çok az şey bilinmektedir.
 
-# History
+# Tarihçe
 ---
 
-## **Third Age**
+## **Üçüncü Çağ**
 
 ![](haldir/2.jpg)
 
-#### Haldir, Miğfer Dibi'nde Sur üzerinde savaşırken
+#### Haldir, Miğfer Dibi'nde, Dip Duvarı üzerinde savaşırken (film)
 
-<53>15 Ocak 3019'da Haldir ve diğer muhafızlar, ormanın kıyısındaki Nimrodel yakınlarında Kardeşlik ile karşılaştılar. Haldir, Ortak Dil'i bildiği için Kardeşlik ile konuşabildi. Legolas'ı kuzeyden (Kuyutorman) gelen uzak bir akraba olarak selamladı ve Aragorn'u Hanım Galadriel'in bir dostu olarak tanıdı. Kardeşliği Lórien'e götürmeye hazırdı ancak gruptan birinin Cüce olduğunu öğrenince tereddüt etti. Kardeşlerine danıştıktan sonra Haldir, Gimli'nin gözleri bağlı olarak gitmesi şartıyla girmesine izin verdi. Bunun üzerine Kardeşlik, içlerinden birinin gözü bağlanacaksa hepsinin bağlanması gerektiğinde ısrar etti. Kardeşler gönülsüzce kabul ettiler ve onları ormanın derinliklerine götürdüler.
+<53>15 Ocak 3019'da Haldir ve diğer muhafızlar, ormanın kıyısında, Nimrodel yakınlarında Kardeşlik'le karşılaştılar. Haldir, Ortak Lisan'ı bildiği için Kardeşlik'le konuşabildi. Legolas'ı kuzeyden (Kuyutorman'dan) gelen uzak bir akraba olarak karşıladı ve Aragorn'u Leydi Galadriel'in bir dostu olarak tanıdı. Kardeşlik'i Lórien'e götürmeye hazırdı ancak gruptakilerden birinin cüce olduğunu öğrenince tereddüt etti. Kardeşlerine danıştıktan sonra, gözleri bağlı gitmesi şartıyla Gimli'nin girmesini kabul etti. Ertesi gün, Gümüşdamarı geçildikten sonra Gimli buna itiraz edince Aragorn, bütün Kardeşlik'in gözleri bağlı gitmesine karar verdi.
 
 ![](haldir/3.jpg)
 
-#### Haldir'in sonu
+#### Haldir'in sonu (film)
 
-<53>Geceyi ağaçlardaki bir flet veya platform üzerinde geçirdiler. Gece boyunca Haldir ve kardeşleri orkların geçtiğini duydular ve onları Kardeşlik'ten uzaklaştırdılar. Flet'e geri döndüğünde Haldir, ağacın dibinde Frodo'nun Gollum olduğunu tahmin ettiği tuhaf bir yaratık gördü.
+<53>İlk geceyi bir sekide, yani ağaçların üzerindeki bir platformda geçirdiler. Geceleyin Haldir ve kardeşleri orkların geçtiğini duydular ve onları peşlerine takıp Kardeşlik'ten uzaklaştırdılar. Haldir sekiye geri döndüğünde ağacın dibinde tuhaf bir yaratık gördü; Frodo bunun Gollum olduğunu tahmin etti.
 
-<53>Sabah olduğunda Haldir, Kardeşliğin Gümüşdamar'ı (Silverlode) geçmesi için ipten bir köprü kurdu. Haldir, Merry Brandybuck'tan Gri Limanlar'ın Shire'ın batısında olduğunu öğrendi; denize olan özleminden ve kendisi ile soyunun Lórien'den ayrılmak zorunda kalacağı zamanın hüznünden bahsetti. Kardeşliğin göz bağlarının çözülebileceği haberi geldiğinde Haldir, Gimli'den özür diledi ve onu Durin zamanından beri Lórien'e giren ilk Cüce olarak selamladı.
+<53>Sabah olduğunda Haldir, Kardeşlik'in Gümüşdamarı'nı geçmesi için ipten bir köprü kurdu. Merry Brandybuck'tan Gri Limanlar'ın Shire'ın batısında olduğunu öğrendi; denizden özlemle, kendisinin ve soyunun Lórien'den ayrılmak zorunda kalacağı zamandan ise hüzünle söz etti. Kardeşlik'in göz bağlarının çözülebileceği haberi geldiğinde Haldir, Gimli'den özür diledi ve onu Durin'in zamanından beri Lórien'e giren ilk cüce olarak selamladı.
 
 ![](haldir/4.jpg)
 
-#### Haldir ve Lorien Elfleri
+#### Haldir ve emrindeki Lórien Elfleri
 
-<53>Kardeşliğe Caras Galadhon'a kadar rehberlik ettikten sonra Haldir kuzey sınırlarını koruma görevine döndü; ancak Kardeşlik ayrılmak üzereyken onları sandalların beklediği Gümüşdamar kıyılarına götürmek için tekrar geldi.
+<53>Kardeşlik'e Caras Galadhon'a kadar rehberlik ettikten sonra Haldir, kuzey sınırlarını koruma görevine döndü; ancak Kardeşlik ayrılmak üzereyken onları sandalların beklediği Gümüşdamarı kıyılarına götürmek için tekrar geldi.
 
-<53>Haldir'in faaliyetleri hakkında başka bir şey bilinmemektedir. Mart 3019'da Dol Guldur kuvvetleri Lothlórien'e saldırdığında savunmaya katılmış olması muhtemeldir.
+<53>Haldir'in bundan sonra neler yaptığı hakkında başka bir şey bilinmemektedir. Mart 3019'da Dol Guldur kuvvetleri Lothlórien'e saldırdığında savunmaya katılmış olması muhtemeldir.
 
-<53>Haldir, Lórien'de Batıca (Ortak Dil) konuşabilen birkaç Elften biriydi. Aragorn'un adını açıkça duymuştu ancak daha önce tanıştıklarına dair bir işaret yoktur.
+<53>Haldir, Lórien'de Westron konuşabilen az sayıdaki elften biriydi. Aragorn'un adını daha önce duyduğu açıktır ancak ikisinin önceden tanıştığına dair bir işaret yoktur.

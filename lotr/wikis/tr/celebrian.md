@@ -1,22 +1,22 @@
 ![](celebrian/1.jpg)
 
-<53>**Celebrían**, Celeborn ve Galadriel'in kızı, Elrond'un eşi ve Elladan, Elrohir ile Arwen'in annesi olan soylu bir Elfti.
+<53>**Celebrían**, Celeborn ile Galadriel'in kızı, Elrond'un eşi ve Elladan, Elrohir ile Arwen'in annesi olan soylu bir elf hanımıydı.
 
 # Tarihçe
 ---
 
-<53>Celebrían, İkinci Çağ'ın başlarında, büyük olasılıkla annesinin Tol Eressëa'ya dönmeyi reddedip Dağları aşmasından sonra İ.Ç. 300'de doğdu. Annesi Galadriel ile birlikte Eregion'da yaşadı ve daha sonra İ.Ç. 1350 ile İ.Ç. 1400 yılları arasında bir zamanda Lórinand'a kaçtı. Bir süre sonra Galadriel ve Celebrían Khazad-dûm'dan geçtiler ve Ayrıkvadi'ye yerleştiler. Orada Elrond ile tanıştı; Elrond onu sevmesine rağmen bu konuda hiçbir şey söylemedi.
+<53>Celebrían, İkinci Çağ'ın başlarında, annesinin Tol Eressëa'ya dönmeyi reddedip Dağlar'ı aşmasından sonra, büyük olasılıkla İ.Ç. 300'de doğdu. Annesi Galadriel ile birlikte Eregion'da yaşadı, daha sonra İ.Ç. 1350 ile İ.Ç. 1400 arasında Lórinand'a kaçtı. Bir süre sonra Galadriel ve Celebrían, Khazad-dûm'dan geçip Ayrıkvadi'ye yerleştiler. Celebrían orada Elrond ile tanıştı; Elrond onu sevmesine rağmen bu konuda hiçbir şey söylemedi.
 
-<53>Ü.Ç. 109'da Elrond Celebrían ile evlendi. Ü.Ç. 130'da ona ikiz oğullar Elladan ve Elrohir'i, ardından Ü.Ç. 241'de kızı Arwen'i verdi.
+<53>Ü.Ç. 109'da Elrond, Celebrían ile evlendi. Celebrían, Ü.Ç. 130'da ikiz oğulları Elladan ile Elrohir'i, ardından Ü.Ç. 241'de kızları Arwen'i dünyaya getirdi.
 
 ![](celebrian/2.jpg)
 
 #### Celebrían ve Arwen
 
-<53>Ü.Ç. 2509'da Celebrían, anne ve babasını ziyaret etmek üzere Lothlórien'e giderken Dumanlı Dağlar'daki Kızılboynuz Geçidi'nde Orkların pususuna düştü. Daha sonra Orklar tarafından işkence gördü ve zehirli bir yara aldı. Oğulları onu kurtarmak için çok sonra geldiler ve Elrond onun yaralarını iyileştirdi, ancak Celebrían zihnen ve ruhen asla tam olarak iyileşemedi. İşkencesinin anılarıyla dehşete düşmüş ve lanetlenmiş bir halde, artık Orta Dünya'da kalmayı arzulamadı ve ertesi yıl batıya yelken açtı. Elladan ve Elrohir annelerine yapılan işkenceyi asla unutmadılar ya da affetmediler; sık sık Aragorn ve Kuzey'in Kolcuları ile birlikte at sürerek, mümkün olan her fırsatta Orklara ve Sauron'un diğer hizmetkarlarına misilleme yaptılar.
+<53>Ü.Ç. 2509'da Celebrían, anne ve babasını ziyaret etmek üzere Lothlórien'e giderken Dumanlı Dağlar'daki Kızılboynuz Geçidi'nde orkların pususuna düştü. Ardından orklardan işkence gördü ve zehirli bir yara aldı. Oğulları orkların peşine düşüp onu kurtardı, Elrond da yaralarını iyileştirdi; ancak Celebrían zihnen ve ruhen hiçbir zaman tam olarak iyileşemedi. Gördüğü işkencenin anıları onu dehşete düşürüyor, peşini bırakmıyordu; artık Orta Dünya'da kalmak istemedi ve ertesi yıl batıya yelken açtı. Elladan ve Elrohir, annelerinin çektiği işkenceyi asla unutmadı ve affetmedi; sık sık Aragorn ve Kuzey Kolcuları ile birlikte at sürerek buldukları her fırsatta orklara ve Sauron'un diğer hizmetkârlarına misilleme yaptılar.
 
 # Etimoloji
 
 ---
 
-<53>Celebrían ismi, Sindarin dilindeki celeb ("gümüş") ve rían ("kraliçe") kelimelerinden türeyerek "Gümüş kraliçe" anlamına gelir.
+<53>Celebrían adı, Sindarin dilindeki celeb ("gümüş") ve rían ("kraliçe") kelimelerinden gelir ve "Gümüş kraliçe" anlamını taşır.

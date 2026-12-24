@@ -2,12 +2,12 @@
 
 #### Egalmoth (quarto da sinistra) tra gli altri Signori di Gondolin
 
-<53>**Egalmoth** fu un Signore Elfo Ñoldorin di Gondolin nella Prima Era.
+<53>**Egalmoth** fu un signore elfico Noldorin di Gondolin nella Prima Era.
 
 # Storia
 ---
 
-<53>Egalmoth, insieme a Glorfindel ed Ecthelion, fu la scorta di Aredhel quando lei lasciò Gondolin in cerca dei Figli di Fëanor. La scorta non fu ammessa a Doriath e viaggiò invece verso Ered Gorgoroth. Egalmoth e i suoi compagni furono separati da Aredhel e quando non riuscirono a trovarla, tornarono a Gondolin a mani vuote.
+<53>Egalmoth, insieme a Glorfindel ed Ecthelion, fece da scorta ad Aredhel quando lei lasciò Gondolin in cerca dei Figli di Fëanor. La scorta non fu ammessa nel Doriath e si diresse invece verso gli Ered Gorgoroth. Egalmoth e i suoi compagni furono separati da Aredhel e, non riuscendo a trovarla, tornarono a Gondolin a mani vuote.
 
 ![](egalmoth/2.jpg)
 
@@ -15,10 +15,10 @@
 
 ## **Caduta di Gondolin**
 
-<53>Egalmoth era il ricco Signore della Casa dell'Arco Celeste. Difese il regno con valore ma dopo la caduta della porta fu costretto a fuggire, ma non prima di radunare i sopravvissuti. Prima della loro fuga attraverso la Via Segreta di Idril, lui e Tuor combatterono il nemico nella Piazza. Quando fu chiaro che la situazione era senza speranza, fuggì attraverso la Via Segreta, sopravvivendo così alla Caduta di Gondolin. Fuggì alle Foci del Sirion con altri sopravvissuti, e morì più tardi nell'attacco dei Figli di Fëanor.
+<53>Egalmoth era il ricco Signore della Casa dell'Arco Celeste. Difese il regno con valore, ma dopo la caduta della porta fu costretto a fuggire, non prima però di aver radunato dei superstiti. Prima della loro fuga attraverso la Via Segreta di Idril, lui e Tuor combatterono contro il nemico nella Piazza. Quando fu chiaro che la situazione era senza speranza, fuggì attraverso la Via Segreta, sopravvivendo così alla Caduta di Gondolin. Riparò alle Bocche del Sirion insieme ad altri superstiti, e lì fu in seguito ucciso nella battaglia in cui Melko (Morgoth) catturò Elwing.
 
 # Etimologia
 
 ---
 
-<53>Il nome Egalmoth ha origini poco chiare, sebbene sia probabilmente Sindarin. Il primo elemento egal ha molte possibilità per la sua origine, tra cui eglerio o egleria ("lodare, glorificare"), egnas (che si trova appropriatamente sia in Ñoldorin che in Sindarin), o êg ("punta acuminata"), eglon o eglir (che erano nomi dati ai Ñoldor dai Sindar), o egol ("abbandonato"). Il secondo componente di 'Egalmoth' probabilmente deriva dalla parola Sindarin moth ("crepuscolo").
+<53>Il nome Egalmoth è una forma arcaica del nome Sindarin Aegamloth, che significa "cresta d'elmo appuntita", da aeg ("punta") e amloth ("fiore che si erge", usato per indicare la cresta di un elmo).

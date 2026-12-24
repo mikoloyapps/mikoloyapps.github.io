@@ -1,10 +1,10 @@
 ![](wraithWorld/0.jpg)
 
-<53>**Tayf-dünyası**, Yüzüktayfları gibi lanetlenmiş ruhların vücut bulduğu görünmez âlemdi.
+<53>**Tayf dünyası**, Yüzüktayfları gibi lanetli ruhların biçim kazandığı görünmez âlemdi.
 
 # Tarihçe
 ---
 
-<53>Tek Yüzük, herhangi bir Yüzük Taşıyıcısı'nı tayf-dünyasına çekerek oranın sakinlerinin tamamen görülmesini sağlayabilirdi. Taşıyıcının garip güçler kullanmasına olanak tanır ve koku ile işitme duyularını keskinleştirirdi. Bu âlemdeki herhangi bir tayf Yüzük Taşıyıcısı'nı görebilirdi, taşıyıcı da onları görebilirdi ve taşıyıcı, Morgul bıçağı gibi o dünyanın silahlarına maruz kalabilirdi. Buna ek olarak Yüzük takıldığında taşıyıcı, bizzat tayfların kendileri ve Karanlık Lord Sauron dışında herkese karşı görünmez olurdu.
+<53>Tek Yüzük, herhangi bir Yüzük Taşıyıcısı'nı tayf dünyasına çekebilir, böylece oranın sakinlerinin tümüyle görülmesini sağlardı. Taşıyıcının tuhaf güçler kullanmasına olanak tanır, işitme duyusunu da keskinleştirirdi. Bu âlemdeki her tayf Yüzük Taşıyıcısı'nı görür, Yüzük Taşıyıcısı da onları görürdü; ayrıca taşıyıcı, Morgul bıçağı gibi o dünyaya ait silahların hedefi olabilirdi. Bunun yanı sıra Yüzük'ü takan taşıyıcı, tayfların kendileri, Karanlıklar Efendisi Sauron ve Tom Bombadil dışında herkese görünmez olurdu.
 
-<53>Tayf-dünyasında olanlar ayrıca, Görünmez âlemin eşiğinin diğer tarafında var olduğu bilinen Yüce Elflerin parlak, ışıltılı formunu da görebilirdi: Frodo Baggins, Morgul bıçağıyla yaralandığında Glorfindel'i bu formda görmüştü.
+<53>Tayf dünyasında bulunanlar, Görünmeyen'in eşiğinin öte yanında var oldukları bilinen Yüce Elflerin parlak, ışıldayan suretini de görebilirdi: Frodo Baggins, Morgul bıçağıyla yaralanmış hâldeyken Glorfindel'i bu suretiyle görmüştü.

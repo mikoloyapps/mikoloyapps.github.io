@@ -1,13 +1,13 @@
 ![](erestor/1.jpg)
 
-> *"Bu umutsuzluğun yoludur. Elrond'un derin bilgeliği beni alıkoymasaydı, buna ahmaklık derdim."*
+> *"Bu, umutsuzluğun yoludur. Elrond'un uzun yıllara dayanan bilgeliği beni alıkoymasaydı, ahmaklığın yolu derdim."*
 >> \- Yüzük Kardeşliği
 
-<53>**Erestor**, Ayrıkvadi'nin bir Elfi ve Elrond'un hanesinin baş danışmanlarından biriydi.
+<53>**Erestor**, Ayrıkvadili bir elf ve Elrond'un hanesinin ileri gelenlerinden biriydi.
 
 # Tarihçe
 ---
 
-<53>Erestor, 25 Ekim 3018'de Elrond Divanı'na katıldı. Tek Yüzük ile ne yapılacağı hakkındaki tartışma sırasında Erestor, yardım için Tom Bombadil'in çağrılıp çağrılamayacağını veya Yüzük'ün güvende tutulması için ona gönderilip gönderilemeyeceğini sordu, ancak bu seçenek reddedildi.
+<53>Erestor, 25 Ekim 3018'de Elrond'un Divanı'na katıldı. Tek Yüzük'le ne yapılacağı tartışılırken Tom Bombadil'in yardıma çağrılıp çağrılamayacağını ya da Yüzük'ün güvenle saklanması için ona gönderilip gönderilemeyeceğini sordu, ancak bu seçenek reddedildi.
 
-<53>Yüzük Savaşı'ndan sonra Erestor, Aragorn ile olan düğünü için Arwen'e Minas Tirith'e kadar eşlik eden kafilede yer alıyordu. Şehre 3019 yılının Yaz Ortası Arifesi'nde vardılar. Erestor'un 3021 yılının Eylül ayında Elrond ile birlikte Orta Dünya'dan ayrılıp ayrılmadığı bilinmemektedir, ancak en nihayetinde ayrılmış olması kuvvetle muhtemeldir.
+<53>Yüzük Savaşı'ndan sonra Erestor, Aragorn'la evlenmek üzere Minas Tirith'e giden Arwen'e eşlik eden kafilede yer aldı. Şehre 3019 yılının Yaz Ortası Arifesi'nde vardılar. Erestor'un 3021 yılının Eylül ayında Elrond'la birlikte Orta Dünya'dan ayrılıp ayrılmadığı bilinmemektedir, ancak eninde sonunda ayrılmış olması kuvvetle muhtemeldir.

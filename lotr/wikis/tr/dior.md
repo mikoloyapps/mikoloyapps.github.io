@@ -1,24 +1,24 @@
 ![](dior/1.jpg)
 
-<53>**Dior**, ayrıca **Dior Eluchîl** olarak da bilinir; Bëor Hanedanı'ndan Beren Erchamion ile Kral Thingol ve Melian'ın kızı prenses Lúthien Tinúviel'in oğluydu. Daha sonra Thingol'un tek varisi olarak Doriath'ın ikinci (ve son) Kralı oldu ve böylece Sindar'ın Yüksek Kralı da oldu. Dior, Güzel olarak anılırdı ve Orta Dünya tarihindeki ilk Yarı-elfti; çünkü babası İnsanlar ırkındandı ve annesi bir Elf kızıydı.
+<53>**Dior** ya da diğer adıyla **Dior Eluchíl**, Bëor Hanedanı'ndan Beren Erchamion ile Kral Thingol ve Melian'ın kızı Prenses Lúthien Tinúviel'in oğluydu. Daha sonra Thingol'ün tek vârisi olarak Doriath'ın ikinci (ve son) Kralı, böylece aynı zamanda Sindar'ın Yüce Kralı oldu. Güzel Dior diye anılırdı ve Orta Dünya tarihindeki ilk yarımelfti; çünkü babası insan ırkındandı, annesi ise bir elf kızıydı.
 
 # Tarihçe
 ---
 
-<53>Dior, Birinci Çağ'da Doğu Beleriand'daki Tol Galen'de doğdu. Daha sonra Lanthir Lamath'a taşındı ve orada Doriath prensesi Nimloth ile evlendi. Nimloth, Celeborn'un kardeşi olan Doriath prensi Galathil'in kızıydı. Dior ve Nimloth'un üç çocuğu oldu: iki oğul, Eluréd ve Elurín, ve bir kız Elwing.
+<53>Dior, Birinci Çağ'da Doğu Beleriand'daki Tol Galen'de doğdu. Daha sonra Lanthir Lamath'a taşındı ve orada Doriath Prensesi Nimloth ile evlendi. Nimloth, Celeborn'un kardeşi olan Doriath Prensi Galathil'in kızıydı. Dior ile Nimloth'un üç çocuğu oldu: Eluréd ve Elurín adında iki oğlan, Elwing adında bir kız.
 
 ![](dior/2.jpg)
 
-#### Dior Eluchîl
+#### Dior Eluchíl
 
-<53>Thingol, Nauglamír'e göz diken Cüceler tarafından öldürüldükten sonra, Dior, Thingol'un tek varisi olarak Doriath Kralı oldu. Doriath'ta Kral Dior ve eşi Kraliçe Nimloth, Fëanor'un Oğulları'nın onun ebeveynleri tarafından daha önce tutulan Silmaril'i miras aldığını öğrenene kadar üç yıl barış içinde yaşadılar. Dior, Silmaril üzerindeki taleplerini reddettikten sonra, Fëanor'un Oğulları Doriath'a savaş ilan ettiler.
+<53>Thingol, Nauglamír'e göz diken cüceler tarafından öldürüldükten sonra Dior, onun tek vârisi olarak Doriath Kralı oldu. Kral Dior ile eşi Kraliçe Nimloth, Fëanor'un Oğulları daha önce Dior'un anne babasının elinde bulunan Silmaril'in ona miras kaldığını öğrenene dek Doriath'ta üç yıl boyunca huzur içinde yaşadılar. Dior, Silmaril üzerindeki hak iddialarını yanıtsız bırakınca Fëanor'un Oğulları Doriath'a saldırdı.
 
-<53>O ve Nimloth, Menegroth'un Yağmalanması'nda öldürüldüler; Celegorm, Curufin ve Caranthir da öyle. İntikam olarak Celegorm'un hizmetkârları Eluréd ve Elurín'i yakaladılar ve genç çocukları Doriath ormanlarında ölüme terk ettiler. Ancak Elwing, Silmaril ve Doriath Elfleri'nin bir kalıntısı ile Sirion Limanları'na kaçtı; orada Denizci Eärendil ile evlendi ve birlikte Valar'dan af ve yardım istediler.
+<53>Dior ile Nimloth, Menegroth'un Yağmalanması'nda öldürüldüler; Celegorm, Curufin ve Caranthir de öyle. Celegorm'un hizmetkârları intikam almak için Eluréd ile Elurín'i yakaladılar ve bu küçük çocukları Doriath ormanlarında ölüme terk ettiler. Elwing ise Silmaril'i de yanına alarak Doriath elflerinden sağ kalanlarla birlikte Sirion Limanları'na kaçtı; orada Denizci Eärendil ile evlendi ve ikisi birlikte Valar'dan af ve yardım dilediler.
 
-<53>Dior, şimdiye kadar yaşamış en güzel varlıklardan biriydi; üç farklı mirasın (ırkın) ürünü: Ainur (Maiar), İnsanlar ve Elfler. Baba tarafından büyükanne ve büyükbabası Barahir (Edain'in büyük bir reisi) ve Erkek Yürekli Emeldir'di. Anne tarafından büyükanne ve büyükbabası Kral Thingol ve Maia Melian'dı.
+<53>Dior, gelmiş geçmiş en güzel varlıklardan biriydi; üç farklı soyun (ırkın) ürünüydü: Ainur (Maiar), insanlar ve elfler. Baba tarafından dedesi ile ninesi, Barahir (Edain'in büyük reislerinden biri) ve Erkek Yürekli Emeldir'di. Anne tarafından dedesi ile ninesi ise Kral Thingol ve Maia Melian'dı.
 
 # Etimoloji
 
 ---
 
-<53>Dior muhtemelen "halef" anlamına gelir. Ayrıca "Elu'nun Varisi" anlamına gelen Eluchíl, "Zengin" anlamına gelen Ausir ve "Asil Elf" ya da "Elflerin Kralı" anlamına gelen Aranel olarak da anılırdı.
+<53>Dior muhtemelen "halef" anlamına gelir. Dior ayrıca "Elu'nun Vârisi" anlamına gelen Eluchíl, "Varlıklı" anlamına gelen Ausir ve "Soylu Elf" ya da "Elflerin Kralı" anlamına gelen Aranel adlarıyla da anılırdı.

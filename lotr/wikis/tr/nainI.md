@@ -5,4 +5,4 @@
 # Tarihçe
 ---
 
-<53>Babası Balrog tarafından katledildiğinde, Náin onu yok etmeye çalıştı ancak ertesi yıl kendisi de öldürüldü. Durin'in Halkı'nın geri kalanı Khazad-dûm'dan kaçtı ve orası 'kara çukur' anlamına gelen Moria olarak tanınmaya başlandı. Durin'in Halkı'nın tahtında yerini, Yalnız Dağ'a kaçan oğlu Thráin I aldı.
+<53>Babası Balrog tarafından katledilince Náin kral oldu, ancak ertesi yıl Balrog onu da öldürdü. Durin'in Halkı'ndan geriye kalanlar Khazad-dûm'dan kaçtı ve orası "kara çukur" anlamına gelen Moria adıyla anılmaya başlandı. Náin'den sonra Durin'in Halkı'nın tahtına, Yalnız Dağ'a kaçan oğlu Thráin I geçti.

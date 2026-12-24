@@ -1,42 +1,42 @@
 ![](curufin/1.jpg)
 
-<53>**Curufin**, ayrıca **Kurnaz Curufin** olarak da bilinir; Ñoldor prensi ve Fëanor ile Nerdanel'in yedi oğlundan beşincisiydi. Curufin, daha sonra Güç'ün üç Elf Yüzüğü'nü dövecek olan Eregion'un usta Mücevher-ustası Celebrimbor'un babasıydı.
+<53>**Curufin** ya da diğer adıyla **Hünerli Curufin**, bir Noldorin prensi ve Fëanor ile Nerdanel'in yedi oğlunun beşincisiydi. Curufin, ileride elflerin üç Güç Yüzüğü'nü dövecek olan, Eregion'un büyük Mücevher Ustası Celebrimbor'un babasıydı.
 
-<53>Yedi kardeşi arasında Curufin, babasının gözdesi ve el becerisi ile görünüş bakımından en çok babasına benzeyen oğluydu.
+<53>Yedi kardeş arasında babasının gözdesi Curufin'di; el becerisi ve görünüş bakımından babasına en çok benzeyen de oydu.
 
 # Tarihçe
 ---
 
-<53>Curufin, Valinor'un Öğle Vakti sırasında bir zamanda Valinor'da doğdu. Orada isimsiz bir Elf ile (büyük olasılıkla Ñoldor'dan biri) evlendi ve Celebrimbor adını verdikleri bir oğulları oldu; Celebrimbor daha sonra Curufin'i sürgüne takip edecekti. Aman'ın tüm Elfleri gibi, Melkor'un serbest bırakılması, Finwë'nin öldürülmesi ve Ñoldor'un Sürgünü'ne yol açan Silmariller'in çalınmasına kadar barış ve refah içinde yaşadılar.
+<53>Curufin, Valinor'un Öğle Vakti'nin bir döneminde Valinor'da doğdu. Orada adı bilinmeyen bir elfle (büyük olasılıkla Noldor'dan biriyle) evlendi ve Celebrimbor adını verdikleri bir oğulları oldu; Celebrimbor ileride Curufin'in peşinden sürgüne gidecekti. Aman'ın bütün elfleri gibi onlar da Noldor'un Sürgünü'ne yol açan olaylara, yani Melkor'un serbest bırakılmasına, Finwë'nin öldürülmesine ve Silmarillerin çalınmasına kadar barış ve refah içinde yaşadılar.
 
 ![](curufin/2.jpg)
 
-#### Curufin, kardeşi Celegorm ile Nargothrond'da
+#### Curufin, ağabeyi Celegorm ile Nargothrond'da
 
-<53>Fëanor'un diğer Oğulları gibi, Curufin da Karanlık Efendi Morgoth tarafından çalınan babasının Silmarilleri'ni geri almak için bir yeminle bağlıydı. Yemini onu ve kardeşlerini Birinci Çağ'da Orta Dünya'ya götürdü.
+<53>Fëanor'un öteki Oğulları gibi Curufin de babasının Karanlıklar Efendisi Morgoth tarafından çalınan Silmarillerini geri almak için ettiği yeminle bağlıydı. Bu yemin, Birinci Çağ'da onu ve kardeşlerini Orta Dünya'ya götürdü.
 
-<53>Orta Dünya'ya vardıklarında, Fëanor Curufin'i ve kendisine en itaatkâr olanları harekete geçirdi ve kuğu gemilerini ateşe verdi. Daha sonra Curufin ve kardeşleri Dagor-nuin-Giliath'ta savaştılar ancak ardından gelen bir baskında babaları Fëanor'u kaybettiler.
+<53>Orta Dünya'ya vardıklarında Fëanor, Curufin'i ve kendisine en çok itaat eden diğerlerini uyandırdı ve kuğu gemilerini ateşe verdi. Daha sonra Curufin ve kardeşleri Dagor-nuin-Giliath'ta savaştılar, ancak ardından kurulan bir pusuda babaları Fëanor'u yitirdiler.
 
-<53>Curufin ve ağabeyi Celegorm (ve muhtemelen Celebrimbor) Himlad'da yaşadılar; kardeşi Maedhros'un kalesi Himring'in doğusunda ve Doriath'a açılan Himring ile Dorthonion arasındaki bir geçit olan Aglon'un güneyinde. Bu sıralarda kuzenleri Aredhel, Fëanor'un her iki oğlunu aramak için Gondolin'den ayrıldı. Ancak Aredhel geldiğinde Curufin ve Celegorm topraklarında değillerdi, bu nedenle Aredhel ayrılıp güneye gitti ve Nan Elmoth'ta kayboldu. Yıllar sonra Aredhel ve oğlu Maeglin Nan Elmoth'tan ayrıldılar ve Eöl onları takip etti, ancak sonunda Curufin'e getirildi. Ona karşı sevgileri olmasa ve onu küçümseseler de onu öldürmediler ve yoluna devam etmesine izin verdiler.
+<53>Curufin ile ağabeyi Celegorm (ve muhtemelen Celebrimbor) Himlad'da yaşıyordu. Himlad, ağabeyleri Maedhros'un kalesi Himring'in batısında, Himring ile Dorthonion arasında uzanıp Doriath'a açılan Aglon adlı geçidin de güneyindeydi. Bu sıralarda kuzenleri Aredhel, Fëanor'un bu iki oğlunu bulmak için Gondolin'den ayrıldı. Ancak Aredhel geldiğinde Curufin ile Celegorm topraklarında değildi; bunun üzerine Aredhel oradan ayrılıp güneye gitti ve Nan Elmoth'ta kayboldu. Yıllar sonra Aredhel ile oğlu Maeglin Nan Elmoth'tan ayrıldı; Eöl peşlerine düştü, ama sonunda Curufin'in karşısına çıkarıldı. Eöl'ü hiç sevmeseler ve hor görseler de onu öldürmediler, yoluna devam etmesine izin verdiler.
 
 ![](curufin/3.jpg)
 
 #### Curufin ve Celegorm at sırtında kaçarken
 
-<53>İki kardeş krallıklarını büyük güçle tahkim ettiler ve Dagor Bragollach'a kadar onları tuttular. Ancak savaşın ardından iki kardeş yenildi ve halkları ile birlikte Finrod'un onları karşıladığı Nargothrond'a kaçmak zorunda kaldılar.
+<53>İki kardeş, topraklarını büyük bir güçle tahkim etti ve Dagor Bragollach'a kadar elinde tuttu. Ancak bu savaşın ardından yenik düştüler ve halklarıyla birlikte Nargothrond'a kaçmak zorunda kaldılar; Finrod onları orada iyi karşıladı.
 
-<53>Kısa bir süre sonra Beren de Nargothrond'a geldi; Finrod'a verdiği yemini hatırlatmak ve yardımını talep etmek için. Finrod, Beren'e yardım etmeye karar verdi, ancak Celegorm ve Curufin Yeminlerini hatırlayarak Nargothrond halkını onu takip etmemeye ve Morgoth'a karşı açık savaş açmamaya ikna ettiler, onları korkutarak. Bu nedenle Finrod, Beren dahil bir avuç savaşçıyla ayrılmak zorunda kaldı ve daha sonra öldü. Yeğeni Orodreth onun yerine hükmetmek üzere bırakıldı, ancak gerçek güç Celegorm ve Curufin'deydi.
+<53>Kısa bir süre sonra Beren de Finrod'a vaktiyle etmiş olduğu yemini hatırlatmak ve yardımını talep etmek üzere Nargothrond'a geldi. Finrod, Beren'e yardım etmeye karar verdi; ancak kendi Yeminlerini hatırlayan Celegorm ile Curufin, Nargothrond halkının yüreğine korku salarak onları Finrod'un peşinden gitmemeye ve Morgoth'a karşı açık savaşa girmemeye ikna etti. Bu nedenle Finrod, aralarında Beren'in de bulunduğu bir avuç savaşçıyla yola çıkmak zorunda kaldı ve daha sonra öldü. Yerine hüküm sürmek üzere yeğeni Orodreth bırakılmıştı, ancak gerçek güç Celegorm ile Curufin'in elindeydi.
 
-<53>O ve kardeşi Celegorm'un tazısı Huan ile avlanmaya gittiler, ardından Beren'i bulmak için kaçan Thingol'un kızı Lúthien'i buldular. Ona yardım ediyormuş gibi yaparak onu esir aldılar ve Nargothrond'a getirdiler, çünkü Celegorm ona âşık olmuştu ve Thingol'un ona onun elini vermesini istiyordu. Ancak Huan, Lúthien'in kaçmasına yardım etti ve Beren ile diğer köleleri Sauron'dan kurtardılar. Bu köleler geri döndüklerinde Finrod'un ölüm haberini getirdiler; Nargothrond halkı iki kardeşin ihanetini anladı ve Orodreth onların öldürülmesine izin vermese de onları Nargothrond'dan kovdu.
+<53>Curufin ile ağabeyi, Celegorm'un tazısı Huan'la ava çıktı ve Beren'i bulmak için kaçmakta olan Lúthien'e, Thingol'un kızına rastladı. Ona yardım edecekmiş gibi yaparak onu tutsak aldılar ve Nargothrond'a getirdiler; çünkü Celegorm ona âşık olmuştu ve Thingol'un, kızını kendisiyle evlendirmesini istiyordu. Ancak Huan, Lúthien'in kaçmasına yardım etti ve birlikte Beren'i ve başka köleleri Sauron'un elinden kurtardılar. Bu köleler Finrod'un ölüm haberiyle geri dönünce Nargothrond halkı iki kardeşin ihanetini anladı; Orodreth öldürülmelerine izin vermese de onları Nargothrond'dan kovdu.
 
-<53>İki kardeş kaçarken Lúthien ve Beren ile karşılaştılar ve Curufin, Beren ile savaşarak mücadele sırasında Angrist bıçağını kaybetti. Yenilgiye uğrayarak Celegorm ile kaçmak zorunda kaldı, ancak kaçarken bile Lúthien'i öldürmeye çalıştı ve bunun yerine Beren'i vurdu.
+<53>İki kardeş kaçarken Lúthien ile Beren'e rastladı; Curufin, Beren'le dövüştü ve boğuşma sırasında Angrist adlı bıçağı kaybetti. Yenilince Celegorm'la birlikte kaçmak zorunda kaldı; ancak kaçarken bile Lúthien'i öldürmeye kalkıştı ve onun yerine Beren'i vurdu.
 
-<53>Celegorm ve Curufin'in eylemleri nedeniyle, Thingol ve Orodreth, Maedhros'un Maedhros Birliği denilen ittifakta Elfleri, Cüceleri ve İnsanları birleştirmeye çalıştığında ona hiçbir yardım sunmadılar.
+<53>Celegorm ile Curufin'in yaptıkları yüzünden Thingol ve Orodreth, elfleri, cüceleri ve insanları Maedhros Birliği adı altında bir araya getirmeye çalışan Maedhros'a hiçbir yardımda bulunmadı.
 
-<53>Curufin, Fëanor'un Oğulları Elf Kralı Dior'un elindeki Silmaril'i ele geçirmek için Doriath'a saldırdığında İkinci Akraba Katliamı'nda öldü. Kardeşleri Celegorm ve Caranthir saldırı sırasında onunla birlikte öldüler.
+<53>Curufin, Fëanor'un Oğulları'nın Elf Kralı Dior'un elindeki Silmaril'i ele geçirmek için Doriath'a saldırdığı İkinci Akraba Kıyımı'nda can verdi. Kardeşleri Celegorm ile Caranthir de bu saldırı sırasında onunla birlikte öldü.
 
 # Etimoloji
 
 ---
 
-<53>Baba-adı Curufinwë idi; Quenya curu ("Beceri") kelimesinden "Becerikli (Finwë'nin oğlu)" anlamına geliyordu. Curufinwë adı aynı zamanda Fëanor'un asıl adıdır. Bunun nedeni Curufin'in görünüş, mizaç ve beceri bakımından en çok babasına benzemesiydi. Anne-adı Atarinkë ("Küçük Baba") idi, çünkü hem zihin hem de yetenek bakımından babasına benziyordu. Aile üyeleri tarafından Kurvo olarak çağrılırdı.
+<53>Babasının verdiği ad Curufinwë'ydi; Quenya dilindeki curu ("Beceri") sözcüğünden gelen bu ad, "Becerikli (Finwë'nin oğlu)" anlamını taşır. Curufinwë aynı zamanda Fëanor'un asıl adıdır. Bunun nedeni, Curufin'in görünüş, mizaç ve beceri bakımından en çok babasına benzemesiydi. Annesinin verdiği ad ise Atarinkë'dir ("Küçük Baba"), çünkü hem zihin hem de yetenek bakımından babasına benziyordu. Aile üyeleri ona Kurvo derdi.

@@ -1,6 +1,6 @@
 ![](fellbeast/1.jpg)
 
-<53>El término "**Fellbeast**" (Bestia alada o Bestia feroz) se refiere a las criaturas voladoras que cabalgaban los Nazgûl tras ser descabalgados en el Vado de Bruinen, en El Señor de los Anillos.
+<53>El término "**Bestia alada**" (en inglés, "fellbeast") se refiere a las criaturas voladoras que montaron los Nazgûl tras perder sus caballos en el Vado del Bruinen, en El Señor de los Anillos.
 
 # Descripción
 
@@ -8,32 +8,32 @@
 
 ![](fellbeast/2.jpg)
 
-#### Éowyn y el Nazgul
+#### Éowyn y el Nazgûl
 
-<53>Las fellbeasts fueron descritas como criaturas grandes y aladas sin plumas, que tenían membranas entre sus dedos cornudos y cuyos cuerpos desprendían hedor. Es posible que las fellbeasts provinieran de "un mundo más antiguo". El señor oscuro Sauron crio estas fellbeasts y se las dio a los Nueve como monturas.
+<53>Las bestias aladas fueron descritas como criaturas voladoras grandes y sin plumas, cuyas alas eran como membranas de piel entre dedos córneos y cuyos cuerpos desprendían hedor. Es posible que las bestias aladas provinieran de "un mundo más antiguo". El Señor Oscuro Sauron crio estas bestias aladas y se las dio a los Nueve como monturas.
 
 # Historia
 ---
 
 ![](fellbeast/3.jpg)
 
-#### Un Nazgûl sobre su Fellbeast en la película Las Dos Torres
+#### Un Nazgûl sobre su bestia alada en la película Las dos torres
 
-<53>Al buscar y perseguir a Frodo, los Nueve Nazgûl montaban caballos negros como el carbón. Estos corceles fueron consumidos en el Vado de Bruinen por la inundación causada por la intercesión de Elrond, y los Nueve también desaparecieron en el río. Sin ser vistos, regresaron finalmente a Mordor en los meses siguientes, y allí se les dieron "fellbeasts".
+<53>Cuando buscaban y perseguían a Frodo, los Nueve Nazgûl montaban caballos negros como el carbón. Estos corceles perecieron en el Vado del Bruinen por la crecida que provocó la intercesión de Elrond, y los Nueve también desaparecieron en el río. Sin ser vistos, regresaron finalmente a Mordor en los meses siguientes, y allí se les dieron "bestias aladas".
 
-<53>Cuando la Comunidad del Anillo abandonó Lothlórien y acampó en la orilla occidental del Anduin, vieron "una gran criatura alada, más negra que los pozos en la noche". Cuando Legolas levantó el gran arco de Lórien y le disparó una flecha, esta emitió "un graznido ronco" y desapareció en la penumbra de la orilla Oriental.
+<53>Cuando la Comunidad del Anillo ya había dejado Lothlórien y estaba acampada en la orilla occidental del Anduin, sus miembros vieron "una gran criatura alada, más negra que los pozos en la noche". Cuando Legolas alzó el gran arco de Lórien y le disparó una flecha, la criatura lanzó "un graznido áspero y ronco" y desapareció en la penumbra de la orilla oriental.
 
-<53>Frodo, Sam y Gollum se encontraron con una fellbeast mientras pasaban por las Ciénagas de los Muertos, y en su susto Gollum habló de "espectros con alas".
+<53>Frodo, Sam y Gollum se encontraron con una bestia alada mientras atravesaban la Ciénaga de los Muertos y, en medio del susto, Gollum habló de "espectros con alas".
 
 ![](fellbeast/4.jpg)
 
-#### Halcones del infierno en La Tierra Media: Sombras de Guerra
+#### Halcones del infierno en La Tierra Media: Sombras de guerra
 
-<53>Según el jefe de Harrowdale, una fellbeast sobrevoló Edoras y descendió en picado justo sobre Meduseld. La describieron como una oscuridad con forma de ave monstruosa. Después de esto, Gandalf dijo a los Rohirrim que se reunieran en Dunharrow en lugar de a las afueras de Edoras para prevenir ataques.
+<53>Según el jefe del Valle Sagrado, una bestia alada sobrevoló Edoras y descendió en picado justo sobre Meduseld. La describió como una oscuridad con forma de ave monstruosa. Después de esto, Gandalf dijo a los Rohirrim que se reunieran en el Sagrario y no en las afueras de Edoras, para evitar un ataque.
 
-<53>Cuando Faramir, capitán de Gondor, huía de la ciudad asediada de Osgiliath de camino a Minas Tirith, él y sus hombres fueron acosados muchas veces por Nazgûl alados hasta que Gandalf cabalgó y los ahuyentó con un haz de luz blanca de su mano alzada.
+<53>Cuando Faramir, capitán de Gondor, cabalgaba de regreso de Ithilien a Minas Tirith, él y sus hombres fueron acosados muchas veces por Nazgûl alados, hasta que Gandalf salió a caballo y los ahuyentó con un haz de luz blanca que brotó de su mano alzada.
 
-<53>En la Batalla de los Campos del Pelennor, el Rey Brujo de Angmar llegó a la batalla montado en una fellbeast. Cuando hirió mortalmente al Rey Théoden en el campo, Éowyn se quitó su disfraz de Dernhelm y mató a la fellbeast. Luego se enfrentó y mató al Nazgûl, con la ayuda de Meriadoc Brandigamo. Los Espectros alados se unirían más tarde a la Batalla de la Puerta Negra y se enfrentarían a Gwaihir y sus Grandes Águilas, para huir a la orden de Sauron una vez que sintió que Frodo se ponía el Anillo Único en el Monte del Destino. Las fellbeasts fueron luego destruidas en la erupción consiguiente.
+<53>En la Batalla de los Campos del Pelennor, el Rey Brujo de Angmar llegó al combate montado en una bestia alada. Cuando hirió mortalmente al rey Théoden en el campo, Éowyn se despojó de su disfraz de Dernhelm y mató a la bestia alada. Luego se enfrentó al Nazgûl y lo mató, con la ayuda de Meriadoc Brandigamo. Los Espectros alados se unirían más tarde a la Batalla de la Puerta Negra, donde Gwaihir y sus Grandes Águilas les harían frente, pero huyeron por orden de Sauron en cuanto este sintió que Frodo se ponía el Anillo Único en el interior del Monte del Destino. Las bestias aladas fueron destruidas después en la erupción consiguiente.
 
 # Interpretaciones
 
@@ -41,10 +41,10 @@
 
 ![](fellbeast/5.jpg)
 
-#### Un Nazgûl sobre su fellbeast en BFME II
+#### Un Nazgûl sobre su bestia alada en BFME II
 
-<53>Existe un concepto erróneo común de que estas criaturas se llaman Nazgûl, probablemente debido al hecho de que la unidad en muchos videojuegos (Fellbeast y Espectro del Anillo combinados) se llamaba Nazgûl. Otra posible explicación es la frase de El Retorno del Rey donde el Rey Brujo dice "No te interpongas entre el Nazgûl y su presa" refiriéndose a sí mismo, pero poco antes, su montura había aparecido para intentar comerse el caballo de Théoden.
+<53>Existe la idea errónea, muy extendida, de que estas criaturas se llaman Nazgûl, probablemente porque en muchos videojuegos la unidad (bestia alada y Espectro del Anillo combinados) se llamaba Nazgûl. Otra posible explicación es la frase de El retorno del Rey en la que el Rey Brujo dice "¡No te interpongas entre el Nazgûl y su presa!", refiriéndose a sí mismo, cuando poco antes había parecido que su montura intentaba comerse el caballo de Théoden.
 
-<53>Tolkien no usó fellbeast como nombre propio, sino que se limitó a describir a las bestias como "fell". Fell, un adjetivo del inglés medio (del francés antiguo fel "cruel, terrible") ha llegado a significar, en inglés moderno, "feroz, fiero, terrible, cruel, espantoso", e implica una malevolencia u hostilidad subyacente que hace que el sustantivo descrito sea aún peor por la mala voluntad que impulsa su repentinidad e intensidad. Dada la rareza de fell (que casi había desaparecido del inglés moderno hasta que la obra de Tolkien lo revivió), y que las bestias no tenían otro nombre, los fans de Tolkien a menudo, aunque no muy correctamente, las han apodado "fellbeasts". (C.f., e.g., "una luz feroz [fell] en sus ojos" y "carnes crueles [fell]".)
+<53>Tolkien no usó fellbeast como nombre propio, sino que se limitó a describir a las bestias como "fell". Fell, un adjetivo del inglés medio (del francés antiguo fel, "cruel, terrible"), ha llegado a significar, en inglés moderno, "feroz, fiero, terrible, cruel, espantoso", e implica una malevolencia u hostilidad subyacente que hace que aquello que describe sea aún peor, por la mala voluntad que impulsa su brusquedad y su intensidad. Dada la rareza de fell (que casi había desaparecido del inglés moderno hasta que la obra de Tolkien lo revivió), y como las bestias no tenían otro nombre, los fans de Tolkien las han apodado a menudo, aunque no con total corrección, "fellbeasts" (cf. "una luz feroz [fell] en sus ojos" y "carnes atroces [fell]").
 
-<53>Aunque de vez en cuando se interpreta que se parecen a los pterosaurios, el propio Tolkien declaró que no se pretendía que las criaturas fueran "pterodactílicas", aunque concedió similitudes. En su mayor parte, aunque las fellbeasts se asemejan vagamente a las representaciones obsoletas de pterosaurios, son muy diferentes de la interpretación científica moderna de estos animales, como cuadrúpedos endotérmicos y peludos en lugar de "aves sin plumas".
+<53>Aunque a veces se interpreta que se parecen a los pterosaurios, el propio Tolkien declaró que no había pretendido que las criaturas fueran pterodáctilos, si bien admitió que la montura del Rey Brujo era claramente "pterodactílica". En general, aunque las bestias aladas se asemejan vagamente a las representaciones anticuadas de los pterosaurios, son muy diferentes de la interpretación científica moderna de estos animales, que los considera cuadrúpedos endotérmicos y peludos en lugar de "aves sin plumas".

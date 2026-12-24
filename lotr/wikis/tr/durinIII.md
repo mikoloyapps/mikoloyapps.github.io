@@ -1,16 +1,16 @@
 ![](durinIII/1.jpg)
 
-#### Güç Yüzükleri'nde Durin III
+#### Güç Yüzükleri'nde III. Durin
 
-<53>**Durin III**, Durin Halkı'nın bir Kralıydı ve yedi Cüce Yüzüğü'nün en güçlüsünün ilk taşıyıcısıydı; ancak bu durum Üçüncü Çağ'ın sonuna kadar dışarıdakilerce bilinmiyordu.
+<53>**III. Durin**, Durin'in Halkı'nın Krallarından biri ve yedi Cüce Yüzüğü'nün en güçlüsünün ilk taşıyıcısıydı; ancak bu durum Üçüncü Çağ'ın sonuna kadar dışarıdakilerce bilinmiyordu.
 
 # Tarihçe
 ---
 
-<53>Aynı adı taşıyan Durin I'in bir soyundan gelen olarak Durin III, görünüş ve tavırlardaki büyük benzerlik nedeniyle birçok Cüce tarafından orijinal Durin'in reenkarnasyonu olarak kabul edildi.
+<53>I. Durin'in soyundan gelen ve onunla aynı adı taşıyan III. Durin, görünüş ve tavır bakımından ona çok benzediği için birçok cüce tarafından ilk Durin'in yeniden dünyaya gelmiş hâli sayılıyordu.
 
 ![](durinIII/2.jpg)
 
-#### Yüzük Kardeşliği'nde Durin III
+#### Yüzük Kardeşliği'nde III. Durin
 
-<53>İ.Ç. 1500'den kısa bir süre sonra Durin, Yedi yüzükten birini aldı; Durin Halkı'nın Cüceleri, yüzüğün Sauron tarafından değil, bizzat Celebrimbor tarafından verildiğini iddia ettiler; ancak Sauron yapımında rol almıştı. Bu, daha sonra Thráin II'nin taşıdığı ve Sauron'un ajanları tarafından yakalandığında elinden alınan yüzüktü. Elfler ve Sauron Savaşı sırasında Kara Lord'un güçleri Elrond'un mültecilerini ve ordusunu ele geçirip yok etmek üzereyken, Khazad-dûm Cüceleri Durin'in Kapıları'ndan çıkış yaparak Sauron'un güçlerine arkadan saldırdılar; Elflere kaçmak için zaman kazandırdılar ve Kara Lord'un düşmanlığını kazandılar. Bu zamandan sonra Khazad-dûm'un kapıları kapatıldı.
+<53>İkinci Çağ'ın 1500 yılından kısa bir süre sonra Durin, Yedi Yüzük'ten birini aldı; Durin'in Halkı'ndan cüceler, yüzüğün Sauron tarafından değil, bizzat Elf Demircileri tarafından verildiğini öne sürüyorlardı; ancak yüzüğün yapımında Sauron'un da payı vardı. Bu, sonradan II. Thráin'in taşıdığı ve Sauron'un adamlarına tutsak düştüğünde elinden alınan yüzüktü. Elfler ile Sauron'un Savaşı sırasında Karanlıklar Efendisi'nin kuvvetleri mültecilere ve Elrond'un ordusuna yetişip onları yok etmek üzereyken, Khazad-dûm cüceleri Durin'in Kapıları'ndan çıkarak Sauron'un kuvvetlerine arkadan saldırdılar; böylece elflere kaçacak zaman kazandırdılar ve Karanlıklar Efendisi'nin düşmanlığını üzerlerine çektiler. Bundan sonra Khazad-dûm'un kapıları kapatıldı.

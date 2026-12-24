@@ -1,54 +1,54 @@
 ![](amroth/1.jpg)
 
-<53>**Amroth**, Lothlórien’in Elf krallarından biriydi.
+<53>**Amroth**, Lothlórien'in elf krallarından biriydi.
 
-<53>Sindar Elflerinin soyundan gelmesine rağmen, Amroth Galadhrim'in adetlerini benimsemekten ve Lothlórien'de bir tepe olan Cerin Amroth'taki yüksek bir evde yaşamaktan memnundu.
+<53>Sindar Elflerinin soyundan gelmesine rağmen Amroth, Galadhrim'in âdetlerini benimsemekten ve Lothlórien'deki bir tepe olan Cerin Amroth'ta, yüksek bir evde yaşamaktan memnundu.
 
 # Tarihçe
 ---
 
 ## **Üçüncü Çağ**
 
-<53>Amroth'un babası Amdír, İ.Ç. 3434'te Dagorlad Savaşı'nda öldürüldüğünde, Amroth Lothlórien Kralı oldu. Lórien üzerinde hüküm süren Sindar'ın sonuncusu oldu.
+<53>Amroth'un babası Amdír, İkinci Çağ'ın 3434 yılında Dagorlad Savaşı'nda öldürülünce Amroth, Lothlórien Kralı oldu. Lórien'in son kralı da o oldu.
 
 ## Amroth ve Nimrodel
 
-<53>Amroth'un sevgilisi, Nimrodel adında bir Elf bakiresi, Morgoth'un Beleriand'a yönelik saldırganlığı nedeniyle Beleriandlı Elflerin Lothlórien'e kabul edilmesinden üzüntü duyuyordu. Bu yabancı Elflerin savaşları da beraberlerinde getirdiğine ve Lothlórien sakinlerinin bir zamanlar sahip olduğu barışı yok ettiğine inanıyordu. Bir Balrog, Cücelerin kazıları sonucunda Moria'da uyandırılıp Cüceler kuzeydeki Yalnız Dağ'a kaçtığında, Lórien'in batı yakasında yaşayan Elflerin birçoğu iç kısımlara taşındı ve Galadhrim muhafızlarını sıkılaştırdı. Ormanın batı yakasında, daha sonra kendi adını taşıyacak olan derenin kenarında yaşayan Nimrodel, altın ormanın işgalcileri olarak gördüğü Galadhrim ile karışmayı reddederek bunun yerine Ü.Ç. 1981'de (Üçüncü Çağ) Fangorn Ormanı'na kaçtı. Amroth, onu o zamanlar Lothlórien'e sonradan olduğundan çok daha yakın olan ormana kadar takip etti. Ormana girmeye teşebbüs ettiğinde Nimrodel, girişini engelleyen Kara Huornların hareketleri ve mırıltılarıyla durdurulmuş ve fena halde korkutulmuştu. Ne yapacağından emin olamayarak ormanın sınırında oyalandı. Amroth onu bir gün sonra orada buldu.
+<53>Amroth'un sevdiği, Nimrodel adındaki elf kızı, Morgoth'un Beleriand'a yönelik saldırıları yüzünden oradan gelen elflerin Lothlórien'e kabul edilmesine üzülüyordu. Bu yabancı elflerin savaşları da beraberlerinde getirdiğine ve Lothlórien sakinlerinin bir zamanlar tadını çıkardığı huzuru yok ettiğine inanıyordu. Cücelerin kazıları Moria'da bir Balrog'u uyandırıp cüceler kuzeye, Yalnız Dağ'a kaçınca, Lórien'in batı yakasında yaşayan elflerin birçoğu iç kısımlara çekildi ve Galadhrim nöbeti sıkılaştırdı. Ormanın batı yakasında, sonradan kendi adını taşıyacak olan derenin kıyısında yaşayan Nimrodel, Üçüncü Çağ'ın 1981 yılında dehşet içinde güneye, Fangorn Ormanı'nın sınırına kaçtı. Amroth, o zamanlar Lothlórien'e sonradan olduğundan çok daha yakın olan bu ormana kadar onun peşinden gitti. Nimrodel ormana girmeye kalkıştığında, yolunu kesen ağaçların hareketleri ve mırıltıları onu durdurmuş ve fena halde korkutmuştu. Ne yapacağını bilemeden ormanın sınırında oyalandı. Amroth sonunda onu orada buldu.
 
 ![](amroth/2.jpg)
 
 #### Amroth ve Nimrodel
 
-<53>Orada Amroth ve Nimrodel birbirleriyle uzun ve samimi bir şekilde konuştular; Amroth onun lütfunu diliyordu. Nihayetinde Elf Bakiresi, Amroth ile ancak kendisini barışçıl bir diyara götürmesi şartıyla evleneceğine söz verdi.
+<53>Orada Amroth ve Nimrodel birbirleriyle uzun uzun ve içtenlikle konuştular; Amroth, kendisine gönül vermesi için ona yalvarıyordu. Sonunda elf kızı, Amroth'la ancak kendisini huzurlu bir diyara götürmesi şartıyla evleneceğine söz verdi.
 
-<53>Amroth, en çok ihtiyaç duydukları bir zaman gelse bile Lothlórien Elflerini terk edeceğine yemin etti. Ancak Orta Dünya'nın hiçbir yeri barış içinde değildi ve Amroth, Elflerin bir daha asla barış yüzü göremeyeceğine inanıyordu. Nimrodel ile birlikte Ayrılan Denizler'i aşıp Ölümsüz Diyarlar'a seyahat etmelerini önerdi.
+<53>Amroth, kendisine en çok ihtiyaç duydukları zaman gelse bile Lothlórien elflerini terk edeceğine yemin etti. Ancak Orta Dünya'nın hiçbir yerinde barış yoktu ve Amroth, elflerin bir daha asla barış yüzü göremeyeceğine inanıyordu. Nimrodel'e, birlikte Ayıran Denizler'i aşıp Ölümsüz Topraklar'a gitmeyi önerdi.
 
-<53>Amroth, Sindar Elflerinin uzun zaman önce Lothlórien'in güneyinde bir sığınak olan Belfalas Körfezi'ne geldiklerini biliyordu. O Elflerin çoğunluğu Orta Dünya'yı terk edip Ölümsüz Diyarlar'a yelken açmış olsa da Amroth, kendi soylarından bazılarının hala gemiler inşa ettiğinin ve Orta Dünya'dan ayrılmak isteyen diğer Elflere geçiş imkanı sunduğunun farkındaydı. Amroth gerekli hazırlıkları yaptıktan sonra o ve Nimrodel Lothlórien'den ayrıldılar.
+<53>Amroth, Sindar Elflerinin uzun zaman önce Lothlórien'in güneyindeki Belfalas Körfezi'nde bir limana geldiklerini biliyordu. O elflerin çoğu Orta Dünya'yı terk edip Ölümsüz Topraklar'a yelken açmış olsa da Amroth, soydaşlarından bazılarının hâlâ gemi yaptığının ve Orta Dünya'dan ayrılmak isteyen diğer elfleri de gemilerine aldığının farkındaydı. Amroth gerekli hazırlıkları yaptıktan sonra Nimrodel'le birlikte Lothlórien'den ayrıldı.
 
-<53>Ancak yolculukları sırasında bir şekilde birbirlerinden ayrı düştüler. Amroth, Nimrodel'i aradı ancak arayışı sonuçsuz kalınca Ayrılan Denizler'e doğru güneye gitmeye devam etti.
+<53>Ancak yolculukları sırasında bir şekilde birbirlerinden ayrı düştüler. Amroth, Nimrodel'i aradı ama arayışı sonuçsuz kalınca güneye, Ayıran Denizler'e doğru yoluna devam etti.
 
 ![](amroth/0.jpg)
 
 ## Akıbeti
 
-<53>Amroth, Belfalas Körfezi'ndeki limanlarda, Orta Dünya'da kalan az sayıdaki Sindar Elfinin, sahip oldukları denize açılmaya elverişli tek gemiyle ayrılmaya hazırlandıklarını gördü. Amroth'u gemiye memnuniyetle kabul etseler de Nimrodel'i beklemeye niyetli değillerdi. Onun Gondor'da olduğunu ve pek çok dostane olmayan İnsanın yaşadığı Ak Dağlar'ı geçmeye kalkışmadığını umuyorlardı.
+<53>Amroth, Belfalas Körfezi'ndeki limanlarda, Orta Dünya'da kalan az sayıdaki Sindar Elfinin, denize açılmaya elverişli tek gemileriyle ayrılmaya hazırlandığını gördü. Amroth'u gemiye memnuniyetle kabul etseler de Nimrodel'i beklemeye istekli değillerdi. Onun Gondor'da olduğunu ve dost canlısı olmayan pek çok insanın yaşadığı Ak Dağlar'ı geçmeye kalkışmadığını umuyorlardı.
 
-<53>Yaz neredeyse bitmişti ve yakında tehlikeli derecede şiddetli rüzgarlar getirmesi beklenen sonbahar gelecekti. Ancak Elfler, Amroth'un son derece üzgün olduğunu gördüler. Kıyıdaki evlerinden tüm eşyalarını zaten çıkarmışlardı, bu yüzden Amroth ile birlikte haftalarca gemilerinde beklediler. Yaz geçti ve sonbahar geldi ama Nimrodel hala gelmemişti.
+<53>Yaz neredeyse bitmişti; tehlikeli derecede şiddetli rüzgârlar getirmesi beklenen sonbahar yakında gelecekti. Ancak elfler, Amroth'un son derece üzgün olduğunu gördüler. Kıyıdaki evlerinden bütün eşyalarını çıkarmış olduklarından, Amroth'la birlikte haftalarca gemilerinde beklediler. Yaz geçti, sonbahar geldi ama Nimrodel hâlâ gelmemişti.
 
-<53>Bir gece, Gondor'un kayıtlı tarihindeki en şiddetli fırtınalardan biri Kuzey Çorakları'ndan koptu, Eriador'u silip süpürdü ve Gondor'da muazzam miktarda yıkıma neden oldu. Gondor İnsanlarının inşa ettiği gemilerin birçoğu kıyıdan sürüklenip battı. Rüzgar, hafif Elf gemisini halatlarından kopardı ve gemiyi Belfalas Körfezi'nden çok uzaklara fırlatarak Umbar kıyılarına doğru sürükledi.
+<53>Bir gece, Gondor'un kayıtlı tarihindeki en şiddetli fırtınalardan biri Kuzey Çorakları'ndan koptu, Eriador'u boydan boya geçti ve Gondor'da muazzam bir yıkıma yol açtı. Gondor insanlarının yaptığı gemilerin birçoğu kıyıdan sürüklenip battı. Rüzgâr, hafif elf gemisini palamarlarından kopardı ve Belfalas Körfezi'nden çok uzaklara savurarak Umbar kıyılarına doğru sürükledi.
 
-<53>Ertesi sabah şafak vakti fırtına dağıldı. Ancak Amroth uyandığında geminin limandan çoktan uzaklaştığını gördü. Umutsuzluk içinde Nimrodel'in adını haykıran Amroth, kendini aşağıdaki sulara atarak boğuldu.
+<53>Amroth şafak vakti uyandığında geminin limandan çoktan uzaklaşmış olduğunu gördü. Umutsuzluğa kapılan Amroth, Nimrodel'in adını haykırdı, kendini aşağıdaki sulara attı ve boğuldu.
 
-<53>Gemi Orta Dünya'da bir daha hiç görülmedi, ancak büyük ihtimalle gemi Dünyanın Çemberleri'ni terk etti ve sonunda Eldar'ın Büyük Yolculuk'u tamamlamak için kullandığı bir ada olan Tol Eressëa'ya ulaştı.
+<53>Gemi Orta Dünya'da bir daha hiç görülmedi; ancak büyük ihtimalle Dünyanın Çemberleri'nden çıktı ve sonunda, Eldar'ın Büyük Yolculuk'u tamamlayabilmek için kullandığı bir ada olan Tol Eressëa'ya ulaştı.
 
-<53>Ne Elfler ne de İnsanlar Amroth'u ya da Nimrodel'i bir daha hiç görmedi, ancak Nimrodel'in akıbetine dair pek çok efsane dolaşıyordu.
+<53>Ne elfler ne de insanlar Amroth'u ya da Nimrodel'i bir daha gördü, ancak Nimrodel'in akıbetine dair pek çok efsane vardı.
 
 ## Mirası
 
-<53>Elf Bakiresi, adını bir zamanlar yaşadığı ve dolaylı olarak Belfalas Körfezi'ne dökülen bir dereye verdi. Elf efsanesine göre Amroth'un sesi denizden gelmeye devam etti ve Nimrodel'in sesi de sık sık kendi adını taşıyan derede yankılandı.
+<53>Elf kızı, bir zamanlar kıyısında yaşadığı ve dolaylı olarak Belfalas Körfezi'ne dökülen bir dereyle aynı adı taşıyordu. Elf efsanesine göre Amroth'un sesi denizden gelmeye devam etti, Nimrodel'in sesi de sık sık adaşı olan dereden yankılandı.
 
 # Etimoloji
 
 ---
 
-<53>Amroth, am ("yüksek, yukarı çıkan") kelimesinden türeyen "yukarı tırmanan" veya "yükseğe tırmanan" anlamına gelir. Bu isim onun Cerin Amroth'taki ağaçların yükseklerinde bir talan (flet) inşa etmiş ve orada yaşamış olmasına atıfta bulunur. Bu isim, Legolas, Nimrodel ve Thranduil gibi diğer Sindarin isimleriyle birlikte Lemberin (daha sonra "Avarin") dilindeydi.
+<53>Amroth, "yukarı tırmanan" veya "yükseğe tırmanan" anlamına gelir ve am ("yüksek, yukarı çıkan") sözcüğünden türemiştir. Bu ad, onun Cerin Amroth'taki ağaçların yükseklerinde bir seki yapıp orada yaşamış olmasına atıfta bulunur. Ad, Legolas, Nimrodel ve Thranduil gibi başka adlarla birlikte Lemberin (sonradan "Avarin") dilindendi.

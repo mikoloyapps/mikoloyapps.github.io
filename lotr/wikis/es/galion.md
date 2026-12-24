@@ -1,14 +1,14 @@
 ![](galion/1.jpg)
 
-#### Galion tal y como aparece en la película El Hobbit
+#### Galion tal y como aparece en la película El hobbit
 
-<53>**Galion** era un Elfo Silvano Nandorin del Reino del Bosque en el norte del Bosque Negro.
+<53>**Galion** era un elfo silvano nandorin del Reino del Bosque, en el norte del Bosque Negro.
 
 # Historia
 ---
 
-<53>Galion era el mayordomo del Rey Thranduil y probablemente uno de sus muchos sirvientes. Estaba encargado de enviar barriles vacíos por el río subterráneo que bajaba por el Lago Largo hasta la Ciudad del Lago. Era muy aficionado a su vino.
+<53>Galion era el mayordomo del rey Thranduil y probablemente uno de sus muchos sirvientes. Estaba encargado de enviar los barriles vacíos por el río subterráneo que, a través del Río del Bosque, llevaba a la Ciudad del Lago, en el Lago Largo. Era muy aficionado al vino.
 
-<53>En la TE 2941, se encontró sin saberlo con Bilbo Bolsón después de quedarse dormido por beber con el capitán de la guardia, lo que permitió al hobbit robar las llaves y liberar a Thorin y Compañía de la prisión.
+<53>En el año 2941 de la Tercera Edad se cruzó sin saberlo con Bilbo Bolsón, tras quedarse dormido por haber bebido con el capitán de la guardia, lo que permitió al hobbit robar las llaves y liberar a Thorin y Compañía de su prisión.
 
-<53>No se cuenta nada de sus propios antecedentes.
+<53>No se cuenta nada de su propio pasado.

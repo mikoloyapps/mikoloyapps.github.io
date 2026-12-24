@@ -1,48 +1,48 @@
 ![](thrainII/1.jpg)
 
-#### Peter Jackson'ın Hobbit: Beklenmedik Bir Yolculuk Filminde Thráin II
+#### Peter Jackson'ın Hobbit: Beklenmedik Yolculuk Filminde II. Thráin
 
-<53>**Thráin II**, Thorin II Meşekalkan'ın babasıydı ve Kral Thrór'un oğluydu; bu da onu Ölümsüz Durin'in doğrudan bir torunu kılıyordu. Babası Thrór, Moria'da Azog tarafından kellesi kesildikten sonra Thráin, Dağ Altındaki meşru Kral ile Durin'in Halkı'nın Kralı oldu.
+<53>**II. Thráin**, II. Thorin Meşekalkan'ın babası ve Kral Thrór'un oğluydu; dolayısıyla doğrudan Ölümsüz Durin'in soyundan geliyordu. Babası Thrór'un Moria'da Azog tarafından başı kesilince Thráin, hem Dağın Altındaki Kral unvanının meşru sahibi hem de Durin'in Halkı'nın Kralı oldu.
 
-# Tarih
+# Tarihçe
 ---
 
-## **Erken Yaşam**
+## **Erken Dönem Yaşamı**
 
-<53>Thráin, Yalnız Dağ'da Dağ Altındaki Kral olan Thrór'un oğlu olarak dünyaya geldi. İ.Ç. 2746'dan önce bir tarihte evlendi ve üç çocuğu oldu: Thorin, Frerin ve Dís.
+<53>Thráin, Dağın Altındaki Kral olan Thrór'un oğlu olarak Yalnız Dağ'da dünyaya geldi. Üçüncü Çağ'ın 2746 yılından önce bir tarihte evlendi ve üç çocuğu oldu: Thorin, Frerin ve Dís.
 
 ## **Sürgün Hayatı**
 
-<53>Thráin, İ.Ç. 2770'de ejderha Smaug dağa inip krallığı harap ederek hazinesini ele geçirdiğinde babasını, üç çocuğunu ve Yalnız Dağ'ın hayatta kalan Cücelerini yanına alarak Erebor'dan kaçtı. Sürgünde o ve akrabaları daha da güneye göç etti; sonunda Dunland tepelerine yerleştiler. Yoksulluğa mahkûm olarak Dunland'da yirmi yıl kaldılar.
+<53>Üçüncü Çağ'ın 2770 yılında ejderha Smaug dağın üzerine çöküp krallığı yakıp yıkarak hazinesine el koyduğunda Thráin; babası, üç çocuğu ve Yalnız Dağ'ın hayatta kalan cüceleriyle birlikte Erebor'dan kaçtı. Sürgüne düşen Thráin ve akrabaları daha güneye doğru yol aldılar, sonunda da Dunland tepelerine yerleştiler. Yoksul düşmüş bir halde yirmi yıl boyunca Dunland'da kaldılar.
 
 ![](thrainII/2.jpg)
 
-#### Peter Jackson'ın Hobbit Üçlemesinde Thrór'un Anahtarının Tasviri
+#### Thrór'un Anahtarı'nın Peter Jackson'ın Hobbit Üçlemesindeki Tasviri
 
-<53>Erebor'un yıkılmasından yıllar sonra yoksulluk Kral Thrór'un zihnini kemirmeye başladı; onu huzursuz ve umutsuz kıldı. Moria'yı açıkça belirtmeksizin bir servet kırıntısı aramak üzere yola çıkmak istedi. Vedalaşırken oğlu Thráin'e Güç Yüzüğü'nü ve Yalnız Dağ'ın Yan Kapısı'nın Haritası ile Anahtarı'nı verdi. Halkından tek bir yoldaşıyla ayrıldı; bu yoldaş, biricik ve eski dostu Nár'dı.
+<53>Erebor'un yıkılmasından yıllar sonra yoksulluk Kral Thrór'un zihnini yıprattı, onu huzursuz ve umutsuz bir hale getirdi. Moria'nın adını anmasa da bir parça servet bulmak için uzaklara gitmek istiyordu. Vedalaşırlarken oğlu Thráin'e Güç Yüzüğü'nü ve Yalnız Dağ'ın Yan Kapısı'nın Haritası ile Anahtarı'nı verdi. Halkının yanından tek bir yoldaşla, biricik eski dostu Nár'la birlikte ayrıldı.
 
-## **Cüceler ve Orkların Savaşı**
+## **Cüceler ile Orkların Savaşı**
 
-<53>Nár, haftalarca sonra Dunland'daki konutlarına döndü; ancak yalnız başına döndü. Thráin'e babasının başına gelenleri anlattı: Thrór, Nár'ın girmemesi yönündeki yalvarmalarına kulak asmadan pervasızca Moria'ya girmiş ama geri dönmemişti. Günler sonra Kralın, Durin'in Halkı'nın kadim mansiyonlarına artık hükmettiğini öne süren Azog adlı Ork tarafından damgalanıp öldürüldüğü ortaya çıktı.
+<53>Nár haftalar sonra Dunland'daki yurtlarına döndü, ama tek başına döndü. Thráin'e, babası Thrór'un başına gelenleri anlattı: Thrór, Nár'ın içeri girmemesi için yalvarmasına kulak asmadan pervasızca Moria'ya girmiş, ama geri dönmemişti. Günler sonra, Kral'ın Ork Azog tarafından damgalanıp öldürüldüğü ortaya çıkmıştı; Azog, Durin'in Halkı'nın kadim konaklarına artık kendisinin hükmettiğini ileri sürüyordu.
 
-<53>Thráin, babasının başına gelenlerle ilgili Nár'ın anlattıklarını ve bir Ork'un ata yurtlarına hükmettiğini öğrenince ağladı, sakalını yoldu ve sonra sustu. Yedi gün boyunca oturdu, tek kelime söylemedi. Ancak yedinci gün ayağa kalktı ve şunu ilan etti: "Bu katlanılacak bir şey değil!" Bu sözler, Cüceler ve Orkların Savaşı'nın başlangıcıydı.
+<53>Thráin, babasının başına gelenleri ve ata yurtlarında bir orkun hüküm sürdüğünü Nár'dan dinleyince ağladı, sakalını yoldu, sonra da sessizliğe gömüldü. Yedi gün boyunca oturdu, tek kelime etmedi. Ancak yedinci gün ayağa kalktı ve "Buna katlanılamaz!" dedi. Bu sözler, Cüceler ile Orkların Savaşı'nın başlangıcı oldu.
 
 ![](thrainII/3.jpg)
 
-#### Hobbit: Smaug'un Çorak Toprakları'nın Genişletilmiş Versiyonunda Görünen Thráin
+#### Hobbit: Smaug'un Çorak Toprakları'nın Genişletilmiş Versiyonunda Görüldüğü Haliyle Thráin
 
-<53>Thráin, haberi dünyanın dört bir yanına taşımak için ulaklar gönderdi. Diğer Cüce Atalar'ın tüm Hanelerine haber iletildi. Diğer Hanelerin kralları Thráin'in intikam çağrısına yanıt verdi; zira Azog'un işlediği bu alçakça eylem, hepsince ırklarının en yaşlısının varisi için derin bir onursuzluk olarak görüldü ve bu öfkelerini alevlendirdi. Savaşın büyük bölümü Sisli Dağlar'ın altındaki maden ve tünellerde geçse de belirleyici Azanulbizar Savaşı, Azanulbizar vadisindeki Moria'nın Doğu Kapısı'nın önünde yaşandı. Her iki taraf da ağır kayıplar verdi. Thorin Meşekalkan'ın küçük kardeşi Frerin, düşenler arasındaydı. Thráin'in kendisi de savaşta yaralandı ve şiddetli bir göz yarası aldı. Demir Tepeleri'nden taze takviyeler geç de olsa geldiğinde savaşın seyri nihayet değişti. Sürülerinin Cüceler tarafından imha edilip bozguna uğratıldığını fark eden Azog kapıya doğru kaçmaya kalktı; ancak Dáin Demiraya tarafından öldürülerek savaşa son verildi.
+<53>Thráin, olanları dünyanın dört bir yanına duyurmak için ulaklar gönderdi. Diğer Cüce Atalarının bütün Hanelerine haber salındı. Diğer Hanelerin kralları Thráin'in intikam çağrısına karşılık verdi; çünkü hepsi, Azog'un işlediği bu alçakça suçu ırklarının en yaşlısının vârisine yapılmış ağır bir hakaret olarak görüyordu ve bu, öfkelerini kabartmıştı. Savaşın büyük bölümü Dumanlı Dağlar'ın altındaki maden ve tünellerde geçse de savaşın doruk noktası olan Azanulbizar Savaşı, Moria'nın Doğu Kapısı'nın aşağısında, Azanulbizar vadisinde yapıldı. Her iki taraf da ağır kayıplar verdi. Thorin Meşekalkan'ın küçük kardeşi Frerin de ölenler arasındaydı. Thráin de çarpışmada yaralandı, gözünden ağır bir yara aldı. Demir Tepeler'den beklenen taze takviye kuvvetler geç de olsa yetişince savaşın gidişatı nihayet değişti. Sürülerinin cüceler tarafından kırılıp bozguna uğratıldığını anlayan Azog, dönüp kapıya doğru kaçmaya çalıştı, ama Dáin Demirayak tarafından öldürüldü; böylece savaş sona erdi.
 
-## **Sonraki Yaşamı ve Esareti**
+## **Sonraki Yaşamı ve Yakalanması**
 
-<53>Bunun ardından Thráin, halkının geri kalanını —aralarında en büyük oğlu Thorin Meşekalkan da vardı— Dunland'a geri götürdü; bir süre orada yaşadılar. Sonunda kuzey Mavi Dağlar'a taşındılar ve orada yerleştiler. Bir süre sonra refah belirtileri göstermeye başladılar ve sayıları yavaş yavaş artmaya başladı.
+<53>Bunun ardından Thráin, aralarında en büyük oğlu Thorin Meşekalkan'ın da bulunduğu, halkından geriye kalanları yeniden Dunland'a götürdü; bir süre orada yaşadılar. Sonunda Mavi Dağlar'ın kuzeyine göçüp orayı yurt edindiler. Bir süre sonra refaha kavuşmaya başladılar ve sayıları yavaş yavaş arttı.
 
-<53>Uzun yıllar sonra Thráin yaşlandı ve sahip olduğu Güç Yüzüğü'nün kışkırtmasıyla huzursuzlandı. Yalnız Dağ krallığını geri kazanma arzusu büyüdü. İ.Ç. 2841'de o ve Balin ile Dwalin'in de aralarında bulunduğu bir grup yandaşı, Mavi Dağlar'daki konutlarını terk ederek Vahşi Topraklar'a yollandı. Sauron'un hizmetçileri onları kovaladı ve İ.Ç. 2845'te bir sabah, Karanlık Orman'ın kıyısında yoldaşları uyandığında Thráin'in ortadan kaybolduğunu fark ettiler. Günlerce boşuna aradılar ama onu bir türlü bulamadılar. Sonradan, güney Karanlık Orman'daki Sauron'un kalesi Dol Guldur'un çukurlarına hapsedildiği öğrenildi. Orada işkenceye tabi tutuldu ve Sauron elindeki son Cüce Güç Yüzüğü'nü alarak onu orada ölüme bıraktı.
+<53>Uzun yıllar sonra Thráin yaşlandı ve elindeki Güç Yüzüğü'nün de körüklemesiyle huzursuzlandı. Yalnız Dağ'daki krallığını geri alma arzusu büyüdü. Üçüncü Çağ'ın 2841 yılında, aralarında Balin ile Dwalin'in de bulunduğu bir grup yandaşıyla birlikte Mavi Dağlar'daki yurdundan ayrılıp Yabaneller'e doğru yola çıktı. Sauron'un hizmetkârları peşlerine düştü ve Üçüncü Çağ'ın 2845 yılında bir sabah, Kuyutorman'ın kıyısında uyanan yoldaşları Thráin'in ortadan kaybolduğunu gördüler. Günlerce boş yere aradılar, ama onu hiçbir yerde bulamadılar. Yakalanıp Sauron'un Kuyutorman'ın güneyindeki kalesi Dol Guldur'un zindanlarına kapatıldığı sonradan öğrenildi. Orada işkence gördü; Sauron, cücelere ait Güç Yüzükleri'nin sonuncusunu da elinden alıp onu orada ölüme terk etti.
 
-<53>Thráin'in ölümünden önce — Dol Guldur'a yapılan bir görev sırasında — Gri Gandalf Thráin'e rastladı ve ondan babası Thrór'un hazırladığı harita ile anahtarı aldı. Thráin o denli bitkin görünüyordu ki adını da dahil neredeyse her şeyi unutmuştu. Gandalf bunları Thorin'e ulaştırmayı vaat etti; ancak Thráin'in hafızasını yitirmiş olması nedeniyle bu Cücenin gerçekten Thráin olup olmadığını doğrulayamadı. Orada hayatını kaybetti.
+<53>Thráin ölmeden önce, bir görev için Dol Guldur'a giden Gri Gandalf ona rastladı ve babası Thrór'un yaptığı harita ile anahtarı ondan teslim aldı. Thráin öylesine çökmüş görünüyordu ki kendi adı da dahil neredeyse her şeyi unutmuştu. Gandalf bunları Thráin'in oğluna ulaştıracaktı; ancak Thráin hafızasını yitirdiği için bu cücenin gerçekten o olduğunu doğrulayamadı. Thráin orada öldü.
 
 ## **Mirası**
 
-<53>Yıllar sonra Gandalf, Bree köyünün yakınında Thorin ile karşılaştı. Orada Gandalf, Thorin'in Erebor'u geri alma yolculuğunda ona yardım etmeyi vaat etti. Gandalf'ın yardımının en dikkat çekici yolu, Hobbit Bilbo Baggins'i topluluğun hırsızı olarak yolculuğa davet etmesiydi.
+<53>Yıllar sonra Gandalf, Bree köyünün yakınında Thorin ile karşılaştı. Orada, Erebor'u geri alma yolculuğunda Thorin'e yardım edeceğine söz verdi. Gandalf'ın en kayda değer yardımı, hobbit Bilbo Baggins'i kafilenin hırsızı olarak yolculuğa davet etmesiydi.
 
-<53>Birkaç on yıl sonra, Elrond'un Konseyi'nde Glóin, Balin'in Moria'ya yeniden girmeye çalışmasındaki motivasyonun bir bölümünün, en son Thrór'un elinde görülen son Cüce Güç Yüzüğü'nü bulmak olduğunu ortaya koydu. Gandalf üzülerek onlara Thrór'un yüzüğü Thráin'e devrettiğini ve Thráin, Dol Guldur'da esir alındığında yüzüğün ondan söküldüğünü bildirdi. Glóin bu kayba yas tutarak Cücelerin Karanlık Lord Sauron'dan ne zaman ve hiç öç alıp almayacaklarını yüksek sesle sorguladı.
+<53>Onlarca yıl sonra, Elrond'un Divanı'nda Glóin, Balin'in Moria'ya yeniden girmeye çalışmasının nedenlerinden birinin, en son Thrór'un elinde görülen son cüce Güç Yüzüğü'nü bulmak olduğunu açıkladı. Gandalf üzülerek onlara Thrór'un yüzüğü Thráin'e verdiğini, Thráin Dol Guldur'da tutsak edildiğinde de yüzüğün elinden zorla alındığını bildirdi. Glóin bu kayba yandı ve cücelerin Karanlıklar Efendisi Sauron'dan öçlerini ne zaman alacaklarını, hatta alıp alamayacaklarını yüksek sesle sordu.

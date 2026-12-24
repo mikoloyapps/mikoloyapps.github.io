@@ -2,27 +2,27 @@
 
 #### Voronwë sentado à beira-mar após o naufrágio de seu navio
 
-<53>**Voronwë**, também chamado de **Aranwion**, foi um marinheiro Elfo Ñoldo de Gondolin que fazia parte da tripulação de um dos vários navios enviados por Turgon para solicitar auxílio dos Valar. A Maldição de Mandos, no entanto, tornou inútil qualquer tentativa desse tipo, e Voronwë foi o único a sobreviver.
+<53>**Voronwë**, também chamado de **Aranwion**, foi um elfo noldorin de Gondolin, marinheiro que fazia parte da tripulação de um dos vários navios enviados por Turgon para pedir auxílio aos Valar. A Condenação de Mandos, no entanto, tornava inútil qualquer tentativa desse tipo, e Voronwë foi o único a sobreviver.
 
 # História
 ---
 
 ![](voronwe/2.jpg)
 
-#### Voronwe de Gondolin
+#### Voronwë de Gondolin
 
-<53>Voronwë era relativamente jovem de acordo com a medida dos Elfos, tendo nascido na Terra-média (e especificamente em Nevrast) em vez de em Valinor. Seu pai era Aranwë, um Ñoldo, mas sua mãe era dos Elfos Sindar das Falas, e parenta de Círdan. Ele se chamava "da Casa de Fingolfin", o que neste caso significa um seguidor dessa casa, em vez de uma relação de sangue.
+<53>Voronwë era relativamente jovem pelos padrões dos elfos, tendo nascido na Terra-média (mais especificamente em Nevrast), e não em Valinor. Seu pai era Aranwë, um Noldo, mas sua mãe pertencia aos elfos sindarin das Falas e era parenta de Círdan. Ele se dizia "da Casa de Fingolfin", o que, neste caso, indica um seguidor dessa casa, e não um laço de sangue.
 
 <53>Voronwë foi salvo por Ulmo com o propósito expresso de guiar Tuor até Gondolin, o que ele fez.
 
-<53>Durante a Queda de Gondolin, foi pedido a Voronwë por Tuor que guardasse Idril. Ele escapou do saque, seguindo Tuor e Idril pelo caminho secreto. Ele os guiou até o Sirion e eles não continuaram, pois Voronwë não conhecia as regiões além do rio.
+<53>Durante a Queda de Gondolin, Tuor pediu a Voronwë que protegesse Idril. Ele escapou do saque, seguindo Tuor e Idril pelo Caminho Secreto. Guiou-os até o Sirion, e mais tarde os exilados seguiram até as fozes do rio.
 
-<53>Dizia-se que Voronwë navegou para o oeste com Eärendil no Vingilot.
+<53>Nas primeiras versões da história, Voronwë navegou para o oeste com Eärendil no Vingilot.
 
 # Etimologia
 
 ---
 
-<53>Seu nome tem origem no Quenya. Voronwë significa "firme" (ou "constante") e seu sobrenome Aranwion significa "filho de Aranwë". O nome Voronwë também aparece como um epessë (título honorífico) de vários outros personagens, por exemplo, Mardil Voronwë.
+<53>Seu nome tem origem no quenya. Voronwë significa "firme", e seu sobrenome, Aranwion, significa "filho de Aranwë". O nome Voronwë também aparece como epessë (título honorífico) de vários outros personagens, por exemplo, Mardil Voronwë.
 
-<53>Ele se chamava Bronweg, a versão em Sindarin do seu nome. Que também significa "firme".
+<53>Nos primeiros escritos, ele é chamado também de Bronweg, a versão de seu nome em gnômico. Essa forma também significa "firme".

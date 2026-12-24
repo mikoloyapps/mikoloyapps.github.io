@@ -1,20 +1,20 @@
 ![](avari/1.jpg)
 
-<53>Os **Avari** eram um ramo da raça Élfica na Terra-média, o grupo de Moriquendi ('Elfos da Escuridão') que nunca viajaram para Aman, e seus descendentes. Eles também eram conhecidos como **Avamanyar** (Quenya para 'Aqueles que não iriam para Aman'), em oposição aos Amanyar, 'Aqueles de Aman', e Úmanyar, 'Não de Aman'.
+<53>Os **Avari** eram um ramo da raça élfica na Terra-média, o grupo dos Moriquendi ("elfos da escuridão") que nunca viajou para Aman, e seus descendentes. Eles também eram conhecidos como **Avamanyar** (quenya para "Aqueles que não quiseram ir para Aman"), em oposição aos Amanyar, "Aqueles de Aman", e aos Úmanyar, "Os que não são de Aman".
 
 # História
 ---
 
-<53>Quando Oromë descobriu que os Elfos haviam despertado em Cuiviénen, ele os convidou a ir com ele para Valinor. Todos os Minyar e a maioria dos Tatyar e Nelyar foram persuadidos e seguiram Oromë para o oeste na Grande Jornada. O restante dos Tatyar e Nelyar permaneceu desconfiado dos Senhores do oeste, tendo-os visto apenas em sua ira, ou simplesmente se recusaram a partir de suas próprias terras, e espalharam-se gradualmente pelas vastas terras da Terra-média. Eles foram mais tarde conhecidos em Quenya, o idioma dos Eldar que eventualmente alcançou Valinor, pelo nome Avari, que significa "os Relutantes", porque recusaram a convocação.
+<53>Quando Oromë descobriu que os elfos haviam despertado em Cuiviénen, convidou-os a ir com ele para Valinor. Todos os Minyar, metade dos Tatyar e a maioria dos Nelyar foram persuadidos e seguiram Oromë para o oeste na Grande Viagem. Os demais Tatyar e Nelyar continuaram desconfiados dos Senhores do Oeste, pois só os tinham visto em sua ira, ou simplesmente se recusaram a deixar suas próprias terras, e espalharam-se aos poucos pelas vastas regiões da Terra-média. Mais tarde, ficaram conhecidos em quenya, o idioma dos Eldar que por fim chegaram a Valinor, pelo nome Avari, que significa "os Relutantes", porque recusaram a convocação.
 
 ![](avari/2.jpg)
 
 #### Avari
 
-<53>Tendo nunca ido a Valinor, os Avari permaneceram um povo selvagem, habitantes de florestas. Pouco se sabe deles, pois não aparecem em nenhum dos contos, exceto algumas referências aos Avari esgueirando-se no sul de Beleriand na Primeira Era. Alguns deles se misturaram com os Nandor e Sindar em Eriador e no Vale do Anduin. Além disso, especula-se que os Avari foram a primeira outra raça senciente encontrada pela raça dos Homens durante sua infância e eles provavelmente os ensinaram muitos dos ofícios básicos da civilização. Embora a arte dos Eldar superasse a dos Avari ainda mais do que a dos Avari superava a dos Homens primitivos.
+<53>Como nunca foram a Valinor, os Avari permaneceram um povo selvagem, habitante das florestas. Pouco se sabe deles, pois não aparecem em nenhum dos contos, exceto por algumas referências a Avari esgueirando-se pelo sul de Beleriand na Primeira Era. Alguns deles se misturaram com os Nandor e os Sindar em Eriador e no Vale do Anduin. Além disso, especula-se que os Avari tenham sido a primeira raça senciente, além da sua própria, que os homens encontraram em sua infância, e provavelmente lhes ensinaram muitos dos ofícios básicos da civilização, embora a arte dos elfos que haviam morado em Valinor superasse a dos Avari tanto quanto a dos Avari superava a dos homens primitivos.
 
-<53>Em A Guerra das Joias, são dados os nomes de seis tribus de Avari em seus próprios idiomas, todos sendo cognatos do termo Quenya Quendi (os Falantes): Kindi, Cuind, Hwenti, Windan, Kinn-lai, Penni. Elas são as únicas palavras Avarin certas já mencionadas no material publicado sobre a Terra-média. Especula-se, no entanto, que Dorwinion era uma terra Avarin, com Winion carregando o significado de "vinho".
+<53>Em A Guerra das Joias, são dados os nomes de seis tribos de Avari em seus próprios idiomas, todos cognatos do termo quenya Quendi (os Falantes): Kindi, Cuind, Hwenti, Windan, Kinn-lai, Penni. São as únicas palavras comprovadamente avarin já mencionadas no material publicado sobre a Terra-média. Especula-se, no entanto, que Dorwinion fosse uma terra avarin, e que Winion tivesse o significado de "vinho".
 
-<53>O Silmarillion sugere que os Orcs poderiam ter descendido de Elfos Avarin capturados e corrompidos por Melkor.
+<53>O Silmarillion sugere que os orcs talvez descendessem de elfos avarin capturados e corrompidos por Melkor.
 
-<53>Eöl era chamado de 'Elfo Escuro' por como ele evitava a luz do dia, preferindo ficar dentro dos bosques escuros de Nan Elmoth e caminhar à noite, mas ele não era de ascendência Avari, sendo parente de Thingol.
+<53>Eöl era chamado de "Elfo Escuro" por evitar a luz do dia, preferindo ficar nos bosques escuros de Nan Elmoth e caminhar à noite, mas não era de ascendência Avari, sendo parente de Thingol.

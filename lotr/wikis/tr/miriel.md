@@ -2,23 +2,23 @@
 
 #### Finwë ve Míriel
 
-<53>**Míriel Therindë** veya **Míriel Serindë**, Noldor'un Yüce Kralı Finwë'nin ilk karısı ve Fëanor'un annesiydi. Míriel'in saçları gümüşi bir görünüme sahip olarak tanımlanırdı ki bu bir Noldor için alışılmadık bir renkti. Dokuma ve nakış sanatında son derece yetenekliydi ve bu nedenle amilessë'si (anne-adı) "Nakışçı" anlamına gelen Þerindë idi.
+<53>**Míriel Therindë** veya **Míriel Serindë**, Noldor'un Yüce Kralı Finwë'nin ilk karısı ve Fëanor'un annesiydi. Míriel'in saçlarının gümüşi göründüğü anlatılırdı; bu, Noldor'dan biri için alışılmadık bir renkti. Dokuma ve nakış sanatında son derece yetenekliydi, bu nedenle amilessësi (annenin verdiği ad) Þerindë, yani Nakışçı idi.
 
 # Tarihçe
 ---
 
-<53>Míriel, Valinor'un Öğle Vakti'nde bir zamanda Finwë ile evlendi ve Tirion'da yaşadılar. YT 1169'da Míriel, Curufinwë adında bir oğul doğurdu ve ona Fëanáro ("Ateşin Ruhu") adını verdi. Onu doğurduktan sonra artık hayata tutunamadı ve ölmeyi diledi; ancak bir Elf olarak Arda sınırları içinde ölümsüz olduğu için bu imkansızdı.
+<53>Míriel, Valinor'un Öğle Vakti'nin bir döneminde Finwë ile evlendi ve birlikte Tirion'da yaşadılar. A.Y. 1169'da Míriel, Curufinwë adı verilen bir oğul doğurdu; kendisi ona Fëanáro ("Ateş Ruhu") diyordu. Onu doğurduktan sonra artık yaşamayı sürdüremez oldu ve bu yüzden ölmeyi diledi; bu, Aman'daki elfler arasında duyulmamış bir şeydi.
 
 ![](miriel/2.jpg)
 
 #### Finwë, karısı Míriel Serindë'nin yanında
 
-<53>YT 1170'te, bahçeye uzandı ve burada fëa'sı (ruhu) huzur içinde bedeninden ayrıldı ve Mandos Salonları'na girdi: esasen yaşama arzusunu özgür iradesiyle kaybetti. Bedenine Estë'nin hizmetçileri baktı ve bedeni bozulmadan korundu. Ölümü Valar tarafından şok edici bir olay olarak görüldü; bu durum sonunda Finwë'nin ikinci evliliğine, oradan da Noldor İsyanı'na ve İlk Akraba Kıyımı'na yol açtı.
+<53>A.Y. 1170'te Míriel bahçelere uzandı; fëası orada huzur içinde bedeninden ayrıldı ve Míriel, Mandos'un Salonları'na girdi: özünde, yaşama isteğinden kendi iradesiyle vazgeçmişti. Bedenine Estë'nin nedimeleri baktı ve bedeni bozulmadan kaldı. Ölümü, Valar tarafından sarsıcı bir olay olarak görüldü; bu olay sonunda Finwë'nin ikinci evliliğine, oradan da Noldor'un İsyanı'na ve Birinci Akraba Kıyımı'na yol açtı.
 
-<53>Finwë öldürüldükten sonra Míriel'e hayata dönme izni verildi ve burada Vairë'nin hizmetine girdi; görevi Finwë Hanesi'nin tüm başarılarını Zaman Dokuması'na işlemektir.
+<53>Finwë öldürüldükten sonra Míriel'e hayata dönme izni verildi ve Míriel, Vairë'nin hizmetine girdi; görevi, Finwë Hanedanı'nın bütün yaptıklarını Zamanın Dokuması'na işlemekti.
 
 # Etimoloji
 
 ---
 
-<53>Míriel, "Mücevher-kadın" veya belki de "Mücevher-kız" anlamına gelir ve amilessë'si olan Þerindë "Nakışçı" demektir. Serindë, Noldor dilindeki değişimlerden sonra isminin sonraki bir versiyonudur. Ancak, akrabalarının kendisine Þerindë (Þ harfi "th" olarak telaffuz edilir, yani Therindë) demeye devam etmelerini istemiştir.
+<53>Míriel, "Mücevher-kadın" veya belki de "Mücevher-kız" anlamına gelir; amilessësi olan Þerindë ise "Nakışçı" demektir. Serindë, adının Noldor'un dilindeki değişimlerden sonra ortaya çıkan daha geç bir biçimidir. Ancak Míriel, akrabalarından kendisine Þerindë demeyi sürdürmelerini istemiştir (Þ, "th" olarak telaffuz edilir, yani Therindë).

@@ -2,33 +2,33 @@
 
 #### Vanyar'ın Kralı ve Elflerin Yüce Kralı Ingwë
 
-<53>**Vanyar** (Q.: "Güzeller"), tekil hâliyle **Vanya**, aynı zamanda **Güzel Elfler** veya **Işık Elfleri** olarak da bilinirdi ve Eldar'ın Üç Soyu'nun ilki ve en küçüğüydü. Ingwë'nin önderliğinde Vanyar, Büyük Yolculuğa çıkan ve Belegaer'in kıyılarına ulaşan ilk gruptu; Tol Eressëa'nın ilk seferiyle Aman'a yelken açtılar ve orada kalıcı olarak yerleştiler. Büyük Yolculuk'tan sonra Orta Dünya'da kalan veya oraya geri dönen Vanyar yok denecek kadar azdır.
+<53>**Vanyar** (Q.: "Güzel Olanlar"), tekil hâliyle **Vanya**, Eldar'ın Üç Soyu'nun ilki ve en küçüğüydü; **Güzel Elfler** veya **Işık Elfleri** olarak da bilinirlerdi. Ingwë'nin önderliğindeki Vanyar, Büyük Yolculuk'a ilk çıkan ve Belegaer'in kıyılarına ilk ulaşan soy oldu; Tol Eressëa'nın ilk seferiyle Aman'a geçtiler ve temelli orada kaldılar. Büyük Yolculuk'tan sonra Orta Dünya'da kalan veya oraya geri dönen Vanyar yok denecek kadar azdır.
 
 # Tarihçe
 ---
 
-<53>Vanyar, Cuiviénen'de uyanan ilk Elf olan Imin'in, eşi Iminyë'nin ve onlar tarafından uyandırılan diğer altı Elf çiftinin soyundan geliyordu. Imin'in yoldaşları Tata ve Enel, daha sonra sırasıyla dokuz ve on iki çiftten oluşan grupları uyandırdılar ve Imin, kendi grubunun en küçüğü olması ve kendisi ile yoldaşlarının keşfettiği her grubun bir öncekinden daha büyük olması nedeniyle sayıları dengelemek amacıyla birinci yerine üçüncü sırada seçim yapmaya karar verdi. Ancak sadece iki grup daha keşfedildi ve Imin'in on dört kişilik grubu üç Elf klanı arasında açık ara en küçüğü olarak kaldı.
+<53>Vanyar, Cuiviénen'de uyanan ilk elf olan Imin'in, eşi Iminyë'nin ve onların uyandırdığı diğer altı elf çiftinin soyundan geliyordu. Imin'in yoldaşları Tata ve Enel daha sonra sırasıyla dokuz ve on iki çiftten oluşan grupları uyandırdılar. Kendi grubu en küçükleri olduğundan ve yoldaşlarıyla birlikte buldukları her grup bir öncekinden daha kalabalık çıktığından Imin, sayıca açığını kapatmak için bundan sonra ilk değil, üçüncü sırada seçim yapmaya karar verdi. Ancak yalnızca iki grup daha bulundu ve Imin'in on dört kişilik grubu, üç elf klanı arasında açık ara en küçüğü olarak kaldı.
 
-<53>Elfler Oromë tarafından keşfedildiğinde her klan, onun yüceliğiyle ilgili iddialarını doğrulamak için kendisiyle birlikte Valinor'a dönecek bir elçi seçti. Minyar (Imin'in yoldaşları) Ingwë'yi gönderdi. Döndüğünde halkı onun tanıklığından etkilendi ve onu kralları olarak kabul ettiler ve Ingwë onları Oromë ile birlikte Aman'a götürdü. Ingwë o zamandan beri tüm Elflerin Yüce Kralı olarak kabul edildi ve Ingwë Ingweron, yani "Şeflerin Şefi" olarak anıldı ve halkı da diğer Eldar tarafından Vanyar olarak bilinir oldu. Aman'da Vanyar ilk zamanlar Tirion'da ikamet etti. Daha sonra Ağaçlar'ın tam ışığını çok sevdiler ve Valinor'da dolaşmaya ya da Taniquetil'e yerleşmeye başladılar. Ingwë, Manwë'nin salonlarının aşağısındaki Taniquetil yamaçlarında onlarla birlikte yaşadı.
+<53>Oromë elfleri bulduğunda, Valinor'un yüceliğine dair anlattıklarını doğrulamaları için her klandan kendisiyle birlikte oraya dönecek bir elçi seçti. Minyar'ı (Imin'in yoldaşlarını) Ingwë temsil etti. Döndüğünde halkı onun tanıklığından etkilenip onu kral olarak benimsedi; Ingwë de Oromë ile birlikte onları Aman'a götürdü. Ingwë o zamandan beri tüm elflerin Yüce Kralı sayıldı ve Ingwë Ingweron, yani "Reislerin Reisi" olarak tanındı; halkı da Eldar'ın geri kalanı tarafından Vanyar adıyla anılır oldu. Vanyar, Aman'da önce Tirion'da yaşadı. Daha sonra Ağaçlar'ın tam ışığına gönül verdiler ve Valinor'un içlerine doğru gittiler ya da Taniquetil'e yerleştiler. Ingwë de onlarla birlikte Taniquetil'in yamaçlarında, Manwë'nin salonlarının aşağısında yaşadı.
 
-<53>Aman'a vardıktan sonra Vanyar, diğer Elfler tarafından bile nadiren görülür oldu. Imin, Ingwë, kız kardeşi (veya muhtemelen yeğeni) Indis ve Finrod Felagund'a aşık olan Amarië dışında çok az Vanyar'ın ismi bilinmektedir. Indis, Noldor'un Yüce Kralı Finwë'nin ikinci eşi oldu ve hem Fingolfin'in hem de Finarfin'in annesiydi ki Finarfin, altın rengi Vanyar saçlarına sahip olan tek Noldor Elfi hanedanını kurmuştu. Kocası Melkor tarafından Silmarilleri elde etmek için Formenos'a yapılan saldırıda öldürüldükten sonra, kızı Findis ile birlikte halkının yanına döndü.
+<53>Aman'a vardıktan sonra Vanyar, diğer elfler tarafından bile nadiren görülür oldu. Imin, Ingwë, Ingwë'nin kız kardeşi (veya belki de yeğeni) Indis ve Finrod Felagund'a âşık olan Amarië dışında pek az Vanyar'ın adı bilinir. Indis, Noldor'un Yüce Kralı Finwë'nin ikinci eşi, Fingolfin ile Finarfin'in de annesi oldu; Finarfin, altın rengi Vanyarin saçlarına sahip tek Noldorin elf hanedanını kurdu. Kocası, Silmarilleri ele geçirmek için Formenos'a saldıran Melkor tarafından öldürülünce Indis, kızı Findis ile birlikte kendi halkının yanına döndü.
 
-<53>Noldor'un aksine Vanyar, Valinor'un ışığını o kadar çok sevdi ki, pek çok Vanyar'ın Valinor Ordusu ile Öfke Savaşı'na yürüdüğü zamanlar haricinde, Orta Dünya'ya dönmeyi asla seçmediler. Valinor'un huzur dolu ışığını tercih etseler de Vanyar savaş sanatlarında yetenekliydi ve mızrak yapımıyla tanınırlardı, bu yüzden şüphesiz savaşta zorlu bir ordu kurdular. Ingwë'nin oğlu Ingwion, Öfke Savaşı'nda çarpışmak üzere Valinor'dan halkının silahlı bir ordusunu yönetti. Birinci Çağ'ın sonunda, büyük ölçüde yok olmuş Beleriand'da yaşayan Eldar'ın çoğuyla birlikte Aman'a geri döndüler.
+<53>Noldor'un aksine Vanyar, Valinor'un ışığını öyle çok sevdi ki, birçoğunun Valinor Ordusu'yla birlikte Gazap Savaşı'na yürümesi dışında, Orta Dünya'ya dönmeyi hiçbir zaman seçmedi. Valinor'un huzurlu ışığını yeğleseler de savaş sanatlarında ustaydılar ve Tolkien'in erken dönem yazılarında Mızrak Elfleri olarak anılırlardı; dolayısıyla bu savaşta da kuşkusuz çetin bir ordu çıkardılar. Ingwë'nin oğlu Ingwion, Gazap Savaşı'nda çarpışmak üzere Valinor'dan yola çıkan halkının silahlı birliklerine önderlik etti. Birinci Çağ'ın sonunda, büyük ölçüde yok olmuş Beleriand'da yaşayan Eldar'ın çoğuyla birlikte Aman'a geri döndüler.
 
-# Tasvir
+# Tanım
 
 ---
 
-<53>Vanyar, tüm Elflerin en güzelleriydi, bu nedenle onlara "Güzel Elfler" deniyordu. Denize ya da bir şeyler inşa edip dövmeye ilgi duyan diğer soyların aksine Vanyar kültürü Valar ve Valinor etrafında dönüyor gibi görünüyordu. Arda'nın hükümdarlarının tahtı olan Taniquetil'i merkez alarak asıl Valinor'da kalmayı seçmelerinin ve Valinor'un ışığını Aman'daki diğer tüm yerlerden daha çok sevmelerinin muhtemel nedeni buydu. Valar'ın bilgeliğine büyük değer verdiler ve böylece Manwë ile Varda tarafından kayırıldılar, Melkor'a ise her zaman güvensizlik duydular. Tüm Elfler arasında şiirde en büyük yeteneğe sahip oldukları bilinirdi ve bu yetenekleriyle, kendilerini bu yüzden seven Manwë'ye benzetilirlerdi. Saçları altın rengi, sancakları ise beyazdı.
+<53>Vanyar, tüm elflerin en güzelleriydi; "Güzel Elfler" adı da buradan gelir. Denize ya da bir şeyler inşa etmeye ve metal dövmeye ilgi duyan diğer soyların aksine, Vanyar kültürü Valar ve Valinor etrafında dönüyor gibiydi. Arda'nın hükümdarlarının makamı olan Taniquetil'in çevresinde, asıl Valinor'da kalmayı seçmelerinin ve Valinor'un ışığını Aman'daki diğer tüm yerlerden daha çok sevmelerinin nedeni muhtemelen buydu. Valar'ın bilgeliğine büyük değer verirlerdi, bu yüzden Manwë ile Varda'nın gözdesiydiler; Melkor'a ise hiçbir zaman güvenmediler. Tüm elfler arasında şiirde en yetenekli olanların onlar olduğu bilinirdi; bu yönleriyle, kendilerini bu yüzden seven Manwë'ye benzetilirlerdi. Saçları altın rengi, sancakları ise beyazdı.
 
 # Etimoloji
 
 ---
 
-<53>Vanyar ismi Quenya'da altın rengi saçlarına atıfla 'Güzeller' anlamına gelmektedir. Vanyar genellikle kendilerine eski isimleri olan Minyar (anlamı "İlkler"; tekili Minya; sıfat hâli Minyarin) ile hitap ederdi. Tüm Vanyar Valar'ın Valinor'a gelme çağrısına kulak verdiğinden, bu isim Orta Dünya'da kalan Avari'yi ifade etmezdi.
+<53>Vanyar adı, Quenya'da "Güzel Olanlar" anlamına gelir ve altın rengi saçlarına gönderme yapar. Vanyar kendilerinden sık sık eski adlarıyla, Minyar (anlamı "Birinciler"; tekili Minya; sıfat hâli Minyarin) diye söz ederdi. Vanyar'ın tamamı Valar'ın Valinor'a çağrısına uyduğundan, bu ad Orta Dünya'da kalan Avari'yi kapsamazdı.
 
 # İlişkiler
 
 ---
 
-<53>Galadriel, Indis'in torunuydu. Galadriel, o ünlü gümüş-altın saçlarını Vanyar kanına borçluydu.
+<53>Galadriel, Indis'in torunuydu. Ünlü gümüş-altın saçlarındaki altın rengini de damarlarındaki Vanyarin kanına borçluydu.

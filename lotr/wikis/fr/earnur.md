@@ -1,28 +1,28 @@
 ![](earnur/1.jpg)
 
-<53>**Eärnur** était le trente-troisième et dernier Roi de Gondor jusqu'à l'accession d'Aragorn II Elessar. Il prit le trône à la mort de son père Eärnil II en TA 2043, et après sa disparition les Intendants de Gondor régnèrent en son nom pendant de nombreuses générations.
+<53>**Eärnur** fut le trente-troisième et dernier Roi du Gondor jusqu'à l'avènement d'Aragorn II Elessar. Il monta sur le trône à la mort de son père Eärnil II, en 2043 du Troisième Âge, et après sa disparition, les Intendants du Gondor gouvernèrent en son nom pendant de nombreuses générations.
 
 # Histoire
 ---
 
-<53>Eärnur était le fils d'Eärnil II. Il était un grand guerrier et devint un grand chef d'armées avant de devenir Roi. Sa plus grande victoire fut contre Angmar en TA 1975 lors de la Bataille de Fornost, au cours de laquelle il vainquit le Roi-Sorcier, qu'il avait l'intention de tuer si sa monture n'avait pas paniqué de terreur face aux ténèbres du Roi-Sorcier. Ce fut à lui que Glorfindel énonça sa prophétie selon laquelle « pas par la main d'un homme ne tombera-t-il » en référence au Roi-Sorcier alors qu'il fuyait la défaite. Après être devenu Roi en TA 2043, il fut défié par le Roi-Sorcier d'Angmar, chef des Spectres de l'Anneau, qui résidait alors à Minas Morgul. Eärnur, prompt à la colère et à la fureur, aurait accepté son défi si le sage Intendant Mardil Voronwë ne l'avait pas retenu, et ainsi le premier défi resta sans réponse.
+<53>Eärnur était le fils d'Eärnil II. C'était un grand guerrier, et il devint un grand chef d'armées avant d'être Roi. Il remporta sa plus grande victoire contre l'Angmar en 1975 du Troisième Âge, lors de la Bataille de Fornost, au cours de laquelle il vainquit le Roi-Sorcier, qu'il avait l'intention de tuer et qu'il aurait affronté si sa monture n'avait pas été prise de panique, terrifiée par les ténèbres de son ennemi. C'est à lui que Glorfindel énonça sa prophétie, « ce n'est pas de la main d'un homme qu'il tombera », à propos du Roi-Sorcier qui fuyait après sa défaite. Devenu Roi en 2043 du Troisième Âge, il fut défié par le Roi-Sorcier d'Angmar, chef des Spectres de l'Anneau, qui résidait alors à Minas Morgul. Eärnur, prompt à la colère et à l'emportement, aurait relevé le défi si le sage Intendant Mardil Voronwë ne l'avait pas retenu, et ce premier défi resta donc sans réponse.
 
 ![](earnur/2.jpg)
 
 #### La Bataille de Fornost où Eärnur rencontra le Roi-Sorcier
 
-<53>En TA 2050 arriva un second défi, se moquant d'Eärnur pour sa prétendue lâcheté face au Roi-Sorcier lors de la Bataille de Fornost, et Mardil ne put empêcher Eärnur d'accepter le défi. Après avoir franchi les portes de Minas Morgul avec une petite escorte, on n'entendit plus jamais parler d'Eärnur. Sa couronne reposait sur la tombe de son père dans les Cryptes de Minas Tirith.
+<53>En 2050 du Troisième Âge vint un second défi, qui raillait Eärnur pour sa prétendue lâcheté face au Roi-Sorcier lors de la Bataille de Fornost, et Mardil ne put empêcher Eärnur de le relever. Eärnur franchit les portes de Minas Morgul avec une petite escorte, et l'on n'entendit plus jamais parler de lui. Sa couronne reposait sur le tombeau de son père, dans les Sanctuaires de Minas Tirith.
 
-<53>La Lignée d'Anárion fut brisée avec la disparition d'Eärnur, et le gouvernement de Gondor passa aux Intendants, commençant avec Mardil Voronwë, qui avait tenté de retenir Eärnur d'aller à Minas Morgul pour affronter le Roi-Sorcier. Les Intendants devaient régner « jusqu'à ce que le Roi revienne », car on ignorait alors si Eärnur avait été tué en duel avec le Roi-Sorcier ou non. Eärnur était également parti sans nommer d'héritier, et bien que de nombreux nobles de Gondor puissent revendiquer une sorte de droit à la royauté, aucune revendication ne serait acceptée par tous, et personne ne voulait risquer une seconde guerre civile.
+<53>La Lignée d'Anárion fut brisée par la disparition d'Eärnur, et le gouvernement du Gondor passa aux Intendants, à commencer par Mardil Voronwë, qui avait tenté de dissuader Eärnur d'aller à Minas Morgul affronter le Roi-Sorcier. Les Intendants devaient gouverner « jusqu'au retour du Roi », car on ignorait alors si Eärnur avait été tué ou non en combattant le Roi-Sorcier en duel. Eärnur était en outre parti sans désigner d'héritier, et si de nombreux nobles du Gondor pouvaient faire valoir quelque droit à la royauté, aucune prétention n'aurait été acceptée par tous, et personne ne voulait risquer une seconde guerre civile.
 
 # Personnalité
 
 ---
 
-<53>Eärnur n'avait pas hérité de la sagesse de son père ; il se délectait principalement de la bataille, et ne désirait pas d'épouse.
+<53>Eärnur n'avait pas hérité de la sagesse de son père ; il se plaisait surtout au combat et ne désirait pas prendre d'épouse.
 
 # Étymologie
 
 ---
 
-<53>Eärnur était un nom Quenya qui signifiait « Ami de la Mer ».
+<53>Eärnur était un nom quenya qui signifiait « Ami de la Mer ».

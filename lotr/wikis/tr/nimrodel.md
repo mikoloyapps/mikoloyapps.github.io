@@ -2,31 +2,31 @@
 
 #### Nimrodel ve Amroth
 
-<53>**Nimrodel**, Üçüncü Çağ'da Lórien'li bir Nandorin Elf kızıydı.
+<53>**Nimrodel**, Üçüncü Çağ'da yaşamış, Lórienli bir Nandorin elf kızıydı.
 
 # Tarihçe
 ---
 
-<53>Nimrodel, Sindar ve Ñoldor ormanında görülmeden önce Lothlórien'de yaşamıştı. Bu yeni gelenlerden hoşnut değildi; onların Orta Dünya'nın kargaşalarını altın ormana getireceğini düşünüyordu. Daha sonra adını taşıyacak olan nehrin yakınında ayrı yaşıyor ve yalnızca ana dilini konuşuyordu. Lórien'de hoşuna giden tek şey, Ormanın Kralı olan Sinda Amroth'tu. İkisi de birbirine aşık oldu, ancak Nimrodel onunla evlenmeyi reddetti.
+<53>Nimrodel, ormanda Sindar ve Noldor görülmeden önce de Lothlórien'de yaşıyordu. Bu yeni gelenlerden hoşnut değildi; onların Orta Dünya'nın kargaşalarını altın ormana getireceğini düşünüyordu. Sonradan kendi adıyla anılacak olan nehrin yakınında, diğerlerinden ayrı yaşıyor ve yalnızca ana dilini konuşuyordu. Lórien'de gördüğü tek iyi şey, Ormanın Kralı Sinda Amroth'tu. Birbirlerine âşık oldular, ancak Nimrodel onunla evlenmeyi reddetti.
 
 ![](nimrodel/2.jpg)
 
-<53>Ü.Ç. 1980'de yakındaki Khazad-dûm'da bir Balrog uyandıktan sonra, Nimrodel Lórien'de daha da huzursuz oldu. Kaçtı ve Fangorn Ormanı'nın kenarına ulaştı, ancak içine giremedi. Amroth onu buldu ve ona huzur vaat etti. Birlikte Belfalas'taki liman kenti Edhellond'a gittiler ve oradan Ölümsüz Diyarlar'a yelken açmak üzere yola çıktılar. Mithrellas dahil olmak üzere küçük bir Silvan Elf grubu onlara eşlik etti. Ü.Ç. 1981'de Beyaz Dağlar'a varana kadar her şey yolunda gitti. Grup birbirinden ayrıldı ve Amroth, Edhellond'a diğerlerinden çok önce ulaştı. Sevdiğini gemide beklemeye karar verdi. Bir fırtına kopup gemiyi limandan sürüklediğinde, Amroth kıyıya geri yüzmek umuduyla denize atladı. Ancak Belegaer'in güçlü akıntıları onu çabucak aldı ve boğuldu.
+<53>Üçüncü Çağ'ın 1980 yılında yakındaki Khazad-dûm'da bir Balrog uyandıktan sonra Nimrodel'in Lórien'deki huzursuzluğu daha da arttı. Kaçıp Fangorn Ormanı'nın kıyısına kadar gitti, ancak ormana giremedi. Amroth onu buldu ve ona huzur vaat etti. Birlikte, Belfalas'taki liman kenti Edhellond'a doğru yola çıktılar; niyetleri oradan Ölümsüz Topraklar'a yelken açmaktı. Yanlarında, Silvan Elflerinden oluşan ve aralarında Mithrellas'ın da bulunduğu küçük bir maiyet vardı. Üçüncü Çağ'ın 1981 yılında Ak Dağlar'a varana kadar her şey yolunda gitti. Gruptakiler birbirinden ayrı düştü ve Amroth, Edhellond'a diğerlerinden çok önce ulaştı. Sevdiğini gemilerinde beklemeye karar verdi. Bir fırtına kopup gemiyi limandan açığa sürükleyince Amroth, yüzerek kıyıya dönme umuduyla denize atladı. Ancak sonunda Belegaer'in güçlü akıntılarına kapılıp boğuldu.
 
 ![](nimrodel/3.jpg)
 
-<53>Bu sırada Nimrodel, ona evini hatırlatan Gilrain Nehri'nin kıyısına yerleşmişti. Yıldızlarla aydınlanan derenin kenarında oturdu ve uzun bir süre uyudu. Uyandıktan sonra yolculuğuna devam etti, ancak Edhellond'da gemi bulamadı ve Amroth çoktan denizin dibinde ölmüştü.
+<53>Bu sırada Nimrodel, kendisine yurdunu hatırlatan Gilrain Nehri'nin kıyısına bir süreliğine yerleşmişti. Yıldızların aydınlattığı derenin kenarında oturdu ve uzun bir süre uyudu. Uyandıktan sonra yolculuğuna devam etti, ancak Edhellond'da gemi bulamadı; Amroth ise çoktan ölmüştü, denizin dibinde yatıyordu.
 
-<53>Edhellond'da gemi bulamayınca ve sevgilisi Amroth'un denizde boğulduğunu öğrenince, limandan ayrıldıktan sonra ne yaptığı bilinmemektedir. Kalp kırıklığından dolayı hayatını kaybetmiş olabilir.
+<53>Bundan sonra Nimrodel'in başına ne geldiği bilinmemektedir.
 
-# Şarkıda
+# Şarkılarda
 
 ---
 
-<53>Ölümünden yıllar sonra, Nimrodel Şarkısı Rivendell'deki ve kuzey Karanlık Orman'daki Elfler tarafından söyleniyordu. Legolas'a göre şarkı uzun ve hüzünlüydü.
+<53>Kayboluşundan yıllar sonra Nimrodel Şarkısı, Ayrıkvadi'deki ve Kuzey Kuyutorman'daki elfler tarafından söyleniyordu. Legolas'a göre şarkı uzun ve hüzünlüydü.
 
 # Etimoloji
 
 ---
 
-<53>Nimrodel, Sindarin'deki nim ("beyaz") öğesinden gelen "Beyaz Mağaranın Hanımefendisi" anlamına gelir. Bu isim, Amroth, Legolas ve Thranduil gibi diğer Sindarin isimleriyle birlikte Lemberin dilinden (sonradan Avarin veya Telerian) gelmektedir.
+<53>Nimrodel, "Ak Mağara'nın Hanımı" anlamına gelir ve Sindarin'deki nim ("ak") ögesinden türemiştir. Yüzüklerin Efendisi'nin Ek F bölümüne göre bu ad, Amroth gibi, muhtemelen Silvan kökenlidir ve Sindarin'e uyarlanmıştır.

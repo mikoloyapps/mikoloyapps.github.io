@@ -2,23 +2,23 @@
 
 #### Finwë e Míriel
 
-<53>**Míriel Therindë** o **Míriel Serindë** fu la prima moglie di Finwë, l'Alto Re dei Ñoldor, e la madre di Fëanor. I capelli di Míriel erano descritti come argentei, un colore insolito per un membro dei Ñoldor. Era abilissima nell'arte della tessitura e del ricamo, e per questo il suo amilessë (nome materno) era Þerindë, la Ricamatrice.
+<53>**Míriel Therindë** o **Míriel Serindë** fu la prima moglie di Finwë, il Re Supremo dei Noldor, e la madre di Fëanor. I capelli di Míriel erano descritti come argentei, un colore insolito tra i Noldor. Era abilissima nell'arte della tessitura e del ricamo, e per questo il suo amilessë (nome materno) era Þerindë, la Ricamatrice.
 
 # Storia
 ---
 
-<53>Míriel sposò Finwë durante il meriggio di Valinor e vissero a Tirion. Nel 1169 AA, Míriel diede alla luce un figlio, chiamato Curufinwë, che lei chiamò Fëanáro ("Spirito di Fuoco"). Dopo averlo dato alla luce non poté più vivere, e così desiderò morire, cosa che era impossibile perché, come Elfa, era immortale all'interno di Arda.
+<53>Míriel sposò Finwë in un momento imprecisato del Meriggio di Valinor e i due vissero a Tirion. Nel 1169 A.A. Míriel diede alla luce un figlio, chiamato Curufinwë, al quale lei diede il nome di Fëanáro ("Spirito di Fuoco"). Dopo il parto non fu più in grado di vivere e desiderò quindi morire, cosa mai udita prima tra gli Elfi di Aman.
 
 ![](miriel/2.jpg)
 
 #### Finwë accanto a sua moglie Míriel Serindë
 
-<53>Nel 1170 AA, si distese nei giardini dove il suo fëa lasciò pacificamente il suo corpo, ed ella entrò nelle Aule di Mandos: in sostanza, perse liberamente la volontà di vivere. Il suo corpo fu curato dalle ancelle di Estë e rimase preservato. La sua morte fu vista come un evento scioccante dai Valar; portò infine al secondo matrimonio di Finwë, e da lì alla Ribellione dei Ñoldor e al Primo Fratricidio.
+<53>Nel 1170 A.A. si distese nei giardini, dove il suo fëa si separò serenamente dal corpo, ed ella entrò nelle Aule di Mandos, abbandonando in sostanza, per libera scelta, la volontà di vivere. Il suo corpo fu accudito dalle ancelle di Estë e si conservò intatto. La sua morte fu per i Valar un evento sconvolgente; portò infine al secondo matrimonio di Finwë, e da lì alla Ribellione dei Noldor e al Primo Fratricidio.
 
-<53>Dopo che Finwë fu ucciso, a Míriel fu concesso il permesso di tornare in vita, dove entrò al servizio di Vairë; il suo compito è tessere tutte le gesta della Casata di Finwë nell'Arazzo del Tempo.
+<53>Dopo l'uccisione di Finwë, a Míriel fu concesso di tornare in vita, ed ella entrò al servizio di Vairë, con il compito di tessere tutte le gesta della Casa di Finwë nell'Arazzo del Tempo.
 
 # Etimologia
 
 ---
 
-<53>Míriel significa "Donna-gioiello" o forse "Figlia-gioiello", e il suo amilessë Þerindë "Ricamatrice". Serindë è una versione successiva del suo nome dopo i mutamenti nella lingua dei Noldor. Tuttavia, chiese che i suoi parenti continuassero a chiamarla Þerindë (Þ si pronuncia "th", quindi Therindë).
+<53>Míriel significa "Donna-gioiello" o forse "Figlia-gioiello", e il suo amilessë Þerindë significa "Ricamatrice". Serindë è una versione successiva del suo nome, dovuta ai mutamenti nella lingua dei Noldor. Ella chiese tuttavia ai suoi parenti di continuare a chiamarla Þerindë (Þ si pronuncia "th", quindi Therindë).

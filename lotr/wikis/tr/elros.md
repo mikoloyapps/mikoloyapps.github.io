@@ -2,16 +2,16 @@
 
 #### Ve Maglor onlara acıdı
 
-<53>Yarı-Elf **Elros**, diğer adıyla **Elros Tar-Minyatur**, Eärendil ve Elwing'in oğlu, Elrond'un kardeşi, Elladan, Elrohir ve Arwen Undómiel'in amcası ve Númenor'un ilk Kralıydı; uzak soyundan gelen Aragorn II Elessar'a uzanan bir krallar silsilesinin atasıydı. Kendi soyunun yarısını oluşturan Elflerle güçlü bir dostluğu vardı.
+<53>Yarımelf **Elros**, diğer adıyla **Elros Tar-Minyatur**, Eärendil ile Elwing'in oğlu, Elrond'un kardeşi, Elladan, Elrohir ve Arwen Undómiel'in amcası ve ilk Númenor Kralı'ydı; uzak torunu II. Aragorn Elessar'a uzanan krallar soyunun atasıydı. Kendi soyunun yarısını oluşturan elflerle güçlü bir dostluğu vardı.
 
 # Tarihçe
 ---
 
 ## **Birinci Çağ**
 
-<53>B.Ç. 532'de Elros, Arvernien'in Elf limanlarında doğdu. Onlar henüz çocukken Fëanor'un Oğulları Silmaril'i geri almak için limanlara saldırdılar ve Elros ile Elrond, Maglor ve Maedhros tarafından esir alındılar. Aynı sıralarda anneleri Elwing kendini ulu denize attı ve Orta Dünya'dan kayboldu.
+<53>Elros, Birinci Çağ'ın 532 yılında Arvernien'deki elf limanlarında doğdu. Onlar henüz çocukken Fëanor'un Oğulları Silmaril'i geri almak için limanlara saldırdı; Elros ile Elrond, Maglor ve Maedhros'a esir düştü. Aynı sıralarda anneleri Elwing kendini Büyük Deniz'e attı ve Orta Dünya'dan kayboldu.
 
-<53>O andan itibaren Elros ve kardeşi, Maglor tarafından büyütüldüler. Maglor yaptıklarından gurur duymadığı için her ikisi de sevgiyle yetiştirildiler. Elros ve Elrond'un Maglor'dan ne zaman ayrıldıkları, gerçekten ayrılıp ayrılmadıkları veya Morgoth'un gücünü sonsuza dek kıran Öfke Savaşı'na katılıp katılmadıkları hiçbir yerde anlatılmaz.
+<53>O günden sonra Elros'la kardeşini Maglor büyüttü. İkisi de sevgiyle yetiştirildi, çünkü Maglor yaptıklarından gurur duymuyordu. Elros ile Elrond'un Maglor'un yanından gerçekten ayrılıp ayrılmadıkları, ayrıldılarsa bunun ne zaman olduğu ya da Morgoth'un gücünü temelli kıran Gazap Savaşı'na katılıp katılmadıkları hiçbir yerde anlatılmaz.
 
 ## **İkinci Çağ**
 
@@ -19,18 +19,18 @@
 
 #### Elrond ve kardeşi Elros, Maglor ile birlikte
 
-<53>Nihayetinde Öfke Savaşı sona erdi. Elros ve Elrond Peredhil, yani Yarı-Elf oldukları ve Birinci Çağ'daki kahraman İnsan reislerinin soyu yalnızca bu ikisinde kaldığı için, Valar Elrond ve Elros'a hangi soya ait olacaklarını seçme hakkı verdi. Elros İnsan soyundan olmayı seçti ve bu nedenle ona büyük bir yaşam süresi bahşedildi. Eönwë sadık insanların arasına geldi ve onlara öğretti; onlara bilgelik, güç ve ölümlü ırktan olan diğer herkesten daha uzun bir ömür verdi, ancak yüce insanların hiçbiri Elros'un yaşına ulaşamadı. Onlar için ulu bir diyar hazırlandı; Orta Dünya'nın bir parçası değildi ama ondan tamamen de ayrı değildi. Bu diyar Númenor'du ve Elros onun ilk kralı olacaktı.
+<53>Sonunda Gazap Savaşı bitti. Elros ile Elrond Peredhil, yani Yarımelf oldukları ve Birinci Çağ'ın kahraman insan reislerinin soyu yalnızca bu ikisinde sürdüğü için, Valar onlara hangi soydan sayılacaklarını seçme hakkı tanıdı. Elros insan soyundan olmayı seçti ve bir insan olarak kendisine çok uzun bir ömür bahşedildi. Eönwë sadık insanların arasına gelip onları eğitti; onlara bilgelik, güç ve ölümlü soydan gelen başka herkesinkinden daha uzun bir ömür verdi, ancak yüce insanların hiçbiri Elros'un yaşına erişemedi. Onlar için büyük bir diyar hazırlandı; burası Orta Dünya'nın bir parçası değildi ama ondan bütünüyle ayrı da değildi. Bu diyar Númenor'du ve Elros onun ilk kralı olacaktı.
 
-<53>Númenor, Ossë tarafından denizin derinliklerinden yükseltilmiş, Aulë tarafından kurulmuş ve Yavanna tarafından zenginleştirilmişti. Elfler, Tol Eressëa'daki Avallonë'den çiçekler ve çeşmeler getirerek geldiler ve Númenor'da bahçeler yarattılar. Valar ona "Armağan Diyarı" anlamına gelen Andor adını verdi ve kendi halkı ona Batıeli (Westernessë) dedi, zira ölümlülerin yaşadığı tüm toprakların batısında yer alıyordu.
+<53>Númenor'u denizin derinliklerinden Ossë yükseltti, Aulë kurdu, Yavanna zenginleştirdi. Elfler, Tol Eressëa'daki Avallónë'den çiçekler ve çeşmeler getirdiler ve Númenor'da bahçeler yaptılar. Valar buraya "Armağan Ülkesi" anlamına gelen Andor adını verdi; kendi halkı ise ona Batıil dedi, çünkü ölümlülerin yaşadığı bütün toprakların batısında yer alıyordu.
 
-<53>90 yaşında Elros, Armenelos şehrinde Númenor tahtına çıktı ve burada Elros Tar-Minyatur olarak kaydedildi. Bir zamanlar büyük büyükbabası Thingol'ün kılıcı olan Aranrúth kılıcı, Barahir'in Yüzüğü ve Tuor'un Baltası Dramborleg, Númenor Krallarının yadigarları oldu. Hükümdarlığı sırasında Elros'un isimsiz ölümlü bir eşinden dört çocuğu oldu. Bunlar arasında üç oğul (Vardamir Nólimon, Manwendil ve Atanalcar) ve bir kız çocuğu (Tindómiel) vardı.
+<53>Elros 90 yaşında, Armenelos şehrinde Númenor tahtına çıktı ve adı burada Elros Tar-Minyatur olarak kayda geçti. Bir zamanlar büyük büyük dedesi Thingol'e ait olan Aranrúth adlı kılıç, Barahir'in Yüzüğü ve Tuor'un Baltası Dramborleg, Númenor Krallarının yadigârları oldu. Elros'un hükümdarlığı sırasında, adı belirtilmeyen ölümlü eşinden dört çocuğu oldu. Bunlar Vardamir Nólimon, Manwendil ve Atanalcar adlı üç oğul ile Tindómiel adlı bir kızdı.
 
-<53>Elros, Númenor'u 410 yıl yönettikten sonra İ.Ç. 442'de öldü.
+<53>Elros, Númenor'u 410 yıl yönettikten sonra İkinci Çağ'ın 442 yılında öldü.
 
 # Etimoloji
 
 ---
 
-<53>Elros, el ("Elf" veya "yıldız", birbirinin yerine kullanılabilir) ve ross ("köpük, serpinti") kelimelerinden türeyen, "Deniz Serpintisi Elfi" anlamına gelen Sindarin bir kelimeydi. Bu isim Quenya dilindeki Elerossë kelimesinden geliyordu.
+<53>Elros, Sindarin dilinde "Serpinti Elfi" anlamına gelen bir kelimeydi; el ("elf" veya "yıldız", birbirinin yerine kullanılabilir) ve ross ("köpük, serpinti") kelimelerinden oluşuyordu. Adın Quenya dilindeki biçimi Elerossë'ydi.
 
-<53>Tar-Minyatur, tar ("kral"), minya ("ilk") ve túrë ("efendi, lord") kelimelerinden türeyen, Yüce-Elf dilinde "Yüce İlk-hükümdar" anlamına gelen Quenya bir kelimeydi. Sonraları bu, birbirini izleyen Númenor Krallarının çoğunun kraliyet unvanlarını alma geleneği oldu.
+<53>Tar-Minyatur, Yüce Elf dilinde "Yüce İlk Hükümdar" anlamına gelen Quenya bir kelimeydi; tar- ("yüce"), minya ("ilk") ve -tur ("efendi, bey") ögelerinden oluşuyordu. Sonradan gelen Númenor Krallarının çoğu da krallık unvanını bu geleneğe uyarak aldı.

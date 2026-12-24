@@ -9,4 +9,4 @@
 
 #### Owain Arthur interpreta Durin IV ne Il Signore degli Anelli: Gli Anelli del Potere
 
-<53>Durin IV era il discendente dei tre re precedenti che portavano il nome di Durin, e come loro fu considerato da molti come la reincarnazione di Durin I, assomigliandogli molto nei modi e nell'aspetto. Portava l'anello del potere dato al suo antenato Durin III, e potrebbe aver regnato come re durante la Guerra dell'Ultima Alleanza.
+<53>Durin IV discendeva dai tre precedenti re di nome Durin e, come loro, era ritenuto da molti la reincarnazione di Durin I, al quale somigliava moltissimo nei modi e nell'aspetto. Portava l'Anello del Potere donato al suo antenato Durin III, e forse era lui a regnare durante la Guerra dell'Ultima Alleanza.

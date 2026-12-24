@@ -1,62 +1,62 @@
 ![](nazgul/1.jpg)
 
-> *"Nove ele deu aos Homens Mortais, orgulhosos e grandes, e assim os enredou. Há muito tempo eles caíram sob o domínio do Um, e tornaram-se Espectros do Anel, sombras sob a sua grande Sombra, os seus servos mais terríveis. Há muito tempo. Faz muitos anos que os Nove andam pelo mundo. Mas quem sabe? À medida que a Sombra cresce mais uma vez, eles também podem andar novamente."*
->> \- Gandalf explicando os Nazgûl a Frodo
+> *"Nove ele deu aos homens mortais, orgulhosos e poderosos, e assim os enredou. Há muito tempo caíram sob o domínio do Um, e tornaram-se Espectros do Anel, sombras sob sua grande Sombra, seus servos mais terríveis. Há muito tempo. Faz muitos anos que os Nove não andam pelo mundo. Mas quem sabe? Agora que a Sombra cresce mais uma vez, eles também podem voltar a andar."*
+>> \- Gandalf explicando a Frodo o que são os Nazgûl
 
-<53>Os **Nazgûl** (Língua Negra para **"Espectros do Anel"**) ou **Úlairi**, também conhecidos como os **Cavaleiros Negros** ou simplesmente **Os Nove**, eram os temidos servos do anel do Senhor Escuro Sauron na Terra-média ao longo da Segunda e Terceira Eras, que nos anos posteriores da Terceira Era habitaram em Minas Morgul e Dol Guldur.
+<53>Os **Nazgûl** (**"Espectros do Anel"** na Língua Negra) ou **Úlairi**, também conhecidos como os **Cavaleiros Negros** ou simplesmente **os Nove**, eram os temidos servos do anel do Senhor do Escuro, Sauron, na Terra-média ao longo da Segunda e da Terceira Eras, e nos anos posteriores da Terceira Era habitaram em Minas Morgul e Dol Guldur.
 
 # História
 ---
 
 ![](nazgul/2.jpg)
 
-#### Reis dos Homens com os seus Anéis do Poder, como visto em O Senhor dos Anéis
+#### Reis dos homens com seus Anéis de Poder, como vistos em O Senhor dos Anéis
 
-<53>Dezanove Anéis do Poder foram feitos em Eregion, forjados por Celebrimbor. Estes foram trancados num dos cofres de Eregion, mas todos foram capturados por Sauron. Ele deu nove deles a grandes senhores e guerreiros dos Homens, incluindo três Númenorianos e um rei Oriental. Sauron conseguiu corromper os poderosos Nove através do seu domínio sobre os anéis. Estes Nove usaram os anéis para alcançar grande poder, riqueza e prestígio em vida, mas com o passar do tempo os Anéis continuaram a exercer uma influência corruptora. Os Anéis eventualmente tornaram os seus portadores invisíveis para todos, exceto para aqueles que podiam ver o mundo dos espectros, e escravizaram-nos à vontade de Sauron. As suas vidas e os seus poderes tornaram-se ligados aos de Sauron através do Anel Único; à medida que Sauron crescia ou diminuía, também o faziam os Nazgûl.
+<53>Dezenove Anéis de Poder foram feitos em Eregion, forjados por Celebrimbor. Eles foram trancados em um dos cofres de Eregion, mas dezesseis deles foram tomados por Sauron. Ele deu nove a grandes senhores e guerreiros dos homens, entre eles três númenorianos e um rei oriental. Sauron conseguiu corromper os poderosos Nove por meio de seu domínio sobre os anéis. Esses Nove usaram os anéis para alcançar grande poder, riqueza e prestígio em vida, mas, com o passar do tempo, os Anéis continuaram a exercer uma influência corruptora. Por fim, os Anéis tornaram seus portadores invisíveis para todos, exceto para aqueles que podiam enxergar o mundo dos espectros, e os escravizaram à vontade de Sauron. Suas vidas e seus poderes ficaram ligados aos de Sauron por meio do Um Anel; conforme Sauron crescia ou diminuía, o mesmo acontecia com os Nazgûl.
 
-<53>Três dos Espectros do Anel podem ter estado entre os primeiros e mais poderosos Númenorianos a serem corrompidos por Sauron, mil anos antes da Queda: eles reverenciavam Sauron e ficaram enredados nos seus desígnios devido à sua luxúria por poder ou conhecimento.
+<53>Três dos Espectros do Anel podem ter estado entre os primeiros e mais poderosos númenorianos corrompidos por Sauron, mil anos antes da Queda: eles reverenciavam Sauron e foram enredados em seus desígnios por causa de sua sede de poder ou de conhecimento.
 
-<53>Apenas dois dos Nove foram nomeados: o Rei Bruxo de Angmar e Khamûl, o Oriental.
+<53>Apenas dois dos Nove chegaram a ser nomeados: o Rei dos Bruxos de Angmar e Khamûl, o Oriental.
 
 ![](nazgul/3.jpg)
 
-<53>Os Nove foram observados pela primeira vez por volta de 2251 da Segunda Era, e logo se tornaram os servos principais de Sauron. Apesar do seu grande poder e posição como instrumentos da vontade de Sauron, não se sabe muito sobre as suas atividades durante a Segunda Era. Eles foram temporariamente dispersos após a queda de Sauron em 3434 da S.E. na Guerra da Última Aliança. Embora não fossem mais capazes de manter a forma física, tal como Sauron após perder o Anel Único, tanto os Nazgûl quanto Sauron foram capazes de durar enquanto o Anel sobrevivesse.
+<53>Os Nove foram observados pela primeira vez por volta do ano 2251 da Segunda Era, e logo se tornaram os principais servos de Sauron. Apesar de seu grande poder e de sua posição como instrumentos da vontade de Sauron, não se sabe muito sobre suas atividades durante a Segunda Era. Eles foram temporariamente dispersos após a queda de Sauron em 3441 S.E., na Guerra da Última Aliança. Embora já não conseguissem manter uma forma física, tal como Sauron após perder o Um Anel, tanto os Nazgûl quanto Sauron puderam perdurar enquanto o Anel existisse.
 
-## **O Regresso dos Nazgûl**
+## **Retorno dos Nazgûl**
 
 ![](nazgul/4.jpg)
 
-#### A verdadeira aparência morta-viva do Rei Bruxo como retratada nos filmes de Peter Jackson
+#### A verdadeira aparência de morto-vivo do Rei dos Bruxos, como retratada nos filmes de Peter Jackson
 
-<53>Os Nazgûl ressurgiram por volta de 1300 da Terceira Era, quando Sauron finalmente começou a tomar forma após a sua derrota nas mãos da Última Aliança. Foi por volta desta época que o Rei Bruxo se estabeleceu em Angmar (ganhando assim o seu título) e começou a lançar ataques contra o reino vizinho de Arnor, que se tinha fragmentado em três reinos menores. O seu primeiro alvo foi o reino de Rhudaur. Após submeter Rhudaur e substituir o rei Dúnedain por um dos nativos Homens das Colinas, no ano 1356 da T.E., o Rei Bruxo moveu-se contra Arthedain, resultando na morte do Rei Argeleb I.
+<53>Os Nazgûl ressurgiram por volta do ano 1300 da Terceira Era, quando Sauron finalmente começou a tomar forma após sua derrota nas mãos da Última Aliança. Foi por volta dessa época que o Rei dos Bruxos se estabeleceu em Angmar (ganhando assim seu título) e começou a lançar ataques contra o reino vizinho de Arnor, que havia se fragmentado em três reinos menores. Seu primeiro alvo foi o reino de Rhudaur. Após aliciar Rhudaur e substituir o rei Dúnedain por um dos homens das colinas nativos, no ano 1356 T.E. o Rei dos Bruxos avançou contra Arthedain, o que resultou na morte do Rei Argeleb I.
 
-<53>Mas Arthedain ainda não estava derrotado, e conseguiu manter uma linha de defesa ao longo das Colinas do Vento. Em 1409 da T.E. veio o ataque a Cardolan. Também durante este tempo, as forças do Rei Bruxo queimaram e destruíram a torre de vigia de Amon Sûl. Após a queda de Cardolan, o avanço de Angmar foi retardado pela resistência dos Elfos de Lindon, Lothlórien e Rivendell. Por volta de 1974 da T.E., Angmar atacou novamente e capturou Fornost, a capital de Arthedain, e com isso, o último reino de Arnor foi destruído.
+<53>Mas Arthedain ainda não estava derrotado, e conseguiu manter uma linha de defesa ao longo das Colinas do Vento. Em 1409 T.E. veio o ataque a Cardolan. Também nessa época, as forças do Rei dos Bruxos queimaram e destruíram a torre de vigia de Amon Sûl. Após a queda de Cardolan, o avanço de Angmar foi retardado pela resistência dos elfos de Lindon, Lothlórien e Valfenda. Em 1974 T.E., Angmar já havia atacado de novo e capturado Fornost, a capital de Arthedain, e com isso o último reino de Arnor foi destruído.
 
 ![](nazgul/6.jpg)
 
-#### O Rei Bruxo, Senhor dos Nazgûl, como visto em O Senhor dos Anéis: O Regresso do Rei
+#### O Rei dos Bruxos, Senhor dos Nazgûl, como visto em O Senhor dos Anéis: O Retorno do Rei
 
-<53>Um ano depois, Eärnur, príncipe de Gondor, chegou com a intenção de ajudar Arthedain. No entanto, Eärnur chegou tarde demais para ajudar na defesa dos territórios de Arnor, e o seu exército procurou vingança contra o Rei Bruxo em vez disso. As suas forças marcharam contra os exércitos do Rei Bruxo e destruíram-nos completamente durante a Batalha de Fornost. Com a destruição das suas forças e a sua tarefa no norte completa, o Rei Bruxo fugiu. Apesar da aniquilação completa de Angmar, a campanha foi considerada um sucesso tremendo por Sauron: os territórios anteriormente ocupados por Arnor tornaram-se essencialmente regiões selvagens, e os restantes Guardiões Dúnedain do Norte não eram ameaça para os planos de Sauron.
+<53>Um ano depois, Eärnur, príncipe de Gondor, chegou com a intenção de ajudar Arthedain. No entanto, Eärnur chegou tarde demais para ajudar na defesa dos territórios de Arnor, e seu exército buscou então vingança contra o Rei dos Bruxos. Suas forças marcharam contra os exércitos do Rei dos Bruxos e os destruíram completamente durante a Batalha de Fornost. Com suas forças destruídas e sua tarefa no norte concluída, o Rei dos Bruxos fugiu. Apesar da aniquilação completa de Angmar, a campanha foi considerada um enorme sucesso por Sauron: os territórios antes ocupados por Arnor tornaram-se praticamente regiões selvagens, e os Dúnedain que restavam, os Guardiões do Norte, não eram ameaça aos planos de Sauron.
 
-<53>Por volta de 1980 da T.E., a vigia de Gondor sobre Mordor falhou e o Rei Bruxo pôde regressar para lá e reunir os outros oito Nazgûl. No ano 2000 da T.E. eles atacaram e, após um cerco de dois anos, conquistaram a cidade de Minas Ithil (que então se tornou conhecida como Minas Morgul), adquirindo um palantír para o Senhor Escuro no processo. Foi de Minas Morgul que os Nove dirigiram a reconstrução dos exércitos de Sauron e a preparação de Mordor para o regresso do seu mestre. Em 2942 da T.E., Sauron regressou a Mordor, declarando-se abertamente em 2951 da T.E. Enviou três dos Nazgûl para reocupar a sua fortaleza de Dol Guldur na Floresta das Trevas. Eram liderados por Khamûl, o segundo mais poderoso dos Nazgûl atrás do Rei Bruxo.
+<53>Em 1980 T.E., a vigilância de Gondor sobre Mordor já havia falhado, e o Rei dos Bruxos pôde retornar para lá e reunir os outros oito Nazgûl. No ano 2000 T.E. eles atacaram e, após um cerco de dois anos, conquistaram a cidade de Minas Ithil (que então passou a ser conhecida como Minas Morgul), obtendo com isso uma palantír para o Senhor do Escuro. Foi de Minas Morgul que os Nove dirigiram a reconstrução dos exércitos de Sauron e a preparação de Mordor para o retorno de seu mestre. Em 2942 T.E., Sauron retornou a Mordor, declarando-se abertamente em 2951 T.E. Ele enviou três dos Nazgûl para reocupar sua fortaleza de Dol Guldur, na Floresta das Trevas. Eram liderados por Khamûl, o segundo mais poderoso dos Nazgûl, superado apenas pelo Rei dos Bruxos.
 
-## **A Caçada ao Anel**
+## **Caçada ao Anel**
 
-## Procura pelo Shire
+## Busca pelo Condado
 
 ![](nazgul/5.jpg)
 
 #### Os Nove deixando Minas Morgul
 
-<53>Alguns anos antes da Guerra do Anel, Gollum, um Stoor que outrora possuiu o Anel Único, foi capturado e torturado em Mordor. Através dele, Sauron soube o nome de família do portador do Anel e o facto de ele viver numa terra chamada Shire. Sauron não perdeu tempo a tentar capturar o Anel, enviando todos os Nove para o recuperar a 1 de julho de 3018 da T.E. Gollum tinha afirmado que a pátria dos Halflings ficava nos Vales do Anduin. Com esta informação, depois de Mordor ter capturado a Osgiliath oriental aos Homens de Gondor, os Nazgûl atravessaram secretamente à noite e passaram por Anórien, subindo o Vale do Entwash, e entrando no Wold, de forma relativamente despercebida. Chegaram à margem oeste do Anduin, a norte de Sarn Gebir, e receberam cavalos e roupas a 17 de julho. A 22 de julho, encontraram os Nazgûl de Dol Guldur no Campo de Celebrant. Através deles souberam que nenhuns halflings viviam nos Vales do Anduin há muitos anos e que Gollum, tendo sido recapturado pelos Orcs de Sauron, lhes tinha escapado, assim como aos Elfos da Floresta. No entanto, não sabendo o que mais fazer, continuaram a cavalgar para norte na terra entre Lothlórien e as Montanhas Nevoentas, mas falharam em aprender qualquer coisa e regressaram para sul. No seu regresso ao Wold em setembro, mensageiros de Barad-dûr deram-lhes terríveis ameaças de Sauron, e também notícias de que Saruman poderia ter a localização do Shire. Conforme ordenado por Sauron, cavalgaram para Isengard abertamente através de Rohan a grande velocidade, fazendo com que muitos fugissem aterrorizados.
+<53>Alguns anos antes da Guerra do Anel, Gollum, um Grado que outrora havia possuído o Um Anel, foi capturado e torturado em Mordor. Por meio dele, Sauron descobriu o sobrenome do portador do Anel e o fato de que ele vivia em uma terra chamada Condado. Sauron não perdeu tempo em tentar capturar o Anel, enviando todos os Nove para recuperá-lo em 1º de julho de 3018 T.E. Gollum havia afirmado que a terra natal dos Pequenos ficava nos Vales do Anduin. Com base nessa informação, depois que Mordor tomou dos homens de Gondor a parte leste de Osgiliath, os Nazgûl atravessaram o rio em segredo, à noite, passaram por Anórien, subiram o Vale do Entágua e entraram no Descampado, relativamente despercebidos. Chegaram à margem oeste do Anduin, ao norte de Sarn Gebir, e receberam cavalos e roupas em 17 de julho. Em 22 de julho, encontraram os Nazgûl de Dol Guldur no Campo de Celebrant. Deles souberam que nenhum Pequeno vivia nos Vales do Anduin havia muitos anos e que Gollum, recapturado pelos orcs de Sauron, havia escapado deles e dos elfos da floresta. No entanto, por falta de plano melhor, continuaram cavalgando para o norte, na região entre Lothlórien e as Montanhas Sombrias, mas não conseguiram descobrir nada e voltaram para o sul. Quando retornaram ao Descampado, em setembro, mensageiros de Barad-dûr lhes trouxeram terríveis ameaças de Sauron, e também a notícia de que Saruman talvez soubesse a localização do Condado. Por ordem de Sauron, cavalgaram abertamente até Isengard, atravessando Rohan a grande velocidade e fazendo com que muitos fugissem aterrorizados.
 
 ![](nazgul/8.jpg)
 
 #### Os Nove atravessando o Vau do Bruinen
 
-<53>Quando chegaram a Isengard dois dias após a fuga de Gandalf, Saruman fechou os portões e usou a sua voz para afirmar que não tinha o Anel nem conhecimento da sua localização, mas que Gandalf sabia onde ele estava. Os cavaleiros começaram então a perseguir Gandalf em Rohan, onde encontraram e interrogaram Gríma Língua de Cobra. Com ele souberam a localização do Shire, mas deixaram-no ir tanto pelo seu medo deles como pela sua capacidade de fazer mais mal contra Saruman. Outro relato afirma que ele só percebeu a fuga de Gandalf assim que os Cavaleiros chegaram e desejou pedir-lhe perdão. Saruman revelou a localização do Shire com ódio, alegando que Gandalf tinha sido forçado a dizer-lhe.
+<53>Quando chegaram a Isengard, dois dias após a fuga de Gandalf, Saruman fechou os portões e usou sua voz para afirmar que não tinha o Anel nem sabia de sua localização, mas que Gandalf sabia onde ele estava. Os cavaleiros começaram então a perseguir Gandalf em Rohan, onde encontraram e interrogaram Gríma Língua de Cobra. Dele souberam a localização do Condado, mas o deixaram ir, tanto pelo medo que ele tinha deles quanto por sua capacidade de causar ainda mais mal a Saruman. Outro relato afirma que Saruman só percebeu a fuga de Gandalf quando os Cavaleiros chegaram e ele quis pedir perdão ao outro mago. Por ódio, Saruman revelou a localização do Condado, alegando que Gandalf havia sido forçado a lhe contar.
 
-<53>Em todos os relatos, dividiram-se em pares, depois atravessaram o Isen e cavalgaram para norte através das terras desoladas de Enedwaith. Perto de Tharbad, capturaram um espião de Saruman que estava a comprar mercadorias aos Bracegirdle e tinha mapas detalhados e notas de pessoas importantes. Este espião enviaram para Bree como seu próprio agente. Atravessaram o Greyflood nos vaus de Tharbad. Quando chegaram a Sarn Ford a 22 de setembro, os Guardiões que guardavam o vau sabiam que não podiam derrotar os Nazgûl. Alguns fugiram para avisar Aragorn na Grande Estrada de Leste, mas foram perseguidos e mortos ou afugentados, e os poucos que restaram foram logo mortos durante a noite. O Rei Bruxo enviou 4 cavaleiros para o Shire, com Khamûl indo direto para Hobbiton. Fez um acampamento em Andrath e enviou vários cavaleiros para patrulhar as fronteiras orientais, e ele próprio foi para os Carris dos Túmulos por alguns dias e despertou as criaturas tumulares e outras criaturas malignas ali e na Floresta Velha.
+<53>Em todos os relatos, eles se dividiram em duplas, depois atravessaram o Isen e cavalgaram para o norte pelas terras ermas de Enedwaith. Perto de Tharbad, capturaram um espião de Saruman que estava comprando mercadorias dos Justa-correias e tinha mapas detalhados e anotações sobre pessoas importantes. Enviaram esse espião a Bri como agente deles próprios. Atravessaram o Rio Cinzento nos vaus de Tharbad. Quando chegaram ao Vau Sarn, em 22 de setembro, os Guardiões que protegiam o vau sabiam que não podiam derrotar os Nazgûl. Alguns fugiram para avisar Aragorn na Grande Estrada Leste, mas foram perseguidos e mortos ou afugentados, e os poucos que restaram logo foram mortos durante a noite. O Rei dos Bruxos enviou 4 cavaleiros para o Condado, com Khamûl seguindo direto para a Vila dos Hobbits. O próprio Rei dos Bruxos montou acampamento em Andrath, enviou vários cavaleiros para patrulhar as fronteiras do leste e foi passar alguns dias nas Colinas dos Túmulos, despertando as criaturas tumulares e outros seres malignos dali e da Floresta Velha.
 
 ## Caçada a Frodo
 
@@ -64,19 +64,19 @@
 
 #### Um Nazgûl
 
-<53>Depois de procurar por Frodo Bolseiro, um dos Nove, Khamûl, o Oriental, teve o seu primeiro encontro com ele na estrada para Stock. Enquanto Frodo e os seus amigos, Samwise Gamgi, Meriadoc Brandebaque e Peregrin Took, apanhavam a balsa de Bucklebury para chegar a Crickhollow, Khamûl, que por pouco os tinha perdido, foi forçado a dar a volta para a Ponte do Brandywine em vez disso. Pouco depois disto, três Nazgûl chegaram à nova casa de Frodo em Crickhollow, mas encontraram-na deserta. Pouco depois, o toque de trompa de Buckland soou e os Espectros do Anel retiraram-se.
+<53>Depois de procurar por Frodo Bolseiro, um dos Nove, Khamûl, o Oriental, teve seu primeiro encontro com ele na estrada para Tronco. Como Frodo e seus amigos, Samwise Gamgi, Meriadoc Brandebuque e Peregrin Tûk, pegaram a Balsa de Buqueburgo para chegar a Cricôncavo, Khamûl, que por pouco não os alcançou, foi forçado a dar a volta pela Ponte do Brandevin. Pouco depois disso, três Nazgûl chegaram à nova casa de Frodo em Cricôncavo, mas a encontraram deserta. Logo em seguida, soou o Toque de Trompa da Terra dos Buques, e os Espectros do Anel se retiraram.
 
-<53>Embora Frodo já tivesse partido para Bree quando os Nove chegaram, logo receberam informações sobre o paradeiro de Frodo através de Bill Ferny, um espião de Saruman. Consequentemente, os Nazgûl atacaram a aldeia de Bree, onde Frodo estava localizado. No entanto, durante o tempo que os Nazgûl levaram para chegar a Bree, Frodo e companhia, felizmente, encontraram o próprio Aragorn, que tinha sido pedido por Gandalf para vigiar os hobbits e ajudá-los se pudesse.
+<53>Embora Frodo já tivesse partido para Bri quando os Nove chegaram, eles logo receberam informações sobre o paradeiro de Frodo de Bill Samambaia, um espião de Saruman. Em consequência, os Nazgûl atacaram a aldeia de Bri, onde Frodo se encontrava. No entanto, durante o tempo que os Nazgûl levaram para chegar a Bri, Frodo e seus companheiros felizmente encontraram o próprio Aragorn, a quem Gandalf havia pedido que ficasse atento aos hobbits e os ajudasse se pudesse.
 
 ## Topo do Vento
 
 ![](nazgul/7.jpg)
 
-#### Cinco Nazgûl confrontando os quatro Hobbits no Topo do Vento
+#### Cinco Nazgûl confrontando os quatro hobbits no Topo do Vento
 
-<53>Incapazes de encontrar os Hobbits, os Nove deixaram Bree; na colina do Topo do Vento, vários dias depois, encontraram Gandalf, o Cinzento, que estava a explorar as proximidades no seu caminho para Rivendell para se encontrar com Frodo. Uma batalha que durou a noite toda começou no Topo do Vento entre eles e Gandalf. Embora Gandalf tenha conseguido escapar, quatro dos Nove perseguiram-no, enquanto os outros cinco permaneceram perto do Topo do Vento.
+<53>Incapazes de encontrar os hobbits, os Nove deixaram Bri; vários dias depois, na colina do Topo do Vento, encontraram Gandalf, o Cinzento, que explorava as proximidades a caminho de Valfenda, onde se encontraria com Frodo. No Topo do Vento começou uma batalha entre eles e Gandalf que durou a noite toda. Embora Gandalf tenha conseguido escapar, quatro dos Nove o perseguiram, enquanto os outros cinco permaneceram perto do Topo do Vento.
 
-<53>Vários dias depois, Aragorn, Frodo, Sam, Pippin e Merry acamparam na base da colina. Descobrindo-os, os cinco Nazgûl atacaram o grupo. Ao confrontarem os quatro Hobbits, Frodo colocou o Anel e tentou resistir aos Nazgûl. O seu líder, o Rei Bruxo de Angmar, percebendo a loucura do hobbit, esfaqueou Frodo com uma faca de Morgul, mas os Nazgûl logo fugiram quando Aragorn chegou, empunhando archotes de fogo.
+<53>Vários dias depois, Aragorn, Frodo, Sam, Pippin e Merry acamparam na base da colina. Ao descobri-los, os cinco Nazgûl atacaram o grupo. Quando confrontaram os quatro hobbits, Frodo colocou o Anel e tentou resistir aos Nazgûl. O líder deles, o Rei dos Bruxos de Angmar, percebendo a insensatez do hobbit, apunhalou Frodo com uma faca de Morgul, mas os Nazgûl logo fugiram quando Aragorn chegou, brandindo tições acesos.
 
 ## O Vau do Bruinen
 
@@ -84,27 +84,27 @@
 
 #### Os Nazgûl em Dol Guldur
 
-> *"Voltem! Voltem! Para Mordor nós vos levaremos!"*
->> \- A Irmandade do Anel
+> *"Volte! Volte! Para Mordor vamos levá-lo!"*
+>> \- A Sociedade do Anel
 
-<53>Com Frodo ferido, Aragorn e os Hobbits apressaram-se para Rivendell sabendo que os Espectros do Anel os perseguiam. O Elfo Glorfindel afugentou os quatro que perseguiam Gandalf da Última Ponte e depois encontrou os Hobbits e Aragorn. Levando Frodo no seu cavalo branco, Asfaloth, dirigiram-se a Rivendell a grande velocidade. Reagrupando-se, os Nazgûl perseguiram-no e a Frodo até chegarem ao Vau do Bruinen, onde os Nove exigiram que Frodo lhes desse o Anel. Frodo recusou e desafiou-os. Provocados, os Nazgûl atravessaram o rio para tomar o Anel pela força. No entanto, por ordem de Elrond, as águas do Bruinen subiram, formando uma grande onda e varrendo os Nove, matando os seus cavalos e tornando-os sem forma. Isto adiou a sua caçada ao Anel, e eles voltaram a pé para Mordor.
+<53>Com Frodo ferido, Aragorn e os hobbits apressaram-se rumo a Valfenda, sabendo que Espectros do Anel os perseguiam. O elfo Glorfindel expulsou três dos Nazgûl da Última Ponte e depois encontrou os hobbits e Aragorn. Pondo Frodo em seu cavalo branco, Asfaloth, ele os conduziu em direção a Valfenda a grande velocidade. Reagrupando-se, os Nazgûl perseguiram Frodo até ele chegar ao Vau do Bruinen, onde os Nove exigiram que Frodo lhes desse o Anel. Frodo se recusou e os desafiou. Provocados, os Nazgûl entraram no rio para tomar o Anel à força. No entanto, por ordem de Elrond, as águas do Bruinen subiram, formando uma grande onda que arrastou os Nove, matando seus cavalos e deixando-os sem forma. Isso adiou sua caçada ao Anel, e eles voltaram a pé para Mordor.
 
 ## **Guerra do Anel**
 
 ![](nazgul/9.jpg)
 
-#### Gandalf confrontado pelo Rei Bruxo
+#### Gandalf confrontado pelo Rei dos Bruxos
 
-> *"Não te metas entre o Nazgûl e a sua prey! Ou ele não te matará na tua vez. Ele levar-te-á para as casas de lamentação, além de toda a escuridão, onde a tua carne será devorada, e a tua mente definhada será deixada nua para o Olho Sem Pálpebra."*
->> \- O Rei Bruxo em O Regresso do Rei
+> *"Não te metas entre o Nazgûl e sua presa! Ou ele não te matará na tua vez. Ele te levará embora para as casas de lamentação, além de toda a escuridão, onde tua carne será devorada, e tua mente murcha será deixada nua diante do Olho sem Pálpebras."*
+>> \- O Rei dos Bruxos em O Retorno do Rei
 
-<53>Regressando a Mordor em completo fracasso, os Nazgûl foram forçados a abandonar a sua caçada ao Anel. Neste ponto, os Nove receberam novas montarias para substituir os seus cavalos: Bestas Cruéis. Uma destas foi abatida por uma seta de Legolas perto de Sarn Gebir. Um Nazgûl circulou sobre Frodo e Sam enquanto atravessavam os Pântanos Mortos. Os Nazgûl passaram sobre a terra desolada diante de Mordor três vezes, fazendo Gollum temer que eles soubessem sobre o anel.
+<53>Voltando a Mordor em completo fracasso, os Nazgûl foram forçados a abandonar sua caçada ao Anel. Nesse momento, os Nove receberam novas montarias para substituir seus cavalos: bestas cruéis. Uma delas foi abatida por uma flecha de Legolas perto de Sarn Gebir. Um Nazgûl voou em círculos sobre Frodo e Sam enquanto eles atravessavam os Pântanos Mortos. Por três vezes, Nazgûl passaram sobre a terra desolada diante de Mordor, fazendo Gollum temer que eles soubessem do Anel.
 
-<53>Depois de Peregrin Took olhar para o palantír de Orthanc após a Destruição de Isengard, Sauron enviou um dos Nazgûl para Orthanc para ver o que Saruman estava a fazer. Este mesmo Nazgûl ou possivelmente outro voou então para Edoras, pousando em Meduseld e fazendo com que Gandalf ordenasse que a convocação de Rohan fosse movida para Dunharrow.
+<53>Antes mesmo de Peregrin Tûk olhar na palantír de Orthanc, após a Destruição de Isengard, Sauron enviou um dos Nazgûl a Orthanc para ver o que Saruman estava fazendo. Esse mesmo Nazgûl, ou possivelmente outro, voou então até Edoras, dando um rasante sobre Meduseld e levando Gandalf a ordenar que a reunião das tropas de Rohan fosse transferida para o Templo da Colina.
 
-<53>Com a sua nova montaria, o Rei Bruxo atacou a cidade em ruínas de Osgiliath com um exército de Orcs e assegurou-a. Depois disto, lançou um assalto a Minas Tirith, liderando as forças de Sauron durante o Cerco de Gondor e a Batalha dos Campos do Pelennor. Durante a batalha, o Rei Bruxo confrontou Gandalf, o Branco, ao tentar entrar na cidade. No entanto, antes que o Rei Bruxo pudesse travar batalha com Gandalf, as forças de Rohan chegaram, fazendo-o partir imediatamente.
+<53>Com sua nova montaria, o Rei dos Bruxos atacou a cidade em ruínas de Osgiliath com um exército de orcs e garantiu o controle dela. Depois disso, lançou um ataque a Minas Tirith, liderando as forças de Sauron durante o Cerco de Gondor e a Batalha dos Campos de Pelennor. Durante a batalha, o Rei dos Bruxos confrontou Gandalf, o Branco, ao tentar entrar na cidade. No entanto, antes que o Rei dos Bruxos pudesse travar combate com Gandalf, as forças de Rohan chegaram, fazendo-o partir imediatamente.
 
-<53>Algumas horas depois, o Rei Bruxo atacou o Rei Théoden no campo de batalha. Enquanto Théoden era esmagado pelo seu cavalo Snowmane, o Senhor dos Nazgûl preparou-se para o acabar. No entanto, Éowyn e Meriadoc Brandebaque encontraram-nos no campo, e ela confrontou o Rei Bruxo. Éowyn matou a sua montura alada, e o Rei Bruxo atacou-a com a sua maça. Ferindo o seu braço, ele preparou-se para a matar antes de Meriadoc esfaquear a sua perna por trás com a sua faca dos Túmulos, de fabrico de Westernesse. Com isto o Rei Bruxo gritou de dor e Éowyn cravou a sua espada na sua coroa e corpo, matando-o e cumprindo a profecia de Glorfindel.
+<53>Algumas horas depois, o Rei dos Bruxos atacou o Rei Théoden no campo de batalha. Com Théoden esmagado por seu cavalo, Snawmana, o Senhor dos Nazgûl preparou-se para acabar com ele. No entanto, Éowyn e Meriadoc Brandebuque os encontraram no campo, e ela confrontou o Rei dos Bruxos. Éowyn matou a montaria alada dele, e o Rei dos Bruxos a atacou com sua maça. Depois de ferir o braço dela, ele se preparava para matá-la quando Meriadoc lhe golpeou a perna por trás com sua lâmina tumular, feita em Ponente. Com isso, o Rei dos Bruxos gritou de dor, e Éowyn cravou a espada entre a coroa e o manto dele, matando-o e cumprindo a profecia de Glorfindel.
 
 ## Batalha do Morannon e Derrota
 
@@ -112,59 +112,63 @@
 
 #### Nazgûl apanhados na tempestade de fogo e destruídos
 
-<53>Durante a Batalha do Portão Negro, os restantes oito Nazgûl, montados em Bestas Cruéis, atacaram o Exército do Oeste. Eventualmente, porém, os Nazgûl foram confrontados pelas Águias, lideradas por Gwaihir.
+<53>Durante a Batalha do Portão Negro, os oito Nazgûl restantes, montados em bestas cruéis, atacaram o Exército do Oeste. Por fim, porém, os Nazgûl foram confrontados pelas águias, lideradas por Gwaihir.
 
-<53>Simultaneamente, Frodo Bolseiro reivindicou o Anel para si perto dos fogos do Monte da Perdição. Sauron imediatamente se apercebeu dele, assim como da sua própria loucura. Enraivecido e frenético, Sauron ordenou aos Nazgûl que voassem com toda a velocidade possível para o Monte da Perdição e apreendessem o Anel.
+<53>Ao mesmo tempo, Frodo Bolseiro reivindicou o Anel para si perto dos fogos da Montanha da Perdição. Sauron imediatamente se deu conta da presença dele, assim como da própria insensatez. Enfurecido e desesperado, Sauron ordenou aos Nazgûl que voassem o mais rápido possível até a Montanha da Perdição e se apoderassem do Anel.
 
-<53>No entanto, os Nazgûl falharam; o Anel foi lançado nos fogos do Monte da Perdição quando Gollum mordeu o dedo de Frodo e caiu acidentalmente ele próprio nas Fendas da Perdição, levando o anel. Sauron foi imediatamente derrotado pela perda do Anel, o Monte da Perdição entrou em erupção e todos os oito Nazgûl foram destruídos. As suas montarias foram destruídas na erupção enquanto a sua forma e poder se dissiparam para sempre com o fim do poder dos Anéis.
+<53>No entanto, os Nazgûl falharam; o Anel foi lançado nos fogos da Montanha da Perdição quando Gollum arrancou o dedo de Frodo com uma mordida e, por acidente, caiu ele próprio nas Fendas da Perdição, levando o Anel. Sauron foi imediatamente derrotado pela perda do Anel, a Montanha da Perdição entrou em erupção e todos os oito Nazgûl foram destruídos. Suas montarias foram destruídas na erupção, enquanto sua forma e seu poder se dissiparam para sempre com o fim do poder dos Anéis.
 
 # Armas e habilidades
+
 ---
 
 ![](nazgul/11.jpg)
 
-#### O Rei Bruxo
+#### O Rei dos Bruxos
 
-> *"Impedir-me? Tu, tolo. Nenhum homem vivo pode impedir-me!"*
->> \- O Rei Bruxo em O Regresso do Rei
+> *"Impedir-me? Tu és tolo. Nenhum homem vivo pode me impedir!"*
+>> \- O Rei dos Bruxos em O Retorno do Rei
 
-<53>Os Nazgûl eram sustentados pelo poder de Sauron. O Rei Bruxo em particular era difícil de matar, pois qualquer arma que o atingisse seria destruída. As armas dos próprios Nazgûl incluíam espadas lanças de aço e adagas. O seu líder possuía também uma poderosa maça preta. O seu arsenal de armamentos mortíferos não estava confinado a meios físicos; eles também tinham vozes poderosas, que traziam terror aos corações dos mortais e uma aura geral de pavor. Eles vestiam saios de malha de prata e tinham sentidos de audição e olfato apurados.
+<53>Os Nazgûl eram sustentados pelo poder de Sauron. O Rei dos Bruxos, em particular, era difícil de matar, pois qualquer arma que o atingisse seria destruída. As armas dos próprios Nazgûl incluíam espadas longas de aço e adagas. Seu líder possuía também uma poderosa maça negra. Seu arsenal de armas mortíferas não se limitava a meios físicos; eles também tinham vozes poderosas, que levavam terror ao coração dos mortais e espalhavam uma aura geral de pavor. Vestiam longos mantos cinzentos e elmos de prata, e tinham audição e olfato aguçados.
 
-<53>Os Nove não podiam ver durante o dia como os mortais; em vez disso, viam formas sombrias. À noite viam vultos e formas invisíveis aos olhos mortais, e eram mais de temer nessa altura. A sua presença podia ser sentida como uma perturbação do coração, e eles podiam sentir mais agudamente a presença de outros. Na sua função, eles sentiam particularmente a presença do Anel a todo o momento, e eram atraídos por ele especialmente se fosse colocado.
+<53>Os Nove não enxergavam durante o dia como os mortais; em vez disso, viam formas sombrias. À noite, viam vultos e formas invisíveis aos olhos mortais, e era então que mais deviam ser temidos. Sua presença podia ser sentida como uma perturbação no coração, e eles podiam sentir com mais intensidade a presença dos outros. Por sua função, sentiam particularmente a presença do Anel o tempo todo, e eram atraídos por ele, sobretudo se alguém o colocasse.
 
-<53>Eles estavam cercados por uma aura de terror, que afetava todas as criaturas vivas; a sua aura chamada o Hálito Negro podia ser tóxica para aqueles infelizes o suficiente para se aproximarem deles. Este medo que os Nove inspiravam era uma das suas maiores forças. De acordo com Gandalf, se Sauron recuperasse o Um, eles tornar-se-iam vastamente mais poderosos (de uma forma não especificada). No entanto, à medida que a força de Sauron crescia no decorrer de O Senhor dos Anéis, os Nazgûl tornaram-se de facto mais poderosos. Em A Irmandade do Anel, os seus gritos eram apenas enervantes para os hobbits, e eles pareciam ser fisicamente deboli, pois Aragorn conseguiu defender-se contra cinco deles sozinho no Topo do Vento. Em O Regresso do Rei, porém, os seus gritos são poderosos o suficiente para lançar todos exceto os mais resolutos defensores de Gondor num terror impotente, e o Rei Bruxo em particular tinha-se tornado tão poderoso que desafiou o renascido Gandalf, o Branco. Além disso, alguns ou todos eles praticavam feitiçaria, usando feitiços para propósitos malignos.
+<53>Eles eram cercados por uma aura de terror, que afetava todas as criaturas vivas; essa aura, chamada de Hálito Negro, podia ser tóxica para os infelizes que se aproximassem deles. Esse medo que os Nove inspiravam era uma de suas maiores forças. De acordo com Gandalf, se Sauron recuperasse o Um, eles se tornariam imensamente mais poderosos (de uma forma não especificada). No entanto, à medida que a força de Sauron crescia no decorrer de O Senhor dos Anéis, os Nazgûl de fato se tornaram mais poderosos. Em A Sociedade do Anel, seus gritos eram apenas perturbadores para os hobbits, e eles pareciam ser fisicamente fracos, já que Aragorn conseguiu repelir cinco deles sozinho no Topo do Vento. Em O Retorno do Rei, porém, seus gritos eram poderosos o suficiente para lançar todos os defensores de Gondor, exceto os mais corajosos, em um terror impotente, e o Rei dos Bruxos, em particular, havia se tornado tão poderoso que desafiou o renascido Gandalf, o Branco. Além disso, alguns deles, ou todos, praticavam feitiçaria, usando feitiços para fins malignos.
 
 # Fraquezas
+
 ---
 
 ![](nazgul/13.jpg)
 
 #### Um Nazgûl em chamas
 
-<53>Embora os Espectros do Anel estivessem entre os maiores servos de Sauron, eles também tinham certas fraquezas que podiam ser usadas contra eles. Uma destas era a própria luz do dia. Com a exceção do Rei Bruxo de Angmar, nenhum deles (especialmente Khamûl) conseguia operar tão bem sob o Sol e geralmente temiam-no.
+<53>Embora os Espectros do Anel estivessem entre os maiores servos de Sauron, eles também tinham certas fraquezas que podiam ser usadas contra eles. Uma delas era a própria luz do dia. Com exceção do Rei dos Bruxos de Angmar, nenhum deles (especialmente Khamûl) conseguia agir tão bem sob o Sol, e em geral eles o temiam.
 
-<53>Todos os Espectros do Anel exceto o Rei Bruxo temiam a água, embora pareça que esta fraqueza foi abandonada por J.R.R. Tolkien na versão publicada porque era uma ideia difícil de sustentar.
+<53>Todos os Espectros do Anel, exceto o Rei dos Bruxos, temiam a água, embora pareça que essa fraqueza foi abandonada por J.R.R. Tolkien na versão publicada por ser uma ideia difícil de sustentar.
 
-<53>No Topo do Vento, Aragorn usó fogo para afastar os Espectros do Anel de Frodo. Até o Rei Bruxo temia o fogo. No Vau do Bruinen, Aragorn e os hobbits que acompanhavam Frodo usaram-no para assistir Glorfindel e empurrar os Espectros do Anel para a água encapelada.
+<53>No Topo do Vento, Aragorn usou fogo para afastar de Frodo os Espectros do Anel. Até o Rei dos Bruxos temia o fogo. No Vau do Bruinen, Aragorn e os hobbits que acompanhavam Frodo o usaram para ajudar Glorfindel e empurrar os Espectros do Anel para dentro das águas enfurecidas.
 
-<53>Se um inimigo fosse forte o suficiente para resistir à sua aura de pavor, então os Espectros do Anel (com a exceção do Rei Bruxo) tinham pouco poder real sobre ele individualmente.
+<53>Se um inimigo fosse forte o suficiente para resistir à sua aura de pavor, então os Espectros do Anel (com exceção do Rei dos Bruxos), individualmente, tinham pouco poder real sobre ele.
 
-<53>Heróis da Terra-média como Aragorn, Gandalf e Glorfindel podiam enfrentar sozinhos um Espectro do Anel e derrotá-los ou pelo menos escapar-lhes, desde que não fossem confrontados por múltiplos Espectros do Anel ou pelo Rei Bruxo. No entanto, apenas alguns podiam resistir a todos eles ao mesmo tempo. Glorfindel foi capaz de facto de instilar medo nos corações dos Nazgûl.
+<53>Heróis da Terra-média como Aragorn, Gandalf e Glorfindel podiam enfrentar sozinhos um Espectro do Anel e derrotá-lo, ou pelo menos escapar dele, desde que não fossem confrontados por vários Espectros do Anel ou pelo Rei dos Bruxos. No entanto, apenas alguns podiam resistir a todos eles ao mesmo tempo. Glorfindel era de fato capaz de incutir medo no coração dos Nazgûl.
 
 # Montarias
+
 ---
 
 ![](nazgul/14.jpg)
 
-#### O Rei Bruxo montado na sua Besta Cruel
+#### O Rei dos Bruxos montado em sua besta cruel
 
-<53>No início da Guerra do Anel, os Nove montavam cavalos pretos descendentes de cavalos roubados de Rohan, nos quais dependiam fortemente para transporte. No entanto, após o encontro com Glorfindel no Vau do Bruinen, os Cavaleiros Negros perderam os seus cavalos, que foram mortos na inundação.
+<53>No início da Guerra do Anel, os Nove montavam cavalos negros descendentes de cavalos roubados de Rohan, dos quais dependiam muito para se locomover. No entanto, após o encontro com Glorfindel no Vau do Bruinen, os Cavaleiros Negros perderam seus cavalos, que foram mortos na enchente.
 
-<53>Regressando a Mordor a pé para reagrupar, os Nazgûl receberam criaturas aladas de Sauron além de novos cavalos. Com estas "bestas cruéis" aladas, os nove atacaram a cidade em ruínas de Osgiliath a fim de limpar o caminho para um cerco a Minas Tirith. Subsequentemente, os Nazgûl usaram as bestas cruéis em sua vantagem na Batalha dos Campos do Pelennor e na Batalha do Morannon, mas acima de tudo ao tentar procurar e encontrar o Portador do Anel, Frodo.
+<53>Voltando a pé a Mordor para se reagrupar, os Nazgûl receberam de Sauron criaturas aladas, além de novos cavalos. Com essas "bestas cruéis" aladas, os Nove atacaram a cidade em ruínas de Osgiliath a fim de abrir caminho para um cerco a Minas Tirith. Depois disso, os Nazgûl usaram as bestas cruéis em seu proveito na Batalha dos Campos de Pelennor e na Batalha do Morannon, mas acima de tudo na tentativa de procurar e encontrar o Portador do Anel, Frodo.
 
 # Etimologia
+
 ---
 
 <53>O termo Nazgûl, que significa literalmente "Espectro do Anel", vem das palavras da Língua Negra nazg ("anel") e gûl ("espectro").
 
-<53>O nome Quenya raramente usado para os Nazgûl é Úlairi.
+<53>O nome em quenya para os Nazgûl, raramente usado, é Úlairi.

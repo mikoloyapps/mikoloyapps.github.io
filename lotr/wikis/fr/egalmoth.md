@@ -1,13 +1,13 @@
 ![](egalmoth/1.jpg)
 
-#### Egalmoth (quatrième en partant de la gauche) parmi les autres Seigneurs de Gondolin
+#### Egalmoth (quatrième en partant de la gauche) parmi les autres seigneurs de Gondolin
 
-<53>**Egalmoth** était un Seigneur Elfe Ñoldorin de Gondolin au Premier Âge.
+<53>**Egalmoth** était un seigneur elfe noldorin de Gondolin au Premier Âge.
 
 # Histoire
 ---
 
-<53>Egalmoth, avec Glorfindel et Ecthelion, était l'escorte d'Aredhel lorsqu'elle quitta Gondolin à la recherche des Fils de Fëanor. L'escorte ne fut pas admise à Doriath et voyagea plutôt vers Ered Gorgoroth. Egalmoth et ses compagnons furent séparés d'Aredhel et lorsqu'ils ne purent la trouver, ils retournèrent à Gondolin les mains vides.
+<53>Egalmoth formait, avec Glorfindel et Ecthelion, l'escorte d'Aredhel lorsqu'elle quitta Gondolin à la recherche des fils de Fëanor. L'escorte ne fut pas admise en Doriath et se dirigea alors vers les Ered Gorgoroth. Egalmoth et ses compagnons furent séparés d'Aredhel et, ne parvenant pas à la retrouver, ils retournèrent à Gondolin les mains vides.
 
 ![](egalmoth/2.jpg)
 
@@ -15,10 +15,10 @@
 
 ## **Chute de Gondolin**
 
-<53>Egalmoth était le riche Seigneur de la Maison de l'Arc Céleste. Il défendit le royaume avec vaillance mais après la chute de la porte, il fut contraint de fuir, mais pas avant d'avoir rassemblé des survivants. Avant leur fuite par le Chemin Secret d'Idril, lui et Tuor combattirent l'ennemi sur la Place. Lorsqu'il devint clair que la situation était désespérée, il s'échappa par le Chemin Secret, survivant ainsi à la Chute de Gondolin. Il s'enfuit vers les Bouches du Sirion avec d'autres survivants, et mourut plus tard lors de l'attaque des Fils de Fëanor.
+<53>Egalmoth était le riche seigneur de la Maison de l'Arc Céleste. Il défendit le royaume avec vaillance mais, après la chute de la porte, il fut contraint de fuir, non sans avoir rassemblé des survivants. Avant leur fuite par la Voie Secrète d'Idril, Tuor et lui combattirent l'ennemi sur la Place. Lorsqu'il devint clair que la situation était désespérée, il s'échappa par la Voie Secrète, survivant ainsi à la Chute de Gondolin. Il s'enfuit vers les Bouches du Sirion avec d'autres survivants, et y fut tué plus tard, dans la bataille au cours de laquelle Melko (Morgoth) s'empara d'Elwing.
 
 # Étymologie
 
 ---
 
-<53>Le nom Egalmoth a des origines peu claires, bien qu'il soit probablement Sindarin. Le premier élément egal a de nombreuses possibilités quant à son origine, notamment eglerio ou egleria (« louer, glorifier »), egnas (qui se trouve de manière appropriée à la fois en Ñoldorin et en Sindarin), ou êg (« pointe acérée »), eglon ou eglir (qui étaient des noms donnés aux Ñoldor par les Sindar), ou egol (« abandonné »). Le second composant d'« Egalmoth » provient probablement du mot Sindarin moth (« crépuscule »).
+<53>Le nom Egalmoth est une forme archaïque du nom sindarin Aegamloth, qui signifie « cimier pointu », d'aeg (« pointe ») et amloth (« fleur dressée », employé pour désigner le cimier d'un casque).

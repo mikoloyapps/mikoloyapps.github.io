@@ -1,20 +1,20 @@
 ![](earwen/1.jpg)
 
-<53>**Eärwen** war die Tochter von Olwë und hatte mehrere ungenannte Brüder. Sie war die Frau von Finarfin und Mutter von Finrod, Angrod, Aegnor und Galadriel.
+<53>**Earwen** war die Tochter Olwes und hatte mehrere namentlich nicht genannte Brüder. Sie war die Frau von Finarfin und Mutter von Finrod, Angrod, Aegnor und Galadriel.
 
 # Geschichte
 ---
 
-<53>Eärwen wurde während der Jahre der Bäume entweder in Mittelerde oder in den Elbenreichen des Fernen Westens geboren, möglicherweise in Tol Eressëa oder Alqualondë. Im Jahr JB 1280 heiratete sie Finarfin, den jüngsten Sohn von Finwë. Ihre Kinder waren Finrod, Angrod, Aegnor und Galadriel. Es wurde gesagt, dass sie eine Freundin von Anairë, der Frau von Fingolfin, war.
+<53>Earwen wurde während der Jahre der Bäume entweder in Mittelerde oder in den Elbenreichen des Fernen Westens geboren, möglicherweise auf Tol Eressea oder in Alqualonde. Sie heiratete 1280 J. B. Finarfin, den jüngsten Sohn Finwes. Ihre Kinder waren Finrod, Angrod, Aegnor und Galadriel. Sie soll eine Freundin von Anaire, der Frau Fingolfins, gewesen sein.
 
 ![](earwen/2.jpg)
 
 #### Earwen und Finarfin in Alqualonde
 
-<53>Wie Anairë folgte Eärwen ihrem Mann während der Revolte der Ñoldor nicht ins Exil. Später bereute Finarfin wegen des Brudermordes von Alqualondë und kehrte nach Tirion zurück.
+<53>Wie Anaire folgte Earwen ihrem Mann während der Rebellion der Noldor nicht in die Verbannung. Später empfand Finarfin wegen des Sippenmords von Alqualonde Reue und kehrte nach Tirion zurück.
 
 # Etymologie
 
 ---
 
-<53>Der Name Eärwen bedeutet „Meeresmaid" vom Quenya ëar („Meer") und dem Suffix -wen („Maid").
+<53>Der Name Earwen bedeutet „Meeresmaid“ und setzt sich aus dem Quenya-Wort ëar („Meer“) und dem Suffix -wen („Maid“) zusammen.

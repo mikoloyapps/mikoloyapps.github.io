@@ -7,6 +7,6 @@
 # Histoire
 ---
 
-<53>Le règne de Dáin I fut tourmenté par des attaques de dragons dans les Montagnes Grises. En TA 2589, Dáin I et son second fils Frór furent tués aux portes de leur salle par un Dragon-froid. Il fut le dernier Roi du Peuple de Durin à vivre dans les Montagnes Grises ; peu après que Dáin I eut été mis au repos dans les tombes des salles de la montagne, les Montagnes Grises furent abandonnées par les Nains.
+<53>Le règne de Dáin I fut troublé par des attaques de dragons dans les Montagnes Grises. En 2589 du Troisième Âge, Dáin I et son deuxième fils, Frór, furent tués aux portes de leur salle par un dragon froid. Il fut le dernier Roi du Peuple de Durin à vivre dans les Montagnes Grises ; peu après sa mort, les Montagnes Grises furent abandonnées par les Nains.
 
-<53>Dáin I fut succédé par son fils Thrór, qui retourna à la Montagne Solitaire et tenta sans succès de reconquérir la Moria. Son fils cadet Grór fonda son propre royaume dans les Collines de Fer.
+<53>Dáin I eut pour successeur son fils Thrór, qui retourna à la Montagne Solitaire et fut tué bien plus tard par Azog dans la Moria. Grór, le fils cadet de Dáin, fonda son propre royaume dans les Monts de Fer.

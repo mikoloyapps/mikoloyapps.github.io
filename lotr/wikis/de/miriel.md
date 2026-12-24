@@ -1,24 +1,24 @@
 ![](miriel/1.jpg)
 
-#### Finwë und Míriel
+#### Finwe und Míriel
 
-<53>**Míriel Therindë** oder **Míriel Serindë** war die erste Frau von Finwë, dem Hohen König der Ñoldor, und die Mutter von Fëanor. Míriels Haar wurde als silbern beschrieben, eine ungewöhnliche Farbe für eine der Ñoldor. Sie war hochbegabt in der Kunst des Webens und der Stickerei, weshalb ihr amilessë (Muttername) Þerindë, die Stickerin, lautete.
+<53>**Míriel Therinde** oder **Míriel Serinde** war die erste Frau Finwes, des Hochkönigs der Noldor, und die Mutter Feanors. Míriels Haar wurde als silbern beschrieben, eine ungewöhnliche Farbe für eine der Noldor. Sie war überaus geschickt in der Kunst des Webens und der Nadelarbeit, weshalb ihr amilessë (Muttername) Þerinde, die Stickerin, lautete.
 
 # Geschichte
 ---
 
-<53>Míriel heiratete Finwë irgendwann während der Mittagszeit von Valinor und sie lebten in Tirion. Im Jahr YT 1169 gebar Míriel einen Sohn namens Curufinwë, den sie Fëanáro („Geist des Feuers“) nannte. Nach seiner Geburt konnte sie nicht mehr weiterleben und wünschte sich den Tod – etwas, das unmöglich war, da sie als Elbin innerhalb von Arda unsterblich war.
+<53>Míriel heiratete Finwe irgendwann zur Zeit des Mittags von Valinor, und sie lebten in Tirion. Im Jahr 1169 J. B. gebar Míriel einen Sohn namens Curufinwe, den sie Feanáro („Feuergeist“) nannte. Nach seiner Geburt konnte sie nicht mehr weiterleben und wünschte sich daher den Tod – etwas, das unter den Elben in Aman noch nie vorgekommen war.
 
 ![](miriel/2.jpg)
 
-#### Finwë bei seiner Frau Míriel Serindë
+#### Finwe bei seiner Frau Míriel Serinde
 
-<53>Im Jahr YT 1170 legte sie sich in den Gärten nieder, wo ihr fëa friedlich ihren Körper verließ und sie in die Hallen von Mandos einging: Im Wesentlichen verlor sie aus freiem Willen ihren Lebensmut. Ihr Körper wurde von den Jungfrauen von Estë gepflegt und blieb erhalten. Ihr Tod wurde von den Valar als ein schockierendes Ereignis angesehen; er führte schließlich zur zweiten Ehe von Finwë und von dort zur Rebellion der Ñoldor und zum Ersten Sippenmord.
+<53>Im Jahr 1170 J. B. legte sie sich in den Gärten nieder, wo ihr fëa friedlich ihren Körper verließ, und sie ging in die Hallen von Mandos ein: Im Grunde gab sie ihren Lebenswillen aus freien Stücken auf. Ihr Körper wurde von den Jungfrauen Estes gepflegt und blieb erhalten. Ihr Tod war in den Augen der Valar ein erschütterndes Ereignis; er führte schließlich zur zweiten Heirat Finwes und in der Folge zur Rebellion der Noldor und zum Ersten Sippenmord.
 
-<53>Nachdem Finwë getötet worden war, wurde Míriel die Erlaubnis gewährt, ins Leben zurückzukehren. Sie trat in den Dienst von Vairë ein, wo es ihre Aufgabe ist, alle Taten des Hauses Finwë in den Wandteppich der Zeit zu weben.
+<53>Nachdem Finwe getötet worden war, wurde Míriel die Erlaubnis gewährt, ins Leben zurückzukehren. Sie trat in den Dienst Vaires, wo es ihre Aufgabe war, alle Taten des Hauses Finwes in den Wandteppich der Zeit zu weben.
 
 # Etymologie
 
 ---
 
-<53>Míriel bedeutet „Juwelen-Frau“ oder vielleicht „Juwelen-Tochter“, und ihr amilessë Þerindë bedeutet „Stickerin“. Serindë ist eine spätere Version ihres Namens nach Änderungen in der Sprache der Noldor. Sie bat jedoch darum, dass ihre Verwandten sie weiterhin Þerindë nennen sollten (das Þ wird wie das englische „th“ ausgesprochen, also Therindë).
+<53>Míriel bedeutet „Juwelenfrau“ oder vielleicht „Juwelentochter“, und ihr amilessë Þerinde bedeutet „Stickerin“. Serinde ist eine spätere Form ihres Namens, die auf Veränderungen in der Sprache der Noldor zurückgeht. Sie bat ihre Verwandten jedoch, sie weiterhin Þerinde zu nennen (das Þ wird wie das englische „th“ ausgesprochen, also Therinde).

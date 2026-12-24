@@ -1,8 +1,8 @@
 ![](turgon/1.jpg)
 
-#### Los Hijos de Fingolfin (Turgon, el segundo desde la izquierda)
+#### Los hijos de Fingolfin (Turgon, el segundo por la izquierda)
 
-<53>**Turgon** fue un Elfo Ñoldo de Gondolin, segundo hijo de Fingolfin, hermano de Fingon, Aredhel, Argon, y padre de Idril. En la Tierra Media, Turgon fue el Rey de Gondolin y el Rey Supremo de los Ñoldor. Durante siglos en la Primera Edad, Turgon permaneció oculto con éxito de Morgoth hasta que una traición desde el interior de Gondolin provocó su caída.
+<53>**Turgon** fue un elfo noldorin de Gondolin, segundo hijo de Fingolfin, hermano de Fingon, Aredhel y Argon, y padre de Idril. En la Tierra Media, Turgon fue el Rey de Gondolin y el Rey Supremo de los Noldor. Durante siglos de la Primera Edad, Turgon logró permanecer oculto de Morgoth, hasta que una traición surgida en el seno de Gondolin provocó la caída de la ciudad.
 
 # Historia
 ---
@@ -11,34 +11,34 @@
 
 #### Turgon con su esposa Elenwë antes de la muerte de ella
 
-<53>En Eldamar, Turgon era amigo de los hijos de Finarfin y se opuso al plan de Fëanor de perseguir a Morgoth tras el robo de los Silmarils, pero finalmente decidió seguirlos a la Tierra Media y se convirtió en uno de los exiliados. Su esposa Elenwë se perdió cruzando el Helcaraxë, pero Turgon y su hija Idril llegaron a Nevrast, donde construyó Vinyamar y reunió a un tercio de los Ñoldor de Fingolfin y a un gran número de Sindar.
+<53>En Eldamar, Turgon era amigo de los hijos de Finarfin y se opuso al plan de Fëanor de perseguir a Morgoth tras el robo de los Silmarils, pero finalmente decidió seguirlos a la Tierra Media y se convirtió en uno de los Exiliados. Su esposa Elenwë se perdió en la travesía del Helcaraxë, pero Turgon y su hija Idril llegaron a Nevrast, donde él construyó Vinyamar y reunió en torno a sí a un tercio de los Noldor de Fingolfin y a un gran número de Sindar.
 
-<53>En el año 50 de la Primera Edad, Ulmo instruyó a Turgon para que preparara un reino secreto y le mostró el valle escondido de Tumladen en las Montañas Circundantes. Tras 52 años de trabajo en secreto, Turgon guio a su pueblo hacia Gondolin, donde gobernó durante más de 500 años, ignorando en gran medida los eventos de las Guerras de Beleriand.
+<53>En el año 50 de la Primera Edad, Ulmo indicó a Turgon que preparara un reino secreto y más tarde le mostró el valle escondido de Tumladen, en las Montañas Circundantes. Tras 52 años de trabajo en secreto, Turgon guio a su pueblo hasta Gondolin, donde gobernó durante casi 400 años, ajeno en gran medida a los acontecimientos de las Guerras de Beleriand.
 
 ![](turgon/3.jpg)
 
 #### Turgon con Idril y Maeglin
 
-<53>Unos doscientos años después de que Gondolin fuera forjada, la hermana de Turgon, Aredhel, emprendió un viaje para reunirse con los Hijos de Fëanor. Sin embargo, se perdió y regresó con su hijo Maeglin unos años más tarde. Tras las muertes tanto de Eöl como de Aredhel, Turgon acogió a Maeglin bajo su protección y lo nombró Señor de la Casa del Topo. Maeglin amaba en secreto a la hija de Turgon, Idril, quien rechazó sus insinuaciones.
+<53>Unos doscientos años después de la construcción de Gondolin, Aredhel, la hermana de Turgon, emprendió un viaje para reunirse con los Hijos de Fëanor. Sin embargo, se perdió y regresó con su hijo Maeglin muchos años más tarde. Tras las muertes de Eöl y de Aredhel, Turgon tomó a Maeglin bajo su protección y lo nombró Señor de la Casa del Topo. Maeglin amaba en secreto a la hija de Turgon, Idril, quien rechazó sus insinuaciones.
 
-<53>Aparte de la desventura de Eöl, el esplendor del reinado de Turgon en Gondolin no fue perturbado hasta la Dagor Bragollach, cuando Thorondor le llevó a Turgon el cuerpo de su padre. Dos años después, Thorondor le llevó a Húrin y Huor, a quienes acogió durante un año y luego les permitió regresar a Dor-lómin. En esa época, Turgon previó la perdición de los Ñoldor y envió en secreto marineros para intentar obtener la misericordia de los Valar. Ninguna de estas misiones tuvo éxito y solo uno de los marineros, Voronwë, sobrevivió a los Mares Sombríos, allanando el camino para la llegada de Tuor a Gondolin.
+<53>Aparte de la desventura de Eöl, nada perturbó el esplendor del reinado de Turgon en Gondolin hasta la Dagor Bragollach, cuando Thorondor le llevó el cuerpo de su padre. Dos años después, Thorondor le llevó a Húrin y a Huor; Turgon los acogió durante un año y luego les permitió regresar a Dor-lómin. En esa época, Turgon previó el Hado de los Noldor y envió en secreto a unos marineros para intentar obtener la misericordia de los Valar. Ninguna de estas misiones tuvo éxito y solo uno de los marineros, Voronwë, sobrevivió a los Mares Sombríos, lo que allanó el camino para la llegada de Tuor a Gondolin.
 
 ![](turgon/4.jpg)
 
 #### Turgon llora la pérdida de su esposa en el Helcaraxë
 
-<53>Turgon se unió a la Unión de Maedhros con un ejército de diez mil hombres y luchó junto a su hermano Fingon en la Nírnaeth Arnoediad, pero el sacrificio de Húrin, Huor y la Tercera Casa de los Edain le permitió retirarse sin revelar la ubicación de Gondolin. Cuando Tuor llegó a Gondolin en la PE 496, Turgon le dio la bienvenida, pero en su orgullo, se negó a seguir el consejo de Ulmo de huir a los Puertos del Sirion. Toda la malicia de Morgoth se dirigía ahora hacia Turgon, el último de la Casa de Finwë en controlar un reino en la Tierra Media. Al fin, ayudado por la traición de Maeglin, Morgoth descubrió la ubicación de Gondolin, y Turgon murió defendiendo la ciudad.
+<53>Turgon se sumó a la Unión de Maedhros con un ejército de diez mil guerreros y luchó junto a su hermano Fingon en la Nirnaeth Arnoediad, pero el sacrificio de Húrin, de Huor y de la Tercera Casa de los Edain le permitió retirarse sin revelar la ubicación de Gondolin. Cuando Tuor llegó a Gondolin en el año 496 de la Primera Edad, Turgon le dio la bienvenida, pero, llevado por el orgullo, se negó a seguir el consejo de Ulmo de huir a los Puertos del Sirion. Toda la malicia de Morgoth se dirigía ahora hacia Turgon, el último de la Casa de Finwë que gobernaba un reino en la Tierra Media. Al fin, con ayuda de la traición de Maeglin, Morgoth descubrió la ubicación de Gondolin, y Turgon cayó defendiendo la ciudad.
 
-# Personalidad
+# Carácter
 
 ---
 
-<53>Como Rey de Gondolin, se describía a Turgon vestido "de blanco con un cinturón de oro, y una corona de granates sobre su cabeza".
+<53>Como Rey de Gondolin, se describe a Turgon vestido "de blanco, con un cinturón de oro, y sobre la cabeza llevaba una diadema de granates".
 
-<53>Era muy temido por Morgoth, y se dice en Valinor que Morgoth sabía que de la Casa de Turgon llegaría su ruina. Esto resultó ser cierto, ya que el nieto de Turgon, Eärendil, fue quien indirectamente causó su caída, en la posterior Guerra de la Cólera.
+<53>Morgoth lo temía mucho, y se dice que en Valinor supo que de la Casa de Turgon llegaría su ruina. Así fue, ya que el nieto de Turgon, Eärendil, fue quien causó indirectamente su caída en la posterior Guerra de la Cólera.
 
 # Etimología
 
 ---
 
-<53>El primer elemento *tur* del nombre Turgon es una palabra sindarin para "poder, dominio". Su nombre paterno era Turukáno, de *túrë* ("poder, fuerza") y *káno* ("comandante").
+<53>El primer elemento del nombre Turgon, tur, es una palabra sindarin que significa "poder, dominio". Su nombre paterno era Turukáno, de túrë ("fuerza, poder") y káno ("comandante").

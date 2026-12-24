@@ -5,4 +5,4 @@
 # História
 ---
 
-<53>Quando o seu pai foi morto pelo Balrog, Náin tentou destruí-lo, mas foi ele próprio morto no ano seguinte. O restante do Povo de Durin fugiu de Khazad-dûm, e o lugar tornou-se conhecido como Moria, o "poço negro". Ele foi sucedido no trono do Povo de Durin por seu filho Thráin I, que fugiu para a Montanha Solitária.
+<53>Quando seu pai foi morto pelo Balrog, Náin tornou-se rei, mas ele próprio foi morto pela criatura no ano seguinte. O restante do Povo de Durin fugiu de Khazad-dûm, e o lugar tornou-se conhecido como Moria, o "abismo negro". Náin foi sucedido no trono do Povo de Durin por seu filho Thráin I, que fugiu para a Montanha Solitária.

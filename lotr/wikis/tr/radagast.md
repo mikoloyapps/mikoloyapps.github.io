@@ -1,22 +1,22 @@
 ![](radagast/1.jpg)
 
-> *"Bence kendi tarzında çok büyük bir büyücü. Diğer insanların yerine hayvanların arkadaşlığını tercih eden nazik bir ruh."*
+> *"Bence kendine göre çok büyük bir büyücü. Hayvanların arkadaşlığını başkalarınınkine tercih eden nazik bir ruh."*
 >> \- Gandalf, Radagast hakkında, *"Hobbit: Beklenmedik Yolculuk"*
 
-<53>**Kahverengi Radagast**, Sauron'un iradesine karşı koymak üzere Orta Dünya'ya gönderilen beş Büyücüden biriydi. Aslen Yavanna'nın bir Maiası olan Radagast, esas olarak bitki ve hayvan dünyasının refahıyla ilgilendi ve bu nedenle Yüzük Savaşı'na yoğun bir şekilde katılmadı.
+<53>**Kahverengi Radagast**, Sauron'un iradesine karşı koymak üzere Orta Dünya'ya gönderilen beş büyücüden biriydi. Aslen Yavanna'nın Maiar'ından biri olan Radagast, daha çok bitki ve hayvan dünyasının esenliğiyle ilgilendi, bu nedenle de Yüzük Savaşı'nda pek yer almadı.
 
 # Tarihçe
 ---
 
-## **Lamba Yılları**
+## **Lambaların Yılları**
 
 ![](radagast/2.jpg)
 
-#### Radagast, Ölümsüz Topraklar'dan ayrılmadan önce Aiwendil adlı bir Maia idi
+#### Radagast, Ölümsüz Topraklar'dan ayrılmadan önce Aiwendil adlı bir Maia'ydı
 
-<53>Asıl adı Aiwendil (Quenya: "Kuşların dostu") olan Radagast, Zaman'dan önce yaratılmış ve Valar'a hizmet etmek üzere Arda'ya inen bir Maia idi. Aiwendil, yeryüzünün Kraliçesi Valië Yavanna'nın bir hizmetkârıydı.
+<53>Asıl adı Aiwendil (Quenya: "Kuşların dostu") olan Radagast, Zaman'dan önce yaratılmış ve Valar'a hizmet etmek üzere Arda'ya inmiş bir Maia'ydı. Aiwendil, Yeryüzünün Kraliçesi Valië Yavanna'nın hizmetkârıydı.
 
-<53>Ölümsüz Topraklar, Númenor'un Çöküşü sırasında Arda'dan ayrıldıktan sonra, Manwë hâlâ Orta Dünya halklarının kaderiyle ilgileniyordu. Sauron devrilmiş olmasına rağmen kalıcı olarak yenilmemişti. Zamanla gölgesi yeniden düşmeye başladı. Bir Valar konseyi toplandı ve Orta Dünya'ya elçiler gönderilmesine karar verildi. Bu haberciler "Sauron'un güçlü eşitleri olmalı, ancak güçten vazgeçmeli ve bedene bürünmeli"ydiler; çünkü İnsanları ve Elfleri Sauron'a karşı birleştirmeye yardımcı olmaları amaçlanıyordu. Büyücülerin Karanlık Efendi ile güç ve korkuda boy ölçüşmeleri yasaklandı. Aulë Curumo'yu (Saruman), Oromë Alatar ve Pallando'yu (Mavi Büyücüler), Manwë ise Olórin'i (Gandalf) seçti. Yavanna bunun üzerine Curumo'ya Aiwendil'i de yanında götürmesi için yalvardı.
+<53>Ölümsüz Topraklar, Númenor'un Çöküşü sırasında Arda'dan ayrıldıktan sonra da Manwë, Orta Dünya halklarının akıbeti için kaygılanıyordu. Sauron devrilmişti, ama kalıcı olarak yenilgiye uğratılmış değildi. Zamanla gölgesi yeniden çökmeye başladı. Valar divanı toplantıya çağrıldı ve Orta Dünya'ya elçiler gönderilmesine karar verildi. Bu haberciler "kudretli, Sauron'a denk olmalı, ama kudretlerinden vazgeçip ete kemiğe bürünmeliydiler", çünkü insanlarla elflerin Sauron'a karşı birleşmesine yardım etmeleri amaçlanıyordu. Büyücülerin güç ve korku salma bakımından Karanlıklar Efendisi'yle boy ölçüşmeleri yasaktı. Aulë Curumo'yu (Saruman), Oromë Alatar ile Pallando'yu (Mavi Büyücüler), Manwë ise Olórin'i (Gandalf) seçti. Ardından Yavanna, Aiwendil'i de yanında götürmesi için Curumo'ya yalvardı.
 
 ## **Üçüncü Çağ**
 
@@ -24,11 +24,11 @@
 
 ![](radagast/3.jpg)
 
-#### Radagast, büyücü yoldaşı Gandalf ile
+#### Radagast, kendisi gibi bir büyücü olan Gandalf ile
 
-<53>Yaklaşık ÜÇ 1000 yılında Maiar, yaşlı adamlar kılığında Eriador'un batısındaki Gri Limanlara vardılar ve halklar onlara Büyücüler adını verdi. Curumo ilk ve tek başına geldi; Aiwendil ise Olórin ile aynı anda geldi. Büyücüler görevlerine başladığında Orta Dünya'yı dolaştılar. Bu dönemde Aiwendil, Ñoldor tarafından "Radagast" olarak yeniden adlandırıldı ve hem büyük Ormanları korumasıyla hem de hayvanlara olan tutkusuyla tanındı; İnsanların ve Elflerin işleriyle pek ilgilenmedi ancak ormandaki bitkiler, kuşlar ve hayvanlar konusunda çok daha bilgiliydi. Bu dönemde Saruman'dan da uzaklaştı; Beyaz Büyücü'nün onu küçümsediğini ve aptal saydığını bilmiyordu.
+<53>Üçüncü Çağ'ın 1000 yılı civarında Maiar, yaşlı adam suretinde, Eriador'un batısındaki Gri Limanlar'a vardılar; halklar onlara Büyücüler adını verdi. Curumo ilk olarak ve tek başına geldi; Aiwendil ise en son gelen Olórin'den önce vardı. Büyücüler görevlerine başlayınca Orta Dünya'yı dolaştılar. Bu dönemde Aiwendil "Radagast" adını aldı ve hem büyük ormanları korumasıyla hem de hayvanlara düşkünlüğüyle tanındı; insanların ve elflerin işlerini pek dert etmezdi, ama ormandaki bitkiler, kuşlar ve hayvanlar konusunda çok daha bilgiliydi. Yine bu dönemde Saruman'dan uzaklaştı; Ak Büyücü'nün kendisini hor gördüğünden ve aptal saydığından habersizdi.
 
-<53>Genel olarak Radagast hiçbir zaman büyük bir gezgin olmadı. İlk yolculukları hakkında anlatılacak fazla bir şey yok, ancak Üçüncü Çağ'ın sonlarında nihayet yerleşti ve en azından bir süreliğine Carrock ile Eski Orman Yolu arasında bir yerde bulunan Rhosgobel'de yaşadı. Karanlık Orman'ın batı sınırlarında yer alan bu yerden, Büyücü'nün ormanı yavaşça yutan Dol Guldur'un Gölgesi'ne karşı nöbet tuttuğu varsayılabilir. Muhtemelen o bölgenin sakinleriyle tanıştı. Hayvanlara ve kuşlara yakın olup Büyük Kartallarla dosttu. Komşusu Beorn sosyal biri olmasa da büyücüyü zaman zaman görürdü ve Radagast'ı bir Büyücü için "fena değil" kabul ederdi.
+<53>Genel olarak Radagast hiçbir zaman büyük bir gezgin olmadı. İlk yolculukları hakkında anlatılacak fazla bir şey yoktur, ancak Üçüncü Çağ'ın sonlarına gelindiğinde nihayet bir yere yerleşmiş ve en azından bir süreliğine, Carrock ile Eski Orman Yolu arasında bir yerde bulunan Rhosgobel'de yaşamıştı. Rhosgobel Kuyutorman'ın batı sınırında yer aldığından, büyücünün ormanı yavaş yavaş yutan Dol Guldur Gölgesi'ne karşı nöbet tuttuğu varsayılabilir. Muhtemelen o bölgenin sakinleriyle de tanışmıştı. Hayvanlara ve kuşlara yakındı, Büyük Kartallar'la dosttu. Komşusu Beorn pek sokulgan biri olmasa da büyücüyle zaman zaman görüşür ve Radagast'ı bir büyücüye göre "fena değil" sayardı.
 
 ## Yüzük Savaşı
 
@@ -36,23 +36,23 @@
 
 #### Yüzük Savaşı sırasında Kahverengi Radagast
 
-<53>ÜÇ 2851'de Beyaz Konsey bir kez daha toplandı ve bunun ardından Saruman, Tek Yüzük'ü bulmak için Gladden Tarlaları'nı araştırmaya başladı. Radagast, Saruman'ın eylemlerinin Sauron'u gözetlemeye ve engellemeye yardımcı olacağını umarak casus olarak hareket eden kuşlar ve hayvanlarla araştırmasına yardım etmeye karar verdi. Radagast bunu iyi niyetle yaptı; Saruman'ın Yüzük'ü kendine saklamaya yönelik gerçek hırslarından haberi yoktu.
+<53>Üçüncü Çağ'ın 2851 yılında Ak Divan bir kez daha toplandı ve bunun ardından Saruman, Tek Yüzük'ü bulmak için Ferah Çayırlar'ı aramaya başladı. Radagast, Saruman'ın yaptıklarının Sauron'u gözetlemeye ve engellemeye yarayacağını umarak, casusluk eden kuşlar ve hayvanlar aracılığıyla bu arayışa yardım etmeye karar verdi. Radagast bunu iyi niyetle yaptı; Saruman'ın asıl emelinin Yüzük'ü kendine saklamak olduğundan haberi yoktu.
 
-<53>Yüzük Savaşı döneminde Radagast artık Rhosgobel'de oturmuyordu. ÜÇ 3018 yazında Saruman, Radagast'a Gandalf'a yardım etmeye istekli olduğunu söyledi ve Kahverengi Büyücü'yü onu derhal bulmaya gönderdi. Radagast Eriador'u pek tanımıyordu ama Gandalf'ı yakınlarda bulacağını bilerek Shire'ı aradı.
+<53>Yüzük Savaşı'na gelindiğinde Radagast artık Rhosgobel'de oturmuyordu. Üçüncü Çağ'ın 3018 yılı yazında Saruman, Radagast'a Gandalf'a yardım etmek istediğini söyledi ve Kahverengi Büyücü'yü derhal onu bulmaya gönderdi. Radagast Eriador'u pek tanımıyordu, ama Gandalf'ı o civarda bulacağını bildiği için Shire'ı aramaya koyuldu.
 
 ![](radagast/5.jpg)
 
 #### Peter Jackson'ın Hobbit film üçlemesinde görüldüğü şekliyle Radagast
 
-<53>Gerçekten de Yazortası Günü'nde Radagast, Bree yakınlarında Yeşil Yol'un kenarında atıyla otururken Gandalf onu köye giderken buldu. Radagast, Gandalf'ı Nazgûl'ün siyah biniciler kılığında dolaştığı ve Shire hakkında haber aradıkları konusunda uyardı. Ayrıca ona Saruman'ın davetini iletti ve hayvanlar ile kuşların Orthanc'a haber göndermesini sağlayarak Gandalf'a yardım etmeyi kabul etti. Bunun üzerine atını Karanlık Orman'a doğru sürerek uzaklaştı.
+<53>Nitekim Yaz Ortası Günü'nde Radagast, Bree yakınlarında, Yeşilyol'un kenarında atıyla birlikte oturuyordu; köye gitmekte olan Gandalf onu orada buldu. Radagast, Nazgûllerin siyahlar içinde süvariler kılığında ortalıkta dolaştığını ve Shire hakkında haber aradığını söyleyerek Gandalf'ı uyardı. Ayrıca ona Saruman'ın davetini iletti ve hayvanlarla kuşların Orthanc'a haber göndermesini sağlayarak Gandalf'a yardım etmeyi kabul etti. Bunun üzerine atını sürüp Kuyutorman'a doğru uzaklaştı.
 
-<53>Gandalf'ı Orthanc'a göndererek Radagast farkında olmadan onun yakalanmasına sebep oldu. Saruman'ın mesajı, Orthanc'ta hapsedilen Gandalf için bir tuzak olduğu ortaya çıktı, ancak yine de Radagast'ın Saruman'ın planlarının bir parçası olduğuna inanmadı. Gerçekten de Gandalf'ın Gwaihir'in kanatları üzerinde Orthanc'ın zirvesinden kaçabilmesi Radagast sayesinde oldu.
+<53>Radagast, Gandalf'ı Orthanc'a göndermekle farkında olmadan onun tutsak düşmesine yol açtı. Saruman'ın mesajı bir tuzak çıktı ve Gandalf Orthanc'a hapsedildi, ama yine de Radagast'ın da Saruman'ın planlarının bir parçası olduğuna inanmadı. Gerçekten de Gandalf'ın Gwaihir'in kanatları üzerinde Orthanc'ın doruğundan kaçabilmesi Radagast sayesinde oldu.
 
 ![](radagast/6.jpg)
 
 #### Bir kuşla konuşan Radagast
 
-<53>Radagast'ın savaşın geri kalanı sırasında ve sonrasındaki eylemleri kayıtlara geçmemiştir. Elrond Konseyi'nden sonra Ayrıkvadi'den birçok farklı yere keşif kolları gönderildi. Bazıları Sisli Dağlar'ı aşarak sonunda Rhosgobel'e ulaştı, ancak Radagast'ın orada olmadığını gördüler. Yüzük Savaşı sonrasındaki kaderi bilinmemektedir; ancak görevi Sauron'a karşı koymak olduğundan, Orta Dünya'da kalsaydı güçleri muhtemelen zayıflardı.
+<53>Radagast'ın savaşın geri kalanında ve sonrasında neler yaptığı kayıtlara geçmemiştir. Elrond'un Divanı'ndan sonra Ayrıkvadi'den birçok farklı yere gözcüler gönderildi. Bazıları Dumanlı Dağlar'ı aşarak sonunda Rhosgobel'e ulaştı, ancak Radagast'ın orada olmadığını gördü. Yüzük Savaşı'ndan sonraki akıbeti bilinmemektedir; ancak görevi Sauron'a karşı koymak olduğundan, Orta Dünya'da kaldıysa güçleri muhtemelen azalmıştır.
 
 # Etimoloji
 
@@ -60,37 +60,37 @@
 
 ![](radagast/7.jpg)
 
-#### Dol Guldur'da Radagast
+#### Radagast Dol Guldur'da (film)
 
-<53>Aiwendil, Radagast'ın asıl adı, Quenya'da "kuş dostu" anlamına geliyordu. Kök aiwë ([küçük] "kuş") ve son ek -ndil ("dost") ile oluşturulmuştur. Hrávandil, Radagast'ın Quenya'daki bir diğer adıdır ve "yaban hayvanı dostu" anlamına gelir; hravan ("yaban hayvanı") ve -ndil ("dost") kelimelerinden türemiştir.
+<53>Radagast'ın asıl adı olan Aiwendil, Quenya dilinde "kuş dostu" anlamına geliyordu. Ad, aiwë ([küçük] "kuş") kökü ile -ndil ("dost") ekinden oluşur. Hrávandil, Radagast'ın Quenya dilindeki bir diğer adıdır ve "yaban hayvanı dostu" anlamına gelir; hravan ("yaban hayvanı") ve -ndil ("dost") ögelerinden türemiştir.
 
-<53>Bitmemiş Öyküler'deki "İstari" makalesine göre, Radagast Adûnaik dilinde (Númenor dili) "hayvan bakıcısı" anlamına gelir. Ancak daha sonraki bir notta Tolkien, adın Anduin Vadileri İnsanlarının dilinde olduğunu ve anlamının yorumlanamaz olduğunu belirtmiştir.
+<53>Bitmemiş Öyküler'deki "Istari" adlı denemeye göre Radagast, Númenor'un dili olan Adûnaic'te "hayvanları gözeten" anlamına gelir. Ancak Tolkien daha sonraki bir notunda, adın Anduin Vadileri insanlarının dilinden olduğunu ve anlamının yorumlanamadığını belirtmiştir.
 
-<53>Radagast adı aslında Anglo-Sakson kökenli olabilir ve birkaç yorumu bulunabilir, ancak The Languages of Middle-earth'e göre bu ad Slav pagan bir tanrıdan türemiştir. Radegast adı, Batı Slav küçük tanrılarından birinin adıydı. Güneş, savaş, bereket ve hasat tanrısıdır. Radigost, Radegast, Radhost, Radhošť, Redigast olarak da anılır. Eski İngilizce rudugást ("kızıl-kahverengi ruh" anlamında) ile benzerliği de hayranlar tarafından belirtilmiştir.
+<53>Radagast adı aslında Anglosakson kökenli olabilir ve birkaç farklı biçimde yorumlanabilir, ancak Orta Dünya Dilleri'ne göre bu ad pagan bir Slav tanrısından gelir. Radegast, Batı Slavlarının küçük tanrılarından birinin adıydı. Güneş, savaş, bereket ve hasat tanrısıdır. Radigost, Radegast, Radhost, Radhošť, Redigast olarak da anılır. Adın, Eski İngilizcede "kızıl-kahverengi ruh" anlamına gelen rudugást sözcüğüyle benzerliği de hayranların dikkatini çekmiştir.
 
-# Kişilik
+# Karakter
 
 ---
 
 ![](radagast/8.jpg)
 
-#### Radagast, Nazgûl mezarlarını araştırmak için Gandalf'a yardım etmek üzere Yüksek Geçitler'de belirir
+#### Radagast, Nazgûl mezarlarını araştıran Gandalf'a yardım etmek üzere Yüksek Tepeler'de ortaya çıkıyor (film)
 
-> *"Radagast, elbette değerli bir büyücüdür, biçim ve renk değişikliklerinin ustasıdır; otlar ve hayvanlar hakkında çok bilgisi vardır ve kuşlar özellikle onun dostlarıdır."*
+> *"Radagast elbette değerli bir büyücüdür, şekillerin ve renk değişimlerinin ustasıdır; otlar ve hayvanlar hakkında çok bilgisi vardır, kuşlar ise özellikle dostudur."*
 >> \- Gandalf
 
-<53>Tolkien'in yazıları Radagast'ın kişiliği hakkında fazla ışık tutmaz. Kitaplarda, belirli tanımlayıcı özellikler dışında Radagast hakkında çok az şey bilinir. Saruman Büyücüler Tarikatı'nın başıydı ve Gandalf sırada ikinciydi; Radagast ise çok daha az güç ve bilgeliğe sahipti.
+<53>Tolkien'in yazdıkları Radagast'ın kişiliğine pek ışık tutmaz. Kitaplarda, belirli ayırt edici özellikleri dışında Radagast hakkında çok az şey bilinir. Saruman, Büyücüler Tarikatı'nın başıydı, Gandalf ise ondan sonra gelirdi; Radagast'ın gücü ve bilgeliği çok daha azdı.
 
 ![](radagast/9.jpg)
 
-#### Radagast, Büyük Kartallarla birlikte Beş Ordunun Muharebesi'ne varır
+#### Radagast, Büyük Kartallar'la birlikte Beş Ordunun Savaşı'na geliyor (film)
 
-<53>Yavanna'nın Maialarından biri olarak Radagast, Orta Dünya'nın kelvar ve olvarına büyük ilgi duyar ve hayvanların ve kuşların dostuydu. Ancak Gandalf, kuşlardan daha fazla saygı görür ve onlar hakkında Radagast'tan daha fazla bilgi sahibiydi.
+<53>Yavanna'nın Maiar'ından biri olarak Radagast, Orta Dünya'nın kelvar ve olvarına büyük ilgi duyardı; hayvanların ve kuşların dostuydu.
 
-<53>Radagast bir ölçüde masumiyet ve saflık gösterdi; bu da onu Saruman'ın planlarının ideal bir yardımcısı yaptı. Bu durum, Beyaz'ın Gladden Tarlalarını incelemesine hizmetlerini sunmasında görüldü. Saruman ise onu basit (kafalı) ve aptal olarak görüyordu ve onun (Radagast'ın) bir İstari'ye yakışmayacak biçimde davrandığını söylediği duyuluyordu. Ancak o temelde iyi ve dürüsttü ve bu nedenle gölgeye düşmedi, fakat kendisine verilen görevi yerine getiremedi.
+<53>Radagast'ın bir ölçüde masum ve saf oluşu, onu Saruman'ın planları için ideal bir yardımcı haline getirdi; Ferah Çayırlar'ı incelemesinde Ak Büyücü'ye hizmetlerini sunması bunu gösterir. Saruman ise onu kıt akıllı ve aptal bulurdu; filmlerde, onun (Radagast'ın) Istari'den birine yakışmayacak biçimde davrandığını söylediği duyulur. Ancak Radagast özünde iyi ve dürüsttü, bu nedenle gölgeye yenik düşmedi, fakat kendisine verilen görevde başarısız oldu.
 
 # Yetenekler
 
 ---
 
-<53>Kitaplarda, Elrond Konseyi sırasında Gandalf, Radagast'ı "biçim ve renk değişikliklerinin ustası" olarak tanımladı, ancak bunun anlamı tartışmaya açıktır. Otlar ve hayvanlarla ilgili her konuda herhangi bir insandan daha bilgeydi. Kuşların birçok dilini konuştuğu söylenir.
+<53>Kitaplarda Gandalf, Elrond'un Divanı sırasında Radagast'tan "şekillerin ve renk değişimlerinin ustası" diye söz eder, ancak bunun ne anlama geldiği tartışmaya açıktır. Otlar ve hayvanlarla ilgili her konuda herhangi bir insandan daha bilgeydi. Kuşların birçok dilini konuştuğu söylenir.

@@ -1,6 +1,6 @@
 ![](wraiths/0.jpg)
 
-<53>Ein **Geist** (oder Schatten) ist jemand, der getötet wurde, aber durch dunkle Zauberei (Nekromantie oder eine Morgul-Klinge) weiterlebt, oder jemand, der in Dunkelheit oder großer Schande gestorben ist (Letztere sind vergleichbar mit der Vorstellung von Gespenstern in der Popkultur).
+<53>Ein **Geist** ist jemand, der dahingeschwunden ist oder getötet wurde, aber durch dunkle Zauberei (Nekromantie oder eine Morgul-Klinge) weiterlebt, oder jemand, der in Dunkelheit oder großer Schande gestorben ist (Letztere sind mit der Vorstellung von Gespenstern in der Popkultur vergleichbar).
 
 # Geschichte
 ---
@@ -11,10 +11,10 @@
 
 ## **Zweites Zeitalter**
 
-<53>Während Saurons Einfluss und Herrschaft in Mittelerde verführte und korrumpierte er neun mächtige Menschen von númenórischer und ostländischer Abstammung, indem er jedem von ihnen einen der neun Ringe der Macht gab. Danach schwanden sie langsam in die Dunkelheit und wurden zu Ringgeistern, die dem Willen Saurons versklavt waren und dazu verdammt waren, bis zu ihrem Ende durch die Welt zu streifen.
+<53>In der Zeit, als Sauron in Mittelerde Einfluss und Herrschaft ausübte, verführte und verdarb er neun mächtige Menschen, die von Númenórern und Ostlingen abstammten, indem er jedem von ihnen einen der neun Ringe der Macht gab. Danach schwanden sie langsam in die Dunkelheit und wurden zu Ringgeistern, die dem Willen Saurons unterworfen und dazu verdammt waren, bis zu ihrem Ende durch die Welt zu streifen.
 
 ## **Drittes Zeitalter**
 
-<53>Die Dunländer fürchteten, dass Helm Hammerhand ein Geist sei, der als dessen Beschützer durch Rohan streifte.
+<53>Nach dem Tod Helm Hammerhands erzählte man sich, sein Geist gehe unter den Feinden Rohans um und töte sie durch Furcht.
 
-<53>Es sind keine weiteren Beweise für die Existenz anderer Geister in Mittelerde verzeichnet, mit Ausnahme der Ringgeister, die im Osten und in Minas Morgul fortbestanden und ausgesandt wurden, um nach dem Einen Ring zu suchen. Als Frodo vom Hexenkönig von Angmar niedergestochen wurde, wurde er von der bösen Magie eines Morgul-Messers infiziert; hätte Glorfindel Frodo nicht gerettet, wäre er schließlich selbst zu einem Geist geworden.
+<53>Neben den Toten von Dunharg waren die wichtigsten Geister, deren Existenz in Mittelerde überliefert ist, die Ringgeister, die im Osten und in Minas Morgul fortbestanden und ausgesandt wurden, um nach dem Einen Ring zu suchen. Als der Hexenkönig von Angmar auf Frodo einstach, wurde dieser von der bösen Magie eines Morgul-Messers befallen; hätte Glorfindel ihm nicht geholfen und hätte Elrond ihn nicht geheilt, wäre er schließlich selbst zu einem Geist geworden.

@@ -1,40 +1,40 @@
 ![](elladanAndElrohir/1.jpg)
 
-<53>**Elladan** ve **Elrohir**, Yarı-Elf Elrond ve Rivendell'li Celebrían'ın ikiz oğullarıydı ve Kuzey Dúnedain'leri, Kuzey Korucuları ve genel olarak İnsanlarla yakın dostlukları ve işbirliği ile Yüzük Savaşı sırasındaki eylemleriyle tanınırlardı.
+<53>**Elladan** ve **Elrohir**, Yarımelf Elrond ile Ayrıkvadili Celebrían'ın ikiz oğullarıydı; Kuzey Dúnedain'i, Kuzey Kolcuları ve genel olarak insanlarla kurdukları yakın dostluk ve işbirliğiyle, ayrıca Yüzük Savaşı sırasında yaptıklarıyla tanınırlardı.
 
 # Tarihçe
 ---
 
 ## **Üçüncü Çağ**
 
-<53>Elladan ve Elrohir Ü.Ç. 130'da doğdular ve Arwen adında küçük bir kız kardeşleri vardı. Anneleri Celebrían aracılığıyla, Lothlórien'in Hanımefendisi Galadriel ve Lordu Celeborn'un tek erkek torunlarıydılar.
+<53>Elladan ve Elrohir, Üçüncü Çağ'ın 130 yılında doğdular; Arwen adında bir küçük kız kardeşleri vardı. Anneleri Celebrían dolayısıyla, Lothlórienli Leydi Galadriel ile Lord Celeborn'un tek erkek torunlarıydılar.
 
-<53>Ü.Ç. 2509'da kardeşler, annelerini Orklar tarafından esir alınmaktan kurtardılar. Elrond tarafından fiziksel olarak iyileştirilmesine rağmen, Orklardan gördüğü korku ve işkence nedeniyle Orta Dünya'daki tüm neşesini kaybetti ve bu yüzden ertesi yıl Ölümsüz Diyarlar'a gitti. Bu nedenle, ikizler Orklara karşı büyük bir nefret beslediler.
+<53>Üçüncü Çağ'ın 2509 yılında kardeşler, orklara esir düşen annelerini kurtardılar. Elrond onun bedenindeki yaraları iyileştirdi; ama Celebrían, orkların elinde yaşadığı korku ve işkenceden sonra Orta Dünya'daki bütün yaşama sevincini yitirmişti, bu yüzden ertesi yıl Ölümsüz Topraklar'a gitti. İkizler bu nedenle orklara karşı büyük bir nefret beslediler.
 
 ![](elladanAndElrohir/2.jpg)
 
-#### Elladan ve Elrohir, hayran filmi Born of Hope'ta göründükleri gibi
+#### Umuttan Doğan adlı hayran filminde Elladan ve Elrohir
 
-<53>Ü.Ç. 2933 yılına gelindiğinde, Elladan ve Elrohir, Aragorn II Elessar'ın babası Arathorn II ile birlikte Orklara karşı savaşa gittiler. Orada Arathorn öldürüldü ve karısı ile oğlu İmladris'te yaşamaya gittiler; burada Elrond, Aragorn'u evlatlık oğlu olarak kabul etti ve ona Estel adını verdi.
+<53>Üçüncü Çağ'ın 2933 yılına gelindiğinde Elladan ve Elrohir, II. Aragorn Elessar'ın babası II. Arathorn ile birlikte orklara karşı at sürdüler. Arathorn orada öldürüldü; karısı ile oğlu Imladris'e yerleşti. Elrond burada Aragorn'u evlat edindi ve ona Estel adını verdi.
 
 ## Yüzük Savaşı
 
-<53>Yüzük Kardeşliği Rivendell'de oluştuğunda, ikizlerin rolü toprakları keşfetmek ve Kardeşlik için yolu hazırlamaktı. Daha sonra, Halbarad ve Gri Birlik ile birlikte seyahat ettiler. Babalarından Ölüler Yolu ile ilgili bir mesaj ilettiler ve Aragorn, Legolas ve Gimli'ye orada eşlik ettiler. Elladan birliğin arkasında seyahat etti, Ölüler onu takip etti. Pelennor Ovaları'nda "alnına yıldızlar bağlanmış" olarak savaştılar.
+<53>Yüzük Kardeşliği Ayrıkvadi'de kurulduğunda ikizlerin görevi, çevredeki toprakları keşfetmek ve Kardeşlik için yolu hazırlamaktı. Daha sonra Halbarad ve Gri Bölük ile birlikte yolculuk ettiler. Babalarından Ölülerin Yolları'yla ilgili bir haber getirdiler ve oraya giderken Aragorn, Legolas ve Gimli'ye eşlik ettiler. Elladan bölüğün en arkasından gidiyor, Ölüler de onu izliyordu. Pelennor Çayırları'nda "alınlarında yıldızlarla" savaştılar.
 
 
 ![](elladanAndElrohir/3.jpg)
 
 #### Elladan ve Elrohir
 
-<53>Son Tartışma sırasında, Elladan ve Elrohir, Gandalf'ın Morannon'a bir güç gönderme kararını desteklediler ve Elrond'un onları Rivendell'den aynı öğütle gönderdiğini söylediler. Elladan ve Elrohir daha sonra Aragorn'a eşlik ettiler ve Kara Kapı Savaşı'nda onun yanında savaştılar.
+<53>Son Tartışma sırasında Elladan ve Elrohir, Gandalf'ın Morannon'un üzerine bir kuvvet gönderme kararını desteklediler ve Elrond'un da kendilerini Ayrıkvadi'den aynı öğütle yolladığını söylediler. Ardından Aragorn'a eşlik ettiler ve Kara Kapı Savaşı'nda onun yanında savaştılar.
 
-## Savaş Sonrası
+## Savaştan Sonra
 
-<53>Savaştan sonra, Elladan ve Elrohir, Lothlórien'de Arwen'in eskortunu karşıladılar ve birlikte Minas Tirith'e seyahat ettiler. Kardeşler önce geldiler ve gümüş bir sancak taşıdılar. Onları Glorfindel ve Erestor takip etti.
+<53>Savaştan sonra Elladan ve Elrohir, Lothlórien'den gelmekte olan Arwen'in maiyetini karşıladılar ve hep birlikte Minas Tirith'e gittiler. Kente önce kardeşler ulaştı; gümüş bir sancak taşıyorlardı. Onları Glorfindel ve Erestor izledi.
 
 ## **Dördüncü Çağ ve sonrası**
 
-<53>Babaları Batı'ya gittiğinde, kardeşler bir süre Rivendell'de kaldılar. Zamanla, büyükbabaları Celeborn, Gri Limanlar'a gitmeden önce onlarla yaşamaya geldi. Elladan ve Elrohir'in ölümlü insanlar olarak Orta Dünya'da kalmayı mı yoksa akrabalarının sonuncusuyla birlikte Valinor'a gitmeyi mi seçtikleri bilinmemektedir.
+<53>Babaları Batı'ya gittiğinde kardeşler bir süre Ayrıkvadi'de kaldılar. Zamanla büyükbabaları Celeborn da, Gri Limanlar'a doğru yola çıkmadan önce, onlarla yaşamaya geldi. Elladan ve Elrohir'in ölümlü insanlar olarak Orta Dünya'da kalmayı mı, yoksa soydaşlarının sonuncularıyla birlikte Valinor'a gitmeyi mi seçtikleri bilinmemektedir.
 
 ![](elladanAndElrohir/4.jpg)
 
@@ -44,18 +44,18 @@
 
 ---
 
-<53>Tolkien, Elrohir ve Elladan'ın ikiz olduklarını özellikle belirtmese de, dört nedenden dolayı ikiz oldukları düşünülmektedir: birincisi, "Elrond'un oğulları birbirlerine o kadar benziyorlardı ki, çok azı onları ayırt edebilirdi: koyu saçlı, gri gözlü ve yüzleri elf güzelliğinde, gümüş-gri pelerinlerin altında parlak zırhlara benzer şekilde giyinmişlerdi" şeklinde tanımlanırlar (Tolkien 761). İkincisi, biri nadiren diğeri olmadan anılır ve isimleri sadece konuşurken ayrılır. Üçüncüsü, ikisi de aynı yılda doğdular ve elf hamilelikler tam bir yıl sürer. Dördüncüsü, ikiz doğumları aile tarihlerinde nadir bir olay değildi (Amrod ve Amras, Eluréd ve Elurín, Elrond ve Elros).
+<53>Yüzüklerin Efendisi'nde Elrohir ile Elladan'ın ikiz oldukları hiçbir yerde açıkça belirtilmese de, dört nedenden ötürü ikiz oldukları düşünülmektedir. Birincisi, şöyle betimlenirler: "Elrond'un oğulları birbirlerine o kadar benziyorlardı ki onları pek az kişi ayırt edebilirdi: koyu renk saçlı, gri gözlüydüler, yüzlerinde elflere özgü bir güzellik vardı; ikisi de gümüşi gri pelerinlerinin altına aynı parlak zırhı giymişti". İkincisi, biri öteki olmadan pek anılmaz; konuştukları yerler dışında adları da nadiren ayrı geçer. Üçüncüsü, ikisi de aynı yıl doğmuştur ve elflerde gebelik tam bir yıl sürer. Dördüncüsü, ikiz doğumlar aile tarihlerinde ender görülen bir olay değildi (Amrod ve Amras, Eluréd ve Elurín, Elrond ve Elros).
 
-<53>Kardeşler, Kuzey Korucuları'nın dostları ve silah arkadaşlarıydı ve Kuzey krallığının düşüşünden sonra Arnor kalıntılarını kötülükten korumaya yardımcı oldular. Annelerinin onların ellerinde çektiği acılar nedeniyle Orklara karşı özel bir kin beslediler.
+<53>Kardeşler, Kuzey Kolcuları'nın dostları ve silah arkadaşlarıydı; Kuzey Krallığı'nın yıkılışından sonra Arnor'dan geriye kalanların kötülüğe karşı savunulmasına yardım ettiler. Anneleri orkların elinde acı çektiği için onlara karşı özel bir kin besliyorlardı.
 
 ![](elladanAndElrohir/5.jpg)
 
 #### Yüzüklerin Efendisi: Kart Oyunu'ndan Elrohir
 
-<53>Kızkardeşleri, babaları ve amcaları gibi, ölümlülük ve ölümsüzlük arasında bir seçim yapabilirlerdi; bu, Üçüncü Çağ'ın sonunda babalarının kendi ayrılışı sırasında Valinor'a onu takip edip etmeyecekleri ile ifade edilirdi. Babalarının ayrılışından sonra bir süre Rivendell'de kaldıkları açıkça belirtildiğinden, bazı hayranlar onların da ölümlülüğü seçtiklerini düşündüler. Ancak, J.R.R. Tolkien'in kendisi ikizlerin seçimlerini "ertelemelerine" izin verildiğini belirtti.
+<53>Kız kardeşleri, babaları ve amcaları gibi onlar da ölümlülük ile ölümsüzlük arasında bir seçim yapabilirlerdi; bu seçimi, Üçüncü Çağ'ın sonunda babaları yola çıktığında onun ardından Valinor'a gidip gitmemeleri gösterecekti. Babalarının ayrılışından sonra bir süre Ayrıkvadi'de kaldıkları açıkça anlatıldığından, bazı hayranlar onların da ölümlülüğü seçtiği yorumunu yapmıştır. Ancak J.R.R. Tolkien'in kendisi, ikizlerin seçimlerini "ertelemelerine" izin verildiğini belirtmiştir.
 
 # Etimoloji
 
 ---
 
-<53>Elladan adı Sindarin'de "Elf-İnsan" veya "Elf-Dúnadan" anlamına gelir ve hem Elflerden hem de Edain'den (Beleriand'dan gelen İnsanların üç evinden gelenlere verilen bir isim) gelen çift soyuna atıfta bulunur. El ("elf veya yıldız") ve Edain'in tekili olan adan kelimelerinden gelir. Öte yandan, Elrohir "Elf-şövalye" anlamına gelir, ancak rochir aynı zamanda "at-lordu" anlamına da gelir.
+<53>Elladan adı Sindarin dilinde "Elf-İnsan" ya da "Elf-Dúnadan" anlamına gelir ve onun hem elflere hem de Edain'e (Beleriand'daki üç insan hanesinin soyundan gelenlere verilen ad) dayanan çifte soyuna gönderme yapar. Ad, el ("elf ya da yıldız") ile Edain'in tekili olan adan sözcüklerinden gelir. Elrohir ise "Elf-şövalye" demektir; ancak rochir aynı zamanda "at beyi" anlamına da gelir.

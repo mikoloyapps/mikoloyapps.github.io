@@ -1,16 +1,16 @@
 ![](galadhrim/1.jpg)
 
-<53>**Galadhrim** (S.: "Ağaçların Halkı"), başlarda Krallar Amdír ve Amroth, sonraları ise Galadriel ve Celeborn tarafından yönetilen Lothlórien ormanında yaşayan; Nandor, Avari ve Sindar soyunun karışımından gelen Elf halkıydı.
+<53>**Galadhrim** (S.: "Ağaçların Halkı"), önceleri Kral Amdír ve Kral Amroth, sonraları ise Galadriel ve Celeborn tarafından yönetilen Lothlórien ormanında yaşayan, Nandorin, Avarin ve Sindarin soylarının karışımından gelen elf halkıydı.
 
 # Tarihçe
 ---
 
-<53>Galadhrim'in büyük bir kısmı, batıya olan yolculuklarına devam etmemiş olan Nandor'un soyundan gelen Orman Elfleriydi. İkinci Çağ'da Sindar Elfi Amdír'i kralları olarak kabul ettiler ve Amdír, Dagorlad Savaşı sırasında pek çok halkıyla birlikte katledilene kadar hüküm sürdü.
+<53>Galadhrim'in büyük bir kısmı, batıya yolculuğu sürdürmemiş olan Nandor'un soyundan gelen Silvan Elfleriydi. İkinci Çağ'da Sindarin Elfi Amdír'i kralları olarak kabul ettiler ve Amdír, Dagorlad Savaşı sırasında halkından pek çok kişiyle birlikte öldürülene kadar hüküm sürdü.
 
 ![](galadhrim/2.jpg)
 
 #### Galadhrim Elfleri (Haldir ön planda görülmektedir)
 
-<53>Ü.Ç. 1980'de Khazad-dûm'da bir Balrog serbest kaldı. Bu olayın üzerine pek çok Galadhrim, kralları Amroth ile birlikte güneye, Edhellond'a kaçtı. Geride kalan Galadhrim; Üçüncü Çağ'ın sonuna kadar Galadriel'in gücü sayesinde Dol Guldur'un tehditlerinden ve Dumanlı Dağlar'ın Orklarından korunarak Lórien'de sessizce yaşadı. Galadriel'in Ölümsüz Diyarlar'a gidişiyle birlikte Lórien hızla ıssızlaştı. Kalan Galadhrim ya Celeborn ile birlikte Ayrıkvadi'ye gitti ya da muhtemelen Yeşilorman'daki Thranduil'in halkına katıldı.
+<53>Üçüncü Çağ'ın 1980 yılında Khazad-dûm'da bir Balrog serbest kaldı. Bu olay üzerine pek çok Galadhrim, kralları Amroth ile birlikte güneye, Edhellond'a kaçtı. Geride kalan Galadhrim, Dol Guldur'dan ve Dumanlı Dağlar'ın orklarından gelen tehditlere karşı Galadriel'in gücüyle korunarak Üçüncü Çağ'ın sonuna kadar Lórien'de sessiz sakin yaşadı. Galadriel'in Ölümsüz Topraklar'a gidişiyle birlikte Lórien hızla ıssızlaştı. Kalan Galadhrim ya Celeborn ile birlikte Ayrıkvadi'ye gitti ya da muhtemelen Yeşilorman'da Thranduil'in halkına katıldı.
 
-<53>Dilleri Sindarin'in bir lehçesiydi. Galadhrim aynı zamanda diyarın savaşçıları için kullanılan isimdi.
+<53>Dilleri Sindarin'in bir lehçesiydi. Bazı uyarlamalarda Galadhrim, diyarın savaşçıları için de kullanılan bir addır.

@@ -2,21 +2,21 @@
 
 #### Morte de Elenwë
 
-<53>**Elenwë** foi uma elfa Vanyarin, a esposa de Turgon e a mãe de Idril, a quem ela passou o cabelo dourado de sua linhagem.
+<53>**Elenwë** foi uma elfa vanyarin, esposa de Turgon e mãe de Idril, a quem transmitiu os cabelos dourados de sua gente.
 
 # História
 ---
 
-<53>Elenwë provavelmente nasceu em Valinor em algum momento durante seu Meio-dia. Elenwë seguiu seu marido Turgon para a Terra Média quando seus irmãos resolveram se juntar à Casa de Fëanor em sua perseguição a Melkor e busca para recuperar os Silmarils. Infelizmente, ela junto com muitos outros morreu durante a travessia do Helcaraxë; Turgon quase pereceu tentando resgatá-la. Dizia-se que seu corpo estava coberto de gelo e, portanto, não pôde ser salvo.
+<53>Elenwë provavelmente nasceu em Valinor, em algum momento durante o Meio-dia daquela terra. Elenwë seguiu o marido, Turgon, para a Terra-média quando os irmãos dele resolveram se juntar à Casa de Fëanor na perseguição a Melkor e na busca para recuperar as Silmarils. Infelizmente, ela e muitos outros morreram durante a travessia do Helcaraxë; Turgon quase pereceu tentando resgatá-la. Dizia-se que seu corpo ficou coberto de gelo e, por isso, não pôde ser salvo.
 
 ![](elenwe/2.jpg)
 
 #### Elenwë com Turgon
 
-<53>Ela foi a única elfa Vanyar conhecida a ter deixado Valinor; após sua morte sua linhagem sobreviveu através de seu neto Eärendil e bisnetos Elrond e Elros, adiante na linha real de Númenor. Seus outros descendentes incluíam Arwen e seus irmãos Elladan e Elrohir.
+<53>Dos elfos vanyarin, ela foi a única que se sabe ter deixado Valinor com os Noldor exilados; após sua morte, seu sangue sobreviveu por meio de seu neto Eärendil e de seus bisnetos Elrond e Elros, prosseguindo na linhagem real de Númenor. Entre seus outros descendentes estavam Arwen e os irmãos dela, Elladan e Elrohir.
 
 # Etimologia
 
 ---
 
-<53>Elenwë significa "Ser estelar" em Quenya de elen ("estrela") e o prefixo -wë ("pessoa").
+<53>Elenwë significa "Pessoa-estrela" em quenya, de elen ("estrela") e do sufixo -wë ("pessoa").

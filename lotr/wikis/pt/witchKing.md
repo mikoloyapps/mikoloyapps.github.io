@@ -1,17 +1,17 @@
 ![](witchKing/1.jpg)
 
-> *"Sobre ele sentava-se uma forma de manto negro, enorme e ameaçadora. Uma coroa de aço ele usava, mas entre o aro e a túnica nada havia para ser visto, exceto um brilho mortal de olhos: o Senhor dos Nazgûl... agora ele tinha voltado, trazendo a ruína, transformando a esperança em desespero e a vitória em morte. Uma grande maça negra ele empunhava. "*
+> *"Sobre ela sentava-se um vulto de manto negro, enorme e ameaçador. Usava uma coroa de aço, mas entre o aro e o manto nada se via, a não ser um brilho mortal de olhos: o Senhor dos Nazgûl... agora ele tinha voltado, trazendo a ruína, transformando a esperança em desespero e a vitória em morte. Empunhava uma grande maça negra."*
 >> \- O Retorno do Rei
 
-<53>O **Rei-bruxo de Angmar**, também conhecido como o **Senhor dos Nazgûl**, era o líder dos Nazgûl (Espectros do Anel) e o segundo em comando de Sauron durante a Segunda e Terceira Eras da Terra-média.
+<53>O **Rei dos Bruxos de Angmar**, também conhecido como o **Senhor dos Nazgûl**, era o líder dos Nazgûl (Espectros do Anel) e o segundo em comando de Sauron durante a Segunda e a Terceira Eras da Terra-média.
 
 ![](witchKing/2.jpg)
 
-#### Rei-bruxo e seus Nazgûl
+#### O Rei dos Bruxos e seus Nazgûl
 
-<53>Sua identidade exata é desconhecida, mas ele poderia ser um dos três nobres senhores de Númenor, que foram corrompidos pelos Nove Anéis de Poder e assim se tornaram os Espectros imortais a serviço de Sauron. Após a derrota de Sauron pela Última Aliança, o Rei-bruxo eventualmente reapareceu no século XIV da Terceira Era para fundar o reino maligno de Angmar, onde ganhou seu infame epíteto e governou por quase sete séculos até que os três estados sucessores de Arnor fossem finalmente conquistados.
+<53>Sua identidade exata é desconhecida, mas ele pode ter sido um dos três nobres senhores de Númenor que foram corrompidos pelos Nove Anéis de Poder e assim se tornaram os espectros imortais a serviço de Sauron. Após a derrota de Sauron pela Última Aliança, o Rei dos Bruxos acabou reaparecendo no século XIV da Terceira Era para fundar o reino maligno de Angmar, onde ganhou seu infame epíteto e governou por quase sete séculos, até que os três estados sucessores de Arnor fossem finalmente conquistados.
 
-<53>O Rei-bruxo retornou a Mordor para facilitar o retorno de Sauron ao poder, então tomou a cidade gondoriana de Minas Ithil e a refortificou como Minas Morgul, e extinguiu a linhagem dos Reis de Gondor. Ele liderou os exércitos de Sauron na Guerra do Anel, esfaqueou Frodo Bolseiro no Topo do Vento durante os primeiros meses da aventura de Frodo saindo do Condado para Valfenda, e na Batalha dos Campos do Pelennor ele quebrou o Grande Portão de Minas Tirith, matou o Rei Théoden de Rohan e encontrou sua própria perdição.
+<53>O Rei dos Bruxos retornou a Mordor para facilitar a volta de Sauron ao poder, depois tomou a cidade gondoriana de Minas Ithil, refortificou-a como Minas Morgul e extinguiu a linhagem dos Reis de Gondor. Ele liderou os exércitos de Sauron na Guerra do Anel, apunhalou Frodo Bolseiro no Topo do Vento durante as primeiras semanas da viagem de Frodo do Condado a Valfenda e, na Batalha dos Campos de Pelennor, quebrou o Grande Portão de Minas Tirith, matou o Rei Théoden de Rohan e encontrou seu próprio fim.
 
 # História
 ---
@@ -20,125 +20,125 @@
 
 ![](witchKing/3.jpg)
 
-#### O Rei-bruxo recebe seu Anel de Poder como um humano
+#### O Rei dos Bruxos, ainda humano, recebe seu Anel de Poder
 
-<53>A forja dos Anéis de Poder começou cerca de 1500 anos após o início da Segunda Era. Na SE 1600, Sauron criou e vestiu pela primeira vez o Um Anel, e na SE 1693 começou a Guerra dos Elfos e Sauron, durante a qual o Lorde das Trevas recuperou os Nove Anéis e os deu a poderosos senhores e governantes dos Homens. O mais poderoso de todos eles foi provavelmente um rei e um poderoso feiticeiro, possivelmente de herança númenoriana, mas pouco se sabe de sua vida terrena (ou a dos outros) exceto que ao longo dos séculos vindouros eles prosperaram à medida que seu poder, riqueza e expectativa de vida mortal se estendiam sob a influência corruptora de seus anéis. A única certeza é que, eventualmente, ele e todos os outros escorregaram para o Mundo das Sombras e se tornaram um dos Nazgûl, ou Espectros do Anel, que foram inteiramente escravizados à vontade de Sauron.
+<53>A forja dos Anéis de Poder começou cerca de 1500 anos após o início da Segunda Era. Em 1600 S.E., Sauron criou o Um Anel e o pôs no dedo pela primeira vez, e em 1693 S.E. começou a Guerra entre os Elfos e Sauron, durante a qual o Senhor do Escuro recuperou os Nove Anéis e os deu a poderosos senhores e governantes dos homens. O mais poderoso de todos eles foi provavelmente um rei e um poderoso feiticeiro, possivelmente de ascendência númenoriana, mas pouco se sabe de sua vida terrena (ou da dos outros), exceto que, ao longo dos séculos seguintes, eles prosperaram à medida que seu poder, sua riqueza e sua vida mortal se estendiam sob a influência corruptora de seus anéis. A única certeza é que, com o tempo, ele e todos os outros passaram para o mundo dos espectros e se tornaram os Nazgûl, ou Espectros do Anel, inteiramente escravizados à vontade de Sauron.
 
-<53>O primeiro avistamento dos Nazgûl na Terra-média foi relatado na SE 2251. Nos 1200 anos seguintes, o maior entre eles, conhecido simplesmente como o Senhor dos Nazgûl, serviria a Sauron como comandante de seu exército. Ele lutou na guerra climática da Era contra a Última Aliança de Elfos e Homens entre as SE 3434 e SE 3441, quando o Lorde das Trevas foi eventualmente derrotado e o Um Anel lhe foi tomado. Com o espírito e poder de Sauron dissipados, os nove Nazgûl não foram mais capazes de manter sua presença física e eles também desapareceram - pelo menos temporariamente - da Terra-média.
+<53>A primeira aparição dos Nazgûl na Terra-média foi relatada em 2251 S.E. Nos 1200 anos seguintes, o maior entre eles, conhecido simplesmente como o Senhor dos Nazgûl, serviria a Sauron como comandante de seu exército. Ele lutou na guerra culminante da Era, contra a Última Aliança de Elfos e Homens, entre 3434 e 3441 S.E., quando o Senhor do Escuro foi finalmente derrotado e o Um Anel lhe foi tomado. Com o espírito e o poder de Sauron dissipados, os nove Nazgûl não foram mais capazes de manter sua presença física e também desapareceram — pelo menos temporariamente — da Terra-média.
 
-## **A Terceira Era: o retorno e o surgimento de Angmar**
+## **A Terceira Era: o retorno e a ascensão de Angmar**
 
 ![](witchKing/4.jpg)
 
-#### A verdadeira aparência de morto-vivo do Rei-bruxo no primeiro filme O Senhor dos Anéis
+#### A verdadeira aparência de morto-vivo do Rei dos Bruxos no primeiro filme de O Senhor dos Anéis
 
-<53>Mil anos após o início da Terceira Era, Sauron tomou forma no mundo novamente e, incógnito, fundou a fortaleza de Dol Guldur no sul da Floresta das Trevas na TE 1050. Isso sinalizou o retorno dos Nove à Terra-média. O chefe deles, com seus poderes restaurados, se prepararia para executar a longa vingança de seu mestre sobre os Reinos no Exílio dos Dúnedain, os descendentes dos Fiéis de Númenor que haviam escapado da sua destruição e que subsequentemente o derrubaram com a Última Aliança.
+<53>Mil anos após o início da Terceira Era, Sauron tomou forma no mundo novamente e, incógnito, fundou a fortaleza de Dol Guldur no sul da Floresta das Trevas, em 1050 T.E. Isso sinalizou o retorno dos Nove à Terra-média. O chefe deles, tendo recuperado o poder, trataria de executar a longa vingança de seu mestre contra os Reinos no Exílio dos Dúnedain, os descendentes dos Fiéis de Númenor que haviam escapado da destruição da ilha e que mais tarde o derrubaram com a Última Aliança.
 
-<53>Nesse momento, o reino dos Dúnedain do norte de Arnor, reino-irmão de Gondor no sul, já havia se dividido em três estados sucessores em guerra - Rhudaur, Cardolan e Arthedain. Foi nessa situação febril que o Senhor dos Nazgûl reapareceu na TE 1300 e começou a cumprir o plano de Sauron para derrubar totalmente o Reino do Norte. Adjacente a seus territórios, ele fundou o domínio sombrio de Angmar - de onde, a partir de sua capital Carn Dûm, ele iniciou sua campanha de guerra aberta contra os Dúnedain de Arnor. Foi durante essa série de conflitos que eles rotularam o chefe-feiticeiro morto-vivo de seu novo inimigo com o título de "Rei-bruxo, Senhor de Angmar".
+<53>A essa altura, Arnor, o reino dos Dúnedain do norte, irmão de Gondor, ao sul, já se havia dividido em três estados sucessores em guerra — Rhudaur, Cardolan e Arthedain. Foi nessa situação conturbada que o Senhor dos Nazgûl reapareceu em 1300 T.E. e começou a cumprir o plano de Sauron para derrubar totalmente o Reino do Norte. Junto aos territórios deste, ele fundou o sombrio domínio de Angmar — onde, a partir da capital, Carn Dûm, iniciou sua campanha de guerra aberta contra os Dúnedain de Arnor. Foi durante essa série de conflitos que eles deram ao chefe-feiticeiro morto-vivo de seu novo inimigo o título de "Rei dos Bruxos, Senhor de Angmar".
 
-## **A conquista do Norte pelo Rei-bruxo**
+## **A conquista do Norte pelo Rei dos Bruxos**
 
 ![](witchKing/5.jpg)
 
-#### O Rei-bruxo em seu trono de Angmar
+#### O Rei dos Bruxos em seu trono de Angmar
 
-<53>Na TE 1356, o "Rei-bruxo" começou seu ataque contra os Dúnedain do norte em aliança com um Rei vassalo dos Homens das Colinas de Rhudaur. O Rei Argeleb I de Arthedain foi morto liderando a defesa de su reino contra Rhudaur e Angmar. Na TE 1409, o exército do Rei-bruxo atacou a fortaleza de Amon Sûl (Topo do Vento) e queimou a torre; durante esse conflito o Rei Arveleg I de Arthedain foi morto. O Rei-bruxo então invadiu e dominou o Reino de Cardolan e anexou Rhudaur, expulsando ou matando os últimos Dúnedain.
+<53>Em 1356 T.E., o "Rei dos Bruxos" começou seu ataque contra os Dúnedain do norte em aliança com um rei vassalo de Rhudaur, dos homens das colinas. O Rei Argeleb I de Arthedain foi morto liderando a defesa de seu reino contra Rhudaur e Angmar. Em 1409 T.E., o exército do Rei dos Bruxos atacou a fortaleza de Amon Sûl (Topo do Vento) e queimou a torre; durante esse conflito, o Rei Arveleg I de Arthedain foi morto. O Rei dos Bruxos então invadiu e dominou o Reino de Cardolan e anexou Rhudaur, expulsando ou matando os últimos Dúnedain.
 
-<53>Agora, a única resistência contra suas forças era o Reino de Arthedain. Os exércitos do Rei-bruxo invadiram Arthedain e chegaram perto de destruí-lo, mas o Rei Araphor, com a ajuda dos Elfos de Lindon e de Valfenda, conseguiu defender a capital, Fornost Erain, e repelir os invasores.
+<53>Agora, a única resistência contra suas forças era o Reino de Arthedain. Os exércitos do Rei dos Bruxos invadiram Arthedain e chegaram perto de destruí-lo, mas o Rei Araphor, com a ajuda dos elfos de Lindon e de Valfenda, conseguiu defender a capital, Fornost Erain, e repelir os invasores.
 
 ![](witchKing/6.jpg)
 
-<53>Uma paz inquieta se instaurou, mas o Senhor dos Nazgûl, imortal, poderia travar sua guerra ao longo de centenas de anos. Após a morte do último Dúnadan sobrevivente de Cardolan na TE 1636, ele enviou espíritos malignos, as Criaturas Tumulares, para as Colinas dos Túmulos a fim de evitar o renascimento daquele reino. Finalmente, na TE 1974, o Rei-bruxo clamou vitória no norte, quando suas forças capturaram Fornost Erain. Com sua queda, o bastião final do antigo Reino do Norte colapsou, e embora Arvedui, o Último Rei, tentasse escapar pelo extremo norte, ele se afogou na Baia de Gelo de Forochel e os últimos resquícios do reino de Arnor foram extintos.
+<53>Uma paz inquieta se instaurou, mas o imortal Senhor dos Nazgûl podia travar sua guerra ao longo de centenas de anos. Após a morte do último Dúnadan sobrevivente de Cardolan, em 1636 T.E., ele enviou espíritos malignos, as Criaturas Tumulares, para as Colinas dos Túmulos, a fim de evitar o renascimento daquele reino. Finalmente, em 1974 T.E., o Rei dos Bruxos proclamou vitória no norte, quando suas forças capturaram Fornost Erain. Com a queda da cidade, ruiu o último bastião do antigo Reino do Norte e, embora Arvedui Último Rei tenha tentado escapar pelo extremo norte, ele se afogou na Baía Gelada de Forochel, e os últimos vestígios do reino de Arnor foram extintos.
 
-<53>O Rei-bruxo estabeleceu sua sede de poder na recém-conquistada Fornost, mas no ano seguinte um exército de Gondor sob o comando de seu general e príncipe herdeiro, Eärnur, desembarcou nos Portos Cinzentos. Tarde demais para salvar seus parentes do norte, eles foram, no entanto, acompanhados pelos Elfos de Lindon e pelos remanescentes dos Dúnedain do norte, e juntos marcharam contra o Rei-bruxo.
+<53>O Rei dos Bruxos estabeleceu sua sede de poder na recém-conquistada Fornost, mas no ano seguinte um exército de Gondor, sob o comando de seu general e príncipe herdeiro, Eärnur, desembarcou nos Portos Cinzentos. Embora tivessem chegado tarde demais para salvar seus parentes do norte, a eles se juntaram os elfos de Lindon e os remanescentes dos Dúnedain do norte, e juntos marcharam contra o Rei dos Bruxos.
 
 ## **A Batalha de Fornost**
 
 ![](witchKing/7.jpg)
 
-#### Minas Morgul, a sede final do Rei-bruxo
+#### Minas Morgul, a última sede do Rei dos Bruxos
 
-<53>A hoste de Eärnur não encontrou o Rei-bruxo na própria Fornost Erain, mas nas planícies a oeste dela em direção ao Lago Evendim, perto do local da antiga capital dos Altos-Reis de Arnor, Annúminas. A luta foi, no entanto, conhecida depois como a Batalha de Fornost. Crucialmente, a cavalaria de Gondor se separou antes da chegada das forças de Angmar e cavalgou para o norte em direção às Colinas de Evendim para aguardar em emboscada; quando a maior parte das forças de Eärnur encontrou o inimigo em batalha, a cavalaria emergiu das colinas para atacar a retaguarda do exército de Angmar. Esse movimento de pinça serviu como o ponto de virada da batalha, dando aos Dúnedain uma vantagem decisiva.
+<53>A hoste de Eärnur não enfrentou o Rei dos Bruxos na própria Fornost Erain, mas nas planícies a oeste dela, em direção ao Lago Evendim, perto do local da antiga capital dos Altos Reis de Arnor, Annúminas. Ainda assim, o confronto ficou conhecido depois como a Batalha de Fornost. Um fator crucial foi que a cavalaria de Gondor se separou antes da chegada das forças de Angmar e cavalgou para o norte, até as Colinas de Evendim, para aguardar em emboscada; quando o grosso das forças de Eärnur encontrou o inimigo em batalha, a cavalaria surgiu das colinas para atacar a retaguarda do exército de Angmar. Esse movimento de pinça foi o ponto de virada da batalha, dando aos Dúnedain uma vantagem decisiva.
 
-<53>Percebendo que suas tropas haviam sido quase completamente esmagadas, o Rei-bruxo tentou fugir de volta para o leste - mas um exército Élfico de Valfenda liderado por Glorfindel surgiu do sul e bloqueou sua rota de fuga, destruindo o que havia restado do seu exército em ruínas. Como último recurso, o Rei-bruxo revelou-se pessoalmente e desafiou Eärnur. Eärnur preparou-se para atacá-lo, mas seu cavalo ficou aterrorizado com o Rei-bruxo e empinou. O riso do Rei-bruxo se transformou em fuga quando Glorfindel se aproximou a cavalo para desafiá-lo. Quando Eärnur tentou segui-lo, Glorfindel o impediu com um aviso que se tornaria profético no futuro:
+<53>Percebendo que suas tropas haviam sido quase completamente esmagadas, o Rei dos Bruxos tentou fugir de volta para o norte — mas um exército élfico de Valfenda, liderado por Glorfindel, juntou-se à cavalaria de Gondor e com ela o alcançou, destruindo o que restava de seu exército em ruínas. Como último recurso, o Rei dos Bruxos revelou-se pessoalmente e desafiou Eärnur. Eärnur fez menção de atacá-lo, mas seu cavalo ficou aterrorizado com o Rei dos Bruxos e o levou para longe. O riso do Rei dos Bruxos se transformou em fuga quando Glorfindel se aproximou a cavalo para desafiá-lo. Quando Eärnur voltou e tentou segui-lo, Glorfindel o deteve com um aviso que se tornaria profético no futuro:
 
-> *"Não o persiga! Ele não voltará a estas terras. Longe ainda está sua perdição, e não cairá pelas mãos de homem algum."*
+> *"Não o persiga! Ele não voltará a esta terra. Longe ainda está sua perdição, e não cairá pela mão de homem algum."*
 
-<53>O Rei-bruxo, derrotado, mas tendo derrubado com sucesso os reinos da antiga Arnor, fugiu do norte. Angmar estava agora sem líder e logo entrou em colapso.
+<53>O Rei dos Bruxos, derrotado, mas tendo conseguido derrubar os reinos da antiga Arnor, fugiu do norte. Angmar estava agora sem líder e logo entrou em colapso.
 
-## **Retorno a Mordor e a ascensão de Minas Morgul**
+## **O retorno a Mordor e a ascensão de Minas Morgul**
 
 ![](witchKing/8.jpg)
 
-#### O Rei-bruxo em Barad-dûr
+#### O Rei dos Bruxos em Barad-dûr
 
-<53>Apesar da derrota em Fornost, o Rei-bruxo havia cumprido sua missão de destruir os reinos Dúnedain do norte em Eriador, e então agora ele retornava a Mordor. Embora Sauron ainda estivesse escondido em Dol Guldur (disfarçado como "o Necromante"), os Nazgûl se reuniram de volta ao redor de seu chefe, reentrando na Terra Negra na TE 1980. Juntos, os nove Espectros do Anel trabalharam para reconstruir o poder de seu mestre em Mordor, reunindo hordas de Orcs ao redor de si mesmos. No ano TE 2000, eles saíram de Mordor e atacaram Gondor - que havia sido enfraquecida pela Grande Peste e pela invasão dos Carroceiros - e sitiaram Minas Ithil. A cidade caiu dois anos depois e os Nazgûl tomaram o lugar para si. Ela passou a ser conhecida como Minas Morgul, a "Torre da Feitiçaria", e permaneceu como um local de grande mal por séculos a partir de então.
+<53>Apesar da derrota esmagadora em Fornost, o Rei dos Bruxos havia cumprido sua missão de destruir os reinos dos Dúnedain do norte em Eriador, e por isso retornou a Mordor. Embora Sauron ainda estivesse escondido em Dol Guldur (disfarçado como "o Necromante"), os Nazgûl voltaram a se reunir em torno de seu chefe, reentrando na Terra Negra em 1980 T.E. Juntos, os nove Espectros do Anel trabalharam para reconstruir o poder de seu mestre em Mordor, reunindo hordas de orcs ao seu redor. Em 2000 T.E., eles saíram de Mordor e atacaram Gondor — que havia sido enfraquecida pela Grande Peste e pela invasão dos Carroceiros — e sitiaram Minas Ithil. A cidade caiu dois anos depois, e os Nazgûl tomaram o lugar para si. Ela passou a ser conhecida como Minas Morgul, a "Torre da Bruxaria", e permaneceu um lugar de grande mal por séculos a partir de então.
 
-<53>Na TE 2043, o Rei Eärnil II de Gondor faleceu e seu filho Eärnur, o antigo inimigo do Rei-bruxo, herdou o trono. Em sua coroação, o Senhor dos Nazgûl desafiou o novo rei para um combate singular, mas Eärnur recusou. No entanto, sete anos depois, na TE 2050, ele desafiou Eärnur novamente, e Eärnur aceitou. O rei de Gondor cavalgou para fora de Minas Tirith para encontrar seu inimigo em combate em Minas Morgul. Ele entrou e nunca mais foi visto. Assim terminou o reinado dos Reis de Gondor e começou o governo dos Regentes de Gondor. Na TE 2063, a Paz Vigilante começou quando Sauron fugiu de Dol Guldur para evitar as investigações de Gandalf e se escondeu no Leste, e os Nazgûl permaneceram quietos em Minas Morgul pelos próximos 400 anos.
+<53>Em 2043 T.E., o Rei Eärnil II de Gondor faleceu, e seu filho Eärnur, o antigo inimigo do Rei dos Bruxos, herdou o trono. Por ocasião de sua coroação, o Senhor dos Nazgûl desafiou o novo rei para um combate singular, mas Eärnur recusou. No entanto, sete anos depois, em 2050 T.E., ele desafiou Eärnur novamente, e Eärnur aceitou. O rei de Gondor saiu a cavalo de Minas Tirith para enfrentar seu inimigo em combate em Minas Morgul. Ele entrou e nunca mais foi visto. Assim terminou o reinado dos Reis de Gondor e começou o governo dos Regentes de Gondor. Em 2063 T.E., teve início a Paz Vigilante, quando Sauron fugiu de Dol Guldur para evitar as investigações de Gandalf e se escondeu no Leste, e os Nazgûl permaneceram quietos em Minas Morgul pelos 400 anos seguintes.
 
 ![](witchKing/9.jpg)
 
-#### O Senhor dos Nazgûl durante a Batalha dos Campos do Pelennor
+#### O Senhor dos Nazgûl durante a Batalha dos Campos de Pelennor
 
-<53>A Paz Vigilante terminou na TE 2460 quando Sauron, ainda identificado apenas como o Necromante, retornou com força redobrada para Dol Guldur. Na TE 2475, o Senhor dos Nazgûl enviou hordas de Uruks Negros recém-criados contra a antiga capital de Gondor, Osgiliath, há muito tempo dizimada por guerras e peste, e apoderou-se da sua metade oriental. A cidade foi finalmente arruinada, e a grande ponte de pedra que ligava as margens leste e oeste do Rio Anduin foi destruída.
+<53>A Paz Vigilante terminou em 2460 T.E., quando Sauron, ainda identificado apenas como o Necromante, retornou com força ampliada a Dol Guldur. Em 2475 T.E., o Senhor dos Nazgûl enviou hordas de Uruks negros recém-criados contra a antiga capital de Gondor, Osgiliath, havia muito dizimada pela guerra e pela peste, e apoderou-se de sua metade oriental. A cidade ficou definitivamente em ruínas, e a grande ponte de pedra que ligava as margens leste e oeste do Rio Anduin foi destruída.
 
-<53>Na TE 2941, depois que Gandalf finalmente confirmou que realmente era Sauron disfarçado, o Conselho Branco agiu tardiamente para expulsar o Lorde das Trevas de Dol Guldur. Sauron, no entanto, simplesmente retirou-se para sua antiga fortaleza de Mordor, declarou-se abertamente mais uma vez na TE 2951 e começou a reconstrução de Barad-dûr. Ele iniciou os preparativos para encontrar seu Um Anel e enviou três Espectros do Anel para reocupar Dol Guldur. Na TE 3018, com a captura e tortura de Gollum, o Lorde das Trevas descobriu que seu Anel estava em posse de uma criatura chamada 'Bolseiro' em uma terra chamada 'Condado'. Infelizmente, Gollum não tinha ideia de onde isso ficava, levando a uma busca infrutífera de quase um ano. Em junho da TE 3018, o Rei-bruxo e seis outros Espectros atacaram Osgiliath e então cavalgaram para o norte em direção aos Vales do Anduin. Encontrando as habitações dos Hobbits ali há muito tempo desertas e com a raiva de Sauron crescendo, o chefe dos Nazgûl liderou todos os Nove até Isengard, onde Saruman se recusou a revelar-lhes a localização da terra dos Pequeninos. No entanto, o Senhor dos Nazgûl encontrou por acaso Gríma Língua-de-Cobra em Rohan, que, temendo por sua vida, disse onde o Condado estava localizado.
+<53>Em 2941 T.E., depois que Gandalf finalmente confirmou que se tratava mesmo de Sauron disfarçado, o Conselho Branco agiu tardiamente para expulsar o Senhor do Escuro de Dol Guldur. Sauron, no entanto, simplesmente se retirou para seu antigo reduto de Mordor, declarou-se abertamente mais uma vez em 2951 T.E. e começou a reconstrução de Barad-dûr. Ele iniciou os preparativos para encontrar seu Um Anel e enviou três Espectros do Anel para reocupar Dol Guldur. Em 3017 T.E., com a captura e a tortura de Gollum, o Senhor do Escuro descobriu que seu Anel estava em posse de uma criatura chamada "Bolseiro", em uma terra chamada "Condado". Infelizmente, Gollum não tinha ideia de onde isso ficava, o que levou a uma busca infrutífera. Em junho de 3018 T.E., o Rei dos Bruxos e seis outros espectros atacaram Osgiliath e então cavalgaram para o norte, até os Vales do Anduin. Ao encontrar as moradias dos hobbits dali havia muito desertas, e com a ira de Sauron crescendo, o chefe dos Nazgûl conduziu todos os Nove até Isengard, onde Saruman se recusou a revelar-lhes a localização da terra dos Pequenos. No entanto, o Senhor dos Nazgûl encontrou por acaso, em Rohan, Gríma "Língua de Cobra", que, temendo por sua vida, contou onde ficava o Condado.
 
 ## **A Guerra do Anel**
 
 ![](witchKing/11.jpg)
 
-#### O Rei-bruxo confronta Gandalf e Pippin em Minas Tirith
+#### O Rei dos Bruxos confronta Gandalf e Pippin em Minas Tirith
 
-<53>Os Espectros do Anel cavalgaram velozmente para o norte em direção a Eriador, continuando a procurar o "Bolseiro" sobre o qual Gollum havia falado até rastrearem o nome até Cricôncavo na Terra dos Bûques. Eles invadiram a Terra dos Bûques, mas não conseguiram encontrar o Anel. Durante esse tempo, o Senhor dos Nazgûl acampou em Andrath, coordenando os Espectros do Anel na busca e instigando as Criaturas Tumulares.
+<53>Os Espectros do Anel cavalgaram velozmente para o norte, entrando em Eriador, e continuaram a procurar o "Bolseiro" de quem Gollum havia falado, até rastrearem o nome a Cricôncavo, na Terra dos Buques. Eles invadiram a Terra dos Buques, mas não conseguiram encontrar o Anel. Durante esse tempo, o Senhor dos Nazgûl acampou em Andrath, coordenando os Espectros do Anel na busca e instigando as Criaturas Tumulares.
 
-<53>Ele então liderou quatro outros de sua espécie até o Topo do Vento - a atalaia em ruínas que ele havia destruído 1600 anos antes, onde descobriram Frodo, Aragorn e os outros hobbits. Os Nazgûl atacaram o grupo e seu senhor esfaqueou Frodo com uma faca de Morgul. Embora eles tenham sido afugentados por Aragorn, o ferimento de Frodo ameaçava transformá-lo em um espectro como os Nazgûl. Felizmente para o hobbit aflito, Elrond Meio-elfo enviou Glorfindel para guiar Frodo até Valfenda, onde Elrond poderia curar sua ferida, e na corrida até lá Glorfindel atraiu os Espectros do Anel para o Rio Bruinen. Aqui, Elrond liberou uma grande inundação, com Gandalf dando às ondas da torrente a forma de cavalos. Esta inundação destruiu as formas físicas dos Nove, matou seus cavalos e enviou os Espectros informes de volta ao seu mestre em Mordor, ganhando tempo para que a Sociedade planejasse seu próximo movimento.
+<53>Ele então liderou quatro outros de sua espécie até o Topo do Vento — a torre de vigia em ruínas que ele havia destruído 1600 anos antes —, onde descobriram Frodo, Aragorn e os outros hobbits. Os Nazgûl atacaram o grupo, e seu senhor apunhalou Frodo com uma faca de Morgul. Embora eles tenham sido afugentados por Aragorn, o ferimento de Frodo ameaçava transformá-lo em um espectro como os Nazgûl. Felizmente para o hobbit ferido, Elrond Meio-elfo enviou Glorfindel para guiar Frodo até Valfenda, onde Elrond poderia curar sua ferida, e na corrida até lá Glorfindel forçou os Espectros do Anel a entrar no Rio Bruinen. Ali, Elrond liberou uma grande enchente, e Gandalf deu às ondas da torrente a forma de cavalos. Essa enchente destruiu as formas físicas dos Nove, matou seus cavalos e mandou os espectros sem forma de volta ao seu mestre em Mordor, dando à Sociedade tempo para planejar seu próximo passo.
 
-<53>Com o retorno deles a Mordor, Sauron concedeu aos Nazgûl grandes criaturas aladas como suas novas montarias. O Lorde das Trevas utilizou os oito Nazgûl inferiores para missões de reconhecimento; seu líder, no entanto, retornou a Minas Morgul e retomou o papel de comandante das forças de Sauron. Ele então lançou a campanha contra Gondor, saindo do Vale de Morgul com uma grande hoste. Lá, na ponte sobre o Morgulduin, ele fez uma pausa, sentindo o Anel nas proximidades - até que Frodo tocou o Frasco de Galadriel, desviando o pensamento de seu inimigo. Esse momento seria a vez em que o Senhor dos Nazgûl chegaria mais perto de recuperar o prêmio de seu mestre.
+<53>Com o retorno deles a Mordor, Sauron concedeu aos Nazgûl grandes criaturas aladas como suas novas montarias. O Senhor do Escuro utilizou os oito Nazgûl inferiores para missões de reconhecimento; o líder deles, no entanto, retornou a Minas Morgul e retomou o papel de comandante das forças de Sauron. Ele então lançou a campanha contra Gondor, saindo do Vale Morgul com uma grande hoste. Lá, na ponte sobre o Morgulduin, ele se deteve, sentindo o Anel nas proximidades — até que Frodo tocou o Frasco de Galadriel, desviando o pensamento de seu inimigo. Seria a última vez que o Senhor dos Nazgûl chegaria perto de recuperar o prêmio de seu mestre.
 
 ## Cerco de Gondor
 
 ![](witchKing/12.jpg)
 
-#### O Rei-bruxo luta contra Radagast
+#### O Rei dos Bruxos luta contra Radagast (filme)
 
-<53>A Batalha final de Osgiliath foi travada em 13 de março de 3019 contra a guarnição liderada por Faramir. As forças de Faramir não conseguiram conter as hordas de Orcos e recuaram, primeiro para os Fortes da Calçada e depois para Minas Tirith, atacadas por Nazgûl voadores, perdendo muitos na retirada. Com a derrota de Gondor em Osgiliath, nada mais impedia as ambições de Sauron de destruir Minas Tirith e o mais forte de seus inimigos.
+<53>A última Batalha de Osgiliath foi travada em 12 de março de 3019 contra a guarnição liderada por Faramir. As forças de Faramir não conseguiram conter as hordas de orcs e recuaram, primeiro para os Fortes do Passadiço e depois para Minas Tirith, atacadas por Nazgûl voadores e perdendo muitos homens na retirada. Com a derrota de Gondor em Osgiliath, nada mais impedia as ambições de Sauron de destruir Minas Tirith e o mais forte de seus inimigos.
 
-<53>Em 14 de março, uma força descomunal de Orcos, Haradrim e Orientais marchou sobre os portões de Minas Tirith. Sauron havia dado ao Rei-bruxo uma força recém-descoberta; ele apareceu montado em um cavalo negro, sua presença lançando uma sombra de paralisia e terror absoluto sobre defensores e inimigos. Comandando o ataque, ele não desperdiçou nenhum esforço no muro externo impenetrável da cidade, em vez disso concentrou-se em incendiar a cidade, minando as forças dos defensores com múltiplas torres de cerco antes que o ataque principal viesse contra o Grande Portão. Gritando feitiços em "alguma língua esquecida", ele aumentou o poder do aríete Grond e enfraqueceu o portão da cidade já danificado. Grond arrombou o portão, e o Senhor dos Nazgûl entrou.
+<53>Em 14 de março, uma força descomunal de orcs, Haradrim e orientais marchou sobre os portões de Minas Tirith. Sauron havia dado novas forças ao Rei dos Bruxos; ele apareceu montado em um cavalo negro, e sua presença lançou uma sombra de paralisia e medo absolutos sobre defensores e inimigos. Comandando o ataque, ele não desperdiçou nenhum esforço na impenetrável muralha externa da cidade; em vez disso, concentrou-se em incendiar a cidade, minando as forças dos defensores com várias torres de cerco antes que o ataque principal viesse contra o Grande Portão. Gritando encantamentos em "alguma língua esquecida", ele aumentou o poder do aríete Grond e enfraqueceu o já danificado portão da cidade. Grond arrombou o portão, e o Senhor dos Nazgûl entrou.
 
-<53>Os defensores no interior fugiram, aterrorizados pela sua presença sombria. No entanto, sua entrada foi contida por Gandalf, o Branco, o único capaz de resistir ao seu poder. Houve um duelo de palavras entre eles, e o Rei Nazgûl tirou o capuz, revelando uma coroa suspensa no ar vazio, zombando de Gandalf como um "velho tolo" e ordenando-lhe que morresse. De forma ameaçadora, ele desembainhou sua lâmina, que se incendiou por conta própria. Gandalf manteve-se firme, pronto para o combate - mas, antes que eles pudessem se enfrentar, os chifres de Rohan soaram, sinalizando a chegada tardia de auxílio a Minas Tirith. O Espectro do Anel então recuou para ordenar a defesa das forças de Mordor contra esta nova ameaça.
+<53>Os defensores no interior fugiram, aterrorizados por sua presença sombria. No entanto, sua entrada foi detida por Gandalf, o Branco, o único capaz de resistir ao seu poder. Houve um duelo de palavras entre eles, e o Rei dos Nazgûl jogou o capuz para trás, revelando uma coroa que flutuava no vazio, zombando de Gandalf como um "velho tolo" e ordenando-lhe que morresse. De forma ameaçadora, ele desembainhou sua lâmina, que irrompeu em chamas por si só. Gandalf manteve-se firme, pronto para o combate — mas, antes que eles pudessem se enfrentar, as trompas de Rohan soaram, anunciando a chegada tardia de auxílio a Minas Tirith. O Espectro do Anel então se retirou para organizar a defesa das forças de Mordor contra essa nova ameaça.
 
 ## Queda
 
 ![](witchKing/10.jpg)
 
-#### Os últimos momentos do Rei-bruxo
+#### Os últimos momentos do Rei dos Bruxos
 
-<53>O Rei-bruxo montou sua besta alada e reagrupou suas tropas contra a furiosa investida da cavalaria dos Rohirrim. O exército de Rohan foi retardado, seu ímpeto inicial derrubou muitas companhias de Orcos, mas depois foi atenuado por novas reservas, incluindo Mûmakil - permitindo que as hostes de Mordor se reorganizassem. O Rei-bruxo aproveitou a oportunidade para abater o Rei Théoden enquanto suas tropas estavam em confusão. Voando nas costas de sua besta, ele investiu contra o rei, e os cavalos dos Rohirrim ao redor entraram em pânico quando a besta atacou. O cavalo de Théoden, Crina de Neve, ficou assustado, foi atingido por um dardo negro e caiu sobre seu mestre, esmagando-o.
+<53>O Rei dos Bruxos montou sua besta alada e reagrupou suas tropas contra a furiosa investida da cavalaria dos Rohirrim. O avanço do exército de Rohan perdeu velocidade; seu ímpeto inicial derrubou muitas companhias de orcs, mas depois foi contido por novas reservas, incluindo mûmakil — o que permitiu que as hostes de Mordor se reorganizassem. O Rei dos Bruxos aproveitou a oportunidade para abater o Rei Théoden enquanto as tropas deste estavam em confusão. Voando no dorso de sua besta, ele investiu contra o rei, e os cavalos dos Rohirrim ao redor entraram em pânico quando a besta atacou. O cavalo de Théoden, Snawmana, assustou-se, foi atingido por um dardo negro e caiu sobre seu dono, esmagando-o.
 
-<53>Enquanto o Nazgûl pairava em sua grande besta sobre o agonizante Théoden, a sobrinha do Rei, Éowyn, e o hobbit Meriadoc Brandebuque ficaram em seu caminho.
+<53>Enquanto o Nazgûl, em sua grande besta, avultava sobre o agonizante Théoden, a sobrinha do rei, Éowyn, e o hobbit Meriadoc Brandebuque se puseram em seu caminho.
 
-> **Éowyn**: *"Vá embora, imundo espírito da sombra, senhor de carniça! Deixe os mortos em paz!"*
-> **Nazgûl**: *"Não se interponha entre o Nazgûl e sua presa! Ou ele não te matará na tua vez. Ele a levará para as casas de lamentação, além de toda a escuridão, onde sua carne será devorada e sua mente encolhida será deixada nua diante do Olho Sem Pálpebras."*
-> **Éowyn**: *"Faça o que quiser, mas eu o impedirei, se eu puder."*
-> **Nazgûl**: *"Me impedir? Tola. Nenhum homem vivo pode me impedir!"*
-> **Éowyn**: *"Mas não sou homem vivo algum! Você olha para uma mulher. Sou Éowyn, filha de Éomund. Você está entre mim e meu senhor e parente. Vá embora, se não é imortal! Porque, vivo ou não morto das trevas, eu te atingirei se você tocar nele."*
+> **Éowyn**: *"Vá embora, dwimmerlaik imundo, senhor da carniça! Deixe os mortos em paz!"*
+> **Nazgûl**: *"Não te interponhas entre o Nazgûl e sua presa! Ou ele não te matará quando chegar a tua vez. Ele te levará para as casas de lamentação, além de toda a escuridão, onde tua carne será devorada e tua mente murcha será deixada nua diante do Olho sem Pálpebras."*
+> **Éowyn**: *"Faça o que quiser; mas eu o impedirei, se puder."*
+> **Nazgûl**: *"Impedir-me? Tolo que és. Nenhum homem vivo pode me impedir!"*
+> **Éowyn**: *"Mas não sou um homem vivo! Você está olhando para uma mulher. Sou Éowyn, filha de Éomund. Você está entre mim e meu senhor e parente. Vá embora, se não for imortal! Pois, vivo ou morto-vivo das trevas, eu o golpearei se tocar nele."*
 
-<53>Éowyn decapitou sua besta alada com um único golpe de sua espada. O Rei Espectro ergueu-se e, dando um grito de ódio, ele estilhaçou o escudo dela e quebrou seu braço esquerdo com um único golpe de sua maça. Mas enquanto se erguia sobre ela, preparando-se para dar o golpe final, Merry cravou sua espada - uma lâmina dos Túmulos encantada, uma das poucas armas que poderia ter penetrado em suas defesas - por trás, no tendão de seu joelho, quebrando o feitiço que ligava sua carne morta-viva à sua vontade. Enquanto o Senhor dos Nazgûl estava distraído, Éowyn cravou sua espada onde estaria a cabeça do espectro, matando-o.
+<53>Éowyn matou a besta alada com um único golpe de sua espada, decepando-lhe o pescoço. O Rei dos Espectros ergueu-se e, soltando um grito de ódio, estilhaçou o escudo dela e quebrou seu braço esquerdo com um único golpe de maça. Mas, enquanto ele se agigantava sobre ela, preparando-se para dar o golpe final, Merry cravou por trás sua espada — uma lâmina tumular encantada, uma das poucas armas capazes de penetrar as defesas dele — no tendão de seu joelho, quebrando o feitiço que ligava sua carne morta-viva à sua vontade. Enquanto o Senhor dos Nazgûl estava distraído, Éowyn cravou sua espada onde estaria a cabeça do espectro, matando-o.
 
-<53>A profecia feita por Glorfindel na Batalha de Fornost séculos antes foi cumprida, já que Éowyn era uma mulher. A morte do Rei-bruxo mudou a maré da batalha e, em última análise, o resultado da Guerra.
+<53>A profecia feita por Glorfindel na Batalha de Fornost, séculos antes, cumpriu-se, já que Éowyn era uma mulher. A morte do Rei dos Bruxos mudou o rumo da batalha e, em última análise, o desfecho da Guerra.
 
 ## Consequências
 
 ![](witchKing/13.jpg)
 
-#### O sepultamento do Rei-bruxo em O Hobbit: A Desolação de Smaug
+#### O sepultamento do Rei dos Bruxos em O Hobbit: A Desolação de Smaug
 
-<53>Apenas alguns dias depois, durante o último conselho de guerra antes do ataque ao Portão Negro, Gandalf previu que a derrota do Rei-bruxo era um de vários fatores que minariam a confiança de Sauron na superioridade de suas forças. A crescente percepção do Lorde das Trevas de que ele estava enfrentando o Herdeiro de Isildur em Aragorn, a perda chocante na Batalha dos Campos do Pelennor e a queda de seu servo mais poderoso o tornavam mais propenso a lançar toda sua força restante sobre qualquer exército com que Gondor e Rohan o desafiassem, numa tentativa de aniquilá-los de uma vez por todas - dando assim a Frodo e Sam a sua única e ínfima chance de passar sem serem incomodados por Mordor e levar o Um Anel para a Montanha da Perdição:
+<53>No dia seguinte, durante o último conselho de guerra antes do ataque ao Portão Negro, Gandalf previu que a derrota do Rei dos Bruxos era um dos vários fatores que minariam a confiança de Sauron na superioridade de suas forças. A crescente percepção do Senhor do Escuro de que enfrentava, em Aragorn, o Herdeiro de Isildur, a derrota chocante na Batalha dos Campos de Pelennor e a queda de seu servo mais poderoso tornavam mais provável que ele lançasse toda a força que lhe restava sobre qualquer exército com que Gondor e Rohan o desafiassem, numa tentativa de aniquilá-los de uma vez por todas — dando assim a Frodo e Sam sua única e ínfima chance de atravessar Mordor sem obstáculos e levar o Um Anel à Montanha da Perdição:
 
-> **Gandalf**: *"[Sauron] estuda os sinais: a Espada que roubou dele seu tesouro reforjada; os ventos da fortuna virando a nosso favor, e a derrota não esperada do seu primeiro assalto; a queda de seu grande Capitão. Suas dúvidas estarão crescendo, mesmo enquanto falamos aqui. Seu Olho está agora forçando a vista na nossa direção, cego para quase tudo o mais que se move. Assim devemos mantê-lo."*
+> **Gandalf**: *"[Sauron] estuda os sinais: a Espada que lhe roubou o tesouro, reforjada; os ventos da fortuna virando a nosso favor, e a derrota inesperada de seu primeiro ataque; a queda de seu grande Capitão. Sua dúvida deve estar crescendo, enquanto falamos aqui. Seu Olho agora se esforça para nos enxergar, cego para quase tudo o mais que se move. Assim devemos mantê-lo."*
 
-<53>Este conselho se provou correto, e não mais do que dez dias depois, o próprio Sauron foi finalmente derrotado quando o Anel foi desfeito nas Fendas da Perdição. Os Espectros do Anel remanescentes pereceram na erupção cataclísmica da montanha.
+<53>Esse conselho se provou correto, e não mais do que dez dias depois o próprio Sauron foi finalmente derrotado, quando o Anel foi desfeito nas Fendas da Perdição. Os Espectros do Anel remanescentes pereceram na erupção cataclísmica da montanha.
 
 # Poderes e habilidades
 
@@ -146,15 +146,15 @@
 
 ![](witchKing/14.jpg)
 
-#### Vista da espada e armadura do Rei-bruxo
+#### Vista da espada e da armadura do Rei dos Bruxos
 
-<53>Como um Nazgûl, o Rei-bruxo tinha um vasto arsenal de poderes. Ele era cercado por uma aura de medo, suficiente para fazer soldados treinados e cavalos correrem de pavor. Ele era um duelista e guerreiro magistral, capaz de matar até mesmo inimigos poderosos ou trucidar homens inferiores. Um comandante e político astuto, ele foi o cérebro da fragmentação e queda de Arnor e da aniquilação quase total da linhagem dos Reis de Arnor e teve papel no fim dos Reis de Gondor. Além disso, ele quase conquistou Gondor na Guerra do Anel e liderou muitos ataques bem-sucedidos contra o Oeste.
+<53>Como Nazgûl, o Rei dos Bruxos tinha um vasto arsenal de poderes. Ele era cercado por uma aura de medo, suficiente para fazer soldados treinados e cavalos fugirem em pânico. Era um duelista e guerreiro magistral, capaz de matar até mesmo inimigos poderosos ou de trucidar homens mais fracos. Comandante e político astuto, foi o cérebro por trás da fragmentação e da queda de Arnor e da aniquilação quase total da linhagem dos Reis de Arnor, e teve participação no fim dos Reis de Gondor. Além disso, quase conquistou Gondor na Guerra do Anel e liderou muitos ataques bem-sucedidos contra o Oeste.
 
-<53>Além do Bafo Negro comum, qualquer arma que golpeasse o Senhor dos Nazgûl seria destruída (um destino compartilhado pelas espadas de Merry Brandebuque e de Éowyn), e seu portador seria envenenado. Isso era tão severo que era pior do que um golpe de sua maça. Ao contrário dos outros Nazgûl, o Rei-bruxo não se intimidava por rios e podia perceber mais claramente à luz do dia.
+<53>Além do Hálito Negro, comum aos Nazgûl, qualquer arma que golpeasse o Senhor dos Nazgûl seria destruída (um destino compartilhado pelas espadas de Merry Brandebuque e de Éowyn), e seu portador seria envenenado. O efeito era tão grave que era pior do que um golpe de sua maça. Ao contrário dos outros Nazgûl, o Rei dos Bruxos não se intimidava com rios e tinha uma percepção mais clara à luz do dia.
 
-<53>O Rei-bruxo - como seu título sugere - também era um feiticeiro temido, tendo poderes sobre o mundo físico, quebrando a espada de Frodo com apenas um gesto da mão e enfraquecendo os Portões de Minas Tirith, permitindo que Grond os arrombasse. Em conjunto com o golpe final de Grond, ele conjurou naquele momento uma enorme rajada de relâmpagos para quebrar o portão, que pôde ser vista a quilômetros de distância.
+<53>O Rei dos Bruxos — como seu título sugere — também era um feiticeiro temido, com poderes sobre o mundo físico: quebrou a espada de Frodo com um simples gesto da mão e enfraqueceu os Portões de Minas Tirith, permitindo que Grond os arrombasse. Em conjunto com o golpe final de Grond, ele conjurou naquele momento, para derrubar o portão, uma enorme descarga de relâmpagos que pôde ser vista a quilômetros de distância.
 
-<53>Ele era mais forte à noite. Afirmava-se que ele podia criar ou derreter gelo conforme sua vontade. Ele podia deixar sua lâmina em chamas e podia enviar e controlar as Criaturas Tumulares. Seu poder flutuou enormemente ao longo de sua existência, pois sua força estava atrelada à do próprio Sauron; quanto mais poderoso Sauron se tornava, mais poderoso o Nazgûl ficava. Devido a isso, ele era, na avaliação do Mago Branco e dos outros Nazgûl, possivelmente igual a Gandalf em magia e poder durante a Batalha dos Campos do Pelennor.
+<53>Ele era mais forte à noite. Dizia-se que podia criar ou derreter gelo conforme sua vontade. Podia deixar sua lâmina em chamas e podia enviar e controlar Criaturas Tumulares. Seu poder oscilou enormemente ao longo de sua existência, pois sua força estava atrelada à do próprio Sauron; quanto mais poderoso Sauron se tornava, mais poderosos se tornavam os Nazgûl. Devido a isso, ele era, na avaliação do Mago Branco, possivelmente igual a Gandalf em magia e poder durante a Batalha dos Campos de Pelennor.
 
 # Armas
 
@@ -164,19 +164,19 @@
 
 ![](witchKing/15.jpg)
 
-#### A espada do Rei-bruxo
+#### A espada do Rei dos Bruxos
 
-<53>Em filmes e adaptações de jogos, a principal arma do Rei-bruxo é sua flamejante espada larga. Ela é vista no jogo *O Senhor dos Anéis: A Terceira Era*, quando ele está atacando o grupo de Éowyn e Berethor, que se juntou a Éowyn contra o poderoso Senhor dos Nazgûl.
+<53>Nos filmes e nas adaptações para jogos, a principal arma do Rei dos Bruxos é sua espada larga flamejante. Ela é vista no jogo *The Lord of the Rings: The Third Age*, quando ele ataca Éowyn e o grupo de Berethor, que se juntou a Éowyn contra o poderoso Senhor dos Nazgûl.
 
-<53>Embora ela não tenha um nome oficial no livro de *O Senhor dos Anéis*, aqueles que reservaram antecipadamente o jogo *O Senhor dos Anéis: A Conquista* ganharam uma réplica da espada do Rei-bruxo. Na capa do jogo (e jogando como o Rei-bruxo no jogo), a EA providenciou um nome para a arma: A Espada do Terror.
+<53>Embora ela não tenha um nome oficial no livro *O Senhor dos Anéis*, aqueles que compraram na pré-venda o jogo *The Lord of the Rings: Conquest* ganharam uma réplica da espada do Rei dos Bruxos. Na arte da caixa (e quando se joga com o Rei dos Bruxos), a EA fornece um nome para a arma: a Espada do Terror.
 
 ## **Maça**
 
-<53>A outra arma primária do Rei-bruxo era uma grande e letal maça que podia estilhaçar escudos ou matar inimigos num único golpe. Juntamente com a sua espada, o Rei-bruxo era uma força imparável, vulnerável apenas aos esforços combinados de uma donzela escudeira extremamente sortuda e um hobbit cujas lâminas eram muito poderosas contra o Rei-bruxo em específico (um fato que eles desconheciam).
+<53>A outra arma principal do Rei dos Bruxos era uma maça grande e letal que podia estilhaçar escudos ou matar inimigos num único golpe. Com a maça e a espada, o Rei dos Bruxos era uma força irrefreável, vulnerável apenas aos esforços combinados de uma escudeira extremamente sortuda e de um hobbit cuja lâmina era muito poderosa especificamente contra o Rei dos Bruxos (um fato que eles desconheciam).
 
-<53>Nos filmes, o Rei-bruxo usa um mangual em vez de uma maça, mas com a mesma eficácia.
+<53>Nos filmes, o Rei dos Bruxos usa um mangual em vez de uma maça, mas com a mesma eficácia.
 
-<53>Em *O Senhor dos Anéis: A Batalha pela Terra-média II*, o Rei-bruxo é mostrado usando uma espada e um mangual; no entanto, no pacote de expansão, *A Ascensão do Rei-bruxo*, o personagem dele na facção de Angmar usa um cetro de aço, com a aparência de um pequeno tridente, e nenhum mangual.
+<53>Em *The Lord of the Rings: The Battle for Middle-earth II*, o Rei dos Bruxos aparece usando uma espada e um mangual; no entanto, no pacote de expansão, *The Rise of the Witch-king*, seu personagem na facção de Angmar usa um cetro de aço, com a aparência de um pequeno tridente, e nenhum mangual.
 
 ## **Lâmina de Morgul**
 
@@ -184,12 +184,12 @@
 
 #### Lâmina de Morgul
 
-<53>A menor - mas ainda potente - arma do Rei-bruxo é a lâmina de Morgul, um mortal dispositivo de feiticeiro que poderia transformar lentamente suas vítimas em um espectro inferior escravo dos Nove e de Sauron. Ele a usou em Frodo em uma tentativa de conseguir o Anel e punir seu portador, colocando-o em um estado pior do que a morte. Felizmente para o hobbit, a lâmina falhou em concluir sua tarefa, pois Frodo foi levado rapidamente para Valfenda e lá foi curado pelos cuidados de Elrond.
+<53>A menor — mas ainda assim potente — arma do Rei dos Bruxos é uma lâmina de Morgul, um mortífero artefato de feitiçaria que podia transformar lentamente a vítima em um espectro inferior, escravo dos Nove e de Sauron. Ele a usou em Frodo, numa tentativa de tomar o Anel e punir seu portador, colocando-o em um estado pior do que a morte. Felizmente para o hobbit, a lâmina não conseguiu completar sua tarefa, pois Frodo foi levado rapidamente para Valfenda e lá foi curado pelos cuidados de Elrond.
 
-## **Besta Alada**
+## **Besta alada**
 
 ![](witchKing/17.jpg)
 
 #### A besta alada como representada em O Senhor dos Anéis: O Retorno do Rei
 
-<53>Além de armas criadas a partir das forjas de Mordor, o Rei-bruxo também utilizou sua 'besta alada' como um método para atacar seus inimigos. Esta besta serviu a dois propósitos: derrubar estruturas e catapultas inimigas e matar enormes quantidades de inimigos de uma vez. Quando o Rei-bruxo (ou na verdade, qualquer outro Espectro do Anel) descia em investida sobre seus inimigos, eles fugiam aterrorizados e tentavam se salvar (normalmente sem sucesso). A besta foi finalmente decapitada por Éowyn.
+<53>Além das armas produzidas nas forjas de Mordor, o Rei dos Bruxos também usava sua "besta alada" como meio de atacar os inimigos. Nos filmes e nos jogos, essa besta servia a dois propósitos: derrubar estruturas e catapultas inimigas e matar enormes quantidades de inimigos de uma só vez. Quando o Rei dos Bruxos (ou, na verdade, qualquer outro Espectro do Anel) mergulhava sobre seus inimigos, eles fugiam aterrorizados e tentavam se salvar (normalmente sem sucesso). A besta foi finalmente morta por Éowyn, que a decapitou.

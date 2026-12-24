@@ -1,12 +1,12 @@
 ![](dainI/1.jpg)
 
-#### Los Salones de Dáin
+#### Estancias de Dáin
 
-<53>**Dáin I** fue un Enano y un Rey del Pueblo de Durin en la Tercera Edad. Era hijo de Náin II y tenía un hermano menor, Borin. Tuvo tres hijos: Thrór, Frór y Grór.
+<53>**Dáin I** fue un enano y Rey del Pueblo de Durin en la Tercera Edad. Era hijo de Náin II y tenía un hermano menor, Borin. Tuvo tres hijos: Thrór, Frór y Grór.
 
 # Historia
 ---
 
-<53>El reinado de Dáin I estuvo plagado de ataques de dragones en las Montañas Grises. En TE 2589, Dáin I y su segundo hijo Frór fueron asesinados a las puertas de su salón por un Drago-frío. Fue el último Rey del Pueblo de Durin en vivir en las Montañas Grises; poco después de que Dáin I fuera sepultado en las tumbas de los salones de la montaña, las Montañas Grises fueron abandonadas por los Enanos.
+<53>El reinado de Dáin I estuvo marcado por los continuos ataques de dragones en las Montañas Grises. En el año 2589 de la Tercera Edad, Dáin I y su segundo hijo, Frór, murieron a las puertas de sus estancias a manos de un dragón frío. Dáin fue el último Rey del Pueblo de Durin que vivió en las Montañas Grises; poco después de su muerte, los Enanos las abandonaron.
 
-<53>Dáin I fue sucedido por su hijo Thrór, quien regresó a la Montaña Solitaria e intentó sin éxito reclamar Moria. Su hijo menor Grór fundó su propio reino en las Colinas de Hierro.
+<53>A Dáin I lo sucedió su hijo Thrór, que regresó a la Montaña Solitaria y a quien Azog mató mucho más tarde en Moria. Grór, el hijo menor de Dáin, fundó su propio reino en las Colinas de Hierro.

@@ -2,57 +2,57 @@
 
 #### Thingol ve Melian
 
-<53>**Elu Thingol** (**Elwë** olarak da bilinir) Birinci Çağ'da yaşamış Teleri'den bir Elfti. Kardeşi Olwë, Alqualondë'nin Efendisi, Tol Eressëa'nın Efendisi ve Aman'ın Teleri'sinin Yüce Kralı oldu; Elmo adında ikinci bir kardeşleri de olmuş olabilir. O, Elflerin Aman'a ulaşmasından önceki dönemde Ñoldor'un ilk Yüce Kralı Finwë'nin iyi bir dostuydu.
+<53>**Elu Thingol** (**Elwë** olarak da bilinir), Birinci Çağ'da yaşamış, Teleri'den bir elfti. Kardeşi Olwë, Alqualondë Efendisi, Tol Eressëa Efendisi ve Aman'daki Teleri'nin Yüce Kralı oldu; Elmo adında ikinci bir kardeşleri daha olabilir. Elwë, elflerin Aman'a ulaşmasından önceki dönemde Noldor'un ilk Yüce Kralı Finwë'nin iyi bir dostuydu.
 
-<53>Doriath'ın kuzey Elf Krallığı'nın kurucusu ve ilk Kralıydı; tüm Sindar'ın Yüce Kralı ve Beleriand'ın Efendisi olarak gördükleri Beleriand'ın bütün Sindarları tarafından saygıyla anılırdı.
+<53>Merkezdeki elf krallığı Doriath'ın kurucusu ve ilk kralıydı; onu bütün Sindar'ın Yüce Kralı ve Beleriand Efendisi sayan Beleriand'daki tüm Sindar'dan saygı görürdü.
 
-# Tarih
+# Tarihçe
 ---
 
-## **Elflerin Ayrılması**
+## **Elflerin Bölünmesi**
 
-<53>Elwë, Ağaçlar Çağı'nda Cuiviénen'de bilinmeyen ebeveynlerden doğdu; babası Enel ve Enelyë'nin doğrudan torunuydu. Eldar tarihinde ilk kez Valinor'un topraklarını görmek için Teleri'nin elçisi olarak Oromë ile birlikte Cuiviénen'den yolculuğa çıktığında karşımıza çıkar. Dikkat çekici bir husus olarak, Thingol daha önce Teleri'nin elçisi olarak Valinor'u ziyaret ettiğinden, hem Sindar hem de Calaquendi sayılabilirdi. Dönüşünde, halkının pek çoğunu o ülkeye kendisiyle birlikte gitmeye ikna etti. Batı'ya Büyük Yolculuk'ta Teleri geride kaldı ve Tol Eressëa'nın hareketli adasının kalkışından ancak sonra kıyıya ulaşabildiler. Bu yüzden, Tol Eressëa onları taşımak üzere geri dönene dek Beleriand'da uzun yıllar kaldılar. Bu süreçte Teleri'nin çoğu Beleriand'ı sevmeye başlamış ve orada kalmaya karar vermişti. Elwë de onlardandı; Nan Elmoth ormanlarında Maia Melian ile karşılaşmış ve ona derinden âşık olmuştu. Ardından uzun yıllar boyunca ortadan kayboldu; bu durum halkının pek çoğunun onu aramak için Orta Dünya'da kalmasına yol açtı.
+<53>Elwë, Ağaçların Yılları'nda Cuiviénen'de, adları bilinmeyen bir anne babanın çocuğu olarak doğdu; babası, Enel ile Enelyë'nin doğrudan soyundan geliyordu. Eldar tarihinde ilk kez, Valinor diyarını görmek üzere Teleri'nin elçisi olarak Oromë ile birlikte Cuiviénen'den yola çıktığında karşımıza çıkar. İlginçtir ki Thingol daha önce Teleri'nin elçisi olarak Valinor'a gitmiş olduğundan, tartışmaya açık olsa da hem Sindar'dan hem de Calaquendi'den sayılabilir. Dönüşünde, halkının pek çoğunu kendisiyle birlikte o ülkeye gitmeye ikna etti. Batı'ya yapılan Büyük Yolculuk'ta Teleri geride oyalandı ve kıyıya ancak yüzen ada Tol Eressëa ayrıldıktan sonra varabildi. Bu yüzden, Tol Eressëa onları taşımak üzere geri getirilene dek uzun yıllar Beleriand'da kaldılar. Bu süre içinde Teleri'nin birçoğu Beleriand'ı sevmiş ve orada kalmaya karar vermişti. Elwë de onlardandı; Nan Elmoth ormanlarında Maia Melian ile karşılaşmış ve ona derin bir aşkla bağlanmıştı. Ardından uzun yıllar boyunca ortadan kayboldu; bu durum, halkından pek çok kişinin onu aramak için Orta Dünya'da kalmasına yol açtı.
 
-## **Doriath'ın Yönetimi**
+## **Doriath Hükümdarlığı**
 
 ![](thingol/2.jpg)
 
-#### Aman'a Büyük Yolculuktan Önce Cuiviénen'de Finwë ve Elwë
+#### Aman'a yapılan Büyük Yolculuk'tan önce Finwë ve Elwë Cuiviénen'de
 
-<53>Elwë yüzyıllarca kayıp kaldı; ta ki saygın bir lord olarak yeniden ortaya çıkana ve halkının pek çoğu Beleriand'daki Doriath ormanında ona katılana dek. Artık Elu Thingol adıyla tanınan o ve Melian, Beleriand'da kalan Teleri'nin, daha sonra Sindar olarak bilinen halkın, kral ve kraliçesi oldular. Beleriand'da geniş bir ormanlık alanda bir krallık kurdu; bu alan önce Eglador (Terk Edilenlerin Yurdu) olarak biliniyordu. Yıldızların altındaki bu ilk günlerde Thingol ve Melian, yaşamış en güzel kadın olduğu söylenen Lúthien adında bir kız evlat sahibi oldular.
+<53>Elwë yüzyıllarca kayıp kaldı; sonunda saygın bir hükümdar olarak yeniden ortaya çıktı ve halkından pek çok kişi Beleriand'daki Doriath ormanında ona katıldı. Artık Elu Thingol adıyla tanınan Elwë ile Melian, Beleriand'da kalan ve bundan böyle Sindar diye anılan Teleri'nin kralı ve kraliçesi oldular. Thingol, Beleriand'ın geniş bir ormanlık bölgesinde, başlangıçta Eglador (Terk Edilmişlerin Ülkesi) adıyla bilinen bir krallık kurdu. Yıldızların altındaki bu ilk günlerde Thingol ile Melian'ın, gelmiş geçmiş en güzel kadın olduğu söylenen Lúthien adında bir kızları oldu.
 
-<53>Beleriand'ın Efendisi olarak, artık Laiquendi veya Yeşil Elfler olarak bilinen uzun süredir kayıp akrabalarını Ossiriand'ın uçsuz bucaksız topraklarında karşıladı. Ayrıca Belegost'un Cüceleriyle ilk temas kuran ve onlarla ittifak yapan Elf oldu; bu Cüceler, Thingol'un krallığının başkenti olan Menegroth kentinin mağaralarını kazmaya yardım etti. Cüceler ilk kez Kuzey'den gelen tanıdık olmayan vahşi yaratıklardan haberdar olduğunda, bunu ilk öğrenen Thingol oldu ve ağır savaş silahlarına sahip olmadığından Cücelerden yeniden yardım istedi. Onlar da Melkor'a karşı sürdürülecek savaşın başlangıcı için gerekli silahları ve zırhları dövdüler.
+<53>Beleriand Efendisi olarak, artık Laiquendi ya da Yeşil Elfler diye bilinen, uzun zamandır kayıp akrabalarını Ossiriand'ın geniş topraklarına buyur etti. Ayrıca Belegost Cüceleriyle ilk temas kuran ve ittifak yapan elf de oydu; bu cüceler, Thingol'un krallığının başkenti olan Menegroth şehrinin mağaralarının oyulmasına yardım etti. Cüceler, Kuzey'den gelen yabancı ve vahşi yaratıkları ilk kez fark ettiklerinde bunu ilk öğrenen Thingol oldu; ağır savaş silahları bulunmadığından bir kez daha cücelerden yardım istedi. Onlar da Melkor'a karşı başlayacak savaş için ona gerekli silahları ve zırhları dövdüler.
 
-## **Silmaril Arayışı**
+## **Silmaril Görevi**
 
 ![](thingol/3.jpg)
 
-#### Nan Elmoth Ormanında Melian Tarafından Büyülenen Elwë
+#### Elwë, Nan Elmoth ormanlarında Melian'ın büyüsüne kapılıyor
 
-<53>Melkor Orta Dünya'ya döndüğünde onu ve halklarını bir kez daha hâkimiyeti altına almaya çalıştı ve onlara savaş ilan etti. Beleriand'a büyük Ork orduları gönderdi; bu, Beleriand'ın Birinci Savaşı olarak bilinen çatışmanın başlangıcıydı. Bu savaşta Thingol, halkını Orklara karşı zafere taşıdı ve onları krallığından ile Beleriand'ın büyük bölümünden sürdü. Ardından Melian, krallığının çevresine Kuşatmayı ördü; krallık o tarihten itibaren Doriath adını aldı ve artık kimse Thingol'un izni olmadan bu ülkeye giremezdi. Ñoldor Orta Dünya'ya döndüğünde, onlara kuzeyde yaşamaları için izin verdi ve yalnızca kardeşi Olwë aracılığıyla akraba olduğu Finarfin Evi ile ilişki kurdu. Alqualondë'deki Akraba Katliamı'nı öğrendiğinde büyük öfkeye kapıldı ve Ñoldor'ların çoğu ile savaşlarından uzak durmak istedi; hatta krallığında Quenya kullanımını yasakladı.
+<53>Melkor Orta Dünya'ya döndüğünde, burayı ve halklarını bir kez daha egemenliği altına almak istedi ve onlara savaş açtı. Beleriand'a büyük ork orduları göndererek Birinci Beleriand Savaşı diye bilinen savaşı başlattı. Bu savaşta Thingol, halkını orklara karşı zafere taşıdı ve onların doğudaki ordusunu yok etti; ancak batıda orklar galip geldi. Ardından Melian, Thingol'un krallığının çevresine Kuşak'ı çekti; krallık o tarihten itibaren Doriath adını aldı ve artık kimse Thingol'un izni olmadan bu ülkeye giremezdi. Noldor Orta Dünya'ya döndüğünde Thingol onlara kuzey kesiminde yaşama izni verdi, ancak yalnızca kardeşi Olwë aracılığıyla akrabası olan Finarfin Hanedanı ile ilişki kurdu. Alqualondë Akraba Kıyımı'nı öğrendiğinde büyük bir öfkeye kapıldı; Noldor'un çoğuyla da onların savaşıyla da hiçbir ilgisi olsun istemedi, hatta krallığında Quenya kullanılmasını yasakladı.
 
-<53>Thingol, Dagor Bragollach'ın ardından Lúthien'in Beren adlı bir adamla âşık olmasıyla Morgoth'a karşı savaşa ve Fëanor'un ölümcül Yemini'ne çekildi. Thingol, kızını çok yüksek tuttuğundan ve İnsanlar ırkından hoşlanmadığından iki gencin evlenmesini istemiyordu. Gelin bedeli olarak Morgoth'un tacından bir Silmaril istedi; Beren'in bu talebi yerine getirmesinin hiçbir yolu olmadığını düşünüyordu. Böylece Thingol, büyük mücevherler üzerindeki çekişmelere ve nihayetinde Fëanor'un kaderine sürüklendi.
+<53>Dagor Bragollach'ın ardından Lúthien, Beren adlı bir insana âşık olunca Thingol, Morgoth'a karşı verilen savaşa ve Fëanor'un ölümcül Yemini'ne sürüklendi. Kızına çok büyük değer verdiği ve insan ırkından hoşlanmadığı için ikisinin evlenmesini istemiyordu. Başlık bedeli olarak Morgoth'un tacından bir Silmaril istedi; Beren'in bu isteği yerine getirmesinin hiçbir yolu olmadığını düşünüyordu. Böylece Thingol, Büyük Mücevherler uğruna yaşanan çekişmelerin ve nihayetinde Fëanor'un kara yazgısının içine çekildi.
 
-## **Ölüm**
+## **Ölümü**
 
-<53>Ne var ki onu mahveden tam da bu gelin bedeli oldu. Húrin, Nargothrond'un hazinelerini Doriath'a getirdikten sonra Thingol, Belegost'tan Cüceleri Menegroth'a çağırarak onları hazineyi mücevhere işlemekle görevlendirdi. Bu parçaların en güzeli Nauglamír'di.
+<53>Ne var ki onu felakete sürükleyen de tam olarak bu başlık bedeli oldu. Öykünün erken bir sürümünde, Húrin Nargothrond'un hazinelerini Doriath'a getirdikten sonra Thingol, Nogrod ve Belegost Cücelerini Menegroth'a çağırır ve onlardan bu hazineyi işleyip mücevhere dönüştürmelerini ister. Bu parçaların en güzeli Nauglamír'dir. Yayımlanan Silmarillion'da ise cüceler bu gerdanlığı çok daha önce Finrod Felagund için yapmıştır ve Húrin'in Nargothrond'dan getirdiği tek hazine odur.
 
-<53>Nauglamír, Doriath'ın Beren ve Lúthien'in Silmaril'inin ardından en değerli ikinci hazinesiydi. Belegost'un demircileri Nauglamír üzerindeki çalışmalarını tamamladıktan sonra Thingol, Nogrod'daki Cücelerden Silmaril'i ona yerleştirmelerini istedi. Silmaril'i barındıran Nauglamír, Arda'nın en güzel nesnesi sayıldı.
+<53>Thingol, Nogrod Cücelerinden Beren ile Lúthien'in Silmaril'ini Nauglamír'e yerleştirmelerini istedi. Artık Silmaril'i taşıyan Nauglamír, Arda'nın en güzel nesnesi sayılıyordu.
 
-<53>Silmaril'e büyülenip onu ele geçirmeye heveslenen Cüceler gerdanlığı talep etti; bir Cüce yapıtı olduğu için kendilerine ait olduğunu öne sürdüler. Thingol hazineyi teslim etmek istemedi ve küstah bir yanıt verdi. Cüceler öfkesiyle onu öldürmeye kalkıştı. Şehrin içinde Cücelerle Elfler arasında uzun bir çarpışmanın ardından Cüceler kovuldu. İki tanesi Nogrod'a kaçarak halkına çatışmayı yanlış aktardı ve onları batıya yürüyerek Doriath'ı yağmalamaya ikna etti. Daha sonra lanetli hazineye sahip olan bazı hain Elflerin yardımıyla Cüceler Kuşatma'nın ötesine yeniden girdi. Thingol küçük bir silahlı grupla ava çıkarıldı; ormanda Cücelerin pususuyla karşılaştı ve öldürüldü; bu sayede Menegroth ele geçirilip yağmalandı. Cüceler Melian'ı ne yakalayabildi ne de ona zarar verebildi; o da Beren ve Lúthien'i aramak üzere ayrıldı.
+<53>Silmaril'in büyüsüne kapılan ve ona göz diken cüceler, bir cüce yapıtı olduğu için kendilerine ait olduğunu öne sürerek gerdanlığı talep ettiler. Thingol hazineyi teslim etmeye yanaşmadı ve küstahça bir yanıt verdi. Öfkeye kapılan cüceler onu öldürmeye kalkıştı. Şehrin içinde cücelerle elfler arasında geçen uzun bir çarpışmanın ardından cüceler kovuldu. İçlerinden ikisi Nogrod'a kaçtı ve orada halklarına çatışmayla ilgili uydurma bir hikâye anlatarak onları batıya yürüyüp Doriath'ı yağmalamaya ikna etti. Daha sonra cüceler, lanetli hazinenin kendilerini de büyülediği bazı hain elflerin yardımıyla Kuşak'ı aşıp yeniden içeri girdiler. Thingol, küçük bir silahlı birlik eşliğinde, av bahanesiyle dışarı çekildi; ormanda cücelerin pususuna düşüp öldürüldü ve böylece Menegroth'un ele geçirilip yağmalanmasının yolu açıldı. Cüceler Melian'ı ne yakalayabildi ne de ona zarar verebildi; Melian, Beren ile Lúthien'i aramak üzere oradan ayrıldı. Yayımlanan Silmarillion'da ise Thingol, Menegroth'un demirhanelerinde Nogrod Cüceleri tarafından öldürülür; onun ölümünün ardından Melian ayrılınca Kuşak ortadan kalkar ve Doriath, cücelerin ordusuna karşı savunmasız kalır.
 
-<53>Thingol'un varisi, Beren ve Lúthien'in oğlu Dior Eluchil'di.
+<53>Thingol'un vârisi, Beren ile Lúthien'in oğlu Dior Eluchil'di.
 
 # Etimoloji
 
 ---
 
-<53>Elu Thingol, Sindarin'deki Elu Sindacollo'dan türer ve «Elu Gri Pelerinli» anlamına gelir; thind ya da sinda («gri») ve collo («pelerin») sözcüklerinden oluşur.
+<53>Elu Thingol, Quenya dilindeki Elwë Sindacollo adının Sindarin biçimidir ve "Elwë Gripelerin" anlamına gelir; thind ya da sinda ("gri") ile collo ("pelerin") sözcüklerinden oluşur.
 
-<53>Adının özgün biçimi, Quenya'dan el («yıldız») ve wë («kişi») sözcüklerinden oluşan Elwë Singollo'ydu.
+<53>Adının özgün biçimi, Quenya dilindeki el ("yıldız") ve wë ("kişi") sözcüklerinden gelen Elwë Singollo'ydu.
 
 # Silahlar
 
 ---
 
-<53>Thingol'un kılıcı Aranrúth («Kralın Öfkesi») adını taşıyordu ve sonradan Númenór'un krallarının kılıcı oldu. Ayrıca Anglachel'e de sahipti; bu kılıcı Eöl dövmüş ve Nan Elmoth'ta yaşama izni karşılığında ona vermişti.
+<53>Thingol'un kılıcı Aranrúth ("Kralın Öfkesi") adını taşıyordu ve sonradan Númenorlu kralların kılıcı oldu. Ayrıca Eöl'ün dövdüğü ve Nan Elmoth'ta yaşamasının bedeli olarak kendisine verdiği Anglachel adlı kılıca da sahipti.

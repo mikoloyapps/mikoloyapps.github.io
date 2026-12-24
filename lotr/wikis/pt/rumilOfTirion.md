@@ -1,16 +1,16 @@
 ![](rumilOfTirion/1.jpg)
 
-<53>**Rúmil** era um erudito mestre do saber dos Ñoldor que vivia na cidade de Tirion, em Valinor.
+<53>**Rúmil** era um erudito mestre do saber dos Noldor que vivia na cidade de Tirion, em Valinor.
 
 # História
 ---
 
-<53>Rúmil possivelmente nasceu em Valinor, ou talvez fosse um dos primeiros Elfos. Prosperou em Valinor, sendo o primeiro a inventar a arte de escrever palavras com pena ou pincel em muitos meios diferentes: inventou o alfabeto chamado Sarati (cada letra sendo um Sarat). Este alfabeto foi posteriormente expandido e aperfeiçoado por Fëanor como os Tengwar. Rúmil era também um linguista habilidoso, e quando os Teleri finalmente chegaram a Valinor, foi o primeiro a descobrir o quanto a língua telerin havia mudado em relação ao eldarin comum em comparação com o Quenya. Tornou-se parte de uma cultura élfica de mestres do saber conhecida como os Lambengolmor.
+<53>Rúmil possivelmente nasceu em Valinor, ou talvez fosse um dos elfos Primogênitos. Prosperou em Valinor, sendo o primeiro a inventar a arte de registrar palavras com pena ou pincel em muitos suportes diferentes: inventou o alfabeto chamado Sarati (cada letra é um Sarat). Esse alfabeto foi posteriormente expandido e aperfeiçoado por Fëanor, dando origem às Tengwar. Rúmil era também um linguista habilidoso e, quando os Teleri finalmente chegaram a Valinor, foi o primeiro a descobrir exatamente como a língua telerin havia mudado a partir do eldarin comum, em comparação com o quenya. Tornou-se parte de uma cultura élfica de mestres do saber conhecidos como os Lambengolmor.
 
-<53>Quando os Ñoldor decidiram regressar à Terra Média em perseguição a Morgoth, Rúmil esteve entre os que recusaram o chamado de Fëanor, permanecendo em Tirion como um dos Ñoldor de Finarfin.
+<53>Quando os Noldor decidiram regressar à Terra-média em perseguição a Morgoth, Rúmil esteve entre os que recusaram o chamado de Fëanor, permanecendo em Tirion como um dos Noldor de Finarfin.
 
 # Etimologia
 
 ---
 
-<53>Rúmil é uma palavra Quenya. Sua origem não é clara — possivelmente deriva de rum, que significa "um segredo".
+<53>Rúmil é uma palavra em quenya. Sua origem não é clara — possivelmente deriva de rum, que significa "um segredo".

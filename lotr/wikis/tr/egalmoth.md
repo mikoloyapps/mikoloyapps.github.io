@@ -1,13 +1,13 @@
 ![](egalmoth/1.jpg)
 
-#### Egalmoth (en soldan dördüncü) Gondolin'in diğer Lordları arasında
+#### Egalmoth (en soldan dördüncü), Gondolin'in diğer Beyleri arasında
 
-<53>**Egalmoth**, Birinci Çağ'da Gondolin'li bir Ñoldorin Elf lorduydu.
+<53>**Egalmoth**, Birinci Çağ'da yaşamış Gondolinli bir Noldorin Elf Beyiydi.
 
 # Tarihçe
 ---
 
-<53>Egalmoth, Glorfindel ve Ecthelion ile birlikte, Aredhel'in Fëanor'un Oğulları'nı aramak için Gondolin'den ayrıldığında onun eskortuydu. Eskort Doriath'a kabul edilmedi ve bunun yerine Ered Gorgoroth'a seyahat etti. Egalmoth ve arkadaşları Aredhel'den ayrı düştüler ve onu bulamayınca eli boş Gondolin'e döndüler.
+<53>Egalmoth, Glorfindel ve Ecthelion'la birlikte, Fëanor'un Oğulları'nı aramak üzere Gondolin'den ayrılan Aredhel'e refakat etti. Doriath'a kabul edilmeyen refakatçiler bunun yerine Ered Gorgoroth'a gittiler. Egalmoth ve yoldaşları Aredhel'den ayrı düştüler ve onu bulamayınca Gondolin'e eli boş döndüler.
 
 ![](egalmoth/2.jpg)
 
@@ -15,10 +15,10 @@
 
 ## **Gondolin'in Düşüşü**
 
-<53>Egalmoth, Göksel Kemer Hanesi'nin zengin Lorduydu. Diyarı cesaretle savundu ancak kapının düşmesinden sonra kaçmak zorunda kaldı, ama hayatta kalanları toplamadan önce değil. İdril'in Gizli Yolu'ndan kaçmadan önce, o ve Tuor Meydan'da düşmanla savaştılar. Durumun umutsuz olduğu açık olduğunda, Gizli Yol üzerinden kaçtı ve böylece Gondolin'in Düşüşü'nden sağ kurtuldu. Diğer hayatta kalanlarla birlikte Sirion Ağızları'na kaçtı ve daha sonra Fëanor'un Oğulları'nın saldırısında öldü.
+<53>Egalmoth, Göksel Kemer Hanesi'nin varlıklı Beyiydi. Diyarı yiğitçe savundu, ancak kapının düşmesinin ardından kaçmak zorunda kaldı; yine de kaçmadan önce hayatta kalanları topladı. Idril'in Gizli Yolu'ndan kaçmalarından önce Tuor'la birlikte Meydan'da düşmana karşı savaştı. Durumun umutsuz olduğu anlaşılınca Gizli Yol'dan kaçtı ve böylece Gondolin'in Düşüşü'nden sağ kurtuldu. Hayatta kalan diğer kişilerle birlikte Sirion Ağızları'na sığındı ve daha sonra orada, Melko'nun (Morgoth) Elwing'i ele geçirdiği savaşta öldürüldü.
 
 # Etimoloji
 
 ---
 
-<53>Egalmoth adının kökenleri belirsizdir, ancak muhtemelen Sindarin'dir. İlk öğe egal, kökeni için eglerio veya egleria ("övmek, yüceltmek"), egnas (hem Ñoldorin hem de Sindarin'de oldukça uygun şekilde bulunur), veya êg ("keskin uç"), eglon veya eglir (Sindar tarafından Ñoldor'a verilen isimler), veya egol ("terk edilmiş") dahil olmak üzere birçok olasılığa sahiptir. 'Egalmoth'un ikinci bileşeni muhtemelen Sindarin kelimesi moth ("alacakaranlık") kelimesinden gelmiştir.
+<53>Egalmoth adı, Sindarin dilindeki Aegamloth adının arkaik bir biçimidir. "Sivri miğfer sorgucu" anlamına gelen bu ad, aeg ("sivri uç") ve amloth ("yükselen çiçek"; miğferin sorgucu için kullanılır) sözcüklerinden oluşur.

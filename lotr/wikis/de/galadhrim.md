@@ -1,16 +1,16 @@
 ![](galadhrim/1.jpg)
 
-<53>Die **Galadhrim** (S.: „Baumvolk“) waren ein Elbenvolk von gemischter nandorischer, avarischer und sindarischer Abstammung, das im Wald von Lothlórien lebte, welcher ursprünglich von den Königen Amdír und Amroth und später von Galadriel und Celeborn regiert wurde.
+<53>Die **Galadhrim** (S.: „Volk der Bäume“) waren ein Elbenvolk von gemischter nandorischer, avarischer und sindarischer Abstammung, das im Wald von Lothlórien lebte, der ursprünglich von den Königen Amdír und Amroth und später von Galadriel und Celeborn regiert wurde.
 
 # Geschichte
 ---
 
-<53>Die Galadhrim waren größtenteils Waldelben, Nachkommen der Nandor, die die Reise nach Westen nicht fortgesetzt hatten. Im Zweiten Zeitalter nahmen sie den Sindar-Elben Amdír als ihren König an, und er regierte, bis er während der Schlacht auf der Dagorlad mit vielen seiner Leute erschlagen wurde.
+<53>Die Galadhrim waren größtenteils Waldelben, Nachkommen der Nandor, die die Reise nach Westen nicht fortgesetzt hatten. Im Zweiten Zeitalter machten sie den Sindar-Elben Amdír zu ihrem König, und er regierte, bis er in der Schlacht auf der Dagorlad mit vielen Angehörigen seines Volkes erschlagen wurde.
 
 ![](galadhrim/2.jpg)
 
 #### Galadhrim-Elben (Haldir ist im Vordergrund zu sehen)
 
-<53>Im Jahr 1980 D. Z. wurde ein Balrog in Khazad-dûm befreit. Daraufhin flohen viele Galadhrim mit ihrem König Amroth nach Süden nach Edhellond. Die verbliebenen Galadhrim lebten ruhig in Lórien und wurden durch die Macht Galadriels bis zum Ende des Dritten Zeitalters vor den Bedrohungen aus Dol Guldur und den Orks des Nebelgebirges beschützt. Mit Galadriels Abreise in die Unsterblichen Lande wurde Lórien schnell verlassen. Die verbliebenen Galadhrim zogen entweder mit Celeborn nach Bruchtal oder schlossen sich vermutlich Thranduils Volk im Grünwald an.
+<53>Im Jahr 1980 des Dritten Zeitalters wurde in Khazad-dûm ein Balrog befreit. Daraufhin flohen viele Galadhrim mit ihrem König Amroth südwärts nach Edhellond. Die verbliebenen Galadhrim lebten still in Lórien, bis zum Ende des Dritten Zeitalters durch die Macht Galadriels vor den Bedrohungen aus Dol Guldur und den Orks des Nebelgebirges geschützt. Mit Galadriels Aufbruch in die Unsterblichen Lande verwaiste Lórien rasch. Die übrigen Galadhrim zogen entweder mit Celeborn nach Bruchtal oder schlossen sich vermutlich Thranduils Volk im Grünwald an.
 
-<53>Ihre Sprache war ein Dialekt des Sindarin. Galadhrim war auch der Name, der für die Krieger des Reiches verwendet wurde.
+<53>Ihre Sprache war ein Dialekt des Sindarin. In einigen Adaptionen werden auch die Krieger des Reiches als Galadhrim bezeichnet.

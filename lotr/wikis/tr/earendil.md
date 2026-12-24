@@ -1,45 +1,45 @@
 ![](earendil/1.jpg)
 
-#### Ancalagon'a karşı Earendil
+#### Ancalagon, Eärendil'e karşı
 
-<53>**Eärendil**, Valinor'a seyahat eden, Valar'ın önünde İlúvatar'ın Çocukları adına yalvaran ve Birinci Çağ'ın sonunda gökyüzünde bir yıldız taşıyan büyük bir Yarı-Elf denizciydi. Eylemleri Elfler arasında yüzyıllar öncesinden kehanet edilmişti.
+<53>**Eärendil**, Valinor'a yelken açan, Ilúvatar'ın Çocukları adına Valar'ın huzurunda yakaran ve Birinci Çağ'ın sonunda gökyüzünde bir yıldız taşıyan büyük bir Yarımelf denizciydi. Yapacakları, elfler arasında yüzyıllar öncesinden kehanet edilmişti.
 
-<53>Númenor'un ilk Kralı Elros'un ve Rivendell'in Lordu ve İkinci ve Üçüncü Çağlarda önemli bir figür olan Elrond'un babasıydı.
+<53>İlk Númenor Kralı Elros'un ve İkinci Çağ ile Üçüncü Çağ'ın önemli isimlerinden, Ayrıkvadi Efendisi Elrond'un babasıydı.
 
-<53>Eärendil, J.R.R. Tolkien'in mitolojisinin ilk, temel karakteriydi; adı ve bir karakter olarak amacı, Tolkien'in Crist şiirinde bulduğu Cynewulf'tan bir alıntıdan esinlenmiştir. Eärendil'in hikayesi Silmarillion'da bulunur, ancak Yüzüklerin Efendisi boyunca birçok karakter tarafından anılır ve atıfta bulunulur.
+<53>Eärendil, J.R.R. Tolkien'in mitolojisinin ilk ve kurucu karakteriydi; Tolkien onun adını ve karakter olarak işlevini belirlerken, Crist adlı şiirde rastladığı, Cynewulf'a ait bir bölümden esinlenmişti. Eärendil'in öyküsü Silmarillion'da anlatılır, ama Yüzüklerin Efendisi boyunca da pek çok karakter onun adını anar ve ondan söz eder.
 
 # Tarihçe
 ---
 
 ![](earendil/2.jpg)
 
-#### Eärendil Tirion'da arama yapıyor
+#### Eärendil Tirion'da arayışta
 
-<53>Eärendil, Tuor ile Turgon'un kızı Prenses Idril'in Yarı-Elf oğluydu. Ü.Ç. 503'te doğdu ve Gondolin'de yetiştirildi. Yedi yaşındayken, o ve ebeveynleri Gondolin'in Yağmalanması'ndan kaçtılar ve daha sonra Sirion'un ağzındaki Arvernien'de yaşadılar. Gondolin ve Doriath'tan kurtulanlar Sirion Limanları'nda bir araya geldiler. Ü.Ç. 525'te Eärendil, Kral Dior'un kızı Elwing ile evlendi. İki yıl sonra Elros ve Elrond onlardan doğdu ve Eärendil, daha önce Deniz'in üzerinden ayrılmış olan Tuor ve Idril'i aramak için yolculuğuna başladı. Gemi Ustası Círdan'ın yardımıyla Eärendil bu amaç için bir gemi inşa etti: Vingilótë.
+<53>Eärendil, Turgon'un kızı Prenses Idril ile Tuor'un Yarımelf oğluydu. Birinci Çağ'ın 503 yılında doğdu ve Gondolin'de büyüdü. Yedi yaşındayken annesi ve babasıyla birlikte Gondolin'in Yağmalanması'ndan kurtuldu; sonrasında Sirion'un ağzındaki Arvernien'de yaşadılar. Gondolin'den ve Doriath'tan sağ kurtulanlar Sirion Limanları'nda kaynaştı. Birinci Çağ'ın 530 yılında Eärendil, Kral Dior'un kızı Elwing'le evlendi. İki yıl sonra Elros ile Elrond dünyaya geldi; Eärendil de daha önce Deniz'e açılıp gitmiş olan Tuor ile Idril'i aramak üzere yolculuğuna başladı. Bu amaçla, Gemi Yapımcısı Círdan'ın yardımıyla Vingilótë adlı bir gemi inşa etti.
 
-<53>Bu sırada Elwing, Beren'in bir zamanlar Morgoth'tan zorla aldığı Silmaril'e sahipti. Bu haber kalan Fëanor'un Oğulları'na ulaştı ve Arvernien'de yaşayan insanlara saldırdılar, çoğunu öldürdüler. Círdan ve Gil-galad onlara yardım için gemiler gönderdiler, ancak çok geç kaldılar. Ancak Elwing, yakalanmaktan kaçınmak için genç oğullarını geride bırakarak Silmaril ile birlikte kendini Deniz'e attı.
+<53>O sıralarda, Beren'in bir zamanlar Morgoth'tan söküp aldığı Silmaril Elwing'in elindeydi. Bunun haberi Fëanor'un Oğulları'ndan hayatta kalanlara ulaştı; onlar da Arvernien'de yaşayanlara saldırıp çoğunu öldürdüler. Círdan ile Gil-galad yardıma gemiler gönderdi, ama çok geç kaldılar. Elwing ise ele geçmemek için küçük oğullarını geride bırakıp Silmaril'le birlikte kendini Deniz'e attı.
 
 ![](earendil/3.jpg)
 
 #### Eärendil Ancalagon'u öldürüyor
 
-<53>Arvernien trajedisini duyunca Eärendil, Valinor'u aradı ve o ile Elwing sonunda oraya giden yolu buldular. Böylece Eärendil, Valinor'a ayak basan tüm ölümlülerin ilki oldu. Eärendil daha sonra Valar'ın önüne gitti ve onlardan Orta Dünya'daki İnsanlar ve Elflerin Morgoth'a karşı savaşmasına yardımcı olacak yardım istedi; ve Valar onun ricasını kabul etti.
+<53>Arvernien'deki faciayı duyan Eärendil bunun üzerine Valinor'u aramaya koyuldu; sonunda Elwing'le birlikte oraya giden yolu buldular. Böylece Eärendil, Valinor'a ayak basan ilk ölümlü oldu. Ardından Valar'ın huzuruna çıktı ve Orta Dünya'daki insanlarla elflerin Morgoth'a karşı savaşmasına destek olacak bir yardım istedi; Valar da onun yakarışını kabul etti.
 
-<53>Eärendil bu görevi kendi adına değil, İnsanlar ve Elfler adına üstlendiği için, Manwë ölüm cezasını vermeyi erteledi; ve hem Eärendil hem de Elwing Elfler ve İnsanların birleşmesinden geldikleri için, Manwë onlara ve oğullarına hangi ırka katılacaklarını seçme armağanını verdi (bu armağan daha sonra Yarı-Elfler olarak bilinen Elrond'un çocuklarına da geçti). Elwing Elflerden biri olmayı seçti. Eärendil İnsanlardan biri olmayı tercih ederdi; ancak karısı uğruna Elflerden biri olmayı seçti.
+<53>Eärendil bu görevi kendisi için değil, insanlar ve elfler adına üstlendiğinden, Manwë vermesi gereken ölüm cezasından vazgeçti; hem Eärendil hem de Elwing elflerle insanların birleşmesinden doğan bir soydan geldiği için de onlara ve oğullarına hangi ırka katılacaklarını seçme armağanını bağışladı (bu armağan daha sonra, Yarımelfler olarak anılacak olan Elrond'un çocuklarına da geçti). Elwing elflerden biri olmayı seçti. Eärendil insanlardan biri olmayı yeğlerdi, ama karısının hatırı için o da elflerden biri olmayı seçti.
 
 ![](earendil/4.jpg)
 
-#### Bronzda Eärendil
+#### Bronzdan Eärendil
 
-<53>Valar, Eärendil'in ricasını dinledikten sonra, Gazap Savaşı sırasında güçlü bir orduyla Orta Dünya'ya gittiler, Morgoth'u devirdiler ve onu bağladılar. Eärendil, Thorondor ve Kartallar'ın yanında Vingilot'a binerek savaşa katıldı. Morgoth'un kanatlı ejderhalarının en büyüğü olan Kara Ancalagon'u öldüren onun darbesi oldu; ve ölü bedeni Thangorodrim'in üzerine düştü; bu olay, Gazap Savaşı'nın neden olduğu mutlak yıkımla birlikte Beleriand'ın yıkımına yol açtı. Eärendil'in kaderi, Beren ve Lúthien'in Morgoth'tan zorla aldığı Silmaril ile Büyük Okyanus'u sonsuza kadar geçmek ve Güneş ile Ay'ı korumaktı.
+<53>Eärendil'in yakarışını dinleyen Valar, Gazap Savaşı sırasında büyük bir orduyla Orta Dünya'ya gitti, Morgoth'u devirip zincire vurdu. Eärendil çarpışmaya Vingilot'un üzerinde, Thorondor'un ve Kartalların yanında katıldı. Morgoth'un kanatlı ejderhalarının en büyüğü olan Kara Ancalagon'u öldüren, onun darbesi oldu; ejderhanın ölü bedeni Thangorodrim'in üzerine düştü ve bu olay, Gazap Savaşı'nın yol açtığı muazzam yıkımla birlikte Beleriand'ın sonunu getirdi. Eärendil'in yazgısı, Beren ile Lúthien'in Morgoth'tan söküp aldığı Silmaril'le sonsuza dek göğün okyanuslarını aşmak ve Güneş ile Ay'ı korumaktı.
 
-<53>Mandos'un İkinci Kehaneti'nde, Eärendil'in Melkor'un söndürmeye çalışacağı Güneş ve Ay'a olan sevgisi nedeniyle gökten geri döneceği ve Dagor Dagorath'ta savaşacağı anlatılır.
+<53>Mandos'un İkinci Kehaneti'nde, Eärendil'in, Melkor'un karartacağı Güneş ile Ay'a duyduğu sevgi yüzünden gökten döneceği ve Dagor Dagorath'ta savaşacağı anlatılır.
 
-# Daha sonraki anılmalar
+# Sonraki Değinmeler
 
 ---
 
-<53>Shire'lı hobbit Bilbo Baggins, Eärendil'in oğlu Elrond'un evi olan Rivendell'de söylenen bir "Eärendil Şarkısı" yazdı.
+<53>Shirelı hobbit Bilbo Baggins, Eärendil'in oğlu Elrond'un evi olan Ayrıkvadi'de söylenen bir "Eärendil Şarkısı" yazmıştır.
 
 # Karakter
 
@@ -49,13 +49,13 @@
 
 #### Kutsanmış Eärendil
 
-<53>Eärendil bir zamanlar şöyle tanımlanmıştı:
+<53>Eärendil bir keresinde şöyle betimlenmiştir:
 
-> *"Şimdi bu bebek en büyük güzelliğe sahipti; parlak beyaz bir teni ve güney topraklarındaki çayırlarınkini aşan yeşil gözleri vardı -- Manwe'nin giysilerinin zümrütlerinden daha yeşil;~ ve Meglin'in kıskançlığı doğumunda derinleşti, ama Turgon ve tüm halkın sevinci gerçekten çok büyüktü"*
->> \- Kayıp Öyküler Kitabı İkinci Bölüm
+> *"Eşsiz güzellikte bir bebekti bu; teni ışıl ışıl bir beyaz, gözleri güney diyarlarındaki göğün mavisini aşan bir maviydi -- Manwë'nin giysilerindeki safirlerden daha mavi; onun doğumuyla Meglin derin bir kıskançlığa kapıldı, ama Turgon'un ve bütün halkın sevinci gerçekten pek büyüktü"*
+>> \- Kayıp Öyküler Kitabı: İkinci Kısım
 
 # Etimoloji
 
 ---
 
-<53>Baba-adı Eärendil, Quenya'da "Deniz Aşığı" anlamına gelir; eä ("deniz") ve -ndil eki ("adanmış, dost, aşık") kelimelerinden gelir. Eärendil'in Adûnaic çevirisi Azrubêl'dir. Anne-adı Ardamírë idi, "Arda-mücevheri" anlamına gelir; Quenya terimi mírë ("mücevher") kelimesinden gelir.
+<53>Babasının verdiği ad olan Eärendil, Quenya dilinde "Deniz Âşığı" anlamına gelir; eär ("deniz") sözcüğü ile -ndil ("adanmış, dost, âşık") ekinden oluşur. Eärendil'in Adûnaic dilindeki karşılığı Azrubêl'dir. Annesinin verdiği ad ise, Quenya dilindeki mírë ("mücevher") sözcüğünden gelen ve "Arda mücevheri" anlamını taşıyan Ardamírë'ydi.

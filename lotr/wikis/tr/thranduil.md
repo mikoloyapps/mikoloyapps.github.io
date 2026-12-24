@@ -1,75 +1,75 @@
 ![](thranduil/1.jpg)
 
-#### Hobbit üçlemesinde Thranduil karakterini Lee Pace canlandırmaktadır
+#### Hobbit üçlemesinde Thranduil'i Lee Pace canlandırıyor
 
-<53>**Thranduil**, Oropher'in oğlu ve Üçüncü Çağ'da Orman Diyarı'nı yöneten bir Elf kralıydı. Doğası gereği temkinli olmasına rağmen ordusu, Beş Ordu Muharebesi'ndeki zaferde kilit bir rol oynamış ve Yüzük Savaşı'nda krallığını Sauron'un güçlerine karşı savunmuştur. Aynı zamanda Yüzük Kardeşliği'nin bir üyesi olan Kuyutorman'ın Elf prensi Legolas'ın babasıydı.
+<53>**Thranduil**, Oropher'in oğlu ve Üçüncü Çağ'da Orman Diyarı'nı yöneten bir elf kralıydı. Kendisi doğası gereği temkinli olsa da ordusu, Beş Ordunun Savaşı'nda zaferin kazanılmasında kilit rol oynadı; Yüzük Savaşı'nda ise diyarını Sauron'un güçlerine karşı savundu. Yüzük Kardeşliği'nin üyelerinden biri olan, Kuyutorman'ın elf prensi Legolas'ın babasıydı.
 
-<53>*Hobbit* kitabında, Thranduil'den yalnızca **Elf Kralı** olarak bahsedilir.
+<53>*Hobbit* kitabında Thranduil'den yalnızca **Elf Kralı** olarak bahsedilir.
 
 # Tarihçe
 ---
 
-## **Birinci ve İkinci Çağlar**
+## **Birinci ve İkinci Çağ**
 
 ![](thranduil/2.jpg)
 
 #### Elf Kralı
 
-<53>Thranduil, Orman Diyarı'nın Kralı Oropher'in tek oğluydu. Birinci Çağ'da doğmuş ve İkinci Akraba Kıyımı'ndan önceki bir dönemde Doriath'ta yaşamıştı. İkinci Çağ'ın başlarında, bazı Sindarlar doğuya doğru yolculuk ettiler ve Oropher sonunda Büyük Yeşilorman'da Elf krallığını kurdu.
+<53>Thranduil, Orman Diyarı'nın Kralı Oropher'in oğluydu. Birinci Çağ'da doğmuş ve İkinci Akraba Kıyımı'ndan önceki bir dönemde Doriath'ta yaşamıştı. İkinci Çağ'ın başlarında Sindar'dan bazıları doğuya göç etti ve Oropher sonunda Büyük Yeşilorman'daki elf krallığını kurdu.
 
-<53>İkinci Çağ'ın 3434. yılında Thranduil ve babası Dagorlad Muharebesi'nde savaştılar. Oropher öldürüldü ve Thranduil savaşa giden ordunun yaklaşık üçte biri ile Yeşilorman'a geri döndü. Mirasını devraldı ve Orman Diyarı'nın Kralı olarak tüm Büyük Yeşilorman'a hükmetti.
+<53>İkinci Çağ'ın 3434 yılında Thranduil ve babası Dagorlad Savaşı'nda çarpıştı. Oropher, Mordor'a yapılan ilk hücumda öldürüldü; savaşın ardından Thranduil, sefere çıkan ordunun yaklaşık üçte biriyle Yeşilorman'a döndü. Mirasını devraldı ve Orman Diyarı'nın Kralı olarak Büyük Yeşilorman'ın tamamında hüküm sürdü.
 
 ## **Üçüncü Çağ**
 
 ![](thranduil/3.jpg)
 
-#### Bilbo, Arkentaşı'nı Elf Kralı ve Bard'a gösteriyor
+#### Bilbo, Arkentaşı'nı Elf Kralı'na ve Bard'a gösteriyor
 
-<53>Ancak Üçüncü Çağ ilerledikçe, (daha sonra geri dönen Sauron olduğu ortaya çıkan) Ölüm Büyücüsü olarak bilinen bir büyücü, terk edilmiş Elf kalesi Amon Lanc'ı ele geçirdi ve orayı Dol Guldur'a dönüştürdü. Onun kötücül etkisi altında Yeşilorman karardı; Kuyutorman olarak anılmaya başlandı ve Orklar ile dev örümceklerin istilasına uğradı. Kuyutorman'daki Orman Elflerinin sayısı azaldı ve Kuyutorman'ın kuzeyindeki topraklara çekildiler. Yüzüklerin Efendisi'nde anlatılan olayların yaşandığı dönemde, Thranduil'in unvanı Kuzey Kuyutorman Elflerinin Kralı idi.
+<53>Ancak Üçüncü Çağ ilerlerken, Ölüçağıran adıyla bilinen bir büyücü (sonradan bunun geri dönen Sauron olduğu ortaya çıkacaktı) terk edilmiş elf kalesi Amon Lanc'ı ele geçirip Dol Guldur'a dönüştürdü. Onun kötücül etkisi altında Yeşilorman karardı, Kuyutorman adıyla anılmaya başladı ve orklarla dev örümceklerin istilasına uğradı. Kuyutorman'ın Orman Elfleri sayıca azaldı ve Kuyutorman'ın kuzey kesimindeki topraklara çekildi. Yüzüklerin Efendisi'nde anlatılan olayların yaşandığı dönemde Thranduil'in unvanı Kuzey Kuyutorman Elflerinin Kralı'ydı.
 
-<53>Krallığında hem Sindarince hem de Orman Elfleri'nin dili konuşuluyordu, ancak orman halkının her üyesi Sindarince konuşmuyordu.
+<53>Diyarında hem Sindarin hem de Silvan Elfçesi konuşuluyordu, ancak orman halkından herkes Sindarin konuşmuyordu.
 
-## Erebor Macerası
+## Erebor Görevi
 
 ![](thranduil/4.jpg)
 
 #### Elf Kralı Yalnız Dağ'a varıyor
 
-<53>Meşekalkan Thorin II ve kafilesi kuzey Kuyutorman'a girdiğinde, grup ormanda bir şölenin görüntüleriyle karşılaştı; haberleri olmasa da bu Thranduil'in sarayıydı. Grubun farklı üyeleri şölenin yapıldığı açıklığa girmeye çalıştı ancak her seferinde karanlık çöktü ve davetsiz misafir derin bir uykuya daldı. Thorin bu şekilde kafileden ayrı düştü ve Thranduil tarafından esir alındı. Sorgulandığında hiçbir bilgi vermedi ve Thranduil de onu, "Cüceleri sevmediklerinden ve onun bir düşman olduğunu düşündüklerinden, çok da nazik olmayan bir şekilde" zindan mağarasına gönderdi. Grubun geri kalanı da kısa süre sonra yakalanarak Thranduil'in huzuruna çıkarıldı. Grup, Thranduil'in sorgulamalarında işbirliği yapmadığında kral onları; krallığında izinsiz dolaşmakla, şölenlerini yarıda kesmekle ve örümceklerle başlarını belaya sokmakla suçladı. Onlar da birbirlerinden ayrı hücrelerde, Thorin'in yakalandığından habersiz bir şekilde zindana gönderildiler.
+<53>II. Thorin Meşekalkan ve kafilesi Kuyutorman'ın kuzeyine girdiğinde, ormanda bir şölenin görüntüleriyle karşılaştı; bilmiyorlardı ama gördükleri, Thranduil'in saray halkıydı. Kafilenin farklı üyeleri şölenin yapıldığı açıklığa girmeyi denedi, ancak her seferinde ortalığa karanlık çöküyor ve şöleni bölen kişi derin bir uykuya dalıyordu. Thorin de bu şekilde kafileden ayrı düştü ve Thranduil'in elfleri tarafından yakalandı. Elfler onu kralın mağarasına sürüklerken "pek de nazik davranmadılar, çünkü cüceleri sevmezlerdi ve onu düşman sanıyorlardı". Thorin sorgulandığında hiçbir bilgi vermedi, Thranduil de onu zindana gönderdi. Kafilenin geri kalanı da kısa süre sonra yakalanarak Thranduil'in huzuruna çıkarıldı. Thranduil'in sorularına yanıt vermeye yanaşmadıklarında kral onları krallığında izinsiz dolaşmakla, şölenlerini bölmekle ve örümcekleri kışkırtıp sorun çıkarmakla suçladı. Onlar da zindana gönderilip ayrı ayrı hücrelere kondular; Thorin'in yakalandığından haberleri yoktu.
 
 ![](thranduil/5.jpg)
 
-#### Thranduil tutsak edilen Ork Narzug'la karşı karşıya
+#### Thranduil, tutsak edilen ork Narzug'la karşı karşıya (film)
 
 > **Thranduil**: *"Ormanda ne yapıyordunuz?"*
 > **Thorin**: *"Yiyecek ve içecek arıyorduk, çünkü açlıktan ölüyorduk."*
-> **Thranduil**: *"Onu götürün ve güvenli bir şekilde tutun, yüz yıl beklemesi gerekse bile doğruyu söylemeye niyetlenene kadar."*
+> **Thranduil**: *"Onu götürün ve canı doğruyu söylemek isteyene kadar, yüz yıl beklese bile, sıkı gözetim altında tutun."*
 >> \- Hobbit
 
-<53>Ejderha Smaug'un ölümünden sonra Thranduil, Okçu Bard'ın Cücelerin Yalnız Dağ'dan geri aldıkları hazineden pay alma talebini destekledi; zira Bard, Vadi'nin Lordu Girion'un soyundan geliyordu ve o kasabanın hazinesi Smaug tarafından Yalnız Dağ'a götürülmüştü.
+<53>Ejderha Smaug'un ölümünden sonra Thranduil, Okçu Bard'ın, cücelerin Yalnız Dağ'dan geri aldığı hazineden pay alma talebini destekledi; zira Bard, Dale Efendisi Girion'un soyundan geliyordu ve o kasabanın hazinesi Smaug tarafından Yalnız Dağ'a götürülmüştü.
 
-<53>Thranduil, Beş Ordu Muharebesi'nde Elf güçlerine komuta etti. Ordusu Dağın güney yamacında konuşlanmıştı ve ilk saldıran ordu oldu.
+<53>Thranduil, Beş Ordunun Savaşı'nda elf güçlerine komuta etti. Ordusu Dağ'ın güney tarafında mevzilenmişti ve ilk hücuma geçen ordu oldu.
 
 ![](thranduil/6.jpg)
 
-#### Thranduil Vadi Kuşatması sırasında
+#### Thranduil, Dale Kuşatması sırasında (film)
 
-<53>Savaşın ve Thorin'in ölümünün ardından Thranduil, daha önce Kuyutorman'da el konulan Orkrist'i aldı ve Thorin'in mezarının üzerine koydu. Hazine Elfler ve İnsanlar arasında paylaşıldı ve Thranduil Girion'un Zümrütleri'ni aldı. Bilbo, Gandalf ve Beorn, Elf ordusuyla birlikte Kuyutorman'a doğru yola çıktılar ancak Thranduil kalmalarını istese de ormanda kalmadılar.
+<53>Savaşın ve Thorin'in ölümünün ardından Thranduil, daha önce Kuyutorman'da el konulan Orcrist'i alıp Thorin'in mezarının üzerine koydu. Bard hazinenin on dörtte birini aldı ve Girion'un Zümrütleri'ni Thranduil'e verdi. Bilbo, Gandalf ve Beorn, elf ordusuyla birlikte Kuyutorman'a kadar geri döndüler, ancak Thranduil'in ricasına rağmen ormanda kalmak istemediler.
 
-<53>Bilbo ve Gandalf veda ederken, Bilbo Thranduil'e gümüş ve incilerden oluşan bir kolye verdi. Kral, Bilbo'ya "Elf dostu" unvanını bahşetti ve ordusuyla birlikte salonlarına geri döndü.
+<53>Bilbo ve Gandalf veda ederken Bilbo, Thranduil'e gümüş ve incilerden yapılmış bir kolye verdi. Kral, Bilbo'ya "elf dostu" unvanını verdi ve ordusuyla birlikte salonlarına geri döndü.
 
 ## Yüzük Savaşı
 
-<53>Yüzük Savaşı sırasında Gollum'un Kuyutorman'dan kaçışını haber vermesi için oğlu Legolas'ı diğer Elflerle birlikte Ayrıkvadi'ye gönderdi. Cüce Gimli ve Legolas arasında yavaş yavaş kurulan dostluk, daha sonraları Thranduil'in halkı ile Cücelerin barışmasına yardımcı oldu.
+<53>Yüzük Savaşı sırasında, Gollum'un Kuyutorman'dan kaçtığını haber vermesi için oğlu Legolas'ı başka elflerle birlikte Ayrıkvadi'ye gönderdi. Cüce Gimli ile Legolas arasında yavaş yavaş kurulan dostluk, daha sonraları Thranduil'in halkıyla cücelerin barışmasına yardımcı oldu.
 
-<53>Daha sonra Dol Guldur'dan gelen güçler Kuyutorman'a saldırdığında Thranduil bu saldırıyı püskürttü ve zafer kazandı. Celeborn ile, Kuyutorman'ın güney bölümünün Doğu Lórien olarak sayılması hususunda bir anlaşmaya vardı. Thranduil, Kuyutorman Dağları'na kadar olan kuzey bölgesini aldı; Kuyutorman ve Doğu Lórien arasındaki geniş orman Beornculara ve Orman İnsanlarına verildi. Ayrıca bu dönemde Thranduil Kuyutorman'ı Eryn Lasgalen, yani Yeşil Yapraklar Ormanı olarak yeniden adlandırdı.
+<53>Daha sonra Dol Guldur'dan gelen güçler Kuyutorman'a saldırdığında Thranduil bu saldırıyı püskürttü ve zafer kazandı. Kuyutorman'ın güney kesiminin Doğu Lórien sayılması konusunda Celeborn'la anlaşmaya vardı. Thranduil, Kuyutorman Dağları'na kadar uzanan kuzey bölgesini aldı; dağlarla Doğu Lórien arasındaki geniş orman ise Beorninglere ve Orman Adamlarına verildi. Yine bu dönemde Thranduil ile Celeborn, Kuyutorman'ın adını Eryn Lasgalen, yani Yeşil Yapraklar Ormanı olarak değiştirdi.
 
 ## **Dördüncü Çağ**
 
-<53>Sauron'un düşüşünden sonra Thranduil, krallığının güney sınırını Kuyutorman Dağları olarak belirledi ve krallığı Dördüncü Çağ'da uzun süre gelişmeye devam etti. Ulu Orman'ın kralı olarak kalmış veya Orta Dünya'yı terk edip Ölümsüz Diyarlar'a gitmiş olabilir.
+<53>Sauron'un düşüşünden sonra Thranduil, diyarının güney sınırını Kuyutorman Dağları olarak belirledi ve diyarı Dördüncü Çağ'ın ileri dönemlerine kadar gelişmeyi sürdürdü. Büyük Orman'ın kralı olarak kalmış ya da Orta Dünya'dan ayrılıp Ölümsüz Topraklar'a gitmiş olabilir.
 
 # Etimoloji
 
 ---
 
-<53>Thranduil, tharan ("dinç") ve ethuil ("ilkbahar") kelimelerinden türeyen ve "Dinç ilkbahar" anlamına gelen Sindarince bir kelimedir. Tıpkı Legolas, Nimrodel ve Amroth gibi diğer Sindarince isimlerle birlikte, "Thranduil" isminin Lemberin diline (daha sonraki Avarin veya Telerin) ait olduğu söylenmiştir.
+<53>Thranduil, tharan ("dinç") ve ethuil ("ilkbahar") kelimelerinden türeyen ve "dinç ilkbahar" anlamına gelen bir Sindarin kelimesidir. Tolkien daha eski bir metinde, "Thranduil" adının Legolas, Nimrodel ve Amroth gibi başka adlarla birlikte Lemberin diline (sonradan Avarin ya da Telerin) ait olduğunu söylemişti.

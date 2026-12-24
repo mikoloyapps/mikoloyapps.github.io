@@ -1,18 +1,18 @@
 ![](eldalote/1.jpg)
 
-#### Eldalote ve Angrod
+#### Eldalótë ve Angrod
 
-<53>**Eldalótë**, Finarfin'in ikinci oğlu Angrod'un eşi ve İkinci Çağ'da Ñoldor'un son Yüce Kralı olan Gil-galad ve Finduilas'ın büyükannesiydi.
+<53>**Eldalótë**, Finarfin'in ikinci oğlu Angrod'un eşi, Finduilas ile İkinci Çağ'da Noldor'un son Yüce Kralı olan Gil-galad'ın büyükannesiydi.
 
 # Tarihçe
 ---
 
-<53>Eldalótë bir Noldorin Elf'ti ve muhtemelen Aman'da doğmuştu. Eldamar'da Angrod ile evlendi ve Orodreth adında bir oğlu dünyaya geldi. Orodreth daha sonra babası Dagor Bragollach'ta öldürüldüğünde Nargothrond'a kaçtı.
+<53>Eldalótë bir Noldor elfiydi ve muhtemelen Aman'da doğmuştu. Angrod ile Eldamar'da evlendi ve Orodreth adında bir oğlu oldu. Orodreth daha sonra, babası Dagor Bragollach'ta öldürülünce Nargothrond'a kaçtı.
 
-<53>Muhtemelen sürgüne gitti ve adını Orta Dünya'da Sindarin'e çevirdi (oraya ulaşmayan Noldor'un Sindarin isimleri yoktu). Ancak Beleriand hikayelerinin hiçbirinde bahsedilmez ve bu nedenle kaderi hakkında başka hiçbir şey bilinmemektedir.
+<53>Eldalótë muhtemelen sürgüne gitti ve Orta Dünya'da adını Sindarin'e çevirdi (oraya ulaşmayan Noldor'un Sindarin adları yoktu). Ancak Beleriand hikâyelerinin hiçbirinde adı geçmez; bu nedenle akıbeti hakkında başka hiçbir şey bilinmemektedir.
 
 # Etimoloji
 
 ---
 
-<53>Eldalótë, Quenya'da 'Elf Çiçeği' anlamına geliyordu. Edhellos (veya Eðellos) onun adının Sindarin çevirisidir.
+<53>Eldalótë, Quenya'da "Elf Çiçeği" anlamına geliyordu. Edhellos (veya Eðellos), adının Sindarin çevirisidir.

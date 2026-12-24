@@ -7,6 +7,6 @@
 # Geschichte
 ---
 
-<53>Dáin I.s Herrschaft war geplagt von Angriffen durch Drachen in den Grauen Bergen. Im DZ 2589 wurden Dáin I. und sein zweiter Sohn Frór an den Toren ihrer Halle von einem Kaltdrachen erschlagen. Er war der letzte König von Durins Volk, der in den Grauen Bergen lebte; kurz nachdem Dáin I. in den Grüften der Berghallen zur Ruhe gebettet worden war, wurden die Grauen Berge von den Zwergen verlassen.
+<53>Unter der Herrschaft Dáins I. wurde das Graue Gebirge von Drachenangriffen heimgesucht. Im Jahr 2589 des Dritten Zeitalters wurden Dáin I. und sein zweiter Sohn Frór an den Toren ihrer Halle von einem Kaltdrachen erschlagen. Er war der letzte König von Durins Volk, der im Grauen Gebirge lebte; kurz nach seinem Tod wurde das Graue Gebirge von den Zwergen verlassen.
 
-<53>Dáin I. wurde von seinem Sohn Thrór abgelöst, der zum Einsamen Berg zurückkehrte und erfolglos versuchte, Moria zurückzuerobern. Sein jüngerer Sohn Grór gründete sein eigenes Reich in den Eisenbergen.
+<53>Auf Dáin I. folgte sein Sohn Thrór, der zum Einsamen Berg zurückkehrte und viel später in Moria von Azog getötet wurde. Dáins jüngerer Sohn Grór gründete sein eigenes Reich in den Eisenbergen.

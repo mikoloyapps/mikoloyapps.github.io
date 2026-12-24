@@ -1,10 +1,10 @@
 ![](durinVI/1.jpg)
 
-<53>**Durin VI**, Durin adını taşıyan altıncı Cüce kralıydı. Yaşamı boyunca Khazad-dûm şehrinden Durin Halkı'nı yönetti.
+<53>**VI. Durin**, Durin adını taşıyan altıncı cüce kralıydı. Yaşamı boyunca Durin'in Halkı'nı Khazad-dûm şehrinden yönetti.
 
 # Tarihçe
 ---
 
-<53>Bu adı taşıyan tüm Durin I soyundan gelenler gibi, görünüş ve tavırlardaki büyük benzerlik nedeniyle birçok kişi tarafından ilk cücenin reenkarnasyonu olarak kabul edildi. En azından babasının ölümünden sonra, Durin III'ten beri ataları tarafından taşınan güç yüzüğünü taşıdı.
+<53>I. Durin'in bu adı taşıyan bütün torunları gibi o da, görünüşü ve tavırlarıyla ilk cüceye çok benzediği için birçok kişi tarafından onun yeniden dünyaya gelmiş hali sayılıyordu. En azından babasının ölümünden sonra, III. Durin'den beri atalarının taşıdığı Güç Yüzüğü'nü taşıdı.
 
-<53>Saltanatının son yılında, Khazad-dûm Cüceleri mithril madeni ararken uyuyan bir Balrog'u keşfettiler. Balrog uyandırıldı ve ardından Khazad-dûm'u harap etti; hem Durin VI'yı hem de oğlu Náin I'i öldürdü. Khazad-dûm, Balrog orada kaldığı sürece bin yıldan fazla bir süre Cüceler için kayıp kalacaktı.
+<53>Saltanatının son yılında, Khazad-dûm cüceleri mithril çıkarırken uyuyan bir Balrog'a rastladılar. Uyandırılan Balrog, ardından Khazad-dûm'u yakıp yıktı; hem VI. Durin'i hem de oğlu I. Náin'i öldürdü. Balrog orada kaldığı sürece Khazad-dûm, bin yılı aşkın bir süre boyunca cüceler için yitik kalacaktı.

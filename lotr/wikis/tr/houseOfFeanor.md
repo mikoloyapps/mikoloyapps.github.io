@@ -2,13 +2,13 @@
 
 #### Fëanor'un Yemini
 
-<53>**Fëanor Hanedanı**, Ñoldor Elflerinin soylu bir hanedanıydı.
+<53>**Fëanor Hanedanı**, Noldor Elflerinin soylu bir hanedanıydı.
 
 # Tarihçe
 ---
 
-<53>Ağaçların Yılları sırasında Fëanor'un Nerdanel ile evlenip yedi erkek çocuk sahibi olmasıyla kuruldu. Finwë'nin ölümü ve Silmarillerin çalınmasının ardından Fëanor, Ñoldor'un Yüksek Kralı oldu; ancak erken ölümü ile işlediği aceleci ve haince eylemler yüzünden hanedan, Ñoldor'u Aman'da veya Orta Dünya'da yönetmedi. Bunun yerine efendilik, Valar'ın desteğiyle Aman'da Finarfin Hanedanı'na; Orta Dünya'da ise iyi dostu Fingon tarafından Thangorodrim'deki işkenceden kurtarıldıktan sonra babasının yaptıklarından pişmanlık duyan Maedhros sayesinde Fingolfin Hanedanı'na geçti.
+<53>Hanedan, Ağaçların Yılları'nda Fëanor'un Nerdanel ile evlenip yedi oğul sahibi olmasıyla kuruldu. Finwë'nin ölümü ve Silmarillerin çalınmasının ardından Fëanor, Noldor'un Yüce Kralı oldu; ancak erken ölümü ve işlediği düşüncesizce, haince eylemler yüzünden hanedan, Noldor'u ne Aman'da ne de Orta Dünya'da yönetti. Bunun yerine hükümdarlık, Aman'da Valar'ın desteğiyle Finarfin Hanedanı'na geçti; Orta Dünya'da ise yakın dostu Fingon tarafından Thangorodrim'de çektiği işkenceden kurtarılan Maedhros'un, babasının yaptıklarından pişmanlık duyması üzerine Fingolfin Hanedanı'na kaldı.
 
-<53>Hanedan sürgünde lanetlendi ve mülksüz bırakıldı; üyelerinin neredeyse tamamı, o korkunç yeminleri adına işlenen kötü eylemlerde katledildi. Birinci Çağ'ın olaylarına rağmen hanedan, İkinci Çağ'da Curufin'in oğlu, Eregion Efendisi Celebrimbor'un liderliğinde, İ.Ç. 1697'de Sauron tarafından yok edilene kadar varlığını sürdürdü.
+<53>Hanedan sürgünde lanetlendi ve mülksüz kaldı; üyelerinin neredeyse tamamı, ettikleri korkunç yemin adına işlenen kötülükler sırasında öldürüldü. Birinci Çağ'da yaşananlara rağmen hanedan, Curufin'in oğlu, Eregion Efendisi Celebrimbor'un önderliğinde İkinci Çağ'a ulaştı ve bu çağın 1697 yılında Sauron tarafından yok edilene kadar varlığını sürdürdü.
 
 <53>Hanedanın sembolü sekiz ışınlı gümüş bir yıldızdı.

@@ -5,4 +5,4 @@
 # Histoire
 ---
 
-<53>Lorsque son père fut occis par le Balrog, Náin tenta de le détruire, mais fut lui-même tué l'année suivante. Le reste du Peuple de Durin s'enfuit de Khazad-dûm, qui devint dès lors connu sous le nom de Moria, le « gouffre noir ». Son fils Thráin Ier, qui s'enfuit vers la Montagne Solitaire, lui succéda sur le trône du Peuple de Durin.
+<53>Lorsque son père fut tué par le Balrog, Náin devint roi, mais il périt lui-même l'année suivante, victime de la même créature. Le reste du Peuple de Durin s'enfuit de Khazad-dûm, que l'on appela dès lors la Moria, le « gouffre noir ». Náin eut pour successeur sur le trône du Peuple de Durin son fils Thráin Ier, qui s'enfuit vers la Montagne Solitaire.

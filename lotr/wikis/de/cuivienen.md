@@ -5,27 +5,27 @@
 # Beschreibung
 ---
 
-<53>Cuiviénen soll am Ufer eines großen Golfs im Binnenmeer von Helcar im fernen Osten von Mittelerde gelegen haben. Es war eine östliche Bucht des Binnenmeers von Helcar, die aus den Schmelzwassern der Säule von Illuin entstanden war.
+<53>Cuiviénen soll am Ufer eines großen Golfs im Binnenmeer von Helcar im fernen Osten von Mittelerde gelegen haben. Es war eine östliche Bucht des Binnenmeers von Helcar, die aus dem Schmelzwasser der Säule von Illuin entstanden war.
 
-<53>Nach dem Ersten Zeitalter und dem Krieg des Zorns wurde das Meer von Helcar (und mit ihm Cuiviénen) trockengelegt und hinterließ nur das Meer von Núrnen und das Meer von Rhûn; dies gab Anlass zum elbischen Sprichwort „und nach Cuiviénen gibt es keine Rückkehr" – zugleich ein Verweis auf die physische Geographie und eine Metapher für die Trennung.
+<53>Nach dem Ersten Zeitalter und dem Krieg des Zorns ist das Meer von Helcar (und mit ihm Cuiviénen) vermutlich trockengefallen, sodass vielleicht nur das Meer von Núrnen und das Meer von Rhûn zurückblieben; daher die Worte im „Silmarillion“: „und nach Cuiviénen gibt es keine Rückkehr“ – zugleich ein Verweis auf die physische Geografie und eine Metapher für die Sonderung.
 
 # Geschichte
 ---
 
-<53>Im Jahr der Bäume 1050 fand das Erwachen der Elben statt. Die Elben wohnten hier lange Zeit in Seligkeit unter dem Sternenlicht und waren zufrieden. Hier teilten sich die Elben in ihre drei Grundgruppen: die Minyar (Vanyar), Tatyar (Ñoldor) und Nelyar (Teleri); hier erlernten und entwickelten sie die grundlegenden Fähigkeiten des Überlebens, der Kultur und der Sprache.
+<53>1050 J. B. fand das Erwachen der Elben statt. Die Elben wohnten hier lange Zeit in Seligkeit unter dem Sternenlicht und waren zufrieden. Hier teilten sich die Elben in ihre drei Grundgruppen: die Minyar (Vanyar), Tatyar (Noldor) und Nelyar (Teleri); hier erlernten und entwickelten sie die grundlegenden Fertigkeiten des Überlebens, der Kultur und der Sprache.
 
 ![](cuivienen/2.jpg)
 
-<53>Unglücklicherweise entdeckte Melkor dieses Land zuerst, noch vor den anderen Valar. Viele Elben fürchteten ihn und waren gezwungen, sich zu verbergen, und jene, die das Unglück hatten, zurückgelassen zu werden oder von Furcht und Kummer überwältigt wurden, wurden verschleppt oder erschlagen. Dann, Jahre später, entdeckte Oromë Cuiviénen auf seinen Reisen durch Mittelerde. Oromë berichtete den Valar in Valinor von seiner Entdeckung, und nach einigen Beratungen beschlossen sie, dass die Elben in den Unsterblichen Landen, im Frieden und Schutz der Valar, sicherer leben würden. Oromë kehrte nach Cuiviénen zurück und sprach dort mit den Elben über ihren Umzug nach Valinor. Die erste Trennung der Elben fand dann statt, als die Eldar – der Name, den Oromë den Elben in ihrer eigenen Sprache gab – von Cuiviénen nach Valinor aufbrachen. Einige dieser Elben weigerten sich aus Furcht vor dem Unbekannten zu gehen, kehrten nach Erreichen des gewaltigen Gebirgszugs des Nebelgebirges um oder entschieden sich einfach aus freiem Willen, in Mittelerde zu bleiben.
+<53>Unglücklicherweise entdeckte Melkor dieses Land noch vor den anderen Valar. Viele Elben fürchteten ihn und waren gezwungen, sich zu verbergen, und jene, die das Unglück hatten, zurückgelassen oder von Furcht und Kummer überwältigt zu werden, wurden verschleppt oder erschlagen. Dann, Jahre später, entdeckte Orome Cuiviénen auf seinen Reisen durch Mittelerde. Orome berichtete den Valar in Valinor von seiner Entdeckung, und nach einiger Beratung beschlossen sie, dass die Elben in den Unsterblichen Landen, im Frieden und unter dem Schutz der Valar, sicherer leben würden. Orome kehrte nach Cuiviénen zurück und sprach dort mit den Elben über ihre Übersiedlung nach Valinor. Zur ersten Sonderung unter den Elben kam es dann, als die Eldar – der Name, den Orome den Elben in ihrer eigenen Sprache gab – von Cuiviénen nach Valinor aufbrachen. Einige dieser Elben weigerten sich aus Furcht vor dem Unbekannten fortzugehen, wandten sich ab, nachdem sie die gewaltige Kette des Nebelgebirges erreicht hatten, oder entschieden sich einfach aus freien Stücken, in Mittelerde zu bleiben.
 
-<53>Es ist unbekannt, wie lange die verbleibenden Avari während des Ersten Zeitalters in Cuiviénen blieben, doch sie waren dort, als die Menschen beim ersten Aufgang der Sonne im nahen Land Hildórien erwachten, und die elbischen Bewohner freundeten sich mit den frühen Menschen an und lehrten sie offenbar die grundlegenden Fähigkeiten des Überlebens.
+<53>Es ist unbekannt, wie lange die zurückgebliebenen Avari während des Ersten Zeitalters noch in Cuiviénen lebten, doch nachdem die Menschen beim ersten Aufgang der Sonne im Land Hildórien erwacht waren, freundeten sich Dunkelelben mit den frühen Menschen an und lehrten sie offenbar die grundlegenden Fertigkeiten des Überlebens.
 
-## **Andere Erwähnungen**
+## **Weitere Erwähnungen**
 
-<53>In seinem Versuch, die Ñoldor zu überreden, sich ihm bei der Verfolgung Melkors nach Mittelerde anzuschließen, sprach Fëanor von den „süßen Wassern" Cuiviénens, die sie vergeblich verlassen hatten, um nach Aman zu reisen.
+<53>Als Feanor die Noldor zu überreden versuchte, sich ihm anzuschließen und Melkor nach Mittelerde zu verfolgen, sprach er von den süßen Wassern Cuiviénens, die sie vergeblich verlassen hätten, um nach Aman zu ziehen.
 
 # Etymologie
 
 ---
 
-<53>Cuiviénen ist ein Quenya-Wort, das „Wasser des Erwachens" bedeutet, von cuivié („Erwachen") und nen („Wasser").
+<53>Cuiviénen ist ein Quenya-Wort, das „Wasser des Erwachens“ bedeutet, von cuivië („Erwachen“) und nen („Wasser“).

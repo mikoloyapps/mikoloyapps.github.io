@@ -1,21 +1,21 @@
 ![](samwiseGamgee/1.jpg)
 
-> *"Çok uzun bir yola, karanlığa doğru gideceğimizi biliyorum; ama geri dönemeyeceğimi de biliyorum. Şu an Elf'leri görmek için değil, ejderhalar ya da dağlar için de değil — ne istediğimi tam bilmiyorum: ama sonun gelmesinden önce yapacak bir şeyim var, ve o şey önümde, Shire'da değil."*
+> *"Çok uzun bir yola, karanlığın içine gideceğimizi biliyorum; ama geri dönemeyeceğimi de biliyorum. Artık istediğim elfleri görmek değil, ejderhaları ya da dağları görmek de değil - ne istediğimi ben de tam bilmiyorum: ama her şey sona ermeden önce yapmam gereken bir şey var ve o şey ileride, Shire'da değil."*
 >> \- Yüzük Kardeşliği
 
-<53>**Samwise Gamgee**, **Sam** olarak bilinen, Shire'lı bir Hobbit'ti. Frodo Baggins'in bahçıvanı ve en yakın arkadaşıydı. Sam, Frodo'nun en yakın ve en güvenilir yol arkadaşı, Yüzük Kardeşliği'nin en sadık üyesi olduğunu kanıtladı ve Frodo'yu korumada ve Tek Yüzük'ü yok etmede belirleyici bir rol oynadı.
+<53>**Samwise Gamgee**, bilinen adıyla **Sam**, Shirelı bir hobbitti. Frodo Baggins'in bahçıvanı ve en iyi arkadaşıydı. Sam, Frodo'nun en yakın ve en güvenilir yoldaşı, Yüzük Kardeşliği'nin de en sadık üyesi olduğunu kanıtladı; Frodo'nun korunmasında ve Tek Yüzük'ün yok edilmesinde belirleyici bir rol oynadı.
 
 # Tarihçe
 ---
 
-> *"Eski masallardaki ve şarkılardaki cesur şeyler, Bay Frodo: maceralar, ben böyle çağırırdım onları. Eskiden bunların, masallardaki harika insanların istediği için, heyecan verici olduğu için, hayat biraz sıkıcı olduğu için çıkıp aradığı şeyler olduğunu düşünürdüm; bir çeşit spor gibi. Ama gerçekten önemli olan masallar ya da akılda kalan masallar öyle değil. İnsanlar genellikle sadece içine fırlatılmış gibi görünüyor — yolları öyle çizilmişti, dediğiniz gibi. Ama geri dönmek için bizim gibi pek çok fırsatları olduğunu tahmin ediyorum; sadece geri dönmediler."*
+> *"Eski masallarla şarkılardaki o yiğitçe şeyler, Bay Frodo: Ben onlara macera derdim. Eskiden bunların, hikâyelerdeki o harikulade kişilerin çıkıp aradıkları şeyler olduğunu sanırdım; canları istediği için, heyecan verici olduğu için, hayat da biraz sıkıcı olduğu için, hani bir tür spor gibi. Ama gerçekten önemli olan ya da akılda kalan masallarda işin aslı böyle değil. Oradakiler çoğunlukla kendilerini olayların içinde buluvermişe benziyor - sizin dediğiniz gibi, yolları öyle çizilmiş. Ama sanırım bizim gibi onların da geri dönmek için bir sürü fırsatı olmuştur, sadece dönmemişler."*
 >> \- İki Kule
 
-## **Erken Yaşam**
+## **Erken Dönem Yaşamı**
 
 ![](samwiseGamgee/2.jpg)
 
-<53>Sam, Hamfast ve Bell Gamgee'nin en küçük oğluydu ve pek çok kardeşi vardı. Bahçıvan olarak Sam, sade konuşan basit bir Hobbit gibi görünüyordu. Ancak Elflere olan sevgisi, şiir yeteneği ve dünyanın çoğu hobbitin farkında olduğundan çok daha büyük mucizeler barındırdığına olan inancı (bunların hepsi öğretmeni Bilbo Baggins tarafından beslenmişti) onu başından beri diğerlerinden ayırıyordu. J.R.R. Tolkien'in romanlarında Elflerin Orta Dünya'dan denizden ayrılması temasını ilk ortaya atan Sam'di; bu, Bilbo ve Frodo'nun Gri Liman'dan deniz üzerinden son yolculuğuna dair ince bir ön işaretti. Shire'da Bag End'e yakın Bagshot Row'da babası Hamfast Gamgee ile yaşıyordu; babası genellikle "İhtiyar" olarak bilinirdi. Beş kardeşi vardı: Hamson, Halfred, Daisy, May ve Marigold.
+<53>Sam, Hamfast ve Bell Gamgee'nin en küçük oğluydu ve pek çok kardeşi vardı. Mesleği bahçıvanlık olan Sam, sade konuşan, basit bir hobbit gibi görünüyordu. Ancak elflere duyduğu sevgi, şiire olan yeteneği ve dünyanın çoğu hobbitin bildiğinden daha büyük harikalar barındırdığına olan inancı (bunların hepsini öğretmeni Bilbo Baggins beslemişti) onu en başından beri diğerlerinden ayırıyordu. J.R.R. Tolkien'in romanlarında elflerin Orta Dünya'dan denize açılıp gitmesi temasını ilk dile getiren Sam'di; bu, Bilbo ile Frodo'nun Gri Limanlar'dan yola çıkıp denizin ötesine yapacakları son yolculuğun ince bir habercisiydi. Shire'da, Çıkın Çıkmazı'nın yakınındaki Bagshot Sokağı'nda, herkesin "Babalık" diye bildiği babası Hamfast Gamgee ile birlikte yaşıyordu. Beş kardeşi vardı: Hamson, Halfred, Daisy, May ve Marigold.
 
 ## **Yüzük Görevi**
 
@@ -23,29 +23,29 @@
 
 #### Sam ve Frodo
 
-<53>Gandalf'ın Frodo ile Tek Yüzük'ün tehlikeleri hakkındaki konuşmasını kulak misafiri olmasının "cezası" olarak, Gandalf Sam'i Frodo'nun Rivendell yolculuğunda yol arkadaşı olarak seçti. Sam, Yüzük'ü yok etme görevinde Frodo'nun hayatını birden fazla kez kurtardı ve ona Kader Dağı'na kadar eşlik etti.
+<53>Gandalf, Tek Yüzük'ün tehlikeleri hakkında Frodo ile yaptığı konuşmaya kulak misafiri olmasının "cezası" olarak, Ayrıkvadi yolculuğunda Frodo'ya yoldaşlık etmesi için Sam'i seçti. Sam, Yüzük'ü yok etme görevi sırasında Frodo'nun hayatını birden fazla kez kurtardı ve ona Hüküm Dağı'na kadar eşlik etti.
 
-<53>Bree'den ayrıldıktan sonra Sam, Bill adlı midilli ile çok yakın bir bağ kurdu. Durin Kapıları'na varıldığında Bill, Moria Madenleri'nden geçemeyeceği için serbest bırakılmak zorunda kalındı. Bu durum Sam'e büyük üzüntü verdi. Lothlórien'de Sam, Leydi Galadriel'den bir hediye aldı: bahçesinden toprak ve bir Mallorn tohumu içeren küçük bir kutu.
+<53>Bree'den ayrıldıktan sonra Sam, midilli Bill ile çok yakın bir bağ kurdu. Durin'in Kapıları'na vardıklarında, Moria Madenleri'nden geçemeyeceği için Bill'i serbest bırakmak zorunda kaldılar. Bu durum Sam'i çok üzdü. Lothlórien'de Leydi Galadriel Sam'e bir hediye verdi: içinde kendi meyve bahçesinden alınmış toprak ve bir mallorn tohumu bulunan küçük bir kutu.
 
-<53>Shelob Frodo'ya saldırıp onu öldürmüş gibi göründükten sonra Sam, görevi tek başına tamamlamak amacıyla Yüzük'ü aldı. Yüzük'ü bir süre taşıdığı için Yüzük Taşıyıcılarından biri sayıldı; onu elinde bulundurduğu süre içinde Yüzük, kendisine ait büyük bir bahçe vizyonuyla onu baştan çıkarmaya çalıştı. Alçakgönüllü biri olan Sam, Yüzük'ün hain vizyon ve ayartmalarına hiçbir zaman boyun eğmedi ve Frodo'yu Cirith Ungol Kulesi'nde canlı bulunca geri verdi. Sam ve Bilbo, Yüzük'ü isteyerek bırakan tek kişilerdi; Yüzük'ü kolayca teslim eden yalnızca Sam'di.
+<53>Shelob Frodo'ya saldırıp görünüşe göre onu öldürdükten sonra Sam, görevi tek başına tamamlamak niyetiyle Yüzük'ü aldı. Yüzük'ü bir süre taşıdığı için Yüzük Taşıyıcılarından biri sayıldı; Yüzük, onda kaldığı süre boyunca yalnızca kendisine ait büyük bir bahçenin hayalleriyle Sam'in aklını çelmeye çalıştı. Alçakgönüllü biri olan Sam, Yüzük'ün hain hayallerine ve ayartmalarına hiçbir zaman boyun eğmedi ve Frodo'yu Cirith Ungol Kulesi'nde sağ bulunca Yüzük'ü ona geri verdi. Yüzük'ten kendi isteğiyle vazgeçen Yüzük Taşıyıcıları yalnızca Sam ile Bilbo'ydu; onu duraksamadan teslim eden ise bir tek Sam oldu.
 
 ![](samwiseGamgee/8.jpg)
 
-#### Peter Jackson'ın üçüncü filminde Galadriel'in Fiyaliyle Shelob'la yüzleşen Sam
+#### Peter Jackson'ın üçüncü filminde Sam, Galadriel'in Şişesi'yle Shelob'un karşısına çıkıyor
 
-<53>Orklar Frodo'nun bedenini götürdüğünde Sam, içlerinden birinin Frodo'nun hâlâ yaşadığını söylemesini duydu ve Frodo'yu kurtarmaya kararlı olarak onları Cirith Ungol Kulesi'ne kadar takip etti. Orada, rakip Uruk ve Morgul Orku gruplarının Frodo'nun mitril gömleğinin ele geçirilmesi uğruna birbirlerini öldürdüklerini gördü; bu durum Sam'in Frodo'ya ulaşmasını ve onu kuleyle birlikte kaçırmasını kolaylaştırdı.
+<53>Orklar Frodo'nun bedenini götürdüğünde Sam, içlerinden birinin Frodo'nun hâlâ yaşadığını söylediğini duydu ve Frodo'yu kurtarmaya kararlı bir şekilde onları Cirith Ungol Kulesi'nin içine kadar takip etti. Oraya vardığında, birbirine rakip Uruk ve Morgul Orkları gruplarının Frodo'nun mithril zırhını ele geçirmek uğruna birbirine girip birbirlerini öldürdüklerini gördü; bu da Sam'in Frodo'ya ulaşmasını ve onunla birlikte kuleden kaçmasını kolaylaştırdı.
 
-<53>Sam ve Frodo, yol boyunca Ork kılığına bürünerek Kader Dağı'na doğru yol aldı. Kader Dağı'na giden yol, ateşli kayalar ve kül yığınlarıyla doluydu ve hobbitlerin geçmesini neredeyse imkânsız kılıyordu. Frodo zayıflıktan yığılınca Sam onu Kader Dağı'nın yamaçlarına taşıdı; ta ki Gollum onları durdurana dek. Sam Gollum'u oyalayırken Frodo Kader Yarıklarına doğru ilerledi. Sam Frodo'yu takip etmek için koştu; ancak Frodo'nun görevi reddettiğini ve Yüzük'ü kendi mülkü olarak talep edip parmağına geçirdiğini gördü. Sam'in haberi olmadan Gollum izini sürerek gelmiş ve arkasından saldırmıştı. Sam sersemleşmiş durumdayken Gollum Frodo'ya saldırdı ve kısa bir mücadelenin ardından Frodo'nun parmağını ısırarak Yüzük'ü zorla aldı. Gollum Yüzük'ü yeniden kazandığını kutlamaya başladı; ancak kutlarken kaydı ve altındaki ateşli uçuruma düşerek öldü; bu sayede Yüzük de yok edildi.
+<53>Sam ve Frodo, yolda ork kılığına girerek Hüküm Dağı'na doğru ilerledi. Hüküm Dağı'na giden yol, hobbitlerin geçmesini neredeyse imkânsız kılan kızgın kayalar ve kül yığınlarıyla doluydu. Frodo güçsüzlükten yere yığılınca Sam onu sırtına alıp Hüküm Dağı'nın yamaçlarından yukarı taşıdı, ama karşılarına Gollum çıktı. Sam Gollum'u oyalarken Frodo Hüküm Çatlakları'na doğru yoluna devam etti. Sam ardından Frodo'ya yetişmek için koştu, ancak onun görevden vazgeçtiğini, Yüzük'ün kendisine ait olduğunu ilan edip onu parmağına taktığını gördü. Gollum, Sam'in haberi olmadan izini sürmüştü ve ona arkadan saldırdı. Sam sersemlemiş hâldeyken Gollum Frodo'nun üzerine atıldı ve kısa bir boğuşmanın ardından Frodo'nun parmağını ısırıp kopararak Yüzük'ü zorla aldı. Gollum, Yüzük'e yeniden kavuşmasını kutlamaya başladı; ancak bunu yaparken ayağı kaydı, aşağıdaki ateşli uçuruma düşerek öldü ve böylece Yüzük de yok oldu.
 
 ![](samwiseGamgee/4.jpg)
 
-#### Sam, Frodo'yu Kader Dağı'nın girişine taşıyor
+#### Sam, Frodo'yu Hüküm Dağı'nın girişine taşıyor
 
-<53>Yüzük'ün yok edilmesi Kader Dağı'nda şiddetli bir sarsıntıya yol açtı; ancak Sam'in yardımıyla iki hobbit Sammath Naur'dan dağın yamacına kaçtı. Aşağı inmeye çalışsalar da hobitler dağdan akan lav ve ateşli kül nedeniyle mahsur kaldı. Ateş onlara ulaşmadan önce, Gandalf'ın talimatıyla gelen Büyük Kartalların Beyi Gwaihir hobbitleri uzaktan fark etti. Gwaihir'in yoldaşları Landroval ve Meneldor, Sam ve Frodo'yu kurtararak onları güvenli Ithilien'e uçurdu.
+<53>Yüzük'ün yok edilmesi Hüküm Dağı'nda şiddetli bir patlamaya yol açtı; ancak iki hobbit, Sam'in yardımıyla Sammath Naur'dan dağın yamacına kaçtı. Aşağı inmeye çalışsalar da dağdan fışkıran lav ve kızgın kül yüzünden mahsur kaldılar. Ama ateş onlara ulaşmadan önce, Gandalf'ın isteği üzerine gelen Büyük Kartalların Efendisi Gwaihir hobbitleri uzaktan gördü. Gwaihir'in yoldaşları Landroval ve Meneldor, Sam ile Frodo'yu kurtarıp güvenli Ithilien'e uçurdu.
 
-<53>Sam ve Frodo, Ithilien'e ulaştıklarında hâlâ bilinçsizdiler ve Aragorn tarafından yaraları iyileştirildi. Sam şaşkınlıkla uyandığında Gandalf'ı yanı başında bekliyordu. Gandalf, Sam ve Frodo'yu, hobbitlerin kahramanlık ve fedakârlıkları için pek çok dilde övüldüğü büyük bir kalabalığın karşıladığı Cormallen Ovası'na götürdü. Orada Aragorn ile de karşılaştılar; Aragorn kendisini hobbitlere Gondor ve Arnor'un gerçek Kralı olarak tanıttı. Sonraki günlerde Frodo ve Sam, Kardeşlik'ten hayatta kalan üyelerle yeniden bir araya geldi ve nihayetinde toplananlar Aragorn'un taç giyme töreni için Minas Tirith'e doğru yola çıktı.
+<53>Ithilien'e ulaştıklarında Aragorn, hâlâ baygın olan Sam ile Frodo'nun yaralarını iyileştirdi. Sam uyandığında, başucunda Gandalf'ın beklediğini görüp şaşırdı. Gandalf, Sam ile Frodo'yu Cormallen Çayırı'na götürdü; orada onları, kahramanlıkları ve fedakârlıkları için pek çok dilde öven büyük bir kalabalık karşıladı. Hobbitler orada, kendisinin Gondor ve Arnor'un gerçek Kralı olduğunu açıklayan Aragorn'la da karşılaştı. Sonraki günlerde Frodo ve Sam, Kardeşlik'in hayatta kalan üyeleriyle yeniden bir araya geldi ve sonunda orada toplananlar Aragorn'un taç giyme töreni için Minas Tirith'e gitti.
 
-<53>Birkaç ay sonra Sam, Aragorn, Gandalf, Galadriel ve diğer hobbitleri içeren büyük bir toplulukla birlikte Minas Tirith'ten ayrılarak Rohan, Isengard ve Rivendell üzerinden Shire'a doğru yolculuk etti. Gandalf hariç hepsi, topluluk Rivendell'e ulaştığında onlardan ayrılmıştı ve oradan dört hobbit Shire'a döndü. Ancak memleketlerine varınca, Lotho Sackville-Baggins'in yönetimindeki Haydutlar ve düşmanca hobbitlerin Shire'ı ele geçirdiğini ve onu bir sanayi merkezine dönüştürme sürecini başlattığını gördüler. Sam, Frodo, Merry ve Pippin, daha sonra Shire'ın Temizlenmesi olarak anılacak olayda belirleyici bir rol oynadı; bu olaylarda Shire, Haydutların yıkıcı işgalinden kurtarıldı. Lotho'nun aslında kuzeyine son bir bela çıkarmaya gelen Saruman'ın bir kuklası olduğu da ortaya çıktı. Her ikisi de Bywater Muharebesi öncesinde ve sonrasında gerçekleşen olaylarda hayatlarını kaybetti.
+<53>Birkaç ay sonra Sam, aralarında Aragorn, Gandalf, Galadriel ve diğer hobbitlerin de bulunduğu büyük bir toplulukla birlikte Minas Tirith'ten ayrıldı; Rohan, Isengard ve Ayrıkvadi üzerinden Shire'a doğru yola çıktı. Topluluk Ayrıkvadi'ye ulaştığında Gandalf dışında herkes onlardan ayrılmıştı; dört hobbit oradan Shire'a döndü. Ancak memleketlerine vardıklarında, Shire'ın Lotho Torbaköylü Baggins'in yönetimindeki Haydutlar ve düşmanca davranan hobbitler tarafından ele geçirildiğini gördüler; Lotho, Shire'ı bir sanayi merkezine dönüştürmeye başlamıştı. Sam, Frodo, Merry ve Pippin, daha sonra Shire'ın Temizlenmesi olarak anılacak olan ve Shire'ı Haydutların yıkıcı işgalinden kurtaran olaylarda çok önemli bir rol oynadı. Lotho'nun aslında, son bir kötülük yapmak için kuzeye gelmiş olan Saruman'ın kuklası olduğu da ortaya çıktı. Her ikisi de Subaşı Savaşı'nın öncesinde ve sonrasında yaşanan olaylarda hayatını kaybetti.
 
 ## **Yüzük Savaşı'ndan Sonra**
 
@@ -53,37 +53,37 @@
 
 #### Sam ve Rosie düğünlerinde
 
-<53>Shire'ın Temizlenmesi'nin ardından Sam, Rose (Rosie) Cotton ile evlendi. On üç çocukları oldu: Güzel Elanor, Frodo, Rose, Merry, Pippin, Goldilocks, Hamfast, Daisy, Primrose, Bilbo, Ruby, Robin ve Tolman. Frodo Baggins Orta Dünya'nın batısındaki Ölümsüz Topraklar'a gideceğini duyurduğunda, Sam'e Batı Sınırı'nın Kırmızı Kitabı'nı ve Bag End'i bıraktı; Sam ve geniş ailesi, sonradan Gardnerlar olarak anılacak olan bu aile, burada uzun yıllar yaşadı. Will Whitfoot, HS 1427'de Michel Delving Belediye Başkanlığı görevinden istifa ettikten sonra Sam, yedi ardışık yedi yıllık dönem için Shire Belediye Başkanı seçildi.
+<53>Shire'ın Temizlenmesi'nin ardından Sam, Rose (Rosie) Cotton ile evlendi. On üç çocukları oldu: Güzel Elanor, Frodo, Rose, Merry, Pippin, Altınbukle, Hamfast, Daisy, Primrose, Bilbo, Ruby, Robin ve Tolman. Frodo Baggins, Orta Dünya'nın batısındaki Ölümsüz Topraklar'a gideceğini açıkladığında Sam'e Batısınırı'nın Kırmızı Kitabı'nı ve Çıkın Çıkmazı'nı bıraktı; Sam ile sonradan Gardnerlar olarak anılacak geniş ailesi burada uzun yıllar yaşayacaktı. Will Akayak S.T. 1427'de Michel Delving Belediye Başkanlığı görevinden istifa ettikten sonra Sam, yedişer yıllık yedi dönem boyunca üst üste Shire Belediye Başkanı seçildi.
 
-## **Son Yıllar**
+## **Sonraki Yılları**
 
 ![](samwiseGamgee/6.jpg)
 
-#### Sam, Elanor, Rosie ve oğlu Frodo ile birlikte
+#### Sam; Elanor, Rosie ve oğlu Frodo ile birlikte
 
-<53>Eşi Dördüncü Çağ'ın 61. yılında (HS 1482) hayatını kaybettikten sonra Sam, Kırmızı Kitap'ı kızı Elanor'a emanet etti ve Shire'ı terk etti. Elanor'dan kuşaktan kuşağa aktarılan geleneğe göre Gri Liman'a gitti ve kısa süre de olsa bir Yüzük Taşıyıcısı olması nedeniyle Ölümsüz Topraklar'da Frodo ile yeniden kavuşmak için Deniz'i geçmesine izin verildi.
+<53>Eşi Dördüncü Çağ'ın 61 yılında (S.T. 1482) öldükten sonra Sam, Kırmızı Kitap'ı kızı Elanor'a emanet etti ve Shire'dan ayrıldı. Elanor'dan kuşaktan kuşağa aktarılan rivayete göre Gri Limanlar'a gitti ve (kısa bir süreliğine de olsa) o da bir Yüzük Taşıyıcısı olduğu için, Ölümsüz Topraklar'da Frodo'ya yeniden kavuşmak üzere Deniz'i aşmasına izin verildi.
 
 # Etimoloji
 
 ---
 
-<53>Tolkien, bu adı, 19. yüzyılda Birminghamlı bir cerrah olan Joseph Sampson Gamgee tarafından icat edilen cerrahi bir pansuman olan Gamgee Tissue'dan almıştır. "Gamgee", Birmingham'da pamuk yünü için kullanılan argo bir isim hâline gelmişti; Tolkien bu ismi karakteri için neden seçtiğini şöyle açıkladı:
+<53>Tolkien bu adı, 19. yüzyılda Joseph Sampson Gamgee adlı Birminghamlı bir cerrahın icat ettiği bir cerrahi pansuman malzemesi olan Gamgee Tissue'dan almıştır. "Gamgee", Birmingham'da halk arasında hidrofil pamuğun adı hâline gelmişti; Tolkien, karakteri için bu adı neden seçtiğini şöyle anlatmıştır:
 
-> *"Gamgee'yi seçmem öncelikle aliterasyon tarafından yönlendirildi; ama ben icat etmedim. Çocukluk anılarımdan komik bir kelime ya da isim olarak çekip aldım. Küçükken (Birmingham'da) 'pamuk yünü' için kullanılan isim buydu aslında. (Dolayısıyla Gamgee'lerin Cotton'larla ilişkisi.) Kökenini hiç bilmiyordum."*
+> *"Gamgee adını seçmemde öncelikle aliterasyon etkili oldu; ama bu adı ben uydurmadım. Çocukluk anılarımın arasından, komik bir kelime ya da ad olarak yakalayıp çıkardım. Aslında ben küçükken (Birmingham'da) 'hidrofil pamuğa' verilen addı. (Gamgeelerin Cottonlarla bağlantısı da buradan gelir.) Kökeni hakkında hiçbir şey bilmiyordum."*
 >> \- J.R.R. Tolkien'in Mektupları
 
 ![](samwiseGamgee/7.jpg)
 
-#### Peter Jackson'ın filmlerinde canlandırılan Sam Gamgee
+#### Peter Jackson'ın filmlerinde canlandırıldığı hâliyle Sam Gamgee
 
-<53>Tolkien'in Dr. Gamgee'yi (1886'da ölen, ancak Tolkien'in çocukluk evinden yalnızca birkaç metre uzaktaki Birmingham Tıp Enstitüsü'nde bir plakayla anılan) bilinçaltında hatırlamış olması mümkündür; ancak Mart 1956'da, adının Yüzüklerin Efendisi'nde geçtiğini duymuş ama kitabı okumamış olan bir Sam Gamgee'den mektup alınca gerçekten şaşırdığını ifade etti. Tolkien 18 Mart'ta şöyle yanıt verdi:
+<53>Tolkien'in, Dr. Gamgee'yi (1886'da ölmüştür, ancak Tolkien'in çocukluk evinin yalnızca birkaç adım ötesindeki Birmingham Tıp Enstitüsü'nde bir plaketle anılmaktadır) bilinçaltında hatırlamış olması mümkündür; ancak kendisi, Mart 1956'da Sam Gamgee adlı birinden mektup aldığında gerçekten şaşırdığını söylemiştir. Mektubu yazan kişi, adının Yüzüklerin Efendisi'nde geçtiğini duymuş ama kitabı okumamıştı. Tolkien 18 Mart'ta şu yanıtı verdi:
 
-> *"Sayın Bay Gamgee, yazmak için çok nazik davrandınız. İmzanızı gördüğümde ne kadar şaşırdığımı tahmin edebilirsiniz! Umarım sizi rahatlatır, yalnızca şunu söyleyebilirim: hikâyemdeki 'Sam Gamgee' son derece kahraman bir karakterdir ve kökeni mütevazı olsa da artık pek çok okuyucu tarafından sevilmektedir. Bu hayalî karakterin ismiyle sizinkinin çakışmasından rahatsız olmayacağınızı umuyorum."*
+> *"Sayın Bay Gamgee, bana yazmanız büyük incelik. İmzanızı gördüğümde ne kadar şaşırdığımı tahmin edebilirsiniz! İçinizi rahatlatacağını umarak şu kadarını söyleyebilirim: Hikâyemdeki 'Sam Gamgee', kökeni köylülüğe dayansa da son derece kahraman bir karakterdir ve artık pek çok okur tarafından çok sevilmektedir. Dolayısıyla, sözde yüzyıllar önce yaşamış bu hayalî karakterin adının sizinkiyle aynı olması gibi bir rastlantıdan belki de rahatsızlık duymazsınız."*
 >> \- J.R.R. Tolkien'in Mektupları
 
-<53>Ardından Bay Gamgee'ye kitabın üç cildinin de imzalı birer kopyasını gönderdi. Ancak bu olay Tolkien'in zihninde süregelen bir kaygıyı tetikledi; bunu günlüğüne şöyle yazdı:
+<53>Ardından Bay Gamgee'ye kitabın üç cildinin de imzalı birer nüshasını gönderdi. Ancak bu olay, Tolkien'in zihninde bir türlü peşini bırakmayan bir kaygı uyandırdı; bunu günlüğüne şöyle yazdı:
 
->*"Bir süre 'S. Gollum' imzalı bir mektup almaktan korktum. Bu, baş edilmesi çok daha güç olurdu."*
+>*"Bir süre 'S. Gollum' imzalı bir mektup alma korkusuyla yaşadım. Onunla başa çıkmak daha zor olurdu."*
 >> \- Tolkien: Bir Biyografi
 
-<53>Tolkien, Yüzüklerin Efendisi'nin F Ekinde, Sam'in adının Westron biçiminin Banazîr Galbasi (Galpsi olarak da yazılır) olduğunu belirtir. Banazîr, "yarı-bilge" ya da "saf" anlamına gelen unsurlardan oluşmaktadır; Tolkien bunu anlam bakımından yakından karşılayan eski İngilizce samwís'in modernleştirilmiş hâli olan Samwise ile değiştirmiştir. Galbasi, Galabas köy adından gelmektedir. Galabas adı, "oyun" anlamına gelen galab- ve "-wich" ya da "-wick"e karşılık gelen bas- unsurlarını kullanmaktadır. Tolkien'in İngilizce çevirisi Samwís Gamwich, modern İngilizcede Samwise Gamgee hâlini almış olabilir. Sam, Sindarin'de Perhael olarak da bilinir.
+<53>Tolkien, Yüzüklerin Efendisi'nin F Eki'nde, Sam'in adının Westron dilindeki biçiminin Banazîr Galbasi (Galpsi olarak da yazılır) olduğunu belirtir. Banazîr, "yarı bilge" ya da "saf" anlamına gelen ögelerden oluşur; Tolkien bu adın yerine, anlamca ona çok yakın olan eski İngilizce samwís sözcüğünün modernleştirilmiş biçimi Samwise'ı koymuştur. Galbasi ise Galabas adlı köyün adından gelir. Galabas adında, "oyun" anlamına gelen galab- ile aşağı yukarı "-wich" ya da "-wick" ekine karşılık gelen bas- ögeleri kullanılmıştır. Tolkien'in İngilizce çevirisi olan Samwís Gamwich, modern İngilizcede Samwise Gamgee'ye dönüşmüş olabilir. Sam, Sindarin dilinde Perhael adıyla da bilinir.

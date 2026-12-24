@@ -1,22 +1,22 @@
 ![](elenwe/1.jpg)
 
-#### Tod von Elenwë
+#### Elenwes Tod
 
-<53>**Elenwë** war eine Vanyarin-Elbin, die Frau von Turgon und die Mutter von Idril, der sie das goldene Haar ihrer Verwandtschaft weitergab.
+<53>**Elenwe** war eine Vanyar-Elbin, die Frau Turgons und die Mutter Idrils, der sie das goldene Haar ihrer Sippe vererbte.
 
 # Geschichte
 ---
 
-<53>Elenwë wurde wahrscheinlich in Valinor während dessen Blütezeit geboren. Elenwë folgte ihrem Mann Turgon nach Mittelerde, als sein Volk beschloss, sich dem Haus Fëanors bei ihrer Verfolgung von Melkor und ihrem Streben nach der Rückgewinnung der Silmaril anzuschließen. Unglücklicherweise starb sie zusammen mit vielen anderen während der Überquerung des Helcaraxë; Turgon wäre beinahe umgekommen, als er versuchte, sie zu retten. Es wurde gesagt, dass ihr Körper mit Eis bedeckt war und daher nicht gerettet werden konnte.
+<53>Elenwe wurde wahrscheinlich in Valinor geboren, irgendwann während dessen Blütezeit. Sie folgte ihrem Mann Turgon nach Mittelerde, als die Seinen beschlossen, sich dem Haus Feanors bei der Verfolgung Melkors und dem Versuch, die Silmaril zurückzugewinnen, anzuschließen. Unglücklicherweise starb sie zusammen mit vielen anderen bei der Überquerung der Helcaraxe; Turgon wäre beinahe umgekommen, als er versuchte, sie zu retten. Es heißt, ihr Körper sei von Eis bedeckt gewesen und habe deshalb nicht geborgen werden können.
 
 ![](elenwe/2.jpg)
 
-#### Elenwë mit Turgon
+#### Elenwe mit Turgon
 
-<53>Sie war die einzige bekannte Vanyar-Elbin, die jemals Valinor verlassen hat; nach ihrem Tod überlebte ihre Blutlinie durch ihren Enkel Eärendil und Urenkel Elrond und Elros weiter in die königliche Númenor-Linie. Zu ihren anderen Nachkommen gehörten Arwen und ihre Brüder Elladan und Elrohir.
+<53>Sie war die einzige bekannte Vanyar-Elbin, die Valinor mit den verbannten Noldor verließ; nach ihrem Tod lebte ihre Blutlinie durch ihren Enkel Earendil und ihre Urenkel Elrond und Elros fort, bis in die Königslinie von Númenor. Zu ihren weiteren Nachkommen gehörten Arwen und deren Brüder Elladan und Elrohir.
 
 # Etymologie
 
 ---
 
-<53>Elenwë bedeutet „Sternenwesen" im Quenya von elen („Stern") und dem Präfix -wë („Person").
+<53>Elenwe bedeutet auf Quenya „Sternenperson“, von elen („Stern“) und dem Suffix -wë („Person“).

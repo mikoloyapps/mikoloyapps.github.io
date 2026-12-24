@@ -1,8 +1,8 @@
 ![](fellbeast/1.jpg)
 
-<53>"**Fellbeast**" (Korkunç Yaratık) terimi, Yüzüklerin Efendisi'nde, Bruinen Geçidi'nde atlarından düşürüldükten sonra Nazgûllerin bindiği uçan yaratıkları ifade eder.
+<53>"**Kanatlı Yaratık**" terimi, Yüzüklerin Efendisi'nde Nazgûllerin Bruinen Geçidi'nde atlarını yitirdikten sonra bindikleri uçan yaratıkları ifade eder.
 
-# Açıklama
+# Tanım
 
 ---
 
@@ -10,41 +10,41 @@
 
 #### Éowyn ve Nazgûl
 
-<53>Fellbeastler, tüyleri olmayan, boynuzlu parmakları arasında kanat zarları bulunan ve bedenleri pis bir koku yayan büyük, kanatlı yaratıklar olarak tasvir edilmiştir. Fellbeastlerin "daha eski bir dünyadan" gelmiş olmaları muhtemeldir. Karanlık Lord Sauron bu Fellbeastleri yetiştirmiş ve binek olarak kullanmaları için Dokuzlar'a vermiştir.
+<53>Kanatlı yaratıklar, boynuzlu parmaklarının arasına gerilmiş deri perdeleri andıran kanatları olan, gövdeleri pis bir koku yayan, iri ve tüysüz uçan varlıklar olarak tasvir edilmiştir. "Daha eski bir dünyadan" gelmiş olabilirler. Karanlıklar Efendisi Sauron bu kanatlı yaratıkları yetiştirmiş ve binek olarak Dokuzlar'a vermiştir.
 
 # Tarihçe
 ---
 
 ![](fellbeast/3.jpg)
 
-#### İki Kule filminde Fellbeast üzerinde bir Nazgûl
+#### İki Kule Filminde Kanatlı Yaratığının Üzerinde Bir Nazgûl
 
-<53>Dokuz Nazgûl, Frodo'yu ararken ve kovalarken kömür karası atlara biniyorlardı. Bu binekler Bruinen Geçidi'nde Elrond'un müdahalesiyle oluşan sel tarafından yutulmuş ve Dokuzlar da nehirde kaybolmuştur. Görünmez bir halde, sonraki aylarda nihayetinde Mordor'a geri döndüler ve orada onlara "Fellbeastler" verildi.
+<53>Dokuz Nazgûl, Frodo'yu ararken ve kovalarken kömür karası atlara biniyordu. Bu atlar Bruinen Geçidi'nde, Elrond'un müdahalesiyle kabaran selde can verdi; Dokuzlar da nehirde gözden kayboldu. Sonraki aylarda, kimseye görünmeden, nihayet Mordor'a döndüler ve orada kendilerine "kanatlı yaratıklar" verildi.
 
-<53>Yüzük Kardeşliği Lothlórien'den ayrılıp Anduin'in batı kıyısında kamp kurduklarında, "gecedeki çukurlardan bile daha kara, devasa kanatlı bir yaratık" gördüler. Legolas, Lórien'in büyük yayını kaldırıp ona bir ok attığında, yaratık "hırıltılı, acı bir çığlık" kopardı ve Doğu kıyısının karanlığında gözden kayboldu.
+<53>Yüzük Kardeşliği Lothlórien'den ayrılıp Anduin'in batı kıyısında kamp kurduğunda, "gecedeki çukurlardan bile daha kara, kocaman, kanatlı bir yaratık" gördü. Legolas, Lórien'in büyük yayını kaldırıp ona bir ok attığında, yaratık "gaklamayı andıran, kulak tırmalayıcı bir çığlık" kopardı ve doğu kıyısının karanlığında gözden kayboldu.
 
-<53>Frodo, Sam ve Gollum, Ölü Bataklıklar'dan geçerken bir Fellbeast ile karşılaştılar ve korkuya kapılan Gollum "kanatlı tayflardan" bahsetti.
+<53>Frodo, Sam ve Gollum, Ölü Bataklıklar'dan geçerken bir kanatlı yaratıkla karşılaştılar; hepsi korkuya kapılmışken Gollum "kanatlı tayflardan" söz etti.
 
 ![](fellbeast/4.jpg)
 
-#### Middle-earth: Shadow of War'da Cehennem-şahinleri
+#### Middle-earth: Shadow of War'da Cehennem Şahinleri
 
-<53>Harrowdale reisinin anlattığına göre, bir Fellbeast Edoras'ın üzerinden uçmuş ve Meduseld'in hemen üzerine alçalmıştı. Onu canavarca bir kuş şeklindeki bir karanlık olarak tarif etmişlerdi. Bunun üzerine Gandalf, saldırıyı önlemek için Rohirrim'e Edoras'ın dışında değil, Dunharrow'da toplanmalarını söyledi.
+<53>Harrowdale reisinin anlattığına göre, bir kanatlı yaratık Edoras'ın üzerinden uçmuş ve Meduseld'in hemen üzerine kadar alçalmıştı. Reis onu, canavarımsı bir kuş biçimine bürünmüş bir karanlık olarak tarif etmişti. Bunun üzerine Gandalf, saldırıyı önlemek için Rohirrim'e Edoras'ın dışında değil, Dunharrow'da toplanmalarını söyledi.
 
-<53>Gondor komutanı Faramir, kuşatılmış Osgiliath şehrinden kaçıp Minas Tirith'e doğru yol alırken, Gandalf atını sürüp havaya kaldırdığı elinden çıkan beyaz bir ışık huzmesiyle onları uzaklaştırana dek adamlarıyla birlikte defalarca kanatlı Nazgûllerin saldırısına uğradı.
+<53>Gondor komutanı Faramir, Ithilien'den Minas Tirith'e at sırtında dönerken adamlarıyla birlikte defalarca kanatlı Nazgûllerin saldırısına uğradı; sonunda Gandalf atını ileri sürdü ve havaya kaldırdığı elinden çıkan beyaz bir ışık huzmesiyle Nazgûlleri uzaklaştırdı.
 
-<53>Pelennor Çayırları Savaşı'nda, Angmar'ın Cadı-kralı savaşa bir Fellbeast'in üzerinde geldi. Savaş alanında Kral Théoden'i ölümcül şekilde yaraladığında, Éowyn Dernhelm kılığını üzerinden atarak Fellbeast'i katletti. Ardından Meriadoc Brandybuck'ın yardımıyla Nazgûl ile yüzleşti ve onu öldürdü. Kanatlı Tayflar daha sonra Kara Kapı Savaşı'na katılacak ve Gwaihir ile Ulu Kartalları tarafından karşılanacak, ancak Hüküm Dağı'nda Frodo'nun Tek Yüzük'ü taktığını hisseden Sauron'un emriyle kaçacaklardı. Fellbeastler daha sonraki patlamada yok oldular.
+<53>Pelennor Çayırları Savaşı'nda Angmar'ın Cadı Kralı, savaşa bir kanatlı yaratığın sırtında geldi. Savaş alanında Kral Théoden'i ölümcül şekilde yaraladığında, Éowyn Dernhelm kılığından sıyrıldı ve kanatlı yaratığı öldürdü. Ardından Nazgûl'ün karşısına çıktı ve Meriadoc Brandybuck'ın yardımıyla onu da öldürdü. Kanatlı Tayflar daha sonra Kara Kapı Savaşı'na katılacak, orada Gwaihir ve Büyük Kartalları ile çarpışacak, ancak Frodo'nun Hüküm Dağı'nın içinde Tek Yüzük'ü taktığını sezen Sauron'un emriyle kaçacaklardı. Kanatlı yaratıklar, bunun ardından gelen yanardağ patlamasında yok oldu.
 
-# Yorumlamalar
+# Yorumlar
 
 ---
 
 ![](fellbeast/5.jpg)
 
-#### BFME II'de Fellbeast'i üzerinde bir Nazgûl
+#### BFME II'de Kanatlı Yaratığının Üzerinde Bir Nazgûl
 
-<53>Bu yaratıkların Nazgûl olarak adlandırıldığına dair yaygın bir yanılgı vardır, bunun nedeni muhtemelen birçok video oyunundaki (Fellbeast ve Yüzüktayfı'nın birleşimi olan) birimin Nazgûl olarak adlandırılmasıdır. Başka bir olası açıklama da Kralın Dönüşü'nde Cadı-kral'ın kendisini kastederek "Nazgûl ile avının arasına girme" dediği kısımdır, ancak kısa bir süre önce bineği Théoden'in atını yemeye çalışırken görünmüştü.
+<53>Bu yaratıkların adının Nazgûl olduğu yönünde yaygın bir yanılgı vardır; bunun nedeni muhtemelen, birçok video oyununda kanatlı yaratık ile Yüzüktayfı'nı birleştiren birimin Nazgûl olarak adlandırılmasıdır. Bir başka olası açıklama da Kralın Dönüşü'nde Cadı Kral'ın kendisini kastederek "Nazgûl ile avının arasına girme!" dediği satırdır; ne var ki bundan kısa bir süre önce bineği, Théoden'in atını yemeye çalışıyor gibi görünmüştür.
 
-<53>Tolkien "fellbeast" kelimesini özel bir isim olarak kullanmamış, yaratıkları sadece "fell" (korkunç/zalim) olarak tanımlamıştır. Eski Fransızca fel "zalim, korkunç" kelimesinden gelen Orta İngilizce bir sıfat olan Fell, Modern İngilizce'de "vahşi, şiddetli, korkunç, zalim, dehşet verici" anlamlarına gelmektedir ve aniliğini ve yoğunluğunu yönlendiren kötü niyet nedeniyle tanımlanan ismi daha da kötü kılan gizli bir kötülük veya düşmanlık ima eder. Fell kelimesinin nadirliği (Tolkien'in eseri onu canlandırana dek Modern İngilizce'den neredeyse tamamen kaybolmuştu) ve canavarların başka bir adının olmaması göz önüne alındığında, Tolkien'in hayranları, pek doğru olmasa da, onları genellikle "Fellbeastler" (korkunç yaratıklar) olarak adlandırmışlardır. (Karşılaştırma için bkz. örneğin "gözlerinde korkunç [fell] bir ışık" ve "korkunç [fell] etler".)
+<53>Tolkien, kanatlı yaratıkların İngilizcedeki karşılığı olan "fellbeast" sözcüğünü özel ad olarak kullanmamış, onları yalnızca "fell" diye nitelemiştir. Orta İngilizce bir sıfat olan fell (Eski Fransızca fel, "zalim, korkunç" sözcüğünden), Modern İngilizcede "vahşi, azgın, korkunç, zalim, dehşet verici" anlamlarını kazanmıştır; ayrıca altta yatan bir kötücüllüğü ya da düşmanlığı sezdirir ve nitelediği şeyi, ani ve şiddetli oluşunun ardındaki bu kötü niyet yüzünden daha da korkunç kılar. Fell sözcüğü nadir kullanıldığından (Tolkien'in eserleri onu canlandırana dek Modern İngilizceden neredeyse tamamen silinmişti) ve yaratıkların başka bir adı bulunmadığından, Tolkien hayranları, pek doğru olmasa da, onları çoğu kez "fellbeast" diye adlandırmıştır. (Krş. "gözlerinde korkunç [fell] bir ışık" ve "korkunç [fell] etler".)
 
-<53>Bazen pterozorlara benzedikleri şeklinde yorumlansalar da, Tolkien'in kendisi yaratıkların "pterodaktilik" olmasının amaçlanmadığını belirtmiş, gerçi benzerlikleri kabul etmiştir. Çoğunlukla, Fellbeastler eski pterozor tasvirlerine belli belirsiz benzeseler de, "tüysüz kuşlar" yerine endotermik, kıllı dört ayaklılar olmaları nedeniyle bu hayvanların modern bilimsel yorumundan büyük ölçüde farklıdırlar.
+<53>Zaman zaman pterozorlara benzedikleri yorumu yapılsa da Tolkien, bu yaratıkları pterodaktil olarak tasarlamadığını bizzat belirtmiş, bununla birlikte Cadı Kral'ın bineğinin açıkça "pterodaktilimsi" olduğunu kabul etmiştir. Kanatlı yaratıklar, geçerliliğini yitirmiş pterozor tasvirlerini belli belirsiz andırsalar da, bu hayvanların modern bilimsel yorumundan genel olarak çok farklıdır; çünkü günümüzde pterozorlar "tüysüz kuşlar" olarak değil, endotermik, kıllı dört ayaklılar olarak yorumlanmaktadır.

@@ -1,127 +1,127 @@
 ![](saruman/1.jpg)
 
-> *"Bir zamanlar şöhreti kadar büyüktü. Bilgisi derindi, düşüncesi inceydi ve elleri mucizevi biçimde becerikli; üstelik başkalarının zihinleri üzerinde bir gücü vardı. Bilgeleri ikna edebilir, küçükleri yıldırabilirdi. Bu gücünü hâlâ kesinlikle koruyor. Orta Dünya'da onunla baş başa konuşmaya bırakılsaydı güvende olacağını söyleyebileceğim çok az insan var, bir yenilgi almış olsa da. Gandalf, Elrond ve Galadriel belki, kötülüğü artık açığa çıkmış olduğundan, ama çok az sayıda başka kişi."*
->> \- Aragorn II Elessar, *"İki Kule"*
+> *"Bir zamanlar şöhretinin hakkını verecek kadar büyüktü. Bilgisi derin, düşüncesi ince, elleri fevkalade hünerliydi; üstelik başkalarının zihinleri üzerinde bir gücü vardı. Bilgeleri ikna edebilir, daha küçük kişileri yıldırabilirdi. Bu gücünü hâlâ koruduğu kesin. Orta Dünya'da onunla baş başa konuşmaya bırakılsa, bir yenilgiye uğramış olduğu şu anda bile, güvende olur diyebileceğim pek fazla kişi yok. Kötülüğü artık gözler önüne serildiğine göre belki Gandalf, Elrond ve Galadriel; ama onların dışında çok az kişi."*
+>> \- II. Aragorn Elessar, *İki Kule*
 
-<53>**Saruman**, **Beyaz Saruman** olarak da bilinen, Üçüncü Çağ'da Valar'ın elçileri olarak Orta Dünya'ya gelen İstari (Büyücüler) düzeninin birincisiydi. Büyücülerin lideri ve Sauron'a karşı çıkan Beyaz Konsey'in başıydı. Ancak karanlık büyü üzerine yaptığı kapsamlı araştırmalar onu nihayetinde Tek Yüzük'ü arzulamaya ve güce susamaya sevk etti. Onu kendisi için elde edebileceğini ya da Sauron'un tek kulu olabileceğini düşünerek Saruman, Yüzük Savaşı'nda Isengard'ı Mordor ile ittifak kurdu ve bu savaşta yenilgiye uğradı. Yüzüklerin Efendisi'nde ahlaki açıdan "gri" olan, ne gerçek bir kötülük hizmetçisi ne de iyiliğin temsilcisi olan ender karakterlerden biridir. En sonunda yalnızca kendi kararına güvenir ve kendi çıkarları için planlar kurar.
+<53>**Saruman**, diğer adıyla **Ak Saruman**, Üçüncü Çağ'da Valar'ın elçileri olarak Orta Dünya'ya gelen Istari (büyücüler) tarikatının birincisiydi. Büyücülerin önderi ve Sauron'a karşı duran Ak Divan'ın başıydı. Ne var ki kara büyü üzerine yaptığı kapsamlı araştırmalar, zamanla Tek Yüzük'ü arzulamasına ve güç hırsına kapılmasına yol açtı. Yüzük'ü kendisi için ele geçirebileceğini ya da Sauron'un tek hizmetkârı olabileceğini düşünen Saruman, Yüzük Savaşı'nda Isengard'ı Mordor'un müttefiki yaptı ve bu savaşta yenilgiye uğradı. Yüzüklerin Efendisi'nde ahlaki açıdan "gri" olan az sayıdaki karakterden biridir: ne kötülüğün gerçek bir hizmetkârı ne de iyiliğin temsilcisidir. Sonuçta yalnızca kendi aklına güvenir ve kendi amaçları için entrika çevirir.
 
-# Tarih
+# Tarihçe
 ---
 
 ## **Üçüncü Çağ**
 
 ![](saruman/2.jpg)
 
-#### Valinor'u terk etmeden önce Maia Curumo olarak Saruman'ın tasviri
+#### Saruman'ın, Valinor'dan ayrılmadan önce Maia Curumo olarak tasviri
 
-<53>Saruman başlangıçta Demirci Aulë'nin güçlü Maiar'larından biriydi ve **Curumo** adını taşıyordu (daha sonra Sindarin'de **Curunír**). Valar'ın yurdu Valinor'da, Sauron'un Son İttifak tarafından yenilgiye uğratılmasının hemen ardından, Valar'ın önderi Manwë bir konsey topladı. Sauron devrilmiş olsa da gerçek anlamda alt edilmemişti ve gölgesi Orta Dünya'ya ikinci kez düşmeye başlamıştı. Orta Dünya'ya beş elçi gönderilmesine karar verildi. Bunların "güçlü, Sauron'un dengi olmakla birlikte güçten feragat edip bedene bürünmesi" gerekiyordu; zira İnsanların ve Elflerin Sauron'a karşı birleşmesine yardımcı olmaları amaçlanıyordu, ancak Büyücülerin Karanlık Lord'u güç ve korku bakımından geçmesi yasaktı.
+<53>Saruman aslında Demirci Aulë'nin güçlü Maiar'ından biriydi ve **Curumo** adını taşıyordu (sonradan Sindarin dilinde **Curunír**). Sauron, Elfler ve İnsanların Son İttifakı tarafından yenilgiye uğratıldıktan sonra Valar'ın önderi Manwë, Valar'ın yurdu Valinor'da bir meclis topladı. Sauron devrilmişti ama tam anlamıyla alt edilmiş değildi ve gölgesi ikinci kez Orta Dünya'nın üzerine düşmeye başlamıştı. Orta Dünya'ya beş elçi gönderilmesine karar verildi. Bunlar "kudretli, Sauron'a denk, ama kudretinden feragat edip ete bürünecek" kişiler olmalıydı; çünkü insanlarla elflerin Sauron'a karşı birleşmesine yardım etmeleri isteniyordu, ancak büyücülerin güç ve korku salma bakımından Karanlıklar Efendisi'yle boy ölçüşmesi yasaktı.
 
-<53>Curumo gönüllü olanlar arasındaydı; sonuncu olan Olórin (daha sonra "Gandalf" olarak tanınacak) ise Manwë'nin emriyle gitmek zorunda kaldı. Bu noktadan itibaren Curumo, Varda'nın Olórin'i üçüncü değil ikinci İstari olarak göndermesi kararı nedeniyle Olórin'e karşı kıskançlık duymaya başladı. Ayrıca Yavanna'yı memnun etmek için Aiwendil'i (daha sonra "Radagast" olarak anılacak) yanında götürmekle görevlendirildi; Curumo bunu yapmak istemiyordu ve bu durum söz konusu Büyücüye karşı aşağılamaya yol açtı. Diğer seçilenler Alatar ve Pallando'ydu (Mavi Büyücüler). Ardından Curumo grubun genel lideri olarak atandı.
+<53>Curumo gönüllü olanlardan biriydi; sonuncuları olan Olórin'e (sonradan "Gandalf" adıyla tanınacaktı) ise onlarla gitmesini Manwë buyurdu. Curumo'nun Olórin'i kıskanması bu noktada başladı; çünkü Varda, Olórin'in üçüncü değil ikinci Istar olarak gönderilmesine karar vermişti. Curumo ayrıca Yavanna'yı memnun etmek için Aiwendil'i (sonradan "Radagast" diye anılacaktı) yanına almakla görevlendirildi; bunu istemiyordu ve bu yüzden o büyücüyü hor görmeye başladı. Seçilen diğer kişiler Alatar ile Pallando'ydu (Mavi Büyücüler). Ardından Curumo bütün grubun önderliğine atandı.
 
 ## Orta Dünya'ya Varış
 
 ![](saruman/3.jpg)
 
-#### İstari'nin Orta Dünya'ya varışı
+#### Istari'nin Orta Dünya'ya varışı
 
-<53>Beş büyücü, 3. Çağ'ın yaklaşık 1000. yılında, Eriador'un batısındaki Gri Limanlar'a ayrı ayrı vardı. Limanların bekçisi Gemi Yapımcısı Círdan, Saruman'ın kimliğini ve kökenini bilen tek kişiydi. Saruman daha sonra, Orta Dünya'ya ilk ayak bastıklarında Círdan'ın Narya adlı Kırmızı Yüzük'ü Gandalf'a verdiğini öğrenecekti. Gandalf'ın aksine Saruman hemen düzenin başı sayılmış olsa da Círdan, Gandalf'ı büyücülerin en bilge ve en büyüğü olarak sezmişti. Saruman'ın Gandalf'a duyduğu kıskançlık bu olaylardan beslenip büyüdü; belki de Gandalf'ın zamanla büyücülerin şefi olarak kendisinin yerini alacağından korkuyordu.
+<53>Beş büyücü, Üçüncü Çağ'ın 1000 yılı dolaylarında Eriador'un batısındaki Gri Limanlar'a ayrı ayrı vardı. Saruman'ın kimliğini ve kökenini yalnızca limanların bekçisi Gemi Yapımcısı Círdan biliyordu. Saruman sonradan, Orta Dünya'ya ilk ayak bastıklarında Círdan'ın Kızıl Yüzük Narya'yı Gandalf'a verdiğini öğrenecekti. Tarikatın başı olarak hemen Gandalf değil Saruman kabul edilmiş olsa da Círdan, büyücülerin en bilgesinin ve en büyüğünün Gandalf olduğunu sezmişti. Saruman'ın Gandalf'a duyduğu kıskançlık bu olaylardan doğup büyüdü; belki de onun günün birinde büyücülerin başı olarak kendi yerini alacağından korkuyordu.
 
-<53>Saruman ve iki Mavi Büyücü Orta Dünya'nın doğusuna doğru yola çıktı. Bir buçuk bin yıl sonra Sauron'un gücü Dol Guldur'da yeniden büyümeye başlarken Saruman batıya döndü.
+<53>Saruman ile iki Mavi Büyücü Orta Dünya'nın doğusuna gitti. Saruman bin beş yüz yıl sonra, tam da Sauron'un gücü Dol Guldur'da yeniden büyürken batıya döndü.
 
-## Beyaz Konsey
+## Ak Divan
 
 ![](saruman/4.jpg)
 
-#### Beyaz Saruman
+#### Ak Saruman
 
-<53>Sauron'a karşı koymak amacıyla Beyaz Konsey, 3. Çağ'ın yaklaşık 2463. yılında kurulduğunda, Saruman lider olarak atandı; ne var ki Galadriel bu göreve Gandalf'ın getirilmesini istiyordu. Saruman gururundan çekilmeyi reddederken Gandalf daveti geri çevirmişti. O noktada Saruman Sauron'un yeniden yükselişini hissetmeye ve onun gücünü, özellikle de Tek Yüzük'ü kıskanıp arzulamaya başlamıştı. Bu, Tek Yüzük'ün Stoor Sméagol (sonradan Gollum olarak anılacak) tarafından ele geçirildiği ve onunla birlikte yüzyıllarca Sisli Dağlar'da kaybolduğu yıldı. Konsey toplantıları sırasında Saruman, Gandalf'ın Hobitlara ve Shire'a olan ilgisini ilk kez fark etti; tüm bu davranışların henüz açıklanmamış bir öz-çıkar planıyla bağlantılı olduğuna inanan Saruman, Gandalf'ı daha yakından izlemeye başladı ve Shire'a casuslar gönderdi. Başlangıçta kendisi gizlice ziyaret etti, ancak sakinlerin kendisini fark ettiğini anlayınca bunu bıraktı. Ziyaretlerinin amaçlarından biri, Hobit'lerin pipo otundan biraz temin etmekti; zira Gandalf'ı gizlice taklit ederek (onu kamuoyu önünde küçümsemesine karşın) sigara içmeye başlamıştı.
+<53>Ak Divan, Sauron'a karşı koymak amacıyla Üçüncü Çağ'ın 2463 yılı dolaylarında kurulduğunda önderliğine Saruman atandı; oysa Galadriel bu görevde Gandalf'ı görmek istiyordu. Gandalf görevi geri çevirmişti, Saruman ise gururu yüzünden çekilmeye yanaşmadı. Saruman bu sırada Sauron'un yeniden güçlendiğini sezmeye, onun gücünü, özellikle de Tek Yüzük'ü kıskanıp arzulamaya başlamıştı. Tek Yüzük'ün Stoor Sméagol'ün (sonradan Gollum diye anılacaktı) eline geçtiği yıl da buydu; Sméagol, Yüzük'le birlikte Dumanlı Dağlar'da yüzlerce yıl ortadan kayboldu. Saruman, Gandalf'ın hobbitlere ve Shire'a duyduğu ilgiyi ilk kez Divan toplantıları sırasında fark etti. Gandalf'ın yaptığı her şeyin, kendini yüceltmek için kurduğu ve henüz açıklamadığı bir planla ilgili olduğuna inandığından, onu daha sıkı gözetlemeye başladı ve Shire'a casuslar gönderdi. Önceleri Shire'a kendisi de gizlice gidiyordu, ama orada yaşayanların onu fark ettiğini anlayınca bundan vazgeçti. Bu ziyaretlerin amaçlarından biri, buçuklukların pipo otundan edinmekti; çünkü bu alışkanlığı yüzünden herkesin önünde küçümsediği Gandalf'a gizlice özenerek pipo içmeye başlamıştı.
 
 ## Isengard'da
 
 ![](saruman/5.jpg)
 
-#### Saruman kulesinde bomba yapıyor
+#### Saruman kulesinde bomba yaparken
 
-> *"Yeni bir güç yükseliyor. Ona karşı eski müttefikler ve politikalar işe yaramaz. Elflerde ya da ölmekte olan Númenor'da umut kalmadı. Bu, önünüzdeki, önümüzdeki seçeneklerden biri. O Güç'e katılabiliriz. Bu akıllıca olur, Gandalf. Bu yolda umut var. Zaferi eli kulağında; ve ona yardım edenlere zengin ödüller verilecek."*
->> \- Saruman, Gandalf'a konuşurken - *"Yüzük Kardeşliği"*
+> *"Yeni bir güç yükseliyor. Ona karşı eski müttefiklerin ve politikaların bize hiçbir faydası olmayacak. Elflerden de, ölmekte olan Númenor'dan da artık umut yok. Öyleyse senin önünde, bizim önümüzde bir seçenek var. O Güç'e katılabiliriz. Bu akıllıca olur, Gandalf. O yolda umut var. Zaferi çok yakın; ona yardım edenleri de zengin ödüller bekliyor."*
+>> \- Saruman, Gandalf'la konuşurken - *Yüzük Kardeşliği*
 
-<53>3. Çağ'ın 2759. yılında Saruman, Gondor Muhafızı Beren'in izniyle Isengard'a yerleşti; ancak yalnızca Kule'nin bekçisi ve Muhafız'ın temsilcisi sıfatıyla yerleşti (kale o dönemde Gondor tarafından zaten terk edilmişti). Orada, Orta Dünya'nın batısını savunan gayri resmi ittifakta önemli bir konuma yükseldi. Isengard'ın kulesi Orthanc'ta, hayatta kalan palantírlerden birini de buldu.
+<53>Üçüncü Çağ'ın 2759 yılında Saruman, Gondor Vekilharcı Beren'in izniyle Isengard'a yerleşti; ancak orada yalnızca Kule Muhafızı ve Vekilharç'ın temsilcisi sıfatıyla bulunuyordu (Gondor o tarihte kaleyi çoktan terk etmişti). Burada, Orta Dünya'nın batısını savunan gayriresmî ittifakta önemli bir yer edindi. Isengard'ın kulesi Orthanc'ta, geriye kalan palantírlerden birini de buldu.
 
-<53>3. Çağ'ın 2850. yılında Gandalf Dol Guldur'a girdi ve kötü varlığın gerçekten Sauron olduğunu doğruladı. Saruman'ın tavsiyesiyle Beyaz Konsey, Dol Guldur'a saldırmama kararı aldı. Gandalf daha sonra, Saruman'ın Tek Yüzük'ü ele geçirmek istediğinden ilk kez bu konsey toplantısında şüphelenmeye başladığını belirtecekti. Saruman'ın gerçek niyeti Sauron'un güç biriktirmesine izin vererek Tek Yüzük'ün kendiliğinden ortaya çıkmasını sağlamaktı. Sauron'un Tek Yüzük'ün olası konumu hakkında beklediğinden çok daha fazla bilgiye sahip olduğunu öğrenince, 3. Çağ'ın 2941. yılında Saruman nihayet Dol Guldur'a saldırmayı kabul etti. Saldırı başarılı oldu ve Saruman'ın hilelerinin yardımıyla Sauron kaleden kovuldu.
+<53>Üçüncü Çağ'ın 2850 yılında Gandalf Dol Guldur'a girdi ve oradaki kötü varlığın gerçekten de Sauron olduğunu doğruladı. Ak Divan, Saruman'ın tavsiyesiyle Dol Guldur'a saldırmama kararı aldı. Gandalf sonradan, Saruman'ın Tek Yüzük'e sahip olmak istediğinden ilk kez bu divan toplantısında kuşkulanmaya başladığını söyleyecekti. Saruman'ın asıl niyeti, Tek Yüzük kendini belli etsin diye Sauron'un güç toplamasına göz yummaktı. Daha sonra Sauron'un, Tek Yüzük'ün bulunabileceği yer hakkında beklediğinden daha çok şey bildiğini öğrendi ve Üçüncü Çağ'ın 2941 yılında Dol Guldur'a saldırmayı nihayet kabul etti. Saldırı başarılı oldu ve Sauron, Saruman'ın marifetleriyle kaleden sürüldü.
 
 ![](saruman/6.jpg)
 
-#### Saruman, Orthanc'ın zirvesinden Gandalf'a bakıyor
+#### Saruman, Orthanc'ın Doruğu'ndan aşağıya, Gandalf'a bakıyor
 
-<53>Sauron'un Dol Guldur'u terk etmesinden on yıl sonra Mordor'a döndü ve kendini açıkça ilan etti. Minas İthil'den ele geçirilen, o zamandan beri Minas Morgul olarak bilinen palantír aracılığıyla Saruman'la temas kurdu. Beyaz Büyücü, Karanlık Lord'a karşı irade savaşını kaybetti ve baştan çıkarılarak Sauron'un kulu oldu. Artık ona karşı çıkmıyor, onun zaferini istiyordu (her ne kadar Hükümdar Yüzük'ü elde etme arzusunu korusa da). 3. Çağ'ın 2953. yılında Isengard'ı ele geçiren Saruman, ihanetine dair kanıtları gizlerken Ork ve Dunlending akınlarıyla Rohan'ın sınırlarını rahatsız etmeye başladı. Savaşa hazırlık için Isengard'da Orklar, Uruk-hailer, yarı-Orklar, kötü İnsanlar ve Kurtlardan oluşan güçlü bir ordu biriktirdi; Yüzük'ü ararken Sauron'a bağlılığını sürdürüyor göründü. Efendisinin, onu tam olarak hâkimiyeti altına alamış olmasına karşın planlarından zaten haberdar olduğunu bilmiyordu.
+<53>Sauron, Dol Guldur'u terk ettikten bir yıl sonra gizlice Mordor'a döndü ve Üçüncü Çağ'ın 2951 yılında kendini açıkça ilan etti. Üçüncü Çağ'ın 3000 yılı dolaylarında, sonradan Minas Morgul adıyla anılır olan Minas Ithil'den ele geçirilmiş palantír aracılığıyla Saruman'la temas kurdu. Ak Büyücü, Karanlıklar Efendisi'yle giriştiği irade savaşını kaybetti, ayartıldı ve Sauron'un hizmetkârı oldu. Artık ona karşı durmuyor, zaferini istiyordu (yine de Hükmeden Yüzük'e duyduğu arzu sürüyordu). Saruman, Üçüncü Çağ'ın 2953 yılında Isengard'ı kendine mal etmiş, ihanetinin bütün kanıtlarını gizli tutarken ork ve Dunlandlı akınlarıyla Rohan sınırlarını rahatsız etmeye başlamıştı. Savaşa hazırlık olarak Isengard'da orklardan, Uruk-hai'den, yarı orklardan, kötü insanlardan ve kurtlardan oluşan güçlü bir ordu topladı; bir yandan Yüzük'ü ararken bir yandan da Sauron'a bağlıymış gibi görünmeyi sürdürdü. Oysa efendisinin, onu tümüyle hâkimiyeti altına alamamış olsa da, planlarından çoktan haberdar olduğunu bilmiyordu.
 
-<53>Gandalf Tek Yüzük'ün keşfini ve yerini Saruman'a bildirince, Saruman Yüzük'e olan arzusunu ve Sauron'un tahakkümü altında olduğunu açığa vurdu. Beyaz Saruman unvanından da vazgeçmişti; Saruman'ın artık ne Beyaz Konsey'e ne de Yüzük Taşıyıcısı'na sadakati kalmıştı. Gandalf'ın desteğini kazanmaya çalıştı ama başarılı olamadı. Gandalf ne ona ne de Sauron'a katılmayı reddedince, Saruman onu Orthanc'ta esir aldı. Gandalf daha sonra Orta Dünya'nın Büyük Kartallarından biri olan Rüzgar Efendisi Gwaihir'in yardımıyla kaçmayı başardı ve Saruman'ın ihanetini Beyaz Konsey'in geri kalanına duyurdu.
+<53>Gandalf, Saruman'ın çağrısı üzerine Isengard'a geldiğinde Saruman ona Tek Yüzük'ü arzuladığını ve Sauron'un boyunduruğu altında olduğunu açıkladı. Ak Saruman unvanını da bırakmıştı; artık ne Ak Divan'a ne de Yüzük Taşıyıcısı'na bağlılığı vardı. Gandalf'ın yardımını kazanmaya çalıştı ama başaramadı. Gandalf ne onunla ne de Sauron'la birleşmeyi kabul edince Saruman onu Orthanc'ta tutsak etti. Gandalf daha sonra Orta Dünya'nın Büyük Kartallarından biri olan Rüzgâr Efendisi Gwaihir'in yardımıyla kaçtı ve Saruman'ın ihanetini Ak Divan'ın diğer üyelerine bildirdi.
 
 ## Sonun Başlangıcı
 
 ![](saruman/7.jpg)
 
-#### Gandalf tarafından kırılan Saruman'ın asası
+#### Saruman'ın Gandalf tarafından kırılan asası
 
-<53>Bir rivayete göre Nazgûller, Gandalf'ın kaçışından iki gün sonra geldi ve Saruman, Nazgûl Efendisi'ni sesiyle Yüzük'ün yerini bilmediğine, Gandalf'ın ise bildiğine ve onu yakınlarda aramaları gerektiğine ikna etti. Nazgûller bunu duyunca ana yola döndü ve onun yerine Gríma Yılantil'i buldu (Gandalf'ın Edoras'a gittiğini Saruman'a bildirmek üzere yola çıkmıştı); Gríma, Saruman'ın Shire hakkındaki bilgisini onlardan sakladığını ifşa etti ve böylece büyücünün Sauron'a bağlılığının sahte olduğunu kanıtladı.
+<53>Bir anlatıya göre Nazgûller, Gandalf'ın kaçışından iki gün sonra geldi; Saruman da sesini kullanarak Nazgûllerin Efendisi'ni, Yüzük'ün yerini kendisinin bilmediğine, ama Gandalf'ın bildiğine ve onu yakınlarda aramaları gerektiğine inandırdı. Bunu duyan Nazgûller ana yola döndü, yol boyunca at sürdü ve Gandalf yerine Gríma Solucandil'i buldu (Gríma, Gandalf'ın Edoras'a uğradığını haber vermek üzere Saruman'a gidiyordu). Gríma, Saruman'ın Shire hakkında bildiklerini onlardan gizlediğini açığa vurdu; bu da büyücünün Sauron'a bağlılığının düzmece olduğunu kanıtladı.
 
-<53>Başka bir rivayete göre ise Saruman, Gandalf'ın kaçtığını yalnızca Nazgûller geldiğinde öğrendi. Bu rivayete göre Gandalf'tan af ve yardım dilemek üzereyken onu kaybolmuş buldu. Elindeki tehlikeden kurtulmak ve Sauron'un tek kulu olma ya da Yüzük'ü elde etme düşüncesine kapılarak Gandalf'ın hâlâ orada olduğunu ve az önce Shire'ın yerini söylemeye zorlandığını gösterdi. Nazgûller daha sonra Saruman'ın açıkladığından çok daha fazlasını bildiğini öğrendi. Shire'a giderken Nazgûller, Eriador'da büyücünün muhbirlerinden biriyle karşılaştı ve ondan Saruman tarafından hazırlanmış Shire'ın ayrıntılı haritalarını aldı. Casus'u artık Mordor'un hizmetinde olduğunu uyararak Shire'a geri gönderdiler (Koşan At Hanı'ndaki Dunlending).
+<53>Başka bir anlatıya göreyse Saruman, Gandalf'ın kaçtığını ancak Nazgûller geldiğinde öğrendi. Bu anlatıda Saruman, tam Gandalf'tan af ve yardım dilemek üzereyken onun gitmiş olduğunu gördü. Kapıdaki tehlikeyi savuşturmak için ve Sauron'un tek hizmetkârı olma ya da Yüzük'ü ele geçirme düşüncesinin cazibesine kapılarak, Gandalf hâlâ oradaymış ve Shire'ın yerini söylemeye az önce zorlanmış gibi davrandı. Nazgûller sonradan Saruman'ın açıkladığından çok daha fazlasını bildiğini öğrendi. Shire'a giderken Eriador'da büyücünün muhbirlerinden birine rastladılar ve ondan Saruman'ın hazırladığı ayrıntılı Shire haritalarını aldılar. Artık Mordor'un hizmetinde olduğu konusunda uyardıktan sonra casusu Bree'ye yolladılar (Sıçrayan Midilli Hanı'ndaki Dunlandlı).
 
 ![](saruman/8.jpg)
 
-#### Orthanc'tan düşerek ölen Saruman
+#### Filmlerde Saruman, Orthanc'tan düşerek ölürken
 
-<53>Her iki taraftan da merhamet görmeyeceğine inanarak (bu yanlış bir varsayımdı; Gandalf daha sonra ona af teklif edecekti) ve Sauron'un gözünde yükselmek için elinden kaçan fırsatı kaybettiğini düşünerek, Saruman tüm çabalarını Tek Yüzük'ü kendisi için elde etmeye yöneltti. Bu çabaların tümü hiçbir zaman tam olarak bilinmedi, ancak bunlar arasında Frodo Baggins'i Shire'dan kaçışında durdurmak için casuslar göndermek (Bree'deki Bill Ferny), Rohan'a doğrudan Orklar'la saldırmak ve Yüzük Kardeşliği'nin Rohan üzerinden Gondor'a gidebileceği olası güzergâhlara Sisli Dağlar'dan gelen Orklar eşliğinde Uruk-hai baskın grupları göndermek sayılabilir. Bu birliklerden biri Pippin ve Merry'yi esir aldı ve Boromir'i Hobitler'i korumaya çalışırken "pek çok kara tüylü okla" vurdu. Bu, Aragorn, Legolas ve Gimli'yi, nihayetinde Hornburg Muharebesi'ne ve Ağaçsakal önderliğindeki Entler tarafından Isengard'ın Yıkımı'na yol açan bir arayışa sürükledi; böylece Sauron en güçlü kullarından birini yitirdi ve Saruman'ın batıdaki korku saltanatı sona erdi.
+<53>Her iki taraftan da merhamet görmeyeceğine (yanlış bir varsayımdı bu, çünkü Gandalf sonradan onu bağışlamayı önerecekti) ve Sauron'un gözünde yükselme fırsatını yitirdiğine inanan Saruman, artık bütün çabasını Tek Yüzük'ü kendisi için ele geçirmeye verdi. Bu çabaların hepsi gün ışığına çıkmadı, ama aralarında Shire'dan kaçan Frodo Baggins'in yolunu kesmek üzere casuslar göndermek (Bree'deki Bill Eğrelti), orklarla Rohan'a açıktan açığa saldırmak ve Yüzük Kardeşliği'nin Gondor'a doğru giderken Rohan'da izleyebileceği yollara, yanlarında Dumanlı Dağlar'dan gelen orklar bulunan Uruk-hai akıncı birlikleri göndermek vardı. Bu birliklerden biri Pippin ile Merry'yi tutsak aldı ve hobbitleri savunmaya çalışan Boromir'i "kara tüylü pek çok okla" vurdu. Bunun üzerine Aragorn, Legolas ve Gimli bir arayışa çıktı; bu arayış sonunda Boruşehir Savaşı'na ve Ağaçsakal'ın önderliğindeki entlerin eliyle Isengard'ın Yıkılışı'na vardı. Böylece Sauron en güçlü hizmetkârlarından birini yitirdi, Saruman'ın batıdaki dehşet saltanatı da sona erdi.
 
-## Gücün Yıkımı
+## Gücünün Yıkılışı
 
 ![](saruman/9.jpg)
 
-#### Filmlerde Orthanc Kulesi'ndeki Saruman ve Gríma Yılantil
+#### Filmlerde Saruman ve Gríma Solucandil, Orthanc Kulesi'nde
 
-> *"Bir ahmak oldun, Saruman, ama yine de acınası bir hâlde. Hâlâ delillikten ve kötülükten geri dönüp işe yarar olabilirdin. Ama kalmayı ve eski planlarının kalıntılarını kemirmeyi seçiyorsun. O zaman kal! Ama seni uyarıyorum, bir daha kolayca çıkamazsın. Doğunun karanlık elleri seni almaya uzanmadıkça!"*
->> \- Beyaz Gandalf
+> *"Bir budalaya dönüştün Saruman, ama yine de acınacak hâldesin. Hâlâ budalalıktan ve kötülükten dönüp bir işe yarayabilirdin. Ama sen kalıp eski entrikalarının artıklarını kemirmeyi seçiyorsun. Kal öyleyse! Ama seni uyarıyorum, bir daha kolay kolay çıkamayacaksın. Doğunun karanlık elleri seni almak için uzanmadıkça!"*
+>> \- Ak Gandalf
 
-<53>Entler'in Isengard'ı yıkmasının ardından Saruman kendini Orthanc'a hapsedilmiş ve hizmetçileri dağıtılmış ya da öldürülmüş buldu. Théoden, Gandalf, Aragorn ve Kardeşliğin kalan üyelerinin gelişinin ardından Saruman, Théoden ve Gandalf'ı kötülüğe çekmeye yönelik son ve başarısız bir girişimde bulundu. İkincisi Saruman'a kurtuluş için bir fırsat sundu; bu fırsatın bedeli asasını ve Orthanc'ın Anahtarları'nı rehin olarak teslim etmekti. Saruman bir an için tereddüt etti, ancak sonunda gurur, öfke, kıskançlık, korku ve nefret üstün geldi ve kurtuluş fırsatını reddetti.
+<53>Entlerin Isengard'ı yıkmasının ardından Saruman kendini Orthanc'a hapsolmuş, hizmetkârlarını da dağılmış ya da öldürülmüş buldu. Théoden, Gandalf, Aragorn ve Kardeşlik'in geri kalan üyeleri geldikten sonra, Théoden ile Gandalf'ı kötülüğün safına çekmek için son bir girişimde bulundu, ama başarısız oldu. Bunun üzerine Gandalf ona bir kurtuluş fırsatı sundu; bunun için asasını ve Orthanc'ın Anahtarları'nı güvence olarak teslim etmesi gerekiyordu. Saruman bir an duraksadı, ama sonunda gurur, öfke, haset, korku ve nefret ağır bastı ve kurtuluş fırsatını geri çevirdi.
 
-<53>Beyaz olarak ve İstari'nin başı sıfatıyla ölümden dönen Gandalf, Saruman'ı düzenden kovdu ve asasını kırdı. Saruman, Orthanc'ın palantírini de yitirdi; Gríma Yılantil, Saruman'ı mı yoksa Gandalf'ı mı daha çok nefret ettiğine karar veremeyerek onu balkandan fırlattı ve ikisine de isabet etmedi.
+<53>Ak Büyücü ve Istari'nin başı olarak Saruman'ın yerini almak üzere ölümden dönmüş olan Gandalf, onu tarikattan kovdu ve asasını kırdı. Saruman, Orthanc'ın palantírini de yitirdi: Saruman'dan mı yoksa Gandalf'tan mı daha çok nefret ettiğine karar veremeyen Gríma Solucandil onu yüksek bir pencereden fırlattı ve ikisini de vuramadı.
 
 ## Son Düşüş
 
 ![](saruman/10.jpg)
 
-#### Orta Dünya'nın Koruyucuları'nda göründüğü hâliyle Saruman
+#### Saruman'ın Guardians of Middle-earth'teki görünümü
 
-<53>Yüzük Savaşı'nın son aşamalarından dışlanan Saruman, Orthanc'ın Anahtarları'nı teslim etme koşulunu yerine getirdikten sonra onu esir tutan Entleri ikna etmeyi başardı ve Isengard'ı terk etmesine izin verildi. Ardından müttefiki Lotho Sackville-Baggins'in denetim altına aldığı Shire'a gitti. Son günlerini, Bywater Muharebesi'nde devrilene dek Hobbiton'da Scharky (Ork dilinde sharkû'dan, "yaşlı adam" anlamına gelir) olarak tanınan küçük çaplı bir suç örgütünün başı olarak geçirdi. Bu muharebenin ardından Frodo, Saruman'la yüzleşti ve onu Shire'dan sürgün etti; ancak ayrılmadan önce Gríma Yılantil, Saruman'ı bizzat Beutelsend'in kapısında bir hançerle boğazını keserek öldürdü.
+<53>Yüzük Savaşı'nın son evrelerinin dışında kalan Saruman, Orthanc'ın Anahtarları'nı teslim etme koşulunu yerine getirdikten sonra, kendisini tutsak tutan entleri Isengard'dan ayrılmasına izin vermeye sonunda ikna etti. Ardından müttefiki Lotho Torbaköylü Baggins'in denetim altına aldığı Shire'a gitti. Son günlerini, Subaşı Savaşı'nda devrilene dek Hobbitköy'de, Sharkey adıyla tanınan (Orkçada "yaşlı adam" anlamına gelen sharkû sözcüğünden) küçük çaplı bir suç şefi olarak geçirdi. Bu savaşın ardından Frodo, Saruman'ın karşısına çıktı ve onu Shire'dan sürgün etti; ama Saruman oradan ayrılamadan Gríma Solucandil, tam da Çıkın Çıkmazı'nın eşiğinde, boğazını hançerle keserek onu öldürdü.
 
-## Miras
+## Mirası
 
 ![](saruman/11.jpg)
 
-<53>Orthanc'tan ayrılmasının ardından Kral Elessar, kuleyi düzene sokmak niyetiyle içeri girdi. İçeride Elessar'ın adamları, Saruman'ın Kral Théoden'den dolandırarak elde ettiği pek çok hazine buldu. Yalnızca Gimli'nin yardımıyla bulunabilen gizli bir dolap vardı; içinde, Isildur'un Gladden Ovası'nda yok olmasıyla birlikte sonsuza dek kaybolduğu düşünülen özgün Elendilmir ile bir zamanlar Tek Yüzük'ü taşıdığı varsayılan altın bir zincir bulunuyordu.
+<53>Saruman Orthanc'tan ayrıldıktan sonra Kral Elessar, kuleyi yeniden düzene sokmak amacıyla içeri girdi. Elessar'ın adamları içeride, Saruman'ın Kral Théoden'i dolandırarak elde ettiği pek çok hazine buldu. Ancak Gimli'nin yardımıyla bulunabilen gizli bir dolap da vardı; içinde, Isildur Ferah Çayırlar'da can verdiğinde sonsuza dek yitirildiği sanılan özgün Elendilmir ile bir zamanlar Tek Yüzük'ü taşıdığı varsayılan altın bir zincir bulunuyordu.
 
-## Kader
+## Akıbeti
 
 ![](saruman/12.jpg)
 
-<53>Maia olan Saruman gerçekten ölmedi. Ruhu, Númenor'un Çöküşü'nün ardından efendisi Sauron'unkine benzer biçimde bedeninden ayrıldı. Bedensiz bir ruh olarak Mandos'un Salonları'na çağrılması gerekirdi, ancak hikâye, geri dönmesinin engellendiğini ima etmektedir. Tolkien, ruhunun çıplak, güçsüz ve avare bir şekilde ortalıkta kaldığını ve bir daha Orta Dünya'ya dönmediğini belirtmiştir:
+<53>Bir Maia olduğu için Saruman gerçek anlamda ölmedi. Ruhu, tıpkı Númenor'un Çöküşü'nden sonra efendisi Sauron'unki gibi bedeninden ayrıldı. Bedensiz bir ruh olarak Mandos'un Salonları'na çağrılması gerekirdi, ama anlatı, dönüşünün engellendiğini ima eder. Tolkien, ruhunun çıplak, güçsüz ve başıboş kaldığını, bir daha da Orta Dünya'ya dönmediğini belirtmiştir:
 
-> *"Oysa Curunír devrildi ve tamamen alçaltıldı, sonunda ezilmiş bir kölenin eliyle yok oldu; ve ruhu her nereye kader tayin ettiyse oraya gitti, ve Orta Dünya'ya, çıplak ya da cisimleşmiş olarak, bir daha dönmedi."*
->> \- Saruman'ın kaderi
+> *"Oysa Curunír alaşağı edildi, tümüyle alçaltıldı ve sonunda ezilen bir kölenin eliyle can verdi; ruhu da gitmeye mahkûm olduğu yer neresiyse oraya gitti ve ister çıplak ister bedene bürünmüş olsun, Orta Dünya'ya bir daha asla dönmedi."*
+>> \- Saruman'ın akıbeti
 
-# İsimler
+# Adlar
 
 ---
 
-- **Curumo**, Saruman'ın Quenya adı. Tengwar yazımı aU7Ut^ olup IPA telaffuzu ['kurumo]'dur. Curumo "Yetenekli Adam" ya da "Kurnaz Kişi" anlamına gelir.
+- **Curumo**, Saruman'ın Quenya dilindeki adıdır. IPA ile söylenişi ['kurumo] şeklindedir. Curumo, "Hünerli Adam" ya da "Kurnaz Kişi" anlamına gelir.
 
-- **Curunír**, Saruman'ın Sindarin adı. Yaklaşık olarak "yetenekli adam" şeklinde çevrilir. Curunír, Büyücülerin lideri olarak Saruman'a verilen özgün isimdir. Yüzük Savaşı döneminde bu isim daha az bilinir hâle gelmiş ve Elfler arasında bile nadiren kullanılır olmuştu; hatta Elfler bile onu yalnızca önderlerine karşı kullanıyordu.
+- **Curunír**, Saruman'ın Sindarin dilindeki adıdır. Kabaca "hünerli adam" diye çevrilebilir. Curunír, büyücülerin önderi olarak Saruman'a verilen ilk addı. Yüzük Savaşı sıralarında bu ad daha az biliniyor, elfler dışında nadiren kullanılıyordu; elfler arasında bile önderleri dışında pek kullanan yoktu.
 
-- **Saruman**, Gandalf, Rohan'daki İnsanlar ve diğer pek çok yerdeki İnsanlar tarafından bu şekilde anılırdı.
+- **Saruman**, Gandalf'ın, Rohan'daki insanların ve diğer yerlerin çoğundaki insanların onun için kullandığı addır.
 
-- **Sharku**, Uruk-hailerinin ona verdiği, Kara Dil'de "Yaşlı Adam" anlamına gelen addır.
+- **Sharkû**, kendi Uruk-hai'sinin ona verdiği, Kara Lisan'da "Yaşlı Adam" anlamına gelen addır.
 
-- **Scharky**, sözcüğün daha sonra Shire'daki Haydutlar tarafından "Sharku"dan türetilerek kullanılan biçimidir.
+- **Sharkey**, sözcüğün "Sharkû"dan türeyen ve sonradan Shire'daki haydutlarca kullanılan biçimidir.
 
 # Güçler ve Yetenekler
 
@@ -129,6 +129,6 @@
 
 ![](saruman/13.jpg)
 
-<53>Saruman'ın Büyücülerin başı ve Beyaz Konsey'in (Gandalf'tan önce) reisi olarak konumu, ona çeşitli güçlerden oluşan bir cephane sağladı. Sonunda Beyaz Gandalf tarafından yenilgiye uğratılacak olsa da Saruman, gücünün zirvesinde gerçekten son derece yetkiliydi ve Gri Gandalf'ı hapsedebilmişti. Gandalf, Saruman'ı büyük bilgi, kurnazlık ve beceriye sahip biri olarak nitelendirdi. Kendi Uruk-haileri üretmek yetisine sahipti; ister iki bacak üzerinde yürüsün ister kuş olsun, yakayı ele vermekten kaçınan pek çok casusunun vardı. Yüzük bilgisi ve mekanik konusunda son derece bilgiliydi; bu bilgisi sayesinde Helm Geçidi'nin surlarını yıkabilecek ve bir Enti diri diri yakabilecek büyük demirhane ocakları ve patlayıcılar inşa edebildi. Ne yazık ki Saruman'ın Güç Yüzükleri hakkındaki kapsamlı bilgisi, çöküşüne yol açan nedenlerden biriydi; zira yüzüklerin gücüne, özellikle de Tek Yüzük'e büyülenip takıntılı hâle geldi.
+<53>Saruman'ın büyücülerin başı ve (Gandalf'tan önce) Ak Divan'ın önderi olması, ona çeşitli güçlere erişme olanağı verdi. Sonunda Ak Gandalf'a yenilecek olsa da Saruman, gücünün doruğundayken gerçekten çok kudretliydi ve Gri Gandalf'ı hapsetmeyi başarmıştı. Gandalf onu büyük bilgi, kurnazlık ve hüner sahibi biri olarak tanımlamıştı. Kendi Uruk-hai'sini yetiştirebiliyordu; kimi iki ayak üzerinde yürüyen, kimi kuş olan, yakayı ele vermeyen pek çok casusu vardı. Yüzük ilminde ve mekanikte son derece bilgiliydi; bu bilgi ona büyük demirhaneler kurma, Miğfer Dibi'nin surlarında gedik açabilecek ve bir enti yakarak öldürebilecek patlayıcılar yapma olanağı verdi. Ne yazık ki Saruman'ın Güç Yüzükleri hakkındaki kapsamlı bilgisi, çöküşüne yol açan nedenlerden biriydi; çünkü yüzüklerin, özellikle de Tek Yüzük'ün gücüne tutuldu.
 
-<53>Büyü konusunda son derece yetkin olan Saruman bir keresinde Merry ve Pippin'i kaçıran Orklara hız ve güç veren, aynı zamanda Aragorn, Legolas ve Gimli'yi frenleyen bir büyü gösterdi. Saruman'ın açık ara en büyük gücü (ve Isengard'ın çöküşünden sonra elinde tutabildiği tek güç) ise sözdü. Yalnızca konuşarak, en mutlak güçlüler hariç herkesi kendi iradesine boyun eğdirme yeteneğine sahipmiş gibi görünüyordu. Isengard yıkılmış ve Saruman'ın ihaneti açığa çıkmış olsa bile Gandalf son derece dikkatli olmak zorundaydı; zira Saruman sesiyle neredeyse herkesi avucuna alabilirdi ve onun iradesine karşı koyabilenler çok azdı. Gandalf, Saruman'la yüzleştiğinde bu güce kapılmadı; gruptaki bazı kişileri büyülemeye çalışırken diğerlerini planlarının dışında bıraktığı için herkesi aynı anda tuzağa düşüremedi. Ancak bu durumda bile yalnızca Gandalf'ın tamamen etkilenmeden kaldığı söylenmektedir. Aragorn bu dönemde, o aşamada bile Gandalf, Elrond ve Galadriel'in dışında pek azının onun sesine direnebileceğini belirtti. Saruman daha sonra Ağaçsakal'ı kendisini serbest bırakmaya ikna ederek ikna gücünü Orthanc'tan kaçmak için kullandı.
+<53>Büyüde de ustaydı; sergilediği büyülerden biri, Merry ile Pippin'i kaçıran orklara hız ve güç verirken Aragorn, Legolas ve Gimli'yi engelliyordu. Ne var ki Saruman'ın açık ara en büyük gücü (ve Isengard'ın düşüşünden sonra elinde tutabildiği tek güç) sözdü. En güçlüleri dışında her zihni, yalnızca konuşarak kendi iradesine boyun eğdirebiliyor gibiydi. Isengard yıkılmış, Saruman'ın ihaneti ortaya çıkmışken bile Gandalf çok dikkatli olmak zorundaydı; çünkü Saruman sesinin gücüyle neredeyse herkesi ağına düşürebilirdi ve onun iradesiyle baş edebilecek çok az kişi vardı. Gandalf, Saruman'ın karşısına çıktığında bu gücün etkisine girmedi; Saruman topluluktan bazılarını büyülemeye çalışırken diğerlerini planlarının dışında bıraktığı için herkesi aynı anda ağına düşüremedi. Yine de bu durumda bile hiç kimsenin etkilenmeden kalmadığı söylenir; gerçi Gandalf sonunda yalnızca gülmüştür. Aragorn bu sırada, Gandalf, Elrond ve Galadriel dışında pek az kişinin, o noktada bile, onun sesine karşı koyabileceğini söyledi. Saruman sonradan ikna gücünü Orthanc'tan kaçmak için kullandı ve Ağaçsakal'ı kendisini bırakmaya razı etti.

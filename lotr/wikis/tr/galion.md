@@ -2,13 +2,13 @@
 
 #### Hobbit filminde görüldüğü hâliyle Galion
 
-<53>**Galion**, kuzey Kuyutorman'daki Ormanlık Diyar'ın Nandor soyundan gelen bir Orman Elfiydi.
+<53>**Galion**, Kuzey Kuyutorman'daki Orman Diyarı'nın Nandorin kökenli Orman Elflerinden biriydi.
 
 # Tarihçe
 ---
 
-<53>Galion, Kral Thranduil'in kâhyasıydı ve muhtemelen onun birçok hizmetkârından biriydi. Boş fıçıları yeraltı nehrinden Uzun Göl'den Gölkent'e göndermekle görevliydi. Şarabına çok düşkündü.
+<53>Galion, Kral Thranduil'in kâhyasıydı ve muhtemelen onun birçok hizmetkârından biriydi. Boş fıçıları, Orman Nehri üzerinden Uzun Göl'deki Göl Kasabası'na ulaşan yeraltı nehrine bırakıp göndermekle görevliydi. Şarabına çok düşkündü.
 
-<53>Ü.Ç. 2941'de, muhafız yüzbaşısıyla içki içtikten sonra uyuyakalıp farkında olmadan Bilbo Baggins ile karşılaştı; bu durum hobbitin anahtarları çalmasına ve Thorin ve Kafilesi'ni hapishaneden serbest bırakmasına olanak tanıdı.
+<53>Üçüncü Çağ'ın 2941 yılında, muhafız komutanıyla içki içip uyuyakaldıktan sonra farkında olmadan Bilbo Baggins'le karşılaştı; böylece hobbit, anahtarları çalıp Thorin ve Ortakları'nı hapisten kurtarabildi.
 
 <53>Kendi geçmişi hakkında hiçbir şey anlatılmamaktadır.

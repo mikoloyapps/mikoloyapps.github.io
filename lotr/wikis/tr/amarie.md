@@ -5,7 +5,7 @@
 # Tarihçe
 ---
 
-<53>Amarië, aşkı Finrod'u Orta Dünya'ya yaptığı yolculukta takip etmedi. Finrod ile nişanlıydılar ancak Finrod, Orta Dünya'da bulunduğu süre boyunca hiç evlenmedi. Leithian Destanı'nda, Finrod'un kısa süre sonra Valinor'da hayata dönmesine izin verildiği ve "artık Amarië ile birlikte yaşadığı" belirtilir; bu yüzden muhtemelen daha sonra evlenmişlerdir ancak Silmarillion'da böyle bir bilgi bulunmamaktadır.
+<53>Amarië, sevgilisi Finrod'un peşinden Orta Dünya'ya gitmedi. Finrod onu seviyordu ancak Orta Dünya'da bulunduğu süre boyunca hiç evlenmedi. Leithian Ezgisi'nde, Finrod'un kısa süre sonra Valinor'da hayata dönmesine izin verildiği ve "artık Amarië ile birlikte yaşadığı" belirtilir; bu yüzden muhtemelen daha sonra evlenmişlerdir ancak Silmarillion'da böyle bir bilgi bulunmamaktadır.
 
 ![](amarie/2.jpg)
 
@@ -15,4 +15,4 @@
 
 ---
 
-<53>Amarië isminin anlamı belirsizdir. İsminin Quenya dilinde "ev" anlamına gelen már kelimesinden türetilmiş olması muhtemeldir; bu belki de Aman'daki evine bir atıftır. Ayrıca isminin Quenya dilinde "iyi" anlamına gelen mára kelimesi ile dişil bir ek olan ien ekinden türetilmiş olması da mümkündür.
+<53>Amarië isminin anlamı belirsizdir. İsmi, Quenya dilinde "ev" anlamına gelen már kelimesinden türemiş olabilir; bu belki de Aman'daki evine bir atıftır. İsminin, Quenya dilinde "iyi" anlamına gelen mára kelimesi ile dişil bir ek olan ien'den türemiş olması da mümkündür.

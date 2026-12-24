@@ -1,22 +1,22 @@
 ![](deagol/1.jpg)
 
-<53>**Déagol**, ayrıca **Nahald** olarak da bilinir; Gladden Tarlaları'ndan bir Stoor-hobitti. Déagol, Yüzük'ü keşfedene kadar Sméagol'un kuzeni ve en iyi arkadaşıydı.
+<53>**Déagol**, diğer adıyla **Nahald**, Ferah Çayırlar'da yaşayan bir Stoor hobbitiydi. Yüzük'ü bulana kadar Sméagol'un hem kuzeni hem de en iyi arkadaşıydı.
 
 # Tarihçe
 ---
 
-<53>Déagol, Ü.Ç. 2400 ile Ü.Ç. 2430 arasında bir zamanda doğdu. Déagol ve Sméagol görünüşe göre bir Anaerkil aile yapısı altında geniş bir ailede yaşıyorlardı. Kuzeni Sméagol ile birlikte Gladden ırmağında (Anduin'in bir kolu) Yüzük'ü bulduğunda, Isildur'dan sonra Tek Yüzük'ün üçüncü taşıyıcısı oldu. Ü.Ç. 2463'te Sméagol'un doğum gününde balığa gittiler (daha doğrusu Déagol balık tutarken Sméagol toprakta kazdı) ve büyük bir balık Déagol'u suyun altına çekti. İşte o zaman, nehir yatağına yarı gömülü halde Tek Yüzük'ü keşfetti. Sméagol Yüzük'ü gördüğünde, büyük bir arzuyla ona baktı ve ardından doğum günü için onu kendisine vermesini istedi. Kuzeni reddettiğinde, Sméagol öfkelendi ve Déagol'u boğarak öldürdü; cesedini sakladı ve ceset asla bulunamadı. Bu eylem Gollum'u hayatının geri kalanında rahatsız etti.
+<53>Déagol ve Sméagol, görünüşe bakılırsa, başında bir kadın reisin bulunduğu geniş bir ailede yaşıyorlardı. Déagol, kuzeni Sméagol ile birlikte gittiği Ferah Çayırlar'da (Anduin'in kıyısındaki bataklıklar) Tek Yüzük'ü bulunca, Isildur'dan sonra Yüzük'ün üçüncü taşıyıcısı oldu. Üçüncü Çağ'ın 2463 yılında, Sméagol'un doğum gününde balığa gittiler (daha doğrusu Déagol balık tutarken Sméagol toprağı kazıyordu) ve büyük bir balık Déagol'u suyun altına çekti. Déagol, nehir yatağına yarı gömülü haldeki Tek Yüzük'ü işte o zaman buldu. Sméagol Yüzük'ü görünce ona büyük bir arzuyla baktı, ardından doğum günü hediyesi olarak kendisine verilmesini istedi. Kuzeni bunu reddedince Sméagol öfkeden deliye döndü ve Déagol'u boğarak öldürdü; cesedini sakladı ve ceset asla bulunamadı. Bu olay, hayatının sonuna kadar Gollum'un peşini bırakmadı.
 
 ![](deagol/2.jpg)
 
-#### Yüzüklerin Efendisi'nde Deagol olarak Thomas Robins ve Smeagol olarak Andy Serkis
+#### Yüzüklerin Efendisi'nde Déagol rolünde Thomas Robins ve Sméagol rolünde Andy Serkis
 
-<53>Yüzük taşıyıcıları arasında Déagol onu en kısa toplam süre taşıdı; sadece birkaç dakikadan fazla olmayan bir süre elinde tuttu. Buna karşılık, bir sonraki en kısa taşıyıcı Samwise Gamgee tam bir gün taşıdı ve diğer tüm Yüzük taşıyıcıları en az bir yıl ellerinde tuttular. Déagol ayrıca Yüzük'ü hiç kullanmayan tek Yüzük taşıyıcısıydı; diğerlerinin hepsi görünmezlik armağanını en az bir kez kullandılar.
+<53>Yüzük'ü taşıyanlar arasında onu toplamda en kısa süre taşıyan Déagol'du; Yüzük onun elinde birkaç dakikadan fazla kalmadı. Buna karşılık, en kısa süre taşıyanlar arasında ikinci sırada gelen Samwise Gamgee onu tam bir gün taşıdı; diğer bütün Yüzük Taşıyıcıları ise en az bir yıl ellerinde tuttular. Déagol ayrıca Yüzük'ü hiç kullanmamış tek Yüzük Taşıyıcısı'ydı; Sauron dışında diğerlerinin hepsi, Yüzük'ün görünmezlik armağanından en az bir kez yararlandı.
 
-<53>Yüzük'ün Déagol'u onu saklamak isteyecek şekilde zaten etkilemiş olması mümkündü; bu da onu Sméagol'a vermek istememesini açıklıyordu.
+<53>Yüzük, Déagol'u daha o anda kendisini elinde tutmak isteyecek şekilde etkilemiş olabilir; bu da Déagol'un onu Sméagol'a vermeye neden yanaşmadığını açıklar.
 
 # Etimoloji
 
 ---
 
-<53>Déagol aslında karakterin Westron adı Nahald'ın Eski İngilizce çevirisidir. Her iki isim de "Saklamaya yatkın" veya "ketum" anlamını taşır.
+<53>Déagol aslında karakterin Kuzey dilindeki adı olan Nahald'ın Eski İngilizce çevirisidir. Her iki ad da "saklamaya yatkın" veya "ketum" anlamını taşır.

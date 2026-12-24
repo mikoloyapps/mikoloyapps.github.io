@@ -1,15 +1,16 @@
 ![](glorfindel/1.jpg)
 
-> *"Glorfindel uzun boylu ve dikti; saçları parlayan altın rengindeydi, yüzü güzel, genç, korkusuz ve neşe doluydu; gözleri parlak ve berraktı, sesi ise müzik gibiydi; alnına bilgelik konmuştu ve elinde güç vardı."* >> \- Yüzük Kardeşliği
+> *"Glorfindel uzun boylu ve dimdikti; saçları ışıl ışıl altın rengindeydi, yüzü güzel, genç, korkusuz ve neşe doluydu; gözleri parlak ve keskindi, sesi müzik gibiydi; alnında bilgelik, elinde kuvvet vardı."* 
+>> \- Yüzük Kardeşliği
 
-<53>**Glorfindel**, Elflerin en kudretlileri arasındaydı ve bir zamanlar Gondolin'deki Altın Çiçek Hanesi'nin beyiydi. Birinci Çağ'daki ölümünden sonra, bir elçi olarak görev yapmak üzere Valar tarafından yeniden bedenlendirildi ve binlerce yıl sonra Orta Dünya'ya geri döndü.
+<53>**Glorfindel**, elflerin en kudretlilerinden biriydi ve bir zamanlar Gondolin'deki Altın Çiçek Hanesi'nin beyiydi. Birinci Çağ'daki ölümünden sonra, elçi olarak görev yapması için Valar tarafından yeniden bedenlendirildi ve binlerce yıl sonra Orta Dünya'ya geri döndü.
 
 # Tarihçe
 ---
 
-## **Ağaçlar Yılları**
+## **Ağaçların Yılları**
 
-<53>Glorfindel, Valinor'un Öğle Vakti sırasında bir zamanda Tirion'da doğdu ve bir prensler hanedanından geliyordu. Noldor'un Kaçışı sırasında Fingolfin Hanesi'ni takip etti ancak Alqualondë'deki Akraba Kıyımı'nda yer almadı.
+<53>Glorfindel, Valinor'daki Noldor'dan biriydi ve bir prensler hanedanından geliyordu. Noldor'un Kaçışı sırasında Fingolfin Hanedanı'nın peşinden gitti, ancak Alqualondë Akraba Kıyımı'na katılmadı.
 
 ## **Birinci Çağ**
 
@@ -17,11 +18,11 @@
 
 #### Glorfindel'in sancağı
 
-<53>Sürgünde Glorfindel, Fingolfin Hanesi'ni takip ettiği için Lammoth Savaşı'nda savaştı ve Dagor Aglareb'de Turgon'un ordusunda yer aldı. Savaştan sonra Turgon'u takip ederek Gondolin'e gitti ve burada Altın Çiçek Hanesi'nin Beyi ve Kral'ın kaptanlarından biri olarak atandı. Gondolin halkı (Gondolindrim) tarafından çok sevilen ve popüler biriydi.
+<53>Sürgünde Glorfindel, Fingolfin Hanedanı'nın peşinden gittiği için Lammoth Savaşı'nda çarpıştı, Dagor Aglareb'de ise Turgon'un ordusunda yer aldı. Savaştan sonra Turgon'un ardından Gondolin'e gitti ve burada Altın Çiçek Hanesi'nin Beyi ve Kral'ın komutanlarından biri yapıldı. Gondolindrim arasında gözde ve çok sevilen biriydi.
 
-<53>Aredhel, Fëanor'un Oğulları'nı aramak için Gondolin'den ayrılmak istediğinde Turgon; Glorfindel, Ecthelion ve Egalmoth'u onun muhafızları olarak görevlendirdi. Doriath'a girişleri engellendi ve bunun yerine kuzeye döndüler; burada muhafızlar Nan Dungortheb yakınlarında Aredhel'i kaybetti. Daha sonra o olmadan Gondolin'e döndüler.
+<53>Aredhel, Fëanor'un Oğulları'nı aramak için Gondolin'den ayrılmak istediğinde Turgon, ona eşlik etmeleri için Glorfindel, Ecthelion ve Egalmoth'u görevlendirdi. Doriath'a girmelerine izin verilmedi; bunun üzerine kuzeye yöneldiler ve muhafızlar Nan Dungortheb yakınlarında Aredhel'i kaybetti. Daha sonra Gondolin'e onsuz döndüler.
 
-<53>Kral Turgon ile birlikte Glorfindel, Sirion Geçidi'ne doğru geri çekilirken Kral'ın yan kollarını tutarak Nírnaeth Arnoediad'da savaştı.
+<53>Glorfindel, Kral Turgon'la birlikte Nírnaeth Arnoediad'da savaştı ve Sirion Geçidi'ne doğru geri çekilirlerken Kral'ın yan kanatlarını savundu.
 
 ## Gondolin'in Düşüşü
 
@@ -29,27 +30,28 @@
 
 #### Glorfindel ve Ecthelion
 
-<53>B.Ç. 510 yılında Melkor'un güçleri, Maeglin'in ihanetinin yardımıyla Gondolin'e saldırdı. Glorfindel ve takipçilerinin sonuncusu, düşmanları pusuya düşürmek amacıyla Büyük Pazaryeri'ni Orklara karşı savundu. Ancak kendileri pusuya düşürüldü ve bir Ejderha gelene kadar savaştılar. Glorfindel ve halkı yollarını yarıp çıktılar ancak Orklar tarafından takip edildiler. Liderleri Salgant'ın emirlerine karşı gelen Arp Hanesi yardıma yetişti. Altın Çiçek Hanesi, Saray Meydanı'nda yeniden toplandı ve savaşan son hanelerden biri oldu.
+<53>Birinci Çağ'ın 510 yılında Melkor'un kuvvetleri, Maeglin'in ihanetinin yardımıyla Gondolin'e saldırdı. Glorfindel ile maiyetinden son kalanlar, düşmanı pusuya düşürmek amacıyla Büyük Pazar'ı orklara karşı savundu. Ancak kendileri pusuya düştüler ve bir ateş ejderhası gelene dek savaştılar. Glorfindel ile halkı düşmanı yararak oradan çıktı, ama orklar peşlerine düştü. Hilekâr beyleri Salgant'a karşı gelen Arp Hanesi yardıma yetişti. Altın Çiçek Hanesi, Saray Meydanı'nda yeniden toplandı ve savaşan son hanelerden biri oldu.
 
-<53>Glorfindel, Egalmoth gelene ve Ecthelion, Gothmog ile yaptığı savaş sırasında katledilene kadar Meydan'ı savunmada Tuor'a katıldı. Kral Turgon da katledildiğinde, Gondolindrim Idril'in Gizli Yolu'ndan kaçtı; Glorfindel artçıyı yiğitçe tuttu ve orada takipçilerinin daha fazlasını kaybetti.
+<53>Glorfindel, Meydan'ın savunmasında Tuor'a katıldı; Egalmoth gelene ve Ecthelion, Gothmog'la dövüşürken öldürülene dek orada savaştı. Kral Turgon da öldürülünce Gondolindrim, Idril'in Gizli Yolu'ndan kaçtı; Glorfindel yiğitçe arkayı tuttu ve orada maiyetinden daha da çok kişiyi kaybetti.
 
 ![](glorfindel/4.jpg)
 
 #### Glorfindel ve Balrog
 
-<53>Cirith Thoronath üzerinden kaçışlarını yaparken, Balroglar'dan biri mültecilerin üzerine geldi. Takipçileri uzaktan izlerken Glorfindel, Balrog ile yüzleşmek için öne fırladı. Kendisini Balrog'un kırbaç ve pençelerinden korudu ve onun demir miğferini yarmayı başardı. Son anda Balrog'un karnını deldi ve yaratık uçuruma doğru geriye düştü; ancak düşerken Glorfindel'i saçından yakaladı ve ikisi de derin uçuruma düştüler. Bedeni daha sonra, Glorfindel'in parçalanmış bedenini kurtarmak için uçuruma uçan Kartallar Kralı Thorondor tarafından yukarı taşındı ve onu Gondolin'i çevreleyen Dağların kayalıklarının tepesine gömen halkına geri verdi. Kayalık konumuna rağmen mezarının üzerinde sarı çiçeklerin (muhtemelen kırlangıçotu) yetiştiği söylenirdi.
+<53>Cirith Thoronath üzerinden kaçarlarken Balroglardan biri mültecilerin karşısına çıktı. Maiyeti uzaktan izlerken Glorfindel, Balrog'la yüzleşmek için ileri atıldı. Kendini Balrog'un kırbacına ve pençelerine karşı savundu ve onun demir miğferini yarmayı başardı. Son anda Balrog'un karnını deldi ve Balrog kayalıktan geriye doğru düştü; ancak düşerken Glorfindel'i saçından yakaladı ve ikisi birden derin uçuruma yuvarlandı. Daha sonra Kartalların Kralı Thorondor, Glorfindel'in parçalanmış bedenini kurtarmak için uçuruma indi, onu yukarı taşıdı ve halkına geri verdi; halkı da onu Gondolin'i çevreleyen dağların yüksek kayalıklarına gömdü. Kayalık bir yerde olmasına rağmen mezar höyüğünün üzerinde sarı çiçeklerin (belki de kırlangıçotu) yetiştiği söylenirdi.
+
 
 ## **İkinci Çağ**
 
 ## Orta Dünya'ya Dönüş
 
-<53>Glorfindel'in ruhu kısa bir süre kalacağı Mandos'un Salonları'na gitti. Gondolin'in Düşüşü'nde pek çok Elfi kurtaran asil eylemleri nedeniyle yeniden bedenlendirildi ve Valinor'da yaşadı.
+<53>Glorfindel'in ruhu Mandos'un Salonları'na gitti ve orada kısa bir süre kaldı. Gondolin'in Düşüşü'nde pek çok elfi kurtaran soylu davranışları sayesinde yeniden bedenlendirildi ve Valinor'da yaşadı.
 
-<53>Yıllar sonra, İ.Ç. 1600'de Manwë onu Valar'ın bir elçisi olarak Orta Dünya'ya geri gönderdi ve ona neredeyse Maiar kadar güçlü yetkiler bahşetti.
+<53>Uzun yıllar sonra, İkinci Çağ'ın 1600 yılında Manwë onu Valar'ın elçisi olarak Orta Dünya'ya geri gönderdi ve ona neredeyse Maiar'ınkiler kadar büyük güçler bahşetti.
 
 ## **Üçüncü Çağ**
 
-<53>Glorfindel'in bir süre Gil-galad, Círdan ve Tuor ile Idril'in soyundan gelen Elrond gibi diğer asil Elflerle birlikte Lindon'da kalmış olması muhtemeldir. Ancak Üçüncü Çağ'ın ortalarında Ayrıkvadi'de yaşıyordu.
+<53>Glorfindel'in İkinci Çağ'da bir süre Gil-galad, Círdan ve (Tuor ile Idril'in soyundan gelen) Elrond gibi diğer soylu elflerle birlikte Lindon'da kalmış olması mümkündür. Ancak Üçüncü Çağ'ın ortalarına gelindiğinde Ayrıkvadi'de yaşıyordu.
 
 ![](glorfindel/5.jpg)
 
@@ -57,27 +59,27 @@
 
 ## Fornost Savaşı
 
-> *"Onu takip etmeyin! Bu topraklara geri dönmeyecek. Felaketi henüz uzakta ve düşüşü bir insanın elinden olmayacak."*
+> *"Onun peşine düşmeyin! Bu topraklara geri dönmeyecek. Sonu henüz çok uzakta ve o, bir adamın eliyle düşmeyecek."*
 >> \- Glorfindel'in Cadı Kral hakkındaki kehaneti
 
-<53>Fornost Savaşı'nda Glorfindel, Angmar'ın Cadı Kralı ve ordusuna karşı gidişatı değiştirdi. Savaş bittikten ve Cadı Kral kaçtıktan sonra, hiçbir ölümlü insanın Cadı Kral'ı asla yok edemeyeceğini öngören kişi Glorfindel'di. Bu öngörü, bin yıl sonra Pelennor Çayırları Savaşı'nda Rohanlı Éowyn ve bir hobbit olan Meriadoc Brandybuck'ın Cadı Kral'ı öldürmesiyle gerçekleşti.
+<53>Fornost Savaşı'nda Glorfindel, dengeyi Angmar'ın Cadı Kralı ile ordusunun aleyhine çevirdi. Savaş bitip Cadı Kral kaçtıktan sonra, hiçbir ölümlü adamın Cadı Kral'ı asla yok edemeyeceğini öngören de Glorfindel oldu. Bu öngörü bin yıl sonra Pelennor Çayırları Savaşı'nda, Rohanlı Éowyn ile bir hobbit olan Meriadoc Brandybuck'ın Cadı Kral'ı öldürmesiyle gerçekleşti.
 
 ## Yüzük Savaşı
 
-> *"Aşağıda birdenbire gölgelerin içinde parlayan, hızla koşan beyaz bir at belirdi. Alacakaranlıkta başlık takımı, sanki canlı yıldızlar gibi mücevherlerle süslenmişçesine parlıyor ve ışıldıyordu. Binicinin pelerini arkasından süzülüyor ve kukuletası geriye atılmıştı; altın rengi saçları hızının rüzgarında parıldayarak dalgalanıyordu.... Sanki ince bir tülün arkasındanmış gibi, binicinin biçimi ve giysileri içinden beyaz bir ışık parlıyor gibi görünüyordu."*
+> *"Aşağıda birdenbire, gölgelerin içinde parıldayan, hızla koşan beyaz bir at belirdi. Alacakaranlıkta atın başlığı, canlı yıldızlara benzeyen mücevherlerle bezenmişçesine titreşip çakıyordu. Binicinin pelerini arkasında dalgalanıyordu, kukuletası geriye atılmıştı; altın rengi saçları, hızının rüzgârında ışıldayarak savruluyordu.... binicinin bedeninden ve giysilerinden, ince bir tülün ardından gelircesine beyaz bir ışık parlıyor gibi görünüyordu."*
 >> \- Yüzüklerin Efendisi, Yüzük Kardeşliği
 
 ![](glorfindel/6.jpg)
 
 #### Glorfindel ve Nazgûl
 
-<53>Yaklaşık bin yıl sonra Ü.Ç. 3018'de Glorfindel, Efendi Elrond tarafından Frodo Baggins ve arkadaşlarını araması için gönderildi. Bazı Nazgûllere saldırdı ve onları Son Köprü'den uzaklaştırarak bir süre kovaladı. Daha sonra kafileyi buldu ve sadece Hobbitlerin dinlenmesine izin vermek için kısa sürelerle durarak onlara günlerce rehberlik etti. Nazgûller tekrar yaklaştığında Glorfindel, Frodo'yu beyaz atı Asfaloth'a bindirdi ve ata Frodo'yu Ayrıkvadi'ye götürmesini emretti. Asfaloth, Nazgûllerin siyah atlarını geride bıraktı ve Ayrıkvadi'ye çıkan Bruinen Geçidi'ni geçmeyi başardı. Morgul bıçağından aldığı yara nedeniyle bilinci yerinde ama sayıklayan oldukça zayıf düşmüş bir Frodo, kendisiyle gelmesi için yalvaran Süvarilere meydan okumak için arkasına döndü. Nazgûller sığ geçide girdiler ancak orada atlarından düşürüldüler ve Yarı-elfin ve Gri Gandalf'ın gücüyle yüklü, Imladris'in girişini koruyan efsunlu bir su akıntısı tarafından sürüklenip gittiler. Daha sonra yaralı Frodo'yu ve kafilenin geri kalanını güvenli bir şekilde Ayrıkvadi'ye ulaştırdı.
+<53>Bin yıldan uzun bir süre sonra, Üçüncü Çağ'ın 3018 yılında Glorfindel, Efendi Elrond tarafından Frodo Baggins ile yol arkadaşlarını araması için gönderildi. Nazgûllerden bazılarına saldırıp onları Son Köprü'den uzaklaştırdı ve bir süre kovaladı. Ardından kafileyi buldu ve yalnızca hobbitlerin dinlenmesi için kısa molalar vererek onlara günlerce yol gösterdi. Glorfindel, Frodo'yu beyaz atı Asfaloth'a bindirdi ve Nazgûller yeniden yaklaşınca ata Frodo'yu Ayrıkvadi'ye götürmesini buyurdu. Asfaloth, Nazgûllerin kara atlarını geride bıraktı ve Ayrıkvadi'ye çıkan Bruinen Geçidi'ni aşmayı başardı. Morgul bıçağından aldığı yara yüzünden iyice güçten düşmüş, bilinci açık ama sayıklar hâldeki Frodo, kendileriyle gelmesi için yalvaran Süvarilere meydan okumak üzere geri döndü. Nazgûller sığ geçide girdiler, ancak orada atlarından düştüler ve Imladris'in girişini koruyan, Yarımelf'in ve hatta Gri Gandalf'ın gücüyle yüklü büyülü bir sele kapılıp sürüklendiler. Daha sonra Glorfindel, yaralı Frodo'yu ve kafilenin geri kalanını sağ salim Ayrıkvadi'ye ulaştırdı.
 
 ![](glorfindel/9.jpg)
 
-#### Glorfindel, Elrond ve İnsan Kralı Earnur, Angmar'ın Cadı Kralı'na karşı birleşirken
+#### Glorfindel, Elrond ve Gondorlu Eärnur, Angmar'ın Cadı Kralı'na karşı birleşiyor (oyun)
 
-<53>Elrond Divanı'nda Glorfindel, Elrond ve Gandalf'ın yanında onur köşesinde oturdu. Tek Yüzük'ün ya Tom Bombadil'e gönderilmesini ya da Denizin derinliklerine atılmasını önerdi ancak Gandalf, Yüzük'ün yüz ya da bin yıl sonra karada yeniden ortaya çıkacağına inanıyordu. Kısa bir süre Yüzük Kardeşliği'nin bir üyesi olması düşünüldü ancak daha sonra elendi: Mordor'a yapılacak gizli bir görevde onun gücü işe yaramayacaktı.
+<53>Elrond'un Divanı'ndan önceki şölende Glorfindel, Elrond ile Gandalf'ın yanında, şeref yerinde oturdu. Divan'da Tek Yüzük'ün Deniz'in derinliklerine atılmasını önerdi, ancak Gandalf, Yüzük'ün orada sonsuza dek güvende olmayacağı uyarısında bulundu. Kısa bir süre Yüzük Kardeşliği'nin bir üyesi olması düşünüldü, ancak sonra bundan vazgeçildi: Mordor'a yapılacak gizli bir görevde onun gücü işe yaramayacaktı.
 
 ![](glorfindel/7.jpg)
 
@@ -85,13 +87,13 @@
 
 ## Savaştan Sonra
 
-<53>Yüzük yok edildikten sonra Glorfindel; Erestor ve Elrond'un oğullarıyla birlikte Aragorn ve Arwen'in düğününe tanıklık etti. Akıbeti tam olarak bilinmemekle birlikte, sonunda halkının geri kalanıyla birlikte Valinor'a yelken açtığını varsaymak makuldür.
+<53>Yüzük'ün yok edilmesinden sonra Glorfindel, Erestor ve Elrond'un oğullarıyla birlikte Aragorn ile Arwen'in düğününe tanık oldu. Nihai akıbeti bilinmemektedir, ancak sonunda soydaşlarının geri kalanıyla birlikte Valinor'a yelken açtığını varsaymak makuldür.
 
 # Karakter
 
 ---
 
-<53>Glorfindel, bir noktada sarı olarak tanımlanan altın saçlarıyla tanınırdı. Büyük fiziksel güce ve kahramanlığa sahip bir Elfti. Gondolindrim onu çok severdi ve Cirith Thoronath'taki vefatına tanık olduklarında ağlamışlardı. Düşüş sırasında Hanesi'ni yönettiğinde görüldüğü gibi yetenekli bir liderdi ve Kralına ve silah arkadaşlarına sadıktı. Çok cesurdu ve kaçarken Gondolin mültecilerine karşı duyarlıydı; kaçan Gondolindrim'i (özellikle Tuor ve Idril) korumayı seçti ancak "herhangi bir rütbeden kaçak olsalardı bile onları savunurdu". Gücünü ve cesaretini, binlerce yıl sonra Frodo'yu kurtarmak için Dokuz Süvari ile yüzleştiğinde daha da fazla gösterdi.
+<53>Glorfindel, bir yerde sarı olarak betimlenen altın rengi saçlarıyla tanınırdı. Büyük bir bedensel güce sahip, kahraman bir elfti. Gondolindrim onu yürekten severdi; Cirith Thoronath'ta can verişine tanık olduklarında gözyaşı döktüler. Düşüş sırasında hanesine önderlik ederken görüldüğü gibi yetenekli bir liderdi; kralına ve silah arkadaşlarına sadıktı. Çok cesurdu ve kaçışları sırasında Gondolin mültecilerini gözetti; kaçan Gondolindrim'i (özellikle Tuor ile Idril'i) korumayı seçti, ama "hangi mertebeden kaçaklar olurlarsa olsunlar onları yine savunurdu". Binlerce yıl sonra Frodo'yu kurtarmak için Dokuz Süvari'nin karşısına çıktığında gücünü ve cesaretini bir kez daha gösterdi.
 
 ![](glorfindel/8.jpg)
 
@@ -101,12 +103,12 @@
 
 ---
 
-<53>Glorfindel, büyük bir dayanıklılığa sahip, çok yetenekli bir savaşçıydı; Gondolin'in Düşüşü sırasında saatlerce savaştı ve tek başına bir Balrog ile yüzleşmeyi başardı.
+<53>Glorfindel, büyük bir dayanıklılığa sahip, çok yetenekli bir savaşçıydı; Gondolin'in Düşüşü sırasında saatlerce savaştı ve bir Balrog'un karşısına tek başına çıkmayı başardı.
 
-<53>Yeniden bedenlenmesinden sonra Manwë, Orta Dünya'daki görevinde ona yardımcı olması için Glorfindel'e neredeyse Maiar'a eşit güçler vermişti. Siyah Süvarileri pek çok kez kaçıran güçlü ve neredeyse "meleksi" varlığı nedeniyle Ayrıkvadi'nin en güçlü Elflerinden biri olarak kabul edilirdi. Frodo'nun yaralarına baktığında görüldüğü gibi tıbbi bilgiye de sahipti.
+<53>Yeniden bedenlenmesinin ardından Manwë, Orta Dünya'daki görevinde ona yardımcı olması için Glorfindel'e neredeyse Maiar'ınkilere denk güçler vermişti. Kara Süvarileri birden fazla kez kaçıran güçlü ve neredeyse "meleksi" varlığı nedeniyle Ayrıkvadi'nin en güçlü elflerinden biri sayılırdı. Frodo'nun yaralarıyla ilgilenmesinden anlaşıldığı gibi tıp bilgisi de vardı.
 
 # Etimoloji
 
 ---
 
-<53>Asıl adının, laurë ("altın") ve findilë ("saç başı") kelimelerinden gelen, Quenya dilinde "Altın Saçlı" anlamına gelen Laurefindil olduğu söylenir. Glorfindel, glaur ("altın") ve fîn veya find ("saç tutamı") kelimelerinden türetilen Laurefindil'in sadece Sindarin dilindeki çevirisidir.
+<53>Asıl adının, laurë ("altın renkli") ve findilë ("baştaki saçların tümü") sözcüklerinden gelen ve Quenya dilinde "Altın Saçlı" anlamını taşıyan Laurefindil olduğu söylenir. Glorfindel ise Laurefindil'in Sindarin dilindeki çevirisinden ibarettir; glaur ("altın renkli") ile fîn veya find ("saç tutamı") sözcüklerinden gelir.

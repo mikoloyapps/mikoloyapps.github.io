@@ -1,44 +1,44 @@
 ![](fingon/1.jpg)
 
-<53>**Fingon** o "Valente" era um Elfo Ñoldorin, o filho mais velho de Fingolfin, e irmão mais velho de Turgon, Aredhel e Argon.
+<53>**Fingon**, o "Valente", era um elfo noldorin, o filho mais velho de Fingolfin e irmão mais velho de Turgon, Aredhel e Argon.
 
-<53>Ele foi Alto-Rei dos Ñoldor na Terra-média durante a Primeira Era após a morte do seu pai. Ele foi fundamental em curar a fenda entre os Filhos de Fëanor e os seguidores do seu pai após eles os abandonarem em Araman.
+<53>Ele foi Alto Rei dos Noldor na Terra-média durante a Primeira Era, após a morte de seu pai. Teve papel fundamental na reconciliação entre os filhos de Fëanor e os seguidores de seu pai, depois que aqueles abandonaram estes em Araman.
 
 # História
 ---
 
-<53>Fingon nasceu em Aman, provavelmente em Tirion onde a Casa de Finwë estava localizada. Quando os Ñoldor resolveram regressar à Terra-média, Fingon seguiu o seu pai e o seu povo, embora eles estivessem mais atraídos pelo governo dos seus próprios reinos e pela aventura do que pela vingança e pela recuperação das Silmarils, como Fëanor e os seus filhos procuravam. Ele lutou no primeiro Fratricídio, mas apenas porque ele, vendo Elfo lutar contra Elfo, acreditava que aos Teleri lhes fora dito para evitar que os Ñoldor deixassem Aman pela força, a mando dos Valar.
+<53>Fingon nasceu em Aman, provavelmente em Tirion, onde ficava a Casa de Finwë. Quando os Noldor decidiram retornar à Terra-média, Fingon seguiu seu pai e seu povo, embora eles se sentissem mais atraídos pelo governo de seus próprios reinos e pela aventura do que pela vingança e pela recuperação das Silmarils, que Fëanor e seus filhos buscavam. Ele lutou no Primeiro Fratricídio, mas apenas porque, ao ver elfo lutando contra elfo, acreditou que os Valar haviam ordenado aos Teleri que impedissem à força a partida dos Noldor de Aman.
 
-<53>Após o abandono deles por Fëanor, Fingon e o seu povo foram guiados por Fingolfin através do perigoso Helcaraxë. Eles chegaram à Terra-média no início da Primeira Era, e os Ñoldor testemunharam o nascer do Sol.
+<53>Depois que Fëanor os abandonou, Fingon e seu povo foram conduzidos por Fingolfin através do perigoso Helcaraxë. Eles chegaram à Terra-média no início da Primeira Era, e os Noldor testemunharam o nascer do Sol.
 
 ![](fingon/2.jpg)
 
-#### Os Filhos de Fingolfin
+#### Os filhos de Fingolfin
 
-<53>Após a Dagor-nuin-Giliath e a morte de Fëanor, Maedhros, primo e amigo de Fingon, foi apanhado e pendurado pelo pulso no Thangorodrim. Fingon foi ao Thangorodrim e com a ajuda de Thorondor, Senhor das Águias, encontrou Maedhros. Maedhros implorou a Fingon que o matasse, mas Fingon em vez disso cortou a mão de Maedhros pelo pulso, e trouxe-o de volta para o acampamento Ñoldorin. Foi este ato de bravura e compaixão que resolveu a disputa sobre qual casa iria governar os Ñoldor na Terra-média, pois Maedhros renunciou à sua pretensão ao Alto-Reinado dos Ñoldor, cedendo-o em vez disso à Casa de Fingolfin.
+<53>Após a Dagor-nuin-Giliath e a morte de Fëanor, Maedhros, primo e amigo de Fingon, foi capturado e pendurado pelo pulso no Thangorodrim. Fingon foi ao Thangorodrim e, com a ajuda de Thorondor, Senhor das Águias, alcançou Maedhros. Maedhros implorou a Fingon que o matasse, mas Fingon, em vez disso, decepou-lhe a mão acima do pulso e o levou de volta ao acampamento noldorin. Foi esse ato de bravura e compaixão que resolveu a disputa sobre qual casa governaria os Noldor na Terra-média, pois Maedhros renunciou à sua pretensão ao posto de Alto Rei dos Noldor, cedendo-o à Casa de Fingolfin.
 
-<53>Fingolfin deu a Fingon um domínio em Dor-lómin, no oeste de Hithlum, onde ele prestou bom serviço durante o Cerco de Angband, derrotando um exército Orc que tentou dar a volta pelo norte e atacar Hithlum a partir do oeste, e mais tarde foi o primeiro a lutar contra o dragão Glaurung quando este surgiu pela primeira vez de Angband durante a Dagor Aglareb.
+<53>Fingolfin deu a Fingon um domínio em Dor-lómin, no oeste de Hithlum, onde ele prestou bons serviços durante o Cerco de Angband, derrotando um exército de orcs que tentou dar a volta pelo norte e atacar Hithlum pelo oeste. Mais tarde, foi o primeiro a lutar contra o dragão Glaurung, quando este saiu de Angband pela primeira vez, cerca de duzentos anos depois da Dagor Aglareb.
 
-<53>Fingon tornou-se Alto-Rei quando Fingolfin morreu a duelar com Morgoth após a Dagor Bragollach. Sete anos depois, as forças de Morgoth invadiram Hithlum, e Fingon foi duramente pressionado e estava em desvantagem numérica, mas Círdan e o povo das Falas, que subiram o Estuário de Drengist, resgataram-nos nos seus navios.
+<53>Fingon tornou-se Alto Rei quando Fingolfin morreu em duelo com Morgoth, após a Dagor Bragollach. Sete anos depois, as forças de Morgoth invadiram Hithlum, e Fingon se viu em grande aperto e em desvantagem numérica, mas Círdan e o povo das Falas, que subiram o Estuário de Drengist em seus navios, vieram em socorro dele e de seu povo.
 
 ![](fingon/3.jpg)
 
 #### Fingon salva Maedhros do Thangorodrim
 
-<53>A batalha final de Fingon foi a Nírnaeth Arnoediad. Fingon liderou o ataque a Angband, e a fúria dos seus guerreiros quase ganhou o dia. Infelizmente, devido à traição de Ulfang, Maedhros não chegou senão três dias depois do que era esperado. Isto resultou em Morgoth libertar os seus Balrogs e o dragão Glaurung sobre a força Ñoldor já enfraquecida. Quando Maedhros finalmente chegou, a esperança renasceu para o exército de Fingon; no entanto, a traição de Ulfang teve efeito novamente, fazendo com que Maedhros recuasse. Fingon foi então cercado e os seus guardas mortos. Ele duelou com Gothmog, Senhor dos Balrogs, mas os Balrogs mataram-no. Assim, o dia terminou em derrota para os Elfos.
+<53>A batalha final de Fingon foi a Nirnaeth Arnoediad. Fingon liderou o ataque a Angband, e a fúria de seus guerreiros quase garantiu a vitória. Infelizmente, devido à traição de Uldor, filho de Ulfang, Maedhros só chegou vários dias depois do esperado. Quando Maedhros finalmente chegou, a esperança renasceu para o exército de Fingon; no entanto, Morgoth então lançou seus Balrogs e o dragão Glaurung sobre a força já enfraquecida dos Noldor, e a traição de Uldor voltou a surtir efeito, fazendo com que Maedhros recuasse. Fingon foi então cercado, e seus guardas foram mortos. Ele duelou com Gothmog, Senhor dos Balrogs, mas os Balrogs o mataram. Assim, o dia terminou em derrota para os elfos.
 
-<53>O seu irmão mais novo Turgon tornou-se o próximo legítimo Alto-Rei dos Ñoldor, ainda que a sua hoste tenha recuado após a batalha e permanecido em segredo em Gondolin.
+<53>Seu irmão mais novo, Turgon, tornou-se o próximo Alto Rei legítimo dos Noldor, embora seu exército tenha se retirado após a batalha e permanecido em segredo em Gondolin.
 
-# Personagem
+# Caráter
 
 ---
 
-<53>Fingon foi descrito da seguinte forma: "A sua valentia era como um fogo mas firme como as colinas de pedra; ele era sábio e habilidoso na voz e na mão; a lealdade e a justiça ele amava e nutria boa vontade para com todos, tanto Elfos como Homens, odiando apenas Morgoth; ele não procurou proveito próprio, nem poder nem glória, e a morte foi a sua recompensa."
+<53>Fingon foi descrito da seguinte forma: "Sua valentia era como um fogo, e contudo firme como as colinas de pedra; era sábio e hábil na voz e na mão; amava a lealdade e a justiça e tinha boa vontade para com todos, tanto elfos como homens, odiando apenas Morgoth; não buscava proveito próprio, nem poder nem glória, e a morte foi sua recompensa."
 
 # Etimologia
 
 ---
 
-<53>Fingon é a versão Sindarin do seu nome paterno em Quenya, Findekáno. A origem exata de Findekáno não é especificada, mas pode derivar das palavras findë ("cabelo") ou phin ("habilidade"), e kane ("valentia") ou káno ("comandante, chefe menor").
+<53>Fingon é a versão em sindarin de seu nome paterno em quenya, Findekáno. A origem exata de Findekáno não é especificada, mas o nome pode derivar das palavras findë ("cabelo") ou phin ("habilidade"), e kane ("valentia") ou káno ("comandante, chefe menor").
 
-<53>O nome Findekáno significa "comandante do cabelo". Em Sindarin, fin traduz-se para "cabelo".
+<53>O nome Findekáno significa "comandante do cabelo". Em sindarin, fin significa "cabelo".

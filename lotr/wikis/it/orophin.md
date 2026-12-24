@@ -2,7 +2,7 @@
 
 #### Orophin (a sinistra) con i suoi fratelli Haldir e Rúmil ne Il Signore degli Anelli
 
-<53>**Orophin** era un Guardiano delle Marche silvano di Lothlórien e fratello di Haldir e Rúmil.
+<53>**Orophin** era un Guardiano dei Confini silvano di Lothlórien e fratello di Haldir e Rúmil.
 
 # Storia
 ---
@@ -13,10 +13,10 @@
 
 #### Galadriel in Aman
 
-<53>Come Rúmil, Orophin conosceva pochissimo l'ovestron; pertanto ebbe pochi rapporti con la Compagnia dell'Anello. Quando Haldir scorse Gollum che si muoveva tra gli alberi vicino al luogo dove gli hobbit trascorrevano la notte, Orophin lasciò i suoi fratelli per avvertire i Galadhrim.
+<53>Come Rúmil, Orophin conosceva pochissimo l'Ovestron; pertanto ebbe pochi rapporti con la Compagnia dell'Anello. Quando una forte schiera di Orchi passò vicino al luogo dove gli Hobbit trascorrevano la notte, Orophin lasciò i suoi fratelli per avvertire i Galadhrim.
 
 # Etimologia
 
 ---
 
-<53>Il nome Orophin è Sindarin oppure elfico silvano. Potrebbe significare "piccolo albero", dal Sindarin oron ("albero") e pîn ("piccolo"), oppure "vetta di montagna", da orod ("montagna") e pind ("vetta, cresta").
+<53>Il nome Orophin è in Sindarin oppure in Elfico Silvano. Potrebbe significare "piccolo albero", dal Sindarin orn ("albero") e pîn ("piccolo"), oppure "vetta di montagna", da orod ("montagna") e pind ("vetta, cresta").

@@ -1,13 +1,13 @@
 ![](bilboBaggins/1.jpg)
 
-> *"Eğer daha çoğumuz yemeğe, neşeye ve şarkıya yığılmış altından daha fazla değer verseydi, dünya daha neşeli bir yer olurdu."*
+> *"İçimizden daha çok kişi yemeği, neşeyi ve şarkıyı istiflenmiş altından üstün tutsaydı, dünya daha neşeli bir yer olurdu."*
 >> \- Thorin'den Bilbo'ya (ve onun hakkında)
 
-<53>**Bilbo Baggins**, Shire'lı bir hobbit, Hobbit'in ana kahramanı ve Yüzüklerin Efendisi'nin yan karakterlerinden biriydi.
+<53>**Bilbo Baggins**, Shirelı bir hobbit, Hobbit'in ana kahramanı ve Yüzüklerin Efendisi'nin yan karakterlerinden biriydi.
 
-<53>Gandalf, Thorin ve Kafilesi'ne Erebor Görevi'nde hırsızları olması için Bilbo Baggins'i tutmalarını önerdi ve Bilbo daha sonra Beş Ordu Savaşı'nda savaştı. Bilbo ayrıca Tek Yüzük'ün taşıyıcılarından biriydi ve biraz zorlanarak da olsa ondan kendi isteğiyle vazgeçen ilk kişi oldu. Maceralarının birçoğunu Oradaydık ve Şimdi Buradayız adını verdiği bir kitaba yazdı. Bilbo, ebeveynleri Drogo Baggins ve Primula Brandybuck'ın Brandywine Nehri'nde boğulmasının ardından, bir kuşak uzaktan ikinci dereceden kuzeni olan Frodo Baggins'i varisi olarak evlat edindi.
+<53>Thorin ve Ortakları'na, Erebor Görevi'nde hırsızları olması için Bilbo Baggins'i tutmalarını Gandalf önerdi; Bilbo daha sonra Beş Ordunun Savaşı'nda da çarpıştı. Bilbo ayrıca Tek Yüzük'ün taşıyıcılarından biriydi ve biraz zorlanarak da olsa ondan kendi isteğiyle vazgeçen ilk kişi oldu. Maceralarının birçoğunu Oradaydık ve Şimdi Buradayız adını verdiği bir kitaba yazdı. İkinci dereceden kuzeninin oğlu olan Frodo Baggins'i, annesi Primula Brandybuck ile babası Drogo Baggins'in Brendibadesi Nehri'nde boğulmasının ardından varisi olarak evlat edindi.
 
-<53>Bilbo, geniş dünyada ünlenen ilk hobbit ve Ölümsüz Diyarlar'a ayak basan az sayıdaki kişiden biriydi.
+<53>Bilbo, geniş dünyada üne kavuşan ilk hobbit ve Ölümsüz Topraklar'a ayak basan az sayıdaki hobbitten biriydi.
 
 # Tarihçe
 ---
@@ -16,35 +16,35 @@
 
 ![](bilboBaggins/2.jpg)
 
-#### Gandalf ile ilk karşılaştığında genç bir Bilbo
+#### Genç Bilbo, Gandalf ile ilk karşılaştığında
 
 <53>Bilbo Baggins, Shire Takvimi'ne göre 22 Eylül'de (bizim takvimimize göre 12-14 Eylül civarı), Üçüncü Çağ'ın 2890 yılında doğdu. Bungo Baggins ve Belladonna Took'un tek oğluydu.
 
-<53>Hobbitköy'de Bungo Baggins, Belladonna için Çıkın Çıkmazı adını verdikleri geniş ve lüks bir Hobbit kovuğu inşa etti. Aile, Bilbo'nun hayatının büyük bir kısmını geçireceği yeni evlerine taşındı.
+<53>Bungo Baggins, Hobbitköy'de Belladonna için geniş ve lüks bir hobbit kovuğu inşa etti; buraya Çıkın Çıkmazı adını verdiler. Aile, Bilbo'nun hayatının büyük bir kısmını geçireceği bu yeni eve taşındı.
 
-<53>Genç bir Hobbit olan Bilbo, meraklıydı ve dış dünyadan haberler almaya hevesliydi. Istar büyücüsü Gandalf, Shire'a yaptığı ziyaretler sırasında Bilbo'daki bu olağandışı özelliğe ilgi duydu. Bilbo daha sonraları, Gandalf'ın annesinin ailesinin Büyük İyinler'deki evinde sergilediği Havai Fişek gösterilerini hatırlayacaktı. Bilbo görünüşe göre gençliğinde taş atma becerilerini o kadar çok geliştirmişti ki, taş almak için eğildiğinde kuşlar ve sincaplar bölgeden kaçardı.
+<53>Bilbo genç bir hobbitken meraklıydı ve dış dünyadan haber almaya can atardı. Bir Istar olan büyücü Gandalf, Shire'a yaptığı ziyaretler sırasında Bilbo'daki bu alışılmadık özelliğe ilgi duydu. Bilbo, annesinin ailesinin Büyük Smialler'deki evinde Gandalf'ın düzenlediği havai fişek gösterilerini ileride de hatırlayacaktı. Anlaşılan Bilbo gençliğinde taş atma konusunda o kadar çok alıştırma yapmıştı ki, yerden taş almak için her eğildiğinde kuşlar ve sincaplar oradan kaçardı.
 
-<53>Bilbo'nun babası ve annesi sırasıyla Ü.Ç. 2926 ve Ü.Ç. 2934'te öldüğünde, Bilbo kendi kendisinin efendisi oldu ve sonraki yedi yılı Çıkın Çıkmazı'nda yalnız yaşayarak geçirdi. Bu süre zarfında Bilbo, varlıklı bir bekar olarak hayatına alıştı ve komşularının hayranlık duyduğu bir saygınlık itibarı kazandı.
+<53>Babası Üçüncü Çağ'ın 2926, annesi ise 2934 yılında ölünce Bilbo kendi kendisinin efendisi oldu ve sonraki yedi yılı Çıkın Çıkmazı'nda yalnız yaşayarak geçirdi. Bu süre zarfında varlıklı bir bekâr olarak sürdürdüğü hayatı sevmeye başladı ve komşularının takdir ettiği bir saygınlık kazandı.
 
 ## **Erebor Görevi**
 
-## Beklenmedik Bir Yolculuk
+## Beklenmedik Yolculuk
 
 ![](bilboBaggins/3.jpg)
 
 #### Gandalf, Bilbo'yu bir "maceraya" davet ediyor
 
-<53>Ü.Ç. 2941 yılında, 50 yaşındayken Bilbo'yu, Çıkın Çıkmazı'ndaki evinin dışında uzun zamandır görmediği Gandalf ziyaret etti. Gandalf, Bilbo'yu içeriği belirsiz bir maceraya davet etti, ancak büyücüye "Günaydın" dileyip içeri giren hobbit bunu kesin bir dille reddetti.
+<53>Üçüncü Çağ'ın 2941 yılında, Bilbo 50 yaşındayken, epeydir görmediği Gandalf onu Çıkın Çıkmazı'ndaki evinin önünde ziyaret etti. Gandalf, Bilbo'yu ne olduğunu belirtmediği bir maceraya davet etti; hobbit bunu kesin bir dille reddetti ve büyücüye "Günaydın" deyip içeri girdi.
 
-<53>Yılmayan Gandalf, o gün Çıkın Çıkmazı'na Thorin Meşekalkan liderliğindeki on üç Cüceyi göndererek planına devam etti. Kafileleri için ek bir üyeye ihtiyaç duyan bu Cüceler, başlangıçta ikişerli gruplar halinde ve en son da Cücelerin işi için en iyi kişi olarak bizzat Bilbo'yu seçen Gandalf ile birlikte geldiler. Cüceler Bilbo'ya geçmişlerini ve amaçlarını anlattılar; ejderha Smaug saldırıp oraya yerleştiğinde Yalnız Dağ'dan sürülmüş olan Erebor Cücelerinden olduklarını söylediler. Şimdi dağı geri almaya karar vermişlerdi ve gizlilik gerektiren durumlarda kendilerine yardım edecek bir "hırsız"a ihtiyaçları vardı. Bilbo gitmeyi gönülsüzce kabul etti ve ertesi sabah Yeşil Ejderha Hanı'ndan yola çıktılar.
+<53>Yılmayan Gandalf planını sürdürdü ve hemen ertesi gün Çıkın Çıkmazı'na Thorin Meşekalkan önderliğinde on üç cüce gönderdi. Kafileleri için bir üyeye daha ihtiyaç duyan bu cüceler önce teker teker ve küçük gruplar hâlinde, en son da bu iş için en uygun kişi olarak Bilbo'yu bizzat seçmiş olan Gandalf ile birlikte geldiler. Cüceler Bilbo'ya geçmişlerini ve amaçlarını anlattılar: Ejderha Smaug saldırıp Yalnız Dağ'a yerleştiğinde oradan sürülen Erebor Cücelerindendiler. Şimdi dağı geri almaya karar vermişlerdi ve gizlilik gerektiren durumlarda kendilerine yardım edecek bir "hırsıza" ihtiyaçları vardı. Bilbo gitmeyi gönülsüzce kabul etti ve ertesi sabah Yeşil Ejderha Hanı'ndan yola çıktılar.
 
 ![](bilboBaggins/4.jpg)
 
-#### Thorin'in Kafilesi Issız Diyarlar'ı geçiyor
+#### Thorin'in kafilesi Issız Topraklar'ı geçiyor
 
-<53>Thorin ve kafilesi yüksek tepeler boyunca ve kalelerin yanından Issız Diyarlar'dan geçtiler. Yola çıkışlarının üzerinden yaklaşık bir ay geçtikten sonra Gandalf ortadan kayboldu. Yağmurlu bir gecede Óin ve Glóin ateş yakmayı başaramadı ve Balin uzaklarda, o bölgelerde nadir görülen bir ateş fark edip araştırmak için Bilbo'yu gönderdi. Ateşin başında Tom, Bert ve William adında üç Taş trolü vardı. Bilbo, birinci sınıf bir hırsız olduğunu göstermek için Cücelere götürmek üzere trollerden bir şeyler çalmaya çalıştı. Ancak William tarafından yakalandı, fakat kaçtı ve onu aramaya geldiklerinde tüm Cücelerin yakalanmasına engel olamadı. Cücelerin şansına Gandalf geri döndü ve trollerin seslerini taklit edip gün ağarana kadar onları birbirleriyle tartıştırarak, hepsinin taşa dönüşmesini sağlayıp hepsini kurtardı. Büyücü grubu kurtardıktan sonra Bilbo'yu ve grubu, trollerin hazinelerini saklamak ve gündüz saatlerinde güneşten korunmak için kullandıkları mağaralarına götürdü. Mağarada aralarında Glamdring (Düşmandokuyan) ve Orcrist'in (Biter) de bulunduğu çok sayıda silah bulundu. Bilbo trollerin koleksiyonundan, boyutu küçük bir bıçaktan daha uzun olmayan ve daha sonra İğne adını vereceği bir Elf kaması aldı. Bunu macerasının geri kalanı boyunca pantolonunun içinde taşıyarak yanında tuttu.
+<53>Thorin ve Ortakları, yüksek tepeler boyunca ve kalelerin yanından ilerleyerek Issız Topraklar'dan geçtiler. Yola çıkışlarından yaklaşık bir ay sonra Gandalf ortadan kayboldu. Yağmurlu bir gecede Óin ve Glóin ateş yakmayı başaramadı; Balin ise uzakta, o bölgelerde nadir görülen bir ateş fark etti ve araştırması için Bilbo'yu gönderdi. Ateşin başında Tom, Bert ve William adında üç Taş Trolü vardı. Bilbo, birinci sınıf bir hırsız olduğunu göstermek için trollerden cücelere götürebileceği bir şey aşırmaya çalıştı. Ancak William'a yakalandı; kaçıp kurtulduysa da onu aramaya gelen cücelerin hepsinin yakalanmasına engel olamadı. Cücelerin şansına Gandalf geri döndü ve hepsini kurtardı: Trollerin seslerini taklit ederek onları gün ağarana dek birbirleriyle tartıştırdı, gün ışığı da trollerin hepsini taşa çevirdi. Büyücü, kurtardığı kafileyi ve Bilbo'yu, trollerin hazinelerini saklamak ve gündüz saatlerinde güneşten korunmak için kullandıkları mağaraya götürdü. Mağarada, aralarında Glamdring (Döven) ve Orcrist'in (Isıran) de bulunduğu birtakım silahlar bulundu. Bilbo trollerin ganimetinden, bir trol için çakıdan büyük sayılmayacak bir elf hançeri aldı; ileride ona Sting adını verecekti. Macerasının geri kalanı boyunca onu pantolonunun içinde taşıyarak yanından ayırmadı.
 
-<53>Haziran ayında kafile Ayrıkvadi'ye geldi. Ziyaretleri sırasında Bilbo, Lord Elrond ile tanıştı ve Elflere büyülendi. Yaz dönümü arifesinde Elrond, Thorin ve Gandalf'ın kılıçlarını inceledi ve Gandalf'ın daha önce Thorin'in babası Thráin II'nin isteği üzerine Thorin'e verdiği Thrór'un Haritası'na baktı. Elrond kılıçların Gondolin'de dövüldüğünü ve isimlerinin Orcrist ve Glamdring olduğunu açıkladı. Haritayı incelerken Elrond, Erebor'un yan kapısından bahseden Ay harfleri buldu: Ardıç kuşu kapıyı çaldığında gri taşın yanında durun ve Durin Günü'nün son ışığıyla batan güneş anahtar deliğinin üzerinde parlayacaktır.
+<53>Haziran ayında kafile Ayrıkvadi'ye geldi. Bu ziyaret sırasında Bilbo, Lord Elrond ile tanıştı ve elflere hayran kaldı. Yaz dönümü arifesinde Elrond, Thorin ve Gandalf'ın kılıçlarını inceledi; ayrıca Gandalf'ın daha önce, Thorin'in babası II. Thráin'in isteği üzerine Thorin'e verdiği Thrór'un Haritası'na baktı. Elrond, kılıçların Gondolin'de dövüldüğünü ve adlarının Orcrist ve Glamdring olduğunu açıkladı. Haritayı incelerken de Erebor'daki Yan Kapı'dan söz eden ay harfleri buldu. Şöyle yazıyordu: Ardıç kuşu vurduğunda gri taşın yanında dur; batan güneş, Durin Günü'nün son ışığıyla anahtar deliğinin üzerine vuracak.
 
 ## Tek Yüzük'ün Keşfi
 
@@ -52,41 +52,41 @@
 
 #### Bilbo Tek Yüzük'ü buluyor
 
-<53>Bilbo ve yoldaşları daha sonra Ayrıkvadi'den yola çıktılar ve uzaktaki devlerin gök gürültülü savaşlarına tanık oldukları Dumanlı Dağlar'ın Yüksek Geçidi'ne doğru ilerlediler. Burada kafile, sıradan bir mağara sandıkları yere sığındıktan sonra goblinler tarafından esir alınıp Goblin kasabasına götürüldüler. Gandalf'ın yardımıyla Ulu Goblin'den ve hizmetkarlarından kaçtılar. Ancak Bilbo'yu taşıyan Dori'ye bir goblin arkadan tutundu ve çıkan arbedede Bilbo bilincini kaybederek yoldaşları tarafından yanlışlıkla geride bırakıldı.
+<53>Bilbo ve yoldaşları daha sonra Ayrıkvadi'den ayrılıp Dumanlı Dağlar'daki Yüksek Geçit'e ulaştılar ve orada devlerin uzaktaki gök gürültüsü savaşına tanık oldular. Kafile, sıradan bir mağara sandığı bir yere sığındıktan sonra burada goblinlere esir düştü ve Goblin Şehri'ne götürüldü. Gandalf'ın yardımıyla Büyük Goblin'in ve hizmetkârlarının elinden kaçtılar. Ancak Bilbo'yu taşıyan Dori'yi bir goblin arkadan yakaladı; çıkan arbedede Bilbo bilincini kaybetti ve yoldaşları farkına varmadan onu geride bıraktı.
 
-<53>Kendine gelip yalnız olduğunu fark eden Bilbo, hobbit burnunu kullanarak yön duygusu edinip zifiri karanlık tünelde sürünerek ilerledi. Sonunda küçük bir Yüzük'e rastladı ancak pek önemsemeden onu arka cebine koydu. Kendisi bilmese de kayıp olan bu incik boncuk, Karanlık Lord Sauron tarafından binlerce yıl önce dövülmüş olan Tek Yüzük'tü. Bilbo kısa süre sonra beş yüz yılı aşkın süredir Yüzük'e sahip olan Gollum ile karşılaştı. İkili, Bilbo'nun kazanması halinde Gollum'un çıkış yolunu göstermesi şartıyla birbirlerini bir bilmece oyununa davet ettiler. Ancak Gollum Bilbo'nun son bilmecesinden tatmin olmadı ve kaybının yasını tutarken Yüzük'ünün kayıp olduğunu fark etti. Bunun üzerine Gollum Bilbo'nun bilmecesinin cevabını, "Cebimde ne var?" anladı ve kayığıyla kendisini kıymetlisini çalmakla suçladığı Bilbo'ya doğru kürek çekti ancak Bilbo çoktan ortadan kaybolmuştu.
+<53>Kendine gelip yalnız olduğunu gören Bilbo, hobbit burnunun yardımıyla yönünü bulmaya çalışarak zifiri karanlık tünelde emekleye emekleye ilerledi. Sonunda küçük bir yüzüğe rastladı, ama pek önemsemeden cebine koydu. Kendisi bilmese de bu kayıp süs eşyası, Karanlıklar Efendisi Sauron'un binlerce yıl önce dövdüğü Tek Yüzük'tü. Bilbo kısa süre sonra, neredeyse beş yüz yıldır Yüzük'ü elinde bulunduran Gollum ile karşılaştı. İkisi, Bilbo kazanırsa Gollum'un ona çıkış yolunu göstermesi şartıyla bir bilmece oyununa tutuştu. Ancak Gollum, Bilbo'nun son bilmecesine razı olmadı ve yenilgisine yanarken Yüzük'ünün yerinde olmadığını fark etti. O zaman Bilbo'nun "Cebimde ne var?" bilmecesinin cevabını anladı, kayığıyla geri dönüp Bilbo'ya doğru kürek çekti ve onu kıymetlisini çalmakla suçladı; ama Bilbo ortadan kaybolmuştu.
 
 ![](bilboBaggins/20.jpg)
 
 #### Bilbo Gollum ile karşılaşıyor
 
-<53>Bilbo'nun çıkış yolunu bildiğini ve gitmekte olduğunu düşünen Gollum çıkışa yöneldi ve Bilbo da onu takip etti. Bilbo kısa sürede yoldaşlarıyla yeniden bir araya geldi. Bilbo ve gezginler geceyi geçirmek için durduklarında goblinler ve bir Warg sürüsü onları bir çam ağacı koruluğunun yakınında buldular. Cüceler, Bilbo ve Gandalf kaçmak için ağaçlara tırmandılar ancak goblinler onları öldürmeden gitmeyeceklerdi. Ağaçları yakmaya başladılar. Gandalf bir çam kozalağı alıp büyüsüyle onu yeşil bir alevle tutuşturduğunda, warg şefi diğer warglara emirler veriyordu. Kozalağı fırlatarak şefi vurdu. O yanarak yerde yuvarlanırken Gandalf aşağı daha fazla çam kozalağı attı. Goblinler ve warglar kaçtılar ve grup kartallar tarafından kurtarıldı. Bir kartal Dori'yi yakaladığında, Bilbo unutulmadan önce zıplayıp Dori'nin bacaklarını yakalamak zorunda kaldı. Bu durum Bilbo'nun "Kollarım! Zavallı kollarım" diye inlemesine, Dori'nin ise "Bacaklarım! Zavallı bacaklarım!" diye bağırmasına neden oldu. Kartallar sonunda onları dinlendikleri ve yolculuklarına devam ettikleri kartal yuvalarına götürdüler.
+<53>Bilbo'nun çıkış yolunu bildiğini ve gitmekte olduğunu düşünen Gollum çıkışa yöneldi, Bilbo da onu takip etti. Bilbo kısa süre sonra yoldaşlarına yeniden kavuştu. Bilbo ve yol arkadaşları geceyi geçirmek için durduklarında goblinler ve bir warg sürüsü onları bir çamlığın yakınında buldu. Cüceler, Bilbo ve Gandalf kaçmak için ağaçlara tırmandılar, ama goblinlerin onları öldürmeden gitmeye niyeti yoktu. Warg reisi diğer warglara emirler yağdırırken Gandalf bir çam kozalağı aldı ve büyüsüyle onu parlak mavi bir ateşle tutuşturdu. Kozalağı aşağı fırlatıp reisi vurdu. Reis yanarak yerde yuvarlanırken Gandalf aşağıya art arda kozalak atmayı sürdürdü. Wargların birçoğu kaçtı, ama goblinler, kartallar gelip grubu kurtarana dek ağaçların etrafındaki ateşleri beslediler. Bir kartal Dori'yi kaptığında Bilbo, orada unutulmamak için sıçrayıp Dori'nin bacaklarına tutunmak zorunda kaldı. Bunun üzerine Bilbo "Kollarım, kollarım!" diye, Dori de "Zavallı bacaklarım, zavallı bacaklarım!" diye inledi. Kartallar sonunda onları yuvalarına götürdü; kafile orada dinlendikten sonra yolculuğuna devam etti.
 
-## Yaban Ellere Doğru
+## Yabaneller'e Doğru
 
 ![](bilboBaggins/6.jpg)
 
-#### Bilbo ve Gandalf Beorn ile
+#### Bilbo ve Gandalf, Beorn ile
 
-<53>Grup, Beorn ve onun hayvan hizmetkarları tarafından huysuzca içeri alındıktan sonra dinlendikleri Beorn'un evine gitti. Beorn onların hikayesini öğrendi ve görevlerine yardımcı olmak için çok sayıda erzak verdi. Beorn ayrıca grup Kuyutorman'a ulaşana kadar kullanılmak üzere birkaç midilli ödünç verdi. Ancak Beorn Cücelere tam olarak güvenmiyordu, bu yüzden Bilbo Beorn'un midillilerine zarar gelmediğini görmek için dikkatle izlediğini gördü. Kafile Orman Kapısı'na vardığında midilliler salıverildi (birkaç Cücenin hoşnutsuzluğuna rağmen) ve Gandalf da onları "Yoldan ayrılmayın," diye uyararak gruptan ayrıldı.
+<53>Grup, Beorn'un evine gitti; Beorn ve hayvan hizmetkârları tarafından pek de nazik olmayan bir şekilde içeri alındıktan sonra orada dinlendi. Beorn hikâyelerini öğrendi ve görevlerine yardımcı olmak için bol miktarda erzak verdi. Ayrıca Kuyutorman'a varana kadar kullanmaları için onlara birkaç midilli ödünç verdi. Ancak Beorn cücelere tam olarak güvenmiyordu; nitekim Bilbo, onun midillilerine zarar gelmediğinden emin olmak için dikkatle nöbet tuttuğunu gördü. Kafile Orman Kapısı'na vardığında midilliler (cücelerin birkaçının hoşnutsuzluğuna rağmen) salıverildi. Gandalf da "Yoldan ayrılmayın!" diye uyararak gruptan ayrıldı.
 
-<53>Kafile tehlikeli ormanın içindeki yolu takip etmeye başladı. Sonunda erzakları azaldı ve Kafile, ormanın nerede bittiğini görmesi için Bilbo'yu bir ağaca tırmanmaya zorladı. Bilbo ağaca tırmandığında onu ödüllendirici serin bir esinti ve kelebekler karşıladı. Bilbo sadece daha fazla orman gördü, bu yüzden isteksizce aşağı indiğinde ormanın bittiğini göremedi. Gördüklerini Cücelere bildirdi, onlar ise Bilbo'dan daha şişman oldukları ve serin havayı hissetmek ya da kelebekleri görmek için ağaçlara tırmanamadıkları için bu haberi rahatsızlık ve öfkeyle karşıladılar. Sonunda son erzaklar da yendi. Kafile daha sonra Beorn'un içmemeleri konusunda uyardığı Büyülü dereye geldi. Bilbo karşı tarafta bir kayık gördü ve Cüceleri onu almaları için yönlendirdi. Tüm Cüceler karşıya geçtiğinde aniden bir geyik ortaya çıktı. Bir Cüce onu vurdu ve geyik karşı kıyıda öldü. Cüceler akşam yemeği için geyik eti umarken, Bilbo Bombur'un boğulmakta olduğunu fark etti. Cüceler onu sudan çıkardıklarında derenin büyüsü yüzünden uykuya daldığını gördüler, ancak kayık sürüklenmiş ve geyik eti umudu da suya düşmüştü.
+<53>Kafile, tehlikeli ormanın içinden geçen yolu izlemeye başladı. Zamanla erzak azaldı ve kafile, ormanın nerede bittiğini görmesi için Bilbo'yu bir ağaca çıkarmak zorunda kaldı. Bilbo ağaca tırmandı; tepede onu zahmetine değen serin bir esinti ve kelebekler karşıladı. Ama ormandan başka bir şey göremedi ve ormanın sınırının yakında olduğunu bilmeden isteksizce aşağı indi. Gördüklerini cücelere anlattı; bu haber onların canını sıktı, üstelik Bilbo'dan daha şişman oldukları için ağaçlara tırmanıp serin havayı hissedemedikleri ve kelebekleri göremedikleri için öfkelendiler. Sonunda erzakın sonuncusu da yendi. Kafile birkaç gün önce, Beorn'un suyundan içmemeleri konusunda uyardığı Büyülü Dere'ye varmıştı. Bilbo karşı kıyıda bir kayık görmüş, cüceler de bunun üzerine kayığı çekip almıştı. Cücelerin hepsi karşıya geçtiğinde birdenbire bir geyik ortaya çıktı. Cücelerden biri geyiği derenin üzerinden atlarken vurdu ve hayvan, kafilenin geldiği kıyıda öldü. Cüceler akşam yemeğinde geyik eti yemeyi umarken Bilbo, Bombur'un boğulmakta olduğunu fark etti. Cüceler onu sudan çıkardıklarında derenin büyüsüyle uykuya daldığını gördüler; ama bu arada kayık sürüklenip gitmiş, geyik eti umudu da böylece sona ermişti.
 
 ![](bilboBaggins/7.jpg)
 
-#### Bilbo Kuyutorman'ın ağaç tepelerine ulaşıyor
+#### Bilbo, Kuyutorman'da ağaçların tepesine ulaşıyor
 
-<53>Yolda dolaşırken Cüceler ormanda ışıklar gördüler. Açlıktan ölmektense yoldan ayrılmayı tercih edeceklerine karar vererek ışıkların peşinden gittiler. Işıklara vardıkları anda ışıklar söndü ve içlerinden biri uykuya daldı. Bu durum iki kez tekrarlandı. Üçüncü seferde ise hepsi uykuya daldı.
+<53>Cüceler yol boyunca ilerlerken ormanda ışıklar gördüler. Açlıktan ölmektense yoldan ayrılmanın daha iyi olacağına karar verip ışıklara doğru gittiler. Ama yanlarına varır varmaz ışıklar söndü. Bu üç kez tekrarlandı; ikincisinde Bilbo, üçüncüsünde ise Thorin büyülü bir uykuya daldı, diğerleri de karanlıkta dağıldı.
 
-<53>Bilbo gece uyandığında yalnızdı. Yoldan saptıkları için Cücelere lanet okudu ve devasa örümceklerin yoldaşlarını esir aldığını keşfetti. Bilbo kayıp yoldaşlarını bulmak ve örümceklerin onların etrafında ördüğü kozaları kesmek zorunda kaldı. Örümcekleri sinirlendirmek için doğaçlama birkaç hakaretamiz şarkı söyleyerek dikkatlerini dağıttı ve yaratıklar davetsiz misafiri bulup yemek için bölgelerini terk ettiklerinde başarılı oldu. Bilbo onlara taş atarak ve İğne ile bıçaklayarak birkaçını öldürdü. Örümcekler onu asla bulamadılar, çünkü bu süre zarfında Bilbo Yüzük'ü kullanarak görünmez kalmıştı. Cüceleri kurtardıktan sonra, kafilenin onlarca eklembacaklıyı öldürdüğü örümceklere karşı bir saldırıya liderlik etti.
+<53>Bilbo gece uyandığında yalnızdı. Yoldan ayrıldıkları için cücelere lanet okudu ve dev örümceklerin yoldaşlarını yakaladığını keşfetti. Kayıp yoldaşlarını bulmak ve örümceklerin onların etrafına ördüğü kozaları kesmek zorunda kaldı. Örümcekleri kızdırmak için hakaret dolu birkaç şarkı uydurup söyleyerek dikkatlerini dağıttı; yaratıklar davetsiz misafiri bulup yemek için kendi bölgelerinden ayrılınca da amacına ulaştı. Birkaçını taş atarak ve Sting'i saplayarak öldürdü. Örümcekler onu hiç bulamadı, çünkü Bilbo bu sırada görünmez kalmak için Yüzük'ü kullanıyordu. Cüceleri kurtardıktan sonra başlarına geçip örümceklere karşı bir saldırıya önderlik etti ve kafile bu yaratıkların düzinelercesini öldürdü.
 
 ![](bilboBaggins/8.jpg)
 
-#### Bilbo Kuyutorman örümcekleriyle yüzleşiyor
+#### Bilbo, Kuyutorman'ın örümcekleriyle karşı karşıya
 
-<53>Kuyutorman'da yolculuk ettikten sonra Cüceler, kafilenin parti yaparken Elflere "saldırdığına" inanan Orman Elfleri tarafından esir alındılar (kafilenin ormanda gördüğü parlak ışıklar). Bilbo görünmez kalmak için yüzüğü kullanarak yakalanmaktan kurtuldu ve onları esir tutuldukları Elf-kralı Thranduil'in Salonlarına kadar takip etti. Sonunda Bilbo kahya Galion'un anahtarlarını çalarak Cüceleri kurtarmayı başardı ve Elfler tarafından ticaret amacıyla Orman Nehri üzerinden Gölkent'e periyodik olarak götürülen çok sayıdaki boş fıçının içine saklanarak kafilenin Orman Diyarı'ndan kaçması için bir yol buldu. Plan işe yaradı ve kısa sürede hepsi, İnsanların yaşadığı ve uzun yıllardır görülmemiş olsa da Smaug'un zaman zaman saldırdığı küçük bir kasaba olan Gölkent'e vardılar.
+<53>Kuyutorman'da yol aldıktan sonra cüceler, kafilenin eğlenmekte olan elflere "saldırdığına" inanan Orman Elfleri tarafından esir alındılar (kafilenin ormanda gördüğü parlak ışıklar bu eğlenceden geliyordu). Bilbo, Yüzük'ü kullanıp görünmez kalarak yakalanmaktan kurtuldu ve onları, tutsak edildikleri Elf Kralı Thranduil'in Salonları'na kadar takip etti. Sonunda baş muhafızın anahtarlarını çalarak cüceleri kurtarmayı başardı ve kafilenin Orman Diyarı'ndan kaçması için bir yol buldu: Elflerin ticaret amacıyla belirli aralıklarla Orman Nehri'nden aşağı, Göl Kasabası'na gönderdiği boş fıçıların içine saklanacaklardı. Plan işe yaradı ve çok geçmeden hepsi Göl Kasabası'na vardı. Burası insanların yaşadığı, uzun yıllardır görülmemiş olsa da Smaug'un zaman zaman saldırdığı küçük bir kasabaydı.
 
-<53>Gölkent'in insanları Bilbo'yu ve Cüceleri, kafileyi Efendi'ye ve danışmanlarına takdim etmek için Büyük Salon'a götürdüler; Efendi başlangıçta orman elfleriyle iyi ilişkilerini sürdürmek için onları hapsetmeyi düşünse de, halkın Thorin'in kafilesini güçlü bir şekilde desteklediği ortaya çıkınca bundan vazgeçti. Böylece Bilbo ve Cüceler, Bilbo sonunda nezle olsa da onur konukları olarak Gölkent'te birkaç hafta geçirdiler.
+<53>Göl Kasabası'nın insanları, kafileyi Efendi'ye ve danışmanlarına takdim etmek için Bilbo'yu ve cüceleri Büyük Salon'a götürdüler. Efendi başlangıçta Orman Elfleriyle iyi ilişkilerini korumak için onları hapsetmeyi düşündüyse de halkın Thorin'in kafilesini güçlü bir şekilde desteklediği anlaşılınca bundan vazgeçti. Böylece Bilbo ve cüceler, Göl Kasabası'nda onur konuğu olarak birkaç hafta geçirdiler; gerçi Bilbo ilk başta ağır bir nezleye yakalanmıştı.
 
 ## Yalnız Dağ
 
@@ -94,40 +94,40 @@
 
 #### Bilbo Smaug ile konuşuyor
 
-<53>Çok geçmeden Thorin'in kafilesi Gölkent'ten ayrıldı ve nehri geçerek Durin Günü'nün sonundan önce Yan-kapı'nın yerini bulmak için Thrór'un Haritası'nı takip ettiler. Anahtar deliği bulunduğunda kapı açıldı ve Bilbo, önden keşif yapması ve belki de Smaug'dan bir miktar hazine çalması için içeri yalnız gönderildi. Ancak hazine odasına vardığında Smaug uyanıktı ve onun varlığını hissetmişti, bu yüzden Bilbo görülmekten kaçınmak için yüzüğü taktı.
+<53>Çok geçmeden Thorin'in kafilesi Göl Kasabası'ndan ayrıldı; gölden ve nehirden yukarı çıkarak Thrór'un Haritası'nı izledi ve Durin Günü sona ermeden Yan Kapı'nın bulunduğu yere ulaştı. Anahtar deliği bulununca kapı açıldı ve Bilbo, önden keşif yapması ve belki de Smaug'un hazinesinden bir şeyler çalması için içeri tek başına gönderildi. Görülmemek için Yüzük'ü takarak yaptığı ilk ziyarette Smaug'u uyurken buldu ve bir kupa çaldı; ejderha uyandığında bu yüzden korkunç bir öfkeye kapıldı. Bilbo ikinci kez aşağı indiğinde ise Smaug uyanıktı ve onun varlığını sezdi.
 
-<53>Smaug hobbiti göremese de davetsiz misafirin kim veya ne olduğunu anlamaya çalıştı, ancak Bilbo ejderhaya gerçek kimliğini söylemeyi reddederek Smaug'un sorularını sadece bilmecelerle yanıtladı. Görünmez haldeki Bilbo, Smaug'un mücevher kaplı alt karnında çıplak bir nokta olduğunu fark etti. Sonunda Bilbo yüzüğü çıkardı ve Smaug onun bir kupa çaldığını görünce korkunç bir öfkeye kapıldı. Bilbo Smaug'un ininden güvenli bir şekilde çıktıktan sonra, Thorin ve diğer Cüceleri yan kapıdan girmeye ve kapıyı arkalarından kapatmaya ikna etti, bu da Smaug dağı terk edip yan kapıya uçarak çevreyi kavurduğunda hayatlarını kurtardı. Hüsrana uğrayan ejderha, Gölkent'i sonsuza dek yok etmek niyetiyle oraya doğru uçtu. Bilbo daha sonra Cücelere öğrendiklerini aktardı, ancak bilgiyi duyan bir ardıç kuşu Gölkent'e uçtu ve Vadi İnsanlarının soyundan gelen Okçu Bard'a Smaug'un zayıf noktasını anlattı. Smaug geldiğinde Bard Kara Ok'u çıplak noktaya ateşleyerek Smaug'u öldürdü ve gölün dibinde çürümeye gönderdi, ancak Gölkent'in büyük kısmı da yok olmuştu.
+<53>Smaug hobbiti göremese de davetsiz misafirin kim veya ne olduğunu anlamaya çalıştı, ancak Bilbo ejderhaya gerçek kimliğini söylemeyi reddetti ve Smaug'un sorularını yalnızca bilmecelerle yanıtladı. Görünmez hâldeyken, Smaug'un mücevher kaplı karnında çıplak bir nokta olduğunu fark etti. Sonunda Bilbo giderken ejderhayla alay etti, Smaug da arkasından alevler püskürttü. Smaug'un ininden sağ salim çıkan Bilbo, Thorin'i ve diğer cüceleri Yan Kapı'dan girip kapıyı arkalarından kapatmaya ikna etti; Smaug dağdan çıkıp Yan Kapı'ya uçarak çevreyi kavurduğunda bu sayede hayatta kaldılar. Amacına ulaşamayan ejderha, Göl Kasabası'nı tamamen yok etmek niyetiyle oraya doğru uçtu. Bilbo öğrendiklerini cücelere çoktan aktarmıştı; bunları duyan bir ardıç kuşu Göl Kasabası'na uçtu ve Dale İnsanlarının soyundan gelen Bard'a Smaug'un zayıf noktasını anlattı. Smaug geldiğinde Bard, Kara Ok'u çıplak noktaya atarak onu öldürdü ve gölün dibinde çürümeye gönderdi; ama bu arada Göl Kasabası'nın büyük kısmı yok oldu.
 
-## Beş Ordu Savaşı ve Sonrası
+## Beş Ordunun Savaşı ve Sonrası
 
 ![](bilboBaggins/10.jpg)
 
 #### Bilbo Arkentaşı'nı Thranduil'e veriyor
 
-> *"İçinde bildiğinden daha fazla iyilik var, nazik Batı'nın çocuğu. Biraz cesaret ve biraz bilgelik, ölçülü bir şekilde harmanlanmış. Eğer daha çoğumuz yemeğe, neşeye ve bir şarkıya yığılmış altından daha fazla değer verseydi, dünya daha neşeli bir yer olurdu."*
+> *"İçinde bildiğinden daha çok iyilik var, iyi yürekli Batı'nın çocuğu. Biraz cesaret ve biraz bilgelik, ölçüsünce harmanlanmış. İçimizden daha çok kişi yemeği, neşeyi ve şarkıyı istiflenmiş altından üstün tutsaydı, dünya daha neşeli bir yer olurdu."*
 >> \- *Hobbit*, "Dönüş Yolculuğu"
 
-<53>Bu arada Thorin ve kafilesi Yalnız Dağ'ı geri almıştı, ancak Bilbo, Thorin'in çok arzuladığı Arkentaşı'nı bulmuş ve bunu Cüceden sır olarak saklamıştı. Dağın yaşlı bir kuzgunu olan Roäc tarafından Gölkent'te Smaug'un öldüğü haberi verildi, ancak Cücelerin neşesi, hayatta kalan Gölkent İnsanlarının ve Elf kralının ordusunun zenginliklerini geri almak için dağa yürüdüğü haberiyle kısa sürede sönüverdi. Ordulardan şüphelenen Thorin, vardıklarında onlarla herhangi bir anlaşma yapmayı reddetti ve dağa barikat kurarak bir kuşatma başlattı. Bilbo çatışmayı önlemeyi umarak, hazinedeki paylarını takas etmeleri için Arkentaşı'nı Bard ve Thranduil'e götürdü. Bard ve Elf kralının, hobbitin bir süreliğine kendileriyle kalması yönündeki tekliflerine rağmen Bilbo dağa dönmeye karar verdi. Thorin'in kafilesine dönmek üzere ayrıldığında sürpriz bir şekilde Gandalf'ın döndüğünü gördü ve büyücünün kendi kararını desteklediğini anladı. Bilbo daha sonra Cücelere fark ettirmeden dağa geri döndü.
+<53>Bu arada Thorin ve Ortakları Yalnız Dağ'ı geri almıştı; ancak Thorin'in çok arzuladığı Arkentaşı'nı bulan Bilbo, bunu ondan gizledi. Dağın yaşlı kuzgunlarından Roäc, onlara Smaug'un Göl Kasabası'nda öldüğünü haber verdi. Ama hayatta kalan Göl Kasabası insanları ile Elf Kralı'nın ordusunun, servetlerini geri almak için dağa yürüdüğü haberi cücelerin sevincini çabucak gölgeledi. Ordulardan kuşkulanan Thorin, geldiklerinde onlarla herhangi bir anlaşma yapmayı reddetti ve dağın girişine barikat kurdu; böylece kuşatma başladı. Çatışmayı önlemeyi uman Bilbo, hazinedeki payları için pazarlık kozu olarak kullansınlar diye Arkentaşı'nı Bard ile Thranduil'e götürdü. Bard ile Elf Kralı hobbite şimdilik yanlarında kalmasını teklif ettiyse de Bilbo dağa dönmeye karar verdi. Thorin'in kafilesine dönmek üzere yola koyulduğunda Gandalf'ın geri geldiğini görüp şaşırdı; büyücü de kararını destekliyordu. Bilbo daha sonra cücelere fark ettirmeden dağa geri süzüldü.
 
 ![](bilboBaggins/11.jpg)
 
 #### Bilbo Arkentaşı'nı aldığını itiraf ediyor
 
-<53>Kısa süre sonra Bilbo'nun bariz ihanetini öğrenen Thorin öfkelendi ve hobbiti dağdan sürdü. Bilbo, Dáin Demirayak liderliğindeki Demir Tepelerden Cüceler Thorin'in davasına yardım etmek için gelene kadar kısa bir süre Gandalf ve Bard ile kaldı. Ancak bundan kısa bir süre sonra, Bolg liderliğindeki büyük bir goblin ordusu saldırdı ve Cüceleri, Elfleri ve İnsanları hem dağı savunmak hem de hayatta kalmak için birlikte savaşmaya zorladı. Bu savaş Beş Ordu Savaşı olarak anılacaktı ve goblinler yenilmesine rağmen Thorin ve yeğenleri Fíli ile Kíli ölümcül şekilde yaralandı. Bilbo savaşın başlarında bilincini kaybettiği ve yüzüğü taktığı için savaşın sadece bir kısmına tanık oldu ve savaş sonuçlanana kadar fark edilmeden yattı. Savaşa katılan Beorning reisi Beorn, korumalarıyla birlikte Bolg'u katletti ve Thorin'i güvenli bir yere taşıdı. Yaralıların çadırlarına giden Bilbo, Thorin'i hayatının son dakikalarında bir yatakta yatarken buldu. Thorin Bilbo'yu övdü, daha önce ona lanet okuduğu için ondan özür diledi ve ardından vefat etti.
+<53>Kısa süre sonra Bilbo'nun yaptığını öğrenen ve bunu ihanet sayan Thorin öfkeden deliye döndü ve hobbiti dağdan kovdu. Bilbo, Dáin Demirayak önderliğindeki Demir Tepeler cüceleri Thorin'in davasına yardıma gelene dek kısa bir süre Gandalf ve Bard ile kaldı. Ancak bundan az sonra Bolg'un önderliğindeki büyük bir goblin ordusu saldırdı; cüceler, elfler ve insanlar hem dağı savunmak hem de hayatta kalmak için birlikte savaşmak zorunda kaldılar. Bu çarpışma Beş Ordunun Savaşı olarak anıldı. Goblinler yenildi, ama Thorin ile yeğenleri Fíli ve Kíli ölümcül yaralar aldı. Bilbo savaşın yalnızca bir kısmına tanık oldu, çünkü Kartallar geldiği sırada bilincini kaybetti; Yüzük parmağında olduğu için de savaş bitip kendine gelene kadar kimse onu fark etmedi. Savaşa katılmış olan Beorning reisi Beorn, Thorin'i güvenli bir yere taşıdı, ardından Bolg'un muhafızlarını dağıtıp Bolg'u öldürdü. Yaralıların çadırlarına giden Bilbo, Thorin'i bir yatakta, hayatının son dakikalarında buldu. Thorin Bilbo'yu övdü, daha önce ona lanet okuduğu için özür diledi ve ardından hayata gözlerini yumdu.
 
 ![](bilboBaggins/18.jpg)
 
-#### Bilbo Smaug'un altınları içinde
+#### Bilbo, Smaug'un altınları arasında
 
-<53>Thorin'in cenazesinin ardından yeni kral Dáin II ona hazineden onda birlik payını teklif etti, ancak Bilbo reddetti ve biri altınla diğeri gümüşle dolu iki küçük sandık aldı. Bilbo, Beş Ordu Savaşı'na katılan orman-elfi ordusuyla birlikte geri döndü. Bilbo, orman-elfleriyle Kuyutorman'a gitti ve ardından Gandalf ile birlikte Beorn'un evine gitti. Daha sonra Bilbo, Gandalf ile Bert, Tom ve William'ın taşa dönüştüğü yere doğru yola çıktı. Cücelerin daha önce gömdüğü hazinenin bir kısmını çıkardılar ve Bilbo bunların çoğunu Gandalf'a Orta Dünya halklarına yardım etmesi için sundu. Sonunda Shire sınırlarına geldiklerinde ikili yollarını ayırdı ve Gandalf kendi yoluna gitti.
+<53>Thorin'in cenazesinin ardından yeni kral II. Dáin, Bilbo'nun hazinedeki on dörtte birlik payını Bard'a verdi. Bard hobbite cömert bir ödül teklif etti, ama Bilbo bunu geri çevirip yalnızca biri altın, diğeri gümüş dolu iki küçük sandık aldı. Dönüş yoluna, Beş Ordunun Savaşı'na katılan Orman Elfleri ordusuyla birlikte çıktı. Onlarla Kuyutorman'a kadar yol aldı, sonra Gandalf ile birlikte Beorn'un evine gitti. Ardından Bilbo ile Gandalf; Bert, Tom ve William'ın taşa dönüştüğü yere doğru yola koyuldular. Orada cücelerin daha önce gömdüğü hazinenin bir kısmını çıkardılar; Bilbo bunu Gandalf'a sundu, ama büyücü eşit olarak paylaşmakta ısrar etti. Sonunda Shire'ın sınırlarına vardıklarında, Bilbo'nun kapısına kadar atlarını birlikte sürdüler.
 
 ## Shire'a Dönüş
 
 ![](bilboBaggins/12.jpg)
 
-#### Bilbo, Hobbitköy'e dönmek üzere Gandalf'tan ayrılıyor
+#### Bilbo, Hobbitköy'e dönmek üzere Gandalf'tan ayrılıyor (film)
 
-<53>Bilbo nihayet Hobbitköy'e dönmeyi başardı ve burada, onun öldüğüne inanan akrabaları Torba-Bagginslerin eşyalarının çoğunu diğer hobbitlere sattıkları bir müzayedeyle karşılaştı. Torba-Bagginsler bizzat Çıkın Çıkmazı'nda yaşamak istedikleri için Bilbo'yu sağ görmek onları epey kızdırmıştı. Bilbo, satın alanlarla tartışmaktan kaçınmak için satılan eşyalarını geri almak zorunda kaldı. Birkaç yıl sonra Balin ve Gandalf onu ziyaret ederek Orta Dünya'daki güncel haberleri bildirdiler.
+<53>Bilbo nihayet Hobbitköy'e döndüğünde bir müzayedeyle karşılaştı: Onun öldüğüne inanan akrabaları Torbaköylü Bagginsler, eşyalarının çoğunu diğer hobbitlere satıyorlardı. Çıkın Çıkmazı'nda kendileri yaşamak isteyen Torbaköylü Bagginsler, Bilbo'yu sağ görünce epey bozuldular. Bilbo, alıcılarla tartışmaya girmemek için satılmış eşyalarını parasıyla geri almak zorunda kaldı. Birkaç yıl sonra Balin ve Gandalf onu ziyaret edip Orta Dünya'daki son haberleri aktardılar.
 
 ## **Sonraki Yılları**
 
@@ -135,59 +135,59 @@
 
 ![](bilboBaggins/13.jpg)
 
-#### Bilbo eşyalarının açık artırmayla satıldığını görüyor.
+#### Bilbo, eşyalarının açık artırmayla satıldığını görüyor.
 
-<53>Bilbo ödülüyle Çıkın Çıkmazı'na sağ salim dönmüş ve nispeten rahat bir hayat sürmüş olsa da, hayatı eskisi gibi değildi. Öldüğü sanıldıktan sonra aniden dönmesi komşularının bir kısmının saygısını yitirmesine neden olmuştu, sonradan bir tuhaf olarak düşünülmüştü ve işleri ve yaptıkları hakkında pek çok dedikodu ve asılsız söylenti dolaşıyordu. Bu sorunların en kötüsü, öldüğü sanılırken Çıkın Çıkmazı'na sahip olamadıkları için öfkeli olan Torba-Bagginslerden geliyordu. Bilbo, bir kuşak uzaktan ikinci dereceden kuzeni (anne tarafından bir Brandybuck) Frodo'yu veliahtı olarak evlat edindiğinde bu kıskançlık ve öfke daha da arttı.
+<53>Bilbo ödülüyle birlikte Çıkın Çıkmazı'na sağ salim dönmüş ve nispeten rahat bir hayat sürmüş olsa da hayatı artık eskisi gibi değildi. Öldüğü sanılırken ansızın geri dönmesi, komşularının saygısını bir ölçüde yitirmesine yol açtı; zamanla tuhaf biri olarak görülmeye başlandı, işleri ve yaptıkları hakkında pek çok dedikodu ve asılsız söylenti dolaştı. Bu sorunların en kötüsü, öldüğü sanılırken Çıkın Çıkmazı'na sahip olamadıkları için öfkeli olan Torbaköylü Bagginslerden kaynaklanıyordu. Bilbo, ikinci dereceden kuzeninin oğlu Frodo'yu (anne tarafından bir Brandybuck) muhtemel varisi olarak evlat edindiğinde bu kıskançlık ve öfke daha da arttı.
 
-<53>Bilbo hakkında söylenenleri görmezden geldi ve Torba-Bagginslerden olabildiğince kaçındı, hatta bir keresinde onlardan saklanmak için Yüzük'ü bile kullandı. Bilbo parası konusunda çok cömertti ve çoğu insan tuhaflıklarını affetmeye dünden razıydı. Çevre düzenlemesi ve sebze yetiştirme konusunda sık sık danıştığı Gamgeeler başta olmak üzere pek çok arkadaşı vardı. İyi dostu İhtiyar, oğlu Samwise Gamgee'ye özel ders vermesine bile izin vermişti. Bilbo ona okuma yazma öğretti ve bir noktada ona çeşitli şiirler öğretip eski günlere dair masallar anlattı. Yine de yavaş yavaş Çıkın Çıkmazı'ndaki yerleşik ve korunaklı hayatından bıkmaya başlamıştı.
+<53>Bilbo, hakkında söylenenlere kulak asmadı ve Torbaköylü Bagginslerden elinden geldiğince uzak durdu; hatta bir keresinde onlardan saklanmak için Yüzük'ü kullandı. Parası konusunda çok cömertti ve çoğu kişi tuhaflıklarını hoş görmeye hazırdı. Başta bahçe düzenlemesi ve sebze yetiştiriciliği konusunda sık sık danıştığı Gamgeeler olmak üzere pek çok dostu vardı. Yakın dostu Babalık, oğlu Samwise Gamgee'ye ders vermesine bile izin vermişti. Bilbo ona okuma yazma öğretti; zamanla çeşitli şiirler de öğretip kadim günlere dair hikâyeler anlattı. Yine de Çıkın Çıkmazı'ndaki yerleşik ve korunaklı hayatından yavaş yavaş bıkmaya başladı.
 
-## Başka bir macera
+## Başka Bir Macera
 
 ![](bilboBaggins/14.jpg)
 
-#### Bilbo'nun 111. yaş günü partisinde
+#### Bilbo, 111. yaş günü partisi sırasında
 
-<53>Bilbo, Tek Yüzük'ün öneminden habersiz olarak altı on yıl boyunca onun taşıyıcısı oldu. Ancak Ü.Ç. 3001 yılına gelindiğinde Yüzük onu etkilemeye başlamıştı. İçten içe yaşlanmış ve incelmiş hissetmesine rağmen hiç yaşlanmamış gibi görünüyordu. Yerleşip Yalnız Dağ Görevi hakkındaki anılarını tamamlayacak bir yer bulmadan önce bir maceraya daha atılmak istediğine karar verdi.
+<53>Bilbo, öneminden habersiz olarak altmış yıl boyunca Tek Yüzük'ü taşıdı. Ancak Üçüncü Çağ'ın 3001 yılına gelindiğinde Yüzük onu etkilemeye başlamıştı. Hiç yaşlanmamış gibi görünüyordu, ama içten içe yaşlandığını ve inceldiğini hissediyordu. Yerleşip Yalnız Dağ Görevi'ne dair anlatısını tamamlayacağı bir yer bulmadan önce bir maceraya daha atılmak istediğine karar verdi.
 
-<53>Ailesi ve arkadaşlarının şaşkın bakışları arasında 22 Eylül'de Shire'ı terk etme niyetini açıkladığı bir veda Doğum Günü Partisi düzenlendi. Hemen ardından Yüzük'ünü taktı ve komşularına bir şaka yaparak ortadan kayboldu. Evine döndüğünde, onu Yüzük'ü Frodo'ya bırakmaya ikna etmeye çalışan arkadaşı Gandalf ile karşılaştı. Bilbo başlangıçta kabul etse de daha sonra düşmanca bir tavır takındı ve Gandalf'ı "kıymetlim" dediği yüzüğü kendi çıkarı için çalmaya çalışmakla suçladı.
+<53>22 Eylül'de onuruna bir Veda Doğum Günü Partisi düzenlendi; Bilbo burada Shire'dan ayrılmaya niyetli olduğunu açıklayarak ailesini ve dostlarını şaşkına çevirdi. Hemen ardından, komşularına bir şaka yapmak için Yüzük'ünü takıp ortadan kayboldu. Evine döndüğünde karşısında, onu Yüzük'ü Frodo'ya bırakmaya ikna etmeye çalışan dostu Gandalf'ı buldu. Bilbo başta kabul etti, ama sonra düşmanca bir tavır takındı ve Gandalf'ı, "kıymetlim" diye andığı Yüzük'ü kendi çıkarı için çalmaya çalışmakla suçladı.
 
 ![](bilboBaggins/15.jpg)
 
-#### Bilbo Çıkın Çıkmazı'ndan ayrılmadan önce Yüzük'ten vazgeçiyor
+#### Bilbo, Çıkın Çıkmazı'ndan ayrılmadan önce Yüzük'ten vazgeçiyor
 
-> *"Eh, yüzüğümü kendin istiyorsan, söyle! Ama onu alamayacaksın. Kıymetlimi vermeyeceğim, sana söylüyorum."*
+> *"Eh, yüzüğümü kendin için istiyorsan, öyle söyle! Ama onu alamayacaksın. Kıymetlimi kimseye vermem, söylüyorum sana."*
 >> \- Bilbo Baggins
 
-<53>Bilbo'nun bu çıkışı karşısında dehşete düşen Gandalf tüm ihtişamıyla dikildi ve Bilbo'ya onu geride bırakmasını emretti. Bilbo hemen kendine geldi, özür diledi ve Yüzük'ün son zamanlarda kendisini rahatsız ettiğini itiraf etti. Bir anlık iç hesaplaşmanın ardından Bilbo nihayet yüzüğü yere düşürdü ve yüzükten kendi iradesiyle vazgeçen ilk yüzük taşıyıcısı oldu. Bilbo ve Gandalf birbirlerine veda ettiler ve Bilbo yolculuğu için Shire'dan ayrıldı.
+<53>Bilbo'nun bu çıkışı karşısında dehşete düşen Gandalf tüm heybetiyle doğruldu ve Bilbo'ya Yüzük'ü geride bırakmasını emretti. Bilbo hemen kendine geldi, özür diledi ve Yüzük'ün son zamanlarda kendisini rahatsız ettiğini itiraf etti. Kısa bir iç mücadelenin ardından nihayet Yüzük'ü yere bıraktı ve ondan kendi iradesiyle vazgeçen ilk Yüzük Taşıyıcısı oldu. Bilbo ve Gandalf birbirlerine veda ettiler ve Bilbo yolculuğuna çıkmak üzere Shire'dan ayrıldı.
 
-<53>Aynı gün Bilbo, Tek Yüzük'ü ve evi Çıkın Çıkmazı'nı, Bilbo'yu kaybetmesine rağmen kendi kendisinin efendisi olmaya hevesli olan akrabası Frodo Baggins'e bıraktı, çünkü henüz Shire'dan ayrılmaya hazır değildi. Bilbo ayrıldıktan sonra Ayrıkvadi'ye kadar dolaştı ve bir süre dinlendikten sonra Ayrıkvadi'ye dönmeden önce bazı Cücelere Vadi'ye ve Yalnız Dağ'a kadar eşlik etti.
+<53>Aynı gün Bilbo, Tek Yüzük'ü ve evi Çıkın Çıkmazı'nı akrabası Frodo Baggins'e bıraktı. Frodo, Bilbo'yu yitirmesine rağmen kendi kendisinin efendisi olmaya hevesliydi, çünkü Shire'dan ayrılmaya henüz hazır değildi. Bilbo yola çıktıktan sonra gezine gezine Ayrıkvadi'ye vardı; bir süre dinlendikten sonra bazı cücelere Dale'e ve Yalnız Dağ'a kadar eşlik etti, ardından Ayrıkvadi'ye döndü.
 
 ## Ayrıkvadi'deki Hayatı
 
 ![](bilboBaggins/16.jpg)
 
-#### Ayrıkvadi'de Bilbo Baggins
+#### Bilbo Baggins Ayrıkvadi'de
 
-<53>Ü.Ç. 3003 ile Ü.Ç. 3018 yılları arasında Bilbo, maceralarının yazılı bir dökümü olan ve daha sonra Batı Sınırı'nın Kırmızı Kitabı olarak bilinecek olan kitap üzerinde çalıştı. Ayrıca Elfçe çalıştı ve Elflerden Çeviriler adını verdiği Eski Günler'in üç ciltlik bir tarihini derledi. Ayrıkvadi'de kaldığı süre boyunca Aragorn için Her Parlayan Altın Değildir şiirinin yanı sıra Eärendil hakkında çok daha uzun bir şiir besteledi.
+<53>Üçüncü Çağ'ın 3003 ile 3018 yılları arasında Bilbo, maceralarını kaleme aldığı ve daha sonra Batısınırı'nın Kırmızı Kitabı olarak bilinecek olan kitap üzerinde çalıştı. Ayrıca Elfçe üzerine çalıştı ve Kadim Günler'in, Elfçeden Çeviriler adını verdiği üç ciltlik bir tarihini derledi. Ayrıkvadi'de kaldığı süre boyunca Aragorn için Altın Olan Her Şey Parlamaz şiirini, bunun yanı sıra Eärendil hakkında çok daha uzun bir şiir yazdı.
 
-<53>Ekim 3018'de Frodo Ayrıkvadi'ye ulaştı. Bilbo yeğeninin Tek Yüzük'ü yok etme görevinde olduğunu öğrendi ve Elrond'un Divanı'nda Yüzük'ü Mordor'a bizzat götürmeyi teklif etti. Teklifi yaşı nedeniyle kibarca reddedildi, bu yüzden Bilbo, Frodo'ya İğne kılıcını ve koruma için de mithril zırhını verdi. Ancak Frodo güneye giderken o Ayrıkvadi'de kaldı. Frodo döndüğünde, Bilbo Yüzük'ün etkilerinden kısmen kurtulmuş olsa da gözle görülür şekilde yaşlanmıştı ve onu arzulamaya devam ediyordu.
+<53>Ekim 3018'de Frodo Ayrıkvadi'ye ulaştı. Bilbo, yeğeninin Tek Yüzük'ü yok etme görevine çıktığını öğrendi ve Elrond'un Divanı'nda Yüzük'ü Mordor'a bizzat götürmeyi teklif etti. Teklifi yaşı nedeniyle kibarca reddedilince Frodo'ya kılıcı Sting'i ve onu koruması için mithril gömleğini verdi. Ancak Frodo güneye giderken kendisi Ayrıkvadi'de kaldı. Frodo döndüğünde Bilbo gözle görülür şekilde yaşlanmıştı; Yüzük'ün etkilerinden kısmen kurtulmuştu, ama onu arzulamaya devam ediyordu.
 
 ## Orta Dünya'dan Ayrılış
 
 ![](bilboBaggins/17.jpg)
 
-#### Bilbo Orta Dünya'dan ayrılmadan kısa bir süre önce, 131 yaşında
+#### Bilbo, Orta Dünya'dan ayrılmadan kısa bir süre önce, 131 yaşında
 
-<53>Bilbo bir yüzük taşıyıcısı olduğu için Ölümsüz Diyarlar'a Frodo'ya eşlik etmesine izin verildi. 22 Eylül 3021'de Bilbo 131 yaşına girdi ve gelmiş geçmiş en yaşlı hobbit oldu. 29 Eylül'de Gandalf, Elrond, Galadriel ve Frodo ile birlikte Gri Limanlar'da demirlemiş bir gemiye bindi ve Orta Dünya'dan yelken açtı. Sonrasındaki akıbeti bilinmemekle birlikte o da ölümlü bir varlık olduğu için büyük olasılıkla Kutlu Diyar Valinor'un ışığında hayata gözlerini yummuştur.
+<53>Bilbo bir Yüzük Taşıyıcısı olduğu için Frodo'ya Ölümsüz Topraklar'a giderken eşlik etmesine izin verildi. 22 Eylül 3021'de 131 yaşına girdi ve gelmiş geçmiş en yaşlı hobbit oldu. 29 Eylül'de Gandalf, Elrond, Galadriel ve Frodo ile birlikte Gri Limanlar'da bağlı duran bir gemiye bindi ve Orta Dünya'dan yelken açtı. Sonraki akıbeti bilinmemekle birlikte, o da ölümlü bir varlık olduğu için büyük olasılıkla Kutsanmış Diyar Valinor'un ışığında hayata gözlerini yummuştur.
 
-# Karakteri
+# Karakter
 
 ---
 
 ![](bilboBaggins/19.jpg)
 
-#### Bilbo ve İğne Kuyutorman'da
+#### Bilbo ve Sting Kuyutorman'da
 
-<53>Bilbo yemeğe, içkiye, dolu bir pipoya, arkadaşlarına ve neşeye düşkün, çok cana yakın ve iyi huylu bir hobbitti ve yabancıları ve dostlarını; "Hizmetinizdeyim, benim ve ailemin," diyerek misafirperverce selamlamasıyla bilinirdi. Hem Tooklara hem de Bagginslere, temelde birbirine zıt zihniyetlere sahip iki sülaleye akraba olan (Tooklar maceraya ve gezinmeye daha düşkündü, Bagginsler ise hiç değildi) Bilbo, bazen içindeki "Took tarafı" ve "Baggins tarafı" olmak üzere iki farklı yönünün farkına varırdı. Gizliden gizliye maceralar yaşamaktan hoşlansa da yine de yerleşik kalmak isterdi ve gerçek bir macera ihtimali karşısında korkuya kapılırdı.
+<53>Bilbo yemeğe, içkiye, dolu bir pipoya, dostlarına ve neşeye düşkün, çok cana yakın ve terbiyeli bir hobbitti; yabancıları da dostlarını da "Sizin ve ailenizin hizmetindeyim" diyerek konukseverlikle karşılamasıyla bilinirdi. Temelde birbirine zıt zihniyetlere sahip iki sülaleyle, Tooklar ve Bagginslerle akrabaydı; Tooklar maceraya ve gezip dolaşmaya daha düşkündü, Bagginsler ise hiç değildi. Bu yüzden Bilbo zaman zaman içinde iki ayrı yön, bir "Took tarafı" ve bir "Baggins tarafı" olduğunu fark ederdi. Macera yaşamaktan gizliden gizliye büyük zevk alır, ama yine de yerleşik kalmak ister ve gerçek bir macera ihtimali karşısında korkuya kapılırdı.
 
-<53>Bilbo Çıkın Çıkmazı'ndaki hayatından mutlu görünüyordu ve eğer macera başına gelmeseydi babasının çocuğu olarak kalmaktan memnun olacaktı. Eski hayatına döndükten sonra bile hala çok korkuyor ve hobbit kovuğundan hiç ayrılmamış olmayı diliyor olsa da sonunda Took tarafı galip geldi. Böylece başka bir macera arzusu, yaşlılığında bile kalbinden hiçbir zaman tam olarak silinip gitmedi. Bunu Ü.Ç. 3001'de Çıkın Çıkmazı'ndan aniden ayrılmasıyla gösterdi.
+<53>Bilbo, Çıkın Çıkmazı'ndaki hayatından memnun görünüyordu ve macera gelip onu bulmasaydı babasının çocuğu olarak kalmaktan hoşnut olurdu. Hâlâ çok korksa ve hobbit kovuğundan hiç ayrılmamış olmayı dilese de sonunda Took tarafı ağır bastı; evine, eski hayatına döndükten sonra bile bu böyle oldu. Bu yüzden yeni bir macera arzusu, yaşlılığında bile yüreğinden hiçbir zaman tam olarak silinmedi. Üçüncü Çağ'ın 3001 yılında Çıkın Çıkmazı'ndan ansızın ayrılması da bunu gösterdi.

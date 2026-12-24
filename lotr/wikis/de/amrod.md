@@ -1,22 +1,22 @@
 ![](amrod/1.jpg)
 
-#### Amrod leistet mit seinen Brüdern den Eid von Fëanor
+#### Amrod leistet mit seinen Brüdern Feanors Eid
 
-<53>**Amrod** war zusammen mit seinem Zwillingsbruder Amras der jüngste Sohn von Fëanor. Von Fëanors Zwillingssöhnen war Amrod der ältere.
+<53>**Amrod** war neben seinem Zwillingsbruder Amras einer der beiden jüngsten Söhne Feanors. Von Feanors Zwillingssöhnen war Amrod der ältere.
 
 # Geschichte
 ---
 
-<53>Amrod und sein Bruder Amras wurden irgendwann während der Jahre der Bäume in Valinor geboren. Während der Rebellion der Noldor schworen Amrod und seine Brüder den Eid von Fëanor. Bevor sie nach Mittelerde aufbrachen, flehte Nerdanel, Amrods Mutter, Fëanor an, ihre beiden jüngsten Söhne oder zumindest einen von ihnen bei ihr zu lassen. Fëanor weigerte sich, und Nerdanel prophezeite, dass einer von ihnen keinen Fuß auf Mittelerde setzen würde.
+<53>Amrod und sein Bruder Amras wurden irgendwann während der Jahre der Bäume in Valinor geboren. Während der Rebellion der Noldor schworen Amrod und seine Brüder Feanors Eid. Bevor sie nach Mittelerde aufbrachen, flehte Nerdanel, Amrods Mutter, Feanor an, ihre beiden jüngsten Söhne oder zumindest einen von ihnen bei ihr zu lassen. Feanor schlug ihr die Bitte ab, und Nerdanel prophezeite, dass einer von ihnen keinen Fuß auf den Boden Mittelerdes setzen werde.
 
 ![](amrod/2.jpg)
 
 #### Amrod und Amras
 
-<53>Dem Silmarillion zufolge starb Amrod nicht bei der Verbrennung der Schiffe bei Losgar. In dieser Version retteten Amrod und seine sechs Brüder ihren Vater während der Dagor-nuin-Giliath. Er hatte auch zusammen mit seinem Bruder die Ländereien von Estolad gehalten. Im Jahr 538 E.Z. starben Amrod und Amras während des Dritten Sippenmordes an den Mündungen des Sirion.
+<53>Dem Silmarillion zufolge starb Amrod nicht während der Verbrennung der Schiffe bei Losgar. In dieser Version retteten Amrod und seine sechs Brüder ihren Vater in der Dagor-nuin-Giliath. Auch hatte er zusammen mit seinem Bruder über die Lande von Estolad geherrscht. Im Jahr 538 E. Z. starben Amrod und Amras beim Dritten Sippenmord an den Häfen des Sirion.
 
 # Etymologie
 
 ---
 
-<53>Amrods Vatername ist Telufinwë „Letzter Finwë“, höchstwahrscheinlich vom Quenya-Wort tella („hinterste, letzte“). Die Kurzform dieses Namens ist Telvo. Ursprünglich war sein Muttername Ambarussa „Kupferroter Kopf“, von amba („aufwärts“). Als Fëanor auf unterschiedlichen Namen für die Zwillinge bestand, nannte Nerdanel Amrod Umbarto, „der Schicksalhafte“. Fëanor änderte ihn später in Ambarto, „Aufwärts-erhaben“, abgeleitet von amba und arta („erhaben, hoch“).
+<53>Im „Schibboleth Feanors“, wo Amrod der jüngere Zwilling ist, lautet sein Vatername Telufinwe, „Letzter Finwe“, höchstwahrscheinlich vom Quenya-Wort tella („hinterster, letzter“). Die Kurzform dieses Namens ist Telvo. Ursprünglich war sein Muttername Ambarussa, „Rotbrauner Schopf“, von amba („aufwärts“). Als Feanor auf unterschiedlichen Namen für die Zwillinge bestand, sagte Nerdanel, einer von ihnen solle Umbarto heißen, „der vom Schicksal Gezeichnete“, und die Zeit werde entscheiden, welcher. Feanor änderte den Namen später in Ambarto, „Hocherhabener“, von amba und arta („erhaben, hoch“).

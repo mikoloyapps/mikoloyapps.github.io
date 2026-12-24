@@ -1,6 +1,6 @@
 ![](wraiths/0.jpg)
 
-<53>Um **espectro** é alguém que foi morto, mas continua vivo por alguma feitiçaria sombria (necromancia ou uma lâmina de Morgul), ou alguém que morreu na escuridão ou em grave desonra (este último sendo comparável à noção de fantasmas da cultura popular).
+<53>Um **espectro** é alguém que desvaneceu ou foi morto, mas continua vivo por obra de alguma feitiçaria sombria (necromancia ou uma lâmina de Morgul), ou alguém que morreu na escuridão ou em grave desonra (estes últimos são comparáveis à noção de fantasma da cultura popular).
 
 # História
 ---
@@ -11,10 +11,10 @@
 
 ## **Segunda Era**
 
-<53>Durante a influência e o domínio de Sauron na Terra-média, ele persuadiu e corrompeu nove poderosos Homens de linhagem Númenoriana e dos Orientais, dando a cada um deles um dos nove Anéis de Poder. Depois disso, eles desapareceram lentamente na escuridão, tornando-se Espectros do Anel escravizados à vontade de Sauron, fadados a vagar pelo mundo até o seu fim.
+<53>No período em que exerceu sua influência e seu domínio na Terra-média, Sauron seduziu e corrompeu nove homens poderosos, de linhagem númenoriana e oriental, dando a cada um deles um dos nove Anéis de Poder. Depois disso, eles foram aos poucos desvanecendo na escuridão, tornando-se Espectros do Anel, escravizados à vontade de Sauron e fadados a vagar pelo mundo até encontrarem seu fim.
 
 ## **Terceira Era**
 
-<53>Os Dunlendings temiam que Helm Mão-de-Martelo fosse um espectro que vagava por Rohan como seu protetor.
+<53>Após a morte de Helm Mão de Martelo, os homens diziam que seu espectro andava entre os inimigos de Rohan e os matava de medo.
 
-<53>Nenhuma outra evidência de quaisquer outros espectros está registrada como existente na Terra-média, exceto pelos Espectros do Anel, que continuaram no Leste e em Minas Morgul e foram enviados para procurar o Um Anel. Quando Frodo foi esfaqueado pelo Rei-bruxo de Angmar, ele foi infectado pela magia maligna de uma faca de Morgul; se Glorfindel não tivesse salvado Frodo, ele eventualmente teria se tornado um espectro também.
+<53>Além dos Homens Mortos do Templo da Colina, os principais espectros de que há registro na Terra-média foram os Espectros do Anel, que continuaram no Leste e em Minas Morgul e foram enviados em busca do Um Anel. Quando Frodo foi apunhalado pelo Rei dos Bruxos de Angmar, foi contaminado pela magia maligna de uma faca de Morgul; se Glorfindel não o tivesse ajudado e Elrond não o tivesse curado, ele próprio teria acabado por se tornar um espectro.

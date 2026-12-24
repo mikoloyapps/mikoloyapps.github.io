@@ -1,9 +1,9 @@
 ![](elrond/1.jpg)
 
-> *"O rosto de Elrond não tinha idade, nem velho nem jovem, embora nele estivesse escrita a memória de muitas coisas, tanto alegres quanto tristes. Seu cabelo era escuro como as sombras do crepúsculo, e sobre ele havia uma tiara de prata; seus olhos eram cinzentos como uma noite clara, e neles havia uma luz como a luz das estrelas. Venerável ele parecia, como um rei coroado com muitos invernos, e ainda assim robusto como um guerreiro provado na plenitude de sua força. Ele era o Senhor de Valfenda e poderoso tanto entre os Elfos quanto entre os Homens."*
+> *"O rosto de Elrond não tinha idade, não era velho nem jovem, embora nele estivesse escrita a memória de muitas coisas, tanto alegres quanto tristes. Seu cabelo era escuro como as sombras do crepúsculo, e sobre ele havia um diadema de prata; seus olhos eram cinzentos como um anoitecer claro, e neles havia uma luz como a luz das estrelas. Parecia venerável como um rei coroado por muitos invernos, e ainda assim vigoroso como um guerreiro experiente na plenitude de sua força. Era o Senhor de Valfenda, poderoso tanto entre os elfos quanto entre os homens."*
 >> \- A Sociedade do Anel
 
-<53>**Elrond** (Sindarin: "Abóbada Estelar") o Meio-Elfo, Senhor de Valfenda, foi um poderoso governante Élfico dos tempos antigos que habitou na Terra-média da Primeira Era até o início da Quarta Era. Ele foi o pai de Elladan e Elrohir e de Arwen Undómiel, a futura esposa de Aragorn II Elessar.
+<53>**Elrond** (sindarin: "Abóbada Estelar"), o Meio-elfo, Senhor de Valfenda, foi um poderoso governante élfico dos tempos antigos que viveu na Terra-média da Primeira Era até o início da Quarta Era. Foi pai de Elladan e Elrohir e de Arwen Undómiel, que viria a ser a esposa de Aragorn II Elessar.
 
 # História
 ---
@@ -12,29 +12,29 @@
 
 ![](elrond/2.jpg)
 
-#### Maglor criando Elrond
+#### Elrond criado por Maglor
 
-<53>Elrond Meio-Elfo era filho de Eärendil e Elwing, e bisneto de Lúthien. Ele nasceu no refúgio dos Portos de Sirion em Beleriand no final da Primeira Era, pouco antes de seu saque pelos Filhos de Fëanor. Elrond e seu irmão gêmeo Elros foram capturados e criados por Maglor, um filho de Fëanor. Embora a princípio não houvesse grande amor entre eles, Maglor acabou tendo pena deles, os acalentou e, eventualmente, passou a amá-los. No final da Primeira Era e da Guerra da Ira, os Filhos de Fëanor estavam novamente trabalhando sozinhos, sugerindo que a essa altura Elrond e Elros haviam deixado seu cativeiro nominal e viajado para Lindon.
+<53>Elrond Meio-elfo era filho de Eärendil e Elwing, e bisneto de Lúthien. Nasceu no refúgio dos Portos do Sirion, em Beleriand, no final da Primeira Era, pouco antes de o lugar ser saqueado pelos filhos de Fëanor. Elrond e seu irmão gêmeo, Elros, foram capturados e criados por Maglor, um dos filhos de Fëanor. Embora a princípio não houvesse grande amor entre eles, com o tempo Maglor se apiedou dos meninos, tratou-os com carinho e acabou por amá-los. No final da Primeira Era e da Guerra da Ira, os filhos de Fëanor estavam novamente agindo sozinhos, o que sugere que, a essa altura, Elrond e Elros já haviam deixado seu cativeiro nominal e viajado para Lindon.
 
 ## **Segunda Era**
 
-<53>A Elrond e Elros foi dada a escolha, no final da Primeira Era, de serem contados entre os Homens ou os Elfos. Elros escolheu o Destino dos Homens e se tornou Elros Tar-Minyatur, o primeiro Rei de Númenor. Elrond escolheu ser contado entre os Elfos e permaneceu em Lindon como capitão e arauto de Gil-galad, o Alto-Rei dos Noldor.
+<53>No final da Primeira Era, Elrond e Elros puderam escolher se seriam contados entre os homens ou entre os elfos. Elros escolheu o Destino dos Homens e se tornou Elros Tar-Minyatur, o primeiro Rei de Númenor. Elrond escolheu ser contado entre os elfos e permaneceu em Lindon como capitão e arauto de Gil-galad, o Alto Rei dos Noldor.
 
 ![](elrond/3.jpg)
 
 #### Elrond em batalha durante a Guerra da Última Aliança
 
-<53>Com o início da Guerra dos Elfos e Sauron na S.E. 1695, Elrond foi enviado a Eregion por Gil-galad numa tentativa de protegê-la das forças invasoras de Sauron. Infelizmente, as hostes de Elrond chegaram tarde demais e não eram grandes o suficiente por si sós para derrotar o exército de Sauron. Ele recuou para o norte com os refugiados de Eregion, incluindo Celeborn, escapando apenas porque as forças de Durin III assaltaram o exército de Sauron pela retaguarda. Foi durante os dois anos seguintes (S.E. 1697) que Elrond fundou Valfenda aos pés das Montanhas Sombrias, como um santuário e fortaleza. Nos quatro anos seguintes, Valfenda foi sitiada pelas forças de Sauron.
+<53>Com o início da Guerra entre os Elfos e Sauron, no ano 1695 da Segunda Era, Elrond foi enviado a Eregion por Gil-galad numa tentativa de protegê-la das forças invasoras de Sauron. Infelizmente, a hoste de Elrond chegou tarde demais e não era grande o bastante para derrotar sozinha o exército de Sauron. Ele recuou para o norte com os refugiados de Eregion, entre eles Celeborn, e só escapou porque as forças de Durin III atacaram o exército de Sauron pela retaguarda. Foi durante os dois anos seguintes (1697 S.E.) que Elrond fundou Valfenda, aos pés das Montanhas Sombrias, como santuário e fortaleza. Nos quatro anos seguintes, Valfenda ficou sitiada pelas forças de Sauron.
 
-<53>Com a chegada dos Númenorianos, o exército que sitiava Valfenda foi encurralado entre as forças de Gil-galad e Elrond e destruído. Elrond permaneceu em Valfenda e sediou o primeiro Conselho Branco, com a presença de Galadriel, no qual foi decidido que a casa de Elrond, a Última Casa Amiga, permaneceria sendo a última fortaleza a oeste das Montanhas Sombrias, e que os Três Anéis, então mantidos por Gil-galad e Galadriel, permaneceriam ocultos. De acordo com um relato, Gil-galad deu a Elrond o anel Vilya, o Anel Azul, nesta época, embora em outros relatos Gil-galad tenha guardado tanto Narya quanto Vilya até o final da Segunda Era. Foi também aqui que Elrond conheceu Celebrían, a filha de Celeborn e Galadriel.
+<53>Com a chegada dos númenorianos, o exército que sitiava Valfenda foi encurralado entre as forças de Gil-galad e as de Elrond e destruído. Elrond permaneceu em Valfenda e sediou o primeiro Conselho Branco, do qual Galadriel participou e no qual se decidiu que a casa de Elrond, a Última Casa Amiga, seria mantida como fortaleza élfica no leste de Eriador, e que os Três Anéis, então em poder de Gil-galad e Galadriel, permaneceriam ocultos. De acordo com um relato, foi nessa época que Gil-galad deu a Elrond Vilya, o Anel Azul, embora em outros relatos Gil-galad tenha guardado tanto Narya quanto Vilya até o final da Segunda Era. Foi também ali que Elrond conheceu Celebrían, a filha de Celeborn e Galadriel.
 
 ![](elrond/4.jpg)
 
-#### Elrond em Valfenda na época da Demanda de Erebor
+#### Elrond em Valfenda na época da Busca de Erebor
 
-<53>Perto do final da Segunda Era, Elrond cavalgou ao lado de Gil-galad na Última Aliança de Elfos e Homens, que partiu de Valfenda para Mordor na S.E. 3431. Elrond foi o arauto de Gil-galad durante a guerra contra Sauron. A Aliança, que também incluía Elfos de Lothlórien, Homens de Arnor e Gondor, e Anões provavelmente liderados por Durin IV, derrotou o exército de Sauron na Batalha de Dagorlad e montou cerco a Barad-dûr por sete anos. Por fim, o próprio Sauron foi derrotado por Elendil e Gil-galad, permitindo a Isildur cortar o Um Anel do dedo de Sauron e reivindicá-lo para si mesmo.
+<53>Perto do final da Segunda Era, Elrond cavalgou ao lado de Gil-galad na Última Aliança de Elfos e Homens, que partiu de Valfenda rumo a Mordor no ano 3434 da Segunda Era. Elrond foi o arauto de Gil-galad durante a guerra contra Sauron. A Aliança, que também incluía elfos de Lothlórien, homens de Arnor e Gondor e anões provavelmente liderados por Durin IV, derrotou o exército de Sauron na Batalha de Dagorlad e manteve Barad-dûr sob cerco por sete anos. Por fim, o próprio Sauron foi derrotado por Elendil e Gil-galad, o que permitiu que Isildur cortasse o Um Anel do dedo de Sauron e o tomasse para si.
 
-<53>A guerra cobrou um preço alto às forças tanto de Elfos quanto de Homens. Gil-galad, Elendil e seu filho mais novo Anárion foram mortos no cerco. Somente Elrond e Círdan permaneceram como os comandantes dos Elfos, e Isildur como Alto-Rei dos Reinos no Exílio. Ao descobrir que Isildur havia reivindicado o Um Anel para si mesmo, Elrond instou Isildur a jogar o Anel nas fogueiras da Montanha da Perdição, mas a sedução do Anel fez Isildur recusar. Isildur reivindicou o Anel como reparação de sangue por seu pai e irmão, e Elrond (talvez não compreendendo totalmente a natureza do Um Anel) reconheceu a reivindicação dele. Elrond então retornou a Valfenda no final da guerra.
+<53>A guerra cobrou um preço alto das forças tanto dos elfos quanto dos homens. Gil-galad, Elendil e o filho mais novo deste, Anárion, foram mortos no cerco. Restaram apenas Elrond e Círdan como comandantes dos elfos, e Isildur como Alto Rei dos Reinos no Exílio. Ao descobrir que Isildur havia tomado o Um Anel para si, Elrond insistiu para que ele o lançasse nos fogos da Montanha da Perdição, mas a sedução do Anel fez Isildur recusar. Isildur reivindicou o Anel como reparação de sangue por seu pai e seu irmão, e Elrond e Círdan não conseguiram dissuadi-lo. Elrond então retornou a Valfenda, no final da guerra.
 
 ## **Terceira Era**
 
@@ -42,42 +42,42 @@
 
 #### Elrond parte da Terra-média
 
-<53>No ano de 109 da T.E., Elrond casou-se com Celebrían. No ano de 130 da T.E., os gêmeos Elladan e Elrohir nasceram, e na T.E. 241, uma filha, Arwen Undómiel. Elrond perdeu Celebrían na T.E. 2510 quando ela foi emboscada por Orcs ao cruzar as Montanhas Sombrias e, incapaz de se recuperar, pegou um navio para as Terras Imortais.
+<53>No ano 109 da Terceira Era, Elrond casou-se com Celebrían. No ano 130 da Terceira Era nasceram os gêmeos Elladan e Elrohir e, em 241, uma filha, Arwen Undómiel. Elrond perdeu Celebrían no ano 2510 da Terceira Era: ela havia sido emboscada por orcs no ano anterior, ao atravessar as Montanhas Sombrias, e, sem conseguir se recuperar, tomou um navio para as Terras Imortais.
 
-<53>Nos anos posteriores, ele foi fundamental para abrigar os herdeiros de Isildur enquanto a linhagem durou; o mais famoso desses filhos dos homens foi Aragorn II, a quem ele acolheu e criou como seu após o pai do menino, Arathorn II, morrer na T.E. 2933. Elrond, prevendo o futuro difícil do menino, deu-lhe o nome de Estel, esperança em Sindarin. Aragorn cresceu em Imladris ignorando sua linhagem real até Elrond lhe contar quando ele alcançou a idade adulta.
+<53>Nos anos posteriores, ele teve papel fundamental ao abrigar os herdeiros de Isildur enquanto a linhagem durou; o mais famoso desses filhos dos homens foi Aragorn II, a quem ele acolheu e criou como seu após a morte do pai do menino, Arathorn II, no ano 2933 da Terceira Era. Elrond, prevendo o futuro difícil do menino, deu-lhe o nome de Estel, que em sindarin significa esperança. Aragorn cresceu em Imladris sem saber de sua linhagem real, até que Elrond lhe contou quando ele chegou à idade adulta.
 
-<53>Ele também era membro do Conselho Branco, que frequentemente ocorria em Valfenda, e era um grande amigo de Gandalf, o Cinzento. Ele ajudou a expedição de Thorin II Escudo-de-Carvalho a retomar a Montanha Solitária descobrindo e traduzindo a Escrita Lunar no mapa de Thorin.
+<53>Ele também era membro do Conselho Branco, que muitas vezes se reunia em Valfenda, e era um grande amigo de Gandalf, o Cinzento. Ajudou a expedição de Thorin II Escudo de Carvalho para retomar a Montanha Solitária ao descobrir e traduzir a escrita da lua no mapa de Thorin.
 
 ![](elrond/6.jpg)
 
-#### Elrond como ele aparece em O Hobbit: A Batalha dos Cinco Exércitos
+#### Elrond como aparece em O Hobbit: A Batalha dos Cinco Exércitos
 
-<53>Ao saber que Aragorn e Arwen haviam ficado noivos na T.E. 2980, Elrond ficou triste, sabendo que sua filha havia feito a escolha de se tornar mortal e, portanto, decretou que, por tal preço, ela não poderia se casar com um homem que fosse menos do que o Rei de Arnor e Gondor.
+<53>Ao saber que Aragorn e Arwen haviam ficado noivos, no ano 2980 da Terceira Era, Elrond se entristeceu, pois sabia que sua filha havia feito a escolha de se tornar mortal; decretou, portanto, que, por tal preço, ela só poderia se casar com um homem que fosse nada menos que o Rei de Arnor e Gondor.
 
-<53>Após a partida de Frodo do Condado com o Um Anel, Elrond enviou cavaleiros para ajudar a guiá-lo em segurança de volta a Valfenda. Um destes, Glorfindel, encontrou Frodo com sucesso e o ajudou a chegar a Valfenda. Em 25 de outubro de 3018 ele realizou o Conselho no qual foi decidido tentar destruir o Um Anel. Ele parece ter selecionado os membros da Sociedade, exceto Frodo e Sam.
+<53>Após a partida de Frodo do Condado com o Um Anel, Elrond enviou cavaleiros para ajudar a guiá-lo até Valfenda. Um deles, Glorfindel, conseguiu encontrar Frodo e o ajudou a chegar a Valfenda. Em 25 de outubro de 3018, Elrond realizou o Conselho no qual se decidiu tentar destruir o Um Anel. Ao que parece, foi ele quem escolheu os membros da Sociedade, com exceção de Frodo e Sam.
 
-<53>Cinco meses depois, Elrond enviou seus filhos Elladan e Elrohir com os Guardiões do Norte para Rohan. Por intermédio de seus filhos, Elrond aconselhou Aragorn a seguir pelas Sendas dos Mortos.
+<53>Cerca de quatro meses depois, os filhos de Elrond, Elladan e Elrohir, cavalgaram com os Guardiões do Norte até Rohan. Por intermédio de seus filhos, Elrond aconselhou Aragorn a seguir pelas Sendas dos Mortos.
 
 ![](elrond/7.jpg)
 
-#### Elrond em "O Senhor dos Anéis: Os Anéis de Poder" da Amazon
+#### Elrond em "O Senhor dos Anéis: Os Anéis de Poder", da Amazon
 
-<53>Elrond permaneceu em Valfenda até a destruição do Um Anel e de Sauron, após o que ele foi para Minas Tirith para entregar o Cetro de Annúminas ao Rei Elessar e entregar sua filha Arwen Undómiel em casamento. Em 29 de setembro de 3021, Elrond deixou a Terra-média para cruzar o mar com os outros Portadores do Anel, para nunca mais voltar.
+<53>Elrond permaneceu em Valfenda até a destruição do Um Anel e de Sauron; depois disso, foi a Minas Tirith para entregar o Cetro de Annúminas ao Rei Elessar e dar a mão de sua filha, Arwen Undómiel, em casamento. Em 29 de setembro de 3021, Elrond deixou a Terra-média para cruzar o mar com os outros Portadores dos Anéis e nunca mais voltar.
 
-# Personagem
+# Caráter
 
 ---
 
-<53>Elrond era um guerreiro habilidoso em batalha e havia comandado vários exércitos Élficos, incluindo a Última Aliança. Ele era igualmente eficiente na liderança e dava muitos conselhos sábios. Ele possuía o dom da presciência, através do qual podia ver terras e eventos muito distantes de Valfenda. Ele também era perito em curar outras pessoas, embora não se saiba se por meio de conhecimento médico ou de magia. O último pode ser mais provável, pois Elrond conseguiu curar uma ferida de Morgul, algo que é quase invariavelmente fatal devido à sua associação com feitiçaria sombria. Embora não se saiba quão poderoso Elrond era em comparação com outros Senhores Élficos, ele certamente detinha um vasto potencial, sendo descendente da Maia angelical Melian e sendo o portador do anel de poder Vilya. Uma demonstração notável incluiu Elrond invocando uma grande inundação no Rio Bruinen para varrer os Nazgûl. Elrond também estava familiarizado com o ósanwe, a habilidade de entrar nas mentes de outras pessoas. Após a destruição do Um Anel, Elrond comunicou-se mentalmente com Galadriel e Gandalf em sua jornada de volta de Minas Tirith.
+<53>Elrond era um guerreiro habilidoso em batalha: havia comandado forças élficas em Eregion e lutado na Última Aliança. Era igualmente eficaz como líder e deu muitos conselhos sábios. Possuía o dom da presciência, por meio do qual podia ver terras e acontecimentos muito distantes de Valfenda. Também era perito em curar os outros, embora não se saiba se por conhecimento médico ou por magia. A segunda hipótese talvez seja a mais provável, pois Elrond conseguiu curar um ferimento de Morgul, algo quase invariavelmente fatal devido à sua ligação com a feitiçaria das trevas. Embora não se saiba ao certo quão poderoso Elrond era em comparação com outros senhores élficos, ele certamente possuía um vasto potencial, por ser descendente da angelical Maia Melian e portador do Anel de Poder Vilya. Uma demonstração notável foi a grande enchente que Elrond invocou no Rio Bruinen para varrer os Nazgûl. Elrond também estava familiarizado com o ósanwe, a habilidade de entrar na mente de outras pessoas. Após a destruição do Um Anel, Elrond comunicou-se mentalmente com Galadriel e Gandalf na viagem de volta de Minas Tirith.
 
 ![](elrond/8.jpg)
 
-#### Elrond e Celebrimbor aproximam-se do Portão Oeste de Khazad-dûm
+#### Elrond e Celebrimbor aproximam-se do Portão Oeste de Khazad-dûm (Os Anéis de Poder)
 
-<53>Elrond era um dos líderes mais incorruptíveis da Terra-média. Aragorn especulou que entre os poucos capazes de resistir completamente ao poder de oratória de Saruman estavam Elrond, Galadriel e Gandalf. Elrond também rejeitou e se opuso a Sauron quando este último ofereceu uma parceria com os Elfos.
+<53>Elrond era um dos líderes mais incorruptíveis da Terra-média. Aragorn supunha que, entre os poucos capazes de resistir completamente ao poder das palavras de Saruman, estavam Elrond, Galadriel e Gandalf. Elrond também rejeitou Sauron e se opôs a ele quando este ofereceu uma parceria aos elfos.
 
 # Etimologia
 
 ---
 
-<53>Elrond é um nome Sindarin que significa "Abóbada Estelar" ou "Elfo da caverna", de el ("Elfo" ou "estrella", de forma intercambiável) e rond ("caverna, abóbada").
+<53>Elrond é um nome sindarin que significa "Abóbada Estelar" ou "Elfo da caverna", de el ("elfo" ou "estrela", indistintamente) e rond ("caverna, abóbada").
