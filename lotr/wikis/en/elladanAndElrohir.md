@@ -9,7 +9,7 @@
 
 <53>Elladan and Elrohir were born in TA 130, and had a younger sister, Arwen. Through their mother Celebrían, they were the only grandsons of Lady Galadriel and Lord Celeborn of Lothlórien.
 
-<53>In TA 2509, the brothers rescued their mother from her imprisonment by Orcs. Although she was physically healed by Elrond, after fear and torment from the Orcs she lost all joy from Middle-earth, and so she departed for the Undying Lands the next year. Due to this, the twins harbored great hatred for Orcs.
+<53>In TA 2509, the brothers rescued their mother from her imprisonment by Orcs. Although she was physically healed by Elrond, after fear and torment from the Orcs she lost all joy in Middle-earth, and so she departed for the Undying Lands the next year. Due to this, the twins harbored great hatred for Orcs.
 
 ![](elladanAndElrohir/2.jpg)
 
@@ -19,7 +19,7 @@
 
 ## War of the Ring
 
-<53>When the Fellowship of the Ring formed in Rivendell, the twins' role was to scout the lands and prepare the way for the Fellowship. Later, they traveled along with Halbarad and the Grey Company. They delivered a message from their father concerning the Paths of the Dead and accompanied Aragorn, Legolas and Gimli there. Elladan traveled behind the company, the Dead following after him. They battled on the Fields of Pelennor "with stars bound to their brows."
+<53>When the Fellowship of the Ring formed in Rivendell, the twins' role was to scout the lands and prepare the way for the Fellowship. Later, they traveled along with Halbarad and the Grey Company. They delivered a message from their father concerning the Paths of the Dead and accompanied Aragorn, Legolas and Gimli there. Elladan traveled behind the company, the Dead following after him. They battled on the Fields of Pelennor "with stars on their brow."
 
 
 ![](elladanAndElrohir/3.jpg)
@@ -30,7 +30,7 @@
 
 ## After the War
 
-<53>After the war, Elladan and Elrohir met the escort of Arwen in Lothlórien, and together, they traveled to Minas Tirith. The brothers arrived first and carried a banner of silver. They were followed by Glorfindel and Erestor.
+<53>After the war, Elladan and Elrohir met the escort of Arwen on its way from Lothlórien, and together, they traveled to Minas Tirith. The brothers arrived first and carried a banner of silver. They were followed by Glorfindel and Erestor.
 
 ## **Fourth Age and beyond**
 
@@ -44,7 +44,7 @@
 
 ---
 
-<53>Though Tolkien never specifically states that Elrohir and Elladan were twins, it is suspected that they were for four reasons: first, they are described as "So much alike were they, the sons of Elrond, that few could tell them apart: dark-haired, grey-eyed, and their faces elven-fair, clad alike in bright mail beneath cloaks of silver-grey" (Tolkien 761). Secondly, one is rarely mentioned without the other, and their names are only separated when they are speaking. Thirdly, they were both born in the same year, and elven pregnancies last a full year. Fourthly, the birth of twins was not a rare occurrence in their family history (Amrod and Amras, Eluréd and Elurín, Elrond and Elros).
+<53>Though The Lord of the Rings never specifically states that Elrohir and Elladan were twins, it is suspected that they were for four reasons: first, they are described as "So much alike were they, the sons of Elrond, that few could tell them apart: dark-haired, grey-eyed, and their faces elven-fair, clad alike in bright mail beneath cloaks of silver-grey". Secondly, one is rarely mentioned without the other, and their names are seldom separated except when they are speaking. Thirdly, they were both born in the same year, and elven pregnancies last a full year. Fourthly, the birth of twins was not a rare occurrence in their family history (Amrod and Amras, Eluréd and Elurín, Elrond and Elros).
 
 <53>The brethren were friends and companions-in-arms of the Rangers of the North, and helped defend the remnants of Arnor from evil after the fall of the North-kingdom. They held a special grudge against Orcs because of their mother's suffering at their hands.
 

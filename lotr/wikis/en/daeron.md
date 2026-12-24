@@ -2,7 +2,7 @@
 
 <53>**Daeron** was a Sindarin elf of Doriath and King Thingol's loremaster and minstrel. Because of his love for Lúthien, he was jealous of Beren Erchamion, and was a key figure in the betrayal of their love to Thingol.
 
-<53>Daeron was a brilliant loremaster and also the greatest musician of all the Children of Ilúvatar. Second to him was only Maglor, one of infamous Fëanor's sons.
+<53>Daeron was a brilliant loremaster and also the greatest musician of all the Elves east of the Sea. Second to him was only Maglor, one of infamous Fëanor's sons.
 
 # History
 ---
@@ -13,11 +13,11 @@
 
 #### Daeron's sorrow
 
-<53>Twenty years after the Return of the Ñoldor, Daeron and his kinsman Mablung both attended the Mereth Aderthad near the Eithel Ivrin to bear greetings from Thingol as his messengers to Fingolfin, High King of the Ñoldor.
+<53>Twenty years after the Return of the Ñoldor, Daeron and Mablung both attended the Mereth Aderthad near Eithel Ivrin to bear greetings from Thingol as his messengers to Fingolfin, High King of the Ñoldor.
 
-<53>Daeron loved Thingol's daughter Lúthien more than anything, devising music in her honor and often played it while she danced. However, she did not return his affections. Hundreds of years later, when Beren crossed the Girdle of Melian and came to Doriath, he and Lúthien fell in love, though they kept it secret from Thingol, knowing he would not approve of his daughter promising herself to a mortal Man. However, Daeron's jealousy of their love for each other caused him to spy on them both and report what he saw and heard to Thingol.
+<53>Daeron loved Thingol's daughter Lúthien more than anything, devising music in her honor and often playing it while she danced. However, she did not return his affections. Hundreds of years later, when Beren crossed the Girdle of Melian and came to Doriath, he and Lúthien fell in love, though they kept it secret from Thingol, knowing he would not approve of his daughter promising herself to a mortal Man. However, Daeron's jealousy of their love for each other caused him to spy on them both and report what he saw and heard to Thingol.
 
-<53>Later, when Lúthien learned Sauron had imprisoned her beloved Beren, she sought Daeron's counsel but he betrayed her to the king, causing her to be imprisoned in Hírilorn. After she had escaped and went away to find Beren and was feared to be lost, Daeron repented his previous deeds and left Doriath to search for her in vain. He lost his way and never returned to Doriath passing over the Blue Mountains, where he dwelt long after in dark places lamenting his love for Lúthien. His ultimate fate or whereabouts afterwards are not known.
+<53>Later, when Lúthien learned Sauron had imprisoned her beloved Beren, she sought Daeron's counsel but he betrayed her to the king, causing her to be imprisoned in Hírilorn. After she had escaped and gone away to find Beren and was feared to be lost, Daeron repented his previous deeds and left Doriath to search for her in vain. He lost his way and never returned to Doriath, passing over the Blue Mountains into the East of Middle-earth, where he dwelt long after beside dark waters, lamenting his love for Lúthien. His ultimate fate or whereabouts afterwards are not known.
 
 # Etymology
 

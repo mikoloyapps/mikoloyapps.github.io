@@ -15,9 +15,9 @@
 
 #### The Elvenking
 
-<53>Thranduil was the only son of Oropher, King of the Woodland Realm. He was born during the First Age, and lived in Doriath at some point prior to the Second Kinslaying. At the beginning of the Second Age, some Sindar traveled east and Oropher eventually founded the Elven realm in Greenwood the Great.
+<53>Thranduil was the son of Oropher, King of the Woodland Realm. He was born during the First Age, and lived in Doriath at some point prior to the Second Kinslaying. At the beginning of the Second Age, some Sindar traveled east and Oropher eventually founded the Elven realm in Greenwood the Great.
 
-<53>In SA 3434, Thranduil and his father fought in the Battle of Dagorlad. Oropher was slain and Thranduil returned to Greenwood with roughly a third of the army that had marched to war. He claimed his inheritance and became King of the Woodland Realm, reigning over the whole of Greenwood the Great.
+<53>In SA 3434, Thranduil and his father fought in the Battle of Dagorlad. Oropher was slain in the first assault upon Mordor, and after the war Thranduil returned to Greenwood with roughly a third of the army that had marched to war. He claimed his inheritance and became King of the Woodland Realm, reigning over the whole of Greenwood the Great.
 
 ## **Third Age**
 
@@ -35,11 +35,11 @@
 
 #### The Elvenking arrives at the Lonely Mountain
 
-<53>When Thorin II Oakenshield and company entered northern Mirkwood, the party encountered visions of a feast in the woods, which unknown to them was Thranduil's court. Different members of the party tried to enter the clearing where the feast was being held, but each time darkness would fall and the interrupter fell into a deep sleep. In this manner was Thorin separated from the company, and captured by Thranduil. He provided no information when interrogated, and Thranduil, in turn, sent him to the dungeon cave "not too gently, for they did not love Dwarves and thought he was an enemy". The rest of the party was captured shortly after and brought before Thranduil. When the party proved uncooperative with Thranduil's questioning, he accused them of wandering in his kingdom without leave, interrupting their feast, and stirring up trouble with spiders. They were sent to the dungeon as well, in separate cells and unaware that Thorin was captured.
+<53>When Thorin II Oakenshield and company entered northern Mirkwood, the party encountered visions of a feast in the woods, which unknown to them was Thranduil's court. Different members of the party tried to enter the clearing where the feast was being held, but each time darkness would fall and the interrupter fell into a deep sleep. In this manner was Thorin separated from the company, and captured by Thranduil's Elves, who dragged him to the king's cave "not too gently, for they did not love Dwarves and thought he was an enemy". He provided no information when interrogated, and Thranduil, in turn, sent him to the dungeon. The rest of the party was captured shortly after and brought before Thranduil. When the party proved uncooperative with Thranduil's questioning, he accused them of wandering in his kingdom without leave, interrupting their feast, and stirring up trouble with spiders. They were sent to the dungeon as well, in separate cells and unaware that Thorin was captured.
 
 ![](thranduil/5.jpg)
 
-#### Thranduil confronts Narzug, a captured Orc
+#### Thranduil confronts Narzug, a captured Orc (film)
 
 > **Thranduil**: *"What were you doing in the forest?"*
 > **Thorin**: *"Looking for food and drink, because we were starving."*
@@ -52,17 +52,17 @@
 
 ![](thranduil/6.jpg)
 
-#### Thranduil as shown during the Siege of Dale
+#### Thranduil as shown during the Siege of Dale (film)
 
-<53>After the battle and Thorin's death, Thranduil took Orcrist, which was previously confiscated in Mirkwood, and laid it upon Thorin's tomb. The treasure was divided among Elves and Men, and Thranduil received the Emeralds of Girion. Bilbo, Gandalf and Beorn traveled with the Elf-host back to Mirkwood but would not stay in the woods, even when Thranduil asked them to.
+<53>After the battle and Thorin's death, Thranduil took Orcrist, which was previously confiscated in Mirkwood, and laid it upon Thorin's tomb. Bard received a fourteenth share of the treasure, and gave Thranduil the Emeralds of Girion. Bilbo, Gandalf and Beorn traveled with the Elf-host back to Mirkwood but would not stay in the woods, even when Thranduil asked them to.
 
 <53>When Bilbo and Gandalf bade farewell, Bilbo gave Thranduil a necklace of silver and pearls. The king gave Bilbo the title of "elf-friend" and returned with his host to their halls.
 
 ## War of the Ring
 
-<53>During the War of the Ring, he sent his son Legolas to Rivendell, along with other Elves, to report Gollum's escape from Mirkwood. The gradually-established friendship between the Dwarf Gimli and Legolas later helped to reconcile Thranduil's people with the Dwarves.
+<53>During the War of the Ring, he sent his son Legolas to Rivendell, along with other Elves, to report Gollum's escape from Mirkwood. The gradually established friendship between the Dwarf Gimli and Legolas later helped to reconcile Thranduil's people with the Dwarves.
 
-<53>When the forces from Dol Guldur later attacked Mirkwood, Thranduil repulsed the attack and had the victory. He came into an agreement with Celeborn that the southern part of Mirkwood would be counted as East Lórien. Thranduil took the northern region as far as the Mountains of Mirkwood; the wide forest between Mirkwood and East Lórien was given to the Beornings and Woodmen. At this time also, Thranduil renamed Mirkwood Eryn Lasgalen, the Wood of Greenleaves.
+<53>When the forces from Dol Guldur later attacked Mirkwood, Thranduil repulsed the attack and had the victory. He came to an agreement with Celeborn that the southern part of Mirkwood would be counted as East Lórien. Thranduil took the northern region as far as the Mountains of Mirkwood; the wide forest between the mountains and East Lórien was given to the Beornings and Woodmen. At this time also, Thranduil and Celeborn renamed Mirkwood Eryn Lasgalen, the Wood of Greenleaves.
 
 ## **Fourth Age**
 
@@ -72,4 +72,4 @@
 
 ---
 
-<53>Thranduil is a Sindarin word for "Vigorous spring", from tharan ("vigorous") and ethuil ("spring"). It was said that the name "Thranduil" was of Lemberin language (later Avarin or Telerian), along with other Sindarin names such as Legolas, Nimrodel, and Amroth among others.
+<53>Thranduil is a Sindarin word for "Vigorous spring", from tharan ("vigorous") and ethuil ("spring"). In an earlier text, Tolkien said that the name "Thranduil" was of the Lemberin language (later Avarin or Telerian), along with other names such as Legolas, Nimrodel, and Amroth.

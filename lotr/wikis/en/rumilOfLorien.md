@@ -2,7 +2,7 @@
 
 #### Rúmil (right) and his brothers
 
-<53>**Rúmil** was an Elf of Lórien and brother of Orophin and Haldir, the leading Marchwarden of Lórien, during the Third Age.
+<53>**Rúmil** was an Elf of Lórien and brother of Orophin and Haldir, a Marchwarden of Lórien, during the Third Age.
 
 # History
 ---
@@ -13,7 +13,7 @@
 
 #### Marchwarden of Lothlórien
 
-<53>Later, he and Haldir guided the Fellowship to Caras Galadhon. Rúmil spoke very little Westron and so could not significantly interact with the Fellowship when he and his brothers encountered them in the forest.
+<53>Later, he and Haldir guided the Fellowship to the crossing of the Silverlode, from where Rúmil went back to the Nimrodel to keep watch. Rúmil spoke very little Westron and so could not significantly interact with the Fellowship when he and his brothers encountered them in the forest.
 
 # Etymology
 

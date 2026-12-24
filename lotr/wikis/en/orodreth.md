@@ -1,13 +1,13 @@
 ![](orodreth/1.jpg)
 
-<53>**Orodreth** was a Ñoldorin Elf of the First Age who was the second ruler of the underground city of Nargothrond in western Beleriand. He was born to a Noldorin father, Finarfin, and a Telerin mother, Eärwen, in the city of Tirion during the Years of the Trees and was the brother of Finrod Felagund, Angrod, Aegnor and Galadriel. Orodreth had an only child and daughter Finduilas with an unnamed wife. He was later killed in the Battle of Tumhalad.
+<53>**Orodreth** was a Ñoldorin Elf of the First Age who was the second ruler of the underground city of Nargothrond in western Beleriand. He was born to a Ñoldorin father, Finarfin, and a Telerin mother, Eärwen, in the city of Tirion during the Years of the Trees and was the brother of Finrod Felagund, Angrod, Aegnor and Galadriel. Orodreth had an only child and daughter Finduilas with an unnamed wife. He was later killed in the Battle of Tumhalad.
 
 <53>However, according to later notes of Tolkien's, Orodreth was the son of Finarfin's son Angrod and Eldalótë. Hence, this made Orodreth the grandson of Finarfin and Eärwen since he was Angrod's son, and he became the nephew of Finrod, Aegnor, and Galadriel. Orodreth's wife was a Sindarin lady of the North, and they had two children: Finduilas and Gil-galad.
 
 # History
 ---
 
-<53>Through his grandmother Eärwen of the Falmari (Teleri of Aman), he shared the blood of both the Ñoldor (House of Finarfin) and that of the Falmari (House of Olwë). After the Doom of Mandos was announced in Araman, he and the rest of the Ñoldor left for Middle-earth. Even as his grandfather Finarfin and many of his House turned back to Valinor, Orodreth stayed with his uncle Fingolfin and his host and pursued his journey to Middle-earth.
+<53>Through his grandmother Eärwen of the Falmari (Teleri of Aman), he shared the blood of both the Ñoldor (House of Finarfin) and that of the Falmari (House of Olwë). After the Doom of Mandos was announced in Araman, he and the rest of the Ñoldor left for Middle-earth. Even as his grandfather Finarfin and many of his House turned back to Valinor, Orodreth stayed with his great-uncle Fingolfin and his host and pursued his journey to Middle-earth.
 
 ![](orodreth/2.jpg)
 
@@ -25,6 +25,6 @@
 
 <53>The name Orodreth is Sindarin for "mountaineer", which came from the word orod ("mountain").
 
-<53>His name in Quenya was Artaresto, which appears to have come from the word arta ("fortress, high") and resto, which have originated from the word retta ("climber").
+<53>His name in Quenya was Artaresto, which appears to have come from the word arta ("fortress, high") and resto, which may have originated from the word retta ("climber").
 
-<53>Interestingly, if the second part of his Quenyan name did come from retta, it is easily concievable that the second component of his Quenyan name resto was converted into reth when translated into Sindarin, hence "mountaineer", or more literally in this case, "mountain climber".
+<53>Interestingly, if the second part of his Quenya name did come from retta, it is easily conceivable that the second component of his Quenya name resto was converted into reth when translated into Sindarin, hence "mountaineer", or more literally in this case, "mountain climber".

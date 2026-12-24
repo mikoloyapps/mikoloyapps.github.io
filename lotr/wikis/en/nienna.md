@@ -21,11 +21,11 @@
 
 <53>The pity of Nienna is most clearly seen in her support for Melkor when he sued for the pardon of the Valar. Though she spent her time in the world mourning for the destruction he had wreaked in Arda, when he sued for release after his three ages of Captivity, Nienna spoke on his behalf.
 
-<53>After the Flight of the Ñoldor, Nienna mourned for the destruction of the Two Trees, and her tears brought healing, but could not heal the mortal wounds. Thus, the trees brought forth their last flower and fruit, and made into the Sun and Moon.
+<53>After the Flight of the Ñoldor, Nienna mourned for the destruction of the Two Trees, and her tears brought healing, but could not heal the mortal wounds. Thus, the trees brought forth their last flower and fruit, which were made into the Sun and Moon.
 
-<53>Gandalf was Nienna's greatest pupil among all the others who dwelt in the Halls of Nienna. She taught him pity and many other things before he was chosen as the second wizard sent to lead the people of Middle-earth into standing against Sauron.
+<53>Gandalf was a pupil of Nienna; he dwelt in Lórien, but often came to her halls. She taught him pity and many other things before he was chosen as one of the wizards sent to lead the people of Middle-earth into standing against Sauron.
 
-<53>All that is known about her appearance is that she wore a grey hood. Given that Gandalf was her greatest student, his being clothed in grey may have been a mark of respect to his teacher.
+<53>All that is known about her appearance is that she wore a grey hood. Given that Gandalf was her student, his being clothed in grey may have been a mark of respect to his teacher.
 
 # Etymology
 

@@ -37,15 +37,15 @@
 
 ![](celeborn/3.jpg)
 
-#### Celeborn leaves to sail to the Undying Lands, as seen in The Return of the King.
+#### Celeborn leaves to sail to the Undying Lands, as seen in the film The Return of the King.
 
 <53>The realm of Eregion was founded in SA 750, and Galadriel and Celeborn are said to have dwelled there for a time along with Celebrimbor and the Elven-smiths. The Elves of Eregion had dealings with the Dwarves of Khazad-dûm nearby, but Celeborn still distrusted Dwarves and would not enter Khazad-dûm, although the Dwarves there had nothing to do with the destruction of Doriath.
 
 <53>The Elves of Eregion also had contact with the Elves of Lothlórien on the other side of the Misty Mountains. According to one story, Galadriel went to dwell in Lothlórien around SA 1350 to SA 1400 while Celeborn remained in Eregion. However, in other versions of the story both Galadriel and Celeborn stayed in Eregion.
 
-<53>Sauron came to Eregion in a fair disguise as Annatar the "Lord of gifts" in SA 1200 and deceived the Elven-smiths, who began forging the Rings of Power under his instruction in SA 1500. Sauron forged the One Ring to rule the others around SA 1600, and Celebrimbor hid from him the Three Elven Rings of Power that he had made without Sauron's knowledge. Enraged, Sauron attacked Eregion in SA 1697.
+<53>Sauron came to Eregion in a fair disguise as Annatar the "Lord of Gifts" in SA 1200 and deceived the Elven-smiths, who began forging the Rings of Power under his instruction in SA 1500. Sauron forged the One Ring to rule the others around SA 1600, and Celebrimbor hid from him the Three Elven Rings of Power that he had made without Sauron's knowledge. Enraged, Sauron attacked Eregion in SA 1697.
 
-<53>Celeborn led a sortie from Eregion to meet the vanguard of Sauron's army. He was able to drive the enemy back long enough to join forces with Elrond, who brought reinforcements from Lindon. But Sauron's army was greater than their combined forces and Eregion soon fell. Celebrimbor was killed, and Sauron took the Nine Rings and at least six of the Seven rings. Sauron would eventually be driven back to Mordor in SA 1701 with the aid of the Númenóreans.
+<53>Celeborn led a sortie from Eregion to meet the vanguard of Sauron's army. He was able to drive the enemy back long enough to join forces with Elrond, who brought reinforcements from Lindon. But Sauron's army was greater than their combined forces and Eregion soon fell. Celebrimbor was killed, and Sauron took the Nine Rings and at least six of the Seven Rings. Sauron would eventually be driven back to Mordor in SA 1701 with the aid of the Númenóreans.
 
 <53>The movements of Celeborn and Galadriel after the fall of Eregion are unclear. Celeborn may have gone to Lothlórien to help strengthen their defenses against Sauron. He and Galadriel may have lived there for a time, but they did not become the rulers of Lothlórien then. The King of Lothlórien at that time was Amdír, who was killed in the War of the Last Alliance at the end of the Second Age and was succeeded by his son Amroth.
 
@@ -63,7 +63,7 @@
 
 <53>Celebrían was on her way to Lothlórien to visit her parents in TA 2509 when she was captured by Orcs on the Pass of Caradhras. Her sons Elladan and Elrohir rescued her, but the horror of the experience remained with Celebrían and she decided to leave Middle-earth the next year to dwell in the Undying Lands.
 
-<53>In TA 2941, Sauron was driven out of Dol Guldur by the White Council - of which Galadriel was a member. However, Sauron had been prepared for the attack and returned to Mordor. He sent three Nazgûl led by Khamûl to reoccupy Dol Guldur in TA 2951.
+<53>In TA 2941, Sauron was driven out of Dol Guldur by the White Council, of which Galadriel was a member. However, Sauron had been prepared for the attack and returned to Mordor. He sent three Nazgûl led by Khamûl to reoccupy Dol Guldur in TA 2951.
 
 <53>Aragorn came to Lothlórien in TA 2980 and was betrothed to Arwen, who was there visiting her grandparents.
 
@@ -71,7 +71,7 @@
 
 <53>In December of 3018, Elladan and Elrohir brought word to Celeborn and Galadriel of the Fellowship of the Ring's quest to destroy the One Ring. The Fellowship arrived in Lothlórien on January 15, 3019, and was brought to Caras Galadhon to meet Celeborn and Galadriel on January 17.
 
-<53>Celeborn at first welcomed Gimli despite his distrust of Dwarves and said he hoped that there could be friendship between their peoples once more. Then he learned that the Balrog had been disturbed by an expedition of Dwarves to Khazad-dûm led by Balin several years before, and that the Balrog had attacked the Fellowship resulting in the loss of Gandalf the Grey. Celeborn was angry at first and regretted allowing the Fellowship to enter Lothlórien, but Galadriel soothed him and he apologized to Gimli.
+<53>Celeborn at first welcomed Gimli despite his distrust of Dwarves and said he hoped that there could be friendship between their peoples once more. Then he learned that the Balrog had been disturbed by an expedition of Dwarves to Khazad-dûm led by Balin some thirty years before, and that the Balrog had attacked the Fellowship resulting in the loss of Gandalf the Grey. Celeborn was angry at first and regretted allowing the Fellowship to enter Lothlórien, but Galadriel soothed him and he apologized to Gimli.
 
 <53>Celeborn promised to help the Fellowship in any way he could. On the eve of the Fellowship's departure from Lothlórien, he discussed what route they might take, and offered them boats to ease their journey down the Anduin. The next day on February 16, Celeborn and Galadriel prepared a feast for the Fellowship and gave them gifts. Celeborn gave them further advice about navigating the Great River Anduin.
 
@@ -95,4 +95,4 @@
 
 ---
 
-<53>The name Celeborn means "Silver tree", from the Sindarin words celeb ("silver") and orn ("tree"). His original name was Teleporno, a Telerin name which means "Silver-high", from Quenya, tyelpe ("silver").
+<53>The name Celeborn means "Silver tree", from the Sindarin words celeb ("silver") and orn ("tree"). His original name was Teleporno, a Telerin name which means "Silver-high", from Telerin telepi ("silver").

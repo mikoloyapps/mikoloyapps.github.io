@@ -1,9 +1,9 @@
 ![](khamul/1.jpg)
 
 > *"Shire... Baggins..."*
->> \- Khamûl, to Farmer Maggot
+>> \- Khamûl, to Farmer Maggot (film)
 
-<53>**Khamûl** was one of the nine Ringwraiths second to the Witch-king, in Middle-earth. During the Third Age, he held Dol Guldur as Sauron's lieutenant. After the Witch-king was slain, he became the Lord of Nazgûl for a short period.
+<53>**Khamûl** was one of the nine Ringwraiths in Middle-earth, second to the Witch-king. During the Third Age, he held Dol Guldur as Sauron's lieutenant. After the Witch-king was slain, he became the Lord of the Nazgûl for a short period.
 
 # History
 ---
@@ -14,7 +14,7 @@
 
 #### Khamûl the Easterling
 
-<53>Khamûl was once a mortal man, an Easterling who ruled in Rhûn. He received one of the nine Rings of Power from the Dark Lord Sauron and in time he was corrupted and became one of his servants.
+<53>Khamûl was once a mortal man, an Easterling. He received one of the nine Rings of Power from the Dark Lord Sauron and in time he was corrupted and became one of his servants.
 
 <53>He first appeared as one of the Nazgûl in SA 2251.
 
@@ -24,7 +24,7 @@
 
 ## War of the Ring
 
-<53>Khamûl was the wraith who pursued the hobbits to Bucklebury Ferry in the Shire, and who asked Farmer Maggot for "Baggins" just before Frodo Baggins left Hobbiton.
+<53>Khamûl was the wraith who pursued the hobbits to Bucklebury Ferry in the Shire, and who asked Farmer Maggot for "Baggins" shortly before Frodo Baggins came to his farm.
 
 ![](khamul/3.jpg)
 

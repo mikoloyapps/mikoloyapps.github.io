@@ -10,7 +10,7 @@
 
 ## **Early life**
 
-<53>Legolas was the only son of Thranduil, King of the Elves of Northern Mirkwood. His exact date of birth and mother's name are unknown.
+<53>Legolas was the son of Thranduil, King of the Elves of Northern Mirkwood. His exact date of birth and mother's name are unknown.
 
 ## **War of the Ring**
 
@@ -18,11 +18,11 @@
 
 #### Legolas in combat with the Goblins during the Skirmish in Balin's Tomb
 
-<53>Legolas came to the Council of Elrond in Rivendell, the great meeting held by the Elf lord Elrond, as a messenger from his father to discuss the escape of Gollum. When the council was choosing the "Nine Walkers" to pit against the "Nine Riders," Legolas volunteered to represent the Elves, and to become one of the members of the Fellowship that would set out to destroy the One Ring.
+<53>Legolas came to the Council of Elrond in Rivendell, the great meeting held by the Elf lord Elrond, as a messenger from his father to discuss the escape of Gollum. When the council was choosing the "Nine Walkers" to pit against the "Nine Riders," Legolas was chosen to represent the Elves, and to become one of the members of the Fellowship that would set out to destroy the One Ring.
 
-<53>During their journey, Legolas would stay at the rear due to his keen eyes. On Caradhras, Legolas was able to run nimbly over the snow, leaving behind little imprint, whereas his companions struggled to plough through it. When Gandalf gave his counsel, Legolas voted against passing through Moria. In the morning, the Fellowship was waylaid by Wargs and Legolas fought in their defence. After the battle, he picked up his arrows, save one which was damaged.
+<53>During their journey, Legolas would stay at the rear due to his keen eyes. On Caradhras, Legolas was able to run nimbly over the snow, leaving behind little imprint, whereas his companions struggled to plough through it. When Gandalf gave his counsel, Legolas voted against passing through Moria. That night, the Fellowship was waylaid by Wargs and Legolas fought in their defence. After the battle, he picked up his arrows, save one which was damaged.
 
-<53>Gimli quarreled with him in Moria (which was not unexpected considering the ancient quarrel between Elves and Dwarves) - Legolas' father Thranduil had once imprisoned Gimli's father, Glóin.
+<53>Gimli quarrelled with him at the gates of Moria (which was not unexpected considering the ancient quarrel between Elves and Dwarves) - Legolas' father Thranduil had once imprisoned Gimli's father, Glóin.
 
 ![](legolas/3.jpg)
 
@@ -30,7 +30,7 @@
 
 <53>He and Gimli became friends, however, when Gimli greeted the Elf, Lady Galadriel, with gentle words. Before the Fellowship departed from Lothlórien, Legolas was given a new Galadhrim longbow. While the Fellowship was travelling over the River Anduin, he used his new bow to shoot an overhead Nazgûl on a Fellbeast with one masterful shot in the dark.
 
-<53>After the breaking of the Fellowship, Legolas and Aragorn sang a song of lament for the fall of Boromir. He then led the way as he, Aragorn and Gimli raced through Rohan after the Uruk-hai who had taken Merry and Pippin. During that week, he was given a grey horse named Arod, on which he and Gimli would often ride together, from Éomer and his Éored.
+<53>After the breaking of the Fellowship, Legolas and Aragorn sang a song of lament for the fall of Boromir. He, Aragorn and Gimli then raced through Rohan after the Uruk-hai who had taken Merry and Pippin. During that week, he was given a horse named Arod, on which he and Gimli would often ride together, from Éomer and his éored.
 
 <53>In Fangorn Forest, Legolas, Aragorn, and Gimli were reunited with Gandalf, now called Gandalf the White. Upon their meeting, Gandalf delivered the messages of Galadriel to them:
 
@@ -39,9 +39,9 @@
 
 ![](legolas/9.jpg)
 
-#### Legolas confronts Thorin and Company
+#### Legolas confronts Thorin and Company (film)
 
-<53>In the Battle of the Hornburg, Legolas and Gimli engaged in an Orc-slaying contest that Gimli won (the score being 42 to 43, respectively), though Legolas was not jealous, stating, "You have passed my score by one but I do not grudge you the game, so glad am I to see you on your legs."
+<53>In the Battle of the Hornburg, Legolas and Gimli engaged in an Orc-slaying contest that Gimli won (the score being 41 to 42, respectively), though Legolas was not jealous, stating, "You have passed my score by one but I do not grudge you the game, so glad am I to see you on your legs."
 
 <53>In Rohan, he and Gimli followed Aragorn, Elladan and Elrohir to the Paths of the Dead. His horse, Arod, refused to enter the paths, but Legolas calmed him. Their company rode on, with Elladan as the last, but Legolas looked back and saw the Dead following the Grey Company.
 
@@ -52,7 +52,7 @@
 
 #### Legolas in Parth Galen
 
-<53>Legolas fought in the Battle of the Pelennor Fields with Gimli and the sons of Elrond. After the battle, he and Gimli entered Minas Tirith; Legolas sang an elven-song as he walked, and suggested that the city needed more gardens. They met Prince Imrahil and went to the Houses of Healing, at which he remembered the cries of the gulls at Pelargir and sang a song about his newly kindled sea-longing.
+<53>Legolas fought in the Battle of the Pelennor Fields with Gimli and the sons of Elrond. After the battle, he and Gimli entered Minas Tirith; Legolas sang an elven-song as he walked, and suggested that the city needed more gardens. They met Prince Imrahil and went to the Houses of Healing, at which he remembered the cries of the gulls at Pelargir and spoke of his newly kindled sea-longing, and sang of the fields of Lebennin.
 
 > *Silver flow the streams from Celos to Erui*
 > *In the green fields of Lebennin!*
@@ -69,7 +69,7 @@
 
 #### Legolas and Gimli sail to Valinor
 
-<53>After the destruction of the One Ring and of Sauron, Legolas stayed for the coronation of Aragorn and his marriage to Arwen. Later, he and Gimli travelled together to Helm's Deep, visiting the Glittering Caves, and then traveled through Fangorn Forest. Eventually, Legolas came to Ithilien with some of his people, with his father's leave, to live out his remaining time in Middle-earth helping to restore the woodlands that had been war-torn. After Aragorn's death, Legolas made a ship in Ithilien and left Middle-earth to go over the sea. His strong friendship with Gimli prompted Legolas to invite him to accompany him to the Undying Lands; making him the first and only Dwarf to do so. He was never seen again in Middle-earth.
+<53>After the destruction of the One Ring and of Sauron, Legolas stayed for the coronation of Aragorn and his marriage to Arwen. Later, he and Gimli travelled together to Helm's Deep, visiting the Glittering Caves, and then travelled through Fangorn Forest. Eventually, Legolas came to Ithilien with some of his people, with his father's leave, to live out his remaining time in Middle-earth helping to restore the woodlands that had been war-torn. After Aragorn's death, Legolas made a ship in Ithilien and left Middle-earth to go over the sea. His strong friendship with Gimli prompted Legolas to invite him to accompany him to the Undying Lands, making Gimli the first and only Dwarf to do so. He was never seen again in Middle-earth.
 
 # Character
 
@@ -79,9 +79,9 @@
 
 #### Young Legolas
 
-<53>Although he lived among them, Legolas was not fully of the Silvan Elves. As a son of the Elven-king Thranduil, who had originally come from Doriath, Legolas was at least half Sindar; his mother's identity is completely unknown. This is complicated by the fact that a small minority of Sindarin Elves ruled the predominantly Silvan Woodland Realm of Northern Mirkwood, a minority to which Legolas belonged. The Sindarin minority in that realm, who should have been nobler and wiser than the Silvan Elves can be seen as having "gone native" at the end of the First Age: after Morgoth was defeated and all grand Elf-kingdoms of Beleriand were destroyed, the Sindar nobles can be seen as having reverted to a simpler society.
+<53>Although he lived among them, Legolas was not fully of the Silvan Elves. As a son of the Elven-king Thranduil, who had originally come from Doriath, Legolas was at least half Sindar; his mother's identity is completely unknown. This is complicated by the fact that a small minority of Sindarin Elves ruled the predominantly Silvan Woodland Realm of Northern Mirkwood, a minority to which Legolas belonged. The Sindarin minority in that realm, who should have been nobler and wiser than the Silvan Elves, can be seen as having "gone native" at the end of the First Age: after Morgoth was defeated and all grand Elf-kingdoms of Beleriand were destroyed, the Sindar nobles can be seen as having reverted to a simpler society.
 
-<53>Like all Elves, Legolas had great respect and appreciation for nature. After the Fellowship parted from Fangorn Forest, he longed to return once more to explore its wonders more thoroughly. He was kind, caring greatly for his friends, even Gimli the Dwarf, though Elves and Dwarves almost never expressed liking for one another in Middle-earth.
+<53>Like all Elves, Legolas had great respect and appreciation for nature. After he left Fangorn Forest, he longed to return once more to explore its wonders more thoroughly. He was kind, caring greatly for his friends, even Gimli the Dwarf, though Elves and Dwarves almost never expressed liking for one another in Middle-earth.
 
 # Powers and abilities
 
@@ -91,7 +91,7 @@
 
 #### Legolas' Bow of the Galadhrim
 
-<53>As an Elf, Legolas had the abilities typical of his race. He could walk silently on grass and snow leaving minimal footprints, allowing him to advance unhindered. His eyes were sharper than that of Men, seeing through great distances and in the dark. He could even sleep while walking, which contributed to allowing him to travel 45 leagues in less than four days with Aragorn and Gimli. He tamed unruly horses with only a few words, without needing reins or saddles.
+<53>As an Elf, Legolas had the abilities typical of his race. He could walk silently on grass and snow leaving minimal footprints, allowing him to advance unhindered. His eyes were sharper than those of Men, seeing through great distances and in the dark. He could even sleep while walking, which contributed to allowing him to travel 45 leagues in less than four days with Aragorn and Gimli. He tamed unruly horses with only a few words, without needing reins or saddles.
 
 # Weapons
 
@@ -107,6 +107,6 @@
 
 ---
 
-<53>The name Legolas is a Silvan dialect form of pure Sindarin Laegolas, meaning 'green leaf'. It consists of Sindarin words laeg ("green") and golas ("a collection of leaves, foliage, being a prefixed collective form of las(s) "leaf"). The Quenya translation of Legolas is Laiqualassë.
+<53>The name Legolas is a Silvan dialect form of pure Sindarin Laegolas, meaning 'green leaf'. It consists of Sindarin words laeg ("green") and golas ("a collection of leaves, foliage", being a prefixed collective form of las(s) "leaf"). The Quenya translation of Legolas is Laiqualassë.
 
-<53>There might, however, be a certain meaning to his name: laeg is a very rare, archaic word for "green", which is normally replaced by calen (cf. Calenhad, mutated Parth Galen and plural Pinnath Gelin) and is otherwise almost only preserved in Laegrim, Laegel(d)rim (Sindarin form of Quenya Laiquendi), the Green Elves of the First Age. It may be that Thranduil named his son Legolas to at least partially refer to this people, who were remote kin and ancestors of the later Silvan Elves whom Thranduil ruled.
+<53>There might, however, be a certain meaning to his name: laeg is a very rare, archaic word for "green", which is normally replaced by calen (cf. Calenhad, mutated Parth Galen and plural Pinnath Gelin) and is otherwise almost only preserved in Laegrim, Laegel(d)rim (Sindarin form of Quenya Laiquendi), the Green Elves of the First Age. It may be that Thranduil named his son Legolas to at least partially refer to this people, who were remote kin of the later Silvan Elves whom Thranduil ruled.

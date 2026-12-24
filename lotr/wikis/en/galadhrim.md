@@ -13,4 +13,4 @@
 
 <53>In TA 1980, a Balrog in Khazad-dûm was freed. Upon this event, many Galadhrim fled south to Edhellond with their king, Amroth. The Galadhrim that remained lived quietly in Lórien, protected from the menaces of Dol Guldur and the Orcs of the Misty Mountains by the power of Galadriel until the end of the Third Age. With the departure of Galadriel to the Undying Lands, Lórien quickly became deserted. The remaining Galadhrim either went with Celeborn to Rivendell or presumably joined with Thranduil's people in the Greenwood.
 
-<53>Their language was a dialect of Sindarin.Galadhrim was also the name used for the realm's warriors.
+<53>Their language was a dialect of Sindarin. In some adaptations, Galadhrim is also the name used for the realm's warriors.

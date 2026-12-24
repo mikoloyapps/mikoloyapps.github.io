@@ -1,6 +1,6 @@
 ![](arwen/1.jpg)
 
->*"For I am the daughter of Elrond. I shall not go with him when he departs to the Havens: for mine is the choice of Lúthien, and as she so have I chosen, both the sweet and the bitter."*
+>*"For I am the daughter of Elrond. I shall not go with him now when he departs to the Havens: for mine is the choice of Lúthien, and as she so have I chosen, both the sweet and the bitter."*
 >> \- The Return of the King
 
 <53>**Arwen** was the Half-elven daughter of Elrond and Celebrían. She was often called **Arwen Undómiel** or **"Evenstar"**.
@@ -11,7 +11,7 @@
 ---
 
 ## **Early life**
-<53>Arwen was born in TA 241, to Lord Elrond and Lady Celebrían of Rivendell. Like her father and brothers, she had the right to choose between immortality or mortal life. She lived most of her life in Rivendell and Lothlórien interchangeably.
+<53>Arwen was born in TA 241, to Lord Elrond and Lady Celebrían of Rivendell. Like her father and brothers, she had the right to choose between immortality and mortal life. She lived most of her life in Rivendell and Lothlórien alternately.
 
 ## **Third Age**
 
@@ -33,7 +33,7 @@
 
 ## After the War
 
-<53>Arwen arrived at Minas Tirith after Aragorn had become King of Gondor and Arnor, and they married on Midsummer's Day in the year TA 3019, after the end of the War of the Ring. She became Queen of the Reunited Kingdom. After marrying Aragorn, she bestowed upon Frodo Baggins a gift; her place on the ships to Valinor. She bore Aragorn's son, Eldarion, and several unnamed daughters, some time in the Fourth Age.
+<53>Arwen arrived at Minas Tirith after Aragorn had become King of Gondor and Arnor, and they married on Midsummer's Day in the year TA 3019, after the end of the War of the Ring. She became Queen of the Reunited Kingdom. After marrying Aragorn, she bestowed upon Frodo Baggins a gift: her place on the ships to Valinor. She bore Aragorn's son, Eldarion, and several unnamed daughters, some time in the Fourth Age.
 
 ## **Fourth Age**
 
@@ -45,9 +45,9 @@
 
 ![](arwen/4.jpg)
 
-#### Arwen takes up the task of delivering Frodo to Rivendell
+#### Arwen takes up the task of delivering Frodo to Rivendell (film)
 
-<53>Arwen was described to be the most beautiful of the last generation of High Elves in Middle-earth, and was even said to bear a remarkable resemblance to her ancestress, Lúthien. J.R.R. Tolkien described Arwen as following:
+<53>Arwen was described as the most beautiful of the last generation of High Elves in Middle-earth, and was even said to bear a remarkable resemblance to her ancestress, Lúthien. J.R.R. Tolkien described Arwen as follows:
 
 > *"In the middle of the table, against the woven cloths upon the wall, there was a chair under a canopy, and there sat a lady fair to look upon, and so like was she in form of womanhood to Elrond that Frodo guessed that she was one of his close kindred. Young she was and yet not so. The braids of her dark hair were touched by no frost, her white arms and clear face were flawless and smooth, and the light of stars was in her bright eyes, grey as a cloudless night; yet queenly she looked, and thought and knowledge were in her glance, as of one who has known many things that the years bring."*
 >> \- The Fellowship of the Ring
@@ -66,7 +66,7 @@
 
 <53>After the War of the Ring ended, Arwen and Aragorn produced the future heir of the throne, Eldarion.
 
-<53>By Arwen and Aragorn's marriage, the long-sundered lines of the Half-elven were joined. Their union also served to unite and preserve the bloodlines of the Three Kings of the High Elves (Ingwë, Finwë, and the brothers Olwë and Elwë) as well as the only line with Maiar blood through Arwen's great-great-great grandmother, Melian, Queen of Doriath, and also on Aragorn's side, through the line of Kings of Arnor and Númenor to Elros, Elrond's brother, whose great-great-grandmother was also Melian.
+<53>By Arwen and Aragorn's marriage, the long-sundered lines of the Half-elven were joined. Their union also served to unite and preserve the bloodlines of the Three Kings of the High Elves (Ingwë, Finwë, and the brothers Olwë and Elwë) as well as the only line with Maiar blood through Arwen's great-great-great-grandmother, Melian, Queen of Doriath, and also on Aragorn's side, through the line of Kings of Arnor and Númenor to Elros, Elrond's brother, whose great-great-grandmother was also Melian.
 
 # Etymology
 

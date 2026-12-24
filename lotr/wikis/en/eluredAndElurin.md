@@ -7,11 +7,11 @@
 # History
 ---
 
-<53>Eluréd and Elurín were born in the short-lived renewed Kingdom of Doriath under their father Dior. They were named after their great-grandfather Elu Thingol, the King of Doriath. They had a younger sister named Elwing.
+<53>Eluréd and Elurín were born before their father Dior came to Menegroth and renewed the Kingdom of Doriath for a short time. They were named after their great-grandfather Elu Thingol, the King of Doriath. They had a younger sister named Elwing.
 
 <53>The boys lived peacefully with their father and mother in Menegroth until the dreaded Oath of Fëanor descended on Doriath due to Dior's failure to turn over the Silmaril under the threat of war. When the Sons of Fëanor attacked, the twins were seized by the cruel servants of Celegorm and abandoned in the forest to die. However, Maedhros, the eldest of the Sons of Fëanor, bitterly regretted this deed and sought for them in vain in the surrounding forest.
 
-<53>They were never found and were presumed to have perished in the forest. Tradition among the Nandor of Ossiriand held that they were led to the safety of the woodlands by birds and beasts and thereby survived.
+<53>They were never found and were presumed to have perished in the forest. In one of Tolkien's texts, however, some say that birds helped them and led them to Ossiriand.
 
 # Etymology
 

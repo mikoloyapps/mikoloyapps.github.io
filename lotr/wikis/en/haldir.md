@@ -1,6 +1,6 @@
 ![](haldir/1.jpg)
 
-#### "The Dwarf breathed so loudly we could have shot him in the dark"
+#### "The Dwarf breathes so loud, we could have shot him in the dark"
 
 <53>**Haldir** was an Elf of Lothlórien, probably a Silvan Elf, and a marchwarden who guarded the forest's northern borders. When the Fellowship of the Ring arrived in Lórien, he became their guide to Caras Galadhon. He and his companions wore grey, hooded cloaks and resided on platforms or "flets".
 
@@ -13,21 +13,21 @@
 
 ![](haldir/2.jpg)
 
-#### Haldir fighting in Helm's Deep, on the Deeping Wall
+#### Haldir fighting in Helm's Deep, on the Deeping Wall (film)
 
-<53>On January 15, 3019, Haldir and fellow guards encountered the Fellowship near the Nimrodel in the eaves of the forest. Haldir was able to speak to the Fellowship, for he knew the Common Tongue. He welcomed Legolas as a distant kinsman from the north (Mirkwood), and recognized Aragorn as a friend to Lady Galadriel. He was prepared to lead the Fellowship into Lórien, but hesitated upon learning that one of the party was a Dwarf. After consulting with his brothers, Haldir agreed that Gimli could enter if he went blindfolded. The fellowship then insisted that if one of them had to go blindfolded, they all would. The brothers reluctantly agreed, and then led them into the forest.
+<53>On January 15, 3019, Haldir and fellow guards encountered the Fellowship near the Nimrodel in the eaves of the forest. Haldir was able to speak to the Fellowship, for he knew the Common Tongue. He welcomed Legolas as a distant kinsman from the north (Mirkwood), and recognized Aragorn as a friend to Lady Galadriel. He was prepared to lead the Fellowship into Lórien, but hesitated upon learning that one of the party was a Dwarf. After consulting with his brothers, Haldir agreed that Gimli could enter if he went blindfolded. When Gimli objected the next day, after the crossing of the Silverlode, Aragorn decided that the whole Fellowship would go blindfolded.
 
 ![](haldir/3.jpg)
 
-#### Haldir meets his end
+#### Haldir meets his end (film)
 
-<53>They spent the night on a flet, or a platform in the trees. During the night, Haldir and his brothers heard Orcs passing and lured them away from the Fellowship. When he returned to the flet, Haldir saw a strange creature at the base of the tree, which Frodo guessed to be Gollum.
+<53>They spent the first night on a flet, or a platform in the trees. During the night, Haldir and his brothers heard Orcs passing and lured them away from the Fellowship. When he returned to the flet, Haldir saw a strange creature at the base of the tree, which Frodo guessed to be Gollum.
 
 <53>In the morning, Haldir fashioned a rope bridge for the Fellowship to use to cross the Silverlode. Haldir learned from Merry Brandybuck that the Grey Havens lay west of the Shire, and he spoke longingly of the sea, but sadly of the time when he and his kin would have to leave Lórien. When news came that the Fellowship's blindfolds could be removed, Haldir apologized to Gimli and welcomed him as the first Dwarf to enter Lórien since the time of Durin.
 
 ![](haldir/4.jpg)
 
-#### Haldir and his Elves of Lorien
+#### Haldir and his Elves of Lórien
 
 <53>After guiding the Fellowship to Caras Galadhon, Haldir returned to his duties guarding the northern borders, but he returned when the Fellowship was about to depart to guide them to the banks of the Silverlode, where boats awaited them.
 

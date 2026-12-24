@@ -1,6 +1,6 @@
 ![](samwiseGamgee/1.jpg)
 
-> *"I know we are going to take a very long road, into darkness; but I know I can't turn back. It isn't to see Elves now, nor dragons, nor mountains, that I want I don't rightly know what I want: but I have something to do before the end, and it lies ahead, not in the Shire."*
+> *"I know we are going to take a very long road, into darkness; but I know I can't turn back. It isn't to see Elves now, nor dragons, nor mountains, that I want - I don't rightly know what I want: but I have something to do before the end, and it lies ahead, not in the Shire."*
 >> \- The Fellowship of the Ring
 
 <53>**Samwise Gamgee**, known as **Sam**, was a hobbit of the Shire. He was Frodo Baggins' gardener and best friend. Sam proved himself to be Frodo's closest and most dependable companion, the most loyal of the Fellowship of the Ring, and played a critical role in protecting Frodo and destroying the One Ring.
@@ -25,9 +25,9 @@
 
 <53>As "punishment" for eavesdropping on Gandalf's conversation with Frodo regarding the dangers of the One Ring, Gandalf chose Sam to be Frodo's companion on his journey to Rivendell. Sam saved Frodo's life more than once during the quest to destroy the Ring, and would accompany him all the way to Mount Doom.
 
-<53>After leaving Bree, Sam became very close to the pony Bill. On arrival at the Doors of Durin Bill had to be set loose as he could not pass through the Mines of Moria. This caused Sam great distress. In Lothlórien Sam was given a gift by the Lady Galadriel; a small box containing soil from her garden along with a Mallorn seed.
+<53>After leaving Bree, Sam became very close to the pony Bill. On arrival at the Doors of Durin Bill had to be set loose as he could not pass through the Mines of Moria. This caused Sam great distress. In Lothlórien Sam was given a gift by the Lady Galadriel: a small box containing soil from her orchard along with a Mallorn seed.
 
-<53>After Shelob attacked and seemingly killed Frodo, Sam took the Ring, intending to complete the quest on his own. Because he held the Ring for a time, he was considered one of the Ring-bearers and during the time he possessed it the Ring tempted him with visions of a great garden all for himself. Being humble, Sam never gave into the treacherous visions and temptations of the Ring, and returned it when he discovered Frodo alive in the Tower of Cirith Ungol. He and Bilbo were the only ones ever to have given up the Ring willingly, and only Sam surrendered it readily.
+<53>After Shelob attacked and seemingly killed Frodo, Sam took the Ring, intending to complete the quest on his own. Because he held the Ring for a time, he was considered one of the Ring-bearers and during the time he possessed it the Ring tempted him with visions of a great garden all for himself. Being humble, Sam never gave in to the treacherous visions and temptations of the Ring, and returned it when he discovered Frodo alive in the Tower of Cirith Ungol. He and Bilbo were the only Ring-bearers ever to have given up the Ring willingly, and only Sam surrendered it readily.
 
 ![](samwiseGamgee/8.jpg)
 
@@ -53,7 +53,7 @@
 
 #### Sam and Rosie at their wedding
 
-<53>Following the Scouring of the Shire, Sam married Rose (Rosie) Cotton. They had thirteen children: Elanor the Fair, Frodo, Rose, Merry, Pippin, Goldilocks, Hamfast, Daisy, Primrose, Bilbo, Ruby, Robin, and Tolman. When Frodo Baggins announced that he was leaving to the Undying Lands, west of Middle-earth, he gave Sam the Red Book of Westmarch and Bag End where he and his large personal family, later called the Gardners, would live for many years. After Will Whitfoot resigned his post as Mayor of Michel Delving, in SR 1427, Sam was elected Mayor of the Shire for seven consecutive seven-year terms.
+<53>Following the Scouring of the Shire, Sam married Rose (Rosie) Cotton. They had thirteen children: Elanor the Fair, Frodo, Rose, Merry, Pippin, Goldilocks, Hamfast, Daisy, Primrose, Bilbo, Ruby, Robin, and Tolman. When Frodo Baggins announced that he was leaving for the Undying Lands, west of Middle-earth, he gave Sam the Red Book of Westmarch and Bag End where he and his large personal family, later called the Gardners, would live for many years. After Will Whitfoot resigned his post as Mayor of Michel Delving, in SR 1427, Sam was elected Mayor of the Shire for seven consecutive seven-year terms.
 
 ## **Later years**
 

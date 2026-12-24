@@ -9,7 +9,7 @@
 
 ## **Origins**
 
-<53>During the Great Journey of the Elves of Cuiviénen, the Teleri had two lords: Elwë Singollo and his brother Olwë. While crossing Beleriand, however, Elwë became lost in the forests, wherefore many of the Teleri refused to continue into westward.
+<53>During the Great Journey of the Elves of Cuiviénen, the Teleri had two lords: Elwë Singollo and his brother Olwë. While crossing Beleriand, however, Elwë became lost in the forests, wherefore many of the Teleri refused to continue westward.
 
 ![](falmari/2.jpg)
 
@@ -21,10 +21,10 @@
 
 ## **Rebellion of the Ñoldor**
 
-<53>During rebellion of the Ñoldor led by Fëanor, the Sea-elves refused to join the rebellion and to yield their swanships. This led to the Kinslaying at Alqualondë.
+<53>During the rebellion of the Ñoldor led by Fëanor, the Sea-elves refused to join the rebellion and to yield their swanships. This led to the Kinslaying at Alqualondë.
 
 # Etymology
 
 ---
 
-<53>The name Falmari means "Wave-folk", from the Quenya terms fala ("foam") and falma ("wave as it breaks").
+<53>The name Falmari means "Wave-folk", from the Quenya terms falle ("foam") and falma ("wave as it breaks").

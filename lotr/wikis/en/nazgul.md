@@ -12,7 +12,7 @@
 
 #### Kings of Men with their Rings of Power, as seen in The Lord of the Rings
 
-<53>Nineteen Rings of Power were made in Eregion, forged by Celebrimbor. These were locked away in one of the safes of Eregion, but all were captured by Sauron. He gave nine of them to great lords and warriors of Men, including three Númenóreans, and one Easterling king. Sauron succeeded in corrupting the powerful Nine through his dominance over the rings. These Nine used the rings to achieve great power, wealth, and prestige in life, but as time passed the Rings continued to exert a corrupting influence. The Rings eventually rendered their bearers invisible to all but those who could see into the wraith world, and enslaved them to the will of Sauron. Their lives and their powers became bound to Sauron's via the One Ring; as Sauron grew or diminished, so too did the Nazgûl.
+<53>Nineteen Rings of Power were made in Eregion, forged by Celebrimbor. These were locked away in one of the safes of Eregion, but sixteen of them were captured by Sauron. He gave nine of them to great lords and warriors of Men, including three Númenóreans, and one Easterling king. Sauron succeeded in corrupting the powerful Nine through his dominance over the rings. These Nine used the rings to achieve great power, wealth, and prestige in life, but as time passed the Rings continued to exert a corrupting influence. The Rings eventually rendered their bearers invisible to all but those who could see into the wraith world, and enslaved them to the will of Sauron. Their lives and their powers became bound to Sauron's via the One Ring; as Sauron grew or diminished, so too did the Nazgûl.
 
 <53>Three of the Ringwraiths may have been among the first and most powerful Númenóreans to be corrupted by Sauron, a thousand years before the Downfall: they revered Sauron, and became ensnared in his designs because of their lust for power or knowledge.
 
@@ -20,7 +20,7 @@
 
 ![](nazgul/3.jpg)
 
-<53>The Nine were first observed around 2251 of the Second Age, and soon became Sauron's primary servants. Despite their great power and position as instruments of Sauron's will, not much is known of their activities during the Second Age. They were temporarily dispersed after Sauron's downfall in SA 3434 in the War of the Last Alliance. Though no longer able to maintain physical form, just as Sauron was after losing the One Ring, both the Nazgûl and Sauron were able to endure as long as the Ring survived.
+<53>The Nine were first observed around 2251 of the Second Age, and soon became Sauron's primary servants. Despite their great power and position as instruments of Sauron's will, not much is known of their activities during the Second Age. They were temporarily dispersed after Sauron's downfall in SA 3441 in the War of the Last Alliance. Though no longer able to maintain physical form, just as Sauron was after losing the One Ring, both the Nazgûl and Sauron were able to endure as long as the Ring survived.
 
 ## **Return of the Nazgûl**
 
@@ -64,7 +64,7 @@
 
 #### A Nazgûl
 
-<53>After searching for Frodo Baggins, one of the Nine, Khamûl the Easterling, had his first encounter with him on the road to Stock. As Frodo and his friends, Samwise Gamgee, Meriadoc Brandybuck, and Peregrin Took, took Bucklebury Ferry to reach Crickhollow, Khamûl, who had narrowly missed them, was forced to go around to the Brandywine Bridge instead. Shortly after this, three Nazgûl arrived at Frodo's new home in Crickhollow but found it deserted. Shortly after the Horn-cry of Buckland was sounded and the Ringwraiths retreated.
+<53>After searching for Frodo Baggins, one of the Nine, Khamûl the Easterling, had his first encounter with him on the road to Stock. As Frodo and his friends, Samwise Gamgee, Meriadoc Brandybuck, and Peregrin Took, took Bucklebury Ferry to reach Crickhollow, Khamûl, who had narrowly missed them, was forced to go around to the Brandywine Bridge instead. Shortly after this, three Nazgûl arrived at Frodo's new home in Crickhollow but found it deserted. Shortly after, the Horn-cry of Buckland was sounded and the Ringwraiths retreated.
 
 <53>Though Frodo had already left for Bree by the time the Nine arrived, they were soon given information regarding Frodo's whereabouts by Bill Ferny, a spy of Saruman. Consequently, the Nazgûl attacked the village of Bree, where Frodo was located. However, during the time it took the Nazgûl to reach Bree, Frodo and company, fortunately, encountered Aragorn himself, who had been asked by Gandalf to watch for the hobbits and aid them if he could.
 
@@ -87,7 +87,7 @@
 > *"Come back! Come back! To Mordor we will take you!"*
 >> \- The Fellowship of the Ring
 
-<53>With Frodo wounded, Aragorn and the Hobbits made haste to Rivendell knowing that Ringwraiths were pursuing them. The Elf Glorfindel drove the four pursuing Gandalf off the Last Bridge and then found the Hobbits and Aragorn. Taking Frodo onto his white horse, Asfaloth, they headed to Rivendell at great speed. Regrouping, the Nazgûl chased after him and Frodo until they reached the Ford of Bruinen, where the Nine demanded Frodo give them the Ring. Frodo refused and defied them. Provoked, the Nazgûl crossed the river to take the Ring by force. However, by Elrond's command, the waters of the Bruinen rose, forming a great wave and sweeping the Nine away, killing their horses and rendering them shapeless. This postponed their hunt for the Ring, and they returned on foot to Mordor.
+<53>With Frodo wounded, Aragorn and the Hobbits made haste to Rivendell knowing that Ringwraiths were pursuing them. The Elf Glorfindel drove three of the Nazgûl off the Last Bridge and then found the Hobbits and Aragorn. Setting Frodo on his white horse, Asfaloth, he led them toward Rivendell at great speed. Regrouping, the Nazgûl chased after Frodo until he reached the Ford of Bruinen, where the Nine demanded Frodo give them the Ring. Frodo refused and defied them. Provoked, the Nazgûl crossed the river to take the Ring by force. However, by Elrond's command, the waters of the Bruinen rose, forming a great wave and sweeping the Nine away, killing their horses and rendering them shapeless. This postponed their hunt for the Ring, and they returned on foot to Mordor.
 
 ## **War of the Ring**
 
@@ -98,13 +98,13 @@
 > *"Come not between the Nazgûl and his prey! Or he will not slay thee in thy turn. He will bear thee away to the houses of lamentation, beyond all darkness, where thy flesh shall be devoured, and thy shriveled mind be left naked to the Lidless Eye."*
 >> \- The Witch-king in The Return of the King
 
-<53>Returning to Mordor in complete failure, the Nazgûl were forced to abandon their hunt for the Ring. At this point, the Nine received new mounts to replace their horses: Fellbeasts. One of these was downed by an arrow from Legolas near Sarn Gebir. One Nazgûl circled above Frodo and Sam while they were crossing the Dead Marshes. Nazgûl passed over the wasteland before Mordor three times, making Gollum fear they knew about the ring.
+<53>Returning to Mordor in complete failure, the Nazgûl were forced to abandon their hunt for the Ring. At this point, the Nine received new mounts to replace their horses: fell beasts. One of these was downed by an arrow from Legolas near Sarn Gebir. One Nazgûl circled above Frodo and Sam while they were crossing the Dead Marshes. Nazgûl passed over the wasteland before Mordor three times, making Gollum fear they knew about the Ring.
 
-<53>After Peregrin Took looked into the palantír of Orthanc after the Destruction of Isengard, Sauron sent one of the Nazgûl to Orthanc to see what Saruman was doing. This same Nazgûl or possibly another then flew to Edoras, alighting on Meduseld and causing Gandalf to order the muster of Rohan be moved to Dunharrow.
+<53>Even before Peregrin Took looked into the palantír of Orthanc after the Destruction of Isengard, Sauron sent one of the Nazgûl to Orthanc to see what Saruman was doing. This same Nazgûl or possibly another then flew to Edoras, swooping low over Meduseld and causing Gandalf to order the muster of Rohan be moved to Dunharrow.
 
 <53>With his new mount, the Witch-king attacked the ruined city of Osgiliath with an army of Orcs and secured it. After this, he launched an assault on Minas Tirith, leading Sauron's forces during the Siege of Gondor and Battle of the Pelennor Fields. During the battle, the Witch-king confronted Gandalf the White when attempting to enter the city. However, before the Witch-king could engage Gandalf in battle, the forces of Rohan arrived, making him leave immediately.
 
-<53>A few hours later the Witch-king attacked King Théoden on the battlefield. As Théoden was crushed by his horse Snowmane, the Lord of the Nazgûl prepared to finish him. However, Éowyn and Meriadoc Brandybuck found them on the field, and she confronted the Witch-king. Éowyn killed his winged mount, and the Witch-king attacked her with his mace. Injuring her arm, he prepared to kill her before Meriadoc stabbed his leg from behind with his Barrow-blade, of Westernesse make. At this the Witch-king screamed in pain and Éowyn stabbed her sword into his crown and body, slaying him and fulfilling the prophecy of Glorfindel.
+<53>A few hours later the Witch-king attacked King Théoden on the battlefield. As Théoden was crushed by his horse Snowmane, the Lord of the Nazgûl prepared to finish him. However, Éowyn and Meriadoc Brandybuck found them on the field, and she confronted the Witch-king. Éowyn killed his winged mount, and the Witch-king attacked her with his mace. Injuring her arm, he prepared to kill her before Meriadoc stabbed his leg from behind with his Barrow-blade, of Westernesse make. At this the Witch-king screamed in pain and Éowyn stabbed her sword between his crown and mantle, slaying him and fulfilling the prophecy of Glorfindel.
 
 ## Battle of the Morannon and Defeat
 
@@ -112,11 +112,11 @@
 
 #### Nazgûl caught in the firestorm and destroyed
 
-<53>During Battle of the Black Gate the remaining eight Nazgûl, mounted on Fellbeasts, attacked the Army of the West. Eventually, however, the Nazgûl were confronted by the Eagles, led by Gwaihir.
+<53>During the Battle of the Black Gate the remaining eight Nazgûl, mounted on fell beasts, attacked the Army of the West. Eventually, however, the Nazgûl were confronted by the Eagles, led by Gwaihir.
 
 <53>Simultaneously, Frodo Baggins claimed the Ring for himself near the fires of Mount Doom. Sauron immediately became aware of him, as well as his own folly. Enraged and frantic, Sauron ordered the Nazgûl to fly with all possible speed to Mount Doom and seize the Ring.
 
-<53>However, the Nazgûl failed; the Ring was cast into the fires of Mount Doom when Gollum bit Frodo's finger and accidentally fell into the Cracks of Doom himself, bearing the ring. Sauron was immediately defeated by the loss of the Ring, Mount Doom erupted and all eight Nazgûl were destroyed. Their mounts were destroyed in the eruption whilst their form and power dissipated forever with the ending of the power of the Rings.
+<53>However, the Nazgûl failed; the Ring was cast into the fires of Mount Doom when Gollum bit off Frodo's finger and accidentally fell into the Cracks of Doom himself, bearing the Ring. Sauron was immediately defeated by the loss of the Ring, Mount Doom erupted and all eight Nazgûl were destroyed. Their mounts were destroyed in the eruption whilst their form and power dissipated forever with the ending of the power of the Rings.
 
 # Weapons and abilities
 
@@ -129,11 +129,11 @@
 > *"Hinder me? Thou fool. No living man may hinder me!"*
 >> \- The Witch-king in The Return of the King
 
-<53>The Nazgûl were sustained by the power of Sauron. The Witch-king in particular was difficult to slay, for any weapon that struck him would be destroyed. The Nazgûl's own weapons included long swords of steel and daggers. Their leader possessed a powerful black mace as well. Their arsenal of deadly armaments was not confined to physical means; they also had powerful voices, which brought terror into the hearts of mortals and a general aura of dread. They wore hauberks of silver mail and had enhanced senses of hearing and smell.
+<53>The Nazgûl were sustained by the power of Sauron. The Witch-king in particular was difficult to slay, for any weapon that struck him would be destroyed. The Nazgûl's own weapons included long swords of steel and daggers. Their leader possessed a powerful black mace as well. Their arsenal of deadly armaments was not confined to physical means; they also had powerful voices, which brought terror into the hearts of mortals and a general aura of dread. They wore long grey robes and helms of silver and had enhanced senses of hearing and smell.
 
 <53>The Nine could not see during the day as mortals; instead they saw shadowy forms. At night they saw shapes and forms invisible to mortal eyes, and were to be feared the most at that time. Their presence could be felt as a troubling of the heart, and they could more keenly feel the presence of others. In their function, they particularly sensed the presence of the Ring at all times, and were drawn to it especially if it was put on.
 
-<53>They were surrounded by an aura of terror, which affected all living creatures; their aura called the Black Breath could be toxic to those hapless enough to come near them. This fear the Nine inspired was one of their greatest strengths. According to Gandalf, if Sauron regained the One, they would become vastly more powerful (in an unspecified way). However, as Sauron's strength grew in the course of The Lord of the Rings, the Nazgûl did become more powerful. In The Fellowship of the Ring, their cries were simply unnerving to the hobbits, and they appeared to be physically weak, as Aragorn managed to fend against five of them single-handedly on Weathertop. In The Return of the King however, their cries are powerful enough to send all but the most stout-hearted of Gondor's defenders into helpless terror, and the Witch-king in particular had become so powerful that he challenged the reborn Gandalf the White. Moreover, some or all of them practiced sorcery, using spells for wicked purposes.
+<53>They were surrounded by an aura of terror, which affected all living creatures; their aura called the Black Breath could be toxic to those hapless enough to come near them. This fear the Nine inspired was one of their greatest strengths. According to Gandalf, if Sauron regained the One, they would become vastly more powerful (in an unspecified way). However, as Sauron's strength grew in the course of The Lord of the Rings, the Nazgûl did become more powerful. In The Fellowship of the Ring, their cries were simply unnerving to the hobbits, and they appeared to be physically weak, as Aragorn managed to fend off five of them single-handedly on Weathertop. In The Return of the King, however, their cries were powerful enough to send all but the most stout-hearted of Gondor's defenders into helpless terror, and the Witch-king in particular had become so powerful that he challenged the reborn Gandalf the White. Moreover, some or all of them practiced sorcery, using spells for wicked purposes.
 
 # Weaknesses
 
@@ -143,13 +143,13 @@
 
 #### A Nazgûl set on fire
 
-<53>Though the Ringwraiths were among the greatest of Sauron's servants, they also had certain weaknesses that could be used against them. One of these was daylight itself. With the exception of the Witch-king of Angmar, none of them (especially Khamûl) could operate as well under the Sun and generally feared it.
+<53>Though the Ringwraiths were among the greatest of Sauron's servants, they also had certain weaknesses that could be used against them. One of these was daylight itself. With the exception of the Witch-king of Angmar, none of them (especially Khamûl) could operate as well under the Sun, and they generally feared it.
 
 <53>All the Ringwraiths but the Witch-king feared water, although it seems this weakness was abandoned by J.R.R. Tolkien in the published version because it was an idea difficult to sustain.
 
 <53>At Weathertop, Aragorn used fire to drive the Ringwraiths away from Frodo. Even the Witch-king feared fire. At the Ford of Bruinen, Aragorn and the hobbits that accompanied Frodo used it to assist Glorfindel and drive the Ringwraiths into the raging water.
 
-<53>If an enemy was strong enough so to resist their aura of dread, then the Ringwraiths (with the exception of the Witch-king) had little real power over them individually.
+<53>If an enemy was strong enough to resist their aura of dread, then the Ringwraiths (with the exception of the Witch-king) had little real power over them individually.
 
 <53>Heroes of Middle-earth such as Aragorn, Gandalf, and Glorfindel could single-handedly face a Ringwraith and defeat or at least elude them, provided that they were not confronted by multiple Ringwraiths or the Witch-king. However, only a few could resist them all at the same time. Glorfindel was able to in fact instill fear in the Nazgûl's hearts.
 
@@ -159,11 +159,11 @@
 
 ![](nazgul/14.jpg)
 
-#### The Witch-king mounted on his Fell-beast
+#### The Witch-king mounted on his fell beast
 
 <53>At the start of the War of the Ring, the Nine rode black horses descended from horses stolen from Rohan, which they relied heavily on for transport. However, after the encounter with Glorfindel at the Ford of Bruinen, the Black Riders lost their horses, which were killed in the flood.
 
-<53>Returning to Mordor by foot to regroup, the Nazgûl received winged creatures from Sauron in addition to new horses. With these winged "fell beasts", the nine attacked the ruined city of Osgiliath in order to clear the way for a siege of Minas Tirith. Subsequently, the Nazgûl used the fell beasts to their advantage at the Battle of the Pelennor Fields and the Battle of the Morannon, but most of all in attempting to seek and find the Ring-bearer, Frodo.
+<53>Returning to Mordor by foot to regroup, the Nazgûl received winged creatures from Sauron in addition to new horses. With these winged "fell beasts", the Nine attacked the ruined city of Osgiliath in order to clear the way for a siege of Minas Tirith. Subsequently, the Nazgûl used the fell beasts to their advantage at the Battle of the Pelennor Fields and the Battle of the Morannon, but most of all in attempting to seek and find the Ring-bearer, Frodo.
 
 # Etymology
 

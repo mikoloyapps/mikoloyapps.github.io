@@ -2,7 +2,7 @@
 
 #### Egalmoth (fourth from the farthest left) amongst the other Lords of Gondolin
 
-<53>**Egalmoth** was an Ñoldorin Elf-lord of Gondolin in the First Age.
+<53>**Egalmoth** was a Ñoldorin Elf-lord of Gondolin in the First Age.
 
 # History
 ---
@@ -15,10 +15,10 @@
 
 ## **Fall of Gondolin**
 
-<53>Egalmoth was the wealthy Lord of the House of the Heavenly Arch. He defended the realm with valor but after the fall of the gate he was forced to flee, but not before gathering survivors. Before their escape through Idril's Secret Way, he and Tuor fought the enemy in the Square. When it was clear that the situation was hopeless, he escaped via the Secret Way, thus surviving the Fall of Gondolin. He fled to the Mouths of Sirion with fellow survivors, and later died in the attack by the Sons of Fëanor.
+<53>Egalmoth was the wealthy Lord of the House of the Heavenly Arch. He defended the realm with valor but after the fall of the gate he was forced to flee, but not before gathering survivors. Before their escape through Idril's Secret Way, he and Tuor fought the enemy in the Square. When it was clear that the situation was hopeless, he escaped via the Secret Way, thus surviving the Fall of Gondolin. He fled to the Mouths of Sirion with fellow survivors, and was later slain there in the battle when Melko (Morgoth) seized Elwing.
 
 # Etymology
 
 ---
 
-<53>The name Egalmoth has unclear origins, though it is likely to have been Sindarin. The first element egal has many possibilities to its origin, including eglerio or egleria ("praise, glorify"), egnas (which is rather appropriately found in both Ñoldorin and Sindarin), or êg ("sharp point"), eglon or eglir (which were names given to the Ñoldor by the Sindar), or egol ("forsaken"). The second component of 'Egalmoth' is likely to have come from the Sindarin word moth ("dusk").
+<53>The name Egalmoth is an archaic form of the Sindarin name Aegamloth, which means "pointed helm-crest", from aeg ("point") and amloth ("uprising flower", used of the crest on a helmet).

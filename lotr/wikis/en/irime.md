@@ -1,6 +1,6 @@
 ![](irime/1.jpg)
 
-<53>**Írimë** was a Ñoldorin Elf, the younger daughter of Finwë, High King of the Ñoldor, and Indis; sister of Fingolfin, Finarfin, Findis, and half-sister of Fëanor.
+<53>**Írimë** was a Ñoldorin Elf, the younger daughter of Finwë, High King of the Ñoldor, and Indis; sister of Fingolfin, Finarfin, and Findis, and half-sister of Fëanor.
 
 # History
 ---
@@ -13,6 +13,6 @@
 
 ---
 
-<53>The roots and meaning of the name Írimë are unspecified. Her mother-name was Lalwendë, or in shortened form, Lalwen, by which she was generally known. Lalwendëis Quenya, meaning "laughing maiden". It appears to me made of the words lala ("laugh") and the feminine term wendë ("maiden").
+<53>The roots and meaning of the name Írimë are unspecified. Her mother-name was Lalwendë, or in shortened form, Lalwen, by which she was generally known. Lalwendë is Quenya, meaning "laughing maiden". It appears to be made of the words lala ("laugh") and the feminine term wendë ("maiden").
 
-<53>In some writings, she was Irien, which may have been her father-name. It is possible that both "Írimë" and "Irien" had origins in the Quenya words írissë and írë ("desire") or perhaps írima ("lovely, desirable").
+<53>In some writings, she was Irien, which may have been her father-name. It is possible that both "Írimë" and "Irien" had origins in the Quenya word írë ("desire") or perhaps írima ("lovely, desirable").

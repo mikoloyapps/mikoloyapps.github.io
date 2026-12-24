@@ -14,9 +14,9 @@
 
 #### Radagast was a Maia named Aiwendil before leaving the Undying Lands
 
-<53>Originally called Aiwendil (Quenya: "Friend to birds"), Radagast was a Maia created from before Time who descended to Arda in order to serve the Valar. Aiwendil was a servant of the Valië Yavanna, the Queen of earth.
+<53>Originally called Aiwendil (Quenya: "Friend to birds"), Radagast was a Maia created before Time who descended to Arda in order to serve the Valar. Aiwendil was a servant of the Valië Yavanna, the Queen of the Earth.
 
-<53>After the Undying Lands were separated from Arda during the Downfall of Númenor, Manwë was still concerned for the fate of the peoples of Middle-earth. Even though Sauron had been overthrown, he had not been permanently vanquished. Given time, his shadow began to fall again. A council of the Valar was summoned and it was decided that they would send emissaries to Middle-earth. These messengers should be "mighty peers of Sauron, yet forgo might, and clothe themselves in flesh," as they were intended to help Men and Elves unite against Sauron. The wizards were forbidden from matching the Dark Lord in power and fear. Aulë chose Curumo (Saruman), Oromë chose Alatar and Pallando (the Blue Wizards), and Manwë chose Olórin (Gandalf). Yavanna subsequently begged Curumo to take Aiwendil with him.
+<53>After the Undying Lands were separated from Arda during the Downfall of Númenor, Manwë was still concerned for the fate of the peoples of Middle-earth. Even though Sauron had been overthrown, he had not been permanently vanquished. Given time, his shadow began to fall again. A council of the Valar was summoned and it was decided that they would send emissaries to Middle-earth. These messengers should be "mighty, peers of Sauron, but must forgo might, and clothe themselves in flesh," as they were intended to help Men and Elves unite against Sauron. The wizards were forbidden from matching the Dark Lord in power and fear. Aulë chose Curumo (Saruman), Oromë chose Alatar and Pallando (the Blue Wizards), and Manwë chose Olórin (Gandalf). Yavanna subsequently begged Curumo to take Aiwendil with him.
 
 ## **Third Age**
 
@@ -26,7 +26,7 @@
 
 #### Radagast with fellow Wizard, Gandalf
 
-<53>Around the year TA 1000, the Maia arrived at the Grey Havens in the west of Eriador, having the form of old Men, whom the peoples called Wizards. Curumo arrived first and alone, and Aiwendil arrived at the same time as Olórin. When the Wizards took their mission, they roamed Middle-earth. In this period, Aiwendil was renamed "Radagast" by the Ñoldor and became known for both his protection of the great Forests and his zeal for the animals, worrying little with the affairs of Men and Elves, but was far more knowledgeable in plants, birds and beasts in the forest. He also turned away from Saruman during this period, unaware that the White Wizard despised him and considered him a fool.
+<53>Around the year TA 1000, the Maiar arrived at the Grey Havens in the west of Eriador, having the form of old Men, whom the peoples called Wizards. Curumo arrived first and alone, and Aiwendil arrived before Olórin, who came last. When the Wizards took up their mission, they roamed Middle-earth. In this period, Aiwendil was renamed "Radagast" and became known for both his protection of the great Forests and his zeal for the animals, worrying little about the affairs of Men and Elves, but was far more knowledgeable in plants, birds and beasts in the forest. He also turned away from Saruman during this period, unaware that the White Wizard despised him and considered him a fool.
 
 <53>In general, Radagast was never much of a traveler. There is not much to be told about his early journeys, but by the late Third Age he eventually settled down and dwelt, for a time at least, at Rhosgobel somewhere between the Carrock and the Old Forest Road. Situated on the western borders of Mirkwood, it can be assumed that the Wizard held watch against the Shadow of Dol Guldur that slowly engulfed the forest. It is likely that he became acquainted with the inhabitants of that region. Close to animals and birds, he was friends with the Great Eagles. Although the neighboring Beorn was unsociable, he used to see the wizard from time to time, and considered Radagast "not bad" for a Wizard.
 
@@ -38,7 +38,7 @@
 
 <53>In TA 2851 the White Council met once more and, after that, Saruman began to search the Gladden Fields for the One Ring. Radagast decided to aid his search with birds and beasts who acted as spies hoping that Saruman's actions would help keep watch and hinder Sauron. Radagast did this in good faith, knowing nothing of Saruman's real ambitions to keep the Ring for himself.
 
-<53>By the time of the War of the Ring Radagast did not dwell any more in Rhosgobel. In summer TA 3018 Saruman told Radagast that he was willing to help Gandalf, and sent the Brown Wizard to seek him out at once. Radagast did not know much of Eriador but sought for the Shire, knowing that he would find Gandalf nearby.
+<53>By the time of the War of the Ring Radagast did not dwell any more in Rhosgobel. In the summer of TA 3018 Saruman told Radagast that he was willing to help Gandalf, and sent the Brown Wizard to seek him out at once. Radagast did not know much of Eriador but sought for the Shire, knowing that he would find Gandalf nearby.
 
 ![](radagast/5.jpg)
 
@@ -52,7 +52,7 @@
 
 #### Radagast talking to a bird
 
-<53>Radagast's actions during and after the rest of the War are not recorded. After the Council of Elrond, scouts were sent out from Rivendell to many different locations. Some passed over the Misty Mountains and eventually came to Rhosgobel, but they found that Radagast was not there. His fate after the War of the Ring is not known, however given his task was to oppose Sauron his powers likely would have dwindled if he remained in Middle-earth.
+<53>Radagast's actions during and after the rest of the War are not recorded. After the Council of Elrond, scouts were sent out from Rivendell to many different locations. Some passed over the Misty Mountains and eventually came to Rhosgobel, but they found that Radagast was not there. His fate after the War of the Ring is not known; however, given that his task was to oppose Sauron, his powers likely would have dwindled if he remained in Middle-earth.
 
 # Etymology
 
@@ -60,13 +60,13 @@
 
 ![](radagast/7.jpg)
 
-#### Radagast at Dol Guldur
+#### Radagast at Dol Guldur (film)
 
 <53>Aiwendil, Radagast's original name, meant "bird-friend" in Quenya. It is formed by the stem aiwë ([small] "bird") and the ending -ndil ("friend"). Hrávandil is another name of Radagast in Quenya and means "Wild beast friend", from hravan ("wild beast") and -ndil ("friend").
 
 <53>According to the essay "The Istari" from the Unfinished Tales, Radagast means "tender of beasts" in Adûnaic, the language of Númenor. However, in a later note Tolkien said that the name is in the language of the Men of the Vales of Anduin, and that its meaning is not interpretable.
 
-<53>The name Radagast may actually be Anglo-Saxon, and could have several interpretations, but, according to The Languages of Middle-earth, this name is derived from a Slavic pagan god. The name Radegast was a name for one of West Slavic lesser gods. He is a god of the Sun, war, fertility and harvest. He is also called Radigost, Radegast, Radhost, Radhošť, Redigast. The similarity to Old English rudugást meaning "red-brown spirit" has also been noted by fans.
+<53>The name Radagast may actually be Anglo-Saxon, and could have several interpretations, but, according to The Languages of Middle-earth, this name is derived from a Slavic pagan god. The name Radegast was a name for one of the West Slavic lesser gods. He is a god of the Sun, war, fertility and harvest. He is also called Radigost, Radegast, Radhost, Radhošť, Redigast. The similarity to Old English rudugást meaning "red-brown spirit" has also been noted by fans.
 
 # Character
 
@@ -74,7 +74,7 @@
 
 ![](radagast/8.jpg)
 
-#### Radagast appears in the High Fells to aid Gandalf in investigating the Nazgûl tombs
+#### Radagast appears in the High Fells to aid Gandalf in investigating the Nazgûl tombs (film)
 
 > *"Radagast is, of course, a worthy wizard, a master of shapes and changes of hue; and he has much lore of herbs and beasts, and birds are especially his friends."*
 >> \- Gandalf
@@ -83,11 +83,11 @@
 
 ![](radagast/9.jpg)
 
-#### Radagast arrives at the Battle of Five Armies with the Great Eagles
+#### Radagast arrives at the Battle of Five Armies with the Great Eagles (film)
 
-<53>As one of the Maiar of Yavanna, Radagast had a great interest in the kelvar and olvar of Middle-earth and was a friend to beasts and birds. Gandalf, however, held greater respect from, and knowledge about, birds than Radagast.
+<53>As one of the Maiar of Yavanna, Radagast had a great interest in the kelvar and olvar of Middle-earth and was a friend to beasts and birds.
 
-<53>Radagast displayed some qualities of innocence and naivety, making him an ideal accomplice of Saruman's plans, seen in providing his services to help the White examine the Gladden Fields. Saruman in turn considered him simple (minded) and a fool and can be heard saying that he (Radagast) acted in a manner contrary to how an Istari should behave. However he was fundamentally good and honest and therefore did not fall to the shadow, but did fail in his appointed task.
+<53>Radagast displayed some qualities of innocence and naivety, making him an ideal accomplice of Saruman's plans, seen in providing his services to help the White Wizard examine the Gladden Fields. Saruman in turn considered him simple-minded and a fool and, in the films, can be heard saying that he (Radagast) acted in a manner contrary to how one of the Istari should behave. However, he was fundamentally good and honest and therefore did not fall to the shadow, but did fail in his appointed task.
 
 # Abilities
 

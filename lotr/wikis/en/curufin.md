@@ -17,7 +17,7 @@
 
 <53>Arriving in Middle-earth, Fëanor roused Curufin and others who were most obedient to him, and set the swan-ships aflame. Later, Curufin and his brothers fought in the Dagor-nuin-Giliath but lost their father Fëanor in a subsequent ambush.
 
-<53>Curufin and his older brother Celegorm (and possibly Celebrimbor) lived in Himlad, east of his brother Maedhros' fortress Himring and south of Aglon, a Pass between Himring and Dorthonion, leading into Doriath. Around this time, their cousin Aredhel left Gondolin in search for both sons of Fëanor. However, Curufin and Celegorm were not in their lands when she arrived, thus Aredhel left and traveled south and was lost in Nan Elmoth. Years later, Aredhel and her son Maeglin left Nan Elmoth, and Eöl pursued them, only to be brought to Curufin. Though they had no love for him and scorned him, they did not slay him and allowed him to continue on his way.
+<53>Curufin and his older brother Celegorm (and possibly Celebrimbor) lived in Himlad, west of his brother Maedhros' fortress Himring and south of Aglon, a pass between Himring and Dorthonion, leading into Doriath. Around this time, their cousin Aredhel left Gondolin in search of both sons of Fëanor. However, Curufin and Celegorm were not in their lands when she arrived, thus Aredhel left and traveled south and was lost in Nan Elmoth. Years later, Aredhel and her son Maeglin left Nan Elmoth, and Eöl pursued them, only to be brought to Curufin. Though they had no love for him and scorned him, they did not slay him and allowed him to continue on his way.
 
 ![](curufin/3.jpg)
 
@@ -29,7 +29,7 @@
 
 <53>He and his brother went hunting with Celegorm's hound Huan, then found Lúthien, daughter of Thingol, as she fled to find Beren. Feigning to help her, they took her captive and brought her to Nargothrond, for Celegorm had become enamoured and would have Thingol give him her hand. However, Huan helped Lúthien to flee, and they freed Beren and other thralls from Sauron. As these thralls returned, bearing news of the death of Finrod, the people of Nargothrond perceived the two brothers' treachery, and though Orodreth would not let them be slain, he cast them from Nargothrond.
 
-<53>The two brothers met Lúthien and Beren as they fled, and Curufin fought with Beren losing the knife Angrist in the struggle. Defeated, he had to flee with Celegorm, but sought to slay Lúthien even as he did, and shot Beren instead.
+<53>The two brothers met Lúthien and Beren as they fled, and Curufin fought with Beren, losing the knife Angrist in the struggle. Defeated, he had to flee with Celegorm, but sought to slay Lúthien even as he did, and shot Beren instead.
 
 <53>Due to Celegorm and Curufin's deeds, Thingol and Orodreth would lend no aid to Maedhros as he sought to unite Elves, Dwarves, and Men in what was called the Union of Maedhros.
 

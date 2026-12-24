@@ -1,8 +1,8 @@
 ![](eldalote/1.jpg)
 
-#### Eldalote & Angrod
+#### Eldalótë & Angrod
 
-<53>**Eldalótë** was the wife of Angrod, second son of Finarfin, and grandmother of Finduilas and Gil-galad, the last High King of the Ñoldor in the Second Age.
+<53>**Eldalótë** was the wife of Angrod, second son of Finarfin, and grandmother of Finduilas and Gil-galad, the last High King of the Noldor in the Second Age.
 
 # History
 ---
