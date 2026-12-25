@@ -21,15 +21,15 @@
 
 ## Kuruluş ve Noldor'un Dönüşü
 
-<53>Círdan bu nedenle, Ossë'ye duydukları sevgi yüzünden Deniz'in doğusunda kalmayı seçen Teleri'yle birlikte kaldı ve onların efendisi oldu. Bu halk Falathrim, yani "köpüklü kıyının halkı" olarak tanındı ve deniz kıyısındaki Falas'ta yaşadı. Orada pek çok gemi yaptılar, Eglarest ve Brithombar şehirlerini kurdular; buldukları incileri de bir zamanlar Elwë olan hükümdarları, Doriath Kralı Thingol'a gönderdiler.
+<53>Círdan bu nedenle, Ossë'ye duydukları sevgi yüzünden Deniz'in doğusunda kalmayı seçen Teleri'yle birlikte kaldı ve onların efendisi oldu. Bu halk Falathrim, yani "köpüklü kıyının halkı" olarak tanındı ve deniz kıyısındaki Falas'ta yaşadı. Orada pek çok gemi yaptılar, Eglarest ve Brithombar şehirlerini kurdular; buldukları incileri de bir zamanlar Elwë olan hükümdarları, Doriath Kralı Thingol'e gönderdiler.
 
-<53>Morgoth, Ağaç Yılları'nın 1497. yılında, Birinci Beleriand Savaşı'nda saldırıya geçtiğinde Círdan'ın yolu kesildi ve Thingol'un yardımına gidemedi. Üstelik Thingol, Laiquendi'nin yardımıyla zafer kazandıysa da Falathrim denizin ta kıyısına kadar sürüldü ve Noldor geri dönüp Fëanor Morgoth'a kuzeyden saldırana dek birkaç ay orada kuşatma altında kaldı. Orklar efendilerine yardım etmek üzere kuzeye çağrılınca Falas kuşatması kaldırıldı; orkların hepsi orada Celegorm tarafından yok edildi. Falas kurtulmuştu.
+<53>Morgoth, Ağaç Yılları'nın 1497. yılında, Birinci Beleriand Savaşı'nda saldırıya geçtiğinde Círdan'ın yolu kesildi ve Thingol'Ã¼n yardımına gidemedi. Üstelik Thingol, Laiquendi'nin yardımıyla zafer kazandıysa da Falathrim denizin ta kıyısına kadar sürüldü ve Noldor geri dönüp Fëanor Morgoth'a kuzeyden saldırana dek birkaç ay orada kuşatma altında kaldı. Orklar efendilerine yardım etmek üzere kuzeye çağrılınca Falas kuşatması kaldırıldı; orkların hepsi orada Celegorm tarafından yok edildi. Falas kurtulmuştu.
 
 <53>Círdan, halkından pek çok kişiyle birlikte Mereth Aderthad'a katıldı; orada Noldor'la dostluk yeminleri etti ve büyük ihtimalle, sonradan komşuları ve dostları olacak Turgon ve Finrod'la tanışıp yakınlaştı. Turgon sonunda Vinyamar'dan uzaklardaki Gondolin'e taşındıysa da Círdan'ın Finrod'la dostluğu kalıcı oldu ve Círdan, Noldor'un yakın bir danışmanı haline geldi. Ne de olsa Finrod'un akrabasıydı; onun büyükbabası Olwë'yle (muhtemelen oldukça yakın) bir akrabalığı vardı.
 
 ## Birinci Çağ'ın Başları
 
-<53>Alqualondë Akraba Kıyımı'na dair (Morgoth'un ektiği) söylentiler yayılmaya başladığında, daha o zaman bile çok bilge olan Círdan büyük bir kaygıya kapıldı; bu söylentilerin büyük bir kötü niyetten filizlendiğini seziyordu. Noldor arasındaki kıskançlığı ve ayrılığı bildiğinden, bu kötü niyetin akraba katillerine ait olduğunu tahmin etti. Bu yüzden görevine bağlı kalarak hükümdarı Thingol'a haberler gönderdi ve duyduğu her şeyi anlattı. Bu, Quenya'nın yasaklanmasına ve Sindar ile Noldor arasındaki çekişmenin büyümesine yol açtı.
+<53>Alqualondë Akraba Kıyımı'na dair (Morgoth'un ektiği) söylentiler yayılmaya başladığında, daha o zaman bile çok bilge olan Círdan büyük bir kaygıya kapıldı; bu söylentilerin büyük bir kötü niyetten filizlendiğini seziyordu. Noldor arasındaki kıskançlığı ve ayrılığı bildiğinden, bu kötü niyetin akraba katillerine ait olduğunu tahmin etti. Bu yüzden görevine bağlı kalarak hükümdarı Thingol'e haberler gönderdi ve duyduğu her şeyi anlattı. Bu, Quenya'nın yasaklanmasına ve Sindar ile Noldor arasındaki çekişmenin büyümesine yol açtı.
 
 ![](cirdan/3.jpg)
 
@@ -81,7 +81,7 @@
 
 ---
 
-<53>Círdan'ın Orta Dünya tarihinin akışı üzerinde derin bir etkisi oldu. Elwë'nin sadık bir hizmetkârı ve dostuydu; onu ararken yüreğinin arzusunu feda etti. Bu sadakat ve görev duygusu tarih boyunca defalarca kendini gösterdi; Valar'a boyun eğerek yaptığı ikinci fedakârlık ile kaygı verici, yıkıcı da olabilecek söylentileri hükümdarı Thingol'a bildirmesi bunlar arasındadır. Ayrıca elflerin en ileri görüşlüsüydü; bu, Valar'ın bir armağanıydı. Sirion Ağızları'ndaki limanları kurarak ve hem Gil-galad'ı hem de Eärendil'i himayesinde yetiştirerek elf uygarlığını kurtardığı düşünülebilir. Gandalf'a verdiği değerli armağan Narya da tam zamanında gelmişti ve çok kıymetliydi. Onun aracılığıyla iletilen mesajların sayısından da görüldüğü gibi, Ulmo'nun Círdan'ı kayırdığı açıktı.
+<53>Círdan'ın Orta Dünya tarihinin akışı üzerinde derin bir etkisi oldu. Elwë'nin sadık bir hizmetkârı ve dostuydu; onu ararken yüreğinin arzusunu feda etti. Bu sadakat ve görev duygusu tarih boyunca defalarca kendini gösterdi; Valar'a boyun eğerek yaptığı ikinci fedakârlık ile kaygı verici, yıkıcı da olabilecek söylentileri hükümdarı Thingol'e bildirmesi bunlar arasındadır. Ayrıca elflerin en ileri görüşlüsüydü; bu, Valar'ın bir armağanıydı. Sirion Ağızları'ndaki limanları kurarak ve hem Gil-galad'ı hem de Eärendil'i himayesinde yetiştirerek elf uygarlığını kurtardığı düşünülebilir. Gandalf'a verdiği değerli armağan Narya da tam zamanında gelmişti ve çok kıymetliydi. Onun aracılığıyla iletilen mesajların sayısından da görüldüğü gibi, Ulmo'nun Círdan'ı kayırdığı açıktı.
 
 # Etimoloji
 
