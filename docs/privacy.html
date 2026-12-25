@@ -38,7 +38,6 @@
       --color-text-primary: #eaf1f7;
       --color-text-secondary: #9fb1c3;
       --color-accent-blue: #6aa9ff;
-      --color-accent-blue-hover: #5a99ef;
       --color-focus-ring: rgba(106, 169, 255, 0.6);
       
       /* Spacing */
@@ -163,11 +162,6 @@
       overflow-wrap: break-word;
       color: var(--color-accent-blue);
       text-decoration: underline;
-      transition: color 0.2s ease;
-    }
-    
-    .privacy-section a:hover {
-      color: var(--color-accent-blue-hover);
     }
     
     a:focus-visible {
@@ -195,6 +189,10 @@
       }
     }
   </style>
+  <script>
+    const path = location.pathname;
+    addEventListener('popstate', () => { if (location.pathname !== path) location.reload(); });
+  </script>
 </head>
 <body>
   <div class="container">
@@ -233,7 +231,8 @@
         <h2>Who receives it</h2>
         <p>Our apps use services of other companies, for example for content, measuring, purchases and advertising. These services collect much of the data directly through their software in the app, and they may store or read data on your device, for example with cookies or similar technology. They use it under their own privacy policies, also for their own purposes, such as advertising.</p>
         <p>We measure how our apps are used with Google Analytics. How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
-        <p>Some of our apps show videos through YouTube API Services. The Google Privacy Policy applies: <a href="https://www.google.com/policies/privacy">https://www.google.com/policies/privacy</a></p>
+        <p>Some of our apps show videos through YouTube API Services. By using these apps you also agree to the YouTube Terms of Service: <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a></p>
+        <p>The Google Privacy Policy applies to YouTube too: <a href="https://www.google.com/policies/privacy">https://www.google.com/policies/privacy</a></p>
         <p>Payments are handled by the app store. We do not receive your card details.</p>
       </section>
 
