@@ -17,7 +17,7 @@
 
 #### Melian ve Thingol
 
-<53>Nan Elmoth ormanındayken Elf Kralı Elu Thingol ile tanışıp ona âşık oldu ve daha sonra onun yanında Doriath krallığını yönetti. Yüzyıllar boyunca güçlerini, Melian'ın Kuşağı adlı bir koruma büyüsüyle krallığı koruyup savunmak için kullandı, ancak bir gün bir kişinin bu savunmayı aşacağını öngördü. Kuşak, Doriath'a girmeye çalışan herkesin aklını karıştırmaya yarıyordu ve o kadar etkiliydi ki Ungoliant bile onu aşmayı başaramadı. Melian ile kocasının Lúthien adında bir kızları oldu. Doriath'ta yaşadığı dönemde Galadriel'in dostu ve akıl hocası oldu. Melian, Noldor'un Sürgünü'nün nedenini öğrenmek istiyordu. Galadriel ona hikâyeyi yalnızca kısaca anlattı; Fëanor'un Yemini'ne, Alqualondë Akraba Kıyımı'na ve Losgar'da Gemilerin Yakılması'na değinmedi. Ancak sonunda Melian da Thingol de gerçeği öğrendi.
+<53>Nan Elmoth ormanındayken Elf Kralı Elu Thingol ile tanışıp ona âşık oldu ve daha sonra onun yanında Doriath krallığını yönetti. Yüzyıllar boyunca güçlerini, Melian'ın Kuşağı adlı bir koruma büyüsüyle krallığı koruyup savunmak için kullandı, ancak bir gün bir kişinin bu savunmayı aşacağını öngördü. Kuşak, Doriath'a girmeye çalışan herkesin aklını karıştırmaya yarıyordu ve gücü Melian'ınkinden az olan hiç kimse onu aşamazdı. Daha Kuşak oluşturulmadan önce bile Melian'ın gücü, Ungoliant'ı Neldoreth ormanından uzak tutmuştu. Melian ile kocasının Lúthien adında bir kızları oldu. Doriath'ta yaşadığı dönemde Galadriel'in dostu ve akıl hocası oldu. Melian, Noldor'un Sürgünü'nün nedenini öğrenmek istiyordu. Galadriel ona hikâyeyi yalnızca kısaca anlattı; Fëanor'un Yemini'ne, Alqualondë Akraba Kıyımı'na ve Losgar'da Gemilerin Yakılması'na değinmedi. Ancak sonunda Melian da Thingol de gerçeği öğrendi.
 
 ![](melian/4.jpg)
 

@@ -17,7 +17,7 @@
 
 <53>The existence of five Wizards is only mentioned briefly in The Lord of the Rings. In J.R.R. Tolkien's Of the Rings of Power and the Third Age it is told that aside from Saruman, Gandalf, and Radagast, there were "others of the Istari who went into the east of Middle-earth, and do not come into these tales." Tolkien also writes in Unfinished Tales that the two Wizards sent to the East were named "Alatar" and "Pallando". Alatar was a Maia of the Vala Oromë who chose him to go to Middle-earth. Alatar asked his friend Pallando to join him on his mission.
 
-<53>The time that the Blue Wizards arrived in Middle-earth is uncertain. In Unfinished Tales, Tolkien wrote that the five Istari came to Middle-earth together in TA 1000. However, in The Peoples of Middle-earth, they are said to have arrived in the Second Age, around the year SA 1600, the time of the forging of the One Ring. Their mission was directed at weakening Sauron's forces in the eastern and southern parts of Middle-earth, whereas the other Istari were focused on the west.
+<53>The time that the Blue Wizards arrived in Middle-earth is uncertain. In Unfinished Tales, Tolkien wrote that the five Istari came to Middle-earth around TA 1000. However, in The Peoples of Middle-earth, they are said to have arrived in the Second Age, around the year SA 1600, the time of the forging of the One Ring. Their mission was directed at weakening Sauron's forces in the eastern and southern parts of Middle-earth, whereas the other Istari were focused on the west.
 
 ![](blueWizards/3.jpg)
 

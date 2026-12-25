@@ -18,7 +18,7 @@
 
 #### Legolas in combattimento con i Goblin durante la Scaramuccia nella Tomba di Balin
 
-<53>Legolas giunse al Consiglio di Elrond a Gran Burrone, la grande riunione tenuta da Elrond, signore degli Elfi, come messaggero di suo padre, per discutere della fuga di Gollum. Quando il Consiglio dovette designare i "Nove Viandanti" da contrapporre ai "Nove Cavalieri", Legolas fu scelto per rappresentare gli Elfi e diventare uno dei membri della Compagnia che sarebbe partita per distruggere l'Unico Anello.
+<53>Legolas giunse al Consiglio di Elrond a Gran Burrone, la grande riunione tenuta da Elrond, signore degli Elfi, come messaggero di suo padre, per discutere della fuga di Gollum. Quando in seguito Elrond scelse i "Nove Viandanti" da contrapporre ai "Nove Cavalieri", Legolas fu scelto per rappresentare gli Elfi e diventare uno dei membri della Compagnia che sarebbe partita per distruggere l'Unico Anello.
 
 <53>Durante il viaggio, Legolas restava nella retroguardia per via della sua vista acuta. Sul Caradhras riuscì a correre agilmente sulla neve, lasciando appena una lieve impronta, mentre i suoi compagni faticavano ad aprirsi un varco. Quando Gandalf espose il suo consiglio, Legolas votò contro il passaggio attraverso Moria. Quella notte la Compagnia fu assalita dai Mannari e Legolas combatté in sua difesa. Dopo la battaglia raccolse le sue frecce, tranne una che si era danneggiata.
 

@@ -17,7 +17,7 @@
 
 <53>Glóin nacque nel 2783 della Terza Era, dopo che il drago Smaug ebbe devastato Erebor. Era il figlio minore di Gróin e il fratello minore di Óin.
 
-<53>Si sa che nel 2799 della Terza Era Glóin combatté nella Battaglia di Azanulbizar, l'ultima battaglia della Guerra tra Nani e Orchi, sebbene non si sappia quanto sia stato significativo il suo contributo, dato che aveva 16 anni.
+<53>I libri non dicono se nel 2799 della Terza Era Glóin abbia combattuto nella Battaglia di Azanulbizar, l'ultima battaglia della Guerra tra Nani e Orchi; all'epoca aveva 16 anni.
 
 <53>Nel 2879 della Terza Era, mentre era in esilio nei Monti Azzurri, ebbe il figlio Gimli da una moglie di cui non si conosce l'identità. Nel marzo del 2941 della Terza Era, a Brea, Thorin Scudodiquercia incontrò per caso lo Stregone Gandalf il Grigio, che lo spinse a riconquistare Erebor affinché Smaug non si alleasse con Sauron. Quando in seguito, nelle aule di Thorin, Gandalf menzionò gli Hobbit, Glóin li definì "sempliciotti" e disse anche che gli Hobbit "non oserebbero mai arrivare a portata di fiuto del più nudo dei draghetti appena uscito dall'uovo".
 

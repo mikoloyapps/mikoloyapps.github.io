@@ -27,7 +27,7 @@
 
 <53>Tras partir de Bree, Sam se encariñó mucho con el poni Bill. Al llegar a las Puertas de Durin hubo que soltar a Bill, ya que no podía atravesar las Minas de Moria. Esto causó una gran aflicción a Sam. En Lothlórien, Sam recibió un regalo de la Dama Galadriel: una cajita con tierra de su huerto y una semilla de mallorn.
 
-<53>Después de que Ella-Laraña atacara y aparentemente matara a Frodo, Sam tomó el Anillo con la intención de completar la misión por su cuenta. Como llevó el Anillo durante un tiempo, fue considerado uno de los Portadores del Anillo, y mientras lo tuvo en su poder el Anillo lo tentó con visiones de un gran jardín solo para él. Como era humilde, Sam nunca cedió a las traicioneras visiones y tentaciones del Anillo, y lo devolvió cuando descubrió que Frodo estaba vivo en la Torre de Cirith Ungol. Bilbo y él fueron los únicos Portadores del Anillo que renunciaron a él por voluntad propia, y solo Sam lo entregó sin vacilar.
+<53>Después de que Ella-Laraña atacara y aparentemente matara a Frodo, Sam tomó el Anillo con la intención de completar la misión por su cuenta. Como llevó el Anillo durante un tiempo, fue considerado uno de los Portadores del Anillo, y mientras lo tuvo en su poder el Anillo lo tentó con visiones de un gran jardín solo para él. Como era humilde, Sam nunca cedió a las traicioneras visiones y tentaciones del Anillo, y lo devolvió cuando descubrió que Frodo estaba vivo en la Torre de Cirith Ungol. Bilbo y él fueron los únicos Portadores del Anillo que renunciaron a él por voluntad propia.
 
 ![](samwiseGamgee/8.jpg)
 

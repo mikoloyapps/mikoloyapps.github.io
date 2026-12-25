@@ -2,7 +2,7 @@
 
 <53>**Curufin**, également appelé **Curufin l'Habile**, était un prince noldorin et le cinquième des sept fils de Fëanor et de Nerdanel. Curufin était le père de Celebrimbor, maître Joaillier d'Eregion, qui forgerait plus tard les trois Anneaux de Pouvoir elfiques.
 
-<53>Des sept frères, Curufin était le favori de son père et celui qui lui ressemblait le plus par l'habileté manuelle et par l'apparence.
+<53>Des sept fils de Fëanor, Curufin était le favori de son père et celui qui lui ressemblait le plus par l'habileté manuelle et par l'apparence.
 
 # Histoire
 ---

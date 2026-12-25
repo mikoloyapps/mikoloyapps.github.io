@@ -17,7 +17,7 @@
 
 <53>L'esistenza di cinque Stregoni è menzionata solo brevemente ne Il Signore degli Anelli. Ne Gli Anelli del Potere e la Terza Era di J.R.R. Tolkien si narra che, oltre a Saruman, Gandalf e Radagast, vi erano "altri degli Istari che andarono nell'est della Terra di Mezzo, e non compaiono in questi racconti". Nei Racconti incompiuti Tolkien scrive inoltre che i due Stregoni inviati a Est si chiamavano "Alatar" e "Pallando". Alatar era un Maia del Vala Oromë, che lo scelse per andare nella Terra di Mezzo. Alatar chiese al suo amico Pallando di unirsi a lui nella missione.
 
-<53>Il momento in cui gli Stregoni Blu arrivarono nella Terra di Mezzo è incerto. Nei Racconti incompiuti, Tolkien scrisse che i cinque Istari giunsero insieme nella Terra di Mezzo nel 1000 T.E. Tuttavia, ne I popoli della Terra di Mezzo si dice che siano arrivati nella Seconda Era, intorno all'anno 1600 S.E., all'epoca della forgiatura dell'Unico Anello. La loro missione era volta a indebolire le forze di Sauron nelle parti orientali e meridionali della Terra di Mezzo, mentre gli altri Istari si concentravano sull'ovest.
+<53>Il momento in cui gli Stregoni Blu arrivarono nella Terra di Mezzo è incerto. Nei Racconti incompiuti, Tolkien scrisse che i cinque Istari giunsero nella Terra di Mezzo intorno al 1000 T.E. Tuttavia, ne I popoli della Terra di Mezzo si dice che siano arrivati nella Seconda Era, intorno all'anno 1600 S.E., all'epoca della forgiatura dell'Unico Anello. La loro missione era volta a indebolire le forze di Sauron nelle parti orientali e meridionali della Terra di Mezzo, mentre gli altri Istari si concentravano sull'ovest.
 
 ![](blueWizards/3.jpg)
 

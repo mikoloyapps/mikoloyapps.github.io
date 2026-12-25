@@ -44,7 +44,7 @@
 
 #### Galadriel, Gil-galad und Círdan empfangen die Drei Ringe der Macht (Film)
 
-<53>Im Zweiten Zeitalter leitete der Maia Annatar, der „Herr der Geschenke“, Celebrimbor und die anderen Noldor von Eregion bei der Erschaffung der Ringe der Macht an. Galadriel misstraute Annatar sofort, und sie behielt recht, als er sich später als Sauron entpuppte. Galadriel beriet Celebrimbor beim Verstecken der Ringe, und als Eregion angegriffen wurde, vertraute man ihr einen der Drei Ringe der Elben an. Ihr Ring war Nenya, der Ring des Wassers.
+<53>Im Zweiten Zeitalter leitete der Maia Annatar, der „Herr der Geschenke“, Celebrimbor und die anderen Noldor von Eregion bei der Erschaffung der Ringe der Macht an. Galadriel misstraute Annatar sofort, und sie behielt recht, als er sich später als Sauron entpuppte. Galadriel riet Celebrimbor, die Drei Ringe der Elben zu verstecken, und bevor Eregion angegriffen wurde, vertraute er ihr einen von ihnen an. Ihr Ring war Nenya, der Ring des Wassers.
 
 <53>Weil sie sich der Macht Saurons bewusst war und sie durchkreuzen wollte, nutzte sie die Kräfte ihres Ringes nicht, solange sich der Eine Ring in Saurons Händen befand. Im Dritten Zeitalter jedoch, als der Eine Ring verloren war, setzte sie ihren Ring wirkungsvoll ein, um die Grenzen ihres Reiches zu schützen, denn seine Kräfte lagen im Schützen, im Bewahren und im Verbergen vor dem Bösen.
 

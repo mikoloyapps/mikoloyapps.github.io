@@ -27,7 +27,7 @@
 
 <53>Après le départ de Bree, Sam s'attacha beaucoup au poney Bill. À l'arrivée aux Portes de Durin, il fallut rendre sa liberté à Bill, car il ne pouvait pas traverser les Mines de la Moria. Sam en eut beaucoup de chagrin. En Lothlórien, Sam reçut un cadeau de la Dame Galadriel : une petite boîte contenant de la terre de son verger ainsi qu'une graine de mallorn.
 
-<53>Après qu'Arachne eut attaqué et apparemment tué Frodon, Sam prit l'Anneau, avec l'intention d'accomplir seul la quête. Comme il détint l'Anneau pendant un temps, il fut considéré comme l'un des Porteurs de l'Anneau, et tant qu'il l'eut en sa possession, l'Anneau le tenta par des visions d'un grand jardin rien que pour lui. Humble de nature, Sam ne céda jamais aux visions traîtresses ni aux tentations de l'Anneau, et le rendit lorsqu'il découvrit Frodon vivant dans la Tour de Cirith Ungol. Bilbon et lui furent les seuls Porteurs de l'Anneau à y avoir jamais renoncé de leur plein gré, et seul Sam le céda sans se faire prier.
+<53>Après qu'Arachne eut attaqué et apparemment tué Frodon, Sam prit l'Anneau, avec l'intention d'accomplir seul la quête. Comme il détint l'Anneau pendant un temps, il fut considéré comme l'un des Porteurs de l'Anneau, et tant qu'il l'eut en sa possession, l'Anneau le tenta par des visions d'un grand jardin rien que pour lui. Humble de nature, Sam ne céda jamais aux visions traîtresses ni aux tentations de l'Anneau, et le rendit lorsqu'il découvrit Frodon vivant dans la Tour de Cirith Ungol. Bilbon et lui furent les seuls Porteurs de l'Anneau à y avoir jamais renoncé de leur plein gré.
 
 ![](samwiseGamgee/8.jpg)
 

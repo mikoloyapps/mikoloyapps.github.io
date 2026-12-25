@@ -17,7 +17,7 @@
 
 <53>A existência de cinco magos é mencionada apenas brevemente em O Senhor dos Anéis. Em Dos Anéis de Poder e da Terceira Era, de J.R.R. Tolkien, conta-se que, além de Saruman, Gandalf e Radagast, havia "outros Istari que foram para o leste da Terra-média e não entram nestas histórias". Tolkien também escreve em Contos Inacabados que os dois magos enviados para o Leste se chamavam "Alatar" e "Pallando". Alatar era um Maia do Vala Oromë, que o escolheu para ir à Terra-média. Alatar pediu ao seu amigo Pallando que se juntasse a ele em sua missão.
 
-<53>A época em que os Magos Azuis chegaram à Terra-média é incerta. Em Contos Inacabados, Tolkien escreveu que os cinco Istari vieram juntos para a Terra-média no ano 1000 T.E. No entanto, em Os Povos da Terra-média, diz-se que eles chegaram na Segunda Era, por volta do ano 1600 S.E., a época em que o Um Anel foi forjado. Sua missão tinha por objetivo enfraquecer as forças de Sauron nas partes leste e sul da Terra-média, enquanto os outros Istari se concentravam no oeste.
+<53>A época em que os Magos Azuis chegaram à Terra-média é incerta. Em Contos Inacabados, Tolkien escreveu que os cinco Istari vieram para a Terra-média por volta do ano 1000 T.E. No entanto, em Os Povos da Terra-média, diz-se que eles chegaram na Segunda Era, por volta do ano 1600 S.E., a época em que o Um Anel foi forjado. Sua missão tinha por objetivo enfraquecer as forças de Sauron nas partes leste e sul da Terra-média, enquanto os outros Istari se concentravam no oeste.
 
 ![](blueWizards/3.jpg)
 

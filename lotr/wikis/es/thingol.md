@@ -11,7 +11,7 @@
 
 ## **Separación de los Elfos**
 
-<53>Elwë nació en Cuiviénen durante los Años de los Árboles, de padres cuyos nombres se desconocen, y su padre era descendiente directo de Enel y Enelyë. Aparece por primera vez en la historia de los Eldar cuando viajó desde Cuiviénen con Oromë como embajador de los Teleri para conocer la tierra de Valinor. Curiosamente, dado que Thingol ya había visitado Valinor como embajador de los Teleri, podría decirse, aunque es discutible, que pertenecía tanto a los Sindar como a los Calaquendi. A su regreso, convenció a muchos de los suyos para que lo siguieran de vuelta a aquel país. En el Gran Viaje hacia el Oeste, los Teleri se rezagaron y no llegaron a la costa hasta después de la partida de la isla errante de Tol Eressëa. Así, permanecieron en Beleriand durante muchos años, hasta que Tol Eressëa fue traída de vuelta para transportarlos. Para entonces, muchos de los Teleri habían llegado a amar Beleriand y decidieron quedarse allí. Elwë era uno de ellos, pues había encontrado a Melian la Maia en los bosques de Nan Elmoth y se había enamorado profundamente de ella. Después desapareció durante muchos años, lo que llevó a muchos de los suyos a quedarse en la Tierra Media para buscarlo.
+<53>Elwë nació en Cuiviénen durante los Años de los Árboles, de padres cuyos nombres se desconocen, y su padre era descendiente directo de Enel y Enelyë. Aparece por primera vez en la historia de los Eldar cuando viajó desde Cuiviénen con Oromë como embajador de los Teleri para conocer la tierra de Valinor. Curiosamente, dado que Thingol había visto la luz de los Dos Árboles en Valinor como embajador de los Teleri, se lo contaba entre los Calaquendi, los Elfos de la Luz, aunque su pueblo, los Sindar, no lo era. A su regreso, convenció a muchos de los suyos para que lo siguieran de vuelta a aquel país. En el Gran Viaje hacia el Oeste, los Teleri se rezagaron y no llegaron a la costa hasta después de la partida de la isla errante de Tol Eressëa. Así, permanecieron en Beleriand durante muchos años, hasta que Tol Eressëa fue traída de vuelta para transportarlos. Para entonces, muchos de los Teleri habían llegado a amar Beleriand y decidieron quedarse allí. Elwë era uno de ellos, pues había encontrado a Melian la Maia en los bosques de Nan Elmoth y se había enamorado profundamente de ella. Después desapareció durante muchos años, lo que llevó a muchos de los suyos a quedarse en la Tierra Media para buscarlo.
 
 ## **El gobierno de Doriath**
 
@@ -49,7 +49,7 @@
 
 <53>Elu Thingol es la forma sindarin del nombre quenya Elwë Sindacollo, que significa "Elwë Mantogrís", de thind o sinda ("gris") y collo ("manto").
 
-<53>La forma original de su nombre era Elwë Singollo, del quenya el ("estrella") y wë ("persona").
+<53>Su nombre en quenya era Elwë Singollo, del quenya el ("estrella") y wë ("persona").
 
 # Armas
 

@@ -18,7 +18,7 @@
 
 #### Legolas in combat with the Goblins during the Skirmish in Balin's Tomb
 
-<53>Legolas came to the Council of Elrond in Rivendell, the great meeting held by the Elf lord Elrond, as a messenger from his father to discuss the escape of Gollum. When the council was choosing the "Nine Walkers" to pit against the "Nine Riders," Legolas was chosen to represent the Elves, and to become one of the members of the Fellowship that would set out to destroy the One Ring.
+<53>Legolas came to the Council of Elrond in Rivendell, the great meeting held by the Elf lord Elrond, as a messenger from his father to discuss the escape of Gollum. When Elrond later chose the "Nine Walkers" to set against the "Nine Riders," Legolas was chosen to represent the Elves, and to become one of the members of the Fellowship that would set out to destroy the One Ring.
 
 <53>During their journey, Legolas would stay at the rear due to his keen eyes. On Caradhras, Legolas was able to run nimbly over the snow, leaving behind little imprint, whereas his companions struggled to plough through it. When Gandalf gave his counsel, Legolas voted against passing through Moria. That night, the Fellowship was waylaid by Wargs and Legolas fought in their defence. After the battle, he picked up his arrows, save one which was damaged.
 

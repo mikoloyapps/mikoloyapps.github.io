@@ -27,7 +27,7 @@
 
 #### Turgon mourns the loss of his wife in the Helcaraxë
 
-<53>Turgon joined the Union of Maedhros with an army ten thousand strong and fought alongside his brother Fingon in the Nírnaeth Arnoediad, but the sacrifice of Húrin, Huor, and the Third House of the Edain enabled him to retreat without revealing the location of Gondolin. When Tuor came to Gondolin in FA 496, Turgon welcomed him, but in his pride, he refused to follow the advice of Ulmo to flee to the Havens of Sirion. The full malice of Morgoth was now directed toward Turgon, the last of the House of Finwë to control a realm in Middle-earth. At last, aided by the treachery of Maeglin, Morgoth discovered the location of Gondolin, and Turgon was slain defending the city.
+<53>Turgon joined the Union of Maedhros with an army ten thousand strong and fought alongside his brother Fingon in the Nírnaeth Arnoediad, but the sacrifice of Húrin, Huor, and the Third House of the Edain enabled him to retreat without revealing the location of Gondolin. When Tuor came to Gondolin in FA 495, Turgon welcomed him, but in his pride, he refused to follow the advice of Ulmo to flee to the Havens of Sirion. The full malice of Morgoth was now directed toward Turgon, the last of the House of Finwë to control a realm in Middle-earth. At last, aided by the treachery of Maeglin, Morgoth discovered the location of Gondolin, and Turgon was slain defending the city.
 
 # Character
 

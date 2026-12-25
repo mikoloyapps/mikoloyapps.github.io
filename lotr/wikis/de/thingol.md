@@ -11,7 +11,7 @@
 
 ## **Sonderung unter den Elben**
 
-<53>Elwe wurde während der Jahre der Bäume in Cuiviénen als Sohn namentlich nicht genannter Eltern geboren; sein Vater war der direkte Nachkomme von Enel und Enelye. Erstmals tritt er in der Geschichte der Eldar in Erscheinung, als er als Botschafter der Teleri mit Orome von Cuiviénen aufbrach, um das Land Valinor zu sehen. Da Thingol Valinor bereits als Botschafter der Teleri besucht hatte, gehörte er interessanterweise, auch wenn sich darüber streiten lässt, sowohl zu den Sindar als auch zu den Calaquendi. Nach seiner Rückkehr überzeugte er viele aus seinem Volk, ihm in jenes Land zu folgen. Auf der Großen Wanderung nach Westen blieben die Teleri zurück und erreichten die Küste erst nach dem Aufbruch der wandernden Insel Tol Eressea. So blieben sie viele Jahre in Beleriand, bis Tol Eressea zurückgebracht wurde, um sie überzusetzen. Inzwischen hatten viele der Teleri Beleriand lieben gelernt und beschlossen, dort zu bleiben. Elwe war einer von ihnen: Er war in den Wäldern von Nan Elmoth Melian der Maia begegnet und hatte sich tief in sie verliebt. Danach verschwand er für viele Jahre, weshalb viele aus seinem Volk in Mittelerde zurückblieben, um nach ihm zu suchen.
+<53>Elwe wurde während der Jahre der Bäume in Cuiviénen als Sohn namentlich nicht genannter Eltern geboren; sein Vater war der direkte Nachkomme von Enel und Enelye. Erstmals tritt er in der Geschichte der Eldar in Erscheinung, als er als Botschafter der Teleri mit Orome von Cuiviénen aufbrach, um das Land Valinor zu sehen. Da Thingol als Botschafter der Teleri das Licht der Zwei Bäume in Valinor gesehen hatte, wurde er interessanterweise zu den Calaquendi, den Elben des Lichts, gezählt, obwohl dies für sein Volk, die Sindar, nicht galt. Nach seiner Rückkehr überzeugte er viele aus seinem Volk, ihm in jenes Land zu folgen. Auf der Großen Wanderung nach Westen blieben die Teleri zurück und erreichten die Küste erst nach dem Aufbruch der wandernden Insel Tol Eressea. So blieben sie viele Jahre in Beleriand, bis Tol Eressea zurückgebracht wurde, um sie überzusetzen. Inzwischen hatten viele der Teleri Beleriand lieben gelernt und beschlossen, dort zu bleiben. Elwe war einer von ihnen: Er war in den Wäldern von Nan Elmoth Melian der Maia begegnet und hatte sich tief in sie verliebt. Danach verschwand er für viele Jahre, weshalb viele aus seinem Volk in Mittelerde zurückblieben, um nach ihm zu suchen.
 
 ## **Herrschaft über Doriath**
 
@@ -49,7 +49,7 @@
 
 <53>Elu Thingol ist die Sindarin-Form des Quenya-Namens Elwe Sindacollo und bedeutet „Elwe Graumantel“, von thind oder sinda („grau“) und collo („Mantel“).
 
-<53>Die ursprüngliche Form seines Namens war Elwe Singollo, aus den Quenya-Wörtern el („Stern“) und we („Person“).
+<53>Sein Quenya-Name war Elwe Singollo, aus den Quenya-Wörtern el („Stern“) und we („Person“).
 
 # Waffen
 

@@ -27,7 +27,7 @@
 
 <53>Bree'den ayrıldıktan sonra Sam, midilli Bill ile çok yakın bir bağ kurdu. Durin'in Kapıları'na vardıklarında, Moria Madenleri'nden geçemeyeceği için Bill'i serbest bırakmak zorunda kaldılar. Bu durum Sam'i çok üzdü. Lothlórien'de Leydi Galadriel Sam'e bir hediye verdi: içinde kendi meyve bahçesinden alınmış toprak ve bir mallorn tohumu bulunan küçük bir kutu.
 
-<53>Shelob Frodo'ya saldırıp görünüşe göre onu öldürdükten sonra Sam, görevi tek başına tamamlamak niyetiyle Yüzük'ü aldı. Yüzük'ü bir süre taşıdığı için Yüzük Taşıyıcılarından biri sayıldı; Yüzük, onda kaldığı süre boyunca yalnızca kendisine ait büyük bir bahçenin hayalleriyle Sam'in aklını çelmeye çalıştı. Alçakgönüllü biri olan Sam, Yüzük'ün hain hayallerine ve ayartmalarına hiçbir zaman boyun eğmedi ve Frodo'yu Cirith Ungol Kulesi'nde sağ bulunca Yüzük'ü ona geri verdi. Yüzük'ten kendi isteğiyle vazgeçen Yüzük Taşıyıcıları yalnızca Sam ile Bilbo'ydu; onu duraksamadan teslim eden ise bir tek Sam oldu.
+<53>Shelob Frodo'ya saldırıp görünüşe göre onu öldürdükten sonra Sam, görevi tek başına tamamlamak niyetiyle Yüzük'ü aldı. Yüzük'ü bir süre taşıdığı için Yüzük Taşıyıcılarından biri sayıldı; Yüzük, onda kaldığı süre boyunca yalnızca kendisine ait büyük bir bahçenin hayalleriyle Sam'in aklını çelmeye çalıştı. Alçakgönüllü biri olan Sam, Yüzük'ün hain hayallerine ve ayartmalarına hiçbir zaman boyun eğmedi ve Frodo'yu Cirith Ungol Kulesi'nde sağ bulunca Yüzük'ü ona geri verdi. Yüzük'ten kendi isteğiyle vazgeçen Yüzük Taşıyıcıları yalnızca Sam ile Bilbo'ydu.
 
 ![](samwiseGamgee/8.jpg)
 

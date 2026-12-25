@@ -44,7 +44,7 @@
 
 #### Galadriel, Gil-galad ve Círdan Üç Güç Yüzüğü'nü alırken (film)
 
-<53>İkinci Çağ'da, "Armağanların Efendisi" Maia Annatar, Güç Yüzükleri'nin yaratılmasında Celebrimbor'a ve Eregion'daki diğer Noldor'a yol gösterdi. Galadriel, Annatar'a karşı hemen güvensizlik duydu; sonradan onun Sauron olduğu ortaya çıkınca haklı olduğu anlaşıldı. Galadriel yüzüklerin saklanması konusunda Celebrimbor'a öğüt verdi ve Eregion saldırıya uğradığında Üç Elf Yüzüğü'nden biri ona emanet edildi. Onun yüzüğü, Su Yüzüğü Nenya'ydı.
+<53>İkinci Çağ'da, "Armağanların Efendisi" Maia Annatar, Güç Yüzükleri'nin yaratılmasında Celebrimbor'a ve Eregion'daki diğer Noldor'a yol gösterdi. Galadriel, Annatar'a karşı hemen güvensizlik duydu; sonradan onun Sauron olduğu ortaya çıkınca haklı olduğu anlaşıldı. Galadriel Üç Elf Yüzüğü'nü saklaması konusunda Celebrimbor'a öğüt verdi ve Eregion saldırıya uğramadan önce Celebrimbor bunlardan birini ona emanet etti. Onun yüzüğü, Su Yüzüğü Nenya'ydı.
 
 <53>Sauron'un gücünün bilincinde olan ve bu gücü boşa çıkarmak isteyen Galadriel, Tek Yüzük Sauron'un elinde olduğu sürece kendi yüzüğünün güçlerini kullanmadı. Ancak Üçüncü Çağ'da, Tek Yüzük kayıpken, diyarının sınırlarını korumak için yüzüğünden iyi yararlandı; çünkü yüzüğünün güçleri korumak, muhafaza etmek ve kötülükten gizlemekti.
 

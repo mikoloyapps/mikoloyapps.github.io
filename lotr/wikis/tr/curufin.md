@@ -2,7 +2,7 @@
 
 <53>**Curufin** ya da diğer adıyla **Hünerli Curufin**, bir Noldorin prensi ve Fëanor ile Nerdanel'in yedi oğlunun beşincisiydi. Curufin, ileride elflerin üç Güç Yüzüğü'nü dövecek olan, Eregion'un büyük Mücevher Ustası Celebrimbor'un babasıydı.
 
-<53>Yedi kardeş arasında babasının gözdesi Curufin'di; el becerisi ve görünüş bakımından babasına en çok benzeyen de oydu.
+<53>Fëanor'un yedi oğlu arasında babasının gözdesi Curufin'di; el becerisi ve görünüş bakımından babasına en çok benzeyen de oydu.
 
 # Tarihçe
 ---

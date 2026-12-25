@@ -27,7 +27,7 @@
 
 <53>After leaving Bree, Sam became very close to the pony Bill. On arrival at the Doors of Durin Bill had to be set loose as he could not pass through the Mines of Moria. This caused Sam great distress. In Lothlórien Sam was given a gift by the Lady Galadriel: a small box containing soil from her orchard along with a Mallorn seed.
 
-<53>After Shelob attacked and seemingly killed Frodo, Sam took the Ring, intending to complete the quest on his own. Because he held the Ring for a time, he was considered one of the Ring-bearers and during the time he possessed it the Ring tempted him with visions of a great garden all for himself. Being humble, Sam never gave in to the treacherous visions and temptations of the Ring, and returned it when he discovered Frodo alive in the Tower of Cirith Ungol. He and Bilbo were the only Ring-bearers ever to have given up the Ring willingly, and only Sam surrendered it readily.
+<53>After Shelob attacked and seemingly killed Frodo, Sam took the Ring, intending to complete the quest on his own. Because he held the Ring for a time, he was considered one of the Ring-bearers and during the time he possessed it the Ring tempted him with visions of a great garden all for himself. Being humble, Sam never gave in to the treacherous visions and temptations of the Ring, and returned it when he discovered Frodo alive in the Tower of Cirith Ungol. He and Bilbo were the only Ring-bearers ever to have given up the Ring willingly.
 
 ![](samwiseGamgee/8.jpg)
 

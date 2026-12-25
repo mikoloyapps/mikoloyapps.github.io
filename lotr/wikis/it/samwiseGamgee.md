@@ -27,7 +27,7 @@
 
 <53>Dopo aver lasciato Brea, Sam si affezionò molto al pony Bill. All'arrivo alle Porte di Durin, Bill dovette essere lasciato libero, poiché non poteva attraversare le Miniere di Moria. Questo causò a Sam un grande dolore. A Lothlórien Sam ricevette un dono da Dama Galadriel: una scatoletta contenente terra del suo frutteto insieme a un seme di mallorn.
 
-<53>Dopo che Shelob ebbe attaccato e, a quanto pareva, ucciso Frodo, Sam prese l'Anello con l'intenzione di portare a termine la Cerca da solo. Poiché tenne l'Anello per un certo tempo, fu considerato uno dei Portatori dell'Anello, e finché lo ebbe con sé l'Anello lo tentò con visioni di un grande giardino tutto per lui. Umile com'era, Sam non cedette mai alle visioni ingannevoli e alle tentazioni dell'Anello, e lo restituì quando scoprì che Frodo era vivo nella Torre di Cirith Ungol. Lui e Bilbo furono gli unici Portatori dell'Anello ad avervi mai rinunciato volontariamente, e solo Sam lo cedette senza esitare.
+<53>Dopo che Shelob ebbe attaccato e, a quanto pareva, ucciso Frodo, Sam prese l'Anello con l'intenzione di portare a termine la Cerca da solo. Poiché tenne l'Anello per un certo tempo, fu considerato uno dei Portatori dell'Anello, e finché lo ebbe con sé l'Anello lo tentò con visioni di un grande giardino tutto per lui. Umile com'era, Sam non cedette mai alle visioni ingannevoli e alle tentazioni dell'Anello, e lo restituì quando scoprì che Frodo era vivo nella Torre di Cirith Ungol. Lui e Bilbo furono gli unici Portatori dell'Anello ad avervi mai rinunciato volontariamente.
 
 ![](samwiseGamgee/8.jpg)
 

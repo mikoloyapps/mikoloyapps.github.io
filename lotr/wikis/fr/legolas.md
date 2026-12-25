@@ -18,7 +18,7 @@
 
 #### Legolas combattant les Gobelins pendant l'Escarmouche de la Tombe de Balin
 
-<53>Legolas vint au Conseil d'Elrond à Fondcombe, la grande assemblée tenue par le seigneur elfe Elrond, en tant que messager de son père, pour discuter de l'évasion de Gollum. Lorsque le Conseil désigna les « Neuf Marcheurs » à opposer aux « Neuf Cavaliers », Legolas fut choisi pour représenter les Elfes et devenir l'un des membres de la Communauté qui partirait détruire l'Anneau Unique.
+<53>Legolas vint au Conseil d'Elrond à Fondcombe, la grande assemblée tenue par le seigneur elfe Elrond, en tant que messager de son père, pour discuter de l'évasion de Gollum. Lorsque Elrond désigna plus tard les « Neuf Marcheurs » à opposer aux « Neuf Cavaliers », Legolas fut choisi pour représenter les Elfes et devenir l'un des membres de la Communauté qui partirait détruire l'Anneau Unique.
 
 <53>Pendant leur voyage, Legolas se tenait à l'arrière en raison de sa vue perçante. Sur le Caradhras, il put courir agilement sur la neige, n'y laissant presque aucune trace, alors que ses compagnons peinaient à s'y frayer un chemin. Lorsque Gandalf donna son avis, Legolas vota contre le passage par la Moria. Cette nuit-là, la Communauté fut assaillie par des Wargs et Legolas combattit pour la défendre. Après la bataille, il ramassa ses flèches, à l'exception d'une seule qui était endommagée.
 

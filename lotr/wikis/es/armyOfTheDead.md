@@ -1,7 +1,7 @@
 ![](armyOfTheDead/1.jpg)
 
 > *"Los Muertos ya no necesitaban más arma que el miedo."*
->> \- Legolas, a Merry y Pippin en El retorno del Rey
+>> \- Gimli, a Merry y Pippin en El retorno del Rey
 
 <53>La salvación de Minas Tirith dependió de una promesa rota tres mil años antes. El **Ejército de los Muertos**, conocido en los libros como los Hombres Muertos del Sagrario, fue en otro tiempo un pueblo de las montañas que juró luchar por Isildur y que, cuando este lo llamó, se quedó en casa. Isildur los maldijo: no hallarían descanso hasta que cumplieran su palabra, y ni siquiera la muerte los liberó.
 
@@ -77,7 +77,7 @@
 
 <53>Tolkien mantiene a los Muertos en el límite de lo visible. Legolas, con sus ojos élficos, distingue jinetes, lanzas y pálidos estandartes hechos jirones, mientras que los demás sobre todo sienten un escalofrío y oyen un murmullo a sus espaldas. Unos van a caballo y otros a pie, pero todos avanzan a la misma velocidad. Cuando la oscuridad de Sauron cubre el cielo, se vuelven más fuertes y más terribles a la vista. En Pelargir esperan en silencio en la orilla, y las naves en llamas ponen un destello rojo en sus ojos.
 
-<53>Si eran capaces de herir a alguien es una pregunta que queda abierta. Legolas vio espadas desenvainadas, pero no supo decir si cortaban, y ningún enemigo se quedó a averiguarlo. El terror era el arma predilecta del propio Sauron, la que sus Nazgûl llevaban a todas partes, y aquí se volvió contra él. Aragorn tuvo ese poder en sus manos menos de una semana. Renunció a él cuando la batalla decisiva aún estaba por librarse, porque él mismo había fijado las condiciones y estas se habían cumplido.
+<53>Si eran capaces de herir a alguien es una pregunta que queda abierta. Gimli vio espadas desenvainadas, pero no supo decir si cortaban, y ningún enemigo se quedó a averiguarlo. El terror era el arma predilecta del propio Sauron, la que sus Nazgûl llevaban a todas partes, y aquí se volvió contra él. Aragorn tuvo ese poder en sus manos menos de una semana. Renunció a él cuando la batalla decisiva aún estaba por librarse, porque él mismo había fijado las condiciones y estas se habían cumplido.
 
 # En las películas
 ---

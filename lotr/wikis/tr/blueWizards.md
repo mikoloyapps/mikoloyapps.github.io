@@ -17,7 +17,7 @@
 
 <53>Beş büyücünün varlığından Yüzüklerin Efendisi'nde yalnızca kısaca bahsedilir. J.R.R. Tolkien'in Güç Yüzükleri'ne ve Üçüncü Çağ'a Dair adlı metninde, Saruman, Gandalf ve Radagast'ın dışında, "Istari'nin Orta Dünya'nın doğusuna giden ve bu hikâyelerde yer almayan başka üyeleri" olduğu anlatılır. Tolkien ayrıca Bitmemiş Öyküler'de Doğu'ya gönderilen iki büyücünün adlarının "Alatar" ve "Pallando" olduğunu yazar. Alatar, Vala Oromë'ye bağlı bir Maia'ydı ve Orta Dünya'ya gitmesi için onu Oromë seçmişti. Alatar, arkadaşı Pallando'dan bu görevde kendisine katılmasını istedi.
 
-<53>Mavi Büyücülerin Orta Dünya'ya ne zaman vardıkları kesin değildir. Tolkien, Bitmemiş Öyküler'de beş Istari'nin Orta Dünya'ya Üçüncü Çağ'ın 1000 yılında birlikte geldiğini yazmıştır. Ancak Orta Dünya Halkları'nda, İkinci Çağ'da, Tek Yüzük'ün dövüldüğü zaman olan 1600 yılı civarında geldikleri söylenir. Onların görevi Sauron'un Orta Dünya'nın doğu ve güney kısımlarındaki güçlerini zayıflatmaya yönelikti; diğer Istari ise batıya odaklanmıştı.
+<53>Mavi Büyücülerin Orta Dünya'ya ne zaman vardıkları kesin değildir. Tolkien, Bitmemiş Öyküler'de beş Istari'nin Orta Dünya'ya Üçüncü Çağ'ın 1000 yılı civarında geldiğini yazmıştır. Ancak Orta Dünya Halkları'nda, İkinci Çağ'da, Tek Yüzük'ün dövüldüğü zaman olan 1600 yılı civarında geldikleri söylenir. Onların görevi Sauron'un Orta Dünya'nın doğu ve güney kısımlarındaki güçlerini zayıflatmaya yönelikti; diğer Istari ise batıya odaklanmıştı.
 
 ![](blueWizards/3.jpg)
 

@@ -1,7 +1,7 @@
 ![](armyOfTheDead/1.jpg)
 
 > *"Ölülerin artık korkudan başka bir silaha ihtiyacı yoktu."*
->> \- Legolas, Kralın Dönüşü'nde Merry ile Pippin'e
+>> \- Gimli, Kralın Dönüşü'nde Merry ile Pippin'e
 
 <53>Minas Tirith'in kurtuluşu, üç bin yıl önce tutulmamış bir söze bağlıydı. Kitaplarda Dunharrow'un Ölü İnsanları diye bilinen **Ölüler Ordusu**, bir zamanlar Isildur için savaşmaya yemin eden, ama o çağırdığında evinden çıkmayan bir dağ halkıydı. Isildur onları, sözlerini yerine getirene kadar huzur bulamasınlar diye lanetledi; ölüm bile onları bu yeminden kurtarmadı.
 
@@ -77,7 +77,7 @@
 
 <53>Tolkien Ölüleri hep görüşün sınırında tutar. Legolas elf gözleriyle atlıları, mızrakları ve solgun, lime lime sancakları seçer; ötekiler ise çoğunlukla bir ürperti hisseder ve arkalarında bir mırıltı duyar. Kimi at sırtındadır, kimi yaya, ama hepsi aynı hızla ilerler. Sauron'un karanlığı göğü kapladığında güçlenir, görünüşleri daha da dehşet verici olur. Pelargir'de kıyıda sessizce beklerler; yanan gemiler gözlerine kızıl bir parıltı düşürür.
 
-<53>Birini yaralayıp yaralayamayacakları belirsiz kalır. Legolas çekilmiş kılıçlar görmüş, ama bunların kesip kesmeyeceğini anlayamamıştır; hiçbir düşman da bunu öğrenecek kadar beklememiştir. Dehşet, Sauron'un en sevdiği silahtı, Nazgûllerinin her yere taşıdığı silah; burada ise kendisine çevrilmişti. Aragorn bu gücü bir haftadan kısa bir süre elinde tuttu. Belirleyici savaş henüz önündeyken ondan vazgeçti, çünkü şartları kendisi koymuştu ve bu şartlar yerine getirilmişti.
+<53>Birini yaralayıp yaralayamayacakları belirsiz kalır. Gimli çekilmiş kılıçlar görmüş, ama bunların kesip kesmeyeceğini anlayamamıştır; hiçbir düşman da bunu öğrenecek kadar beklememiştir. Dehşet, Sauron'un en sevdiği silahtı, Nazgûllerinin her yere taşıdığı silah; burada ise kendisine çevrilmişti. Aragorn bu gücü bir haftadan kısa bir süre elinde tuttu. Belirleyici savaş henüz önündeyken ondan vazgeçti, çünkü şartları kendisi koymuştu ve bu şartlar yerine getirilmişti.
 
 # Filmlerde
 ---

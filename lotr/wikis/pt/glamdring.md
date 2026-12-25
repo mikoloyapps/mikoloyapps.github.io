@@ -50,7 +50,7 @@
 
 #### Gandalf enfrenta o Balrog na ponte estreita (filme)
 
-<53>Gandalf ainda usava Glamdring setenta e sete anos depois, quando a Sociedade do Anel partiu de Valfenda. A essa altura, Orcrist jazia com Thorin em seu túmulo sob a Montanha Solitária. Pela escuridão de Moria o mago ia à frente, com o cajado numa das mãos e a espada desembainhada na outra. Enquanto a lâmina continuasse sem brilho, seus companheiros podiam se tranquilizar: não havia orcs por perto.
+<53>Gandalf ainda usava Glamdring setenta e sete anos depois, quando a Sociedade do Anel partiu de Valfenda. A essa altura, Orcrist jazia sobre o túmulo de Thorin sob a Montanha Solitária. Pela escuridão de Moria o mago ia à frente, com o cajado numa das mãos e a espada desembainhada na outra. Enquanto a lâmina continuasse sem brilho, seus companheiros podiam se tranquilizar: não havia orcs por perto.
 
 <53>O consolo durou pouco. Na ponte, o Balrog investiu contra Gandalf com uma espada de chamas, Glamdring aparou o golpe, e foi a arma do demônio que voou em pedaços. Por trás desse choque há uma velha conta a acertar, sobre a qual o livro se cala. Balrogs haviam comandado o assalto a Gondolin, e ali outro de sua espécie se via diante da espada do rei da cidade.
 

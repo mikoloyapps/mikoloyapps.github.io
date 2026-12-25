@@ -44,7 +44,7 @@
 
 #### Galadriel, Gil-galad, and Círdan receive the Three Rings of Power (film)
 
-<53>In the Second Age, the Maia Annatar, "Lord of Gifts", guided Celebrimbor and the other Ñoldor of Eregion in the creation of the Rings of Power. Galadriel had immediate distrust of Annatar, which was later justified when he was revealed to be Sauron. Galadriel counseled Celebrimbor in the hiding of the rings, and when Eregion was attacked, she was entrusted with one of the Three Rings of the Elves. Her ring was Nenya, the Ring of Water.
+<53>In the Second Age, the Maia Annatar, "Lord of Gifts", guided Celebrimbor and the other Ñoldor of Eregion in the creation of the Rings of Power. Galadriel had immediate distrust of Annatar, which was later justified when he was revealed to be Sauron. Galadriel counseled Celebrimbor to hide the Three Rings of the Elves, and he entrusted one of them to her before Eregion was attacked. Her ring was Nenya, the Ring of Water.
 
 <53>Conscious of Sauron's power, and wishing to thwart it, she did not use the powers of her ring as long as the One Ring was in Sauron's hands. However, during the Third Age, when the One Ring was lost, she put it to good use protecting the borders of her realm, for the powers of her ring were protection, preservation, and concealment from evil.
 

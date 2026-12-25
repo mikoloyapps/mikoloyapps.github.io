@@ -17,7 +17,7 @@
 
 <53>Glóin was born in TA 2783, after the dragon Smaug desolated Erebor. He was the younger child of Gróin and younger brother of Óin.
 
-<53>In TA 2799, Glóin was known to have fought in the Battle of Azanulbizar, the last battle of the War of the Dwarves and Orcs, though it is unknown how significant his contribution was, being 16 years old.
+<53>In TA 2799, when the War of the Dwarves and Orcs ended with the Battle of Azanulbizar, Glóin was 16 years old. The books do not say whether he fought there.
 
 <53>In TA 2879, in the Blue Mountains, while in exile, his son Gimli was born to him and an unknown wife. In March of TA 2941 in Bree, Thorin Oakenshield met by chance the wizard Gandalf the Grey, who pushed Thorin to reclaim Erebor, so that Smaug wouldn't ally with Sauron. When Gandalf later mentioned Hobbits in Thorin's halls, Glóin referred to them as "simpletons" and also said that Hobbits "would never dare to come within smelling distance of the nakedest dragonet new from the shell".
 

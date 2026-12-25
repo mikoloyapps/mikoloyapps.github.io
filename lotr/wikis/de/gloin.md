@@ -17,7 +17,7 @@
 
 <53>Glóin wurde im Jahr 2783 D. Z. geboren, nachdem der Drache Smaug den Erebor verwüstet hatte. Er war das jüngere Kind von Gróin und der jüngere Bruder von Óin.
 
-<53>Es ist bekannt, dass Glóin 2799 D. Z. in der Schlacht von Azanulbizar kämpfte, der letzten Schlacht im Krieg zwischen den Zwergen und Orks; wie bedeutend sein Beitrag im Alter von 16 Jahren war, ist allerdings nicht überliefert.
+<53>Es ist nicht bekannt, ob Glóin 2799 D. Z. in der Schlacht von Azanulbizar kämpfte, der letzten Schlacht im Krieg zwischen den Zwergen und Orks; er war damals 16 Jahre alt.
 
 <53>Im Jahr 2879 D. Z. wurde ihm und seiner namentlich nicht bekannten Frau im Exil in den Blauen Bergen der Sohn Gimli geboren. Im März 2941 D. Z. traf Thorin Eichenschild in Bree zufällig auf den Zauberer Gandalf den Grauen, der Thorin drängte, den Erebor zurückzuerobern, damit Smaug sich nicht mit Sauron verbünden würde. Als Gandalf später in Thorins Hallen die Hobbits erwähnte, bezeichnete Glóin sie als „Einfaltspinsel“ und sagte außerdem, Hobbits würden sich „niemals auch nur in Riechweite des nacktesten, frisch aus dem Ei geschlüpften Drachenjungen wagen“.
 

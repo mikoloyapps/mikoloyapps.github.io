@@ -27,7 +27,7 @@
 
 <53>Nach dem Aufbruch aus Bree schloss Sam das Pony Lutz sehr ins Herz. Bei der Ankunft an den Türen von Durin musste Lutz freigelassen werden, da er nicht durch die Minen von Moria gehen konnte. Dies bereitete Sam großen Kummer. In Lothlórien erhielt Sam ein Geschenk von der Herrin Galadriel: ein Kästchen mit Erde aus ihrem Obstgarten und einem Mallorn-Samen.
 
-<53>Nachdem Kankra Frodo angegriffen und scheinbar getötet hatte, nahm Sam den Ring an sich, um die Aufgabe allein zu vollenden. Da er den Ring eine Zeit lang in seinem Besitz hatte, galt er als einer der Ringträger, und während dieser Zeit versuchte ihn der Ring mit Visionen eines großen Gartens, der ihm ganz allein gehören sollte. In seiner Bescheidenheit erlag Sam den trügerischen Visionen und Versuchungen des Ringes nie und gab ihn zurück, als er Frodo lebend im Turm von Cirith Ungol fand. Er und Bilbo waren die einzigen Ringträger, die den Ring je freiwillig aufgaben, und nur Sam trennte sich bereitwillig von ihm.
+<53>Nachdem Kankra Frodo angegriffen und scheinbar getötet hatte, nahm Sam den Ring an sich, um die Aufgabe allein zu vollenden. Da er den Ring eine Zeit lang in seinem Besitz hatte, galt er als einer der Ringträger, und während dieser Zeit versuchte ihn der Ring mit Visionen eines großen Gartens, der ihm ganz allein gehören sollte. In seiner Bescheidenheit erlag Sam den trügerischen Visionen und Versuchungen des Ringes nie und gab ihn zurück, als er Frodo lebend im Turm von Cirith Ungol fand. Er und Bilbo waren die einzigen Ringträger, die den Ring je freiwillig aufgaben.
 
 ![](samwiseGamgee/8.jpg)
 

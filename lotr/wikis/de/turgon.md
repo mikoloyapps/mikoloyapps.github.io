@@ -27,7 +27,7 @@
 
 #### Turgon betrauert den Verlust seiner Frau in der Helcaraxe
 
-<53>Turgon schloss sich Maedhros' Bund mit einem Heer von zehntausend Mann an und kämpfte an der Seite seines Bruders Fingon in der Nirnaeth Arnoediad, aber das Opfer Húrins, Huors und des Dritten Hauses der Edain ermöglichte es ihm, sich zurückzuziehen, ohne die Lage Gondolins preiszugeben. Als Tuor im Jahr 496 E. Z. nach Gondolin kam, hieß Turgon ihn willkommen, aber in seinem Stolz weigerte er sich, dem Rat Ulmos zu folgen und zu den Häfen des Sirion zu fliehen. Die ganze Bosheit Morgoths richtete sich nun gegen Turgon, den Letzten aus dem Haus Finwes, der noch über ein Reich in Mittelerde herrschte. Schließlich entdeckte Morgoth mithilfe von Maeglins Verrat die Lage Gondolins, und Turgon fiel bei der Verteidigung der Stadt.
+<53>Turgon schloss sich Maedhros' Bund mit einem Heer von zehntausend Mann an und kämpfte an der Seite seines Bruders Fingon in der Nirnaeth Arnoediad, aber das Opfer Húrins, Huors und des Dritten Hauses der Edain ermöglichte es ihm, sich zurückzuziehen, ohne die Lage Gondolins preiszugeben. Als Tuor im Jahr 495 E. Z. nach Gondolin kam, hieß Turgon ihn willkommen, aber in seinem Stolz weigerte er sich, dem Rat Ulmos zu folgen und zu den Häfen des Sirion zu fliehen. Die ganze Bosheit Morgoths richtete sich nun gegen Turgon, den Letzten aus dem Haus Finwes, der noch über ein Reich in Mittelerde herrschte. Schließlich entdeckte Morgoth mithilfe von Maeglins Verrat die Lage Gondolins, und Turgon fiel bei der Verteidigung der Stadt.
 
 # Charakter
 

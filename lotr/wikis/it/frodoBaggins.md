@@ -36,7 +36,7 @@
 
 #### Frodo incontra Grampasso al Puledro Impennato
 
-<53>Dopo il colloquio di Frodo con Gandalf, iniziò a circolare la voce che stesse finendo i soldi. Questa diceria, sebbene non fosse partita da Frodo, fu da lui incoraggiata. Merry aiutò Frodo ad acquistare una piccola casa a Crifosso. A eccezione del suo giardiniere Sam Gamgee, che aveva accettato di accompagnarlo a Gran Burrone, Frodo disse agli altri Hobbit della Contea che intendeva trasferirsi nella Terra di Buck. Vendette la sua casa ai Sackville-Baggins e, il 23 settembre 3018, il giorno dopo il suo cinquantesimo compleanno, lasciò Casa Baggins, portando con sé Sam e Pipino. Partirono di sera per la Terra di Buck, e appena in tempo, poiché i servitori più potenti di Sauron, i nove Nazgûl, erano entrati nella Contea travestiti da Cavalieri Neri, alla ricerca di uno Hobbit di nome Baggins.
+<53>Dopo il colloquio di Frodo con Gandalf, iniziò a circolare la voce che stesse finendo i soldi. Questa diceria, sebbene non fosse partita da Frodo, fu da lui incoraggiata. Merry aiutò Frodo ad acquistare una piccola casa a Crifosso. A eccezione del suo giardiniere Sam Gamgee, che aveva accettato di accompagnarlo a Gran Burrone, Frodo disse agli altri Hobbit della Contea che intendeva trasferirsi nella Terra di Buck. Vendette la sua casa ai Sackville-Baggins e, il 23 settembre 3018, il giorno dopo il suo cinquantesimo compleanno, lasciò Casa Baggins, portando con sé Sam e Pipino. Partirono di sera per la Terra di Buck, e appena in tempo, poiché i primi quattro dei servitori più potenti di Sauron, i nove Nazgûl, erano entrati nella Contea quello stesso giorno travestiti da Cavalieri Neri, alla ricerca di uno Hobbit di nome Baggins.
 
 ## Verso Brea
 

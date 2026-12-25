@@ -76,7 +76,7 @@
 
 #### The Mouth of Sauron before Gandalf (film)
 
-<53>Shagrat escapes with the prize to Barad-dûm, Sauron's fortress. Before the Black Gate Sauron's envoy, the Mouth of Sauron, holds it up to Gandalf and Aragorn as proof that their spy has been caught. The sight shatters Pippin and fills the captains with dread, but Gandalf snatches the shirt away and refuses the terms.
+<53>Shagrat escapes with the prize to Barad-dûr, Sauron's fortress. Before the Black Gate Sauron's envoy, the Mouth of Sauron, holds it up to Gandalf and Aragorn as proof that their spy has been caught. The sight shatters Pippin and fills the captains with dread, but Gandalf snatches the shirt away and refuses the terms.
 
 <53>Frodo gets it back after the victory and wears it on the journey home. At the door of Bag End the fallen wizard Saruman turns to leave and, in passing, stabs him at close quarters. The blade snaps on the hidden mail. The shirt had come through Moria and Mordor, and it was needed one last time on Frodo's own doorstep.
 

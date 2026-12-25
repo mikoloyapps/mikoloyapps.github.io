@@ -1,7 +1,7 @@
 ![](armyOfTheDead/1.jpg)
 
 > *„Die Toten brauchten keine andere Waffe mehr als die Furcht.“*
->> \- Legolas zu Merry und Pippin in „Die Rückkehr des Königs“
+>> \- Gimli zu Merry und Pippin in „Die Rückkehr des Königs“
 
 <53>Die Rettung von Minas Tirith hing an einem Versprechen, das dreitausend Jahre zuvor gebrochen worden war. Das **Heer der Toten**, in den Büchern als die Toten von Dunharg bekannt, war einst ein Bergvolk, das Isildur schwor, für ihn zu kämpfen, und dann zu Hause blieb, als er rief. Er verfluchte diese Menschen: Sie sollten keine Ruhe finden, bis sie ihr Wort eingelöst hätten, und selbst der Tod entband sie nicht davon.
 
@@ -77,7 +77,7 @@
 
 <53>Tolkien belässt die Toten am Rand des Sichtbaren. Legolas mit seinen elbischen Augen erkennt Reiter, Speere und zerfetzte, fahle Banner, während die anderen meist nur eine Kälte spüren und hinter sich ein Murmeln hören. Manche reiten, manche gehen zu Fuß, und doch bewegen sich alle gleich schnell. Als Saurons Dunkelheit den Himmel bedeckt, werden sie stärker und schrecklicher anzusehen. In Pelargir warten sie schweigend am Ufer, und die brennenden Schiffe lassen ihre Augen rot aufglimmen.
 
-<53>Ob sie jemanden hätten verwunden können, bleibt offen. Legolas sah gezogene Schwerter, konnte aber nicht sagen, ob sie schneiden würden, und kein Feind blieb, um es herauszufinden. Der Schrecken war Saurons eigene Lieblingswaffe, die seine Nazgûl überallhin trugen, und hier wurde sie gegen ihn gekehrt. Aragorn besaß diese Macht nicht einmal eine Woche lang. Er gab sie auf, als die Entscheidungsschlacht noch bevorstand, denn er hatte die Bedingungen selbst gestellt, und sie waren erfüllt.
+<53>Ob sie jemanden hätten verwunden können, bleibt offen. Gimli sah gezogene Schwerter, konnte aber nicht sagen, ob sie schneiden würden, und kein Feind blieb, um es herauszufinden. Der Schrecken war Saurons eigene Lieblingswaffe, die seine Nazgûl überallhin trugen, und hier wurde sie gegen ihn gekehrt. Aragorn besaß diese Macht nicht einmal eine Woche lang. Er gab sie auf, als die Entscheidungsschlacht noch bevorstand, denn er hatte die Bedingungen selbst gestellt, und sie waren erfüllt.
 
 # In den Filmen
 ---

@@ -44,7 +44,7 @@
 
 #### Galadriel, Gil-galad e Círdan recebem os Três Anéis de Poder (filme)
 
-<53>Na Segunda Era, o Maia Annatar, "Senhor dos Presentes", guiou Celebrimbor e os outros Noldor de Eregion na criação dos Anéis de Poder. Galadriel desconfiou de Annatar de imediato, o que mais tarde se mostrou justificado, quando se revelou que ele era Sauron. Galadriel aconselhou Celebrimbor a esconder os anéis e, quando Eregion foi atacada, foi-lhe confiado um dos Três Anéis dos elfos. Seu anel era Nenya, o Anel da Água.
+<53>Na Segunda Era, o Maia Annatar, "Senhor dos Presentes", guiou Celebrimbor e os outros Noldor de Eregion na criação dos Anéis de Poder. Galadriel desconfiou de Annatar de imediato, o que mais tarde se mostrou justificado, quando se revelou que ele era Sauron. Galadriel aconselhou Celebrimbor a esconder os Três Anéis dos elfos, e ele lhe confiou um deles antes que Eregion fosse atacada. Seu anel era Nenya, o Anel da Água.
 
 <53>Consciente do poder de Sauron e desejando frustrá-lo, ela não usou os poderes de seu anel enquanto o Um Anel esteve nas mãos dele. No entanto, durante a Terceira Era, quando o Um Anel estava perdido, ela fez bom uso do seu para proteger as fronteiras de seu reino, pois os poderes desse anel eram a proteção, a preservação e a ocultação contra o mal.
 

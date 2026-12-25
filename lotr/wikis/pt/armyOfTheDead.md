@@ -1,7 +1,7 @@
 ![](armyOfTheDead/1.jpg)
 
 > *"Os Mortos já não precisavam de nenhuma arma além do medo."*
->> \- Legolas, a Merry e Pippin, em O Retorno do Rei
+>> \- Gimli, a Merry e Pippin, em O Retorno do Rei
 
 <53>A salvação de Minas Tirith dependia de uma promessa quebrada três mil anos antes. O **Exército dos Mortos**, conhecido nos livros como os Homens Mortos do Templo da Colina, foi outrora um povo das montanhas que jurou lutar por Isildur e depois ficou em casa quando ele o convocou. Isildur condenou aquela gente a não encontrar descanso enquanto não cumprisse a palavra, e nem a própria morte a libertou.
 
@@ -77,7 +77,7 @@
 
 <53>Tolkien mantém os Mortos no limiar da visão. Legolas, com seus olhos élficos, distingue cavaleiros, lanças e estandartes pálidos e esfarrapados, enquanto os outros quase só sentem um calafrio e ouvem um murmúrio atrás de si. Alguns vão a cavalo e outros a pé, mas todos se movem à mesma velocidade. Quando a escuridão de Sauron cobre o céu, eles se tornam mais fortes e mais terríveis de contemplar. Em Pelargir, esperam em silêncio na margem, e os navios em chamas lhes põem um brilho vermelho nos olhos.
 
-<53>Se eram capazes de ferir alguém é uma questão que fica em aberto. Legolas viu espadas desembainhadas, mas não soube dizer se cortariam, e nenhum inimigo ficou para descobrir. O terror era a arma favorita do próprio Sauron, aquela que seus Nazgûl levavam a toda parte, e aqui se voltou contra ele. Aragorn deteve esse poder por menos de uma semana. Abriu mão dele quando a batalha decisiva ainda estava por vir, porque ele mesmo havia estabelecido as condições, e elas tinham sido cumpridas.
+<53>Se eram capazes de ferir alguém é uma questão que fica em aberto. Gimli viu espadas desembainhadas, mas não soube dizer se cortariam, e nenhum inimigo ficou para descobrir. O terror era a arma favorita do próprio Sauron, aquela que seus Nazgûl levavam a toda parte, e aqui se voltou contra ele. Aragorn deteve esse poder por menos de uma semana. Abriu mão dele quando a batalha decisiva ainda estava por vir, porque ele mesmo havia estabelecido as condições, e elas tinham sido cumpridas.
 
 # Nos filmes
 ---

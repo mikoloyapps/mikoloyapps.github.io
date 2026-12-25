@@ -2,7 +2,7 @@
 
 <53>**Curufin**, também chamado de **Curufin, o Habilidoso**, foi um príncipe noldorin e o quinto dos sete filhos de Fëanor e Nerdanel. Curufin foi o pai de Celebrimbor, mestre joalheiro de Eregion que mais tarde forjaria os três Anéis de Poder élficos.
 
-<53>Entre os sete irmãos, Curufin era o favorito do pai e o que mais se parecia com ele na habilidade manual e na aparência.
+<53>Entre os sete filhos de Fëanor, Curufin era o favorito do pai e o que mais se parecia com ele na habilidade manual e na aparência.
 
 # História
 ---

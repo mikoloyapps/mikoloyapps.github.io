@@ -1,7 +1,7 @@
 ![](armyOfTheDead/1.jpg)
 
 > *"The Dead needed no longer any weapon but fear."*
->> \- Legolas, to Merry and Pippin in The Return of the King
+>> \- Gimli, to Merry and Pippin in The Return of the King
 
 <53>The rescue of Minas Tirith hung on a promise broken three thousand years earlier. The **Army of the Dead**, known in the books as the Dead Men of Dunharrow, were once a mountain people who swore to fight for Isildur and then stayed at home when he called. He cursed them to find no rest until they made good their word, and death itself did not release them.
 
@@ -77,7 +77,7 @@
 
 <53>Tolkien keeps the Dead at the edge of sight. Legolas, with his Elven eyes, makes out riders, spears and ragged pale banners, while the others mostly feel a chill and hear a murmur behind them. Some ride and some walk, yet all move at the same speed. When Sauron's darkness covers the sky, they grow stronger and more dreadful to look at. At Pelargir they wait in silence on the shore, and the burning ships put a red glint in their eyes.
 
-<53>Whether they could wound anyone remains open. Legolas saw drawn swords but could not tell if they would cut, and no enemy stayed to find out. Terror was Sauron's own favourite weapon, the one his Nazgûl carried everywhere, and here it was turned against him. Aragorn held this power for less than a week. He gave it up while the decisive battle still lay ahead, because he had set the terms himself and they had been met.
+<53>Whether they could wound anyone remains open. Gimli saw drawn swords but could not tell if they would cut, and no enemy stayed to find out. Terror was Sauron's own favourite weapon, the one his Nazgûl carried everywhere, and here it was turned against him. Aragorn held this power for less than a week. He gave it up while the decisive battle still lay ahead, because he had set the terms himself and they had been met.
 
 # In the films
 ---

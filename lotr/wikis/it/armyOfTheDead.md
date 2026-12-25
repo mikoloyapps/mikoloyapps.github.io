@@ -1,7 +1,7 @@
 ![](armyOfTheDead/1.jpg)
 
 > *"I Morti non avevano più bisogno di altra arma che la paura."*
->> \- Legolas, a Merry e Pipino in Il ritorno del re
+>> \- Gimli, a Merry e Pipino in Il ritorno del re
 
 <53>La salvezza di Minas Tirith dipese da una promessa infranta tremila anni prima. L'**Esercito dei Morti**, che nei libri porta il nome di Uomini Morti di Dunclivo, era stato un tempo un popolo di montagna che aveva giurato di combattere per Isildur e che poi, alla sua chiamata, era rimasto a casa. Isildur lo maledisse: non avrebbe trovato riposo finché non avesse mantenuto la parola, e nemmeno la morte lo sciolse dal vincolo.
 
@@ -77,7 +77,7 @@
 
 <53>Tolkien tiene i Morti al limite del visibile. Legolas, con i suoi occhi elfici, distingue cavalieri, lance e pallidi vessilli a brandelli, mentre gli altri per lo più avvertono un gelo e sentono un mormorio alle loro spalle. Alcuni sono a cavallo e altri a piedi, eppure avanzano tutti alla stessa velocità. Quando l'oscurità di Sauron copre il cielo, diventano più forti e più terribili a vedersi. A Pelargir attendono in silenzio sulla riva, e le navi in fiamme accendono nei loro occhi un bagliore rosso.
 
-<53>Se potessero ferire qualcuno resta una questione aperta. Legolas vide spade sguainate, ma non seppe dire se avrebbero tagliato, e nessun nemico rimase per scoprirlo. Il terrore era l'arma prediletta dello stesso Sauron, quella che i suoi Nazgûl portavano ovunque, e qui gli si ritorse contro. Aragorn ebbe in mano questo potere per meno di una settimana. Vi rinunciò quando la battaglia decisiva era ancora da combattere, perché le condizioni le aveva poste lui stesso, ed erano state rispettate.
+<53>Se potessero ferire qualcuno resta una questione aperta. Gimli vide spade sguainate, ma non seppe dire se avrebbero tagliato, e nessun nemico rimase per scoprirlo. Il terrore era l'arma prediletta dello stesso Sauron, quella che i suoi Nazgûl portavano ovunque, e qui gli si ritorse contro. Aragorn ebbe in mano questo potere per meno di una settimana. Vi rinunciò quando la battaglia decisiva era ancora da combattere, perché le condizioni le aveva poste lui stesso, ed erano state rispettate.
 
 # Nei film
 ---

@@ -36,7 +36,7 @@
 
 #### Frodo conhecendo Passolargo no Pônei Saltitante
 
-<53>Após a conversa de Frodo com Gandalf, começou a circular um boato de que ele estava ficando sem dinheiro. Esse boato, embora não tivesse partido de Frodo, foi encorajado por ele. Merry ajudou Frodo a comprar uma pequena casa em Cricôncavo. Com exceção de seu jardineiro, Sam Gamgi, que havia concordado em acompanhá-lo a Valfenda, Frodo disse aos outros hobbits do Condado que pretendia se mudar para a Terra dos Buques. Vendeu sua casa aos Sacola-Bolseiros e, em 23 de setembro de 3018, no dia seguinte ao seu quinquagésimo aniversário, partiu de Bolsão, levando consigo Sam e Pippin. Eles saíram ao anoitecer rumo à Terra dos Buques, e bem a tempo, pois os servos mais poderosos de Sauron, os nove Nazgûl, haviam entrado no Condado disfarçados de Cavaleiros Negros, em busca de um hobbit de sobrenome Bolseiro.
+<53>Após a conversa de Frodo com Gandalf, começou a circular um boato de que ele estava ficando sem dinheiro. Esse boato, embora não tivesse partido de Frodo, foi encorajado por ele. Merry ajudou Frodo a comprar uma pequena casa em Cricôncavo. Com exceção de seu jardineiro, Sam Gamgi, que havia concordado em acompanhá-lo a Valfenda, Frodo disse aos outros hobbits do Condado que pretendia se mudar para a Terra dos Buques. Vendeu sua casa aos Sacola-Bolseiros e, em 23 de setembro de 3018, no dia seguinte ao seu quinquagésimo aniversário, partiu de Bolsão, levando consigo Sam e Pippin. Eles saíram ao anoitecer rumo à Terra dos Buques, e bem a tempo, pois os quatro primeiros dos servos mais poderosos de Sauron, os nove Nazgûl, haviam entrado no Condado naquele mesmo dia disfarçados de Cavaleiros Negros, em busca de um hobbit de sobrenome Bolseiro.
 
 ## Rumo a Bri
 

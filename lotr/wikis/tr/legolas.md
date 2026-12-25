@@ -18,7 +18,7 @@
 
 #### Balin'in Mezarındaki Çarpışma sırasında Goblinlerle savaşan Legolas
 
-<53>Legolas, elf efendisi Elrond'un Ayrıkvadi'de düzenlediği büyük toplantı olan Elrond'un Divanı'na, Gollum'un kaçışını görüşmek üzere babasının elçisi olarak geldi. Divan, "Dokuz Süvari"nin karşısına çıkarılacak "Dokuz Yaya"yı seçerken Legolas da elfleri temsil etmek ve Tek Yüzük'ü yok etmek için yola çıkacak Kardeşliğin üyelerinden biri olmak üzere seçildi.
+<53>Legolas, elf efendisi Elrond'un Ayrıkvadi'de düzenlediği büyük toplantı olan Elrond'un Divanı'na, Gollum'un kaçışını görüşmek üzere babasının elçisi olarak geldi. Elrond daha sonra "Dokuz Süvari"nin karşısına çıkarılacak "Dokuz Yaya"yı seçerken Legolas da elfleri temsil etmek ve Tek Yüzük'ü yok etmek için yola çıkacak Kardeşliğin üyelerinden biri olmak üzere seçildi.
 
 <53>Yolculukları sırasında Legolas, keskin gözleri nedeniyle en arkadan gelirdi. Caradhras'ta yoldaşları karı yara yara güçlükle ilerlerken Legolas, ardında pek az iz bırakarak karın üzerinde çevik adımlarla koşabiliyordu. Gandalf görüşünü bildirdiğinde Legolas, Moria'dan geçilmesine karşı oy kullandı. O gece Kardeşlik wargların pususuna düştü ve Legolas onları savunmak için dövüştü. Çarpışmadan sonra, hasar gören biri dışında oklarını geri topladı.
 

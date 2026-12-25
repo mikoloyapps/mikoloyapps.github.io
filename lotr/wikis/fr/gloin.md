@@ -17,7 +17,7 @@
 
 <53>Glóin naquit en 2783 du Troisième Âge, après que le dragon Smaug eut dévasté Erebor. Il était le plus jeune enfant de Gróin et le frère cadet d'Óin.
 
-<53>On sait qu'en 2799 du Troisième Âge, Glóin combattit à la Bataille d'Azanulbizar, la dernière de la Guerre des Nains et des Orques, mais on ignore quelle fut l'importance de sa contribution, car il n'avait que 16 ans.
+<53>Les livres ne disent pas si, en 2799 du Troisième Âge, Glóin combattit à la Bataille d'Azanulbizar, la dernière de la Guerre des Nains et des Orques, mais on sait qu'il n'avait que 16 ans.
 
 <53>En 2879 du Troisième Âge, dans les Montagnes Bleues, alors qu'il était en exil, son fils Gimli naquit de son union avec une épouse inconnue. En mars 2941 du Troisième Âge, à Bree, Thorin Écu-de-Chêne rencontra par hasard le magicien Gandalf le Gris, qui le poussa à reconquérir Erebor afin que Smaug ne s'allie pas à Sauron. Lorsque Gandalf parla plus tard des Hobbits dans les salles de Thorin, Glóin les qualifia de « nigauds » et déclara également que les Hobbits « n'oseraient jamais approcher à portée de flair du plus nu des dragonnets tout juste sortis de l'œuf ».
 

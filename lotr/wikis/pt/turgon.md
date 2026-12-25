@@ -27,7 +27,7 @@
 
 #### Turgon lamenta a perda de sua esposa no Helcaraxë
 
-<53>Turgon juntou-se à União de Maedhros com um exército de dez mil combatentes e lutou ao lado de seu irmão Fingon na Nirnaeth Arnoediad, mas o sacrifício de Húrin, de Huor e da Terceira Casa dos Edain permitiu que ele recuasse sem revelar a localização de Gondolin. Quando Tuor chegou a Gondolin, no ano 496 da Primeira Era, Turgon o recebeu bem, mas, em seu orgulho, recusou-se a seguir o conselho de Ulmo de fugir para os Portos do Sirion. Toda a maldade de Morgoth voltava-se agora contra Turgon, o último da Casa de Finwë a governar um reino na Terra-média. Por fim, auxiliado pela traição de Maeglin, Morgoth descobriu a localização de Gondolin, e Turgon foi morto defendendo a cidade.
+<53>Turgon juntou-se à União de Maedhros com um exército de dez mil combatentes e lutou ao lado de seu irmão Fingon na Nirnaeth Arnoediad, mas o sacrifício de Húrin, de Huor e da Terceira Casa dos Edain permitiu que ele recuasse sem revelar a localização de Gondolin. Quando Tuor chegou a Gondolin, no ano 495 da Primeira Era, Turgon o recebeu bem, mas, em seu orgulho, recusou-se a seguir o conselho de Ulmo de fugir para os Portos do Sirion. Toda a maldade de Morgoth voltava-se agora contra Turgon, o último da Casa de Finwë a governar um reino na Terra-média. Por fim, auxiliado pela traição de Maeglin, Morgoth descobriu a localização de Gondolin, e Turgon foi morto defendendo a cidade.
 
 # Caráter
 

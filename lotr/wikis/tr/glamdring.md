@@ -50,7 +50,7 @@
 
 #### Gandalf dar köprüde Balrog'un karşısında (film)
 
-<53>Yetmiş yedi yıl sonra, Yüzük Kardeşliği Ayrıkvadi'den yola çıktığında Gandalf hâlâ Glamdring'i kuşanıyordu. Orcrist ise artık Yalnız Dağ'ın altındaki mezarında yatan Thorin'in yanındaydı. Moria'nın karanlığında büyücü, bir elinde asası, öbür elinde kınından çekilmiş kılıcıyla en önde yürüdü. Kılıç donuk kaldığı sürece yol arkadaşları yüreklerini ferah tutabilirdi: Yakınlarda ork yoktu.
+<53>Yetmiş yedi yıl sonra, Yüzük Kardeşliği Ayrıkvadi'den yola çıktığında Gandalf hâlâ Glamdring'i kuşanıyordu. Orcrist ise artık Yalnız Dağ'ın altında, Thorin'in mezarının üzerindeydi. Moria'nın karanlığında büyücü, bir elinde asası, öbür elinde kınından çekilmiş kılıcıyla en önde yürüdü. Kılıç donuk kaldığı sürece yol arkadaşları yüreklerini ferah tutabilirdi: Yakınlarda ork yoktu.
 
 <53>Bu teselli uzun sürmedi. Köprüde Balrog alevden bir kılıçla Gandalf'a saldırdı, Glamdring darbeyi karşıladı ve paramparça olan, iblisin silahı oldu. Bu çarpışmanın ardında, kitabın dile getirmediği eski bir hesap yatar. Gondolin'e yapılan saldırının başını Balroglar çekmişti; burada da aynı soydan bir başkası, o şehrin kralının kılıcının karşısında duruyordu.
 

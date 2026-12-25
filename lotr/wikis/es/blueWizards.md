@@ -17,7 +17,7 @@
 
 <53>La existencia de cinco Magos solo se menciona brevemente en El Señor de los Anillos. En De los Anillos de Poder y la Tercera Edad, de J. R. R. Tolkien, se relata que, aparte de Saruman, Gandalf y Radagast, hubo "otros Istari que fueron al este de la Tierra Media, y no aparecen en estos cuentos". Tolkien también escribe en Cuentos inconclusos que los dos Magos enviados al Este se llamaban "Alatar" y "Pallando". Alatar era un Maia del Vala Oromë, quien lo eligió para ir a la Tierra Media. Alatar pidió a su amigo Pallando que se uniera a él en su misión.
 
-<53>No se sabe con certeza cuándo llegaron los Magos Azules a la Tierra Media. En Cuentos inconclusos, Tolkien escribió que los cinco Istari llegaron juntos a la Tierra Media en el año 1000 de la Tercera Edad. Sin embargo, en Los pueblos de la Tierra Media se dice que llegaron en la Segunda Edad, hacia el año 1600, la época en que se forjó el Anillo Único. Su misión consistía en debilitar las fuerzas de Sauron en las regiones orientales y meridionales de la Tierra Media, mientras que los otros Istari se centraron en el oeste.
+<53>No se sabe con certeza cuándo llegaron los Magos Azules a la Tierra Media. En Cuentos inconclusos, Tolkien escribió que los cinco Istari llegaron a la Tierra Media hacia el año 1000 de la Tercera Edad. Sin embargo, en Los pueblos de la Tierra Media se dice que llegaron en la Segunda Edad, hacia el año 1600, la época en que se forjó el Anillo Único. Su misión consistía en debilitar las fuerzas de Sauron en las regiones orientales y meridionales de la Tierra Media, mientras que los otros Istari se centraron en el oeste.
 
 ![](blueWizards/3.jpg)
 

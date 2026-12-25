@@ -36,7 +36,7 @@
 
 #### Frodo trifft Streicher im Tänzelnden Pony
 
-<53>Nach Frodos Gespräch mit Gandalf kam das Gerücht auf, dass ihm das Geld ausgehe. Dieses Gerücht hatte Frodo zwar nicht selbst in die Welt gesetzt, aber er gab ihm Nahrung. Merry half Frodo beim Kauf eines kleinen Hauses in Krickloch. Den anderen Hobbits des Auenlandes erzählte Frodo, er wolle nach Bockland ziehen; ausgenommen war nur sein Gärtner Sam Gamdschie, der zugesagt hatte, ihn nach Bruchtal zu begleiten. Er verkaufte sein Haus an die Sackheim-Beutlins und verließ Beutelsend am 23. September 3018, dem Tag nach seinem fünfzigsten Geburtstag, zusammen mit Sam und Pippin. Sie brachen am Abend nach Bockland auf, und zwar gerade noch rechtzeitig, denn Saurons mächtigste Diener, die neun Nazgûl, waren als Schwarze Reiter verkleidet ins Auenland gekommen und suchten nach einem Hobbit namens Beutlin.
+<53>Nach Frodos Gespräch mit Gandalf kam das Gerücht auf, dass ihm das Geld ausgehe. Dieses Gerücht hatte Frodo zwar nicht selbst in die Welt gesetzt, aber er gab ihm Nahrung. Merry half Frodo beim Kauf eines kleinen Hauses in Krickloch. Den anderen Hobbits des Auenlandes erzählte Frodo, er wolle nach Bockland ziehen; ausgenommen war nur sein Gärtner Sam Gamdschie, der zugesagt hatte, ihn nach Bruchtal zu begleiten. Er verkaufte sein Haus an die Sackheim-Beutlins und verließ Beutelsend am 23. September 3018, dem Tag nach seinem fünfzigsten Geburtstag, zusammen mit Sam und Pippin. Sie brachen am Abend nach Bockland auf, und zwar gerade noch rechtzeitig, denn die ersten vier von Saurons mächtigsten Dienern, den neun Nazgûl, waren noch am selben Tag als Schwarze Reiter verkleidet ins Auenland gekommen und suchten nach einem Hobbit namens Beutlin.
 
 ## Nach Bree
 

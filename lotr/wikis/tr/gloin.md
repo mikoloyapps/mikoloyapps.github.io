@@ -17,7 +17,7 @@
 
 <53>Glóin, ejderha Smaug'un Erebor'u yakıp yıkmasından sonra, Üçüncü Çağ'ın 2783 yılında doğdu. Gróin'in küçük oğlu ve Óin'in küçük kardeşiydi.
 
-<53>Glóin'in, Üçüncü Çağ'ın 2799 yılında, Cüceler ile Orkların Savaşı'nın son muharebesi olan Azanulbizar Savaşı'nda çarpıştığı bilinmektedir; ancak o sırada 16 yaşında olduğundan, katkısının ne kadar önemli olduğu bilinmemektedir.
+<53>Glóin'in, Üçüncü Çağ'ın 2799 yılında, Cüceler ile Orkların Savaşı'nın son muharebesi olan Azanulbizar Savaşı'nda çarpışıp çarpışmadığı kitaplarda belirtilmemektedir; ancak o sırada 16 yaşında olduğu bilinmektedir.
 
 <53>Üçüncü Çağ'ın 2879 yılında, Mavi Dağlar'da sürgündeyken, kim olduğu bilinmeyen eşinden oğlu Gimli dünyaya geldi. Üçüncü Çağ'ın 2941 yılının Mart ayında Thorin Meşekalkan, Bree'de büyücü Gri Gandalf'la tesadüfen karşılaştı; Gandalf, Smaug'un Sauron'la ittifak kurmaması için Thorin'i Erebor'u geri almaya teşvik etti. Gandalf daha sonra Thorin'in salonlarında hobbitlerden bahsettiğinde Glóin onlardan "safdiller" diye söz etti, ayrıca hobbitlerin "yumurtadan yeni çıkmış en çıplak ejderha yavrusunun bile kokusunu alacak kadar yakınına gitmeye asla cesaret edemeyeceklerini" söyledi.
 

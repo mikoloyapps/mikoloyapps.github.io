@@ -36,7 +36,7 @@
 
 #### Frodo, Sıçrayan Midilli'de Yolgezer ile tanışıyor
 
-<53>Frodo'nun Gandalf ile konuşmasının ardından, parasının tükenmekte olduğuna dair bir söylenti dolaşmaya başladı. Bu söylentiyi Frodo çıkarmamıştı ama yayılmasına bilerek katkıda bulundu. Merry, Frodo'nun Dereçukuru'nda küçük bir ev satın almasına yardım etti. Frodo, Ayrıkvadi'ye kadar kendisine eşlik etmeyi kabul eden bahçıvanı Sam Gamgee dışında, Shire'daki diğer hobbitlere Erdiyarı'na taşınmayı planladığını söyledi. Evini Torbaköylü Bagginslere sattı ve ellinci doğum gününden bir gün sonra, 23 Eylül 3018'de Sam ile Pippin'i de yanına alarak Çıkın Çıkmazı'ndan ayrıldı. Akşam vakti Erdiyarı'na doğru yola çıktılar, hem de tam zamanında; zira Sauron'un en güçlü hizmetkârları olan dokuz Nazgûl, Kara Süvariler kılığında Shire'a girmiş, Baggins adında bir hobbiti arıyordu.
+<53>Frodo'nun Gandalf ile konuşmasının ardından, parasının tükenmekte olduğuna dair bir söylenti dolaşmaya başladı. Bu söylentiyi Frodo çıkarmamıştı ama yayılmasına bilerek katkıda bulundu. Merry, Frodo'nun Dereçukuru'nda küçük bir ev satın almasına yardım etti. Frodo, Ayrıkvadi'ye kadar kendisine eşlik etmeyi kabul eden bahçıvanı Sam Gamgee dışında, Shire'daki diğer hobbitlere Erdiyarı'na taşınmayı planladığını söyledi. Evini Torbaköylü Bagginslere sattı ve ellinci doğum gününden bir gün sonra, 23 Eylül 3018'de Sam ile Pippin'i de yanına alarak Çıkın Çıkmazı'ndan ayrıldı. Akşam vakti Erdiyarı'na doğru yola çıktılar, hem de tam zamanında; zira Sauron'un en güçlü hizmetkârları olan dokuz Nazgûl'un ilk dördü, Kara Süvariler kılığında aynı gün Shire'a girmiş, Baggins adında bir hobbiti arıyordu.
 
 ## Bree'ye Doğru
 

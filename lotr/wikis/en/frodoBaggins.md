@@ -36,7 +36,7 @@
 
 #### Frodo meeting Strider in The Prancing Pony
 
-<53>After Frodo's discussion with Gandalf, a rumor started that he was running out of money. This rumor, although not begun by Frodo, was encouraged by him. Merry helped Frodo to purchase a small house at Crickhollow. With the exception of his gardener Sam Gamgee, who had agreed to accompany him to Rivendell, Frodo told the other Hobbits of the Shire that he intended to move to Buckland. He sold his home to the Sackville-Bagginses, and, on September 23, 3018, the day after his fiftieth birthday, Frodo left from Bag End, taking with him Sam and Pippin. They left in the evening for Buckland, and just in time, as Sauron's most powerful servants, the nine Nazgûl, had entered the Shire dressed as Black Riders searching for a hobbit with the name of Baggins.
+<53>After Frodo's discussion with Gandalf, a rumor started that he was running out of money. This rumor, although not begun by Frodo, was encouraged by him. Merry helped Frodo to purchase a small house at Crickhollow. With the exception of his gardener Sam Gamgee, who had agreed to accompany him to Rivendell, Frodo told the other Hobbits of the Shire that he intended to move to Buckland. He sold his home to the Sackville-Bagginses, and, on September 23, 3018, the day after his fiftieth birthday, Frodo left from Bag End, taking with him Sam and Pippin. They left in the evening for Buckland, and just in time, as the first four of Sauron's most powerful servants, the nine Nazgûl, had entered the Shire that same day dressed as Black Riders, searching for a hobbit with the name of Baggins.
 
 ## To Bree
 

@@ -50,7 +50,7 @@
 
 #### Gandalf stellt sich auf der schmalen Brücke dem Balrog entgegen (Film)
 
-<53>Gandalf trug Glamdring auch siebenundsiebzig Jahre später noch, als die Gemeinschaft des Ringes von Bruchtal aufbrach. Orcrist lag zu dieser Zeit bei Thorin in dessen Grab unter dem Einsamen Berg. Durch das Dunkel von Moria ging der Zauberer voran, den Stab in der einen Hand und das gezogene Schwert in der anderen. Solange die Klinge matt blieb, konnten seine Gefährten Mut fassen: Es waren keine Orks in der Nähe.
+<53>Gandalf trug Glamdring auch siebenundsiebzig Jahre später noch, als die Gemeinschaft des Ringes von Bruchtal aufbrach. Orcrist lag zu dieser Zeit auf Thorins Grab unter dem Einsamen Berg. Durch das Dunkel von Moria ging der Zauberer voran, den Stab in der einen Hand und das gezogene Schwert in der anderen. Solange die Klinge matt blieb, konnten seine Gefährten Mut fassen: Es waren keine Orks in der Nähe.
 
 <53>Der Trost hielt nicht lange vor. Auf der Brücke schlug der Balrog mit einem Flammenschwert nach Gandalf, Glamdring fing den Hieb ab, und es war die Waffe des Dämons, die in Stücke sprang. Hinter diesem Zusammenprall steht eine alte Rechnung, die das Buch unausgesprochen lässt. Balrogs hatten den Sturm auf Gondolin angeführt, und hier stand wieder einer ihrer Art vor dem Schwert des Königs dieser Stadt.
 

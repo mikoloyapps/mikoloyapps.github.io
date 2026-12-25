@@ -1,7 +1,7 @@
 ![](armyOfTheDead/1.jpg)
 
 > *« Les Morts n'avaient plus besoin d'autre arme que la peur. »*
->> \- Legolas, à Merry et Pippin dans Le Retour du Roi
+>> \- Gimli, à Merry et Pippin dans Le Retour du Roi
 
 <53>Le salut de Minas Tirith tenait à une promesse trahie trois mille ans plus tôt. L'**Armée des Morts**, que les livres appellent les Hommes Morts de Dunharrow, était autrefois un peuple montagnard qui avait juré de combattre pour Isildur, puis était resté chez lui à l'heure de l'appel. Isildur les maudit : ils ne trouveraient pas le repos avant d'avoir tenu parole, et la mort elle-même ne les délivra pas.
 
@@ -77,7 +77,7 @@
 
 <53>Tolkien maintient les Morts à la limite du visible. Legolas, avec ses yeux elfiques, distingue des cavaliers, des lances et de pâles bannières en lambeaux, tandis que les autres sentent surtout un froid et entendent un murmure derrière eux. Certains sont à cheval, d'autres à pied, et pourtant tous avancent à la même allure. Quand les ténèbres de Sauron couvrent le ciel, ils deviennent plus forts et plus effroyables à voir. À Pelargir, ils attendent en silence sur la rive, et les navires en flammes allument une lueur rouge dans leurs yeux.
 
-<53>Pouvaient-ils blesser quelqu'un ? La question reste ouverte. Legolas vit des épées tirées, mais n'aurait su dire si elles tranchaient, et aucun ennemi ne resta pour le vérifier. La terreur était l'arme favorite de Sauron lui-même, celle que ses Nazgûl portaient partout avec eux, et la voici retournée contre lui. Aragorn détint ce pouvoir moins d'une semaine. Il y renonça alors que la bataille décisive était encore à venir, parce qu'il avait lui-même fixé les conditions et qu'elles avaient été remplies.
+<53>Pouvaient-ils blesser quelqu'un ? La question reste ouverte. Gimli vit des épées tirées, mais n'aurait su dire si elles tranchaient, et aucun ennemi ne resta pour le vérifier. La terreur était l'arme favorite de Sauron lui-même, celle que ses Nazgûl portaient partout avec eux, et la voici retournée contre lui. Aragorn détint ce pouvoir moins d'une semaine. Il y renonça alors que la bataille décisive était encore à venir, parce qu'il avait lui-même fixé les conditions et qu'elles avaient été remplies.
 
 # Dans les films
 ---

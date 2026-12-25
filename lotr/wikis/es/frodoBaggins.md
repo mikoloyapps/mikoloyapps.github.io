@@ -36,7 +36,7 @@
 
 #### Frodo conoce a Trancos en El Poney Pisador
 
-<53>Tras la conversación de Frodo con Gandalf, empezó a correr el rumor de que se estaba quedando sin dinero. Aunque no fue Frodo quien inició el rumor, sí lo alentó. Merry lo ayudó a comprar una pequeña casa en Cricava. Con la excepción de su jardinero, Sam Gamyi, que había aceptado acompañarlo a Rivendel, Frodo dijo a los demás hobbits de la Comarca que tenía la intención de mudarse a los Gamos. Vendió su casa a los Sacovilla-Bolsón y, el 23 de septiembre de 3018, al día siguiente de cumplir cincuenta años, partió de Bolsón Cerrado en compañía de Sam y Pippin. Salieron al anochecer hacia los Gamos, y justo a tiempo, pues los sirvientes más poderosos de Sauron, los nueve Nazgûl, habían entrado en la Comarca vestidos de Jinetes Negros en busca de un hobbit apellidado Bolsón.
+<53>Tras la conversación de Frodo con Gandalf, empezó a correr el rumor de que se estaba quedando sin dinero. Aunque no fue Frodo quien inició el rumor, sí lo alentó. Merry lo ayudó a comprar una pequeña casa en Cricava. Con la excepción de su jardinero, Sam Gamyi, que había aceptado acompañarlo a Rivendel, Frodo dijo a los demás hobbits de la Comarca que tenía la intención de mudarse a los Gamos. Vendió su casa a los Sacovilla-Bolsón y, el 23 de septiembre de 3018, al día siguiente de cumplir cincuenta años, partió de Bolsón Cerrado en compañía de Sam y Pippin. Salieron al anochecer hacia los Gamos, y justo a tiempo, pues los cuatro primeros de los sirvientes más poderosos de Sauron, los nueve Nazgûl, habían entrado ese mismo día en la Comarca vestidos de Jinetes Negros en busca de un hobbit apellidado Bolsón.
 
 ## Hacia Bree
 

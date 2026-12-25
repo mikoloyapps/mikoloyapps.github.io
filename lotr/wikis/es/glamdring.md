@@ -50,7 +50,7 @@
 
 #### Gandalf se enfrenta al Balrog en el estrecho puente (película)
 
-<53>Gandalf seguía llevando a Glamdring setenta y siete años después, cuando la Comunidad del Anillo partió de Rivendel. Para entonces Orcrist yacía con Thorin en su tumba, bajo la Montaña Solitaria. En la oscuridad de Moria el mago iba delante, con la vara en una mano y la espada desnuda en la otra. Mientras la hoja siguiera sin brillar, sus compañeros podían cobrar ánimo: no había orcos cerca.
+<53>Gandalf seguía llevando a Glamdring setenta y siete años después, cuando la Comunidad del Anillo partió de Rivendel. Para entonces Orcrist yacía sobre la tumba de Thorin, bajo la Montaña Solitaria. En la oscuridad de Moria el mago iba delante, con la vara en una mano y la espada desnuda en la otra. Mientras la hoja siguiera sin brillar, sus compañeros podían cobrar ánimo: no había orcos cerca.
 
 <53>El consuelo no duró. En el puente, el Balrog atacó a Gandalf con una espada de fuego, Glamdring paró el golpe y fue el arma del demonio la que saltó en pedazos. Detrás de ese choque hay una vieja cuenta pendiente que el libro calla. Los Balrogs habían encabezado el asalto a Gondolin, y ahora otro de su especie se hallaba ante la espada de su rey.
 

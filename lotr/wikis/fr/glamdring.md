@@ -50,7 +50,7 @@
 
 #### Gandalf face au Balrog sur le pont étroit (film)
 
-<53>Gandalf portait encore Glamdring soixante-dix-sept ans plus tard, quand la Communauté de l'Anneau quitta Fondcombe. Orcrist reposait alors auprès de Thorin, dans son tombeau sous la Montagne Solitaire. Dans les ténèbres de la Moria, le magicien marchait en tête, son bâton dans une main et l'épée nue dans l'autre. Tant que la lame restait terne, ses compagnons pouvaient reprendre courage : il n'y avait pas d'Orques à proximité.
+<53>Gandalf portait encore Glamdring soixante-dix-sept ans plus tard, quand la Communauté de l'Anneau quitta Fondcombe. Orcrist reposait alors sur le tombeau de Thorin, sous la Montagne Solitaire. Dans les ténèbres de la Moria, le magicien marchait en tête, son bâton dans une main et l'épée nue dans l'autre. Tant que la lame restait terne, ses compagnons pouvaient reprendre courage : il n'y avait pas d'Orques à proximité.
 
 <53>Ce réconfort fut de courte durée. Sur le pont, le Balrog attaqua Gandalf avec une épée de flammes, Glamdring para le coup, et ce fut l'arme du démon qui vola en éclats. Derrière ce choc se cache un vieux compte à régler, que le livre n'évoque pas. Des Balrogs avaient mené l'assaut contre Gondolin, et voici qu'un autre de leur espèce se dressait devant l'épée du roi de la cité.
 

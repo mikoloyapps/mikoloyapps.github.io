@@ -50,7 +50,7 @@
 
 #### Gandalf affronta il Balrog sullo stretto ponte (film)
 
-<53>Gandalf portava ancora Glamdring settantasette anni dopo, quando la Compagnia dell'Anello partì da Gran Burrone. Orcrist, ormai, giaceva con Thorin nella sua tomba sotto la Montagna Solitaria. Nell'oscurità di Moria lo Stregone camminava in testa, con il bastone in una mano e la spada sguainata nell'altra. Finché la lama restava spenta, i compagni potevano farsi coraggio: non c'erano Orchi nelle vicinanze.
+<53>Gandalf portava ancora Glamdring settantasette anni dopo, quando la Compagnia dell'Anello partì da Gran Burrone. Orcrist, ormai, giaceva sulla tomba di Thorin sotto la Montagna Solitaria. Nell'oscurità di Moria lo Stregone camminava in testa, con il bastone in una mano e la spada sguainata nell'altra. Finché la lama restava spenta, i compagni potevano farsi coraggio: non c'erano Orchi nelle vicinanze.
 
 <53>Il conforto non durò. Sul ponte il Balrog si scagliò contro Gandalf con una spada di fiamma, Glamdring parò il colpo, e fu l'arma del demone ad andare in frantumi. Dietro quello scontro c'è un vecchio conto in sospeso, di cui il libro tace. Erano stati i Balrog a guidare l'assalto a Gondolin, e ora un altro della loro specie si trovava davanti alla spada del re di quella città.
 

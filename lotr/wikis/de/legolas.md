@@ -18,7 +18,7 @@
 
 #### Legolas im Kampf mit den Orks während des Gefechts an Balins Grab
 
-<53>Legolas kam als Bote seines Vaters nach Bruchtal, um beim Rat von Elrond, der großen Versammlung unter der Leitung des Elbenfürsten Elrond, über Gollums Flucht zu sprechen. Als der Rat die „Neun Wanderer“ auswählte, die gegen die „Neun Reiter“ antreten sollten, wurde Legolas dazu bestimmt, die Elben zu vertreten und eines der Mitglieder der Gemeinschaft zu werden, die ausziehen sollte, um den Einen Ring zu zerstören.
+<53>Legolas kam als Bote seines Vaters nach Bruchtal, um beim Rat von Elrond, der großen Versammlung unter der Leitung des Elbenfürsten Elrond, über Gollums Flucht zu sprechen. Als Elrond später die „Neun Wanderer“ auswählte, die gegen die „Neun Reiter“ antreten sollten, wurde Legolas dazu bestimmt, die Elben zu vertreten und eines der Mitglieder der Gemeinschaft zu werden, die ausziehen sollte, um den Einen Ring zu zerstören.
 
 <53>Während ihrer Reise bildete Legolas wegen seiner scharfen Augen die Nachhut. Auf dem Caradhras konnte Legolas leichtfüßig über den Schnee laufen und hinterließ kaum Spuren, während sich seine Gefährten mühsam hindurchpflügen mussten. Als Gandalf seinen Rat gab, stimmte Legolas gegen den Weg durch Moria. In jener Nacht wurde die Gemeinschaft von Wargen überfallen, und Legolas kämpfte zu ihrer Verteidigung. Nach dem Kampf sammelte er seine Pfeile wieder ein, bis auf einen, der beschädigt war.
 

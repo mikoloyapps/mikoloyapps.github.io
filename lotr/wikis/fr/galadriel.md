@@ -44,7 +44,7 @@
 
 #### Galadriel, Gil-galad et Círdan reçoivent les Trois Anneaux de Pouvoir (film)
 
-<53>Au Second Âge, le Maia Annatar, « Seigneur des Dons », guida Celebrimbor et les autres Noldor d'Eregion dans la création des Anneaux de Pouvoir. Galadriel se méfia aussitôt d'Annatar, et la suite lui donna raison lorsqu'il se révéla être Sauron. Galadriel conseilla Celebrimbor sur la manière de cacher les anneaux et, lorsque l'Eregion fut attaqué, on lui confia l'un des Trois Anneaux des Elfes. Son anneau était Nenya, l'Anneau de l'Eau.
+<53>Au Second Âge, le Maia Annatar, « Seigneur des Dons », guida Celebrimbor et les autres Noldor d'Eregion dans la création des Anneaux de Pouvoir. Galadriel se méfia aussitôt d'Annatar, et la suite lui donna raison lorsqu'il se révéla être Sauron. Galadriel conseilla à Celebrimbor de cacher les Trois Anneaux des Elfes et, avant que l'Eregion ne fût attaqué, il lui confia l'un d'eux. Son anneau était Nenya, l'Anneau de l'Eau.
 
 <53>Consciente du pouvoir de Sauron et désireuse de le contrecarrer, elle n'utilisa pas les pouvoirs de son anneau tant que l'Anneau Unique fut entre les mains de Sauron. Cependant, au Troisième Âge, alors que l'Anneau Unique était perdu, elle en fit bon usage en protégeant les frontières de son royaume, car les pouvoirs de son anneau étaient la protection, la préservation et la dissimulation face au mal.
 

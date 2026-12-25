@@ -27,7 +27,7 @@
 
 #### Turgon, Helcaraxë'de eşini kaybetmenin yasını tutuyor
 
-<53>Turgon on bin kişilik bir orduyla Maedhros Birliği'ne katıldı ve Nírnaeth Arnoediad'da kardeşi Fingon'la omuz omuza savaştı; Húrin'in, Huor'un ve Edain'in Üçüncü Hanesi'nin fedakârlığı ise onun Gondolin'in yerini açığa çıkarmadan geri çekilmesini sağladı. Tuor B.Ç. 496 yılında Gondolin'e geldiğinde Turgon onu hoş karşıladı, ancak gururu yüzünden, Ulmo'nun Sirion Limanları'na kaçması yönündeki öğüdüne uymayı reddetti. Morgoth'un bütün garezi artık, Finwë Hanedanı'ndan Orta Dünya'da bir ülkeye hükmeden son kişi olan Turgon'a yönelmişti. Sonunda, Maeglin'in ihanetinin de yardımıyla Morgoth, Gondolin'in yerini keşfetti ve Turgon şehri savunurken öldürüldü.
+<53>Turgon on bin kişilik bir orduyla Maedhros Birliği'ne katıldı ve Nírnaeth Arnoediad'da kardeşi Fingon'la omuz omuza savaştı; Húrin'in, Huor'un ve Edain'in Üçüncü Hanesi'nin fedakârlığı ise onun Gondolin'in yerini açığa çıkarmadan geri çekilmesini sağladı. Tuor B.Ç. 495 yılında Gondolin'e geldiğinde Turgon onu hoş karşıladı, ancak gururu yüzünden, Ulmo'nun Sirion Limanları'na kaçması yönündeki öğüdüne uymayı reddetti. Morgoth'un bütün garezi artık, Finwë Hanedanı'ndan Orta Dünya'da bir ülkeye hükmeden son kişi olan Turgon'a yönelmişti. Sonunda, Maeglin'in ihanetinin de yardımıyla Morgoth, Gondolin'in yerini keşfetti ve Turgon şehri savunurken öldürüldü.
 
 # Karakter
 

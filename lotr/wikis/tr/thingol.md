@@ -11,7 +11,7 @@
 
 ## **Elflerin Bölünmesi**
 
-<53>Elwë, Ağaçların Yılları'nda Cuiviénen'de, adları bilinmeyen bir anne babanın çocuğu olarak doğdu; babası, Enel ile Enelyë'nin doğrudan soyundan geliyordu. Eldar tarihinde ilk kez, Valinor diyarını görmek üzere Teleri'nin elçisi olarak Oromë ile birlikte Cuiviénen'den yola çıktığında karşımıza çıkar. İlginçtir ki Thingol daha önce Teleri'nin elçisi olarak Valinor'a gitmiş olduğundan, tartışmaya açık olsa da hem Sindar'dan hem de Calaquendi'den sayılabilir. Dönüşünde, halkının pek çoğunu kendisiyle birlikte o ülkeye gitmeye ikna etti. Batı'ya yapılan Büyük Yolculuk'ta Teleri geride oyalandı ve kıyıya ancak yüzen ada Tol Eressëa ayrıldıktan sonra varabildi. Bu yüzden, Tol Eressëa onları taşımak üzere geri getirilene dek uzun yıllar Beleriand'da kaldılar. Bu süre içinde Teleri'nin birçoğu Beleriand'ı sevmiş ve orada kalmaya karar vermişti. Elwë de onlardandı; Nan Elmoth ormanlarında Maia Melian ile karşılaşmış ve ona derin bir aşkla bağlanmıştı. Ardından uzun yıllar boyunca ortadan kayboldu; bu durum, halkından pek çok kişinin onu aramak için Orta Dünya'da kalmasına yol açtı.
+<53>Elwë, Ağaçların Yılları'nda Cuiviénen'de, adları bilinmeyen bir anne babanın çocuğu olarak doğdu; babası, Enel ile Enelyë'nin doğrudan soyundan geliyordu. Eldar tarihinde ilk kez, Valinor diyarını görmek üzere Teleri'nin elçisi olarak Oromë ile birlikte Cuiviénen'den yola çıktığında karşımıza çıkar. İlginçtir ki Thingol, Teleri'nin elçisi olarak Valinor'da İki Ağaç'ın ışığını görmüş olduğundan, halkı Sindar öyle sayılmasa da kendisi Calaquendi'den, yani Işık Elfleri'nden sayılırdı. Dönüşünde, halkının pek çoğunu kendisiyle birlikte o ülkeye gitmeye ikna etti. Batı'ya yapılan Büyük Yolculuk'ta Teleri geride oyalandı ve kıyıya ancak yüzen ada Tol Eressëa ayrıldıktan sonra varabildi. Bu yüzden, Tol Eressëa onları taşımak üzere geri getirilene dek uzun yıllar Beleriand'da kaldılar. Bu süre içinde Teleri'nin birçoğu Beleriand'ı sevmiş ve orada kalmaya karar vermişti. Elwë de onlardandı; Nan Elmoth ormanlarında Maia Melian ile karşılaşmış ve ona derin bir aşkla bağlanmıştı. Ardından uzun yıllar boyunca ortadan kayboldu; bu durum, halkından pek çok kişinin onu aramak için Orta Dünya'da kalmasına yol açtı.
 
 ## **Doriath Hükümdarlığı**
 
@@ -49,7 +49,7 @@
 
 <53>Elu Thingol, Quenya dilindeki Elwë Sindacollo adının Sindarin biçimidir ve "Elwë Gripelerin" anlamına gelir; thind ya da sinda ("gri") ile collo ("pelerin") sözcüklerinden oluşur.
 
-<53>Adının özgün biçimi, Quenya dilindeki el ("yıldız") ve wë ("kişi") sözcüklerinden gelen Elwë Singollo'ydu.
+<53>Quenya dilindeki adı, Quenya dilindeki el ("yıldız") ve wë ("kişi") sözcüklerinden gelen Elwë Singollo'ydu.
 
 # Silahlar
 

@@ -27,7 +27,7 @@
 
 <53>Depois de deixar Bri, Sam se apegou muito ao pônei Bill. Na chegada às Portas de Durin, Bill teve de ser solto, pois não podia atravessar as Minas de Moria. Isso causou grande aflição a Sam. Em Lothlórien, Sam recebeu um presente da Senhora Galadriel: uma caixinha com terra do pomar dela e uma semente de mallorn.
 
-<53>Depois que Laracna atacou Frodo e aparentemente o matou, Sam pegou o Anel, com a intenção de concluir a busca sozinho. Como ficou com o Anel por algum tempo, foi considerado um dos Portadores do Anel, e, enquanto o teve em seu poder, o Anel o tentou com visões de um grande jardim só para ele. Humilde, Sam nunca cedeu às visões traiçoeiras e às tentações do Anel, e o devolveu quando descobriu que Frodo estava vivo, na Torre de Cirith Ungol. Ele e Bilbo foram os únicos Portadores do Anel que abriram mão dele por vontade própria, e só Sam o entregou prontamente.
+<53>Depois que Laracna atacou Frodo e aparentemente o matou, Sam pegou o Anel, com a intenção de concluir a busca sozinho. Como ficou com o Anel por algum tempo, foi considerado um dos Portadores do Anel, e, enquanto o teve em seu poder, o Anel o tentou com visões de um grande jardim só para ele. Humilde, Sam nunca cedeu às visões traiçoeiras e às tentações do Anel, e o devolveu quando descobriu que Frodo estava vivo, na Torre de Cirith Ungol. Ele e Bilbo foram os únicos Portadores do Anel que abriram mão dele por vontade própria.
 
 ![](samwiseGamgee/8.jpg)
 

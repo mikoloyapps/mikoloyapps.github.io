@@ -18,7 +18,7 @@
 
 #### Legolas en combate con los trasgos durante la Escaramuza en la Tumba de Balin
 
-<53>Legolas acudió al Concilio de Elrond en Rivendel, la gran reunión convocada por el señor elfo Elrond, como mensajero de su padre, para hablar de la huida de Gollum. Cuando el concilio estaba eligiendo a los "Nueve Caminantes" que se opondrían a los "Nueve Jinetes", Legolas fue escogido para representar a los Elfos y convertirse en uno de los miembros de la Comunidad que partiría para destruir el Anillo Único.
+<53>Legolas acudió al Concilio de Elrond en Rivendel, la gran reunión convocada por el señor elfo Elrond, como mensajero de su padre, para hablar de la huida de Gollum. Cuando Elrond eligió más tarde a los "Nueve Caminantes" que se opondrían a los "Nueve Jinetes", Legolas fue escogido para representar a los Elfos y convertirse en uno de los miembros de la Comunidad que partiría para destruir el Anillo Único.
 
 <53>Durante el viaje, Legolas solía ir en la retaguardia debido a su aguda vista. En el Caradhras, Legolas pudo correr ágilmente sobre la nieve sin dejar apenas huella, mientras que sus compañeros se abrían paso por ella a duras penas. Cuando Gandalf dio su consejo, Legolas votó en contra de pasar por Moria. Aquella noche, la Comunidad fue asaltada por huargos y Legolas luchó en su defensa. Tras la batalla, recogió sus flechas, a excepción de una que había resultado dañada.
 

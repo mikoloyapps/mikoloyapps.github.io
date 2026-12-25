@@ -17,7 +17,7 @@
 
 <53>Glóin nació en el año 2783 de la Tercera Edad, después de que el dragón Smaug desolara Erebor. Era el hijo menor de Gróin y el hermano menor de Óin.
 
-<53>Se sabe que en el año 2799 de la Tercera Edad Glóin luchó en la Batalla de Azanulbizar, la última de la Guerra de los Enanos y los Orcos, aunque se desconoce hasta qué punto fue importante su contribución, pues tenía 16 años.
+<53>Los libros no dicen si en el año 2799 de la Tercera Edad Glóin luchó en la Batalla de Azanulbizar, la última de la Guerra de los Enanos y los Orcos; por entonces tenía 16 años.
 
 <53>En el año 2879 de la Tercera Edad, durante el exilio en las Montañas Azules, nació su hijo Gimli, que tuvo con una esposa de identidad desconocida. En marzo del año 2941 de la Tercera Edad, en Bree, Thorin Escudo de Roble se encontró por casualidad con el mago Gandalf el Gris, quien lo impulsó a reclamar Erebor para que Smaug no se aliara con Sauron. Cuando más tarde Gandalf mencionó a los hobbits en las estancias de Thorin, Glóin los llamó "simplones" y dijo también que los hobbits "nunca se atreverían a acercarse lo bastante como para oler al dragoncillo más desnudo recién salido del cascarón".
 

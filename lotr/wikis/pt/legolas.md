@@ -18,7 +18,7 @@
 
 #### Legolas em combate com os goblins durante a Escaramuça no Túmulo de Balin
 
-<53>Legolas foi ao Conselho de Elrond em Valfenda, a grande reunião presidida pelo senhor élfico Elrond, como mensageiro de seu pai, para discutir a fuga de Gollum. Quando o conselho escolhia os "Nove Andantes" que fariam frente aos "Nove Cavaleiros", Legolas foi escolhido para representar os elfos e se tornar um dos membros da Sociedade que partiria para destruir o Um Anel.
+<53>Legolas foi ao Conselho de Elrond em Valfenda, a grande reunião presidida pelo senhor élfico Elrond, como mensageiro de seu pai, para discutir a fuga de Gollum. Quando Elrond mais tarde escolheu os "Nove Andantes" que fariam frente aos "Nove Cavaleiros", Legolas foi escolhido para representar os elfos e se tornar um dos membros da Sociedade que partiria para destruir o Um Anel.
 
 <53>Durante a jornada, Legolas ficava na retaguarda por causa de seus olhos aguçados. Em Caradhras, conseguiu correr agilmente sobre a neve, deixando apenas leves pegadas, enquanto seus companheiros abriam caminho com dificuldade. Quando Gandalf deu seu conselho, Legolas votou contra a passagem por Moria. Naquela noite, a Sociedade foi emboscada por wargs, e Legolas lutou em defesa do grupo. Após a batalha, ele recolheu suas flechas, exceto uma, que estava danificada.
 

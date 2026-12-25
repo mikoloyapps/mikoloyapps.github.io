@@ -50,7 +50,7 @@
 
 #### Gandalf faces the Balrog on the narrow bridge (film)
 
-<53>Gandalf still wore Glamdring seventy-seven years later, when the Fellowship of the Ring set out from Rivendell. Orcrist by then lay with Thorin in his tomb under the Lonely Mountain. Through the dark of Moria the wizard walked in front, his staff in one hand and the drawn sword in the other. As long as the blade stayed dull, his companions could take heart: there were no Orcs close by.
+<53>Gandalf still wore Glamdring seventy-seven years later, when the Fellowship of the Ring set out from Rivendell. Orcrist by then lay upon Thorin's tomb under the Lonely Mountain. Through the dark of Moria the wizard walked in front, his staff in one hand and the drawn sword in the other. As long as the blade stayed dull, his companions could take heart: there were no Orcs close by.
 
 <53>The comfort did not last. On the bridge the Balrog struck at Gandalf with a sword of flame, Glamdring met the blow, and it was the demon's weapon that flew to pieces. Behind that clash lies an old score which the book leaves unspoken. Balrogs had led the storming of Gondolin, and here another of their kind stood before the sword of its king.
 
