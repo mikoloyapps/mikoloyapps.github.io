@@ -5,7 +5,7 @@
 # Tarihçe
 ---
 
-<53>Thingol'Ã¼n gücünü duyan Denethor, halkının birçoğunu Mavi Dağlar'ın üzerinden Beleriand'a götürdü. Beleriand'ın doğusundaki Ossiriand'a yerleşip buraya Lindon adını verdiler; Denethor da kralları oldu. Onlara Laiquendi, yani Yeşil Elfler dendi. Bir süre sonra, Aman'dan dönen Morgoth, Beleriand'ın üzerine bir ordu salarak Birinci Savaş'ı başlattı. Hafif silahlı Laiquendi, büyük Amon Ereb tepesine kadar geri püskürtüldü ve Denethor orada öldürüldü. Laiquendi bundan sonra içine kapanık bir halk oldu; nadiren silaha sarıldı ve bir daha asla kral seçmedi.
+<53>Thingol'ün gücünü duyan Denethor, halkının birçoğunu Mavi Dağlar'ın üzerinden Beleriand'a götürdü. Beleriand'ın doğusundaki Ossiriand'a yerleşip buraya Lindon adını verdiler; Denethor da kralları oldu. Onlara Laiquendi, yani Yeşil Elfler dendi. Bir süre sonra, Aman'dan dönen Morgoth, Beleriand'ın üzerine bir ordu salarak Birinci Savaş'ı başlattı. Hafif silahlı Laiquendi, büyük Amon Ereb tepesine kadar geri püskürtüldü ve Denethor orada öldürüldü. Laiquendi bundan sonra içine kapanık bir halk oldu; nadiren silaha sarıldı ve bir daha asla kral seçmedi.
 
 ![](denethor/2.jpg)
 
