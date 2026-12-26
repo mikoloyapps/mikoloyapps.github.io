@@ -1,0 +1,189 @@
+{
+  "sentence": {
+    "en": "Turgon kept the city of Gondolin hidden from Morgoth for nearly 400 years; his own nephew betrayed it, and the king died defending it.",
+    "de": "Fast 400 Jahre lang hielt Turgon die Stadt Gondolin vor Morgoth verborgen; dann verriet sie sein eigener Neffe, und der König fiel bei ihrer Verteidigung.",
+    "es": "Turgon mantuvo la ciudad de Gondolin oculta a Morgoth durante casi 400 años; su propio sobrino la traicionó, y el rey murió defendiéndola.",
+    "fr": "Pendant près de 400 ans, Turgon garda la cité de Gondolin cachée aux yeux de Morgoth ; son propre neveu la livra, et le roi mourut en la défendant.",
+    "it": "Per quasi 400 anni Turgon tenne la città di Gondolin nascosta a Morgoth; a tradirla fu proprio suo nipote, e il re morì difendendola.",
+    "ja": "トゥアゴンは都ゴンドリンを400年近くモルゴスの目から隠し通したが、実の甥の裏切りに遭い、都を守って戦い命を落とした。",
+    "ko": "투르곤은 400년 가까이 모르고스의 눈을 피해 곤돌린을 숨겼으나, 다름 아닌 조카가 도시를 배반했고 왕은 도시를 지키다 목숨을 잃었다.",
+    "pt": "Por quase 400 anos, Turgon manteve a cidade de Gondolin oculta de Morgoth; seu próprio sobrinho a traiu, e o rei morreu ao defendê-la.",
+    "ru": "Почти 400 лет Тургон укрывал Гондолин от Моргота, но родной племянник предал город, и король пал, защищая его.",
+    "tr": "Turgon, Gondolin şehrini neredeyse 400 yıl boyunca Morgoth'tan gizledi; şehre kendi yeğeni ihanet etti, kral da onu savunurken can verdi.",
+    "zh": "图尔巩将刚多林城隐藏了近四百年，不让魔苟斯发现；最终出卖它的却是他的亲外甥，国王也为守城而死。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Gondolin, later High King",
+        "de": "König von Gondolin, später Hochkönig",
+        "es": "Rey de Gondolin, luego Rey Supremo",
+        "fr": "Roi de Gondolin, puis Haut Roi",
+        "it": "Re di Gondolin, poi Re Supremo",
+        "ja": "ゴンドリンの王、のちに上級王",
+        "ko": "곤돌린의 왕, 훗날 대왕",
+        "pt": "Rei de Gondolin, depois Alto Rei",
+        "ru": "Король Гондолина, затем Верховный король",
+        "tr": "Gondolin Kralı, sonra Yüce Kral",
+        "zh": "刚多林国王，后为至高王"
+      },
+      "wiki": "gondolin"
+    },
+    {
+      "label": "father",
+      "wiki": "fingolfin"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Elenwë, lost crossing the Helcaraxë",
+        "de": "Elenwe, auf der Helcaraxe umgekommen",
+        "es": "Elenwë, perdida al cruzar el Helcaraxë",
+        "fr": "Elenwë, morte en passant l'Helcaraxë",
+        "it": "Elenwë, perita nel passare l'Helcaraxë",
+        "ja": "エレンウェ（ヘルカラクセ横断中に落命）",
+        "ko": "엘렌웨(헬카락세 횡단 중 사망)",
+        "pt": "Elenwë, morta ao cruzar o Helcaraxë",
+        "ru": "Эленвэ, погибла при переходе Хелкараксэ",
+        "tr": "Helcaraxë geçişinde yitirdiği Elenwë",
+        "zh": "埃兰薇，殒于横渡赫尔卡拉克西途中"
+      },
+      "wiki": "elenwe"
+    },
+    {
+      "label": "daughter",
+      "wiki": "idril"
+    },
+    {
+      "label": "died",
+      "when": "FA 510"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Turgon loses his wife Elenwë on the crossing of the Helcaraxë",
+        "de": "Turgon verliert seine Frau Elenwe beim Zug über die Helcaraxe",
+        "es": "Turgon pierde a su esposa, Elenwë, en la travesía del Helcaraxë",
+        "fr": "Turgon perd sa femme Elenwë lors de la traversée de l'Helcaraxë",
+        "it": "Turgon perde la moglie Elenwë durante la traversata dell'Helcaraxë",
+        "ja": "トゥアゴンがヘルカラクセを渡るさなかに妻エレンウェを失う",
+        "ko": "투르곤이 헬카락세를 건너던 중 아내 엘렌웨를 잃는다",
+        "pt": "Turgon perde a esposa, Elenwë, na travessia do Helcaraxë",
+        "ru": "При переходе через Хелкараксэ Тургон теряет жену, Эленвэ",
+        "tr": "Turgon, Helcaraxë geçilirken eşi Elenwë'yi yitirir",
+        "zh": "图尔巩在横渡赫尔卡拉克西途中痛失妻子埃兰薇"
+      }
+    },
+    {
+      "when": "FA 50",
+      "text": {
+        "en": "Ulmo, Lord of Waters, instructs Turgon to prepare a secret kingdom",
+        "de": "Ulmo, der Herr der Wasser, weist Turgon an, ein verborgenes Königreich vorzubereiten",
+        "es": "Ulmo, Señor de las Aguas, encarga a Turgon que prepare un reino secreto",
+        "fr": "Ulmo, Seigneur des Eaux, enjoint à Turgon de préparer un royaume secret",
+        "it": "Ulmo, Signore delle Acque, ordina a Turgon di preparare un regno segreto",
+        "ja": "水の王ウルモがトゥアゴンに、秘密の王国を用意するよう命じる",
+        "ko": "물의 군주 울모가 투르곤에게 은밀한 왕국을 준비하라고 이른다",
+        "pt": "Ulmo, Senhor das Águas, instrui Turgon a preparar um reino secreto",
+        "ru": "Улмо, Владыка вод, велит Тургону готовить тайное королевство",
+        "tr": "Suların Efendisi Ulmo, Turgon'a gizli bir krallık hazırlamasını buyurur",
+        "zh": "众水之主乌欧牟指示图尔巩筹建一个隐秘的王国"
+      }
+    },
+    {
+      "text": {
+        "en": "After 52 years of secret labor, Turgon leads his people into Gondolin",
+        "de": "Nach 52 Jahren heimlicher Arbeit führt Turgon sein Volk nach Gondolin",
+        "es": "Tras 52 años de trabajos secretos, Turgon conduce a su pueblo a Gondolin",
+        "fr": "Après 52 ans de travaux secrets, Turgon conduit son peuple à Gondolin",
+        "it": "Dopo 52 anni di lavori segreti, Turgon conduce il suo popolo a Gondolin",
+        "ja": "52年にわたる秘密の工事を経て、トゥアゴンが民を率いてゴンドリンに移る",
+        "ko": "52년에 걸친 비밀 공사 끝에 투르곤이 백성을 이끌고 곤돌린에 들어간다",
+        "pt": "Após 52 anos de trabalho secreto, Turgon conduz seu povo a Gondolin",
+        "ru": "После 52 лет тайных трудов Тургон уводит свой народ в Гондолин",
+        "tr": "Turgon, 52 yıl süren gizli bir çalışmanın ardından halkını Gondolin'e götürür",
+        "zh": "历经五十二年的秘密营建，图尔巩率领子民迁入刚多林"
+      }
+    },
+    {
+      "text": {
+        "en": "Turgon takes in his nephew Maeglin after the deaths of Aredhel and Eöl",
+        "de": "Turgon nimmt nach dem Tod von Aredhel und Eol seinen Neffen Maeglin bei sich auf",
+        "es": "Turgon acoge a su sobrino Maeglin tras las muertes de Aredhel y Eöl",
+        "fr": "Turgon recueille son neveu Maeglin après la mort d'Aredhel et d'Eöl",
+        "it": "Turgon accoglie il nipote Maeglin dopo la morte di Aredhel e di Eöl",
+        "ja": "アレゼルとエオルの死後、トゥアゴンが甥のマイグリンを引き取る",
+        "ko": "아레델과 에올이 죽은 뒤 투르곤이 조카 마에글린을 거둔다",
+        "pt": "Turgon acolhe o sobrinho Maeglin após a morte de Aredhel e Eöl",
+        "ru": "После гибели Арэдели и Эола Тургон принимает к себе племянника Маэглина",
+        "tr": "Turgon, Aredhel ile Eöl'ün ölümünden sonra yeğeni Maeglin'i yanına alır",
+        "zh": "阿瑞蒂尔与埃欧尔死后，图尔巩收留外甥迈格林"
+      }
+    },
+    {
+      "text": {
+        "en": "Turgon fosters Húrin and Huor for a year and lets them return to Dor-lómin",
+        "de": "Turgon nimmt Húrin und Huor für ein Jahr in seine Obhut und lässt sie nach Dor-lómin heimkehren",
+        "es": "Turgon cría en su casa a Húrin y Huor durante un año y les permite regresar a Dor-lómin",
+        "fr": "Turgon héberge Húrin et Huor pendant un an, puis les laisse regagner le Dor-lómin",
+        "it": "Turgon tiene con sé Húrin e Huor per un anno, poi li lascia tornare nel Dor-lómin",
+        "ja": "トゥアゴンがフーリンとフオルを一年間手元で養い、ドル＝ローミンへの帰還を許す",
+        "ko": "투르곤이 후린과 후오르를 한 해 동안 보살핀 뒤 도르로민으로 돌아가게 해 준다",
+        "pt": "Turgon mantém Húrin e Huor sob sua tutela por um ano e permite que voltem a Dor-lómin",
+        "ru": "Тургон на год принимает Хурина и Хуора на воспитание, а затем позволяет им вернуться в Дор-ломин",
+        "tr": "Turgon, Húrin ile Huor'u bir yıl yanında barındırır, sonra Dor-lómin'e dönmelerine izin verir",
+        "zh": "图尔巩收养胡林与胡奥一年，随后准许他们返回多尔-罗明"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Turgon brings ten thousand Elves to fight beside Fingon in the Nírnaeth Arnoediad",
+        "de": "Turgon führt zehntausend Elben heran, die in der Nirnaeth Arnoediad an Fingons Seite kämpfen",
+        "es": "Turgon acude con diez mil elfos a luchar junto a Fingon en la Nirnaeth Arnoediad",
+        "fr": "Turgon amène dix mille Elfes combattre aux côtés de Fingon lors de la Nírnaeth Arnoediad",
+        "it": "Turgon porta diecimila Elfi a combattere al fianco di Fingon nella Nírnaeth Arnoediad",
+        "ja": "トゥアゴンが一万のエルフを率い、ニアナイス・アルノイディアドでフィンゴンとともに戦う",
+        "ko": "투르곤이 요정 만 명을 이끌고 니르나에스 아르노에디아드에서 핑곤과 함께 싸운다",
+        "pt": "Turgon leva dez mil elfos para lutar ao lado de Fingon na Nirnaeth Arnoediad",
+        "ru": "Тургон приводит десять тысяч эльфов сражаться рядом с Фингоном в Нирнаэт Арноэдиад",
+        "tr": "Turgon, Nírnaeth Arnoediad'da Fingon'un yanında savaşmak üzere on bin elf getirir",
+        "zh": "图尔巩率一万精灵参加尼尔耐斯·阿诺迪亚德，与芬巩并肩作战"
+      }
+    },
+    {
+      "when": "FA 496",
+      "text": {
+        "en": "Turgon welcomes Tuor but refuses Ulmo's advice to flee to the Havens of Sirion",
+        "de": "Turgon heißt Tuor willkommen, schlägt aber Ulmos Rat aus, zu den Häfen des Sirion zu fliehen",
+        "es": "Turgon da la bienvenida a Tuor, pero rechaza el consejo de Ulmo de huir a los Puertos del Sirion",
+        "fr": "Turgon fait bon accueil à Tuor, mais refuse de fuir vers les Havres du Sirion comme Ulmo le conseille",
+        "it": "Turgon accoglie Tuor, ma respinge il consiglio di Ulmo di fuggire ai Porti del Sirion",
+        "ja": "トゥアゴンがトゥオルを迎え入れるが、シリオンの港へ逃れよというウルモの忠告は退ける",
+        "ko": "투르곤이 투오르를 환대하지만 시리온 항구로 피하라는 울모의 조언은 물리친다",
+        "pt": "Turgon acolhe Tuor, mas rejeita o conselho de Ulmo de fugir para os Portos do Sirion",
+        "ru": "Тургон радушно принимает Туора, но отвергает совет Улмо уходить к Гаваням Сириона",
+        "tr": "Turgon, Tuor'u iyi karşılar ama Ulmo'nun Sirion Limanları'na kaçma öğüdünü geri çevirir",
+        "zh": "图尔巩欢迎图奥到来，却拒绝听从乌欧牟的劝告撤往西瑞安港"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Maeglin's treachery brings Morgoth's army to Gondolin, and Turgon is slain defending the city",
+        "de": "Maeglins Verrat bringt Morgoths Heer nach Gondolin, und Turgon fällt bei der Verteidigung der Stadt",
+        "es": "La traición de Maeglin lleva al ejército de Morgoth hasta Gondolin, y Turgon muere defendiendo la ciudad",
+        "fr": "La trahison de Maeglin amène l'armée de Morgoth à Gondolin, et Turgon est tué en défendant la cité",
+        "it": "Il tradimento di Maeglin porta l'esercito di Morgoth a Gondolin; Turgon cade difendendo la città",
+        "ja": "マイグリンの裏切りでモルゴスの軍勢がゴンドリンに攻め寄せ、トゥアゴンは都を守って討ち死にする",
+        "ko": "마에글린의 배반으로 모르고스 군대가 곤돌린에 들이닥치고, 투르곤은 도시를 지키다 전사한다",
+        "pt": "A traição de Maeglin traz o exército de Morgoth a Gondolin, e Turgon é morto ao defender a cidade",
+        "ru": "Предательство Маэглина приводит войско Моргота к Гондолину, и Тургон гибнет, защищая город",
+        "tr": "Maeglin'in ihaneti Morgoth'un ordusunu Gondolin'e getirir; Turgon şehri savunurken öldürülür",
+        "zh": "迈格林的背叛将魔苟斯的大军引至刚多林，图尔巩在守城时阵亡"
+      }
+    }
+  ]
+}

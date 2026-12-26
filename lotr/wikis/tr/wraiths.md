@@ -1,4 +1,4 @@
-![](wraiths/0.jpg)
+![Yüzük'ü takanın gözünden Yüzüktayfları](wraiths/0.jpg)
 
 <53>**Tayf**, solup gitmiş ya da öldürülmüş olduğu hâlde karanlık bir büyü (ölüçağıranlık veya bir Morgul bıçağı) yüzünden yaşamaya devam eden ya da karanlıkta veya ağır bir onursuzluk içinde ölmüş olan kimsedir (bu ikinciler, popüler kültürdeki hayalet kavramıyla karşılaştırılabilir).
 

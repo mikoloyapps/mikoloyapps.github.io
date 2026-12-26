@@ -1,4 +1,4 @@
-![](urukHai/1.jpg)
+![Des Uruk-hai en armure sous la pluie, au Gouffre de Helm (film)](urukHai/1.jpg)
 
 > *« Nous sommes les combattants Uruk-hai ! Nous avons abattu le grand guerrier. »*
 >> \- Uglúk, aux Orques du Mordor et de la Moria, dans Les Deux Tours

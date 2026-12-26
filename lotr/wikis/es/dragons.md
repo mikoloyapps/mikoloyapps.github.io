@@ -1,4 +1,4 @@
-![](dragons/6.jpg)
+![Smaug incendia la Ciudad del Lago desde el aire (película)](dragons/6.jpg)
 
 > *"Mato donde quiero y nadie se atreve a resistir."*
 >> \- Smaug, a Bilbo, en el interior de la Montaña Solitaria, en El hobbit

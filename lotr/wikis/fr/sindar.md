@@ -1,4 +1,4 @@
-![](sindar/1.jpg)
+![Thingol et Melian sur leurs trônes, entourés de leur cour, à Menegroth](sindar/1.jpg)
 
 <53>Les **Sindar** (Q. : « les Gris »), singulier **Sinda**, également connus sous le nom d'**Elfes Gris**, étaient un sous-groupe des Elfes telerins qui choisirent de rester en Beleriand et n'accomplirent donc pas le Grand Voyage vers Aman. Ces Elfes étaient vraisemblablement considérés comme « gris » par les Exilés noldorins parce qu'ils n'étaient ni des Elfes de la Lumière, n'ayant jamais mis le pied dans les Terres Immortelles, ni des Avari, ou Elfes des Ténèbres, puisqu'ils s'étaient mis en route et comptaient donc parmi les Eldar. Par la suite, les Sindar en vinrent à être considérés comme des Úmanyar, ou Elfes du Crépuscule, aux côtés de leurs frères nandorins, dont certains devinrent les Laiquendi d'Ossiriand.
 

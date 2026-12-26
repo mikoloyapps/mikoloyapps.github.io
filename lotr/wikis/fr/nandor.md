@@ -1,4 +1,4 @@
-![](nandor/1.jpg)
+![Un Elfe nandorin parmi les arbres d'une forêt ensoleillée](nandor/1.jpg)
 
 <53>Les **Nandor** (quenya ; singulier Nando) étaient des Elfes de lignée telerine, qui abandonnèrent le Grand Voyage de Cuiviénen à Valinor lorsque les Elfes atteignirent les Monts Brumeux.
 

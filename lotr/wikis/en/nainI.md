@@ -1,4 +1,4 @@
-![](nainI/0.jpg)
+![A Dwarf-king raises his axe at the head of his host](nainI/0.jpg)
 
 <53>**Náin I** was the son of Durin VI, and succeeded his father as King of Khazad-dûm.
 

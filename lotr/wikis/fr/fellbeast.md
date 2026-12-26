@@ -1,4 +1,4 @@
-![](fellbeast/1.jpg)
+![Frodon face à un Nazgûl sur sa bête ailée, dans Osgiliath en ruine (film)](fellbeast/1.jpg)
 
 <53>Le terme « **bête ailée** » (« fellbeast » en anglais) désigne les créatures volantes que les Nazgûl chevauchèrent après avoir été désarçonnés au Gué de Bruinen, dans Le Seigneur des Anneaux.
 

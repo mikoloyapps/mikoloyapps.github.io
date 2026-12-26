@@ -1,4 +1,4 @@
-![](dwarves/1.jpg)
+![Thorin Meşekalkan ve grubundaki cüceler (film)](dwarves/1.jpg)
 
 > *"Soğuk ve dumanlı dağların çok ötesine, Derin zindanlara, kadim mağaralara"*
 >> \- Thorin'in grubu, Bilbo'nun Çıkın Çıkmazı'ndaki evinde şarkı söylerken, Hobbit
@@ -58,7 +58,7 @@
 
 <53>Üçüncü Çağ'ın 1980 yılında, mithrilin peşinden gitgide daha derine inen Khazad-dûm madencileri bir Balrog'u, Morgoth'un düşüşünden beri orada saklanan bir ateş ve gölge iblisini uyandırdı. Balrog önce Kral VI. Durin'i, ardından oğlunu öldürdü ve halk kaçtı. I. Thráin, Erebor'da, yani Yalnız Dağ'da yeni bir krallık kurdu. Krallığın zenginliği, onun soyundan gelen Thrór'un döneminde dillere destan oldu; ta ki Üçüncü Çağ'ın 2770 yılında ejderha Smaug bu zenginliğe el koymaya gelene dek.
 
-![](battleOfAzanulbizar/1.jpg)
+![Baltasını kaldırmış bir cüce, ulu bir cüce kapısı önünde orklara kafa tutuyor](battleOfAzanulbizar/1.jpg)
 
 #### Moria kapılarının önünde Azanulbizar Savaşı
 

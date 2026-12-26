@@ -1,4 +1,4 @@
-![](elrond/1.jpg)
+![Elrond examina em Valfenda uma espada do tesouro dos trolls (filme)](elrond/1.jpg)
 
 > *"O rosto de Elrond não tinha idade, não era velho nem jovem, embora nele estivesse escrita a memória de muitas coisas, tanto alegres quanto tristes. Seu cabelo era escuro como as sombras do crepúsculo, e sobre ele havia um diadema de prata; seus olhos eram cinzentos como um anoitecer claro, e neles havia uma luz como a luz das estrelas. Parecia venerável como um rei coroado por muitos invernos, e ainda assim vigoroso como um guerreiro experiente na plenitude de sua força. Era o Senhor de Valfenda, poderoso tanto entre os elfos quanto entre os homens."*
 >> \- A Sociedade do Anel

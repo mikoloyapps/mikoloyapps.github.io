@@ -1,4 +1,4 @@
-![](legolas/1.jpg)
+![Legolas bande son arc en pleine bataille (film)](legolas/1.jpg)
 
 > *« Non, le temps ne s'attarde jamais, mais le changement et la croissance ne sont pas les mêmes en toutes choses et en tous lieux. Pour les Elfes, le monde se meut, et il se meut à la fois très vite et très lentement. »*
 >> \- Legolas, parlant à Frodon dans La Communauté de l'Anneau

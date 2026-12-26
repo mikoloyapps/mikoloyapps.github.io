@@ -1,4 +1,4 @@
-![](curufin/1.jpg)
+![Curufin der Listige, fünfter Sohn Feanors, in silberner Rüstung](curufin/1.jpg)
 
 <53>**Curufin**, auch **Curufin der Listige** genannt, war ein Prinz der Noldor und der fünfte der sieben Söhne Feanors und Nerdanels. Curufin war der Vater Celebrimbors, des meisterlichen Juwelenschmieds von Eregion, der später die drei elbischen Ringe der Macht schmieden sollte.
 

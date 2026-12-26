@@ -1,4 +1,4 @@
-![](tomBombadil/7.jpg)
+![Altınyemiş, Tom Bombadil'i sakalından tutup suya çekerken](tomBombadil/7.jpg)
 
 > *"Gülün, neşelenin! Ben Altınyemiş'im, Nehir'in kızı."*
 >> \- Altınyemiş, Frodo'ya, Yüzük Kardeşliği

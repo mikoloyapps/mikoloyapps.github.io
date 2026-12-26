@@ -1,0 +1,224 @@
+{
+  "sentence": {
+    "en": "Maglor, the greatest singer of the Noldor, killed for his father's Silmarils, raised two boys left without parents by his own attack, and in the end threw his jewel into the sea.",
+    "de": "Maglor, der größte Sänger der Noldor, tötete für die Silmaril seines Vaters, zog zwei Jungen auf, die sein eigener Angriff elternlos gemacht hatte, und warf sein Juwel am Ende ins Meer.",
+    "es": "Maglor, el más grande cantor de los Noldor, mató por los Silmarils de su padre, crio a dos niños a los que su propio ataque dejó sin padres y al final arrojó su joya al mar.",
+    "fr": "Maglor, le plus grand chanteur des Noldor, tua pour les Silmarils de son père, éleva deux garçons que sa propre attaque avait privés de parents et finit par jeter son joyau à la mer.",
+    "it": "Maglor, il più grande cantore dei Noldor, uccise per i Silmaril del padre, allevò due bambini rimasti senza genitori per un suo attacco e infine gettò in mare il suo gioiello.",
+    "ja": "ノルドール随一の歌い手マグロールは、父のシルマリルのために手を血に染め、自らの襲撃で親を失った二人の少年を育て、ついには宝玉を海に投げ捨てた。",
+    "ko": "놀도르 최고의 가수 마글로르는 아버지의 실마릴을 위해 살육을 저질렀고, 자신의 공격으로 부모를 잃은 두 소년을 길렀으며, 끝내 자기 몫의 보석을 바다에 던졌다.",
+    "pt": "Maglor, o maior cantor dos Noldor, matou pelas Silmarils do pai, criou dois meninos que seu próprio ataque deixara sem pais e, no fim, lançou sua joia ao mar.",
+    "ru": "Маглор, величайший певец нолдор, убивал ради Сильмариллов отца, вырастил двух мальчиков, осиротевших из-за его же нападения, и в конце концов бросил свой камень в море.",
+    "tr": "Noldor'un en büyük şarkıcısı Maglor, babasının Silmarilleri uğruna can aldı, kendi saldırısıyla anasız babasız kalan iki oğlanı büyüttü, sonunda da mücevherini denize attı.",
+    "zh": "玛格洛尔是诺多族最伟大的歌手，他为父亲的精灵宝钻杀戮，又将两个因他进攻而失去双亲的男孩抚养长大，最后把自己夺得的宝钻抛入了大海。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Greatest poet and minstrel of the Noldor",
+        "de": "Größter Dichter und Sänger der Noldor",
+        "es": "El mayor poeta y trovador de los Noldor",
+        "fr": "Plus grand poète et ménestrel des Noldor",
+        "it": "Massimo poeta e menestrello dei Noldor",
+        "ja": "ノルドール最高の詩人・楽人",
+        "ko": "놀도르 최고의 시인이자 음유시인",
+        "pt": "Maior poeta e menestrel dos Noldor",
+        "ru": "Величайший поэт и менестрель нолдор",
+        "tr": "Noldor'un en büyük şairi ve ozanı",
+        "zh": "诺多族最伟大的诗人与吟游歌手"
+      }
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Fëanor and Nerdanel",
+        "de": "Feanor und Nerdanel",
+        "es": "Fëanor y Nerdanel",
+        "fr": "Fëanor et Nerdanel",
+        "it": "Fëanor e Nerdanel",
+        "ja": "フェアノールとネアダネル",
+        "ko": "페아노르와 네르다넬",
+        "pt": "Fëanor e Nerdanel",
+        "ru": "Феанор и Нерданель",
+        "tr": "Fëanor ve Nerdanel",
+        "zh": "费艾诺与诺丹妮尔"
+      },
+      "wiki": "feanor"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Foster sons Elrond and Elros",
+        "de": "Ziehsöhne Elrond und Elros",
+        "es": "Elrond y Elros, hijos adoptivos",
+        "fr": "Elrond et Elros, ses fils adoptifs",
+        "it": "Elrond ed Elros, figli adottivi",
+        "ja": "養子のエルロンドとエルロス",
+        "ko": "양자 엘론드와 엘로스",
+        "pt": "Elrond e Elros, filhos de criação",
+        "ru": "Приёмные сыновья Элронд и Элрос",
+        "tr": "Evlatlıkları Elrond ve Elros",
+        "zh": "养子埃尔隆德与埃尔洛斯"
+      },
+      "wiki": "elrond"
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Maglor's Gap in East Beleriand",
+        "de": "Maglors Lücke in Ost-Beleriand",
+        "es": "Brecha de Maglor, en Beleriand Oriental",
+        "fr": "Brèche de Maglor, Beleriand Oriental",
+        "it": "Breccia di Maglor, Beleriand Orientale",
+        "ja": "東ベレリアンドのマグロールの山間",
+        "ko": "동벨레리안드의 마글로르관문",
+        "pt": "Brecha de Maglor, em Beleriand Oriental",
+        "ru": "Брешь Маглора в Восточном Белерианде",
+        "tr": "Doğu Beleriand'daki Maglor Gediği",
+        "zh": "东贝烈瑞安德的玛格洛尔豁口"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Wandered the shores, singing laments",
+        "de": "Zog an den Küsten umher und sang Klagen",
+        "es": "Vagó por las costas cantando lamentos",
+        "fr": "Erra sur les rivages, chantant sa peine",
+        "it": "Vagò lungo le rive cantando lamenti",
+        "ja": "嘆きの歌を歌いつつ岸辺をさすらった",
+        "ko": "비가를 부르며 바닷가를 떠돎",
+        "pt": "Vagou pelas praias, cantando lamentos",
+        "ru": "Бродил по берегу моря с песнями скорби",
+        "tr": "Kıyılarda ağıtlar söyleyerek dolaştı",
+        "zh": "在海岸边流浪，吟唱哀歌"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Maglor swears the Oath of Fëanor with his father and his six brothers",
+        "de": "Maglor schwört mit seinem Vater und seinen sechs Brüdern Feanors Eid",
+        "es": "Maglor pronuncia el Juramento de Fëanor con su padre y sus seis hermanos",
+        "fr": "Maglor prête le Serment de Fëanor avec son père et ses six frères",
+        "it": "Maglor pronuncia il Giuramento di Fëanor con il padre e i sei fratelli",
+        "ja": "マグロールが父と六人の兄弟とともに、フェアノールの誓言を立てる",
+        "ko": "마글로르가 아버지와 여섯 형제와 함께 페아노르의 맹세를 한다",
+        "pt": "Maglor faz o Juramento de Fëanor com o pai e os seis irmãos",
+        "ru": "Маглор вместе с отцом и шестью братьями приносит Клятву Феанора",
+        "tr": "Maglor, babası ve altı kardeşiyle birlikte Fëanor'un Yemini'ni eder",
+        "zh": "玛格洛尔与父亲和六个兄弟一同立下费艾诺的誓言"
+      }
+    },
+    {
+      "text": {
+        "en": "Maglor fights in the Kinslaying at Alqualondë and later laments it in the Noldolantë",
+        "de": "Maglor kämpft beim Sippenmord von Alqualonde und beklagt ihn später in der Noldolante",
+        "es": "Maglor combate en la Matanza de los Hermanos en Alqualondë y más tarde la llora en el Noldolantë",
+        "fr": "Maglor combat lors du Massacre Fratricide d'Alqualondë, qu'il pleurera plus tard dans la Noldolantë",
+        "it": "Maglor combatte nel Fratricidio di Alqualondë, che in seguito piange nella Noldolantë",
+        "ja": "マグロールがアルクウァロンデの同族殺害で戦い、のちにそれを『ノルドランテ』に歌って嘆く",
+        "ko": "마글로르가 알쿠알론데의 동족살해에서 싸우고, 훗날 「놀돌란테」로 이를 애도한다",
+        "pt": "Maglor luta no Fratricídio de Alqualondë e mais tarde o lamenta na Noldolantë",
+        "ru": "Маглор участвует в Братоубийстве в Альквалондэ, а позже оплакивает его в «Нолдолантэ»",
+        "tr": "Maglor, Alqualondë Akraba Kıyımı'nda savaşır, sonradan Noldolantë'de bu kıyıma ağıt yakar",
+        "zh": "玛格洛尔参与澳阔泷迪的亲族残杀，日后作《诺多兰提》哀悼此事"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Glaurung overruns Maglor's Gap, and Maglor flees to Maedhros at Himring",
+        "de": "Glaurung überrennt Maglors Lücke, und Maglor flieht zu Maedhros nach Himring",
+        "es": "Glaurung arrasa la Brecha de Maglor, y Maglor huye a Himring, junto a Maedhros",
+        "fr": "Glaurung déferle sur la Brèche de Maglor, et Maglor se réfugie auprès de Maedhros à Himring",
+        "it": "Glaurung travolge la Breccia di Maglor, e Maglor si rifugia da Maedhros a Himring",
+        "ja": "グラウルングがマグロールの山間を蹂躙し、マグロールはヒムリングのマイズロスのもとへ逃れる",
+        "ko": "글라우룽이 마글로르관문을 휩쓸자 마글로르가 힘링의 마에드로스에게 피신한다",
+        "pt": "Glaurung invade a Brecha de Maglor, e Maglor foge para junto de Maedhros, em Himring",
+        "ru": "Глаурунг захватывает Брешь Маглора, и Маглор бежит к Маэдросу на Химринг",
+        "tr": "Glaurung, Maglor Gediği'ni istila eder; Maglor Himring'e, Maedhros'un yanına kaçar",
+        "zh": "格劳龙横扫玛格洛尔豁口，玛格洛尔逃往希姆凛投奔迈兹洛斯"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Maglor slays the traitor Uldor in the Nirnaeth Arnoediad",
+        "de": "Maglor erschlägt in der Nirnaeth Arnoediad den Verräter Uldor",
+        "es": "Maglor mata al traidor Uldor en la Nirnaeth Arnoediad",
+        "fr": "Maglor tue le traître Uldor à la Nirnaeth Arnoediad",
+        "it": "Maglor uccide il traditore Uldor nella Nirnaeth Arnoediad",
+        "ja": "マグロールがニルナイス・アルノイディアドで裏切り者ウルドールを討つ",
+        "ko": "마글로르가 니르나에스 아르노에디아드에서 배신자 울도르를 벤다",
+        "pt": "Maglor mata o traidor Uldor na Nirnaeth Arnoediad",
+        "ru": "Маглор убивает предателя Ульдора в Нирнаэт Арноэдиад",
+        "tr": "Maglor, Nirnaeth Arnoediad'da hain Uldor'u öldürür",
+        "zh": "玛格洛尔在尼尔耐斯·阿诺迪亚德中斩杀叛徒乌多"
+      }
+    },
+    {
+      "when": "FA 538",
+      "text": {
+        "en": "Maglor and his brothers attack the Havens of Sirion, but Elwing escapes with the Silmaril",
+        "de": "Maglor und seine Brüder greifen die Häfen des Sirion an, doch Elwing entkommt mit dem Silmaril",
+        "es": "Maglor y sus hermanos atacan los Puertos del Sirion, pero Elwing escapa con el Silmaril",
+        "fr": "Maglor et ses frères attaquent les Havres du Sirion, mais Elwing s'échappe avec le Silmaril",
+        "it": "Maglor e i fratelli attaccano i Porti del Sirion, ma Elwing fugge con il Silmaril",
+        "ja": "マグロールと兄弟がシリオンの港を襲うが、エルウィングはシルマリルを持って逃れる",
+        "ko": "마글로르와 형제들이 시리온 항구를 공격하나, 엘윙이 실마릴을 가지고 탈출한다",
+        "pt": "Maglor e os irmãos atacam os Portos do Sirion, mas Elwing escapa com a Silmaril",
+        "ru": "Маглор с братьями нападает на Гавани Сириона, но Эльвинг ускользает с Сильмариллом",
+        "tr": "Maglor ile kardeşleri Sirion Limanları'na saldırır ama Elwing, Silmaril'le birlikte kaçar",
+        "zh": "玛格洛尔与兄弟们袭击西瑞安港，埃尔汶却带着精灵宝钻逃脱"
+      }
+    },
+    {
+      "text": {
+        "en": "Maglor takes pity on young Elrond and Elros and raises them as his own",
+        "de": "Maglor hat Mitleid mit den Knaben Elrond und Elros und zieht sie wie eigene Söhne auf",
+        "es": "Maglor se apiada de los pequeños Elrond y Elros y los cría como si fueran hijos suyos",
+        "fr": "Maglor prend en pitié les jeunes Elrond et Elros et les élève comme ses propres fils",
+        "it": "Maglor ha pietà dei piccoli Elrond ed Elros e li alleva come figli suoi",
+        "ja": "マグロールが幼いエルロンドとエルロスを哀れみ、わが子として育てる",
+        "ko": "마글로르가 어린 엘론드와 엘로스를 가엾게 여겨 친자식처럼 기른다",
+        "pt": "Maglor se compadece dos pequenos Elrond e Elros e os cria como filhos",
+        "ru": "Маглор проникается жалостью к юным Элронду и Элросу и растит их как родных сыновей",
+        "tr": "Maglor, küçük Elrond ile Elros'a acır ve onları kendi çocukları gibi büyütür",
+        "zh": "玛格洛尔怜悯年幼的埃尔隆德与埃尔洛斯，将他们视如己出，抚养长大"
+      }
+    },
+    {
+      "text": {
+        "en": "Maglor and Maedhros steal the last two Silmarils after the War of Wrath",
+        "de": "Nach dem Krieg des Zorns stehlen Maglor und Maedhros die letzten beiden Silmaril",
+        "es": "Maglor y Maedhros roban los dos últimos Silmarils tras la Guerra de la Cólera",
+        "fr": "Maglor et Maedhros volent les deux derniers Silmarils après la Guerre de la Colère",
+        "it": "Maglor e Maedhros rubano gli ultimi due Silmaril dopo la Guerra d'Ira",
+        "ja": "怒りの戦いののち、マグロールとマイズロスが最後の二つのシルマリルを盗み出す",
+        "ko": "분노의 전쟁이 끝난 뒤 마글로르와 마에드로스가 마지막 두 실마릴을 훔친다",
+        "pt": "Maglor e Maedhros roubam as duas últimas Silmarils após a Guerra da Ira",
+        "ru": "После Войны Гнева Маглор и Маэдрос похищают два последних Сильмарилла",
+        "tr": "Gazap Savaşı'ndan sonra Maglor ile Maedhros son iki Silmaril'i çalar",
+        "zh": "愤怒之战结束后，玛格洛尔与迈兹洛斯盗走最后两颗精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Burned by his Silmaril, Maglor casts it into the sea and wanders the shores singing",
+        "de": "Von seinem Silmaril verbrannt, wirft Maglor ihn ins Meer und wandert singend an den Küsten umher",
+        "es": "Abrasado por su Silmaril, Maglor lo arroja al mar y vaga cantando por las costas",
+        "fr": "Brûlé par son Silmaril, Maglor le jette à la mer et erre en chantant le long des rivages",
+        "it": "Ustionato dal suo Silmaril, Maglor lo getta in mare e vaga cantando lungo le rive",
+        "ja": "シルマリルに焼かれたマグロールが、それを海に投げ捨て、歌いながら岸辺をさすらう",
+        "ko": "실마릴에 손을 덴 마글로르가 보석을 바다에 던지고 노래하며 바닷가를 떠돈다",
+        "pt": "Queimado por sua Silmaril, Maglor a lança ao mar e vaga pelas praias, cantando",
+        "ru": "Сильмарилл обжигает Маглора, и тот бросает его в море, а сам с песнями скитается по берегам",
+        "tr": "Silmaril'i elini yakınca Maglor onu denize atar ve şarkılar söyleyerek kıyılarda dolaşır",
+        "zh": "玛格洛尔被精灵宝钻灼伤，将它抛入大海，从此在海岸边流浪歌唱"
+      }
+    }
+  ]
+}

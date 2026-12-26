@@ -1,4 +1,4 @@
-![](grimaWormtongue/1.jpg)
+![Gríma Língua de Cobra, o conselheiro traiçoeiro do Rei Théoden (filme)](grimaWormtongue/1.jpg)
 
 > *"Láthspell é o nome que lhe dou, Más Notícias; e más notícias são maus hóspedes, como dizem."*
 >> \- Gríma, a Gandalf no salão de Meduseld, em As Duas Torres

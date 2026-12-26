@@ -1,4 +1,4 @@
-![](dale/1.jpg)
+![La Compagnia di Thorin contempla le rovine di Dale (film)](dale/1.jpg)
 
 > *"Le campane suonavano nella valle / E gli uomini alzavano pallidi volti"*
 >> \- I Nani di Thorin, che cantano per Bilbo a Casa Baggins in Lo Hobbit

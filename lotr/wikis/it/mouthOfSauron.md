@@ -1,4 +1,4 @@
-![](mouthOfSauron/1.jpg)
+![La Bocca di Sauron, con gli occhi nascosti sotto l'alto elmo (film)](mouthOfSauron/1.jpg)
 
 > *"Io sono la Bocca di Sauron."*
 >> \- La Bocca di Sauron, come si presenta egli stesso nel capitolo sul Cancello Nero, ne Il ritorno del re

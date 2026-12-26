@@ -1,4 +1,4 @@
-![](mahtan/1.jpg)
+![Círdan and Mahtan, two of the few bearded Elves](mahtan/1.jpg)
 
 <53>**Mahtan** was a renowned Ñoldorin metallurgist of Aman and the father of Nerdanel, the wife of Fëanor.
 

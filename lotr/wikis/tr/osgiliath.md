@@ -1,4 +1,4 @@
-![](osgiliath/1.jpg)
+![Osgiliath harabelerinde Gondor askerleri, çok geride Minas Tirith (film)](osgiliath/1.jpg)
 
 > *"Başlıca şehirleri Osgiliath'tı, Yıldızlar Hisarı"*
 >> \- Elrond, Ayrıkvadi'deki Divan'a hitaben, Yüzük Kardeşliği'nde
@@ -83,7 +83,7 @@
 
 <53>Elendil'in halkı, Númenor'dan yedi palantír kurtarmıştı; bu taşlar uzaktaki şeyleri gösterir, kullananların zihinden zihne konuşmasını sağlardı. Osgiliath'ta, Yıldızlar Kubbesi'nin altında saklanan taş hepsinin başıydı. Tek bir adamın kaldıramayacağı kadar ağırdı ve diğer taşlar arasındaki görüşmeleri izleyebilen tek taş oydu.
 
-![](pippin/5.jpg)
+![Saruman, içinde Sauron'un Gözü yanan palantírin üzerine elini uzatırken (film)](pippin/5.jpg)
 
 #### Saruman, yedi görü taşından biri olan bir palantírle (film)
 

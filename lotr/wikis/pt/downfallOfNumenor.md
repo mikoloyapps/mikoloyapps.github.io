@@ -1,4 +1,4 @@
-![](downfallOfNumenor/1.jpg)
+![A grande onda quebra sobre Númenor (série)](downfallOfNumenor/1.jpg)
 
 > *"a grande onda escura erguendo-se sobre as terras verdes e por cima das colinas"*
 >> \- Faramir, a Éowyn, nas muralhas de Minas Tirith, em O Retorno do Rei
@@ -48,7 +48,7 @@
 
 ## **A Onda**
 
-![](valinor/2.jpg)
+![As alturas de Valinor acima das nuvens](valinor/2.jpg)
 
 #### As alturas das Terras Imortais acima das nuvens
 

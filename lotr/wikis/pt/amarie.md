@@ -1,4 +1,4 @@
-![](amarie/1.jpg)
+![Amarië, dos Vanyar, diante das montanhas de Aman](amarie/1.jpg)
 
 <53>**Amarië** era uma elfa vanyarin de Valinor, em Aman.
 

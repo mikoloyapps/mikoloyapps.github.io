@@ -1,4 +1,4 @@
-![](moria/1.jpg)
+![Des gardes nains mènent Elrond dans la cité florissante de Khazad-dûm (série)](moria/1.jpg)
 
 > *« ils creusèrent trop avidement et trop profond, et ils dérangèrent ce qui les fit fuir »*
 >> \- Gandalf, à la Communauté, dans les salles de la Moria (*La Communauté de l'Anneau*)
@@ -34,7 +34,7 @@
 
 ## **Le Fléau de Durin**
 
-![](moria/4.jpg)
+![Le Fléau de Durin, Balrog de la Moria, rugit dans le feu et la fumée (série)](moria/4.jpg)
 
 #### Le Balrog s'éveille au plus profond des mines
 

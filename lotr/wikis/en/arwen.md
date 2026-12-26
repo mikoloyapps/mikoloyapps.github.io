@@ -1,4 +1,4 @@
-![](arwen/1.jpg)
+![Arwen and Aragorn kiss by night in Rivendell (film)](arwen/1.jpg)
 
 >*"For I am the daughter of Elrond. I shall not go with him now when he departs to the Havens: for mine is the choice of Lúthien, and as she so have I chosen, both the sweet and the bitter."*
 >> \- The Return of the King
@@ -58,7 +58,7 @@
 
 <53>Arwen was the youngest child of Elrond and Celebrían; her elder brothers were the twins Elladan and Elrohir. Through her father, she was the granddaughter of Eärendil the Mariner (the second of the Half-elven), great-granddaughter of Tuor of Gondolin, and therefore a direct descendant of the ancient House of Hador. Arwen was also a descendant of High King Turgon of the Ñoldor through her great-grandmother, Idril. Through her mother, she was the granddaughter of the Lady Galadriel and the great-granddaughter of Finarfin. Éomer of Rohan said that the Lady Arwen was more fair than the Lady Galadriel of Lórien, but Gimli son of Glóin thought differently. Through both of her parents Arwen was a direct descendant of the ancient Elven House of Finwë. Furthermore, Arwen was a descendant of Beren and Lúthien Tinúviel, whose story resembled hers. Indeed, Arwen was held to be the reappearance in likeness of her ancestress Lúthien, fairest of all the Elves, who was called Nightingale (Tinúviel).
 
-![](arwen/5.jpg)
+![Arwen on the ride through the woods (film)](arwen/5.jpg)
 
 <53>Arwen was a very distant relative of her husband Aragorn. Aragorn's ancestor, Elros Tar-Minyatur, the first King of Númenor, was her father Elrond's brother, who chose to live as a man rather than one of the Eldar. This means that Aragorn also has very distant Elvish ancestry. Elros died in SA 442, some 3240 years before Arwen was born.
 

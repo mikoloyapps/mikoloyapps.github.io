@@ -1,0 +1,184 @@
+{
+  "sentence": {
+    "en": "Eöl, the Dark Elf of Nan Elmoth, forged two black swords from a meteorite and killed his wife with a poisoned javelin meant for their son.",
+    "de": "Eol, der Dunkelelb von Nan Elmoth, schmiedete aus einem Meteoriten zwei schwarze Schwerter und tötete seine Frau mit einem vergifteten Wurfspeer, der dem gemeinsamen Sohn galt.",
+    "es": "Eöl, el Elfo Oscuro de Nan Elmoth, forjó dos espadas negras con el hierro de un meteorito y mató a su esposa con una jabalina envenenada destinada al hijo de ambos.",
+    "fr": "Eöl, l'Elfe Sombre de Nan Elmoth, forgea deux épées noires dans le fer d'une météorite et tua sa femme d'un javelot empoisonné destiné à leur fils.",
+    "it": "Eöl, l'Elfo Scuro di Nan Elmoth, forgiò due spade nere da un meteorite e uccise la moglie con un giavellotto avvelenato destinato al loro figlio.",
+    "ja": "ナン・エルモスの暗闇のエルフ、エオルは、隕鉄から二振りの黒い剣を鍛え、息子を狙った毒の投げ槍で妻を死なせた。",
+    "ko": "난 엘모스의 어둠의 요정 에올은 운석으로 검은 검 두 자루를 벼렸고, 아들을 노린 독 묻은 투창으로 아내를 죽이고 말았다.",
+    "pt": "Eöl, o elfo escuro de Nan Elmoth, forjou duas espadas negras a partir de um meteorito e matou a esposa com um dardo envenenado destinado ao filho deles.",
+    "ru": "Эол, тёмный эльф из Нан Эльмота, выковал из метеорита два чёрных меча и убил жену отравленным дротиком, предназначенным их сыну.",
+    "tr": "Nan Elmoth'un Kara Elf'i Eöl, bir göktaşından iki kara kılıç dövdü ve oğullarına fırlattığı zehirli ciritle karısını öldürdü.",
+    "zh": "南埃尔莫斯的黑暗精灵埃欧尔用陨铁铸成两把黑剑，又掷出一支淬毒的标枪，本想刺死儿子，却夺去了妻子的性命。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "text": {
+        "en": "Sinda of Nan Elmoth in Beleriand",
+        "de": "Sinda aus Nan Elmoth in Beleriand",
+        "es": "Sinda de Nan Elmoth, en Beleriand",
+        "fr": "Sinda de Nan Elmoth, au Beleriand",
+        "it": "Sinda di Nan Elmoth, nel Beleriand",
+        "ja": "ベレリアンドのナン・エルモスのシンダ",
+        "ko": "벨레리안드 난 엘모스의 신다",
+        "pt": "Sinda de Nan Elmoth, em Beleriand",
+        "ru": "Синда из Нан Эльмота в Белерианде",
+        "tr": "Beleriand'daki Nan Elmoth'tan bir Sinda",
+        "zh": "贝烈瑞安德南埃尔莫斯的辛达精灵"
+      },
+      "wiki": "sindar"
+    },
+    {
+      "label": "made",
+      "text": {
+        "en": "Anglachel, Anguirel and black galvorn",
+        "de": "Anglachel, Anguirel, schwarzes Galvorn",
+        "es": "Anglachel, Anguirel y el negro galvorn",
+        "fr": "Anglachel, Anguirel et le galvorn noir",
+        "it": "Anglachel, Anguirel e il nero galvorn",
+        "ja": "アングラヘル、アングイレル、ガルヴォルン",
+        "ko": "앙글라켈, 앙구이렐, 검은 갈보른",
+        "pt": "Anglachel, Anguirel e o galvorn negro",
+        "ru": "Англахель, Ангуирель и чёрный галворн",
+        "tr": "Anglachel, Anguirel ve kara galvorn",
+        "zh": "安格拉赫尔、安格微瑞尔与黑色的加尔沃恩"
+      }
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Aredhel, sister of King Turgon",
+        "de": "Aredhel, Schwester König Turgons",
+        "es": "Aredhel, hermana del rey Turgon",
+        "fr": "Aredhel, sœur du roi Turgon",
+        "it": "Aredhel, sorella di re Turgon",
+        "ja": "トゥアゴン王の妹アレゼル",
+        "ko": "투르곤 왕의 누이 아레델",
+        "pt": "Aredhel, irmã do rei Turgon",
+        "ru": "Арэдель, сестра короля Тургона",
+        "tr": "Aredhel, Kral Turgon'un kız kardeşi",
+        "zh": "阿瑞蒂尔，图尔巩王的妹妹"
+      },
+      "wiki": "aredhel"
+    },
+    {
+      "label": "son",
+      "wiki": "maeglin"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Cast from the Caragdûr in Gondolin",
+        "de": "Vom Caragdûr in Gondolin gestürzt",
+        "es": "Arrojado desde el Caragdûr, en Gondolin",
+        "fr": "Précipité du Caragdûr, à Gondolin",
+        "it": "Gettato dal Caragdûr a Gondolin",
+        "ja": "ゴンドリンのカラグドゥアから落とされる",
+        "ko": "곤돌린의 카라그두르에서 내던져짐",
+        "pt": "Lançado do Caragdûr, em Gondolin",
+        "ru": "Сброшен с Карагдура в Гондолине",
+        "tr": "Gondolin'de Caragdûr'dan aşağı atıldı",
+        "zh": "在刚多林被抛下卡拉格杜尔"
+      },
+      "wiki": "gondolin"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Eöl gives the sword Anglachel to Thingol as tribute for living in Nan Elmoth",
+        "de": "Eol gibt Thingol das Schwert Anglachel als Zins dafür, dass er in Nan Elmoth wohnen darf",
+        "es": "Eöl entrega a Thingol la espada Anglachel como tributo por vivir en Nan Elmoth",
+        "fr": "Eöl donne l'épée Anglachel à Thingol en tribut pour pouvoir demeurer à Nan Elmoth",
+        "it": "Eöl dona a Thingol la spada Anglachel come tributo per poter vivere a Nan Elmoth",
+        "ja": "エオルがナン・エルモスに住む代償として、剣アングラヘルをシンゴルに献上する",
+        "ko": "에올이 난 엘모스에 사는 대가로 싱골에게 검 앙글라켈을 바친다",
+        "pt": "Eöl dá a espada Anglachel a Thingol como tributo por viver em Nan Elmoth",
+        "ru": "Эол отдаёт Тинголу меч Англахель как плату за право жить в Нан Эльмоте",
+        "tr": "Eöl, Nan Elmoth'ta yaşamasının bedeli olarak Anglachel kılıcını Thingol'e verir",
+        "zh": "埃欧尔将宝剑安格拉赫尔献给辛葛，作为定居南埃尔莫斯的贡礼"
+      }
+    },
+    {
+      "text": {
+        "en": "Eöl's enchantments lead Aredhel through the dark woods to his halls, and he marries her",
+        "de": "Eols Zauber lenken Aredhel durch den dunklen Wald zu seinen Hallen, und er nimmt sie zur Frau",
+        "es": "Los encantamientos de Eöl guían a Aredhel por los bosques oscuros hasta su morada, y él la desposa",
+        "fr": "Par ses enchantements, Eöl attire Aredhel à travers les bois obscurs jusqu'à sa demeure et l'épouse",
+        "it": "Gli incantesimi di Eöl attirano Aredhel per i boschi oscuri fino alla sua dimora, ed egli la sposa",
+        "ja": "エオルの魔法がアレゼルを暗い森の奥の館へと導き、エオルは彼女を妻とする",
+        "ko": "에올의 마법에 이끌려 아레델이 어두운 숲을 지나 그의 집에 이르고, 에올은 그녀와 결혼한다",
+        "pt": "Com encantamentos, Eöl atrai Aredhel pela mata escura até seus salões e a toma por esposa",
+        "ru": "Чары Эола ведут Арэдель через тёмный лес к его чертогам, и он берёт её в жёны",
+        "tr": "Eöl, büyüleriyle Aredhel'i karanlık ormanın içinden kendi konağına çeker ve onunla evlenir",
+        "zh": "埃欧尔施展魔法，引阿瑞蒂尔穿过幽暗的森林来到他的殿堂，并娶她为妻"
+      }
+    },
+    {
+      "when": "FA 320",
+      "text": {
+        "en": "Aredhel bears Eöl a son, Maeglin, in Nan Elmoth",
+        "de": "Aredhel schenkt Eol in Nan Elmoth einen Sohn, Maeglin",
+        "es": "Aredhel da a Eöl un hijo, Maeglin, en Nan Elmoth",
+        "fr": "Aredhel donne à Eöl un fils, Maeglin, à Nan Elmoth",
+        "it": "A Nan Elmoth Aredhel dà a Eöl un figlio, Maeglin",
+        "ja": "アレゼルがナン・エルモスでエオルの息子マイグリンを産む",
+        "ko": "아레델이 난 엘모스에서 에올의 아들 마에글린을 낳는다",
+        "pt": "Aredhel dá a Eöl um filho, Maeglin, em Nan Elmoth",
+        "ru": "В Нан Эльмоте Арэдель рожает Эолу сына, Маэглина",
+        "tr": "Aredhel, Nan Elmoth'ta Eöl'e bir oğul doğurur: Maeglin",
+        "zh": "阿瑞蒂尔在南埃尔莫斯为埃欧尔生下一子，名叫迈格林"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Aredhel and Maeglin flee to Gondolin with the sword Anguirel while Eöl feasts in Nogrod",
+        "de": "Während Eol in Nogrod feiert, fliehen Aredhel und Maeglin mit dem Schwert Anguirel nach Gondolin",
+        "es": "Aredhel y Maeglin huyen a Gondolin con la espada Anguirel mientras Eöl asiste a un festín en Nogrod",
+        "fr": "Aredhel et Maeglin s'enfuient à Gondolin avec l'épée Anguirel pendant qu'Eöl festoie à Nogrod",
+        "it": "Aredhel e Maeglin fuggono a Gondolin con la spada Anguirel mentre Eöl banchetta a Nogrod",
+        "ja": "エオルがノグロドの宴に出ている間に、アレゼルとマイグリンが剣アングイレルを携えゴンドリンへ逃れる",
+        "ko": "에올이 노그로드의 연회에 간 사이 아레델과 마에글린이 검 앙구이렐을 들고 곤돌린으로 달아난다",
+        "pt": "Aredhel e Maeglin fogem para Gondolin com a espada Anguirel enquanto Eöl se banqueteia em Nogrod",
+        "ru": "Арэдель и Маэглин бегут в Гондолин с мечом Ангуирель, пока Эол пирует в Ногроде",
+        "tr": "Eöl Nogrod'da şölendeyken Aredhel ile Maeglin, Anguirel kılıcını alıp Gondolin'e kaçar",
+        "zh": "阿瑞蒂尔与迈格林趁埃欧尔在诺格罗德赴宴，带着宝剑安格微瑞尔逃往刚多林"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Forbidden to leave Gondolin, Eöl hurls a poisoned javelin at Maeglin, but strikes Aredhel, who dies",
+        "de": "In Gondolin festgehalten, schleudert Eol einen Giftspeer auf Maeglin, trifft aber Aredhel, und sie stirbt",
+        "es": "Eöl, a quien prohíben salir de Gondolin, lanza una jabalina envenenada a Maeglin, pero mata a Aredhel",
+        "fr": "Sommé de rester à Gondolin, Eöl lance un javelot empoisonné sur Maeglin, mais touche Aredhel, qui meurt",
+        "it": "Trattenuto a Gondolin, Eöl scaglia contro Maeglin un giavellotto avvelenato, ma colpisce a morte Aredhel",
+        "ja": "ゴンドリンを去ることを禁じられたエオルがマイグリンに毒槍を投げるが、アレゼルに当たって死なせる",
+        "ko": "곤돌린을 떠나지 못하게 된 에올이 마에글린에게 독 묻은 투창을 던지나, 아레델이 맞아 숨진다",
+        "pt": "Proibido de sair de Gondolin, Eöl lança um dardo envenenado contra Maeglin, mas atinge Aredhel, que morre",
+        "ru": "Эол, которому запрещено покидать Гондолин, мечет в Маэглина отравленный дротик, но смертельно ранит Арэдель",
+        "tr": "Gondolin'den ayrılması yasaklanan Eöl, Maeglin'e zehirli bir cirit fırlatır, ama Aredhel'i vurup öldürür",
+        "zh": "埃欧尔被禁止离开刚多林，向迈格林掷出淬毒的标枪，却击中阿瑞蒂尔，致她身亡"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Eöl curses Maeglin and is cast from the Caragdûr to his death",
+        "de": "Eol verflucht Maeglin und wird vom Caragdûr in den Tod gestürzt",
+        "es": "Eöl maldice a Maeglin y muere arrojado desde el Caragdûr",
+        "fr": "Eöl maudit Maeglin et meurt, précipité du haut du Caragdûr",
+        "it": "Eöl maledice Maeglin e muore gettato dal Caragdûr",
+        "ja": "エオルがマイグリンを呪い、カラグドゥアから投げ落とされて死ぬ",
+        "ko": "에올이 마에글린을 저주하고 카라그두르에서 내던져져 죽는다",
+        "pt": "Eöl amaldiçoa Maeglin e é lançado do Caragdûr para a morte",
+        "ru": "Эол проклинает Маэглина и гибнет, сброшенный с Карагдура",
+        "tr": "Eöl, Maeglin'i lanetler ve Caragdûr'dan atılarak öldürülür",
+        "zh": "埃欧尔诅咒迈格林，随后被抛下卡拉格杜尔摔死"
+      }
+    }
+  ]
+}

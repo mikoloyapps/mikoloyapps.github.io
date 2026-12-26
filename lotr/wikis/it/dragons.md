@@ -1,4 +1,4 @@
-![](dragons/6.jpg)
+![Smaug incendia Pontelagolungo dall'alto (film)](dragons/6.jpg)
 
 > *"Uccido dove voglio e nessuno osa resistermi."*
 >> \- Smaug a Bilbo, dentro la Montagna Solitaria, in Lo Hobbit

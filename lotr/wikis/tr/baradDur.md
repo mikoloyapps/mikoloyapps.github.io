@@ -1,4 +1,4 @@
-![](mordor/4.jpg)
+![Püsküren Hüküm Dağı'nın yanında, Sauron'un Gözü'yle Barad-dûr (film)](mordor/4.jpg)
 
 > *"Barad-dûr, Sauron'un Kalesi. Bütün umudunu yitirdi."*
 >> \- Anlatıcı, Frodo'nun Amon Hen'den gördükleri üzerine, Yüzük Kardeşliği
@@ -73,7 +73,7 @@
 
 <53>Kalenin yükseklerinde, Hüküm Dağı'ndaki kapıya bakan Göz'ün Penceresi vardı. Kitapta Göz, hem Sauron'un orklarının taşıdığı armadır hem de onun durmadan arayan iradesi. Frodo bu iradeyi Amon Hen'de, Yüzük'ü taktığında, kuledeki bir şey uyanıp ona doğru uzanınca hisseder. Sauron'un kendisinin ise bir bedeni vardır. Onunla karşılaşmış olan Gollum, Kara El'de yalnızca dört parmak bulunduğunu hatırlar; demek ki Isildur'un verdiği zarar hiçbir zaman giderilememiştir.
 
-![](pippin/5.jpg)
+![Saruman, içinde Sauron'un Gözü yanan palantírin üzerine elini uzatırken (film)](pippin/5.jpg)
 
 #### Sauron'un, kulesinden konuşmak için kullandığı palantír (film)
 

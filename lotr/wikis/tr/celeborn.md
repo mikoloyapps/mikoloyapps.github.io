@@ -1,4 +1,4 @@
-![](celeborn/1.jpg)
+![Lothlórien Efendisi Celeborn, Caras Galadhon'un mavi ışığında (film)](celeborn/1.jpg)
 
 <53>**Celeborn**, Lothlórien Efendisi'ydi ve Altın Orman'ın Hanımı Galadriel'in kocasıydı. Üçüncü Çağ'ın sonunda Orta Dünya'daki en bilge elflerden biri olduğu söylenirdi.
 
@@ -55,7 +55,7 @@
 
 <53>Celeborn ile Galadriel'in kızı Celebrían, Ü.Ç. 109'da Elrond ile evlendi. Elrond ile Celebrían'ın üç çocuğu oldu: Ü.Ç. 130'da doğan ikiz oğulları Elladan ve Elrohir ile Ü.Ç. 241'de doğan kızları Arwen.
 
-![](celeborn/0.jpg)
+![Celeborn Gri Limanlar'da, Ölümsüz Topraklar'a gidecek geminin yanında (film)](celeborn/0.jpg)
 
 <53>Ü.Ç. 1050 civarında, aslında Sauron olan Ölüçağıran, Anduin'in Lothlórien'in karşısına düşen yakasında Dol Guldur kalesini kurdu. Celeborn ile Galadriel'in, Ölüçağıran'ı araştırmak ve Lothlórien'in güvenliğini sağlamak için Lothlórien'e döndükleri söylenir. Ancak bir süre sonra, muhtemelen Ayrıkvadi'ye gitmek üzere yeniden ayrıldılar. Lothlórien, Kral Amroth'un yönetiminde kaldı.
 

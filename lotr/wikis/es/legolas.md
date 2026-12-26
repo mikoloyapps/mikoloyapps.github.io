@@ -1,4 +1,4 @@
-![](legolas/1.jpg)
+![Legolas tensa el arco en plena batalla (película)](legolas/1.jpg)
 
 > *"No, el tiempo no se detiene nunca, pero el cambio y el crecimiento no son iguales en todas las cosas y lugares. Para los Elfos el mundo se mueve, y se mueve a la vez muy rápida y muy lentamente."*
 >> \- Legolas, hablando con Frodo en La Comunidad del Anillo

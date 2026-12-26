@@ -1,4 +1,4 @@
-![](theShire/1.jpg)
+![Der Bühl in Hobbingen, oben unter dem Baum Beutelsend (Filmkulisse)](theShire/1.jpg)
 
 > *„Ich würde das Auenland gern retten, wenn ich könnte“*
 >> \- Frodo zu Gandalf in Beutelsend, in „Die Gefährten“

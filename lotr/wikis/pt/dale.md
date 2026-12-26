@@ -1,4 +1,4 @@
-![](dale/1.jpg)
+![A comitiva de Thorin contempla as ruínas de Valle (filme)](dale/1.jpg)
 
 > *"Os sinos no vale a repicar, / E os homens, pálidos, a erguer o olhar"*
 >> \- Os anões de Thorin, cantando para Bilbo em Bolsão, em O Hobbit

@@ -1,4 +1,4 @@
-![](tomBombadil/1.jpg)
+![Tom Bombadil nas terras áridas de Rhûn (série)](tomBombadil/1.jpg)
 
 > *"Tom se lembra da primeira gota de chuva e da primeira bolota de carvalho."*
 >> \- Tom Bombadil, a Frodo e seus amigos, em sua casa, em A Sociedade do Anel
@@ -73,7 +73,7 @@
 
 ## **Chapéu, barba e botas amarelas**
 
-![](tomBombadil/7.jpg)
+![Fruta d'Ouro puxa Tom Bombadil pela barba para dentro da água](tomBombadil/7.jpg)
 
 #### Tom com seu casaco azul e suas botas amarelas
 

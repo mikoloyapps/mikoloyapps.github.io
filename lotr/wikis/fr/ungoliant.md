@@ -1,4 +1,4 @@
-![](ungoliant/1.jpg)
+![Ungoliant domine Morgoth, qui brandit les Silmarils étincelants](ungoliant/1.jpg)
 
 > *« Je te donnerai tout ce que ta convoitise pourra réclamer. Oui, des deux mains. »*
 >> \- Melkor, à Ungoliant en Avathar, dans Le Silmarillion

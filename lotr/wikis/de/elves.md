@@ -1,4 +1,4 @@
-![](elves/1.jpg)
+![Bruchtal, Zuflucht der Elben an den Wasserfällen seines verborgenen Tals](elves/1.jpg)
 
 <53>Die **Elben** waren die ersten und ältesten der Kinder Ilúvatars und galten als die schönsten und weisesten unter den irdischen Völkern Ardas. Sie selbst nannten sich **Quendi**, weil sie bei ihrer Erschaffung die einzigen Lebewesen waren, von denen sie wussten, dass sie sprachen.
 

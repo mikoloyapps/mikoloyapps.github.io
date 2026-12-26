@@ -1,4 +1,4 @@
-![](downfallOfNumenor/1.jpg)
+![Büyük dalga Númenor'un üzerine çöküyor (dizi)](downfallOfNumenor/1.jpg)
 
 > *"yeşil toprakların üzerine tırmanan, tepelerin üstünden aşan o koca kara dalga"*
 >> \- Faramir, Minas Tirith surlarında Éowyn'e, Kralın Dönüşü'nde
@@ -48,7 +48,7 @@
 
 ## **Dalga**
 
-![](valinor/2.jpg)
+![Bulutların üzerinde Valinor'un dorukları](valinor/2.jpg)
 
 #### Bulutların üzerinde Ölümsüz Topraklar'ın dorukları
 

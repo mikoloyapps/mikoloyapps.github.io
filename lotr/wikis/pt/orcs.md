@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Os Rohirrim investem contra os orcs que sitiam Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"A Sombra que os gerou só consegue arremedar, não consegue criar: não coisas novas de verdade, que sejam suas."*
 >> \- Frodo, a Sam, na Torre de Cirith Ungol, em O Retorno do Rei
@@ -36,7 +36,7 @@
 
 ## **Os soldados de Sauron**
 
-![](battleOfAzanulbizar/1.jpg)
+![Anão de machado erguido desafia os orcs diante de um grande portão de seu povo](battleOfAzanulbizar/1.jpg)
 
 #### Anões e orcs se enfrentam diante dos portões de Moria
 
@@ -48,7 +48,7 @@
 
 ## **A Guerra do Anel**
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai escalam a Muralha do Abismo com escadas no ataque noturno (filme)](battleOfTheHornburg/1.jpg)
 
 #### Os Uruk-hai atacam a muralha no Abismo de Helm (filme)
 

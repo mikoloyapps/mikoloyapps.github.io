@@ -1,4 +1,4 @@
-![](ringsOfPower/1.jpg)
+![Os Três Anéis dos elfos (série)](ringsOfPower/1.jpg)
 
 > *"Um Anel para a todos governar, Um Anel para encontrá-los"*
 >> \- Gandalf, recitando os versos do Anel para Frodo em Bolsão, em A Sociedade do Anel

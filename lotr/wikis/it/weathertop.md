@@ -1,4 +1,4 @@
-![](weathertop/1.jpg)
+![Le rovine di Amon Sûl su Colle Vento sotto un cielo cupo e tempestoso (film)](weathertop/1.jpg)
 
 > *"Questa era la grande torre di guardia di Amon Sûl. Riposeremo qui stanotte."*
 >> \- Grampasso agli Hobbit, in La Compagnia dell'Anello (film)

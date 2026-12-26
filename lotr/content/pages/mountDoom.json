@@ -1,0 +1,230 @@
+{
+  "sentence": {
+    "en": "Mount Doom is the volcano in Mordor where Sauron forged the One Ring; no other fire could unmake it, and at its brink even Frodo could not let go.",
+    "de": "Der Schicksalsberg ist der Vulkan in Mordor, in dem Sauron den Einen Ring schmiedete; nur sein Feuer konnte den Ring vernichten, doch am Abgrund vermochte selbst Frodo ihn nicht loszulassen.",
+    "es": "El Monte del Destino es el volcán de Mordor donde Sauron forjó el Anillo Único; ningún otro fuego podía destruirlo, y al borde del abismo ni siquiera Frodo fue capaz de soltarlo.",
+    "fr": "La Montagne du Destin est le volcan du Mordor où Sauron forgea l'Anneau Unique ; nul autre feu ne pouvait le détruire et, au bord de l'abîme, même Frodon ne put y renoncer.",
+    "it": "Monte Fato è il vulcano di Mordor dove Sauron forgiò l'Unico Anello: nessun altro fuoco poteva distruggerlo, e sull'orlo della voragine nemmeno Frodo riuscì a separarsene.",
+    "ja": "滅びの山は、サウロンが一つの指輪を鍛えたモルドールの火山である。指輪を滅ぼせる火はここにしかなく、その火口の縁では、フロドでさえ指輪を手放せなかった。",
+    "ko": "운명의 산은 사우론이 절대반지를 벼린 모르도르의 화산으로, 반지를 없앨 수 있는 불은 이곳뿐이었지만 그 불길 앞에서는 프로도마저 반지를 놓지 못했다.",
+    "pt": "A Montanha da Perdição é o vulcão de Mordor onde Sauron forjou o Um Anel; nenhum outro fogo poderia destruí-lo, e, à beira das chamas, nem mesmo Frodo conseguiu abrir mão dele.",
+    "ru": "Роковая гора — вулкан в Мордоре, где Саурон выковал Кольцо Всевластья; уничтожить его мог лишь этот огонь, но на краю бездны даже Фродо не смог с ним расстаться.",
+    "tr": "Hüküm Dağı, Sauron'un Tek Yüzük'ü dövdüğü, Mordor'daki yanardağdır; Yüzük'ü başka hiçbir ateş yok edemezdi, ama uçurumun kıyısında Frodo bile ondan vazgeçemedi.",
+    "zh": "末日山是魔多境内的火山，索隆在此铸成至尊戒；除了这里的烈火，世间再没有别的火能将它销毁，而站在烈火边缘，就连弗罗多也无法放手。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Plain of Gorgoroth in Mordor",
+        "de": "Ebene von Gorgoroth in Mordor",
+        "es": "Llanura de Gorgoroth, en Mordor",
+        "fr": "Plaine de Gorgoroth, au Mordor",
+        "it": "Piana di Gorgoroth, a Mordor",
+        "ja": "モルドールのゴルゴロス高原",
+        "ko": "모르도르의 고르고로스 평원",
+        "pt": "Planície de Gorgoroth, em Mordor",
+        "ru": "Равнина Горгорот в Мордоре",
+        "tr": "Mordor'daki Gorgoroth Ovası",
+        "zh": "魔多的戈埚洛斯平原"
+      },
+      "wiki": "mordor"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "The only fire that can unmake the Ring",
+        "de": "Einziges Feuer, das den Ring vernichtet",
+        "es": "El único fuego que destruye el Anillo",
+        "fr": "Seul feu capable de détruire l'Anneau",
+        "it": "L'unico fuoco che può disfare l'Anello",
+        "ja": "指輪を滅ぼせる唯一の火",
+        "ko": "반지를 없앨 수 있는 유일한 불",
+        "pt": "O único fogo capaz de destruir o Anel",
+        "ru": "Лишь её огонь может уничтожить Кольцо",
+        "tr": "Yüzük'ü yok edebilecek tek ateş",
+        "zh": "唯一能销毁魔戒的烈火"
+      },
+      "wiki": "oneRing"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Orodruin, Amon Amarth",
+        "de": "Orodruin, Amon Amarth",
+        "es": "Orodruin, Amon Amarth",
+        "fr": "Orodruin, Amon Amarth",
+        "it": "Orodruin, Amon Amarth",
+        "ja": "オロドルイン、アモン・アマルス",
+        "ko": "오로드루인, 아몬 아마르스",
+        "pt": "Orodruin, Amon Amarth",
+        "ru": "Ородруин, Амон Амарт",
+        "tr": "Orodruin, Amon Amarth",
+        "zh": "欧洛朱因、阿蒙阿马斯"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "A work of Melkor, says a late note",
+        "de": "Laut später Notiz ein Werk Melkors",
+        "es": "Obra de Melkor, según una nota tardía",
+        "fr": "Œuvre de Melkor, selon une note tardive",
+        "it": "Opera di Melkor, secondo una nota tarda",
+        "ja": "後年の覚書によればメルコールの造った山",
+        "ko": "후기 기록에 따르면 멜코르의 작품",
+        "pt": "Obra de Melkor, segundo nota tardia",
+        "ru": "Творение Мелькора (по поздней заметке)",
+        "tr": "Melkor'un eseri (geç tarihli bir not)",
+        "zh": "据一则晚期笔记，为米尔寇所造"
+      },
+      "wiki": "morgoth"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "About SA 1600 Sauron secretly forges the One Ring in the fire of Mount Doom",
+        "de": "Um 1600 Z. Z. schmiedet Sauron im Feuer des Schicksalsbergs heimlich den Einen Ring",
+        "es": "Hacia 1600 S. E., Sauron forja en secreto el Anillo Único en el fuego del Monte del Destino",
+        "fr": "Vers S.A. 1600, Sauron forge en secret l'Anneau Unique dans le feu de la Montagne du Destin",
+        "it": "Verso il 1600 S.E. Sauron forgia in segreto l'Unico Anello nel fuoco di Monte Fato",
+        "ja": "第二紀1600年頃、サウロンが滅びの山の火で密かに一つの指輪を鍛える",
+        "ko": "제2시대 1600년경 사우론이 운명의 산 불길로 절대반지를 몰래 벼린다",
+        "pt": "Por volta de 1600 S.E., Sauron forja em segredo o Um Anel no fogo da Montanha da Perdição",
+        "ru": "Около 1600 г. В. Э. Саурон тайно куёт Кольцо Всевластья в пламени Роковой горы",
+        "tr": "Sauron, İ.Ç. 1600 dolaylarında Hüküm Dağı'nın ateşinde Tek Yüzük'ü gizlice döver",
+        "zh": "第二纪元1600年前后，索隆在末日山的烈火中秘密铸造至尊戒"
+      }
+    },
+    {
+      "text": {
+        "en": "The mountain smokes again, and the people of Gondor, knowing Sauron is back, name it Mount Doom",
+        "de": "Der Berg raucht wieder, und die Menschen in Gondor, die um Saurons Rückkehr wissen, nennen ihn Schicksalsberg",
+        "es": "La montaña humea de nuevo y la gente de Gondor, que sabe del regreso de Sauron, la llama Monte del Destino",
+        "fr": "La montagne fume à nouveau ; sachant Sauron revenu, les gens du Gondor la nomment Montagne du Destin",
+        "it": "La montagna fuma di nuovo: la gente di Gondor capisce che Sauron è tornato e la chiama Monte Fato",
+        "ja": "山が再び煙を上げ、サウロンの帰還を悟ったゴンドールの人々が「滅びの山」と名づける",
+        "ko": "산이 다시 연기를 뿜자 사우론의 귀환을 안 곤도르 사람들이 운명의 산이라 이름 붙인다",
+        "pt": "A montanha torna a fumegar, e o povo de Gondor, ciente da volta de Sauron, a batiza de Montanha da Perdição",
+        "ru": "Гора вновь дымится; жители Гондора понимают, что Саурон вернулся, и называют её Роковой горой",
+        "tr": "Dağ yeniden tüter; Sauron'un döndüğünü anlayan Gondor halkı ona Hüküm Dağı adını verir",
+        "zh": "火山再度冒烟，刚铎人明白索隆已经归来，将它命名为末日山"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Isildur cuts the Ring from Sauron's hand on the slopes and refuses to throw it into the fire",
+        "de": "Isildur schneidet Sauron am Hang den Ring von der Hand und weigert sich, ihn ins Feuer zu werfen",
+        "es": "En las laderas, Isildur corta el Anillo de la mano de Sauron y se niega a arrojarlo al fuego",
+        "fr": "Sur ses pentes, Isildur tranche l'Anneau de la main de Sauron et refuse de le jeter au feu",
+        "it": "Sulle pendici Isildur taglia l'Anello dalla mano di Sauron e rifiuta di gettarlo nel fuoco",
+        "ja": "イシルドゥアが山腹でサウロンの手から指輪を切り取り、火に投じることを拒む",
+        "ko": "산비탈에서 이실두르가 사우론의 손에서 반지를 베어 내지만 불 속에 던지기를 거부한다",
+        "pt": "Nas encostas, Isildur corta o Anel da mão de Sauron e se recusa a lançá-lo ao fogo",
+        "ru": "На склоне горы Исилдур срезает Кольцо с руки Саурона и отказывается бросить его в огонь",
+        "tr": "Isildur dağın yamaçlarında Yüzük'ü Sauron'un elinden kesip alır, ama ateşe atmaya yanaşmaz",
+        "zh": "伊熙尔杜在山坡上从索隆手上斩下魔戒，却不肯把它投入火中"
+      }
+    },
+    {
+      "when": "TA 2954",
+      "text": {
+        "en": "Mount Doom bursts into flame again, and the last people of Ithilien flee across the Anduin",
+        "de": "Der Schicksalsberg bricht erneut in Flammen aus, und die letzten Bewohner Ithiliens fliehen über den Anduin",
+        "es": "El Monte del Destino estalla de nuevo en llamas y los últimos habitantes de Ithilien huyen cruzando el Anduin",
+        "fr": "La Montagne du Destin s'embrase de nouveau et les derniers habitants de l'Ithilien fuient par-delà l'Anduin",
+        "it": "Monte Fato torna a eruttare fiamme e gli ultimi abitanti dell'Ithilien fuggono oltre l'Anduin",
+        "ja": "滅びの山が再び火を噴き、イシリアンに残る最後の住民がアンドゥインを渡って逃れる",
+        "ko": "운명의 산이 다시 불길을 내뿜고, 이실리엔의 마지막 주민들이 안두인강을 건너 피난한다",
+        "pt": "A Montanha da Perdição irrompe de novo em chamas, e os últimos moradores de Ithilien cruzam o Anduin em fuga",
+        "ru": "Роковая гора вновь извергает пламя, и последние жители Итилиэна бегут за Андуин",
+        "tr": "Hüküm Dağı yeniden alev püskürür, Ithilien'de kalan son insanlar Anduin'in karşı yakasına kaçar",
+        "zh": "末日山再次喷发烈焰，伊希利恩最后的居民渡过安都因河逃离"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sauron drives the mountain's smoke over Gondor and Rohan to shield his Orcs from the sun",
+        "de": "Sauron treibt den Rauch des Berges über Gondor und Rohan, um seine Orks vor der Sonne zu schützen",
+        "es": "Sauron extiende el humo de la montaña sobre Gondor y Rohan para proteger del sol a sus orcos",
+        "fr": "Sauron pousse les fumées de la montagne sur le Gondor et le Rohan pour abriter ses Orques du soleil",
+        "it": "Sauron spinge i fumi del monte su Gondor e Rohan per riparare i suoi Orchi dal sole",
+        "ja": "サウロンが山の煙をゴンドールとローハンの空に広げ、オークを日の光から守る",
+        "ko": "사우론이 햇빛에서 오르크를 지키려고 산의 연기를 곤도르와 로한 하늘로 퍼뜨린다",
+        "pt": "Sauron espalha a fumaça da montanha sobre Gondor e Rohan para proteger seus orcs do sol",
+        "ru": "Саурон гонит дым горы на Гондор и Рохан, чтобы укрыть своих орков от солнца",
+        "tr": "Sauron, orklarını güneşten korumak için dağın dumanını Gondor ve Rohan'ın üzerine sürer",
+        "zh": "索隆驱使火山的浓烟笼罩刚铎和洛汗，为他的奥克遮蔽阳光"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam carries Frodo up the slope on his back and lets Gollum live",
+        "de": "Sam trägt Frodo auf dem Rücken den Hang hinauf und lässt Gollum am Leben",
+        "es": "Sam sube a Frodo a cuestas por la ladera y le perdona la vida a Gollum",
+        "fr": "Sam gravit la pente en portant Frodon sur son dos et laisse la vie sauve à Gollum",
+        "it": "Sam porta Frodo sulle spalle su per il pendio e risparmia la vita a Gollum",
+        "ja": "サムがフロドを背負って山腹を登り、ゴクリを殺さずに見逃す",
+        "ko": "샘이 프로도를 업고 산비탈을 오르고, 골룸의 목숨을 살려 준다",
+        "pt": "Sam carrega Frodo nas costas encosta acima e poupa a vida de Gollum",
+        "ru": "Сэм несёт Фродо на спине вверх по склону и оставляет Голлума в живых",
+        "tr": "Sam, Frodo'yu sırtında yamaçtan yukarı taşır ve Gollum'un canını bağışlar",
+        "zh": "山姆背着弗罗多爬上山坡，并饶了咕噜一命"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Frodo claims the Ring at the Crack of Doom, and Gollum bites it from his hand",
+        "de": "An den Schicksalsklüften beansprucht Frodo den Ring für sich, und Gollum beißt ihn ihm von der Hand",
+        "es": "Frodo reclama el Anillo en la Grieta del Destino y Gollum se lo arranca de la mano de un mordisco",
+        "fr": "À la Crevasse du Destin, Frodon revendique l'Anneau, et Gollum le lui arrache de la main d'un coup de dents",
+        "it": "Alla Voragine del Fato Frodo rivendica l'Anello, e Gollum glielo strappa dalla mano con un morso",
+        "ja": "フロドが滅びの罅裂で指輪を我がものと宣言し、ゴクリがその手から指輪を食いちぎる",
+        "ko": "운명의 틈에서 프로도가 반지를 자기 것이라 선언하자 골룸이 그 손에서 반지를 물어뜯어 낸다",
+        "pt": "Na Fenda da Perdição, Frodo toma o Anel para si, e Gollum o arranca de sua mão com uma mordida",
+        "ru": "Фродо у Роковой расселины объявляет Кольцо своим, но Голлум зубами срывает его с руки хоббита",
+        "tr": "Frodo, Hüküm Çatlağı'nda Yüzük'ü sahiplenir, Gollum ise Yüzük'ü onun elinden ısırıp koparır",
+        "zh": "弗罗多在末日裂罅宣布魔戒归自己所有，咕噜从他手上将它咬下"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum falls into the fire with the Ring, and the Dark Tower crumbles",
+        "de": "Gollum stürzt mit dem Ring ins Feuer, und der Dunkle Turm bricht zusammen",
+        "es": "Gollum cae al fuego con el Anillo y la Torre Oscura se derrumba",
+        "fr": "Gollum tombe dans le feu avec l'Anneau, et la Tour Sombre s'écroule",
+        "it": "Gollum precipita nel fuoco con l'Anello e la Torre Oscura crolla",
+        "ja": "ゴクリが指輪もろとも火の中に落ち、暗黒の塔が崩れ去る",
+        "ko": "골룸이 반지와 함께 불 속으로 떨어지고, 암흑의 탑이 무너져 내린다",
+        "pt": "Gollum cai no fogo com o Anel, e a Torre Escura desmorona",
+        "ru": "Голлум падает в огонь вместе с Кольцом, и Тёмная башня рушится",
+        "tr": "Gollum Yüzük'le birlikte ateşe düşer, Karanlık Kule çöker",
+        "zh": "咕噜带着魔戒坠入烈火，邪黑塔随之崩塌"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "frodoBaggins",
+      "occasion": {
+        "en": "to Sam at the Cracks of Doom, on 25 March TA 3019",
+        "de": "zu Sam an den Schicksalsklüften, am 25. März 3019 D. Z.",
+        "es": "a Sam en las Grietas del Destino, el 25 de marzo de 3019 T. E.",
+        "fr": "à Sam, aux Crevasses du Destin, le 25 mars T.A. 3019",
+        "it": "a Sam, alla Voragine del Fato, il 25 marzo 3019 T.E.",
+        "ja": "第三紀3019年3月25日、滅びの罅裂でサムに",
+        "ko": "제3시대 3019년 3월 25일, 운명의 틈에서 샘에게",
+        "pt": "a Sam, nas Fendas da Perdição, em 25 de março de 3019 T.E.",
+        "ru": "Сэму у Роковой расселины, 25 марта 3019 г. Т. Э.",
+        "tr": "Sam'e, Hüküm Çatlakları'nda, 25 Mart Ü.Ç. 3019",
+        "zh": "第三纪元3019年3月25日，在末日裂罅对山姆说"
+      }
+    }
+  ]
+}

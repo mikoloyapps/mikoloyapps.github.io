@@ -1,0 +1,212 @@
+{
+  "sentence": {
+    "en": "Wargs are giant, cunning wolves of the Misty Mountains who plot raids with goblins, and who once trapped Gandalf, Bilbo and Thorin's Company up in the trees.",
+    "de": "Warge sind riesige, verschlagene Wölfe des Nebelgebirges, die mit Orks Raubzüge aushecken und einst Gandalf, Bilbo und Thorins Gemeinschaft auf den Bäumen festsetzten.",
+    "es": "Los huargos son lobos gigantes y astutos de las Montañas Nubladas que traman incursiones con los trasgos y que una vez acorralaron en los árboles a Gandalf, Bilbo y la Compañía de Thorin.",
+    "fr": "Loups géants et rusés des Monts Brumeux, les Wargs trament des razzias avec les Gobelins et forcèrent un jour Gandalf, Bilbon et la Compagnie de Thorin à se réfugier dans les arbres.",
+    "it": "I Mannari sono lupi giganteschi e astuti delle Montagne Nebbiose: tramano scorrerie con i Goblin e una volta intrappolarono sugli alberi Gandalf, Bilbo e la Compagnia di Thorin.",
+    "ja": "ゴブリンと組んで襲撃をたくらみ、かつてガンダルフとビルボ、トーリンの一行を木の上に追いつめたワーグは、霧ふり山脈に棲む巨大で狡猾な狼である。",
+    "ko": "와르그는 안개산맥에 사는 거대하고 교활한 늑대로, 고블린과 습격을 모의하며 한때 간달프와 빌보, 소린의 원정대를 나무 위에 몰아넣기도 했다.",
+    "pt": "Lobos gigantes e astutos das Montanhas Sombrias, os wargs tramam ataques com os goblins e certa vez encurralaram Gandalf, Bilbo e a Comitiva de Thorin no alto das árvores.",
+    "ru": "Варги — огромные и коварные волки Мглистых гор: вместе с гоблинами они замышляют набеги, а однажды загнали на деревья Гэндальфа, Бильбо и Отряд Торина.",
+    "tr": "Warglar, Dumanlı Dağlar'ın goblinlerle baskınlar tasarlayan dev ve kurnaz kurtlarıdır; bir keresinde Gandalf'ı, Bilbo'yu ve Thorin'in Grubu'nu ağaç tepelerinde kıstırmışlardır.",
+    "zh": "座狼是迷雾山脉中巨大而狡诈的恶狼，常与半兽人合谋劫掠，还曾把甘道夫、比尔博和梭林的远征队困在树上。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Giant, intelligent and evil wolves",
+        "de": "Riesige, kluge und bösartige Wölfe",
+        "es": "Lobos gigantes, astutos y malvados",
+        "fr": "Loups géants, intelligents et maléfiques",
+        "it": "Lupi giganti, intelligenti e malvagi",
+        "ja": "巨大で知恵のある邪悪な狼",
+        "ko": "거대하고 영리한 사악한 늑대",
+        "pt": "Lobos gigantes, inteligentes e malignos",
+        "ru": "Огромные, умные и злобные волки",
+        "tr": "Dev, zeki ve kötücül kurtlar",
+        "zh": "巨大、聪明而邪恶的狼"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The Misty Mountains",
+        "de": "Das Nebelgebirge",
+        "es": "Las Montañas Nubladas",
+        "fr": "Les Monts Brumeux",
+        "it": "Montagne Nebbiose",
+        "ja": "霧ふり山脈",
+        "ko": "안개산맥",
+        "pt": "As Montanhas Sombrias",
+        "ru": "Мглистые горы",
+        "tr": "Dumanlı Dağlar",
+        "zh": "迷雾山脉"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Raiding and fighting beside goblins",
+        "de": "Raub und Kampf an der Seite der Orks",
+        "es": "Saquear y luchar junto a los trasgos",
+        "fr": "Raids et combats aux côtés des Gobelins",
+        "it": "Scorrerie e battaglie accanto ai Goblin",
+        "ja": "ゴブリンと組んでの襲撃と戦い",
+        "ko": "고블린과 함께한 습격과 전투",
+        "pt": "Pilhar e lutar ao lado dos goblins",
+        "ru": "Набеги и битвы бок о бок с гоблинами",
+        "tr": "Goblinlerin yanında yağma ve savaş",
+        "zh": "与半兽人一同劫掠、作战"
+      },
+      "wiki": "orcs"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Name from Old Norse vargr, \"wolf\"",
+        "de": "Name von altnordisch vargr, „Wolf“",
+        "es": "Del nórdico antiguo vargr, «lobo»",
+        "fr": "Du vieux norrois vargr, « loup »",
+        "it": "Nome dal norreno vargr, \"lupo\"",
+        "ja": "古ノルド語vargr「狼」に由来する名",
+        "ko": "고대 노르드어 vargr(늑대)",
+        "pt": "Nome do nórdico antigo vargr, “lobo”",
+        "ru": "Название от др.-сканд. vargr, «волк»",
+        "tr": "Adı Eski Norsça vargr'dan (\"kurt\")",
+        "zh": "名称源自古诺斯语“狼”（vargr）"
+      }
+    },
+    {
+      "label": "firstSeen",
+      "text": {
+        "en": "The Hobbit, 1937",
+        "de": "Der Hobbit, 1937",
+        "es": "El hobbit, 1937",
+        "fr": "Le Hobbit, 1937",
+        "it": "Lo Hobbit, 1937",
+        "ja": "『ホビットの冒険』（1937年）",
+        "ko": "『호빗』(1937)",
+        "pt": "O Hobbit, 1937",
+        "ru": "«Хоббит», 1937 год",
+        "tr": "Hobbit, 1937",
+        "zh": "《霍比特人》（1937年）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The Wargs plan a raid with the goblins to drive out the Woodmen and take slaves",
+        "de": "Die Warge planen mit den Orks einen Überfall, um die Waldmenschen zu vertreiben und Sklaven zu erbeuten",
+        "es": "Los Huargos planean con los trasgos una incursión para expulsar a los Hombres del Bosque y tomar esclavos",
+        "fr": "Les Wargs projettent avec les Gobelins un raid pour chasser les Hommes des Bois et faire des esclaves",
+        "it": "I Mannari progettano con i Goblin una scorreria per scacciare gli Uomini dei Boschi e catturare schiavi",
+        "ja": "ワーグがゴブリンと組み、森人を追い払って奴隷を捕らえる襲撃をくわだてる",
+        "ko": "와르그가 숲사람을 몰아내고 노예를 잡으려고 고블린과 습격을 계획한다",
+        "pt": "Os wargs planejam com os goblins um ataque para expulsar os homens da floresta e capturar escravos",
+        "ru": "Варги сговариваются с гоблинами о набеге, чтобы прогнать лесных жителей и захватить рабов",
+        "tr": "Warglar, Orman Adamları'nı kovmak ve köle toplamak için goblinlerle bir baskın tasarlar",
+        "zh": "座狼与半兽人密谋发动袭击，企图赶走林中人并掳掠奴隶"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "A pack of Wargs traps Thorin's Company, Gandalf and Bilbo in the trees of a glade",
+        "de": "Ein Rudel Warge setzt Thorins Gemeinschaft, Gandalf und Bilbo auf den Bäumen einer Lichtung fest",
+        "es": "Una manada de huargos acorrala a la Compañía de Thorin, Gandalf y Bilbo en los árboles de un claro",
+        "fr": "Une meute de Wargs bloque la Compagnie de Thorin, Gandalf et Bilbon dans les arbres d'une clairière",
+        "it": "Un branco di Mannari intrappola la Compagnia di Thorin, Gandalf e Bilbo sugli alberi di una radura",
+        "ja": "ワーグの群れが、林間の空き地でトーリンの一行とガンダルフ、ビルボを木の上に追いつめる",
+        "ko": "와르그 무리가 숲속 빈터에서 소린의 원정대와 간달프, 빌보를 나무 위로 몰아넣는다",
+        "pt": "Uma alcateia de wargs encurrala a Comitiva de Thorin, Gandalf e Bilbo nas árvores de uma clareira",
+        "ru": "Стая варгов окружает на поляне Отряд Торина, Гэндальфа и Бильбо, укрывшихся на деревьях",
+        "tr": "Bir Warg sürüsü, Thorin'in Grubu'nu, Gandalf'ı ve Bilbo'yu bir açıklıktaki ağaçlarda kıstırır",
+        "zh": "一群座狼把梭林的远征队、甘道夫和比尔博困在林间空地的树上"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gandalf hurls burning pine-cones at the Wargs, and the fleeing wolves set the forest alight",
+        "de": "Gandalf wirft brennende Kiefernzapfen auf die Warge, und die fliehenden Wölfe setzen den Wald in Brand",
+        "es": "Gandalf arroja piñas ardientes a los huargos, que al huir prenden fuego al bosque",
+        "fr": "Gandalf lance des pommes de pin enflammées sur les Wargs, qui mettent le feu à la forêt dans leur fuite",
+        "it": "Gandalf scaglia pigne infuocate sui Mannari, e i lupi in fuga appiccano il fuoco alla foresta",
+        "ja": "ガンダルフが燃える松かさをワーグに投げつけ、逃げまどう狼から森に火が燃え移る",
+        "ko": "간달프가 불붙은 솔방울을 와르그들에게 던지고, 달아나는 늑대들이 숲에 불을 옮긴다",
+        "pt": "Gandalf atira pinhas em chamas nos wargs, e os lobos em fuga espalham o fogo pela floresta",
+        "ru": "Гэндальф швыряет в варгов горящие сосновые шишки, и волки, убегая, поджигают лес",
+        "tr": "Gandalf Warglara yanan çam kozalakları fırlatır; kaçışan kurtlar ormanı tutuşturur",
+        "zh": "甘道夫向座狼投掷燃烧的松果，四散奔逃的狼群引燃了森林"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The Great Eagles carry the Company out of reach of Wargs and goblins",
+        "de": "Die Großen Adler tragen die Gemeinschaft außer Reichweite der Warge und Orks",
+        "es": "Las Grandes Águilas ponen a la Compañía fuera del alcance de huargos y trasgos",
+        "fr": "Les Grands Aigles emportent la Compagnie hors de portée des Wargs et des Gobelins",
+        "it": "Le Grandi Aquile portano in salvo la Compagnia, lontano da Mannari e Goblin",
+        "ja": "大鷲が一行を、ワーグとゴブリンの手の届かぬところへ運び去る",
+        "ko": "큰독수리들이 원정대를 와르그와 고블린의 손이 닿지 않는 곳으로 실어 나른다",
+        "pt": "As Grandes águias levam a Comitiva para longe do alcance de wargs e goblins",
+        "ru": "Великие орлы уносят Отряд туда, где его не достать ни варгам, ни гоблинам",
+        "tr": "Büyük Kartallar, Grup'u Wargların ve goblinlerin erişemeyeceği bir yere taşır",
+        "zh": "大鹰带走远征队，使他们脱离座狼与半兽人的魔爪"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Wargs and goblins march on the Lonely Mountain and lose the Battle of Five Armies",
+        "de": "Warge und Orks ziehen gegen den Einsamen Berg und verlieren die Schlacht der Fünf Heere",
+        "es": "Huargos y trasgos marchan sobre la Montaña Solitaria y pierden la Batalla de los Cinco Ejércitos",
+        "fr": "Wargs et Gobelins marchent sur la Montagne Solitaire et perdent la Bataille des Cinq Armées",
+        "it": "Mannari e Goblin marciano sulla Montagna Solitaria e perdono la Battaglia delle Cinque Armate",
+        "ja": "ワーグとゴブリンがはなれ山に攻め寄せ、五軍の合戦に敗れる",
+        "ko": "와르그와 고블린이 외로운 산으로 진군하나 다섯 군대 전투에서 패한다",
+        "pt": "Wargs e goblins marcham contra a Montanha Solitária e perdem a Batalha dos Cinco Exércitos",
+        "ru": "Варги и гоблины идут войной на Одинокую гору и терпят поражение в Битве пяти воинств",
+        "tr": "Warglar ve goblinler Yalnız Dağ'a yürür ve Beş Ordunun Savaşı'nı kaybeder",
+        "zh": "座狼与半兽人进军孤山，在五军之战中落败"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Wargs attack the Fellowship by night after it fails to cross the Redhorn Pass",
+        "de": "Nach ihrem Scheitern am Rothornpass wird die Gemeinschaft nachts von Wargen angegriffen",
+        "es": "Los huargos atacan de noche a la Comunidad tras su intento fallido de cruzar el Paso del Cuerno Rojo",
+        "fr": "Les Wargs attaquent de nuit la Communauté, qui n'a pas pu franchir le Col de Rubicorne",
+        "it": "I Mannari assalgono di notte la Compagnia dell'Anello, che non è riuscita a valicare il Passo di Cornorosso",
+        "ja": "赤角峠越えに失敗した旅の仲間を、ワーグが夜襲する",
+        "ko": "붉은뿔고개를 넘지 못한 반지 원정대를 와르그가 밤중에 습격한다",
+        "pt": "Wargs atacam a Sociedade à noite, depois do fracasso na travessia do Passo do Chifre Vermelho",
+        "ru": "Варги ночью нападают на Братство, которому не удалось пройти перевал Багровый Рог",
+        "tr": "Kızılboynuz Geçidi'ni aşamayan Kardeşlik, gece Wargların saldırısına uğrar",
+        "zh": "魔戒同盟未能翻越红角隘口，随后在夜里遭到座狼袭击"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Fellowship finds at daybreak that the bodies of the slain Wargs have vanished",
+        "de": "Bei Tagesanbruch entdeckt die Gemeinschaft, dass die Kadaver der erschlagenen Warge verschwunden sind",
+        "es": "Al amanecer, la Comunidad descubre que los cuerpos de los huargos muertos han desaparecido",
+        "fr": "Au point du jour, la Communauté découvre que les cadavres des Wargs abattus ont disparu",
+        "it": "All'alba la Compagnia dell'Anello scopre che i corpi dei Mannari uccisi sono scomparsi",
+        "ja": "夜が明けると、倒したはずのワーグの死骸が消えていることに旅の仲間が気づく",
+        "ko": "날이 밝자 반지 원정대는 죽은 와르그의 사체가 사라진 것을 발견한다",
+        "pt": "Ao amanhecer, a Sociedade descobre que os corpos dos wargs mortos desapareceram",
+        "ru": "На рассвете Братство обнаруживает, что тела убитых варгов исчезли",
+        "tr": "Gün ağarınca Kardeşlik, öldürülen Wargların leşlerinin yok olduğunu görür",
+        "zh": "天亮时，魔戒同盟发现被杀座狼的尸体已消失无踪"
+      }
+    }
+  ]
+}

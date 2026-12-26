@@ -1,4 +1,4 @@
-![](theShire/1.jpg)
+![La Collina a Hobbiville, con Casa Baggins sotto l'albero in cima (set del film)](theShire/1.jpg)
 
 > *"Vorrei salvare la Contea, se potessi"*
 >> \- Frodo a Gandalf, a Casa Baggins, in La Compagnia dell'Anello

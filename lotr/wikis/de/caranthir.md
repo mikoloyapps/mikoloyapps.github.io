@@ -1,4 +1,4 @@
-![](caranthir/1.jpg)
+![Caranthir der Dunkle, vierter Sohn Feanors, vor verschneiten Tannen](caranthir/1.jpg)
 
 <53>**Caranthir**, auch bekannt als Caranthir der Dunkle, war der vierte Sohn Feanors und der schroffste und jähzornigste der sieben Brüder.
 

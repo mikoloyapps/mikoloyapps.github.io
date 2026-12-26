@@ -1,4 +1,4 @@
-![](mumakil/1.jpg)
+![Mûmakil with war towers advance among the Haradrim on the Pelennor (film)](mumakil/1.jpg)
 
 > *"So there are Oliphaunts, and I have seen one. What a life!"*
 >> \- Samwise Gamgee, after the ambush in Ithilien, in The Two Towers

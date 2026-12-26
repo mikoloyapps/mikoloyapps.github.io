@@ -1,4 +1,4 @@
-![](valinor/2.jpg)
+![Les hauteurs de Valinor au-dessus des nuages](valinor/2.jpg)
 
 > *« Ces chants seront tenus pour chèrement payés, et pourtant ils vaudront leur prix. »*
 >> \- Manwë, en apprenant la réponse de Fëanor à son héraut, dans Le Silmarillion

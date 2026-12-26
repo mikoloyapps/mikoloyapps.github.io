@@ -1,4 +1,4 @@
-![](helmsDeep/1.jpg)
+![A lone rider looks across the valley to the Hornburg (film)](helmsDeep/1.jpg)
 
 > *"There is good rock here. This country has tough bones."*
 >> \- Gimli, to Legolas on the Deeping Wall, in The Two Towers

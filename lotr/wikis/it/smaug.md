@@ -1,4 +1,4 @@
-![](smaug/1.jpg)
+![Smaug mostra le zanne nelle sale di Erebor (film)](smaug/1.jpg)
 
 > *"Uccido dove voglio e nessuno osa resistere."*
 >> \- Smaug, a Bilbo nella sala del tesoro, in Lo Hobbit

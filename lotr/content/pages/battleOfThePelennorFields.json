@@ -1,0 +1,230 @@
+{
+  "sentence": {
+    "en": "The greatest battle of the War of the Ring: beneath the walls of Minas Tirith the king of Rohan falls, and a woman and a hobbit bring down the Witch-king.",
+    "de": "Die größte Schlacht des Ringkriegs: Unter den Mauern von Minas Tirith fällt der König von Rohan, und eine Frau und ein Hobbit bezwingen den Hexenkönig.",
+    "es": "La mayor batalla de la Guerra del Anillo: al pie de los muros de Minas Tirith cae el rey de Rohan, y una mujer y un hobbit abaten al Rey Brujo.",
+    "fr": "La plus grande bataille de la Guerre de l'Anneau : sous les murs de Minas Tirith, le roi du Rohan tombe, et une femme et un Hobbit terrassent le Roi-Sorcier.",
+    "it": "La più grande battaglia della Guerra dell'Anello: sotto le mura di Minas Tirith cade il Re di Rohan, e una donna e uno Hobbit abbattono il Re Stregone.",
+    "ja": "指輪戦争最大の合戦では、ミナス・ティリスの城壁のもとでローハンの王が倒れ、一人の女と一人のホビットが魔王を討ち果たす。",
+    "ko": "반지전쟁 최대의 전투가 벌어진 미나스 티리스 성벽 아래에서 로한의 왕이 전사하고, 한 여인과 한 호빗이 마술사왕을 쓰러뜨린다.",
+    "pt": "A maior batalha da Guerra do Anel: ao pé das muralhas de Minas Tirith, tomba o rei de Rohan, e uma mulher e um hobbit derrubam o Rei dos Bruxos.",
+    "ru": "Величайшая битва Войны Кольца: под стенами Минас Тирита гибнет король Рохана, а женщина и хоббит повергают Короля-чародея.",
+    "tr": "Yüzük Savaşı'nın en büyük muharebesi: Minas Tirith surlarının dibinde Rohan Kralı can verir, bir kadınla bir hobbit Cadı Kral'ı yere serer.",
+    "zh": "这是魔戒大战中规模最大的一役：米那斯提力斯城下，洛汗国王阵亡，而一个女子和一个霍比特人合力击倒了巫王。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "text": {
+        "en": "15 March TA 3019",
+        "de": "15. März 3019 D. Z.",
+        "es": "15 de marzo de 3019 T. E.",
+        "fr": "15 mars 3019 TA",
+        "it": "15 marzo 3019 T.E.",
+        "ja": "第三紀3019年3月15日",
+        "ko": "제3시대 3019년 3월 15일",
+        "pt": "15 de março de 3019 T.E.",
+        "ru": "15 марта 3019 г. Т. Э.",
+        "tr": "15 Mart Ü.Ç. 3019",
+        "zh": "第三纪元3019年3月15日"
+      }
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Gondor and Rohan against Sauron's host",
+        "de": "Gondor und Rohan gegen Saurons Heer",
+        "es": "Gondor y Rohan; la hueste de Sauron",
+        "fr": "Gondor et Rohan contre l'armée de Sauron",
+        "it": "Gondor e Rohan contro l'armata di Sauron",
+        "ja": "ゴンドールとローハン対サウロンの軍勢",
+        "ko": "곤도르·로한 대 사우론의 군대",
+        "pt": "Gondor e Rohan contra a hoste de Sauron",
+        "ru": "Гондор и Рохан против войск Саурона",
+        "tr": "Gondor ve Rohan ile Sauron'un ordusu",
+        "zh": "刚铎与洛汗对阵索隆大军"
+      }
+    },
+    {
+      "label": "victor",
+      "text": {
+        "en": "Aragorn, Éomer and Imrahil",
+        "de": "Aragorn, Éomer und Imrahil",
+        "es": "Aragorn, Éomer e Imrahil",
+        "fr": "Aragorn, Éomer et Imrahil",
+        "it": "Aragorn, Éomer e Imrahil",
+        "ja": "アラゴルン、エオメル、イムラヒル",
+        "ko": "아라고른, 에오메르, 임라힐",
+        "pt": "Aragorn, Éomer e Imrahil",
+        "ru": "Арагорн, Эомер и Имрахиль",
+        "tr": "Aragorn, Éomer ve Imrahil",
+        "zh": "阿拉贡、伊奥梅尔与伊姆拉希尔"
+      }
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Théoden, Halbarad and the Witch-king",
+        "de": "Théoden, Halbarad und der Hexenkönig",
+        "es": "Théoden, Halbarad y el Rey Brujo",
+        "fr": "Théoden, Halbarad et le Roi-Sorcier",
+        "it": "Théoden, Halbarad e il Re Stregone",
+        "ja": "セオデン、ハルバラド、魔王",
+        "ko": "세오덴, 할바라드, 마술사왕",
+        "pt": "Théoden, Halbarad e o Rei dos Bruxos",
+        "ru": "Теоден, Халбарад и Король-чародей",
+        "tr": "Théoden, Halbarad ve Cadı Kral",
+        "zh": "希奥顿、哈尔巴拉德与巫王"
+      }
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Farmland around Minas Tirith",
+        "de": "Ackerland rings um Minas Tirith",
+        "es": "Tierras de labor en torno a Minas Tirith",
+        "fr": "Terres cultivées autour de Minas Tirith",
+        "it": "Terre coltivate intorno a Minas Tirith",
+        "ja": "ミナス・ティリス周辺の農地",
+        "ko": "미나스 티리스 주변의 농경지",
+        "pt": "Lavouras ao redor de Minas Tirith",
+        "ru": "Возделанные земли вокруг Минас Тирита",
+        "tr": "Minas Tirith'in çevresindeki tarlalar",
+        "zh": "米那斯提力斯周围的农田"
+      },
+      "wiki": "minasTirith"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Witch-king breaks the gate of Minas Tirith and finds only Gandalf barring his way",
+        "de": "Der Hexenkönig zerbricht das Tor von Minas Tirith, und nur Gandalf stellt sich ihm in den Weg",
+        "es": "El Rey Brujo rompe la puerta de Minas Tirith y solo encuentra a Gandalf cerrándole el paso",
+        "fr": "Le Roi-Sorcier brise la porte de Minas Tirith et ne trouve que Gandalf pour lui barrer la route",
+        "it": "Il Re Stregone infrange il cancello di Minas Tirith e trova solo Gandalf a sbarrargli il passo",
+        "ja": "魔王がミナス・ティリスの門を打ち破るが、その行く手にはただ一人ガンダルフが立ちはだかる",
+        "ko": "마술사왕이 미나스 티리스의 성문을 부수자 간달프만이 홀로 그 앞을 막아선다",
+        "pt": "O Rei dos Bruxos arromba o portão de Minas Tirith e só encontra Gandalf a lhe barrar o caminho",
+        "ru": "Король-чародей сокрушает врата Минас Тирита и видит, что путь ему преграждает один Гэндальф",
+        "tr": "Cadı Kral, Minas Tirith'in kapısını kırar ve karşısında yolunu kesen tek kişi olarak Gandalf'ı bulur",
+        "zh": "巫王攻破米那斯提力斯的城门，却见只有甘道夫一人挡住去路"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden blows a horn until it bursts and leads the Rohirrim in their charge at daybreak",
+        "de": "Théoden bläst ein Horn, bis es zerspringt, und führt die Rohirrim bei Tagesanbruch zum Angriff",
+        "es": "Théoden sopla un cuerno hasta hacerlo estallar y encabeza la carga de los Rohirrim al amanecer",
+        "fr": "Théoden sonne d'un cor jusqu'à le faire éclater et mène la charge des Rohirrim au point du jour",
+        "it": "Théoden suona un corno fino a farlo scoppiare e all'alba guida la carica dei Rohirrim",
+        "ja": "セオデンが角笛を砕けるまで吹き鳴らし、夜明けとともにロヒアリムの突撃の先頭に立つ",
+        "ko": "세오덴이 뿔나팔을 터지도록 불고는 동틀 녘 로히림의 돌격을 이끈다",
+        "pt": "Théoden toca uma corneta até ela se partir e lidera a carga dos Rohirrim ao raiar do dia",
+        "ru": "На рассвете Теоден трубит в рог так, что тот разлетается на куски, и ведёт рохиррим в атаку",
+        "tr": "Théoden bir boruyu çatlayana dek üfler ve gün ağarırken Rohirrim'in hücumuna önderlik eder",
+        "zh": "希奥顿将号角吹至迸裂，在破晓时分率领洛希尔人冲锋"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Snowmane falls in terror of the Witch-king's winged beast and crushes his rider, King Théoden",
+        "de": "Schneemähne stürzt aus Angst vor dem Flugtier des Hexenkönigs und erdrückt seinen Reiter, König Théoden",
+        "es": "Crinblanca, aterrado por la bestia alada del Rey Brujo, cae y aplasta a su jinete, el rey Théoden",
+        "fr": "Terrifié par la monture ailée du Roi-Sorcier, Nivacrin s'abat et écrase son cavalier, le roi Théoden",
+        "it": "Nevecrino, atterrito dalla bestia alata del Re Stregone, cade e schiaccia il suo cavaliere, re Théoden",
+        "ja": "雪の鬣（ゆきのたてがみ）が魔王の翼ある獣に怯えて倒れ、乗手のセオデン王を押しつぶす",
+        "ko": "스노마나가 마술사왕의 날개 달린 짐승에 겁먹고 쓰러지며 등에 탄 세오덴 왕을 깔아뭉갠다",
+        "pt": "Snawmana tomba, apavorado com a besta alada do Rei dos Bruxos, e esmaga seu cavaleiro, o Rei Théoden",
+        "ru": "Белогрив в ужасе перед крылатой тварью Короля-чародея падает и придавливает всадника, короля Теодена",
+        "tr": "Karyele, Cadı Kral'ın kanatlı yaratığından dehşete kapılıp devrilir ve binicisi Kral Théoden'i ezer",
+        "zh": "雪鬃被巫王的飞兽吓得翻倒在地，压住了背上的希奥顿王，使他身受致命重伤"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry stabs the Witch-king from behind, and Éowyn destroys him with her sword",
+        "de": "Merrys Klinge trifft den Hexenkönig von hinten, und Éowyn vernichtet ihn mit ihrem Schwert",
+        "es": "Merry apuñala al Rey Brujo por detrás, y Éowyn lo destruye con su espada",
+        "fr": "Merry frappe le Roi-Sorcier par-derrière, et Éowyn l'anéantit d'un coup d'épée",
+        "it": "Merry trafigge alle spalle il Re Stregone, ed Éowyn lo annienta con la spada",
+        "ja": "メリーが背後から魔王を刺し、エオウィンが剣でとどめを刺す",
+        "ko": "메리가 뒤에서 마술사왕을 찌르고, 에오윈이 검으로 그를 소멸시킨다",
+        "pt": "Merry apunhala o Rei dos Bruxos por trás, e Éowyn o destrói com sua espada",
+        "ru": "Мерри вонзает клинок в Короля-чародея сзади, а Эовин уничтожает его своим мечом",
+        "tr": "Merry, Cadı Kral'ı arkadan bıçaklar; Éowyn de onu kılıcıyla yok eder",
+        "zh": "梅里从背后刺中巫王，伊奥温挥剑将其消灭"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn arrives in the black ships of Umbar and unfurls the standard of Elendil",
+        "de": "Aragorn trifft mit den schwarzen Schiffen von Umbar ein und entrollt Elendils Banner",
+        "es": "Aragorn llega en las naves negras de Umbar y despliega el estandarte de Elendil",
+        "fr": "Aragorn arrive sur les vaisseaux noirs d'Umbar et déploie l'étendard d'Elendil",
+        "it": "Aragorn arriva sulle navi nere di Umbar e spiega lo stendardo di Elendil",
+        "ja": "アラゴルンがウンバールの黒い船団で到着し、エレンディルの旗印を広げる",
+        "ko": "아라고른이 움바르의 검은 배를 타고 도착해 엘렌딜의 깃발을 펼친다",
+        "pt": "Aragorn chega nos navios negros de Umbar e desfralda o estandarte de Elendil",
+        "ru": "Арагорн прибывает на чёрных кораблях Умбара и разворачивает знамя Элендила",
+        "tr": "Aragorn, Umbar'ın kara gemileriyle gelir ve Elendil'in sancağını açar",
+        "zh": "阿拉贡乘乌姆巴尔的黑船赶到，展开埃兰迪尔的王旗"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn and Éomer meet in the middle of the field, and by sunset Mordor's army is beaten",
+        "de": "Aragorn und Éomer treffen sich mitten auf dem Feld, und bei Sonnenuntergang ist Mordors Heer besiegt",
+        "es": "Aragorn y Éomer se encuentran en medio del campo, y al ponerse el sol el ejército de Mordor está vencido",
+        "fr": "Aragorn et Éomer se rejoignent au milieu du champ de bataille ; au couchant, l'armée du Mordor est vaincue",
+        "it": "Aragorn ed Éomer s'incontrano in mezzo al campo, e al tramonto l'esercito di Mordor è sconfitto",
+        "ja": "アラゴルンとエオメルが戦場のただなかで出会い、日没までにモルドール軍は敗れ去る",
+        "ko": "아라고른과 에오메르가 전장 한복판에서 만나고, 해 질 무렵에는 모르도르군이 패한다",
+        "pt": "Aragorn e Éomer se encontram no meio do campo, e ao pôr do sol o exército de Mordor está vencido",
+        "ru": "Арагорн и Эомер встречаются посреди поля битвы, и к закату войско Мордора разбито",
+        "tr": "Aragorn ile Éomer savaş meydanının ortasında buluşur; gün batarken Mordor'un ordusu yenilmiş olur",
+        "zh": "阿拉贡与伊奥梅尔在战场中央会合，到日落时，魔多大军已被击溃"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn slips into the city by night and heals Faramir, Éowyn and Merry",
+        "de": "Aragorn kommt bei Nacht heimlich in die Stadt und heilt Faramir, Éowyn und Merry",
+        "es": "Aragorn entra de noche y en secreto en la ciudad y cura a Faramir, Éowyn y Merry",
+        "fr": "Aragorn se glisse de nuit dans la cité et guérit Faramir, Éowyn et Merry",
+        "it": "Di notte Aragorn entra in città di nascosto e guarisce Faramir, Éowyn e Merry",
+        "ja": "アラゴルンが夜陰に紛れて都に入り、ファラミア、エオウィン、メリーを癒やす",
+        "ko": "아라고른이 밤중에 조용히 도시로 들어가 파라미르와 에오윈, 메리를 치유한다",
+        "pt": "Aragorn entra discretamente na cidade à noite e cura Faramir, Éowyn e Merry",
+        "ru": "Ночью Арагорн незаметно входит в город и исцеляет Фарамира, Эовин и Мерри",
+        "tr": "Aragorn gece gizlice şehre girer ve Faramir'i, Éowyn'i ve Merry'yi iyileştirir",
+        "zh": "阿拉贡趁夜悄悄入城，治愈法拉米尔、伊奥温和梅里"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "theoden",
+      "occasion": {
+        "en": "to the Rohirrim before their charge",
+        "de": "zu den Rohirrim vor ihrem Angriff",
+        "es": "a los Rohirrim, antes de la carga",
+        "fr": "aux Rohirrim, avant leur charge",
+        "it": "ai Rohirrim, prima della carica",
+        "ja": "突撃を前にしたロヒアリムへ",
+        "ko": "돌격을 앞둔 로히림에게",
+        "pt": "aos Rohirrim, antes da carga",
+        "ru": "обращаясь к рохиррим перед атакой",
+        "tr": "hücumdan önce Rohirrim'e",
+        "zh": "冲锋之前，对洛希尔人说"
+      }
+    }
+  ]
+}

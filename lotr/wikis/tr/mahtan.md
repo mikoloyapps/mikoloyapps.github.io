@@ -1,4 +1,4 @@
-![](mahtan/1.jpg)
+![Sayılı sakallı elflerden ikisi, Círdan ve Mahtan](mahtan/1.jpg)
 
 <53>**Mahtan**, Aman'ın ünlü bir Noldorin metal ustası ve Fëanor'un karısı Nerdanel'in babasıydı.
 

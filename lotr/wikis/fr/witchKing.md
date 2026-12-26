@@ -1,4 +1,4 @@
-![](witchKing/1.jpg)
+![Le Roi-Sorcier brandit son épée enflammée, monté sur sa bête ailée (film)](witchKing/1.jpg)
 
 > *« Dessus était assise une forme, enveloppée d'un manteau noir, énorme et menaçante. Elle portait une couronne d'acier, mais entre le bord et la robe on ne voyait rien, sauf la lueur mortelle de deux yeux : le Seigneur des Nazgûl... voilà qu'il revenait, apportant la ruine, transformant l'espoir en désespoir, et la victoire en mort. Il maniait une grande masse noire. »*
 >> \- Le Retour du Roi
@@ -46,7 +46,7 @@
 
 <53>Désormais, seul le royaume d'Arthedain résistait encore à ses forces. Les armées du Roi-Sorcier envahirent l'Arthedain et furent sur le point de le détruire, mais le roi Araphor, avec l'aide des Elfes du Lindon et de Fondcombe, parvint à défendre la capitale, Fornost Erain, et à repousser les envahisseurs.
 
-![](witchKing/6.jpg)
+![Le Roi-Sorcier parmi les flammes, les mains posées sur une épée luisante](witchKing/6.jpg)
 
 <53>Une paix fragile s'installa, mais le Seigneur des Nazgûl, immortel, pouvait mener sa guerre sur des centaines d'années. Après la mort du dernier Dúnadan survivant du Cardolan en 1636 du Troisième Âge, il envoya des esprits maléfiques, les Êtres des Galgals, sur les Hauts des Galgals afin d'empêcher la renaissance de ce royaume. Finalement, en 1974 du Troisième Âge, le Roi-Sorcier remporta la victoire dans le nord, lorsque ses forces s'emparèrent de Fornost Erain. Avec la chute de la ville, le dernier bastion de l'ancien Royaume du Nord s'effondra ; Arvedui Dernier-Roi tenta bien de s'échapper par l'extrême nord, mais il se noya dans la Baie Glacée de Forochel, et les derniers vestiges du royaume d'Arnor disparurent.
 

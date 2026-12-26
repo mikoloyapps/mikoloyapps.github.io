@@ -1,4 +1,4 @@
-![](warOfTheRing/1.jpg)
+![Saurons Heer vor den Mauern von Minas Tirith (Film)](warOfTheRing/1.jpg)
 
 > *„die große Schlacht unserer Zeit, in der vieles vergehen wird.“*
 >> \- Théoden, gesprochen in Dunharg, in „Die Rückkehr des Königs“

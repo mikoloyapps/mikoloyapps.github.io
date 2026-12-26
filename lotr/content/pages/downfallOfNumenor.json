@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "The Downfall of Númenor drowned the mightiest realm of Men in SA 3319, after its king sailed to seize immortality, and left the flat world round.",
+    "de": "Der Untergang von Númenor versenkte 3319 Z. Z. das mächtigste Reich der Menschen im Meer, nachdem sein König ausgefahren war, um Unsterblichkeit zu erzwingen, und machte die flache Welt rund.",
+    "es": "La Caída de Númenor hundió en el mar el más poderoso reino de los Hombres en 3319 S. E., después de que su rey zarpara para apoderarse de la inmortalidad, y volvió redondo el mundo plano.",
+    "fr": "En S.A. 3319, la Chute de Númenor engloutit le plus puissant royaume des Hommes, dont le roi avait pris la mer pour ravir l'immortalité, et le monde, jusque-là plat, devint rond.",
+    "it": "Nel 3319 S.E. la Caduta di Númenor sommerse il più potente regno degli Uomini, il cui re era salpato per impadronirsi dell'immortalità, e rese rotondo il mondo, fino ad allora piatto.",
+    "ja": "ヌーメノールの没落は、不死を奪い取ろうと王が船出した果てに、第二紀3319年、人間の最強の王国を海に沈め、平らだった世界を丸く変えた。",
+    "ko": "왕이 불멸을 빼앗으러 출항한 제2시대 3319년, 누메노르의 몰락은 인간의 가장 강대한 왕국을 바다에 수장하고 평평하던 세상을 둥글게 바꾸어 놓았다.",
+    "pt": "A Queda de Númenor afundou o mais poderoso reino dos homens em 3319 S.E., depois que seu rei zarpou para tomar a imortalidade à força, e tornou redondo o mundo que era plano.",
+    "ru": "Король отплыл за море, чтобы силой взять бессмертие, и в 3319 г. В. Э. Низвержение Нуменора погребло под волнами могущественнейшую державу людей, а плоский мир сделало круглым.",
+    "tr": "Kralı ölümsüzlüğü zorla almak için yelken açınca, Númenor'un Çöküşü İ.Ç. 3319'da insanların en kudretli krallığını sulara gömdü ve düz dünyayı yuvarlak kıldı.",
+    "zh": "第二纪元3319年，国王扬帆出海，妄图夺取永生，努门诺尔的沦亡随之降临：人类最强大的王国葬身海底，平坦的世界从此变圆。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "when": "SA 3319"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Ar-Pharazôn's invasion of Aman",
+        "de": "Ar-Pharazôns Einfall in Aman",
+        "es": "Invasión de Aman por Ar-Pharazôn",
+        "fr": "Invasion d'Aman par Ar-Pharazôn",
+        "it": "Assalto di Ar-Pharazôn ad Aman",
+        "ja": "アル＝ファラゾーンのアマン侵攻",
+        "ko": "아르파라존의 아만 침공",
+        "pt": "A invasão de Aman por Ar-Pharazôn",
+        "ru": "Вторжение Ар-Фаразона в Аман",
+        "tr": "Ar-Pharazôn'un Aman'ı istilası",
+        "zh": "阿尔-法拉宗入侵阿门洲"
+      },
+      "wiki": "arPharazon"
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Ar-Pharazôn, Míriel and most islanders",
+        "de": "Ar-Pharazôn, Míriel, fast alle Bewohner",
+        "es": "Ar-Pharazôn, Míriel y casi toda la isla",
+        "fr": "Ar-Pharazôn, Míriel, presque toute l'île",
+        "it": "Ar-Pharazôn, Míriel e quasi ogni isolano",
+        "ja": "アル＝ファラゾーン、ミーリエル、大半の民",
+        "ko": "아르파라존, 미리엘, 섬사람 대부분",
+        "pt": "Ar-Pharazôn, Míriel e a maioria do povo",
+        "ru": "Ар-Фаразон, Мириэль и почти весь народ",
+        "tr": "Ar-Pharazôn, Míriel ve adalıların çoğu",
+        "zh": "阿尔-法拉宗、弥瑞尔及大多数岛民"
+      }
+    },
+    {
+      "label": "destroyed",
+      "text": {
+        "en": "The island and the king's whole fleet",
+        "de": "Die Insel und die ganze Königsflotte",
+        "es": "La isla y toda la flota del rey",
+        "fr": "L'île et toute la flotte du roi",
+        "it": "L'isola e l'intera flotta del re",
+        "ja": "島と王の全艦隊",
+        "ko": "섬과 왕의 함대 전체",
+        "pt": "A ilha e toda a frota do rei",
+        "ru": "Остров и весь королевский флот",
+        "tr": "Ada ve kralın bütün donanması",
+        "zh": "整座岛屿与国王的全部舰队"
+      },
+      "wiki": "numenor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Akallabêth, Atalantë",
+        "de": "Akallabêth, Atalante",
+        "es": "Akallabêth, Atalantë",
+        "fr": "Akallabêth, Atalantë",
+        "it": "Akallabêth, Atalantë",
+        "ja": "アカルラベース、アタランテ",
+        "ko": "아칼라베스, 아탈란테",
+        "pt": "Akallabêth, Atalantë",
+        "ru": "Акаллабет, Аталантэ",
+        "tr": "Akallabêth, Atalantë",
+        "zh": "阿卡拉贝斯、阿塔兰提"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3255",
+      "text": {
+        "en": "Ar-Pharazôn forces his cousin Míriel into marriage and seizes the throne of Númenor",
+        "de": "Ar-Pharazôn zwingt seine Base Míriel zur Ehe und reißt den Thron von Númenor an sich",
+        "es": "Ar-Pharazôn obliga a su prima Míriel a casarse con él y usurpa el trono de Númenor",
+        "fr": "Ar-Pharazôn épouse de force sa cousine Míriel et s'empare du trône de Númenor",
+        "it": "Ar-Pharazôn costringe la cugina Míriel a sposarlo e usurpa il trono di Númenor",
+        "ja": "アル＝ファラゾーンがいとこのミーリエルに結婚を強い、ヌーメノールの王位を奪う",
+        "ko": "아르파라존이 사촌 미리엘과 강제로 혼인하고 누메노르의 왕위를 빼앗는다",
+        "pt": "Ar-Pharazôn força sua prima Míriel a se casar com ele e usurpa o trono de Númenor",
+        "ru": "Ар-Фаразон силой берёт в жёны двоюродную сестру Мириэль и захватывает престол Нуменора",
+        "tr": "Ar-Pharazôn, kuzini Míriel'i zorla kendine eş yapar ve Númenor tahtını gasp eder",
+        "zh": "阿尔-法拉宗强娶堂姐弥瑞尔，夺取努门诺尔的王位"
+      }
+    },
+    {
+      "when": "SA 3262",
+      "text": {
+        "en": "Sauron lets himself be carried off to Númenor as a hostage and soon rules the king's mind",
+        "de": "Sauron lässt sich als Geisel nach Númenor bringen und beherrscht bald das Denken des Königs",
+        "es": "Sauron se deja llevar a Númenor como rehén y pronto domina la mente del rey",
+        "fr": "Sauron se laisse emmener en otage à Númenor et règne bientôt sur l'esprit du roi",
+        "it": "Sauron si lascia portare in ostaggio a Númenor e presto domina la mente del re",
+        "ja": "サウロンが人質としてあえてヌーメノールへ連行され、ほどなく王の心を支配する",
+        "ko": "사우론이 일부러 볼모가 되어 누메노르로 끌려가고, 곧 왕의 마음을 지배한다",
+        "pt": "Sauron deixa-se levar a Númenor como refém e logo domina a mente do rei",
+        "ru": "Саурон позволяет увезти себя в Нуменор заложником и вскоре подчиняет себе разум короля",
+        "tr": "Sauron rehine olarak Númenor'a götürülmeye razı olur, çok geçmeden kralın aklına hükmeder",
+        "zh": "索隆甘当人质，任人押往努门诺尔，不久便左右了国王的心智"
+      }
+    },
+    {
+      "text": {
+        "en": "Isildur steals a fruit of the White Tree Nimloth before it is felled and burned",
+        "de": "Isildur stiehlt eine Frucht des Weißen Baumes Nimloth, bevor dieser gefällt und verbrannt wird",
+        "es": "Isildur roba un fruto de Nimloth, el Árbol Blanco, antes de que este sea talado y quemado",
+        "fr": "Isildur vole un fruit de l'Arbre Blanc Nimloth avant que celui-ci ne soit abattu et brûlé",
+        "it": "Isildur ruba un frutto di Nimloth, l'Albero Bianco, prima che sia abbattuto e bruciato",
+        "ja": "イシルドゥアが、切り倒され焼かれる前の白の木ニムロスから果実を一つ盗み出す",
+        "ko": "이실두르가 백색성수 님로스가 베여 불타기 전에 그 열매 하나를 훔쳐 낸다",
+        "pt": "Isildur rouba um fruto de Nimloth, a Árvore Branca, antes que ela seja derrubada e queimada",
+        "ru": "Исилдур похищает плод Белого Древа Нимлот, пока дерево не срубили и не сожгли",
+        "tr": "Isildur, Ak Ağaç Nimloth kesilip yakılmadan önce ondan bir meyve çalar",
+        "zh": "伊熙尔杜盗得白树宁洛丝的一颗果实，其后白树遭砍伐焚毁"
+      }
+    },
+    {
+      "when": "SA 3310",
+      "text": {
+        "en": "Ar-Pharazôn begins to build the Great Armament against the Undying Lands",
+        "de": "Ar-Pharazôn beginnt mit der Großen Rüstung gegen die Unsterblichen Lande",
+        "es": "Ar-Pharazôn empieza a construir el Gran Armamento contra las Tierras Imperecederas",
+        "fr": "Ar-Pharazôn commence à réunir le Grand Armement contre les Terres Immortelles",
+        "it": "Ar-Pharazôn comincia ad allestire il Grande Armamento contro le Terre Imperiture",
+        "ja": "アル＝ファラゾーンが、不死の国に攻め入るための大艦隊の建造を始める",
+        "ko": "아르파라존이 불사의 땅을 치기 위한 대군비에 착수한다",
+        "pt": "Ar-Pharazôn começa a preparar o Grande Armamento contra as Terras Imortais",
+        "ru": "Ар-Фаразон начинает строить Великую армаду для похода на Бессмертные земли",
+        "tr": "Ar-Pharazôn, Ölümsüz Topraklar'a karşı Büyük Donanma'yı kurmaya başlar",
+        "zh": "阿尔-法拉宗开始筹建大军备，准备进攻不死之地"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Ar-Pharazôn claims the Undying Lands, and the sea swallows his fleet and the island of Númenor",
+        "de": "Ar-Pharazôn beansprucht die Unsterblichen Lande, und das Meer verschlingt seine Flotte und die Insel Númenor",
+        "es": "Ar-Pharazôn reclama las Tierras Imperecederas, y el mar engulle su flota y la isla de Númenor",
+        "fr": "Ar-Pharazôn revendique les Terres Immortelles, et la mer engloutit sa flotte et l'île de Númenor",
+        "it": "Ar-Pharazôn rivendica le Terre Imperiture, e il mare inghiotte la sua flotta e l'isola di Númenor",
+        "ja": "アル＝ファラゾーンが不死の国の領有を宣言し、海がその艦隊とヌーメノールの島を呑み込む",
+        "ko": "아르파라존이 불사의 땅을 제 것이라 선언하자, 바다가 그의 함대와 누메노르섬을 삼킨다",
+        "pt": "Ar-Pharazôn reivindica as Terras Imortais, e o mar engole sua frota e a ilha de Númenor",
+        "ru": "Ар-Фаразон объявляет Бессмертные земли своими, и море поглощает его флот и остров Нуменор",
+        "tr": "Ar-Pharazôn Ölümsüz Topraklar'da hak iddia eder; deniz, donanmasını da Númenor adasını da yutar",
+        "zh": "阿尔-法拉宗宣称不死之地归己所有，大海吞没他的舰队和努门诺尔岛"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Ilúvatar makes the flat world round and takes the Undying Lands out of the reach of Men",
+        "de": "Ilúvatar macht die flache Welt rund und entrückt die Unsterblichen Lande dem Zugriff der Menschen",
+        "es": "Ilúvatar hace redondo el mundo plano y pone las Tierras Imperecederas fuera del alcance de los Hombres",
+        "fr": "Ilúvatar arrondit le monde, jusque-là plat, et met les Terres Immortelles hors de portée des Hommes",
+        "it": "Ilúvatar rende rotondo il mondo piatto e sottrae le Terre Imperiture alla portata degli Uomini",
+        "ja": "イルーヴァタールが平らな世界を丸く変え、不死の国を人間の手の届かぬところへ移す",
+        "ko": "일루바타르가 평평한 세상을 둥글게 만들고 불사의 땅을 인간이 닿을 수 없는 곳으로 옮긴다",
+        "pt": "Ilúvatar torna redondo o mundo plano e põe as Terras Imortais fora do alcance dos homens",
+        "ru": "Илуватар делает плоский мир круглым и уносит Бессмертные земли туда, куда людям не добраться",
+        "tr": "Ilúvatar düz dünyayı yuvarlak yapar ve Ölümsüz Topraklar'ı insanların erişemeyeceği bir yere alır",
+        "zh": "伊露维塔将平坦的世界变圆，并把不死之地移到人类无法企及之处"
+      }
+    },
+    {
+      "when": "SA 3320",
+      "text": {
+        "en": "Elendil and his sons, who escaped with nine ships, found the kingdoms of Arnor and Gondor",
+        "de": "Elendil und seine Söhne, mit neun Schiffen entkommen, gründen die Königreiche Arnor und Gondor",
+        "es": "Elendil y sus hijos, que escaparon con nueve barcos, fundan los reinos de Arnor y Gondor",
+        "fr": "Elendil et ses fils, rescapés avec neuf navires, fondent les royaumes d'Arnor et de Gondor",
+        "it": "Elendil e i suoi figli, scampati con nove navi, fondano i regni di Arnor e Gondor",
+        "ja": "九隻の船で難を逃れたエレンディルと息子たちが、アルノールとゴンドールの王国を建てる",
+        "ko": "배 아홉 척으로 탈출한 엘렌딜과 아들들이 아르노르와 곤도르 왕국을 세운다",
+        "pt": "Elendil e seus filhos, que escaparam com nove navios, fundam os reinos de Arnor e Gondor",
+        "ru": "Элендил с сыновьями, спасшиеся на девяти кораблях, основывают королевства Арнор и Гондор",
+        "tr": "Dokuz gemiyle kurtulan Elendil ve oğulları, Arnor ve Gondor krallıklarını kurar",
+        "zh": "埃兰迪尔父子带着九艘船逃出生天，建立阿尔诺与刚铎两个王国"
+      }
+    },
+    {
+      "when": "SA 3429",
+      "text": {
+        "en": "Sauron attacks Gondor and starts the war that will cost him the Ring",
+        "de": "Sauron greift Gondor an und beginnt den Krieg, der ihn den Ring kosten wird",
+        "es": "Sauron ataca Gondor y desata la guerra que le costará el Anillo",
+        "fr": "Sauron attaque le Gondor et déclenche la guerre qui lui coûtera l'Anneau",
+        "it": "Sauron attacca Gondor e scatena la guerra che gli costerà l'Anello",
+        "ja": "サウロンがゴンドールを攻撃し、みずから指輪を失うことになる戦争を始める",
+        "ko": "사우론이 곤도르를 공격해, 끝내 자신이 반지를 잃게 될 전쟁을 일으킨다",
+        "pt": "Sauron ataca Gondor e dá início à guerra que lhe custará o Anel",
+        "ru": "Саурон нападает на Гондор и начинает войну, которая будет стоить ему Кольца",
+        "tr": "Sauron Gondor'a saldırır ve ona Yüzük'ü kaybettirecek savaşı başlatır",
+        "zh": "索隆进攻刚铎，挑起那场终将令他失去魔戒的战争"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "faramir",
+      "occasion": {
+        "en": "to Éowyn on the walls of Minas Tirith, about a dream that often comes to him",
+        "de": "zu Éowyn auf den Mauern von Minas Tirith, über einen oft wiederkehrenden Traum",
+        "es": "a Éowyn en las murallas de Minas Tirith, sobre un sueño que tiene a menudo",
+        "fr": "à Éowyn, sur les murs de Minas Tirith, au sujet d'un rêve qu'il fait souvent",
+        "it": "a Éowyn, sulle mura di Minas Tirith, a proposito di un sogno ricorrente",
+        "ja": "ミナス・ティリスの城壁でエオウィンに、たびたび見る夢について",
+        "ko": "미나스 티리스 성벽에서 에오윈에게, 자주 꾸는 꿈을 이야기하며",
+        "pt": "a Éowyn, nas muralhas de Minas Tirith, sobre um sonho que ele costuma ter",
+        "ru": "Эовин на стенах Минас Тирита, о сне, который часто ему снится",
+        "tr": "Minas Tirith surlarında Éowyn'e, sık sık gördüğü bir rüyayı anlatırken",
+        "zh": "在米那斯提力斯的城墙上，对伊奥温谈起自己常做的一个梦"
+      }
+    }
+  ]
+}

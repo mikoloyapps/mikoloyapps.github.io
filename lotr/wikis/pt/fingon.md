@@ -1,4 +1,4 @@
-![](fingon/1.jpg)
+![Fingon, o Valente, com uma ave de rapina na mão enluvada](fingon/1.jpg)
 
 <53>**Fingon**, o "Valente", era um elfo noldorin, o filho mais velho de Fingolfin e irmão mais velho de Turgon, Aredhel e Argon.
 

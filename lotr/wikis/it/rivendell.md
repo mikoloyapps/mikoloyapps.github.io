@@ -1,4 +1,4 @@
-![](rivendell/1.jpg)
+![La Compagnia lascia Gran Burrone attraversando il ponte di pietra (film)](rivendell/1.jpg)
 
 > *"Il solo fatto di trovarsi lì era una cura per la stanchezza, la paura e la tristezza."*
 >> \- Il narratore, sulla casa di Elrond, in La Compagnia dell'Anello

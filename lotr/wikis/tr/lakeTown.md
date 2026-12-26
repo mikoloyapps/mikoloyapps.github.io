@@ -1,4 +1,4 @@
-![](lakeTown/1.jpg)
+![Göl Kasabası'nın ahşap çatıları, kuleleri ve buzlu kanalları (film)](lakeTown/1.jpg)
 
 > *"Ama her şey kederle son bulacak, Göl de parıldayıp yanacak."*
 >> \- Bard, Göl Kasabası'nda eski kehaneti okurken, Hobbit: Smaug'un Çorak Toprakları (film)

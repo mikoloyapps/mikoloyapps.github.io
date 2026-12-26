@@ -1,4 +1,4 @@
-![](ingwion/1.jpg)
+![Ingwion, Gazap Savaşı'nda altın zırhıyla Valinor Ordusu'nun saflarında](ingwion/1.jpg)
 
 <53>**Ingwion** bir Vanyar Elfiydi ve Elflerin Yüce Kralı Ingwë'nin oğluydu.
 

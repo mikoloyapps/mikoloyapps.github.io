@@ -1,4 +1,4 @@
-![](helmsDeep/1.jpg)
+![Un cavaliere solitario guarda il Trombatorrione al di là della valle (film)](helmsDeep/1.jpg)
 
 > *"C'è buona roccia, qui. Questa terra ha ossa robuste."*
 >> \- Gimli a Legolas, sulle Mura Fossato, in Le due torri

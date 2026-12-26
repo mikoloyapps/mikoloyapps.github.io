@@ -1,4 +1,4 @@
-![](elwing/1.jpg)
+![Elwing die Weiße, neben ihr weiße Vögel, die in den Wolken fliegen](elwing/1.jpg)
 
 <53>**Elwing**, auch bekannt als **Elwing die Weiße**, war die Tochter von Dior dem Schönen und seiner Frau Nimloth. Sie war die jüngere Schwester der Zwillingsbrüder Eluréd und Elurín. Sie wurde die Frau von Earendil dem Seefahrer und war die Mutter von Elrond und Elros.
 

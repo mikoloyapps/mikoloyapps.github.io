@@ -1,4 +1,4 @@
-![](deagol/1.jpg)
+![Déagol gazes at the One Ring in his muddy hand (film)](deagol/1.jpg)
 
 <53>**Déagol**, also known as **Nahald**, was a Stoor-hobbit of the Gladden Fields. Déagol was the cousin and best friend of Sméagol until his discovery of the Ring.
 

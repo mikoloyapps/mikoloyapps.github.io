@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Rohirrim, Minas Tirith'i kuşatan orklara hücum ediyor](battleOfThePelennorFields/1.jpg)
 
 > *"Onları üreten Gölge ancak alay edip taklit edebilir, yaratamaz: Kendine ait, gerçek, yeni şeyler ortaya koyamaz."*
 >> \- Frodo, Cirith Ungol Kulesi'nde Sam'e, Kralın Dönüşü
@@ -36,7 +36,7 @@
 
 ## **Sauron'un askerleri**
 
-![](battleOfAzanulbizar/1.jpg)
+![Baltasını kaldırmış bir cüce, ulu bir cüce kapısı önünde orklara kafa tutuyor](battleOfAzanulbizar/1.jpg)
 
 #### Cüceler ile orklar Moria'nın kapıları önünde çarpışıyor
 
@@ -48,7 +48,7 @@
 
 ## **Yüzük Savaşı**
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai, gece saldırısında merdivenlerle Dip Duvarı'na tırmanırken (film)](battleOfTheHornburg/1.jpg)
 
 #### Uruk-hai, Miğfer Dibi'nde sura saldırıyor (film)
 

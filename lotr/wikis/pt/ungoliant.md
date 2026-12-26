@@ -1,4 +1,4 @@
-![](ungoliant/1.jpg)
+![Ungoliant se ergue sobre Morgoth, que segura no alto as Silmarils reluzentes](ungoliant/1.jpg)
 
 > *"Dar-te-ei tudo o que tua avidez exigir. Sim, com as duas mãos."*
 >> \- Melkor, a Ungoliant, em Avathar, em O Silmarillion

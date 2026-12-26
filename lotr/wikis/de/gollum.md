@@ -1,4 +1,4 @@
-![](gollum/1.jpg)
+![Gollum grinst in seiner dunklen Höhle verschlagen zur Seite (Film)](gollum/1.jpg)
 
 > *„Mein Schatz!“*
 >> \- Gollum über den Ring

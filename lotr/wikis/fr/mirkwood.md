@@ -1,4 +1,4 @@
-![](mirkwood/1.jpg)
+![Araignées géantes tapies dans leurs toiles, en pleine Forêt Noire (film)](mirkwood/1.jpg)
 
 > *« Il n'y a pas de chemins sûrs dans cette partie du monde. »*
 >> \- Gandalf, à Bilbon, à l'orée de la forêt, dans Le Hobbit

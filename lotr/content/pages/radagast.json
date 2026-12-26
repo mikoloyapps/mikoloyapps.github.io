@@ -1,0 +1,242 @@
+{
+  "sentence": {
+    "en": "Radagast the Brown was sent to Middle-earth to oppose Sauron, but he gave his heart to birds and beasts, and unwittingly sent Gandalf into Saruman's trap.",
+    "de": "Radagast der Braune wurde nach Mittelerde gesandt, um Sauron entgegenzutreten, doch er schenkte sein Herz den Vögeln und Tieren und schickte Gandalf ahnungslos in Sarumans Falle.",
+    "es": "Radagast el Pardo fue enviado a la Tierra Media para oponerse a Sauron, pero entregó su corazón a las aves y las bestias y, sin saberlo, envió a Gandalf a la trampa de Saruman.",
+    "fr": "Envoyé en Terre du Milieu pour combattre Sauron, Radagast le Brun donna plutôt son cœur aux oiseaux et aux bêtes, et jeta sans le vouloir Gandalf dans le piège de Saroumane.",
+    "it": "Radagast il Bruno fu inviato nella Terra di Mezzo per contrastare Sauron, ma donò il cuore a uccelli e bestie e, senza saperlo, mandò Gandalf nella trappola di Saruman.",
+    "ja": "茶色のラダガストは、サウロンに対抗すべく中つ国（なかつくに）へ遣わされながら、鳥や獣に心を奪われ、はからずもガンダルフをサルマンの罠へと向かわせてしまった。",
+    "ko": "갈색의 라다가스트는 사우론에 맞서도록 가운데땅에 파견되었으나 새와 짐승에게 마음을 빼앗겼고, 자신도 모르게 간달프를 사루만의 함정으로 보내고 말았다.",
+    "pt": "Radagast, o Castanho, foi enviado à Terra-média para se opor a Sauron, mas entregou o coração às aves e aos animais e, sem saber, mandou Gandalf para a armadilha de Saruman.",
+    "ru": "Радагаста Бурого послали в Средиземье противостоять Саурону, но он отдал сердце птицам и зверям — и, сам того не ведая, отправил Гэндальфа в ловушку Сарумана.",
+    "tr": "Kahverengi Radagast, Orta Dünya'ya Sauron'a karşı koymak için gönderildi; ama gönlünü kuşlara ve hayvanlara kaptırdı, Gandalf'ı da bilmeden Saruman'ın tuzağına yolladı.",
+    "zh": "褐袍拉达加斯特奉派前往中洲对抗索隆，却把心交给了飞鸟走兽，还在无意间让甘道夫落入萨茹曼的圈套。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Maia of Yavanna, sent as a Wizard",
+        "de": "Maia Yavannas, als Zauberer entsandt",
+        "es": "Maia de Yavanna, enviado como Mago",
+        "fr": "Maia de Yavanna, envoyé comme Magicien",
+        "it": "Maia di Yavanna, inviato come Stregone",
+        "ja": "ヤヴァンナのマイア、魔法使いとして派遣",
+        "ko": "마법사로 파견된 야반나의 마이아",
+        "pt": "Maia de Yavanna, enviado como mago",
+        "ru": "Майа Йаванны, посланный как волшебник",
+        "tr": "Yavanna'nın Büyücü olarak gelen Maia'sı",
+        "zh": "雅凡娜的迈雅，奉派成为巫师"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Rhosgobel, on Mirkwood's western border",
+        "de": "Rhosgobel, am Westrand des Düsterwalds",
+        "es": "Rhosgobel, linde oeste del Bosque Negro",
+        "fr": "Rhosgobel, orée ouest de la Forêt Noire",
+        "it": "Rhosgobel, confine ovest di Bosco Atro",
+        "ja": "闇の森の西境、ロスゴベル",
+        "ko": "어둠숲 서쪽 경계의 로스고벨",
+        "pt": "Rhosgobel, oeste da Floresta das Trevas",
+        "ru": "Росгобел, у западной границы Лихолесья",
+        "tr": "Kuyutorman'ın batı sınırındaki Rhosgobel",
+        "zh": "黑森林西部边境的罗斯戈贝尔"
+      },
+      "wiki": "mirkwood"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Aiwendil, \"friend to birds\"",
+        "de": "Aiwendil, „Freund der Vögel“",
+        "es": "Aiwendil, «amigo de los pájaros»",
+        "fr": "Aiwendil, « ami des oiseaux »",
+        "it": "Aiwendil, \"amico degli uccelli\"",
+        "ja": "アイウェンディル「鳥の友」",
+        "ko": "아이웬딜(새의 친구)",
+        "pt": "Aiwendil, “amigo das aves”",
+        "ru": "Айвендил, «друг птиц»",
+        "tr": "Aiwendil, \"kuşların dostu\"",
+        "zh": "艾文迪尔，意为“鸟类之友”"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Unknown after the War of the Ring",
+        "de": "Nach dem Ringkrieg unbekannt",
+        "es": "Desconocido tras la Guerra del Anillo",
+        "fr": "Inconnu après la Guerre de l'Anneau",
+        "it": "Ignoto dopo la Guerra dell'Anello",
+        "ja": "指輪戦争後は不明",
+        "ko": "반지전쟁 이후 알 수 없음",
+        "pt": "Desconhecido após a Guerra do Anel",
+        "ru": "Неизвестна после Войны Кольца",
+        "tr": "Yüzük Savaşı'ndan sonrası bilinmiyor",
+        "zh": "魔戒大战后下落不明"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Sylvester McCoy",
+        "de": "Sylvester McCoy",
+        "es": "Sylvester McCoy",
+        "fr": "Sylvester McCoy",
+        "it": "Sylvester McCoy",
+        "ja": "シルヴェスター・マッコイ",
+        "ko": "실베스터 맥코이",
+        "pt": "Sylvester McCoy",
+        "ru": "Сильвестр Маккой",
+        "tr": "Sylvester McCoy",
+        "zh": "西尔维斯特·麦科伊"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Yavanna begs Curumo, later called Saruman, to take her servant Aiwendil with him to Middle-earth",
+        "de": "Yavanna bittet Curumo, den späteren Saruman, ihren Diener Aiwendil nach Mittelerde mitzunehmen",
+        "es": "Yavanna ruega a Curumo, el futuro Saruman, que lleve a su servidor Aiwendil a la Tierra Media",
+        "fr": "Yavanna supplie Curumo, le futur Saroumane, d'emmener son serviteur Aiwendil en Terre du Milieu",
+        "it": "Yavanna prega Curumo, poi detto Saruman, di portare il suo servo Aiwendil con sé nella Terra di Mezzo",
+        "ja": "ヤヴァンナが、のちのサルマンことクルモに、従者アイウェンディルを中つ国へ伴うよう懇願する",
+        "ko": "야반나가 훗날 사루만이라 불릴 쿠루모에게 자기 시종 아이웬딜을 가운데땅에 데려가 달라고 간청한다",
+        "pt": "Yavanna suplica a Curumo, mais tarde chamado Saruman, que leve à Terra-média o servo dela, Aiwendil",
+        "ru": "Йаванна упрашивает Курумо, будущего Сарумана, взять с собой в Средиземье её слугу Айвендила",
+        "tr": "Yavanna, ileride Saruman denecek Curumo'ya, hizmetkârı Aiwendil'i de Orta Dünya'ya götürmesi için yalvarır",
+        "zh": "雅凡娜恳求库茹莫（即后来的萨茹曼）带她的侍从艾文迪尔同赴中洲"
+      }
+    },
+    {
+      "text": {
+        "en": "Aiwendil lands at the Grey Havens in the form of an old Man and comes to be called Radagast",
+        "de": "Aiwendil landet in Gestalt eines alten Menschen an den Grauen Anfurten und erhält den Namen Radagast",
+        "es": "Aiwendil desembarca en los Puertos Grises con forma de anciano y llega a ser conocido como Radagast",
+        "fr": "Aiwendil débarque aux Havres Gris sous les traits d'un vieil Homme et finit par être appelé Radagast",
+        "it": "Aiwendil sbarca ai Porti Grigi nelle sembianze di un vecchio Uomo e viene poi chiamato Radagast",
+        "ja": "アイウェンディルが老人の姿で灰色港に上陸し、やがてラダガストと呼ばれるようになる",
+        "ko": "아이웬딜이 노인의 모습으로 회색항구에 상륙하고, 이후 라다가스트라 불리게 된다",
+        "pt": "Aiwendil desembarca nos Portos Cinzentos na forma de um homem velho e passa a ser chamado de Radagast",
+        "ru": "Айвендил высаживается в Серых Гаванях в облике старика, и со временем его начинают звать Радагастом",
+        "tr": "Aiwendil yaşlı bir insan kılığında Gri Limanlar'da karaya çıkar ve zamanla Radagast diye anılır",
+        "zh": "艾文迪尔以老人的形貌在灰港登岸，后来被称为拉达加斯特"
+      }
+    },
+    {
+      "text": {
+        "en": "Radagast settles at Rhosgobel, on the western borders of Mirkwood",
+        "de": "Radagast lässt sich in Rhosgobel am Westrand des Düsterwalds nieder",
+        "es": "Radagast se instala en Rhosgobel, en los lindes occidentales del Bosque Negro",
+        "fr": "Radagast s'établit à Rhosgobel, à la lisière occidentale de la Forêt Noire",
+        "it": "Radagast si stabilisce a Rhosgobel, ai confini occidentali di Bosco Atro",
+        "ja": "ラダガストが闇の森の西の境にあるロスゴベルに住みつく",
+        "ko": "라다가스트가 어둠숲 서쪽 경계의 로스고벨에 정착한다",
+        "pt": "Radagast se estabelece em Rhosgobel, na orla oeste da Floresta das Trevas",
+        "ru": "Радагаст поселяется в Росгобеле, на западной окраине Лихолесья",
+        "tr": "Radagast, Kuyutorman'ın batı sınırındaki Rhosgobel'e yerleşir",
+        "zh": "拉达加斯特定居于黑森林西部边境的罗斯戈贝尔"
+      }
+    },
+    {
+      "text": {
+        "en": "Radagast lends Saruman birds and beasts as spies, not knowing that he wants the Ring for himself",
+        "de": "Radagast überlässt Saruman Vögel und Tiere als Späher, ohne zu ahnen, dass dieser den Ring für sich will",
+        "es": "Radagast cede a Saruman aves y bestias como espías, sin saber que este quiere el Anillo para sí",
+        "fr": "Radagast prête à Saroumane oiseaux et bêtes pour espions, sans savoir qu'il convoite l'Anneau pour lui-même",
+        "it": "Radagast presta a Saruman uccelli e bestie come spie, ignaro che egli vuole l'Anello per sé",
+        "ja": "サルマンが指輪をわがものにしたがっているとは知らず、ラダガストが鳥や獣を密偵として貸す",
+        "ko": "라다가스트가 반지를 노리는 사루만의 속셈을 모른 채 그에게 새와 짐승을 첩자로 빌려준다",
+        "pt": "Radagast cede aves e animais a Saruman como espiões, sem saber que ele quer o Anel para si",
+        "ru": "Радагаст даёт Саруману птиц и зверей в соглядатаи, не зная, что тот ищет Кольцо для себя",
+        "tr": "Radagast, Saruman'a casusluk için kuşlar ve hayvanlar ödünç verir; onun Yüzük'ü kendine istediğini bilmez",
+        "zh": "拉达加斯特把鸟兽借给萨茹曼充当探子，不知他想将魔戒据为己有"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Near Bree, Radagast warns Gandalf that the Nazgûl are abroad and passes on Saruman's invitation",
+        "de": "Bei Bree warnt Radagast Gandalf, dass die Nazgûl unterwegs sind, und überbringt Sarumans Einladung",
+        "es": "Cerca de Bree, Radagast avisa a Gandalf de que los Nazgûl andan sueltos y le da la invitación de Saruman",
+        "fr": "Près de Bree, Radagast avertit Gandalf que les Nazgûl rôdent et lui transmet l'invitation de Saroumane",
+        "it": "Vicino a Brea, Radagast avverte Gandalf che i Nazgûl sono in giro e gli riferisce l'invito di Saruman",
+        "ja": "ブリー村の近くで、ラダガストがガンダルフにナズグルの出現を警告し、サルマンの招きを伝える",
+        "ko": "라다가스트가 브리 근처에서 간달프에게 나즈굴의 출현을 경고하고 사루만의 초대를 전한다",
+        "pt": "Perto de Bri, Radagast avisa Gandalf de que os Nazgûl estão à solta e transmite o convite de Saruman",
+        "ru": "Близ Бри Радагаст предупреждает Гэндальфа о появлении назгулов и передаёт приглашение Сарумана",
+        "tr": "Radagast, Bree yakınında Gandalf'a Nazgûllerin yola çıktığını haber verir ve Saruman'ın çağrısını iletir",
+        "zh": "拉达加斯特在布理附近警告甘道夫那兹古尔已经出动，并转达萨茹曼的邀请"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gwaihir, bringing news to Orthanc at Radagast's request, carries the captive Gandalf to freedom",
+        "de": "Gwaihir bringt auf Radagasts Bitte Nachrichten zum Orthanc und trägt den gefangenen Gandalf in die Freiheit",
+        "es": "Gwaihir, que lleva noticias a Orthanc a petición de Radagast, libera al cautivo Gandalf llevándolo consigo",
+        "fr": "Venu à Orthanc porter des nouvelles à la demande de Radagast, Gwaihir arrache Gandalf à sa captivité",
+        "it": "Gwaihir, giunto a Orthanc con notizie su richiesta di Radagast, porta in salvo Gandalf prigioniero",
+        "ja": "ラダガストの頼みでオルサンクに知らせを運んだグワイヒアが、囚われのガンダルフを救い出す",
+        "ko": "라다가스트의 부탁으로 오르상크에 소식을 전하러 온 과이히르가 갇힌 간달프를 태우고 탈출한다",
+        "pt": "Ao levar notícias a Orthanc a pedido de Radagast, Gwaihir carrega o prisioneiro Gandalf para a liberdade",
+        "ru": "Гваихир, по просьбе Радагаста принёсший вести в Ортханк, уносит пленного Гэндальфа на свободу",
+        "tr": "Radagast'ın ricasıyla Orthanc'a haber getiren Gwaihir, tutsak Gandalf'ı özgürlüğüne taşır",
+        "zh": "格怀希尔应拉达加斯特之请前往欧尔桑克报信，并载着被囚的甘道夫逃出生天"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Scouts from Rivendell reach Rhosgobel and find that Radagast is not there",
+        "de": "Kundschafter aus Bruchtal erreichen Rhosgobel und treffen Radagast dort nicht an",
+        "es": "Unos exploradores de Rivendel llegan a Rhosgobel y descubren que Radagast no está allí",
+        "fr": "Des éclaireurs de Fondcombe atteignent Rhosgobel et n'y trouvent pas Radagast",
+        "it": "Gli esploratori di Gran Burrone raggiungono Rhosgobel, ma non vi trovano Radagast",
+        "ja": "裂け谷の斥候がロスゴベルにたどり着くが、ラダガストの姿はない",
+        "ko": "깊은골의 정찰대가 로스고벨에 이르지만 라다가스트는 그곳에 없다",
+        "pt": "Batedores de Valfenda chegam a Rhosgobel e descobrem que Radagast não está lá",
+        "ru": "Разведчики из Ривенделла добираются до Росгобела, но Радагаста там не находят",
+        "tr": "Ayrıkvadi'den yola çıkan gözcüler Rhosgobel'e varır ve Radagast'ın orada olmadığını görür",
+        "zh": "幽谷派出的斥候抵达罗斯戈贝尔，发现拉达加斯特不在那里"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Bilbo, on the road in the rain, when he asks about the other wizards",
+        "de": "zu Bilbo, unterwegs im Regen, als dieser nach den anderen Zauberern fragt",
+        "es": "a Bilbo, de camino bajo la lluvia, cuando este pregunta por los otros magos",
+        "fr": "à Bilbon, qui l'interroge en route, sous la pluie, sur les autres magiciens",
+        "it": "a Bilbo, in viaggio sotto la pioggia, quando gli chiede degli altri Stregoni",
+        "ja": "雨の道中、ほかの魔法使いのことを尋ねるビルボに",
+        "ko": "빗길에서 다른 마법사들에 대해 묻는 빌보에게",
+        "pt": "a Bilbo, na estrada sob a chuva, quando ele pergunta sobre os outros magos",
+        "ru": "отвечая Бильбо в пути под дождём на вопрос о других волшебниках",
+        "tr": "yağmur altında yolda, öteki büyücüleri soran Bilbo'ya",
+        "zh": "对比尔博，雨中赶路，被问起其他巫师时"
+      }
+    },
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "at the Council of Elrond in Rivendell",
+        "de": "beim Rat von Elrond in Bruchtal",
+        "es": "en el Concilio de Elrond, en Rivendel",
+        "fr": "au Conseil d'Elrond, à Fondcombe",
+        "it": "al Consiglio di Elrond, a Gran Burrone",
+        "ja": "裂け谷でのエルロンドの会議にて",
+        "ko": "깊은골에서 열린 엘론드의 회의에서",
+        "pt": "no Conselho de Elrond, em Valfenda",
+        "ru": "на Совете Элронда в Ривенделле",
+        "tr": "Ayrıkvadi'de, Elrond'un Divanı'nda",
+        "zh": "在幽谷，埃尔隆德的会议上"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](ulmo/1.jpg)
+![Ulmo surgit de la mer, trident en main, dans le fracas d'une grande vague](ulmo/1.jpg)
 
 > *« N'aime pas trop l'œuvre de tes mains… »*
 >> \- Ulmo, à Turgon, dans Le Silmarillion

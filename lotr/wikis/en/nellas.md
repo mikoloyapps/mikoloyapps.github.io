@@ -1,4 +1,4 @@
-![](nellas/1.jpg)
+![Nellas resting among the roots of a tree in the woods of Doriath](nellas/1.jpg)
 
 <53>**Nellas** was an Elf-maiden of Doriath during the First Age.
 

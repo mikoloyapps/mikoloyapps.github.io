@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![洛希尔人冲向围攻米那斯提力斯的奥克](battleOfThePelennorFields/1.jpg)
 
 > *“孕育出他们的魔影只会拙劣仿造，不会创造：它造不出真正属于自己的新东西。”*
 >> \- 弗罗多在奇立斯乌苟之塔对山姆所言，《王者归来》
@@ -36,7 +36,7 @@
 
 ## **索隆的士兵**
 
-![](battleOfAzanulbizar/1.jpg)
+![雄伟的矮人大门前，一名矮人高举战斧，傲然面对奥克](battleOfAzanulbizar/1.jpg)
 
 #### 矮人与奥克在墨瑞亚大门前激战
 
@@ -48,7 +48,7 @@
 
 ## **魔戒大战**
 
-![](battleOfTheHornburg/1.jpg)
+![夜袭中，乌鲁克族架起梯子攀登深谷墙（电影）](battleOfTheHornburg/1.jpg)
 
 #### 乌鲁克族猛攻海尔姆深谷的城墙（电影）
 

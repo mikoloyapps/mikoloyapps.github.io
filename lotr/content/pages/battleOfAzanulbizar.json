@@ -1,0 +1,222 @@
+{
+  "sentence": {
+    "en": "At Azanulbizar the Dwarves broke the Orcs of Moria and killed Azog, then stood before the open gate of their lost home and turned away.",
+    "de": "Bei Azanulbizar schlugen die Zwerge die Orks von Moria und töteten Azog – dann standen sie vor dem offenen Tor ihrer verlorenen Heimat und kehrten um.",
+    "es": "En Azanulbizar, los Enanos aplastaron a los Orcos de Moria y mataron a Azog; luego, ante la puerta abierta de su hogar perdido, dieron media vuelta.",
+    "fr": "À Azanulbizar, les Nains écrasèrent les Orques de la Moria et tuèrent Azog ; puis, devant la porte ouverte de leur demeure perdue, ils s'en retournèrent.",
+    "it": "Ad Azanulbizar i Nani sbaragliarono gli Orchi di Moria e uccisero Azog; poi, davanti al cancello aperto della loro patria perduta, si voltarono e se ne andarono.",
+    "ja": "アザヌルビザールでモリアのオークを打ち破り、アゾグを討ち取ったドワーフは、失われた故郷の開け放たれた門の前に立ち、そして背を向けて去った。",
+    "ko": "아자눌비자르에서 난쟁이들은 모리아의 오르크를 무찌르고 아조그를 죽였지만, 잃어버린 고향의 열린 문 앞에서 발길을 돌렸다.",
+    "pt": "Em Azanulbizar, os anões derrotaram os orcs de Moria e mataram Azog; depois, diante do portão aberto de seu lar perdido, deram as costas e partiram.",
+    "ru": "У Азанулбизара гномы разбили орков Мории и убили Азога, а потом постояли перед открытыми вратами своего утраченного дома и повернули прочь.",
+    "tr": "Cüceler Azanulbizar'da Moria orklarını bozguna uğratıp Azog'u öldürdü; sonra yitik yurtlarının açık kapısı önünde durdular ve geri döndüler.",
+    "zh": "在阿扎努比扎，矮人击溃了墨瑞亚的奥克，杀死了阿佐格；然而站在失落家园敞开的大门前，他们却转身离去。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "when": "TA 2799"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Dimrill Dale, below Moria's East-gate",
+        "de": "Schattenbachtal, unter Morias Osttor",
+        "es": "Valle del Arroyo Sombrío, ante Moria",
+        "fr": "Vallée des Rigoles Sombres (Moria)",
+        "it": "Valle dei Rivi Tenebrosi, sotto Moria",
+        "ja": "モリアの東門の下、おぼろ谷",
+        "ko": "모리아 동문 아래 어둔내골짜기",
+        "pt": "Vale do Riacho Escuro, ao pé de Moria",
+        "ru": "Черноречье, у Восточных врат Мории",
+        "tr": "Dimrill Vadisi, Doğu Kapısı'nın aşağısı",
+        "zh": "黯溪谷，墨瑞亚东门下方"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Thráin's Dwarves against Azog's Orcs",
+        "de": "Thráins Zwerge gegen Azogs Orks",
+        "es": "Enanos de Thráin contra Orcos de Azog",
+        "fr": "Nains de Thráin contre Orques d'Azog",
+        "it": "Nani di Thráin contro Orchi di Azog",
+        "ja": "スラインのドワーフ軍とアゾグのオーク軍",
+        "ko": "스라인의 난쟁이 대 아조그의 오르크",
+        "pt": "Anões de Thráin contra orcs de Azog",
+        "ru": "Гномы Траина и орки Азога",
+        "tr": "Thráin'in cüceleri ve Azog'un orkları",
+        "zh": "瑟莱因麾下的矮人与阿佐格麾下的奥克"
+      }
+    },
+    {
+      "label": "victor",
+      "wiki": "dwarves"
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Frerin, Fundin and Náin",
+        "de": "Frerin, Fundin und Náin",
+        "es": "Frerin, Fundin y Náin",
+        "fr": "Frerin, Fundin et Náin",
+        "it": "Frerin, Fundin e Náin",
+        "ja": "フレリン、フンディン、ナイン",
+        "ko": "프레린, 푼딘, 나인",
+        "pt": "Frerin, Fundin e Náin",
+        "ru": "Фрерин, Фундин и Наин",
+        "tr": "Frerin, Fundin ve Náin",
+        "zh": "弗雷林、芬丁和纳因"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2790",
+      "text": {
+        "en": "Azog murders Thrór in Moria and burns his own name into the dead king's forehead",
+        "de": "Azog ermordet Thrór in Moria und brennt dem toten König seinen eigenen Namen in die Stirn",
+        "es": "Azog asesina a Thrór en Moria y graba a fuego su propio nombre en la frente del rey muerto",
+        "fr": "Azog assassine Thrór dans la Moria et marque son propre nom au fer rouge sur le front du roi mort",
+        "it": "Azog assassina Thrór a Moria e marchia a fuoco il proprio nome sulla fronte del re morto",
+        "ja": "アゾグがモリアでスロールを殺害し、亡き王の額に自分の名を焼きつける",
+        "ko": "아조그가 모리아에서 스로르를 살해하고 죽은 왕의 이마에 자기 이름을 낙인으로 새긴다",
+        "pt": "Azog assassina Thrór em Moria e grava a fogo o próprio nome na testa do rei morto",
+        "ru": "Азог убивает в Мории Трора и выжигает своё имя на лбу мёртвого короля",
+        "tr": "Azog, Thrór'u Moria'da öldürür ve ölü kralın alnına kendi adını dağlar",
+        "zh": "阿佐格在墨瑞亚杀害瑟罗尔，并把自己的名字烙在这位死去国王的额头上"
+      }
+    },
+    {
+      "when": "TA 2793",
+      "text": {
+        "en": "Thráin's Dwarves go to war and storm the Orc-holds of the Misty Mountains one by one",
+        "de": "Thráins Zwerge ziehen in den Krieg und erstürmen eine Orkfestung des Nebelgebirges nach der anderen",
+        "es": "Los Enanos de Thráin van a la guerra y asaltan una a una las guaridas orcas de las Montañas Nubladas",
+        "fr": "Les Nains de Thráin entrent en guerre et prennent d'assaut un à un les repaires orques des Monts Brumeux",
+        "it": "I Nani di Thráin entrano in guerra ed espugnano a uno a uno i covi degli Orchi nelle Montagne Nebbiose",
+        "ja": "スライン率いるドワーフが戦を起こし、霧ふり山脈のオークの砦を次々に攻め落とす",
+        "ko": "스라인의 난쟁이들이 전쟁에 나서 안개산맥의 오르크 소굴을 하나씩 함락한다",
+        "pt": "Os anões de Thráin vão à guerra e tomam, um a um, os covis dos orcs nas Montanhas Sombrias",
+        "ru": "Гномы Траина идут войной на орков и одну за другой берут приступом их крепости в Мглистых горах",
+        "tr": "Thráin'in cüceleri savaşa girer ve Dumanlı Dağlar'daki ork inlerini birer birer basar",
+        "zh": "瑟莱因的矮人兴兵开战，逐一攻破迷雾山脉中的奥克据点"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Thorin fights on with an oak bough in place of his shield and earns the name Oakenshield",
+        "de": "Thorin kämpft mit einem Eichenast statt seines Schildes weiter und erwirbt den Beinamen Eichenschild",
+        "es": "Thorin sigue luchando con una rama de roble por escudo y se gana el nombre de Escudo de Roble",
+        "fr": "Thorin continue le combat, une branche de chêne en guise de bouclier, et y gagne le nom d'Écu-de-Chêne",
+        "it": "Thorin continua a battersi con un ramo di quercia per scudo e si guadagna il nome di Scudodiquercia",
+        "ja": "トーリンが盾の代わりに樫の大枝を手に戦い続け、オーケンシールドの異名を得る",
+        "ko": "소린이 방패 대신 참나무 가지를 들고 계속 싸워 참나무방패라는 이름을 얻는다",
+        "pt": "Thorin segue lutando com um galho de carvalho no lugar do escudo e ganha o nome de Escudo de Carvalho",
+        "ru": "Торин продолжает бой с дубовой ветвью вместо щита и получает прозвище Дубощит",
+        "tr": "Thorin, kalkanı yerine bir meşe dalıyla dövüşmeyi sürdürür ve Meşekalkan adını kazanır",
+        "zh": "梭林以橡树枝代替盾牌继续奋战，由此得名“橡木盾”"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Náin of the Iron Hills challenges Azog at the gate of Moria and dies of a broken neck",
+        "de": "Náin von den Eisenbergen fordert Azog am Tor von Moria heraus und stirbt mit gebrochenem Genick",
+        "es": "Náin de las Colinas de Hierro desafía a Azog a las puertas de Moria y muere con el cuello roto",
+        "fr": "Náin, des Monts de Fer, défie Azog à la porte de la Moria et meurt la nuque brisée",
+        "it": "Náin dei Colli Ferrosi sfida Azog davanti al cancello di Moria e muore con il collo spezzato",
+        "ja": "くろがね連山のナインがモリアの門前でアゾグに挑み、首を折られて命を落とす",
+        "ko": "철산의 나인이 모리아 문 앞에서 아조그에게 도전했다가 목이 부러져 죽는다",
+        "pt": "Náin, das Colinas de Ferro, desafia Azog no portão de Moria e morre com o pescoço quebrado",
+        "ru": "Наин с Железных холмов вызывает Азога на бой у врат Мории и гибнет со сломанной шеей",
+        "tr": "Demir Tepeler'den Náin, Moria'nın kapısında Azog'a meydan okur ve boynu kırılarak ölür",
+        "zh": "铁丘陵的纳因在墨瑞亚大门前向阿佐格挑战，颈骨折断而死"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Young Dáin Ironfoot chases Azog up the steps of Moria and beheads him",
+        "de": "Der junge Dáin Eisenfuß jagt Azog die Stufen von Moria hinauf und schlägt ihm den Kopf ab",
+        "es": "El joven Dáin Pie de Hierro persigue a Azog por las escaleras de Moria y lo decapita",
+        "fr": "Le jeune Dáin Pied d'Acier gravit les marches de la Moria à la poursuite d'Azog et le décapite",
+        "it": "Il giovane Dáin Piediferro insegue Azog su per i gradini di Moria e lo decapita",
+        "ja": "若きくろがね足のダインがモリアの石段を駆け上がってアゾグを追い、その首をはねる",
+        "ko": "젊은 무쇠발 다인이 모리아의 계단 위로 아조그를 뒤쫓아 목을 벤다",
+        "pt": "O jovem Dáin Pé de Ferro persegue Azog escadaria acima, em Moria, e o decapita",
+        "ru": "Юный Даин Железностоп бросается за Азогом вверх по ступеням Мории и отрубает ему голову",
+        "tr": "Genç Dáin Demirayak, Azog'u Moria'nın basamaklarından yukarı kovalar ve başını keser",
+        "zh": "年轻的戴因·铁足追着阿佐格冲上墨瑞亚门前的台阶，砍下他的头颅"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Thráin's army refuses to enter Moria, and Dáin warns him that Durin's Bane is still inside",
+        "de": "Das Heer weigert sich, Moria zu betreten, und Dáin warnt Thráin, dass Durins Fluch noch darin haust",
+        "es": "El ejército se niega a entrar en Moria, y Dáin advierte a Thráin de que el Daño de Durin sigue dentro",
+        "fr": "L'armée refuse d'entrer dans la Moria, et Dáin avertit Thráin que le Fléau de Durin s'y trouve toujours",
+        "it": "L'esercito rifiuta di entrare a Moria, e Dáin avverte Thráin che il Flagello di Durin è ancora là dentro",
+        "ja": "スラインの軍勢がモリアに入ることを拒み、ダインはドゥリンの禍がなお中に潜むとスラインに警告する",
+        "ko": "스라인의 군대가 모리아 입성을 거부하고, 다인은 그에게 두린의 재앙이 아직 안에 있다고 경고한다",
+        "pt": "O exército se recusa a entrar em Moria, e Dáin avisa Thráin de que a Ruína de Durin continua lá dentro",
+        "ru": "Войско Траина отказывается войти в Морию, и Даин предупреждает его самого: Погибель Дурина всё ещё там",
+        "tr": "Thráin'in ordusu Moria'ya girmeyi reddeder; Dáin onu uyarır: Durin'in Felaketi hâlâ içeridedir",
+        "zh": "瑟莱因的军队拒绝进入墨瑞亚，戴因警告他，都林的克星仍在里面"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "The Dwarves burn their dead on pyres because there are too many to lay in stone",
+        "de": "Die Zwerge verbrennen ihre Toten auf Scheiterhaufen, weil es zu viele sind, um sie in Stein zu betten",
+        "es": "Los Enanos queman a sus muertos en piras, pues son demasiados para darles sepultura en piedra",
+        "fr": "Trop nombreux pour être ensevelis dans la pierre, les morts des Nains sont brûlés sur des bûchers",
+        "it": "I Nani bruciano i loro caduti sulle pire, perché sono troppi per dar loro sepoltura nella pietra",
+        "ja": "死者が多すぎて石の墓に納めきれず、ドワーフは薪を積んで亡骸を火葬にする",
+        "ko": "난쟁이들이 전사자가 너무 많아 돌무덤에 안치하지 못하고 장작더미 위에서 화장한다",
+        "pt": "Os anões queimam seus mortos em piras, pois são numerosos demais para sepultá-los na pedra",
+        "ru": "Гномы сжигают павших на кострах: их слишком много, чтобы всех похоронить в камне",
+        "tr": "Cüceler, taş mezarlara sığmayacak kadar çok olan ölülerini odun yığınlarında yakar",
+        "zh": "阵亡者太多，无法一一安葬于石墓，矮人只得架起柴堆火化死者"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf throws down the Balrog of Moria on the mountaintop above the old battlefield",
+        "de": "Gandalf stürzt den Balrog von Moria vom Berggipfel über dem alten Schlachtfeld in die Tiefe",
+        "es": "Gandalf derriba al Balrog de Moria en la cumbre que se alza sobre el antiguo campo de batalla",
+        "fr": "Au sommet de la montagne qui domine l'ancien champ de bataille, Gandalf terrasse le Balrog de la Moria",
+        "it": "Gandalf fa precipitare il Balrog di Moria dalla vetta che sovrasta l'antico campo di battaglia",
+        "ja": "ガンダルフが古戦場を見下ろす山の頂から、モリアのバルログを投げ落とす",
+        "ko": "간달프가 옛 싸움터 위로 솟은 산꼭대기에서 모리아의 발로그를 아래로 내던진다",
+        "pt": "Gandalf derruba o Balrog de Moria no cume da montanha, acima do antigo campo de batalha",
+        "ru": "Гэндальф низвергает балрога Мории на вершине горы над древним полем битвы",
+        "tr": "Gandalf, eski savaş meydanına bakan dağın doruğunda Moria'nın Balrog'unu aşağı savurur",
+        "zh": "甘道夫在昔日战场上方的山巅，将墨瑞亚的炎魔打落山下"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "dwarves",
+      "occasion": {
+        "en": "to Thráin, the morning after the battle, when he claims Khazad-dûm",
+        "de": "zu Thráin, am Morgen nach der Schlacht, als dieser Khazad-dûm beansprucht",
+        "es": "a Thráin, la mañana después de la batalla, cuando reclama Khazad-dûm",
+        "fr": "à Thráin, le matin après la bataille, quand il revendique Khazad-dûm",
+        "it": "a Thráin, il mattino dopo la battaglia, quando questi rivendica Khazad-dûm",
+        "ja": "合戦の翌朝、カザド＝ドゥムの領有を唱えるスラインに",
+        "ko": "전투 이튿날 아침, 크하잣둠을 차지하겠다는 스라인에게",
+        "pt": "a Thráin, na manhã seguinte à batalha, quando este reivindica Khazad-dûm",
+        "ru": "Траину, наутро после битвы, когда тот заявляет права на Кхазад-дум",
+        "tr": "Khazad-dûm'da hak iddia eden Thráin'e, savaşın ertesi sabahı",
+        "zh": "战后次日清晨，对宣告收复卡扎督姆的瑟莱因"
+      }
+    }
+  ]
+}

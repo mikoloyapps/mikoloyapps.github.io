@@ -1,0 +1,235 @@
+{
+  "sentence": {
+    "en": "The Battle of Five Armies began as a quarrel over a dragon's gold and ended with Elves, Men and Dwarves fighting side by side, at the cost of Thorin's life.",
+    "de": "Die Schlacht der Fünf Heere begann als Streit um das Gold eines Drachen und endete damit, dass Elben, Menschen und Zwerge Seite an Seite kämpften – um den Preis von Thorins Leben.",
+    "es": "La Batalla de los Cinco Ejércitos empezó como una disputa por el oro de un dragón y acabó con Elfos, Hombres y Enanos luchando codo con codo, a costa de la vida de Thorin.",
+    "fr": "Née d'une querelle autour de l'or d'un dragon, la Bataille des Cinq Armées vit finalement Elfes, Hommes et Nains combattre côte à côte, au prix de la vie de Thorin.",
+    "it": "La Battaglia delle Cinque Armate nacque da una contesa per l'oro di un drago e finì con Elfi, Uomini e Nani a combattere fianco a fianco, a prezzo della vita di Thorin.",
+    "ja": "五軍の合戦は、竜の黄金をめぐる争いに始まり、最後にはエルフと人間とドワーフが肩を並べて戦ったが、その代償はトーリンの命だった。",
+    "ko": "다섯 군대 전투는 용의 황금을 둘러싼 다툼에서 시작해 요정과 인간, 난쟁이가 나란히 싸우는 것으로 끝났지만, 그 대가는 소린의 목숨이었다.",
+    "pt": "A Batalha dos Cinco Exércitos começou como uma disputa pelo ouro de um dragão e terminou com elfos, homens e anões lutando lado a lado, ao preço da vida de Thorin.",
+    "ru": "Битва пяти воинств началась со ссоры из-за драконьего золота, а завершилась тем, что эльфы, люди и гномы бились плечом к плечу; Торину это стоило жизни.",
+    "tr": "Beş Ordunun Savaşı, bir ejderhanın altınları yüzünden çıkan bir kavgayla başladı; elflerin, insanların ve cücelerin omuz omuza çarpışmasıyla, Thorin'in canı pahasına sona erdi.",
+    "zh": "五军之战因争夺恶龙的黄金而起，最终精灵、人类与矮人并肩作战，梭林却为此付出了生命。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "when": "TA 2941"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Beneath the Lonely Mountain",
+        "de": "Am Fuß des Einsamen Berges",
+        "es": "Al pie de la Montaña Solitaria",
+        "fr": "Au pied de la Montagne Solitaire",
+        "it": "Ai piedi della Montagna Solitaria",
+        "ja": "はなれ山の麓",
+        "ko": "외로운 산 기슭",
+        "pt": "Ao pé da Montanha Solitária",
+        "ru": "У подножия Одинокой горы",
+        "tr": "Yalnız Dağ'ın etekleri",
+        "zh": "孤山脚下"
+      },
+      "wiki": "erebor"
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Elves, Men, Dwarves; Goblins, Wargs",
+        "de": "Elben, Menschen, Zwerge; Orks, Warge",
+        "es": "Elfos, Hombres, Enanos; Trasgos, Huargos",
+        "fr": "Elfes, Hommes, Nains ; Gobelins, Wargs",
+        "it": "Elfi, Uomini e Nani; Goblin e Mannari",
+        "ja": "エルフ・人間・ドワーフ対ゴブリン・ワーグ",
+        "ko": "요정·인간·난쟁이 대 고블린·와르그",
+        "pt": "Elfos, homens, anões; goblins, wargs",
+        "ru": "Эльфы, люди, гномы; гоблины, варги",
+        "tr": "Elf, insan, cüce; goblin, warg",
+        "zh": "精灵、人类、矮人对半兽人、座狼"
+      }
+    },
+    {
+      "label": "victor",
+      "text": {
+        "en": "The allies, aided by Eagles and Beorn",
+        "de": "Die Verbündeten mit Adlern und Beorn",
+        "es": "Los aliados, con las Águilas y Beorn",
+        "fr": "Les alliés, aidés des Aigles et de Beorn",
+        "it": "Alleati, con l'aiuto di Aquile e Beorn",
+        "ja": "大鷲とビヨルンが加勢した同盟軍",
+        "ko": "독수리와 베오른이 도운 연합군",
+        "pt": "Aliados, com ajuda das águias e de Beorn",
+        "ru": "Союзники с помощью орлов и Беорна",
+        "tr": "Kartallar ve Beorn'un yardımıyla ittifak",
+        "zh": "联军，得大鹰与贝奥恩相助"
+      }
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Thorin, Fíli and Kíli",
+        "de": "Thorin, Fíli und Kíli",
+        "es": "Thorin, Fíli y Kíli",
+        "fr": "Thorin, Fíli et Kíli",
+        "it": "Thorin, Fíli e Kíli",
+        "ja": "トーリン、フィーリ、キーリ",
+        "ko": "소린, 필리, 킬리",
+        "pt": "Thorin, Fíli e Kíli",
+        "ru": "Торин, Фили и Кили",
+        "tr": "Thorin, Fíli ve Kíli",
+        "zh": "梭林、菲力与奇力"
+      },
+      "wiki": "thorinII"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard shoots down Smaug, and the dragon's hoard seems to lie unguarded",
+        "de": "Bards Pfeil holt Smaug vom Himmel, und der Hort des Drachen scheint unbewacht",
+        "es": "Bardo abate a Smaug de un flechazo, y el tesoro del dragón parece quedar sin guardián",
+        "fr": "Bard abat Smaug d'une flèche, et le trésor du dragon semble rester sans gardien",
+        "it": "Bard abbatte Smaug, e il tesoro del drago sembra rimasto incustodito",
+        "ja": "バルドがスマウグを射落とし、竜の財宝は守る者もなく残されたかに見える",
+        "ko": "바르드가 스마우그를 쏘아 떨어뜨리고, 용의 보물은 지키는 이가 없는 듯 보인다",
+        "pt": "Bard abate Smaug com uma flecha, e o tesouro do dragão parece estar sem guarda",
+        "ru": "Бард сражает Смауга стрелой, и кажется, что сокровища дракона никто не охраняет",
+        "tr": "Bard, Smaug'u vurup düşürür; ejderhanın hazinesi korumasız kalmış gibi görünür",
+        "zh": "巴德射落斯毛格，恶龙的宝藏似乎已无人看守"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo gives Bard the Arkenstone, hoping to force Thorin to make peace",
+        "de": "Bilbo gibt Bard den Arkenstein und hofft, Thorin so zum Frieden zu zwingen",
+        "es": "Bilbo entrega a Bardo la Piedra del Arca con la esperanza de obligar a Thorin a hacer las paces",
+        "fr": "Bilbon remet l'Arkenstone à Bard, dans l'espoir de contraindre Thorin à faire la paix",
+        "it": "Bilbo consegna a Bard l'Arkengemma, sperando di costringere Thorin alla pace",
+        "ja": "ビルボがトーリンに和睦を迫ろうと、アーケン石をバルドに渡す",
+        "ko": "빌보가 소린을 압박해 화해시키려고 바르드에게 아르켄스톤을 내준다",
+        "pt": "Bilbo entrega a Pedra Arken a Bard, na esperança de forçar Thorin a fazer as pazes",
+        "ru": "Бильбо отдаёт Барду Аркенстон, надеясь вынудить Торина пойти на мир",
+        "tr": "Bilbo, Thorin'i barışa zorlamak umuduyla Arkentaşı'nı Bard'a verir",
+        "zh": "比尔博将阿肯宝石交给巴德，希望借此迫使梭林议和"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Dáin's Dwarves charge at Elves and Men until Gandalf warns of the Goblin army",
+        "de": "Dáins Zwerge stürmen gegen Elben und Menschen an, bis Gandalf vor dem Heer der Orks warnt",
+        "es": "Los Enanos de Dáin cargan contra Elfos y Hombres hasta que Gandalf avisa del ejército de los Trasgos",
+        "fr": "Les Nains de Dáin chargent Elfes et Hommes jusqu'à ce que Gandalf les avertisse de l'armée des Gobelins",
+        "it": "I Nani di Dáin caricano Elfi e Uomini, finché Gandalf non dà l'allarme: arriva l'esercito dei Goblin",
+        "ja": "ダイン率いるドワーフがエルフと人間に突撃するが、ゴブリン軍の襲来を告げるガンダルフの声に矛を収める",
+        "ko": "다인의 난쟁이들이 요정과 인간에게 돌격하다가, 고블린 군대가 온다는 간달프의 경고에 멈춘다",
+        "pt": "Os anões de Dáin investem contra elfos e homens, até Gandalf alertar para o exército dos goblins",
+        "ru": "Гномы Даина идут в атаку на эльфов и людей, но тут Гэндальф предупреждает о войске гоблинов",
+        "tr": "Dáin'in cüceleri, Gandalf goblin ordusunu haber verene dek elflere ve insanlara saldırır",
+        "zh": "戴因的矮人向精灵和人类发起冲锋，直到甘道夫示警半兽人大军来袭才罢手"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin bursts out of the gate and leads Elves, Men and Dwarves against the Goblin leader Bolg",
+        "de": "Thorin bricht aus dem Tor hervor und führt Elben, Menschen und Zwerge gegen den Orkführer Bolg",
+        "es": "Thorin irrumpe por la puerta y guía a Elfos, Hombres y Enanos contra Bolg, el jefe de los Trasgos",
+        "fr": "Thorin surgit de la porte et mène Elfes, Hommes et Nains contre Bolg, le chef des Gobelins",
+        "it": "Thorin irrompe dal cancello e guida Elfi, Uomini e Nani contro Bolg, il capo dei Goblin",
+        "ja": "トーリンが門から躍り出て、エルフ、人間、ドワーフを率い、ゴブリンの首領ボルグに立ち向かう",
+        "ko": "소린이 정문에서 뛰쳐나와 요정과 인간, 난쟁이를 이끌고 고블린 대장 볼그에게 맞선다",
+        "pt": "Thorin irrompe do portão e lidera elfos, homens e anões contra Bolg, o chefe dos goblins",
+        "ru": "Торин вырывается из ворот и ведёт эльфов, людей и гномов на предводителя гоблинов Болга",
+        "tr": "Thorin kapıdan dışarı fırlar; elflerin, insanların ve cücelerin başında goblinlerin önderi Bolg'a saldırır",
+        "zh": "梭林冲出大门，率领精灵、人类和矮人攻向半兽人首领博尔格"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The Eagles sweep the Goblins from the slopes of the Lonely Mountain",
+        "de": "Die Adler fegen die Orks von den Hängen des Einsamen Berges",
+        "es": "Las Águilas barren a los Trasgos de las laderas de la Montaña Solitaria",
+        "fr": "Les Aigles balaient les Gobelins des pentes de la Montagne Solitaire",
+        "it": "Le Aquile spazzano via i Goblin dalle pendici della Montagna Solitaria",
+        "ja": "大鷲がはなれ山の斜面からゴブリンを一掃する",
+        "ko": "독수리들이 외로운 산 비탈에서 고블린을 쓸어 낸다",
+        "pt": "As águias varrem os goblins das encostas da Montanha Solitária",
+        "ru": "Орлы сметают гоблинов со склонов Одинокой горы",
+        "tr": "Kartallar, goblinleri Yalnız Dağ'ın yamaçlarından süpürür",
+        "zh": "大鹰将半兽人从孤山的山坡上一扫而空"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Beorn carries the wounded Thorin to safety, then returns and crushes Bolg",
+        "de": "Beorn trägt den verwundeten Thorin in Sicherheit, kehrt dann zurück und zermalmt Bolg",
+        "es": "Beorn se lleva a Thorin, herido, a lugar seguro; luego vuelve y aplasta a Bolg",
+        "fr": "Beorn emporte Thorin blessé en lieu sûr, puis revient écraser Bolg",
+        "it": "Beorn porta in salvo Thorin ferito, poi torna e schiaccia Bolg",
+        "ja": "ビヨルンが傷ついたトーリンを安全な場所へ運び、戦場に戻ってボルグを叩きつぶす",
+        "ko": "베오른이 부상당한 소린을 안전한 곳으로 옮긴 뒤 돌아와 볼그를 짓이긴다",
+        "pt": "Beorn leva Thorin, ferido, para um lugar seguro, depois volta e esmaga Bolg",
+        "ru": "Беорн выносит раненого Торина в безопасное место, затем возвращается и сокрушает Болга",
+        "tr": "Beorn, yaralı Thorin'i güvenli bir yere taşır, sonra geri dönüp Bolg'u ezer",
+        "zh": "贝奥恩将受伤的梭林带到安全之处，随后重返战场，击毙博尔格"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin parts from Bilbo as a friend and dies of his wounds",
+        "de": "Thorin scheidet als Freund von Bilbo und erliegt seinen Wunden",
+        "es": "Thorin se despide de Bilbo como amigo y muere a causa de sus heridas",
+        "fr": "Thorin se sépare de Bilbon en ami et meurt de ses blessures",
+        "it": "Thorin si congeda da Bilbo in amicizia e muore per le ferite",
+        "ja": "トーリンがビルボに友として別れを告げ、戦いの傷がもとで息を引き取る",
+        "ko": "소린이 빌보와 친구로 작별하고 부상으로 숨을 거둔다",
+        "pt": "Thorin se despede de Bilbo como amigo e morre dos ferimentos",
+        "ru": "Торин прощается с Бильбо как с другом и умирает от ран",
+        "tr": "Thorin, Bilbo'yla dost olarak vedalaşır ve aldığı yaralardan ölür",
+        "zh": "梭林与比尔博以朋友的身份诀别，随后伤重而死"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sauron's army kills Dáin and King Brand at the gate of Erebor, but their peoples hold the Mountain",
+        "de": "Saurons Heer tötet Dáin und König Brand am Tor von Erebor, doch ihre Völker halten den Berg",
+        "es": "El ejército de Sauron mata a Dáin y al rey Brand en la puerta de Erebor, pero los suyos conservan la Montaña",
+        "fr": "L'armée de Sauron tue Dáin et le roi Brand à la porte d'Erebor, mais leurs peuples tiennent la Montagne",
+        "it": "L'esercito di Sauron uccide Dáin e re Brand al cancello di Erebor, ma i loro popoli tengono la Montagna",
+        "ja": "サウロン軍がエレボールの門前でダインとブランド王を討つが、両者の民ははなれ山を守り抜く",
+        "ko": "사우론의 군대가 에레보르 성문에서 다인과 브란드 왕을 죽이지만, 그들의 백성은 산을 지켜 낸다",
+        "pt": "O exército de Sauron mata Dáin e o Rei Brand no portão de Erebor, mas seus povos resistem na Montanha",
+        "ru": "Войско Саурона убивает Даина и короля Бранда у ворот Эребора, но их народы удерживают Гору",
+        "tr": "Sauron'un ordusu Dáin'i ve Kral Brand'i Erebor'un kapısında öldürür ama halkları Dağ'ı elinde tutar",
+        "zh": "索隆的军队在埃瑞博大门前杀死戴因与布兰德王，但两人的族民守住了孤山"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "bilboBaggins",
+      "occasion": {
+        "en": "to the defenders on Ravenhill, as the sunset breaks red through the clouds",
+        "de": "zu den Verteidigern auf dem Rabenberg, als das Abendrot durch die Wolken bricht",
+        "es": "a los defensores de la Colina del Cuervo, cuando el ocaso rojo rasga las nubes",
+        "fr": "aux défenseurs de la Colline aux Corbeaux, quand le couchant rouge perce la nue",
+        "it": "ai difensori di Collecorvo, mentre il tramonto squarcia di rosso le nubi",
+        "ja": "からすが丘の守り手たちへ、夕日が雲間を赤く破るなかで",
+        "ko": "큰까마귀언덕의 수비대에게, 붉은 노을이 구름을 뚫고 비칠 때",
+        "pt": "aos defensores na Colina do Corvo, quando o poente rubro rompe as nuvens",
+        "ru": "защитникам Вороньего холма, когда сквозь тучи прорывается красный закат",
+        "tr": "Kuzgun Tepesi'ndeki savunuculara, günbatımının kızıllığı bulutları yararken",
+        "zh": "血红的夕阳冲破云层时，对渡鸦岭上的守军说"
+      }
+    }
+  ]
+}

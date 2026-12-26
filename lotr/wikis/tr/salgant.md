@@ -1,4 +1,4 @@
-![](salgant/0.jpg)
+![Gondolin'deki Arp Hanesi'nin Beyi Salgant, arpıyla](salgant/0.jpg)
 
 <53>**Salgant**, Gondolinli bir elfti.
 

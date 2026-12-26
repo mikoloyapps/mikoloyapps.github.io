@@ -1,4 +1,4 @@
-![](blueWizards/1.jpg)
+![Die zwei Blauen Zauberer wandern mit ihren Stäben an einem Bergsee entlang](blueWizards/1.jpg)
 
 > *„Ihre Aufgabe war es, Sauron zu überlisten: den wenigen Stämmen der Menschen Hilfe zu bringen, die sich gegen die Melkor-Anbetung aufgelehnt hatten, Aufstände zu schüren ... und nach seinem ersten Sturz sein Versteck ausfindig zu machen (was ihnen nicht gelang) und Zwietracht und Verwirrung im dunklen Osten zu stiften ... Sie müssen einen sehr großen Einfluss auf die Geschichte des Zweiten und Dritten Zeitalters gehabt haben, indem sie die Streitkräfte des Ostens schwächten und in Unordnung brachten ... die andernfalls sowohl im Zweiten als auch im Dritten Zeitalter ... dem Westen zahlenmäßig überlegen gewesen wären.“*
 >> \- J.R.R. Tolkien

@@ -1,4 +1,4 @@
-![](houseOfThingol/1.jpg)
+![König Thingol reitet mit dem Heer von Doriath unter seinen Flügelmond-Bannern](houseOfThingol/1.jpg)
 
 <53>Das **Haus Thingols** war ein Adelshaus der Sindar-Elben. Das Haus Thingols herrschte fast vier Jahrtausende lang über das Reich Doriath, von 1152 J. B. bis zum Jahr 506 E. Z. und dem Zweiten Sippenmord.
 

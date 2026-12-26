@@ -1,4 +1,4 @@
-![](rohan/1.jpg)
+![Uzun mızraklı Rohan Süvarileri bir dağ vadisinde ilerliyor](rohan/1.jpg)
 
 > *"Nerede şimdi at ile binici? Nerede o çalan boru?"*
 >> \- Aragorn, Edoras'ın önünde yol arkadaşlarına, İki Kule'de
@@ -82,7 +82,7 @@
 # Rohirrim
 ---
 
-![](rohan/8.jpg)
+![Ovalarda uzun mızraklı, yeşil sancaklı atlılar](rohan/8.jpg)
 
 #### Ovalarda uzun mızraklı, yeşil sancaklı süvariler
 
@@ -106,7 +106,7 @@
 # Filmlerde
 ---
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai, gece saldırısında merdivenlerle Dip Duvarı'na tırmanırken (film)](battleOfTheHornburg/1.jpg)
 
 #### Yağmur altında Boruşehir ve Dip Duvarı (film)
 

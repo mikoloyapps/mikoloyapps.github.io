@@ -1,4 +1,4 @@
-![](erebor/1.jpg)
+![Das Vordertor von Erebor zwischen seinen riesigen Standbildern (Film)](erebor/1.jpg)
 
 > *„Der Berg stand rauchend unterm Mond; Die Zwerge hörten des Unheils Schritt.“*
 >> \- Die Zwerge, als sie Bilbo in Beutelsend vorsingen, in „Der Hobbit“
@@ -73,7 +73,7 @@
 
 <53>Dáin kam mit mehr als fünfhundert Kriegern aus den Eisenbergen, und schon flogen die ersten Pfeile, als von Norden her Orks und Wölfe heranströmten. Zwerge, Elben und Menschen wandten sich gemeinsam gegen sie. Thorin brach aus dem Tor hervor und bahnte sich einen Weg auf den Orkführer Bolg zu, bis Speere ihn niederstreckten; seine Neffen Fíli und Kíli fielen, als sie ihn verteidigten. Die Adler und der Gestaltwandler Beorn entschieden die Schlacht.
 
-![](battleOfFiveArmies/1.jpg)
+![Azog schart auf dem Marsch nach Erebor sein Orkheer um sich (Film)](battleOfFiveArmies/1.jpg)
 
 #### Azog und seine Heere vor dem Berg (Film)
 
@@ -88,7 +88,7 @@
 # In den Filmen
 ---
 
-![](thror/1.jpg)
+![König Thrór auf seinem Thron in Erebor (Film)](thror/1.jpg)
 
 #### König Thrór auf seinem Thron (Film)
 

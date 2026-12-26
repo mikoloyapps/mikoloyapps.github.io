@@ -1,4 +1,4 @@
-![](galadriel/1.jpg)
+![Galadriel sotto una falce di luna a Gran Burrone (film)](galadriel/1.jpg)
 
 > *"Questo è Nenya, l'Anello di Adamante, e io ne sono la custode."*
 >> \- Galadriel a Frodo Baggins

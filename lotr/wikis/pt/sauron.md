@@ -1,4 +1,4 @@
-![](sauron/1.jpg)
+![Sauron surge das chamas a passos largos, coroado e de maça na mão](sauron/1.jpg)
 
 > *"E então a cobiça e o orgulho de Sauron cresceram até não conhecerem limites, e ele decidiu tornar-se senhor de todas as coisas na Terra-média, destruir os elfos e causar, se pudesse, a queda de Númenor. Não tolerava liberdade nem rivalidade alguma, e denominou-se Senhor da Terra. Ainda podia usar uma máscara, de modo que, se desejasse, poderia enganar os olhos dos homens, parecendo-lhes sábio e belo. Mas preferia governar pela força e pelo medo, sempre que estes pudessem lhe valer; e aqueles que percebiam sua sombra espalhando-se pelo mundo chamavam-no de Senhor do Escuro e davam-lhe o nome de Inimigo; e ele reuniu novamente sob seu governo todas as criaturas malignas dos dias de Morgoth que permaneciam na terra ou debaixo dela, e os orcs estavam às suas ordens e multiplicavam-se como moscas."*
 >> \- O Silmarillion
@@ -14,13 +14,13 @@
 
 ## **Anos das Lamparinas**
 
-![](sauron/18.jpg)
+![O elmo de Sauron, visto de perto (filme)](sauron/18.jpg)
 
 <53>O nome original de Sauron era **Mairon**. Era o mais poderoso dos Maiar do Vala Aulë, o Ferreiro, e aprendeu muito com Aulë nas artes da forja e dos trabalhos manuais, tornando-se um grande artífice, "poderoso no saber" do povo de Aulë. Estava entre os mais poderosos dos Maiar.
 
 <53>Nessa época, Mairon era como Eru o criara: bom e incorrupto. Sua maior virtude era o amor pela ordem e pela perfeição, e a aversão a tudo o que fosse desperdício. Contudo, isso também se revelaria a causa de sua ruína, pois Mairon viu em Melkor a vontade e o poder que o ajudariam a alcançar seus objetivos pessoais mais rapidamente do que se os perseguisse sozinho. No entanto, enquanto Melkor queria controlar ou destruir a própria Terra-média, o desejo de Mairon era dominar as mentes e as vontades das criaturas que nela viviam, para o que ele julgava ser o bem delas. Para realizar seus maravilhosos projetos, Mairon buscou aumentar seu poder inato, e esse poder tornou-se com o tempo um fim em si mesmo; assim, foi enredado por Melkor, ingressando em seu séquito e logo se tornando seu principal (e egocêntrico) agente.
 
-![](sauron/0.jpg)
+![Sauron, o Senhor do Escuro, com seu elmo de pontas e armadura negra (filme)](sauron/0.jpg)
 
 <53>Após aliar-se a Morgoth, Mairon manteve aparente fidelidade aos Valar, mas secretamente fornecia a Morgoth informações sobre os assuntos deles. Foi somente quando Morgoth estabeleceu suas fortalezas na Terra-média que Mairon deixou Valinor e declarou abertamente a quem era leal, tornando-se um inimigo reconhecido dos Valar.
 
@@ -196,7 +196,7 @@
 
 ---
 
-![](sauron/17.jpg)
+![O Olho de Sauron, envolto em chamas no alto de Barad-dûr (filme)](sauron/17.jpg)
 
 <53>O símbolo de Sauron era o Olho de Sauron, particularmente depois que ele ressurgiu na Floresta das Trevas, em Dol Guldur. Em O Senhor dos Anéis, também é chamado de Grande Olho, Olho de Barad-dûr, Olho Vermelho, Olho sem Pálpebras e Olho Maligno. É claramente uma representação da natureza aparentemente onividente e onisciente do Senhor do Escuro, decorrente de sua crença vã na própria onipotência de deus-rei.
 

@@ -1,4 +1,4 @@
-![](radagast/1.jpg)
+![Radagast el Pardo con su vara en el bosque (película)](radagast/1.jpg)
 
 > *"Creo que es un grandísimo mago, a su manera. Es un alma bondadosa que prefiere la compañía de los animales a la de los demás."*
 >> \- Gandalf sobre Radagast, *El hobbit: Un viaje inesperado*

@@ -1,4 +1,4 @@
-![](arkenstone/1.jpg)
+![L'Arkenstone enchâssée au-dessus du trône du roi Thrór, à Erebor (film)](arkenstone/1.jpg)
 
 > *« elle brillait comme l'argent à la lueur du feu, comme l'eau au soleil »*
 >> \- Thorin, murmurant à demi plongé dans un rêve au fond du tunnel obscur, sous la Montagne, dans Le Hobbit
@@ -23,7 +23,7 @@
 
 ## **Le Cœur de la Montagne**
 
-![](erebor/1.jpg)
+![La Porte Principale d'Erebor entre ses statues géantes (film)](erebor/1.jpg)
 
 #### La Grande Porte d'Erebor, le Royaume sous la Montagne (film)
 
@@ -77,7 +77,7 @@
 # La théorie du Silmaril
 ---
 
-![](silmarils/1.jpg)
+![Les trois Silmarils, brillant de la lumière des Deux Arbres](silmarils/1.jpg)
 
 #### Les trois Silmarils, tels qu'un artiste les a imaginés
 

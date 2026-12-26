@@ -1,4 +1,4 @@
-![](arPharazon/1.jpg)
+![Pharazôn ante un palantír resplandeciente (serie)](arPharazon/1.jpg)
 
 > *"Pero los grandes reyes no toleran negativas, sino que toman lo que se les debe."*
 >> \- Sauron, a Ar-Pharazôn en Númenor, en El Silmarillion

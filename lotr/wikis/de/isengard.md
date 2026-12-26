@@ -1,4 +1,4 @@
-![](isengard/1.jpg)
+![Isengart, von Saruman verwüstet, mit rauchenden Gruben um den Orthanc (Film)](isengard/1.jpg)
 
 > *„Sei Isengart auch stark und hart, so kalt wie Stein und kahl wie Bein“*
 >> \- Die Ents, singend auf ihrem Marsch in den Krieg, in Die zwei Türme
@@ -75,7 +75,7 @@
 
 <53>König Théoden kam am 5. März angeritten, gerade erst siegreich in Helms Klamm, und fand Trümmer, Flutwasser und zwei satte Hobbits vor, die am Tor rauchten. Saruman sprach von oben zu den Reitern und vertraute auf den Zauber seiner Stimme. Théoden wies ihn ab, und Gandalf zerbrach ihm den Stab. Da schleuderte Gríma Schlangenzunge, einst Sarumans Spion an Théodens Hof, eine schwere Kristallkugel aus einem Fenster. Es war der Palantír, der größte Schatz des Turms, weggeworfen in einem Wutanfall.
 
-![](pippin/1.jpg)
+![Pippin und Merry Seite an Seite in ihren elbischen Mänteln (Film)](pippin/1.jpg)
 
 #### Merry und Pippin machen es sich in den Trümmern bequem (Film)
 

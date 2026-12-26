@@ -1,4 +1,4 @@
-![](numenor/1.jpg)
+![La capitale de Númenor vue d'en haut (série)](numenor/1.jpg)
 
 > *« nous regardons vers Númenor qui fut, et au-delà vers la Demeure des Elfes qui est »*
 >> \- Faramir, à Frodon et Sam, à Henneth Annûn, dans Les Deux Tours

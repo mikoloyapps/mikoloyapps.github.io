@@ -1,4 +1,4 @@
-![](deadMarshes/1.jpg)
+![Gollum guia Frodo e Sam pelos Pântanos Mortos (filme)](deadMarshes/1.jpg)
 
 > *"Estão em todas as poças, rostos pálidos, no fundo, bem no fundo da água escura."*
 >> \- Frodo, a Sam durante a travessia, em As Duas Torres

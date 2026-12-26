@@ -1,4 +1,4 @@
-![](gandalf/22.jpg)
+![Uma águia vem buscar Frodo e Sam nas encostas da Montanha da Perdição](gandalf/22.jpg)
 
 > *"As águias estão chegando! As águias estão chegando!"*
 >> \- Os soldados do Oeste, diante do Portão Negro, em O Retorno do Rei

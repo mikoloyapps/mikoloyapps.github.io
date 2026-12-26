@@ -1,4 +1,4 @@
-![](mouthOfSauron/1.jpg)
+![Saurons Mund, die Augen unter dem hohen Helm verborgen (Film)](mouthOfSauron/1.jpg)
 
 > *„Ich bin Saurons Mund.“*
 >> \- Saurons Mund, wie er sich im Kapitel über das Schwarze Tor selbst nennt, in „Die Rückkehr des Königs“

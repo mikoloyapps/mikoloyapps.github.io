@@ -1,0 +1,215 @@
+{
+  "sentence": {
+    "en": "Manwë is lord of the Valar and master of the winds, served by the great Eagles; he set his brother Morgoth free because he could not recognise malice.",
+    "de": "Manwe ist der Herr der Valar und Gebieter der Winde, dem die Großen Adler dienen; seinen Bruder Morgoth ließ er frei, weil er Bosheit nicht zu erkennen vermochte.",
+    "es": "Manwë es el señor de los Valar y de los vientos, y las Grandes Águilas lo sirven; liberó a su hermano Morgoth porque era incapaz de reconocer la maldad.",
+    "fr": "Manwë, seigneur des Valar et maître des vents, que servent les Grands Aigles, libéra son frère Morgoth, faute de savoir reconnaître la malveillance.",
+    "it": "Manwë è il signore dei Valar e dei venti, servito dalle Grandi Aquile; rimise in libertà il fratello Morgoth perché non sapeva riconoscere la malvagità.",
+    "ja": "大鷲を従え、風を統べるヴァラールの長マンウェは、悪意というものを見抜けぬがゆえに、兄弟であるモルゴスを解き放ってしまった。",
+    "ko": "발라들의 군주이자 바람의 지배자로 큰독수리를 거느린 만웨는, 악의를 알아보지 못한 탓에 형제 모르고스를 풀어 주고 말았다.",
+    "pt": "Manwë é o senhor dos Valar e soberano dos ventos, servido pelas grandes águias; libertou o irmão, Morgoth, porque não sabia reconhecer a maldade.",
+    "ru": "Манвэ — владыка валар и повелитель ветров, которому служат Великие орлы; он освободил своего брата Моргота, потому что не умел распознать злобу.",
+    "tr": "Büyük Kartalların hizmet ettiği Manwë, Valar'ın hükümdarı ve rüzgârların efendisidir; kötülüğü tanıyamadığı için kardeşi Morgoth'u serbest bırakmıştır.",
+    "zh": "曼威是众维拉之首、诸风的主宰，大鹰听他差遣；他无法识别恶意，因而放走了自己的兄弟魔苟斯。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of the Valar, the Elder King",
+        "de": "Herr der Valar, Ältester König",
+        "es": "Señor de los Valar, el Rey Mayor",
+        "fr": "Seigneur des Valar, le Roi Ancien",
+        "it": "Signore dei Valar, Re Antico",
+        "ja": "ヴァラールの長、長上王",
+        "ko": "발라들의 군주, 태고의 왕",
+        "pt": "Senhor dos Valar, o Rei Antigo",
+        "ru": "Владыка валар, Старший Король",
+        "tr": "Valar'ın Efendisi, Kadim Kral",
+        "zh": "众维拉之首，大君王"
+      }
+    },
+    {
+      "label": "brother",
+      "wiki": "morgoth"
+    },
+    {
+      "label": "spouse",
+      "wiki": "varda"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Ilmarin, on the mountain Taniquetil",
+        "de": "Ilmarin, auf dem Berg Taniquetil",
+        "es": "Ilmarin, en la montaña Taniquetil",
+        "fr": "Ilmarin, sur le mont Taniquetil",
+        "it": "Ilmarin, sul monte Taniquetil",
+        "ja": "タニクウェティル山上のイルマリン",
+        "ko": "타니퀘틸산의 일마린",
+        "pt": "Ilmarin, no monte Taniquetil",
+        "ru": "Ильмарин на горе Таникветиль",
+        "tr": "Taniquetil Dağı'ndaki Ilmarin",
+        "zh": "塔尼魁提尔山上的伊尔玛林"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Wind and air, and sight across the Sea",
+        "de": "Wind und Luft, Blick über das Meer",
+        "es": "Viento, aire y vista allende el Mar",
+        "fr": "Vents et airs, regard par-delà la Mer",
+        "it": "Vento, aria e vista fin oltre il Mare",
+        "ja": "風と大気、大海の彼方まで見通す目",
+        "ko": "바람과 공기, 바다 너머를 보는 눈",
+        "pt": "O vento, o ar e a visão além do Mar",
+        "ru": "Ветер и воздух; видит и за Морем",
+        "tr": "Rüzgâr ve hava, Deniz'in ötesini görme",
+        "zh": "执掌风与大气，目光远及大海彼岸"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Manwë denies the new world to his brother Melkor, the later Morgoth, and calls down more spirits",
+        "de": "Manwe verweigert seinem Bruder Melkor, dem späteren Morgoth, die neue Welt und ruft weitere Geister herab",
+        "es": "Manwë niega el nuevo mundo a su hermano Melkor, el futuro Morgoth, y convoca a más espíritus",
+        "fr": "Manwë refuse le monde nouveau à son frère Melkor, le futur Morgoth, et fait descendre d'autres esprits",
+        "it": "Manwë nega il nuovo mondo al fratello Melkor, il futuro Morgoth, e vi fa scendere altri spiriti",
+        "ja": "マンウェが、兄弟メルコール（後のモルゴス）に新しい世界を渡すことを拒み、さらに多くの精霊を呼び降ろす",
+        "ko": "만웨가 훗날의 모르고스인 형제 멜코르에게 새 세계를 내주지 않고, 더 많은 영들을 불러 내린다",
+        "pt": "Manwë nega o novo mundo ao irmão Melkor, o futuro Morgoth, e faz descer mais espíritos",
+        "ru": "Манвэ не отдаёт новый мир брату Мелькору, будущему Морготу, и призывает туда других духов",
+        "tr": "Manwë yeni dünyayı kardeşi Melkor'a, sonraki adıyla Morgoth'a bırakmaz ve aşağıya başka ruhlar çağırır",
+        "zh": "曼威不许兄弟米尔寇（即后来的魔苟斯）占有新生的世界，并召来更多神灵"
+      }
+    },
+    {
+      "text": {
+        "en": "Manwë declares war to free the Elves, and the Valar lead Melkor away in chains",
+        "de": "Manwe erklärt den Krieg, um die Elben zu befreien, und die Valar führen Melkor in Ketten fort",
+        "es": "Manwë declara la guerra para liberar a los Elfos, y los Valar se llevan a Melkor encadenado",
+        "fr": "Manwë déclare la guerre pour libérer les Elfes, et les Valar emmènent Melkor enchaîné",
+        "it": "Manwë dichiara guerra per liberare gli Elfi, e i Valar portano via Melkor in catene",
+        "ja": "マンウェがエルフを解放すべく開戦を宣し、ヴァラールはメルコールを鎖につないで連れ去る",
+        "ko": "만웨가 요정을 해방하고자 전쟁을 선포하고, 발라들이 멜코르를 사슬에 묶어 끌고 간다",
+        "pt": "Manwë declara guerra para libertar os elfos, e os Valar levam Melkor acorrentado",
+        "ru": "Манвэ объявляет войну ради освобождения эльфов, и валар уводят Мелькора в цепях",
+        "tr": "Manwë elfleri kurtarmak için savaş ilan eder; Valar, Melkor'u zincire vurup götürür",
+        "zh": "曼威为解救精灵而宣战，众维拉将米尔寇用锁链押走"
+      }
+    },
+    {
+      "text": {
+        "en": "Manwë believes Melkor's promises and lets his brother walk free",
+        "de": "Manwe schenkt Melkors Versprechungen Glauben und lässt seinen Bruder frei",
+        "es": "Manwë cree en las promesas de Melkor y deja libre a su hermano",
+        "fr": "Manwë croit aux promesses de Melkor et rend la liberté à son frère",
+        "it": "Manwë crede alle promesse di Melkor e rimette in libertà il fratello",
+        "ja": "マンウェがメルコールの約束を信じ、兄弟を自由の身にする",
+        "ko": "만웨가 멜코르의 약속을 믿고 형제를 자유의 몸으로 풀어 준다",
+        "pt": "Manwë acredita nas promessas de Melkor e deixa o irmão em liberdade",
+        "ru": "Манвэ верит обещаниям Мелькора и отпускает брата на свободу",
+        "tr": "Manwë, Melkor'un vaatlerine inanır ve kardeşini serbest bırakır",
+        "zh": "曼威相信了米尔寇的承诺，还兄弟以自由"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor and Ungoliant kill the Two Trees during Manwë's harvest festival",
+        "de": "Während Manwe das Erntefest feiert, töten Melkor und Ungolianth die Zwei Bäume",
+        "es": "Melkor y Ungoliant matan a los Dos Árboles durante la fiesta de la cosecha de Manwë",
+        "fr": "Melkor et Ungoliant tuent les Deux Arbres pendant la fête des récoltes donnée par Manwë",
+        "it": "Melkor e Ungoliant uccidono i Due Alberi durante la festa del raccolto di Manwë",
+        "ja": "マンウェの催す収穫の祭りのさなか、メルコールとウンゴリアントが二つの木を枯らす",
+        "ko": "만웨가 연 수확 축제 도중 멜코르와 웅골리안트가 두 나무를 죽인다",
+        "pt": "Melkor e Ungoliant matam as Duas Árvores durante a festa da colheita de Manwë",
+        "ru": "Мелькор и Унголиант губят Два Древа во время праздника урожая, устроенного Манвэ",
+        "tr": "Melkor ile Ungoliant, Manwë'nin hasat şenliği sırasında İki Ağaç'ı öldürür",
+        "zh": "米尔寇与乌苟立安特趁曼威举办丰收庆典之际，害死双圣树"
+      }
+    },
+    {
+      "text": {
+        "en": "Fingon prays to Manwë, and the Eagle Thorondor comes to help him save Maedhros",
+        "de": "Fingon betet zu Manwe, und der Adler Thorondor kommt ihm bei Maedhros' Rettung zu Hilfe",
+        "es": "Fingon ruega a Manwë, y el águila Thorondor acude y lo ayuda a salvar a Maedhros",
+        "fr": "Fingon prie Manwë, et l'Aigle Thorondor vient l'aider à sauver Maedhros",
+        "it": "Fingon prega Manwë, e l'Aquila Thorondor accorre ad aiutarlo a salvare Maedhros",
+        "ja": "フィンゴンがマンウェに祈ると、大鷲ソロンドールが飛来し、マイズロスの救出を助ける",
+        "ko": "핑곤이 만웨에게 기도하자, 독수리 소론도르가 날아와 마에드로스를 구하도록 돕는다",
+        "pt": "Fingon roga a Manwë, e a águia Thorondor vem ajudá-lo a salvar Maedhros",
+        "ru": "Фингон взывает к Манвэ, и орёл Торондор прилетает помочь ему спасти Маэдроса",
+        "tr": "Fingon Manwë'ye yakarır; Kartal Thorondor gelip Maedhros'u kurtarmasına yardım eder",
+        "zh": "芬巩向曼威祈求，大鹰梭隆多前来助他救出迈兹洛斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil begs mercy for Elves and Men, and Manwë sends the host of the West against Morgoth",
+        "de": "Earendil bittet um Gnade für Elben und Menschen, und Manwe schickt das Heer des Westens gegen Morgoth",
+        "es": "Eärendil pide piedad para Elfos y Hombres, y Manwë envía al Ejército del Oeste contra Morgoth",
+        "fr": "Eärendil implore la pitié pour les Elfes et les Hommes, et Manwë envoie l'Armée de l'Ouest contre Morgoth",
+        "it": "Eärendil implora pietà per Elfi e Uomini, e Manwë invia l'Esercito dell'Ovest contro Morgoth",
+        "ja": "エアレンディルがエルフと人間への慈悲を乞い、マンウェがモルゴス討伐に西軍を送る",
+        "ko": "에아렌딜이 요정과 인간을 위해 자비를 청하자, 만웨가 모르고스를 치러 서부군을 보낸다",
+        "pt": "Eärendil pede clemência para elfos e homens, e Manwë envia o Exército do Oeste contra Morgoth",
+        "ru": "Эарендиль молит о милости к эльфам и людям, и Манвэ посылает против Моргота воинство Запада",
+        "tr": "Eärendil elfler ve insanlar için merhamet diler, Manwë de Batı Ordusu'nu Morgoth'un üzerine gönderir",
+        "zh": "埃雅仁迪尔为精灵和人类恳求怜悯，曼威派出西方大军讨伐魔苟斯"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Manwë calls on Ilúvatar as Ar-Pharazôn lands in Aman, and Númenor sinks",
+        "de": "Manwe ruft Ilúvatar an, als Ar-Pharazôn in Aman landet, und Númenor versinkt",
+        "es": "Manwë invoca a Ilúvatar cuando Ar-Pharazôn desembarca en Aman, y Númenor se hunde",
+        "fr": "Manwë en appelle à Ilúvatar quand Ar-Pharazôn débarque en Aman, et Númenor s'abîme dans les flots",
+        "it": "Manwë invoca Ilúvatar quando Ar-Pharazôn sbarca in Aman, e Númenor sprofonda",
+        "ja": "アル＝ファラゾーンのアマン上陸に際し、マンウェがイルーヴァタールに呼びかけ、ヌーメノールは海に沈む",
+        "ko": "아르파라존이 아만에 상륙하자 만웨가 일루바타르를 부르고, 누메노르가 가라앉는다",
+        "pt": "Manwë invoca Ilúvatar quando Ar-Pharazôn desembarca em Aman, e Númenor afunda",
+        "ru": "Ар-Фаразон высаживается в Амане, Манвэ взывает к Илуватару, и Нуменор уходит под воду",
+        "tr": "Ar-Pharazôn Aman'a ayak basınca Manwë Ilúvatar'a seslenir ve Númenor sulara gömülür",
+        "zh": "阿尔-法拉宗登陆阿门洲，曼威求告伊露维塔，努门诺尔沉没"
+      }
+    },
+    {
+      "text": {
+        "en": "Manwë asks for Olórin, who goes to Middle-earth and becomes known as Gandalf",
+        "de": "Manwe verlangt nach Olórin, der nach Mittelerde geht und dort als Gandalf bekannt wird",
+        "es": "Manwë pide que vaya Olórin, que parte a la Tierra Media y llega a ser conocido como Gandalf",
+        "fr": "Manwë réclame Olórin, qui gagne la Terre du Milieu, où on le connaîtra sous le nom de Gandalf",
+        "it": "Manwë fa il nome di Olórin, che va nella Terra di Mezzo, dove sarà noto come Gandalf",
+        "ja": "マンウェに求められたオローリンが中つ国へ赴き、やがてガンダルフの名で知られる",
+        "ko": "만웨가 올로린을 찾고, 올로린은 가운데땅으로 가 간달프로 알려진다",
+        "pt": "Manwë chama Olórin, que parte para a Terra-média e lá se torna conhecido como Gandalf",
+        "ru": "Манвэ призывает Олорина, и тот отправляется в Средиземье, где становится известен как Гэндальф",
+        "tr": "Manwë, Olórin'in gitmesini ister; Olórin Orta Dünya'ya gider ve orada Gandalf adıyla tanınır",
+        "zh": "曼威点名要欧罗林前往，后者来到中洲，以甘道夫之名为人所知"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "manwe",
+      "occasion": {
+        "en": "on hearing Fëanor's answer to his herald, as the Noldor leave Valinor",
+        "de": "als er Feanors Antwort an den Herold hört, beim Auszug der Noldor aus Valinor",
+        "es": "al oír la respuesta de Fëanor a su heraldo, cuando los Noldor dejan Valinor",
+        "fr": "apprenant la réponse de Fëanor à son héraut, quand les Noldor quittent Valinor",
+        "it": "udita la risposta di Fëanor al suo araldo, mentre i Noldor lasciano Valinor",
+        "ja": "ノルドールがヴァリノールを去る折、使者へのフェアノールの返答を聞いて",
+        "ko": "놀도르가 발리노르를 떠날 때, 페아노르가 전령에게 한 답을 듣고",
+        "pt": "ao ouvir a resposta de Fëanor a seu arauto, quando os Noldor deixam Valinor",
+        "ru": "услышав, что Феанор ответил его глашатаю, когда нолдор покидали Валинор",
+        "tr": "habercisinin Fëanor'dan aldığı yanıtı duyunca, Noldor Valinor'dan ayrılırken",
+        "zh": "诺多族离开维林诺之际，听罢费艾诺给传令官的答复"
+      }
+    }
+  ]
+}

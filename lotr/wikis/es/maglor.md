@@ -1,4 +1,4 @@
-![](maglor/1.jpg)
+![Maglor toca el arpa junto al mar y llora la pérdida del Silmaril](maglor/1.jpg)
 
 <53>**Maglor** era el segundo hijo de Fëanor y Nerdanel. Fue el más grande poeta y juglar de los Noldor, y se decía que había heredado en mayor medida el temperamento más apacible de su madre.
 

@@ -1,0 +1,163 @@
+{
+  "sentence": {
+    "en": "Durin III was the first to bear the mightiest of the seven Dwarf Rings, and he sent his Dwarves out of Khazad-dûm to fall on Sauron's army from behind and save Elrond.",
+    "de": "Durin III. trug als Erster den mächtigsten der sieben Zwergenringe; aus Khazad-dûm sandte er seine Zwerge Saurons Heer in den Rücken und rettete so Elrond.",
+    "es": "Durin III fue el primer portador del más poderoso de los siete Anillos de los Enanos, y envió a los suyos desde Khazad-dûm a atacar por la espalda al ejército de Sauron y salvar a Elrond.",
+    "fr": "Premier porteur du plus puissant des sept Anneaux des Nains, Durin III envoya ses guerriers de Khazad-dûm prendre l’armée de Sauron à revers et sauva ainsi Elrond.",
+    "it": "Durin III fu il primo a portare il più potente dei sette Anelli dei Nani, e mandò i suoi Nani fuori da Khazad-dûm a colpire alle spalle l'esercito di Sauron per salvare Elrond.",
+    "ja": "ドゥリン三世は、七つあるドワーフの指輪のうち最も力ある指輪を最初に帯びた王であり、カザド＝ドゥムからドワーフの軍勢を送り出してサウロン軍の背後を突かせ、エルロンドを救った。",
+    "ko": "두린 3세는 난쟁이의 일곱 반지 중 가장 강력한 것을 처음으로 지녔고, 크하잣둠에서 난쟁이들을 내보내 사우론군의 배후를 쳐 엘론드를 구했다.",
+    "pt": "Durin III foi o primeiro a portar o mais poderoso dos sete Anéis dos Anões e enviou seus anões de Khazad-dûm para atacar o exército de Sauron pela retaguarda e salvar Elrond.",
+    "ru": "Дурин III первым носил самое могущественное из семи Колец гномов, и это он послал своих гномов из Кхазад-дума ударить в тыл армии Саурона и спасти Элронда.",
+    "tr": "III. Durin, yedi Cüce Yüzüğü'nün en kudretlisini taşıyan ilk kişiydi; cücelerini Khazad-dûm'dan yollayıp Sauron'un ordusunu arkadan vurdurarak Elrond'u kurtardı.",
+    "zh": "都林三世是七枚矮人戒指中最强一枚的首位持有者，他曾派矮人从卡扎督姆出击，从背后突袭索隆的大军，救下埃尔隆德。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Durin's Folk",
+        "de": "König von Durins Volk",
+        "es": "Rey del Pueblo de Durin",
+        "fr": "Roi du Peuple de Durin",
+        "it": "Re del Popolo di Durin",
+        "ja": "ドゥリンの一族の王",
+        "ko": "두린 일족의 왕",
+        "pt": "Rei do Povo de Durin",
+        "ru": "Король народа Дурина",
+        "tr": "Durin'in Halkı'nın Kralı",
+        "zh": "都林一族之王"
+      }
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Khazad-dûm",
+        "de": "Khazad-dûm",
+        "es": "Khazad-dûm",
+        "fr": "Khazad-dûm",
+        "it": "Khazad-dûm",
+        "ja": "カザド＝ドゥム",
+        "ko": "크하잣둠",
+        "pt": "Khazad-dûm",
+        "ru": "Кхазад-дум",
+        "tr": "Khazad-dûm",
+        "zh": "卡扎督姆"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Bearing the mightiest Dwarf Ring",
+        "de": "Träger des mächtigsten Zwergenrings",
+        "es": "Portar el mayor Anillo de los Enanos",
+        "fr": "Porteur du plus puissant Anneau nain",
+        "it": "Portò il più potente Anello dei Nani",
+        "ja": "最強のドワーフの指輪の所持者",
+        "ko": "가장 강한 난쟁이 반지의 소유자",
+        "pt": "Portar o mais poderoso Anel dos Anões",
+        "ru": "Владение сильнейшим из Колец гномов",
+        "tr": "En kudretli Cüce Yüzüğü'nü taşıması",
+        "zh": "持有最强的矮人戒指"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Of Durin I's line, held to be him reborn",
+        "de": "Linie Durins I., galt als Wiedergeburt",
+        "es": "Linaje de Durin I, tenido por renacido",
+        "fr": "Lignée de Durin Ier, dit réincarné",
+        "it": "Stirpe di Durin I, creduto lui rinato",
+        "ja": "ドゥリン一世の末裔で、その再来とされる",
+        "ko": "두린 1세의 환생으로 여겨진 후손",
+        "pt": "Linhagem de Durin I, que nele renasceria",
+        "ru": "Из рода Дурина I, слыл его воплощением",
+        "tr": "I. Durin soyundan, onun dirilişi sayılır",
+        "zh": "都林一世的后裔，被视为其转世"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Peter Mullan (The Rings of Power)",
+        "de": "Peter Mullan (Die Ringe der Macht)",
+        "es": "Peter Mullan (Los Anillos de Poder)",
+        "fr": "Peter Mullan (Les Anneaux de pouvoir)",
+        "it": "Peter Mullan (Gli Anelli del Potere)",
+        "ja": "ピーター・ミュラン（『力の指輪』）",
+        "ko": "피터 뮬란(〈힘의 반지〉)",
+        "pt": "Peter Mullan (Os Anéis de Poder)",
+        "ru": "Питер Муллан («Кольца власти»)",
+        "tr": "Peter Mullan (Güç Yüzükleri)",
+        "zh": "彼得·马兰（《力量之戒》）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Durin III receives one of the Seven Rings, his people say from the Elven-smiths themselves",
+        "de": "Durin III. erhält einen der Sieben Ringe, wie sein Volk sagt, von den Elbenschmieden selbst",
+        "es": "Durin III recibe uno de los Siete Anillos, según su pueblo, de manos de los propios Herreros Elfos",
+        "fr": "Durin III reçoit l’un des Sept Anneaux, des mains mêmes des forgerons elfes selon son peuple",
+        "it": "Durin III riceve uno dei Sette Anelli, secondo la sua gente dagli stessi fabbri elfici",
+        "ja": "ドゥリン三世が七つの指輪の一つを、一族の伝えによればエルフの金銀細工師自身の手から授かる",
+        "ko": "두린 3세가 일곱 반지 중 하나를 받는데, 일족은 요정 장인들에게서 직접 받았다고 전한다",
+        "pt": "Durin III recebe um dos Sete Anéis, segundo seu povo das mãos dos próprios ferreiros élficos",
+        "ru": "Дурин III получает одно из Семи колец — по преданию его народа, от самих эльфийских кузнецов",
+        "tr": "III. Durin, Yedi Yüzük'ten birini alır; halkına göre yüzüğü bizzat Elf Demircileri vermiştir",
+        "zh": "都林三世获得七戒之一，据其族人说，此戒由精灵工匠亲手相赠"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Durin III sends Dwarves to attack Sauron's army in the rear, and Elrond's refugees escape",
+        "de": "Durin III. lässt Zwerge Saurons Heer in den Rücken fallen, und Elronds Flüchtlinge entkommen",
+        "es": "Durin III envía Enanos a atacar la retaguardia de Sauron, y los refugiados de Elrond logran escapar",
+        "fr": "Durin III fait attaquer par ses Nains les arrières de Sauron, et les réfugiés d’Elrond s’échappent",
+        "it": "Durin III manda i Nani ad attaccare alle spalle l'esercito di Sauron, e i profughi di Elrond si salvano",
+        "ja": "ドゥリン三世の送ったドワーフがサウロン軍の背後を襲い、エルロンド率いる避難民が逃げのびる",
+        "ko": "두린 3세가 난쟁이들을 보내 사우론군의 배후를 치고, 엘론드의 피난민들이 탈출한다",
+        "pt": "Durin III envia anões para atacar a retaguarda do exército de Sauron, e os refugiados de Elrond escapam",
+        "ru": "Дурин III посылает гномов ударить в тыл армии Саурона, и беженцам во главе с Элрондом удаётся уйти",
+        "tr": "III. Durin'in yolladığı cüceler Sauron'un ordusuna arkadan saldırır; Elrond'un sığınmacıları kaçıp kurtulur",
+        "zh": "都林三世派矮人袭击索隆大军的后方，埃尔隆德率领的难民得以脱身"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "The Dwarves shut the gates of Khazad-dûm after earning Sauron's enmity",
+        "de": "Die Zwerge schließen die Tore von Khazad-dûm, nachdem sie sich Saurons Feindschaft zugezogen haben",
+        "es": "Los Enanos cierran las puertas de Khazad-dûm tras ganarse la enemistad de Sauron",
+        "fr": "Les Nains, qui se sont attiré l’inimitié de Sauron, ferment les portes de Khazad-dûm",
+        "it": "I Nani chiudono le porte di Khazad-dûm dopo essersi attirati l'inimicizia di Sauron",
+        "ja": "サウロンの恨みを買ったドワーフが、カザド＝ドゥムの門を閉ざす",
+        "ko": "사우론의 원한을 산 난쟁이들이 크하잣둠의 문을 닫아건다",
+        "pt": "Os anões fecham os portões de Khazad-dûm depois de atrair a inimizade de Sauron",
+        "ru": "Гномы, навлёкшие на себя вражду Саурона, затворяют врата Кхазад-дума",
+        "tr": "Sauron'un düşmanlığını kazanan cüceler Khazad-dûm'un kapılarını kapatır",
+        "zh": "矮人招致索隆的仇恨，随后关闭卡扎督姆的大门"
+      }
+    },
+    {
+      "when": "TA 2845",
+      "text": {
+        "en": "Durin's ring is taken from Thráin II, a captive of Sauron in Dol Guldur",
+        "de": "Thráin II., Saurons Gefangenem in Dol Guldur, wird Durins Ring abgenommen",
+        "es": "A Thráin II, cautivo de Sauron en Dol Guldur, le arrebatan el anillo de Durin",
+        "fr": "L’anneau de Durin est pris à Thráin II, captif de Sauron à Dol Guldur",
+        "it": "L'Anello di Durin viene tolto a Thráin II, prigioniero di Sauron a Dol Guldur",
+        "ja": "ドル・グルドゥアでサウロンの虜となったスライン二世から、ドゥリンの指輪が奪われる",
+        "ko": "사우론의 포로가 된 스라인 2세가 돌 굴두르에서 두린의 반지를 빼앗긴다",
+        "pt": "O anel de Durin é tomado de Thráin II, prisioneiro de Sauron em Dol Guldur",
+        "ru": "У Траина II, пленника Саурона в Дол Гулдуре, отнимают кольцо Дурина",
+        "tr": "Durin'in yüzüğü, Dol Guldur'da Sauron'un tutsağı olan II. Thráin'in elinden alınır",
+        "zh": "瑟莱因二世被索隆囚禁于多古尔都，都林的戒指遭夺走"
+      }
+    }
+  ]
+}

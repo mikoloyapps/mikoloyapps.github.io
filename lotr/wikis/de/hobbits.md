@@ -1,4 +1,4 @@
-![](hobbits/1.jpg)
+![Die vier Hobbits in Moria, während Frodos Schwert Stich blau leuchtet (Film)](hobbits/1.jpg)
 
 > *„Hobbits sind wirklich erstaunliche Geschöpfe, wie ich schon früher gesagt habe.“*
 >> \- Gandalf zu Frodo in Beutelsend, in „Die Gefährten“
@@ -24,7 +24,7 @@
 
 ## **Ein eigenes Land**
 
-![](theShire/1.jpg)
+![Der Bühl in Hobbingen, oben unter dem Baum Beutelsend (Filmkulisse)](theShire/1.jpg)
 
 #### Grüne Hügel und runde Türen in Hobbingen
 

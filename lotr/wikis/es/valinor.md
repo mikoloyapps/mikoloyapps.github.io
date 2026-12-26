@@ -1,4 +1,4 @@
-![](valinor/1.jpg)
+![Un barco élfico blanco ante un puerto de cúpulas doradas](valinor/1.jpg)
 
 > *"Blancas costas, y más allá, un país lejano y verde bajo un rápido amanecer."*
 >> \- Gandalf, a Pippin en Minas Tirith, en El retorno del Rey (película)
@@ -10,7 +10,7 @@
 # Geografía
 ---
 
-![](valinor/2.jpg)
+![Las cumbres de Valinor sobre las nubes](valinor/2.jpg)
 
 #### Las cumbres de Valinor por encima de las nubes
 

@@ -1,4 +1,4 @@
-![](osgiliath/1.jpg)
+![Soldati di Gondor tra le rovine di Osgiliath, Minas Tirith in lontananza (film)](osgiliath/1.jpg)
 
 > *"La loro città principale era Osgiliath, Cittadella delle Stelle"*
 >> \- Elrond, al Consiglio di Gran Burrone, in La Compagnia dell'Anello
@@ -83,7 +83,7 @@
 
 <53>La gente di Elendil aveva portato in salvo da Númenor sette palantíri, pietre che mostravano cose lontane e permettevano a chi le usava di parlarsi da mente a mente. Quella di Osgiliath, custodita sotto la Cupola delle Stelle, era la maggiore di tutte. Era troppo pesante perché un uomo solo potesse sollevarla, e soltanto da essa si potevano sorvegliare gli scambi fra le altre.
 
-![](pippin/5.jpg)
+![Saruman protende la mano sul palantír in cui arde l'Occhio di Sauron (film)](pippin/5.jpg)
 
 #### Saruman con un palantír, una delle sette pietre veggenti (film)
 

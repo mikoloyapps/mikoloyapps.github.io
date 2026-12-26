@@ -1,4 +1,4 @@
-![](grimaWormtongue/1.jpg)
+![Gríma Solucandil, Kral Théoden'in hain danışmanı (film)](grimaWormtongue/1.jpg)
 
 > *"Sana Láthspell adını veriyorum, Kötü Haber; kötü haber de kötü misafirdir derler."*
 >> \- Gríma, Meduseld'in salonunda Gandalf'a, İki Kule

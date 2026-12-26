@@ -1,4 +1,4 @@
-![](earnur/1.jpg)
+![Glorfindel ed Eärnur affrontano il Re Stregone nella Battaglia di Fornost](earnur/1.jpg)
 
 <53>**Eärnur** fu il trentatreesimo e ultimo Re di Gondor fino all'ascesa di Aragorn II Elessar. Salì al trono alla morte di suo padre Eärnil II, nel 2043 della Terza Era, e dopo la sua scomparsa i Sovrintendenti di Gondor governarono in suo nome per molte generazioni.
 

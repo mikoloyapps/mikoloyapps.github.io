@@ -1,4 +1,4 @@
-![](warOfTheLastAlliance/1.jpg)
+![Le schiere elfiche restano salde mentre gli Orchi di Sauron caricano (film)](warOfTheLastAlliance/1.jpg)
 
 > *"Assistetti all'ultimo combattimento sulle pendici dell'Orodruin, dove morì Gil-galad"*
 >> \- Elrond, al suo Consiglio a Gran Burrone, ne La Compagnia dell'Anello
@@ -12,7 +12,7 @@
 
 ## **Sauron colpisce per primo**
 
-![](minasMorgul/1.jpg)
+![Statue di pietra a guardia del ponte davanti alla porta di Minas Morgul (film)](minasMorgul/1.jpg)
 
 #### Minas Ithil in epoca successiva, ormai divenuta Minas Morgul (film)
 

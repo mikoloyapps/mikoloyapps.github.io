@@ -1,4 +1,4 @@
-![](gondor/1.jpg)
+![Muros y torres blancos de Minas Tirith sobre los Campos del Pelennor (película)](gondor/1.jpg)
 
 <53>**Gondor** fue el reino de los Hombres más destacado de la Tierra Media; limitaba con Rohan al norte, con Harad al sur, con el cabo de Andrast y el Mar al oeste, y con Mordor al este. Su primera capital fue Osgiliath, hasta que en el año 1640 de la Tercera Edad la capital se trasladó a Minas Anor. Esta ciudad, más tarde rebautizada como Minas Tirith, siguió siendo la capital de Gondor durante el resto de la Tercera Edad y ya entrada la Cuarta Edad; entre las demás fortalezas importantes se contaban Pelargir, Dol Amroth, en Belfalas, y Minas Ithil.
 
@@ -159,7 +159,7 @@
 
 ---
 
-![](gondor/12.jpg)
+![Gandalf cruza los campos hacia Minas Tirith a lomos de Sombragrís (película)](gondor/12.jpg)
 
 #### Minas Tirith
 

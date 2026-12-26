@@ -1,4 +1,4 @@
-![](varda/1.jpg)
+![Varda, coronada, ante un anillo de luz blanca](varda/1.jpg)
 
 > *"Más mortífero fue para él el nombre de Elbereth."*
 >> \- Aragorn, a los hobbits tras el ataque en la Cima de los Vientos, en La Comunidad del Anillo
@@ -28,7 +28,7 @@
 
 ## **Nuevas estrellas para los Elfos**
 
-![](cuivienen/1.jpg)
+![Los primeros Elfos bajo las estrellas, a orillas de Cuiviénen](cuivienen/1.jpg)
 
 #### Los primeros elfos despiertan bajo las estrellas en Cuiviénen
 
@@ -76,7 +76,7 @@
 # La Dama de la montaña
 ---
 
-![](valinor/2.jpg)
+![Las cumbres de Valinor sobre las nubes](valinor/2.jpg)
 
 #### Las cumbres de Valinor por encima de las nubes
 

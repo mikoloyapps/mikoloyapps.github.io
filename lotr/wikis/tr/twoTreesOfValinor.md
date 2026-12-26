@@ -1,4 +1,4 @@
-![](twoTreesOfValinor/1.jpg)
+![Valinor'un Ak Ağacı Telperion, gümüş bir ışıkla parlıyor](twoTreesOfValinor/1.jpg)
 
 > *"Ak Ağaç da Altın Ağaç da çiçekteyken!"*
 >> \- Gandalf, Minas Tirith'e at sürerlerken Pippin'e, İki Kule'de

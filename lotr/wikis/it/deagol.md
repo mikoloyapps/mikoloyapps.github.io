@@ -1,4 +1,4 @@
-![](deagol/1.jpg)
+![Déagol contempla l'Unico Anello nella mano infangata (film)](deagol/1.jpg)
 
 <53>**Déagol**, noto anche come **Nahald**, era uno Hobbit della stirpe degli Sturoi dei Campi Iridati. Fu cugino e migliore amico di Sméagol fino a quando scoprì l'Anello.
 

@@ -1,0 +1,230 @@
+{
+  "sentence": {
+    "en": "Aragorn's sword Andúril was forged anew from the shards of Narsil, the blade that cut the One Ring from Sauron's hand and then lay broken for three thousand years.",
+    "de": "Aragorns Schwert Andúril wurde aus den Bruchstücken von Narsil neu geschmiedet, der Klinge, die Sauron den Einen Ring von der Hand schnitt und dann dreitausend Jahre zerbrochen lag.",
+    "es": "Andúril, la espada de Aragorn, se forjó de nuevo con los fragmentos de Narsil, la hoja que cortó el Anillo Único de la mano de Sauron y luego yació rota durante tres mil años.",
+    "fr": "Andúril, l'épée d'Aragorn, fut reforgée à partir des fragments de Narsil, la lame qui trancha l'Anneau Unique de la main de Sauron, puis resta brisée pendant trois mille ans.",
+    "it": "Andúril, la spada di Aragorn, fu riforgiata dai frammenti di Narsil, la lama che recise l'Unico Anello dalla mano di Sauron e poi giacque spezzata per tremila anni.",
+    "ja": "アラゴルンの剣アンドゥリルは、サウロンの手から一つの指輪を切り取り、その後三千年のあいだ折れたままだったナルシルの破片から、新たに鍛え直された。",
+    "ko": "아라고른의 검 안두릴은 사우론의 손에서 절대반지를 잘라 낸 뒤 삼천 년 동안 부러진 채 남아 있던 나르실의 파편을 다시 벼려 만든 검이다.",
+    "pt": "Andúril, a espada de Aragorn, foi forjada de novo com os fragmentos de Narsil, a lâmina que cortou o Um Anel da mão de Sauron e depois jazeu partida por três mil anos.",
+    "ru": "Меч Арагорна Андуриль перекован из обломков Нарсила — клинка, который срезал Кольцо Всевластья с руки Саурона, а потом три тысячи лет пролежал сломанным.",
+    "tr": "Aragorn'un kılıcı Andúril, Tek Yüzük'ü Sauron'un elinden kesip alan, ardından üç bin yıl kırık kalan Narsil'in Parçaları'ndan yeniden dövüldü.",
+    "zh": "阿拉贡的佩剑安督利尔由纳熙尔的碎片重铸而成，那柄古剑曾从索隆手上斩下至尊戒，此后断折了三千年。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Cutting the One Ring from Sauron's hand",
+        "de": "Schnitt, der Sauron den Einen Ring nahm",
+        "es": "Cortar el Anillo de la mano de Sauron",
+        "fr": "L'Anneau tranché de la main de Sauron",
+        "it": "Recidere l'Anello dalla mano di Sauron",
+        "ja": "サウロンの手から一つの指輪を切り取った剣",
+        "ko": "사우론의 손에서 절대반지를 잘라 냄",
+        "pt": "Cortar o Um Anel da mão de Sauron",
+        "ru": "Срезал с руки Саурона Кольцо Всевластья",
+        "tr": "Sauron'un elinden Tek Yüzük'ü kesmesi",
+        "zh": "从索隆手上斩下至尊戒"
+      },
+      "wiki": "oneRing"
+    },
+    {
+      "label": "bearers",
+      "text": {
+        "en": "Elendil, Isildur, Aragorn",
+        "de": "Elendil, Isildur, Aragorn",
+        "es": "Elendil, Isildur, Aragorn",
+        "fr": "Elendil, Isildur, Aragorn",
+        "it": "Elendil, Isildur, Aragorn",
+        "ja": "エレンディル、イシルドゥア、アラゴルン",
+        "ko": "엘렌딜, 이실두르, 아라고른",
+        "pt": "Elendil, Isildur, Aragorn",
+        "ru": "Элендил, Исилдур, Арагорн",
+        "tr": "Elendil, Isildur, Aragorn",
+        "zh": "埃兰迪尔、伊熙尔杜、阿拉贡"
+      },
+      "wiki": "aragorn"
+    },
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Telchar of Nogrod, as Narsil",
+        "de": "Telchar von Nogrod, als Narsil",
+        "es": "Telchar de Nogrod, como Narsil",
+        "fr": "Telchar de Nogrod, sous le nom de Narsil",
+        "it": "Telchar di Nogrod (come Narsil)",
+        "ja": "ノグロドのテルハール（ナルシルとして）",
+        "ko": "노그로드의 텔카르(나르실로 제작)",
+        "pt": "Telchar de Nogrod, como Narsil",
+        "ru": "Тельхар из Ногрода (как Нарсил)",
+        "tr": "Nogrodlu Telchar (Narsil olarak)",
+        "zh": "诺格罗德的铁尔恰（时名纳熙尔）"
+      }
+    },
+    {
+      "label": "made",
+      "text": {
+        "en": "In the First Age, reforged in TA 3018",
+        "de": "Erstes Zeitalter; 3018 D. Z. erneuert",
+        "es": "Primera Edad; reforjada en 3018 T. E.",
+        "fr": "Premier Âge, reforgée en T.A. 3018",
+        "it": "Prima Era, riforgiata nel 3018 T.E.",
+        "ja": "第一紀（第三紀3018年に鍛え直し）",
+        "ko": "제1시대, 제3시대 3018년 재련",
+        "pt": "Primeira Era; reforjada em 3018 T.E.",
+        "ru": "Первая Эпоха, перекован в 3018 г. Т. Э.",
+        "tr": "Birinci Çağ; yeniden dövülüşü Ü.Ç. 3018",
+        "zh": "第一纪元，第三纪元3018年重铸"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Flame of the West",
+        "de": "Flamme des Westens",
+        "es": "Llama del Oeste",
+        "fr": "Flamme de l'Ouest",
+        "it": "Fiamma dell'Occidente",
+        "ja": "西方の焔",
+        "ko": "서부의 불꽃",
+        "pt": "Chama do Oeste",
+        "ru": "Пламя Запада",
+        "tr": "Batı'nın Alevi",
+        "zh": "西方之焰"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Telchar, a Dwarf-smith of Nogrod, forges the sword Narsil in the First Age",
+        "de": "Telchar, ein Zwergenschmied aus Nogrod, schmiedet im Ersten Zeitalter das Schwert Narsil",
+        "es": "Telchar, herrero enano de Nogrod, forja la espada Narsil en la Primera Edad",
+        "fr": "Au Premier Âge, Telchar, forgeron nain de Nogrod, façonne l'épée Narsil",
+        "it": "Telchar, fabbro dei Nani di Nogrod, forgia la spada Narsil nella Prima Era",
+        "ja": "ノグロドのドワーフの鍛冶テルハールが、第一紀に剣ナルシルを鍛える",
+        "ko": "노그로드의 난쟁이 대장장이 텔카르가 제1시대에 검 나르실을 벼린다",
+        "pt": "Telchar, ferreiro anão de Nogrod, forja a espada Narsil na Primeira Era",
+        "ru": "В Первую Эпоху Тельхар, гном-кузнец из Ногрода, выковывает меч Нарсил",
+        "tr": "Nogrodlu cüce demirci Telchar, Birinci Çağ'da Narsil adlı kılıcı döver",
+        "zh": "第一纪元，诺格罗德的矮人工匠铁尔恰铸成宝剑纳熙尔"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Narsil breaks under Elendil, and Isildur cuts the One Ring from Sauron's hand with the stump",
+        "de": "Narsil zerbricht unter Elendil, und Isildur schneidet mit dem Stumpf den Einen Ring von Saurons Hand",
+        "es": "Narsil se quiebra bajo Elendil, e Isildur corta con la empuñadura rota el Anillo Único de la mano de Sauron",
+        "fr": "Narsil se brise sous Elendil, et Isildur tranche l'Anneau Unique de la main de Sauron avec le tronçon",
+        "it": "Narsil si spezza sotto Elendil, e Isildur recide con il troncone l'Unico Anello dalla mano di Sauron",
+        "ja": "ナルシルは倒れたエレンディルの下で折れ、イシルドゥアが折れ残りの刃でサウロンの手から一つの指輪を切り取る",
+        "ko": "나르실이 엘렌딜에게 깔려 부러지고, 이실두르가 동강 난 칼로 사우론의 손에서 절대반지를 잘라 낸다",
+        "pt": "Narsil se parte sob Elendil, e Isildur corta o Um Anel da mão de Sauron com o que resta da lâmina",
+        "ru": "Нарсил ломается под павшим Элендилом, и обломком меча Исилдур срезает Кольцо Всевластья с руки Саурона",
+        "tr": "Narsil, Elendil'in altında kırılır; Isildur kabzada kalan parçayla Sauron'un elinden Tek Yüzük'ü keser",
+        "zh": "埃兰迪尔倒下，纳熙尔断于他身下，伊熙尔杜用残剑从索隆手上斩下至尊戒"
+      }
+    },
+    {
+      "when": "TA 2",
+      "text": {
+        "en": "Isildur's esquire Ohtar escapes the Orc ambush near the Gladden Fields with the shards of Narsil",
+        "de": "Isildurs Knappe Ohtar entkommt mit den Bruchstücken von Narsil dem Orküberfall nahe den Schwertelfeldern",
+        "es": "Ohtar, escudero de Isildur, salva los fragmentos de Narsil de la emboscada orca junto a los Campos Gladios",
+        "fr": "Ohtar, écuyer d'Isildur, échappe à l'embuscade orque près des Champs d'Iris avec les fragments de Narsil",
+        "it": "Ohtar, scudiero di Isildur, sfugge all'agguato degli Orchi presso i Campi Iridati con i frammenti di Narsil",
+        "ja": "イシルドゥアの従者オホタールが、あやめ野近くでのオークの待ち伏せからナルシルの破片を携えて逃れる",
+        "ko": "이실두르의 종자 오흐타르가 나르실의 파편을 지니고 창포벌판 부근의 오르크 매복에서 벗어난다",
+        "pt": "Ohtar, escudeiro de Isildur, escapa da emboscada dos orcs perto dos Campos de Lis com os fragmentos de Narsil",
+        "ru": "Охтар, оруженосец Исилдура, уходит с обломками Нарсила из орочьей засады у Ирисной низины",
+        "tr": "Isildur'un silahtarı Ohtar, Ferah Çayırlar yakınındaki ork pususundan Narsil'in Parçaları'yla kurtulur",
+        "zh": "伊熙尔杜的侍从欧赫塔带着纳熙尔的碎片，逃出奥克在金鸢尾沼地附近的伏击"
+      }
+    },
+    {
+      "when": "TA 2951",
+      "text": {
+        "en": "Elrond gives the shards to Aragorn on the day he tells him his true name",
+        "de": "Elrond übergibt Aragorn die Bruchstücke an dem Tag, an dem er ihm seinen wahren Namen nennt",
+        "es": "Elrond entrega los fragmentos a Aragorn el día en que le revela su verdadero nombre",
+        "fr": "Elrond remet les fragments à Aragorn le jour où il lui révèle son vrai nom",
+        "it": "Elrond consegna i frammenti ad Aragorn il giorno in cui gli rivela il suo vero nome",
+        "ja": "エルロンドはアラゴルンに本当の名を明かした日、ナルシルの破片を授ける",
+        "ko": "엘론드가 아라고른에게 진짜 이름을 알려 준 날 나르실의 파편을 건넨다",
+        "pt": "Elrond entrega os fragmentos a Aragorn no dia em que lhe revela seu verdadeiro nome",
+        "ru": "Элронд вручает Арагорну обломки меча в тот день, когда открывает ему его настоящее имя",
+        "tr": "Elrond, Aragorn'a gerçek adını açıkladığı gün kılıcın parçalarını da verir",
+        "zh": "埃尔隆德向阿拉贡道出他的真名，并在当天将断剑的碎片交给他"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The smiths of Rivendell reforge the blade, and Aragorn names it Andúril",
+        "de": "Die Schmiede von Bruchtal schmieden die Klinge neu, und Aragorn nennt sie Andúril",
+        "es": "Los herreros de Rivendel forjan de nuevo la hoja, y Aragorn le da el nombre de Andúril",
+        "fr": "Les forgerons de Fondcombe reforgent la lame, et Aragorn la nomme Andúril",
+        "it": "I fabbri di Gran Burrone riforgiano la lama, e Aragorn le dà il nome di Andúril",
+        "ja": "裂け谷の鍛冶たちが剣を鍛え直し、アラゴルンがアンドゥリルと名づける",
+        "ko": "깊은골의 대장장이들이 검을 다시 벼리고, 아라고른이 안두릴이라 이름 짓는다",
+        "pt": "Os ferreiros de Valfenda reforjam a lâmina, e Aragorn lhe dá o nome de Andúril",
+        "ru": "Кузнецы Ривенделла перековывают клинок, и Арагорн нарекает его Андурилем",
+        "tr": "Ayrıkvadi'nin demircileri kılıcı yeniden döver, Aragorn da ona Andúril adını verir",
+        "zh": "幽谷的工匠重铸断剑，阿拉贡为它取名安督利尔"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn shows Sauron the sword through the palantír and provokes him to strike too early",
+        "de": "Aragorn zeigt Sauron das Schwert im Palantír und verleitet ihn dazu, zu früh loszuschlagen",
+        "es": "Aragorn muestra la espada a Sauron a través del palantír y lo incita a atacar antes de tiempo",
+        "fr": "Aragorn montre l'épée à Sauron dans le palantír et le pousse à frapper trop tôt",
+        "it": "Aragorn mostra a Sauron la spada attraverso il palantír e lo spinge a colpire troppo presto",
+        "ja": "アラゴルンはパランティーアを通じてサウロンに剣を見せ、時期尚早の攻撃へと駆り立てる",
+        "ko": "아라고른이 팔란티르로 사우론에게 검을 보여 주어 너무 일찍 공격에 나서도록 도발한다",
+        "pt": "Aragorn mostra a espada a Sauron pela palantír e o provoca a atacar cedo demais",
+        "ru": "Арагорн показывает Саурону меч через палантир и вынуждает его нанести удар раньше времени",
+        "tr": "Aragorn, palantír aracılığıyla Sauron'a kılıcı gösterir ve onu vaktinden önce saldırmaya kışkırtır",
+        "zh": "阿拉贡通过帕蓝提尔向索隆亮出此剑，激他过早出击"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn lands at the Pelennor with Andúril blazing in his hand and leads the attack",
+        "de": "Aragorn landet am Pelennor, Andúril flammend in der Hand, und führt den Angriff an",
+        "es": "Aragorn desembarca en el Pelennor con Andúril llameante en la mano y encabeza el ataque",
+        "fr": "Aragorn débarque au Pelennor, Andúril flamboyant dans sa main, et mène l'attaque",
+        "it": "Aragorn sbarca al Pelennor con Andúril fiammeggiante in pugno e guida l'attacco",
+        "ja": "アラゴルンは燃え立つアンドゥリルを手にペレンノールに上陸し、攻撃の先頭に立つ",
+        "ko": "아라고른이 불타듯 빛나는 안두릴을 손에 들고 펠렌노르에 상륙해 공격을 이끈다",
+        "pt": "Aragorn desembarca no Pelennor com Andúril flamejante na mão e lidera o ataque",
+        "ru": "Арагорн высаживается у Пеленнора с пылающим Андурилем в руке и ведёт войско в атаку",
+        "tr": "Aragorn, elinde alev alev parlayan Andúril'le Pelennor'da karaya çıkar ve saldırının başına geçer",
+        "zh": "阿拉贡在佩兰诺登岸，手持光芒如焰的安督利尔，率众冲锋"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "in his letter to Frodo at Bree, quoting Bilbo's verse about Aragorn",
+        "de": "in seinem Brief an Frodo in Bree, wo er Bilbos Verse über Aragorn zitiert",
+        "es": "en su carta a Frodo en Bree, citando los versos de Bilbo sobre Aragorn",
+        "fr": "dans sa lettre à Frodon, à Bree, citant les vers de Bilbon sur Aragorn",
+        "it": "nella sua lettera a Frodo a Brea, citando i versi di Bilbo su Aragorn",
+        "ja": "ブリー村のフロドに宛てた手紙で、アラゴルンを詠んだビルボの詩を引いて",
+        "ko": "브리의 프로도에게 쓴 편지에서 아라고른을 노래한 빌보의 시를 인용하며",
+        "pt": "em sua carta a Frodo em Bri, citando os versos de Bilbo sobre Aragorn",
+        "ru": "в письме для Фродо в Бри, приводя стихи Бильбо об Арагорне",
+        "tr": "Frodo'ya Bree'deki mektubunda, Bilbo'nun Aragorn üzerine dizelerini aktarırken",
+        "zh": "在布理留给弗罗多的信中，引用比尔博写阿拉贡的诗"
+      }
+    }
+  ]
+}

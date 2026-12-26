@@ -1,4 +1,4 @@
-![](warOfTheRing/1.jpg)
+![Sauron's host before the walls of Minas Tirith (film)](warOfTheRing/1.jpg)
 
 > *"the great battle of our time, in which many things shall pass away."*
 >> \- Théoden, speaking at Dunharrow, in The Return of the King

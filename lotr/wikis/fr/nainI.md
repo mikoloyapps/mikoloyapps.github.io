@@ -1,4 +1,4 @@
-![](nainI/0.jpg)
+![Un roi nain lève sa hache à la tête de son armée](nainI/0.jpg)
 
 <53>**Náin Ier** était le fils de Durin VI, et succéda à son père en tant que Roi de Khazad-dûm.
 

@@ -1,4 +1,4 @@
-![](gimli/1.jpg)
+![Gimli, figlio di Glóin, con l'elmo e la barba rossa intrecciata (film)](gimli/1.jpg)
 
 > *"Sleale è colui che si accomiata quando la via si oscura."*
 >> \- Gimli a Elrond, a Gran Burrone, in La Compagnia dell'Anello
@@ -74,7 +74,7 @@
 
 ## **Dopo la guerra**
 
-![](gondor/12.jpg)
+![In sella a Ombromanto, Gandalf attraversa i campi verso Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith, il cui cancello fu poi ricostruito dal popolo di Gimli (film)
 

@@ -1,4 +1,4 @@
-![](varda/1.jpg)
+![Varda mit Krone vor einem Ring aus weißem Licht](varda/1.jpg)
 
 > *„Tödlicher war für ihn der Name Elbereth.“*
 >> \- Aragorn zu den Hobbits nach dem Angriff an der Wetterspitze, in „Die Gefährten“
@@ -28,7 +28,7 @@
 
 ## **Neue Sterne für die Elben**
 
-![](cuivienen/1.jpg)
+![Die ersten Elben unter den Sternen am Ufer von Cuiviénen](cuivienen/1.jpg)
 
 #### Die ersten Elben erwachen unter den Sternen am Cuiviénen
 
@@ -76,7 +76,7 @@
 # Die Herrin auf dem Berg
 ---
 
-![](valinor/2.jpg)
+![Die Höhen von Valinor über den Wolken](valinor/2.jpg)
 
 #### Die Höhen Valinors über den Wolken
 

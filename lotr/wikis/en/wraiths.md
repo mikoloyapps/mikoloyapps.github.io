@@ -1,4 +1,4 @@
-![](wraiths/0.jpg)
+![The Ringwraiths as the wearer of the Ring sees them](wraiths/0.jpg)
 
 <53>A **wraith** is someone who has faded or been killed yet lives on by some dark sorcery (necromancy or a Morgul-blade), or someone who died in darkness or serious dishonour (the latter are comparable to popular culture's notion of ghosts).
 

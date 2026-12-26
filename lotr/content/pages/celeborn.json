@@ -1,0 +1,216 @@
+{
+  "sentence": {
+    "en": "Lord of Lothlórien beside Galadriel, Celeborn let her sail west without him; when he followed years later, the last living memory of the Elder Days left Middle-earth.",
+    "de": "Celeborn, neben Galadriel Herr von Lothlórien, ließ sie allein nach Westen segeln; als er ihr Jahre später folgte, schwand aus Mittelerde die letzte lebende Erinnerung an die Altvorderenzeit.",
+    "es": "Señor de Lothlórien junto a Galadriel, Celeborn la dejó partir sin él hacia el Oeste; cuando la siguió años después, con él se fue de la Tierra Media la última memoria viva de los Días Antiguos.",
+    "fr": "Seigneur de Lothlórien avec Galadriel, Celeborn la laissa voguer sans lui vers l'Ouest ; quand il la suivit des années après, la dernière mémoire vivante des Jours Anciens quitta la Terre du Milieu.",
+    "it": "Signore di Lothlórien al fianco di Galadriel, Celeborn la lasciò partire per l'Ovest senza di lui; quando la seguì, anni dopo, la Terra di Mezzo perse l'ultima memoria vivente dei Tempi Remoti.",
+    "ja": "ガラドリエルと並び立つロスロリアンの殿ケレボルンは、西へ船出する妻をひとり行かせたが、後年彼がその後を追うと、上古の最後の生ける記憶も中つ国から失われた。",
+    "ko": "갈라드리엘과 함께 로스로리엔을 다스린 영주 켈레보른은 아내를 홀로 서녘으로 떠나보냈고, 여러 해 뒤 그가 뒤따르자 상고대의 살아 있는 마지막 기억도 가운데땅을 떠났다.",
+    "pt": "Senhor de Lothlórien ao lado de Galadriel, Celeborn deixou-a navegar sem ele para o Oeste; quando a seguiu, anos depois, partiu da Terra-média a última memória viva dos Dias Antigos.",
+    "ru": "Келеборн, Владыка Лотлориэна, правил вместе с Галадриэлью, но на Запад она отплыла без него; когда спустя годы он уплыл следом, Средиземье покинула последняя живая память о Древних днях.",
+    "tr": "Lothlórien'i Galadriel'le birlikte yöneten Celeborn, onun batıya kendisi olmadan gitmesine razı oldu; yıllar sonra o da yelken açınca Kadim Günler'in yaşayan son hatırası Orta Dünya'dan ayrıldı.",
+    "zh": "凯勒博恩与加拉德瑞尔共治洛丝罗瑞恩，却任她独自西渡；多年后他也随之而去，中洲从此失去了对远古时代最后的鲜活记忆。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of Lothlórien",
+        "de": "Herr von Lothlórien",
+        "es": "Señor de Lothlórien",
+        "fr": "Seigneur de Lothlórien",
+        "it": "Signore di Lothlórien",
+        "ja": "ロスロリアンの殿",
+        "ko": "로스로리엔의 영주",
+        "pt": "Senhor de Lothlórien",
+        "ru": "Владыка Лотлориэна",
+        "tr": "Lothlórien Efendisi",
+        "zh": "洛丝罗瑞恩领主"
+      },
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "spouse",
+      "wiki": "galadriel"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Prince of Doriath, kinsman of Thingol",
+        "de": "Prinz von Doriath, Verwandter Thingols",
+        "es": "Príncipe de Doriath, pariente de Thingol",
+        "fr": "Prince de Doriath, parent de Thingol",
+        "it": "Principe del Doriath, parente di Thingol",
+        "ja": "ドリアスの公子、シンゴルの縁者",
+        "ko": "도리아스의 왕자, 싱골의 친족",
+        "pt": "Príncipe de Doriath, parente de Thingol",
+        "ru": "Принц Дориата, родич Тингола",
+        "tr": "Doriath prensi, Thingol'ün akrabası",
+        "zh": "多瑞亚斯的王子，辛葛的亲族"
+      },
+      "wiki": "thingol"
+    },
+    {
+      "label": "daughter",
+      "text": {
+        "en": "Celebrían, wife of Elrond",
+        "de": "Celebrían, Elronds Gemahlin",
+        "es": "Celebrían, esposa de Elrond",
+        "fr": "Celebrían, épouse d'Elrond",
+        "it": "Celebrían, moglie di Elrond",
+        "ja": "エルロンドの妻ケレブリアン",
+        "ko": "엘론드의 아내 켈레브리안",
+        "pt": "Celebrían, esposa de Elrond",
+        "ru": "Келебриан, жена Элронда",
+        "tr": "Elrond'un eşi Celebrían",
+        "zh": "凯勒布莉安，埃尔隆德之妻"
+      },
+      "wiki": "celebrian"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Marton Csokas",
+        "de": "Marton Csokas",
+        "es": "Marton Csokas",
+        "fr": "Marton Csokas",
+        "it": "Marton Csokas",
+        "ja": "マートン・チョーカシュ",
+        "ko": "마튼 초카스",
+        "pt": "Marton Csokas",
+        "ru": "Мартон Чокаш",
+        "tr": "Marton Csokas",
+        "zh": "马尔顿·索克斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Celeborn, a prince of Doriath, falls in love with Galadriel and marries her",
+        "de": "Celeborn, ein Prinz aus Doriath, verliebt sich in Galadriel und nimmt sie zur Frau",
+        "es": "Celeborn, príncipe de Doriath, se enamora de Galadriel y se casa con ella",
+        "fr": "Celeborn, prince de Doriath, s'éprend de Galadriel et l'épouse",
+        "it": "Celeborn, principe del Doriath, s'innamora di Galadriel e la sposa",
+        "ja": "ドリアスの公子ケレボルンがガラドリエルと恋に落ち、結ばれる",
+        "ko": "도리아스의 왕자 켈레보른이 갈라드리엘과 사랑에 빠져 결혼한다",
+        "pt": "Celeborn, príncipe de Doriath, apaixona-se por Galadriel e casa-se com ela",
+        "ru": "Келеборн, принц Дориата, влюбляется в Галадриэль и женится на ней",
+        "tr": "Doriath prenslerinden Celeborn, Galadriel'e âşık olur ve onunla evlenir",
+        "zh": "多瑞亚斯的王子凯勒博恩爱上加拉德瑞尔，与她成婚"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Celeborn leads a sortie from Eregion and drives back the vanguard of Sauron's army",
+        "de": "Celeborn führt einen Ausfall aus Eregion an und wirft die Vorhut von Saurons Heer zurück",
+        "es": "Celeborn encabeza una salida desde Eregion y rechaza a la vanguardia del ejército de Sauron",
+        "fr": "Celeborn mène une sortie depuis l'Eregion et repousse l'avant-garde de l'armée de Sauron",
+        "it": "Celeborn guida una sortita dall'Eregion e respinge l'avanguardia dell'esercito di Sauron",
+        "ja": "ケレボルンがエレギオンから打って出て、サウロン軍の先鋒を押し返す",
+        "ko": "켈레보른이 에레기온에서 군사를 이끌고 출격해 사우론 군대의 선봉을 물리친다",
+        "pt": "Celeborn lidera uma surtida de Eregion e rechaça a vanguarda do exército de Sauron",
+        "ru": "Келеборн возглавляет вылазку из Эрегиона и отбрасывает авангард армии Саурона",
+        "tr": "Celeborn, Eregion'dan bir çıkış harekâtı yapar ve Sauron'un ordusunun öncülerini geri püskürtür",
+        "zh": "凯勒博恩率军从埃瑞吉安出击，打退索隆大军的前锋"
+      }
+    },
+    {
+      "when": "TA 109",
+      "text": {
+        "en": "Celebrían, the daughter of Celeborn and Galadriel, marries Elrond",
+        "de": "Celebrían, die Tochter Celeborns und Galadriels, heiratet Elrond",
+        "es": "Celebrían, hija de Celeborn y Galadriel, se casa con Elrond",
+        "fr": "Celebrían, fille de Celeborn et de Galadriel, épouse Elrond",
+        "it": "Celebrían, figlia di Celeborn e Galadriel, sposa Elrond",
+        "ja": "ケレボルンとガラドリエルの娘ケレブリアンがエルロンドに嫁ぐ",
+        "ko": "켈레보른과 갈라드리엘의 딸 켈레브리안이 엘론드와 결혼한다",
+        "pt": "Celebrían, filha de Celeborn e Galadriel, casa-se com Elrond",
+        "ru": "Келебриан, дочь Келеборна и Галадриэли, выходит замуж за Элронда",
+        "tr": "Celeborn ile Galadriel'in kızı Celebrían, Elrond'la evlenir",
+        "zh": "凯勒博恩与加拉德瑞尔之女凯勒布莉安嫁给埃尔隆德"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "After the loss of Amroth, Celeborn and Galadriel become Lord and Lady of Lothlórien",
+        "de": "Nach dem Verlust Amroths werden Celeborn und Galadriel Herr und Herrin von Lothlórien",
+        "es": "Tras la pérdida de Amroth, Celeborn y Galadriel se convierten en Señor y Dama de Lothlórien",
+        "fr": "Après la disparition d'Amroth, Celeborn et Galadriel deviennent Seigneur et Dame de Lothlórien",
+        "it": "Dopo la scomparsa di Amroth, Celeborn e Galadriel diventano Signore e Dama di Lothlórien",
+        "ja": "アムロスが失われた後、ケレボルンとガラドリエルがロスロリアンの殿と奥方となる",
+        "ko": "암로스가 사라진 뒤 켈레보른과 갈라드리엘이 로스로리엔의 영주와 귀부인이 된다",
+        "pt": "Após a perda de Amroth, Celeborn e Galadriel tornam-se Senhor e Senhora de Lothlórien",
+        "ru": "После гибели Амрота Келеборн и Галадриэль становятся Владыкой и Владычицей Лотлориэна",
+        "tr": "Amroth'un kaybının ardından Celeborn ile Galadriel, Lothlórien Efendisi ve Hanımı olur",
+        "zh": "阿姆洛斯失踪后，凯勒博恩与加拉德瑞尔成为洛丝罗瑞恩的领主与夫人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Celeborn receives the Fellowship in Caras Galadhon and later gives them boats for the Anduin",
+        "de": "Celeborn empfängt die Gemeinschaft in Caras Galadhon und schenkt ihr später Boote für den Anduin",
+        "es": "Celeborn recibe a la Comunidad en Caras Galadhon y más tarde le da barcas para bajar por el Anduin",
+        "fr": "Celeborn accueille la Communauté à Caras Galadhon, puis lui donne des barques pour descendre l'Anduin",
+        "it": "Celeborn accoglie la Compagnia a Caras Galadhon e poi le dona le barche per scendere l'Anduin",
+        "ja": "ケレボルンがカラス・ガラゾンに旅の仲間を迎え、のちにアンドゥインを下る舟を贈る",
+        "ko": "켈레보른이 카라스 갈라돈에서 원정대를 맞이하고, 뒤에 안두인을 타고 갈 배를 내준다",
+        "pt": "Celeborn recebe a Sociedade em Caras Galadhon e depois lhe dá barcos para descer o Anduin",
+        "ru": "Келеборн принимает Братство в Карас Галадоне, а затем даёт ему лодки для пути по Андуину",
+        "tr": "Celeborn, Kardeşlik'i Caras Galadhon'da ağırlar, sonra da onlara Anduin için kayıklar verir",
+        "zh": "凯勒博恩在卡拉斯加拉松接待魔戒同盟，后来赠船供他们沿安都因河而行"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Celeborn and Galadriel cross the Anduin after Sauron's defeat and destroy Dol Guldur",
+        "de": "Nach Saurons Niederlage überqueren Celeborn und Galadriel den Anduin und zerstören Dol Guldur",
+        "es": "Celeborn y Galadriel cruzan el Anduin tras la derrota de Sauron y destruyen Dol Guldur",
+        "fr": "Après la défaite de Sauron, Celeborn et Galadriel franchissent l'Anduin et détruisent Dol Guldur",
+        "it": "Dopo la sconfitta di Sauron, Celeborn e Galadriel attraversano l'Anduin e distruggono Dol Guldur",
+        "ja": "サウロンの敗北後、ケレボルンとガラドリエルがアンドゥインを渡り、ドル・グルドゥアを打ち壊す",
+        "ko": "사우론이 패한 뒤 켈레보른과 갈라드리엘이 안두인을 건너 돌 굴두르를 무너뜨린다",
+        "pt": "Após a derrota de Sauron, Celeborn e Galadriel atravessam o Anduin e destroem Dol Guldur",
+        "ru": "После поражения Саурона Келеборн и Галадриэль переправляются через Андуин и разрушают Дол Гулдур",
+        "tr": "Sauron'un yenilgisinden sonra Celeborn ile Galadriel, Anduin'i geçip Dol Guldur'u yerle bir eder",
+        "zh": "索隆败亡后，凯勒博恩与加拉德瑞尔渡过安都因河，摧毁多古尔都"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Galadriel sails for the Undying Lands, and Celeborn stays behind in Lothlórien",
+        "de": "Galadriel segelt in die Unsterblichen Lande, Celeborn bleibt in Lothlórien zurück",
+        "es": "Galadriel zarpa hacia las Tierras Imperecederas y Celeborn se queda en Lothlórien",
+        "fr": "Galadriel s'embarque pour les Terres Immortelles, et Celeborn reste en Lothlórien",
+        "it": "Galadriel salpa per le Terre Imperiture, mentre Celeborn resta a Lothlórien",
+        "ja": "ガラドリエルが不死の国へ船出し、ケレボルンはロスロリアンに残る",
+        "ko": "갈라드리엘이 배를 타고 불사의 땅으로 떠나고 켈레보른은 로스로리엔에 남는다",
+        "pt": "Galadriel parte de navio para as Terras Imortais, e Celeborn permanece em Lothlórien",
+        "ru": "Галадриэль отплывает в Бессмертные земли, а Келеборн остаётся в Лотлориэне",
+        "tr": "Galadriel Ölümsüz Topraklar'a yelken açar, Celeborn ise Lothlórien'de kalır",
+        "zh": "加拉德瑞尔启航前往不死之地，凯勒博恩留在洛丝罗瑞恩"
+      }
+    },
+    {
+      "text": {
+        "en": "Celeborn leaves Rivendell for the Grey Havens and sails to the Undying Lands",
+        "de": "Celeborn verlässt Bruchtal, zieht zu den Grauen Anfurten und segelt in die Unsterblichen Lande",
+        "es": "Celeborn deja Rivendel, se dirige a los Puertos Grises y zarpa hacia las Tierras Imperecederas",
+        "fr": "Celeborn quitte Fondcombe pour les Havres Gris et s'embarque vers les Terres Immortelles",
+        "it": "Celeborn lascia Gran Burrone per i Porti Grigi e salpa verso le Terre Imperiture",
+        "ja": "ケレボルンが裂け谷を去って灰色港へ赴き、不死の国へ船出する",
+        "ko": "켈레보른이 깊은골을 떠나 회색항구로 가서 불사의 땅으로 항해한다",
+        "pt": "Celeborn deixa Valfenda rumo aos Portos Cinzentos e navega para as Terras Imortais",
+        "ru": "Келеборн покидает Ривенделл, едет в Серые Гавани и отплывает в Бессмертные земли",
+        "tr": "Celeborn, Ayrıkvadi'den ayrılıp Gri Limanlar'a gider ve Ölümsüz Topraklar'a yelken açar",
+        "zh": "凯勒博恩离开幽谷前往灰港，启航驶向不死之地"
+      }
+    }
+  ]
+}

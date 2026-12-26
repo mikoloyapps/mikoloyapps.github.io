@@ -1,0 +1,166 @@
+{
+  "sentence": {
+    "en": "Déagol went fishing on his cousin Sméagol's birthday and came up from the river with the One Ring; within minutes Sméagol had strangled him for it.",
+    "de": "Déagol ging am Geburtstag seines Vetters Sméagol angeln und tauchte mit dem Einen Ring aus dem Fluss auf; wenige Minuten später hatte Sméagol ihn dafür erwürgt.",
+    "es": "Déagol salió a pescar el día del cumpleaños de su primo Sméagol y emergió del río con el Anillo Único; minutos después, Sméagol lo había estrangulado para quitárselo.",
+    "fr": "Parti pêcher le jour de l'anniversaire de son cousin Sméagol, Déagol remonta du fleuve avec l'Anneau Unique ; quelques minutes plus tard, Sméagol l'avait étranglé pour s'en emparer.",
+    "it": "Nel giorno del compleanno del cugino Sméagol, Déagol andò a pescare e riemerse dal fiume con l'Unico Anello; pochi minuti dopo Sméagol lo aveva già strangolato per impadronirsene.",
+    "ja": "デアゴルは、いとこのスメアゴルの誕生日に釣りに出かけ、一つの指輪を手に川から上がってきたが、数分後にはその指輪のためにスメアゴルに絞め殺されていた。",
+    "ko": "사촌 스메아골의 생일에 낚시를 간 데아골은 강에서 절대반지를 건져 올렸고, 몇 분도 지나지 않아 반지를 탐낸 스메아골에게 목 졸려 죽었다.",
+    "pt": "Déagol foi pescar no aniversário do primo Sméagol e saiu do rio com o Um Anel; minutos depois, Sméagol já o havia estrangulado para ficar com ele.",
+    "ru": "В день рождения своего двоюродного брата Смеагола Деагол отправился на рыбалку и вынырнул из реки с Кольцом Всевластья; через считаные минуты Смеагол задушил его ради этой находки.",
+    "tr": "Déagol, kuzeni Sméagol'un doğum gününde balığa gitti ve nehirden Tek Yüzük'le çıktı; dakikalar içinde Sméagol, Yüzük uğruna onu boğazını sıkarak öldürmüştü.",
+    "zh": "表亲斯密戈生日那天，狄戈外出钓鱼，从河里带上来的却是至尊戒；没过几分钟，斯密戈就为了它将他活活掐死。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "text": {
+        "en": "Stoor-hobbit",
+        "de": "Hobbit vom Stamm der Starren",
+        "es": "Hobbit de los Fuertes",
+        "fr": "Hobbit, de la branche des Forts",
+        "it": "Hobbit della stirpe degli Sturoi",
+        "ja": "ストゥア族のホビット",
+        "ko": "풍채 혈통의 호빗",
+        "pt": "Hobbit grado",
+        "ru": "Хоббит из струсов",
+        "tr": "Stoor hobbiti",
+        "zh": "斯图尔族霍比特人"
+      },
+      "wiki": "hobbits"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Gladden Fields, beside the Anduin",
+        "de": "Schwertelfelder am Anduin",
+        "es": "Campos Gladios, junto al Anduin",
+        "fr": "Champs d'Iris, au bord de l'Anduin",
+        "it": "Campi Iridati, sulle rive dell'Anduin",
+        "ja": "アンドゥイン河畔のあやめ野",
+        "ko": "안두인 강가의 창포벌판",
+        "pt": "Campos de Lis, às margens do Anduin",
+        "ru": "Ирисная низина у берегов Андуина",
+        "tr": "Ferah Çayırlar, Anduin kıyısı",
+        "zh": "安都因河畔的金鸢尾沼地"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Finding the One Ring in the river-bed",
+        "de": "Fund des Einen Rings im Flussbett",
+        "es": "Hallar el Anillo Único al fondo del río",
+        "fr": "Avoir trouvé l'Unique au fond du fleuve",
+        "it": "L'Unico Anello trovato in fondo al fiume",
+        "ja": "川底で一つの指輪を見つけたこと",
+        "ko": "강바닥에서 절대반지를 발견함",
+        "pt": "Ter achado o Um Anel no leito do rio",
+        "ru": "Находка Кольца Всевластья на дне реки",
+        "tr": "Nehir yatağında Tek Yüzük'ü bulması",
+        "zh": "在河床上发现至尊戒"
+      },
+      "wiki": "oneRing"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Sméagol, his cousin and best friend",
+        "de": "Sméagol, sein Vetter und bester Freund",
+        "es": "Sméagol, su primo y mejor amigo",
+        "fr": "Sméagol, son cousin et meilleur ami",
+        "it": "Sméagol, suo cugino e migliore amico",
+        "ja": "いとこで親友のスメアゴル",
+        "ko": "사촌이자 단짝 친구 스메아골",
+        "pt": "Sméagol, seu primo e melhor amigo",
+        "ru": "Смеагол, двоюродный брат и лучший друг",
+        "tr": "Kuzeni ve en iyi dostu Sméagol",
+        "zh": "斯密戈，他的表亲兼挚友"
+      },
+      "wiki": "gollum"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Thomas Robins",
+        "de": "Thomas Robins",
+        "es": "Thomas Robins",
+        "fr": "Thomas Robins",
+        "it": "Thomas Robins",
+        "ja": "トーマス・ロビンス",
+        "ko": "토머스 로빈스",
+        "pt": "Thomas Robins",
+        "ru": "Томас Робинс",
+        "tr": "Thomas Robins",
+        "zh": "托马斯·罗宾斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2463",
+      "text": {
+        "en": "Déagol goes fishing at the Gladden Fields with Sméagol, whose birthday it is",
+        "de": "Déagol geht mit Sméagol, der Geburtstag hat, bei den Schwertelfeldern angeln",
+        "es": "Déagol sale a pescar en los Campos Gladios con Sméagol, que celebra su cumpleaños",
+        "fr": "Déagol va pêcher aux Champs d'Iris avec Sméagol, dont c'est l'anniversaire",
+        "it": "Déagol va a pescare ai Campi Iridati con Sméagol, che quel giorno compie gli anni",
+        "ja": "デアゴルが、誕生日を迎えたスメアゴルとあやめ野へ釣りに出かける",
+        "ko": "데아골이 생일을 맞은 스메아골과 함께 창포벌판으로 낚시를 간다",
+        "pt": "Déagol vai pescar nos Campos de Lis com Sméagol, que faz aniversário nesse dia",
+        "ru": "Деагол рыбачит в Ирисной низине со Смеаголом, у которого в этот день день рождения",
+        "tr": "Déagol, o gün doğum günü olan Sméagol'la Ferah Çayırlar'da balığa çıkar",
+        "zh": "斯密戈生日当天，狄戈与他同去金鸢尾沼地钓鱼"
+      }
+    },
+    {
+      "when": "TA 2463",
+      "text": {
+        "en": "A big fish pulls Déagol underwater, and he finds the One Ring in the river-bed",
+        "de": "Ein großer Fisch zieht Déagol unter Wasser, und im Flussbett findet er den Einen Ring",
+        "es": "Un gran pez arrastra a Déagol bajo el agua, y este encuentra el Anillo Único en el lecho del río",
+        "fr": "Un gros poisson entraîne Déagol sous l'eau, où il trouve l'Anneau Unique dans le lit du fleuve",
+        "it": "Un grosso pesce trascina Déagol sott'acqua, e sul letto del fiume lui trova l'Unico Anello",
+        "ja": "大きな魚に水中へ引き込まれたデアゴルが、川底で一つの指輪を見つける",
+        "ko": "큰 물고기에 끌려 물속에 빠진 데아골이 강바닥에서 절대반지를 발견한다",
+        "pt": "Um peixe grande puxa Déagol para debaixo d'água, e ele encontra o Um Anel no leito do rio",
+        "ru": "Крупная рыба утаскивает Деагола под воду, и на дне реки он находит Кольцо Всевластья",
+        "tr": "Büyük bir balık Déagol'u suyun altına çeker; Déagol nehir yatağında Tek Yüzük'ü bulur",
+        "zh": "一条大鱼把狄戈拽入水中，他在河床上发现了至尊戒"
+      }
+    },
+    {
+      "when": "TA 2463",
+      "text": {
+        "en": "Déagol refuses to give Sméagol the Ring as a birthday present",
+        "de": "Déagol weigert sich, Sméagol den Ring zum Geburtstag zu schenken",
+        "es": "Déagol se niega a darle el Anillo a Sméagol como regalo de cumpleaños",
+        "fr": "Déagol refuse de donner l'Anneau à Sméagol en cadeau d'anniversaire",
+        "it": "Déagol rifiuta di dare l'Anello a Sméagol come regalo di compleanno",
+        "ja": "デアゴルが、指輪を誕生日の贈り物としてスメアゴルに渡すことを拒む",
+        "ko": "데아골이 반지를 생일 선물로 달라는 스메아골의 요구를 거절한다",
+        "pt": "Déagol se recusa a dar o Anel a Sméagol como presente de aniversário",
+        "ru": "Деагол отказывается отдать Смеаголу Кольцо в подарок на день рождения",
+        "tr": "Déagol, Yüzük'ü doğum günü hediyesi olarak Sméagol'a vermeyi reddeder",
+        "zh": "斯密戈索要魔戒作生日礼物，遭狄戈拒绝"
+      }
+    },
+    {
+      "when": "TA 2463",
+      "text": {
+        "en": "Sméagol strangles Déagol, takes the Ring and hides the body",
+        "de": "Sméagol erwürgt Déagol, nimmt den Ring an sich und versteckt die Leiche",
+        "es": "Sméagol estrangula a Déagol, se apodera del Anillo y esconde el cadáver",
+        "fr": "Sméagol étrangle Déagol, s'empare de l'Anneau et cache le corps",
+        "it": "Sméagol strangola Déagol, prende l'Anello e nasconde il corpo",
+        "ja": "スメアゴルがデアゴルを絞め殺し、指輪を奪って亡骸を隠す",
+        "ko": "스메아골이 데아골을 목 졸라 죽이고 반지를 빼앗은 뒤 시신을 숨긴다",
+        "pt": "Sméagol estrangula Déagol, toma o Anel e esconde o corpo",
+        "ru": "Смеагол душит Деагола, забирает Кольцо и прячет тело",
+        "tr": "Sméagol, Déagol'u boğazını sıkarak öldürür, Yüzük'ü alır ve cesedi saklar",
+        "zh": "斯密戈掐死狄戈，夺走魔戒，并藏匿尸体"
+      }
+    }
+  ]
+}

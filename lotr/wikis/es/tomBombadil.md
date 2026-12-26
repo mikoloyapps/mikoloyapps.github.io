@@ -1,4 +1,4 @@
-![](tomBombadil/1.jpg)
+![Tom Bombadil en las tierras áridas de Rhûn (serie)](tomBombadil/1.jpg)
 
 > *"Tom recuerda la primera gota de lluvia y la primera bellota."*
 >> \- Tom Bombadil, a Frodo y sus amigos en su casa, en La Comunidad del Anillo
@@ -73,7 +73,7 @@
 
 ## **Sombrero, barba y botas amarillas**
 
-![](tomBombadil/7.jpg)
+![Baya de Oro tira de la barba a Tom Bombadil y lo mete en el agua](tomBombadil/7.jpg)
 
 #### Tom con su chaqueta azul y sus botas amarillas
 

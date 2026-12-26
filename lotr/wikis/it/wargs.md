@@ -1,4 +1,4 @@
-![](wargs/1.jpg)
+![Un Mannaro ringhiante si aggira di notte tra i pini (film)](wargs/1.jpg)
 
 <53>I **Mannari** erano una razza di lupi che vivevano nelle Montagne Nebbiose. Alcuni furono utilizzati dagli Orchi di Isengard e di Mordor nella Terza Era, mentre altri erano alleati dei Goblin del nord. Compaiono per la prima volta ne Lo Hobbit, dove attaccano Thorin e Compagnia in viaggio verso est dalle Montagne Nebbiose.
 

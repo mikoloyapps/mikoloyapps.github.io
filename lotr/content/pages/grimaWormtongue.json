@@ -1,0 +1,204 @@
+{
+  "sentence": {
+    "en": "Gríma Wormtongue nearly brings down Rohan by whispering in King Théoden's ear, and in the end he cuts the throat of Saruman, the master he served in secret.",
+    "de": "Mit dem, was er König Théoden ins Ohr flüstert, richtet Gríma Schlangenzunge Rohan beinahe zugrunde, und am Ende schneidet er Saruman, seinem heimlichen Herrn, die Kehle durch.",
+    "es": "Gríma Lengua de Serpiente casi lleva a Rohan a la ruina con sus susurros al oído del rey Théoden, y al final degüella a Saruman, el amo al que servía en secreto.",
+    "fr": "Gríma Langue de Serpent manque de causer la perte du Rohan à force de murmurer à l'oreille du roi Théoden, puis finit par trancher la gorge de Saroumane, le maître qu'il servait en secret.",
+    "it": "Sussurrando all'orecchio di Re Théoden, Gríma Vermilinguo porta Rohan a un passo dalla rovina; alla fine taglia la gola a Saruman, il padrone che serviva in segreto.",
+    "ja": "蛇の舌グリマは、セオデン王の耳にささやき続けてローハンを滅亡の寸前まで追いこみ、最後には、ひそかに仕えていた主人サルマンの喉をかき切る。",
+    "ko": "뱀혓바닥 그리마는 세오덴 왕의 귀에 속삭여 로한을 무너뜨릴 뻔하고, 끝내는 남몰래 섬기던 주인 사루만의 목을 벤다.",
+    "pt": "Gríma Língua de Cobra quase leva Rohan à ruína com o que sussurra ao ouvido do Rei Théoden e, no fim, corta a garganta de Saruman, o mestre a quem servia em segredo.",
+    "ru": "Грима Гнилоуст едва не губит Рохан, нашёптывая на ухо королю Теодену, а в конце концов перерезает горло Саруману — хозяину, которому тайно служил.",
+    "tr": "Gríma Solucandil, Kral Théoden'in kulağına fısıldaya fısıldaya Rohan'ı neredeyse yıkıma sürükler; sonunda da gizlice hizmet ettiği efendisi Saruman'ın boğazını keser.",
+    "zh": "格里马·佞舌在希奥顿王耳边屡进谗言，险些葬送洛汗；他暗中效命于萨茹曼，最后却亲手割断了这位主子的喉咙。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Chief counsellor to King Théoden",
+        "de": "Oberster Ratgeber König Théodens",
+        "es": "Consejero principal del rey Théoden",
+        "fr": "Premier conseiller du roi Théoden",
+        "it": "Primo consigliere di Re Théoden",
+        "ja": "セオデン王の筆頭相談役",
+        "ko": "세오덴 왕의 수석 고문",
+        "pt": "Principal conselheiro do Rei Théoden",
+        "ru": "Главный советник короля Теодена",
+        "tr": "Kral Théoden'in başdanışmanı",
+        "zh": "希奥顿王的首席谋臣"
+      },
+      "wiki": "theoden"
+    },
+    {
+      "label": "master",
+      "wiki": "saruman"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Man of Rohan, son of Gálmód",
+        "de": "Mensch aus Rohan, Sohn Gálmóds",
+        "es": "Hombre de Rohan, hijo de Gálmód",
+        "fr": "Homme du Rohan, fils de Gálmód",
+        "it": "Uomo di Rohan, figlio di Gálmód",
+        "ja": "ローハンの人間、ガルモドの息子",
+        "ko": "로한 출신 인간, 갈모드의 아들",
+        "pt": "Homem de Rohan, filho de Gálmód",
+        "ru": "Человек из Рохана, сын Галмода",
+        "tr": "Rohanlı insan, Gálmód'un oğlu",
+        "zh": "洛汗人，加尔摩德之子"
+      },
+      "wiki": "rohan"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Hobbit archers at Bag End",
+        "de": "Bogenschützen der Hobbits in Beutelsend",
+        "es": "Arqueros hobbits en Bolsón Cerrado",
+        "fr": "Archers hobbits à Cul-de-Sac",
+        "it": "Arcieri Hobbit a Casa Baggins",
+        "ja": "袋小路屋敷のホビットの射手たち",
+        "ko": "골목쟁이집의 호빗 궁수들",
+        "pt": "Arqueiros hobbits em Bolsão",
+        "ru": "Хоббиты-лучники у Бэг-Энда",
+        "tr": "Çıkın Çıkmazı'ndaki hobbit okçular",
+        "zh": "袋底洞的霍比特人弓箭手"
+      },
+      "wiki": "hobbits"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Brad Dourif",
+        "de": "Brad Dourif",
+        "es": "Brad Dourif",
+        "fr": "Brad Dourif",
+        "it": "Brad Dourif",
+        "ja": "ブラッド・ドゥーリフ",
+        "ko": "브래드 두리프",
+        "pt": "Brad Dourif",
+        "ru": "Брэд Дуриф",
+        "tr": "Brad Dourif",
+        "zh": "布拉德·道里夫"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3014",
+      "text": {
+        "en": "Théoden's health begins to fail, and Gríma's advice makes the king feel weaker still",
+        "de": "Théoden beginnt zu kränkeln, und durch Grímas Ratschläge fühlt sich der König noch schwächer",
+        "es": "La salud de Théoden empieza a flaquear y los consejos de Gríma hacen que el rey se sienta aún más débil",
+        "fr": "La santé de Théoden commence à décliner et, à écouter Gríma, le roi se sent plus faible encore",
+        "it": "La salute di Théoden comincia a declinare e i consigli di Gríma fanno sentire il re ancora più debole",
+        "ja": "セオデンの健康が衰えはじめ、グリマの進言のせいで王はわが身の弱りをいっそう強く感じる",
+        "ko": "세오덴의 건강이 기울기 시작하고, 그리마의 조언에 왕은 스스로를 더욱 쇠약하게 여긴다",
+        "pt": "A saúde de Théoden começa a falhar, e os conselhos de Gríma fazem o rei sentir-se ainda mais fraco",
+        "ru": "Здоровье Теодена начинает сдавать, а от советов Гримы король чувствует себя ещё слабее",
+        "tr": "Théoden'in sağlığı bozulmaya başlar; Gríma'nın öğütleri krala kendini daha da güçsüz hissettirir",
+        "zh": "希奥顿的健康开始衰退，格里马的进言更让他自觉虚弱不堪"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gríma turns Théoden against his nephew Éomer, who is locked up in Edoras",
+        "de": "Gríma bringt Théoden gegen seinen Neffen Éomer auf, der in Edoras eingesperrt wird",
+        "es": "Gríma pone a Théoden en contra de su sobrino Éomer, que acaba encerrado en Edoras",
+        "fr": "Gríma dresse Théoden contre son neveu Éomer, qui est emprisonné à Edoras",
+        "it": "Gríma aizza Théoden contro il nipote Éomer, che viene imprigionato a Edoras",
+        "ja": "グリマがセオデンに甥エオメルへの不信を吹きこみ、エオメルはエドラスで投獄される",
+        "ko": "그리마가 세오덴과 조카 에오메르를 이간하고, 에오메르는 에도라스에 갇힌다",
+        "pt": "Gríma põe Théoden contra o sobrinho, Éomer, que acaba preso em Edoras",
+        "ru": "Грима настраивает Теодена против его племянника Эомера, и того сажают под замок в Эдорасе",
+        "tr": "Gríma, Théoden'i yeğeni Éomer'e karşı kışkırtır; Éomer Edoras'ta hapsedilir",
+        "zh": "格里马挑拨希奥顿与外甥伊奥梅尔反目，伊奥梅尔在埃多拉斯遭到囚禁"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf breaks Gríma's hold on Théoden, and the exposed traitor flees to Isengard",
+        "de": "Gandalf bricht Grímas Macht über Théoden, und der entlarvte Verräter flieht nach Isengart",
+        "es": "Gandalf libra a Théoden del influjo de Gríma, y el traidor, desenmascarado, huye a Isengard",
+        "fr": "Gandalf soustrait Théoden à l'emprise de Gríma ; démasqué, le traître s'enfuit vers l'Isengard",
+        "it": "Gandalf spezza il dominio di Gríma su Théoden e il traditore, smascherato, fugge a Isengard",
+        "ja": "ガンダルフがセオデンをグリマの呪縛から解き放ち、正体を暴かれた裏切り者はアイゼンガルドへ逃げる",
+        "ko": "간달프가 세오덴을 그리마의 손아귀에서 풀어 주고, 정체가 드러난 배신자는 아이센가드로 달아난다",
+        "pt": "Gandalf rompe o domínio de Gríma sobre Théoden, e o traidor desmascarado foge para Isengard",
+        "ru": "Гэндальф избавляет Теодена от власти Гримы, и разоблачённый предатель бежит в Изенгард",
+        "tr": "Gandalf, Gríma'nın Théoden üzerindeki etkisini kırar; foyası ortaya çıkan hain Isengard'a kaçar",
+        "zh": "甘道夫破除格里马对希奥顿的控制，奸贼败露，逃往艾森加德"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gríma hurls the palantír from a window of Orthanc and narrowly misses Gandalf and Saruman",
+        "de": "Gríma schleudert den Palantír aus einem Fenster von Orthanc und verfehlt Gandalf und Saruman nur knapp",
+        "es": "Gríma arroja el palantír desde una ventana de Orthanc y por poco no alcanza a Gandalf y a Saruman",
+        "fr": "Gríma jette le palantír d'une fenêtre d'Orthanc et manque de peu Gandalf et Saroumane",
+        "it": "Gríma scaglia il palantír da una finestra di Orthanc e manca di poco Gandalf e Saruman",
+        "ja": "グリマがオルサンクの窓から投げ落としたパランティーアが、危うくガンダルフとサルマンに当たりかける",
+        "ko": "그리마가 오르상크의 창밖으로 팔란티르를 내던지나, 간달프와 사루만을 아슬아슬하게 빗나간다",
+        "pt": "Gríma atira a palantír de uma janela de Orthanc e por pouco não acerta Gandalf e Saruman",
+        "ru": "Грима швыряет палантир из окна Ортханка и едва не попадает в Гэндальфа и Сарумана",
+        "tr": "Gríma palantíri Orthanc'ın bir penceresinden fırlatır; Gandalf'ı da Saruman'ı da kıl payı ıskalar",
+        "zh": "格里马从欧尔桑克的窗口掷下帕蓝提尔，险些砸中甘道夫和萨茹曼"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gríma stabs Lotho Sackville-Baggins in his sleep while Saruman rules the Shire",
+        "de": "Gríma ersticht Lotho Sackheim-Beutlin im Schlaf, während Saruman das Auenland beherrscht",
+        "es": "Con Saruman como amo de la Comarca, Gríma apuñala a Lotho Sacovilla-Bolsón mientras este duerme",
+        "fr": "Gríma poignarde Lothon Sacquet de Besace dans son sommeil, alors que Saroumane règne sur la Comté",
+        "it": "Gríma pugnala nel sonno Lotho Sackville-Baggins mentre la Contea è in mano a Saruman",
+        "ja": "サルマンがホビット庄を支配するなか、グリマが眠っているロソ・サックヴィル＝バギンズを刺し殺す",
+        "ko": "사루만이 샤이어를 지배하는 동안, 그리마가 잠든 자룻골골목쟁이네 로소를 칼로 찌른다",
+        "pt": "Gríma apunhala Lotho Sacola-Bolseiro durante o sono deste, enquanto Saruman domina o Condado",
+        "ru": "Грима закалывает спящего Лото Саквиль-Бэггинса, пока в Шире хозяйничает Саруман",
+        "tr": "Saruman Shire'a hükmederken Gríma, Lotho Torbaköylü Baggins'i uykusunda bıçaklar",
+        "zh": "萨茹曼统治夏尔期间，格里马趁洛索·萨克维尔-巴金斯熟睡将他刺死"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gríma cuts Saruman's throat at Bag End and is shot down by hobbit archers",
+        "de": "Gríma schneidet Saruman in Beutelsend die Kehle durch und wird von Bogenschützen der Hobbits erschossen",
+        "es": "Gríma degüella a Saruman en Bolsón Cerrado y cae abatido por arqueros hobbits",
+        "fr": "Gríma tranche la gorge de Saroumane à Cul-de-Sac et tombe sous les flèches d'archers hobbits",
+        "it": "A Casa Baggins Gríma taglia la gola a Saruman e cade sotto le frecce degli arcieri Hobbit",
+        "ja": "グリマが袋小路屋敷でサルマンの喉をかき切り、ホビットの射手たちに射殺される",
+        "ko": "그리마가 골목쟁이집에서 사루만의 목을 베고 호빗 궁수들의 화살에 쓰러진다",
+        "pt": "Gríma corta a garganta de Saruman em Bolsão e é abatido por arqueiros hobbits",
+        "ru": "Грима перерезает Саруману горло у Бэг-Энда и гибнет под стрелами хоббитов",
+        "tr": "Gríma, Çıkın Çıkmazı'nda Saruman'ın boğazını keser ve hobbit okçularca vurulup öldürülür",
+        "zh": "格里马在袋底洞割断萨茹曼的喉咙，随即被霍比特人弓箭手射杀"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "grimaWormtongue",
+      "occasion": {
+        "en": "to Gandalf in the hall of Meduseld, on 2 March TA 3019",
+        "de": "zu Gandalf in der Halle von Meduseld, am 2. März 3019 D. Z.",
+        "es": "a Gandalf en la sala de Meduseld, el 2 de marzo de 3019 T. E.",
+        "fr": "à Gandalf, dans la salle de Meduseld, le 2 mars T.A. 3019",
+        "it": "a Gandalf nella sala di Meduseld, il 2 marzo 3019 T.E.",
+        "ja": "ガンダルフに、第三紀3019年3月2日、メドゥセルドの広間で",
+        "ko": "제3시대 3019년 3월 2일, 메두셀드의 전당에서 간달프에게",
+        "pt": "a Gandalf, no salão de Meduseld, em 2 de março de 3019 T.E.",
+        "ru": "Гэндальфу в чертоге Медусельда, 2 марта 3019 г. Т. Э.",
+        "tr": "Gandalf'a, Meduseld'in salonunda, 2 Mart Ü.Ç. 3019'da",
+        "zh": "对甘道夫，第三纪元3019年3月2日于美杜塞尔德大殿"
+      }
+    }
+  ]
+}

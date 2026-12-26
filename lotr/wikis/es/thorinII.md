@@ -1,4 +1,4 @@
-![](thorinII/1.jpg)
+![Thorin Escudo de Roble, con abrigo de cuello de piel, bajo la nevada (película)](thorinII/1.jpg)
 
 > *"Si fuéramos más los que valoramos la comida, la alegría y las canciones por encima del oro atesorado, este sería un mundo más alegre. Pero, triste o alegre, ahora debo abandonarlo. Adiós".*
 >> \- *El hobbit*, El viaje de vuelta
@@ -48,7 +48,7 @@
 
 ---
 
-![](thorinII/6.jpg)
+![Thorin sostiene contra el pecho una piedra dorada y resplandeciente](thorinII/6.jpg)
 
 <53>Thorin era listo, orgulloso, valiente, inteligente, vengativo y un poco terco. Era refinado y noble, pero solía tratar a sus aliados como iguales. Era respetado por muchos en toda la Tierra Media.
 

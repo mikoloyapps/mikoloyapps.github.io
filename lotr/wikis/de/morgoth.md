@@ -1,4 +1,4 @@
-![](morgoth/1.jpg)
+![Morgoth in schwarzer Rüstung, in seiner Krone leuchten die drei Silmaril](morgoth/1.jpg)
 
 > *„Sie sollen ohne Hoffnung sterben und das Leben wie den Tod verfluchen.“*
 >> \- Morgoth zu Húrin in „Die Kinder Húrins“

@@ -1,0 +1,233 @@
+{
+  "sentence": {
+    "en": "The War of the Ring raged from Minas Tirith to the Shire, yet no army decided it: two starving Hobbits carried Sauron's own Ring up Mount Doom.",
+    "de": "Der Ringkrieg tobte von Minas Tirith bis ins Auenland, doch kein Heer entschied ihn: Zwei halb verhungerte Hobbits trugen Saurons eigenen Ring den Schicksalsberg hinauf.",
+    "es": "La Guerra del Anillo ardió desde Minas Tirith hasta la Comarca, pero no la decidió ningún ejército: dos hobbits hambrientos subieron al Monte del Destino el Anillo del propio Sauron.",
+    "fr": "La Guerre de l'Anneau fit rage de Minas Tirith à la Comté, mais son issue ne dépendit d'aucune armée : deux Hobbits affamés gravirent la Montagne du Destin avec l'Anneau même de Sauron.",
+    "it": "La Guerra dell'Anello infuriò da Minas Tirith alla Contea, ma non fu un esercito a deciderla: due Hobbit stremati dalla fame portarono l'Anello stesso di Sauron su per il Monte Fato.",
+    "ja": "指輪戦争の戦火はミナス・ティリスからホビット庄にまで及んだ。だが勝敗を決したのは軍勢ではない。飢えた二人のホビットが、サウロン自身の指輪を携えて滅びの山を登ったのである。",
+    "ko": "반지전쟁의 불길은 미나스 티리스에서 샤이어까지 번졌지만, 승패를 가른 것은 군대가 아니라 사우론의 반지를 지니고 운명의 산을 오른 굶주린 두 호빗이었다.",
+    "pt": "A Guerra do Anel se alastrou de Minas Tirith ao Condado, mas nenhum exército a decidiu: dois hobbits famintos subiram a Montanha da Perdição levando o Anel do próprio Sauron.",
+    "ru": "Война Кольца бушевала от Минас Тирита до Шира, но исход её решили не армии: двое изголодавшихся хоббитов подняли на Роковую гору Кольцо самого Саурона.",
+    "tr": "Yüzük Savaşı Minas Tirith'ten Shire'a dek ortalığı kasıp kavurdu, ama sonucunu hiçbir ordu belirlemedi: açlıktan bitkin iki hobbit, Sauron'un kendi Yüzük'ünü Hüküm Dağı'na çıkardı.",
+    "zh": "魔戒大战的战火从米那斯提力斯烧到夏尔，决定胜负的却不是任何一支大军，而是两个饥肠辘辘的霍比特人：他们带着索隆自己的魔戒，登上了末日山。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "when": "TA 3018-3019"
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Free Peoples against Sauron and Saruman",
+        "de": "Freie Völker gegen Sauron und Saruman",
+        "es": "Pueblos Libres contra Sauron y Saruman",
+        "fr": "Peuples Libres contre Sauron, Saroumane",
+        "it": "Popoli Liberi contro Sauron e Saruman",
+        "ja": "自由の民対サウロン・サルマン",
+        "ko": "자유민족 대 사우론·사루만",
+        "pt": "Povos Livres contra Sauron e Saruman",
+        "ru": "Свободные народы — Саурон и Саруман",
+        "tr": "Sauron ile Saruman'a karşı Özgür Halklar",
+        "zh": "自由民族对索隆与萨茹曼"
+      }
+    },
+    {
+      "label": "victor",
+      "text": {
+        "en": "Gondor, Rohan and their allies",
+        "de": "Gondor, Rohan und ihre Verbündeten",
+        "es": "Gondor, Rohan y sus aliados",
+        "fr": "Le Gondor, le Rohan et leurs alliés",
+        "it": "Gondor, Rohan e i loro alleati",
+        "ja": "ゴンドール、ローハンとその同盟軍",
+        "ko": "곤도르와 로한, 그 동맹군",
+        "pt": "Gondor, Rohan e seus aliados",
+        "ru": "Гондор, Рохан и их союзники",
+        "tr": "Gondor, Rohan ve müttefikleri",
+        "zh": "刚铎、洛汗及其盟友"
+      }
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Théoden, Dáin Ironfoot, King Brand",
+        "de": "Théoden, Dáin Eisenfuß, König Brand",
+        "es": "Théoden, Dáin Pie de Hierro, rey Brand",
+        "fr": "Théoden, Dáin Pied d'Acier, le roi Brand",
+        "it": "Théoden, Dáin Piediferro, re Brand",
+        "ja": "セオデン、くろがね足のダイン、ブランド王",
+        "ko": "세오덴, 무쇠발 다인, 브란드 왕",
+        "pt": "Théoden, Dáin Pé de Ferro, Rei Brand",
+        "ru": "Теоден, Даин Железностоп, король Бранд",
+        "tr": "Théoden, Dáin Demirayak, Kral Brand",
+        "zh": "希奥顿、戴因·铁足、布兰德王"
+      }
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "From Gondor to Erebor and the Shire",
+        "de": "Von Gondor bis Erebor und ins Auenland",
+        "es": "De Gondor a Erebor y la Comarca",
+        "fr": "Du Gondor à Erebor et à la Comté",
+        "it": "Da Gondor a Erebor e alla Contea",
+        "ja": "ゴンドールからエレボール、ホビット庄まで",
+        "ko": "곤도르에서 에레보르와 샤이어까지",
+        "pt": "De Gondor a Erebor e ao Condado",
+        "ru": "От Гондора до Эребора и Шира",
+        "tr": "Gondor'dan Erebor'a ve Shire'a",
+        "zh": "从刚铎到埃瑞博与夏尔"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Sauron attacks Osgiliath to test Gondor and to cover the riding of the Nazgûl",
+        "de": "Sauron greift Osgiliath an, um Gondor zu prüfen und den Ausritt der Nazgûl zu verschleiern",
+        "es": "Sauron ataca Osgiliath para tantear a Gondor y encubrir la salida de los Nazgûl",
+        "fr": "Sauron attaque Osgiliath pour éprouver le Gondor et couvrir la chevauchée des Nazgûl",
+        "it": "Sauron attacca Osgiliath per mettere alla prova Gondor e coprire la cavalcata dei Nazgûl",
+        "ja": "サウロンがゴンドールの力を試し、ナズグルの出撃を隠すため、オスギリアスを攻撃する",
+        "ko": "사우론이 곤도르를 시험하고 나즈굴의 출정을 감추고자 오스길리아스를 공격한다",
+        "pt": "Sauron ataca Osgiliath para testar Gondor e encobrir a saída dos Nazgûl",
+        "ru": "Саурон нападает на Осгилиат, чтобы испытать силы Гондора и прикрыть выступление назгулов",
+        "tr": "Sauron, Gondor'u sınamak ve Nazgûllerin yola çıkışını gizlemek için Osgiliath'a saldırır",
+        "zh": "索隆进攻欧斯吉利亚斯，既为试探刚铎，也为掩护那兹古尔出动"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Elrond's council in Rivendell resolves to destroy the Ring instead of using it",
+        "de": "Elronds Rat in Bruchtal beschließt, den Ring zu vernichten, statt ihn zu gebrauchen",
+        "es": "El concilio de Elrond en Rivendel decide destruir el Anillo en vez de utilizarlo",
+        "fr": "À Fondcombe, le conseil d'Elrond décide de détruire l'Anneau au lieu de s'en servir",
+        "it": "A Gran Burrone il Consiglio di Elrond decide di distruggere l'Anello anziché servirsene",
+        "ja": "裂け谷のエルロンドの会議で、指輪を使わずに破壊することが決まる",
+        "ko": "깊은골에서 열린 엘론드의 회의가 반지를 쓰지 않고 파괴하기로 결정한다",
+        "pt": "O conselho de Elrond, em Valfenda, decide destruir o Anel em vez de usá-lo",
+        "ru": "Совет Элронда в Ривенделле решает уничтожить Кольцо, а не использовать его",
+        "tr": "Elrond'un Ayrıkvadi'deki divanı, Yüzük'ü kullanmak yerine yok etmeye karar verir",
+        "zh": "埃尔隆德在幽谷主持会议，众人决定销毁魔戒，而不是使用它"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden holds Helm's Deep against Saruman's army while the Ents tear down Isengard",
+        "de": "Théoden hält Helms Klamm gegen Sarumans Heer, während die Ents Isengart niederreißen",
+        "es": "Théoden resiste en el Abismo de Helm ante el ejército de Saruman mientras los Ents arrasan Isengard",
+        "fr": "Théoden tient le Gouffre de Helm contre l'armée de Saroumane tandis que les Ents démolissent l'Isengard",
+        "it": "Théoden resiste al Fosso di Helm contro l'esercito di Saruman, mentre gli Ent demoliscono Isengard",
+        "ja": "セオデンがヘルム峡谷でサルマンの軍勢を食い止め、その間にエントがアイゼンガルドを打ち壊す",
+        "ko": "세오덴이 헬름협곡에서 사루만의 군대를 막아 내는 사이 엔트들이 아이센가드를 무너뜨린다",
+        "pt": "Théoden resiste no Abismo de Helm ao exército de Saruman, enquanto os Ents põem Isengard abaixo",
+        "ru": "Теоден удерживает Хельмову Падь против войска Сарумана, а энты тем временем разрушают Изенгард",
+        "tr": "Théoden, Miğfer Dibi'ni Saruman'ın ordusuna karşı savunurken entler Isengard'ı yerle bir eder",
+        "zh": "希奥顿坚守海尔姆深谷，抵挡萨茹曼的大军，恩特则捣毁艾森加德"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden falls before Minas Tirith, and Éowyn destroys the Witch-king with Merry's help",
+        "de": "Théoden fällt vor Minas Tirith, und Éowyn vernichtet mit Merrys Hilfe den Hexenkönig",
+        "es": "Théoden cae ante Minas Tirith, y Éowyn acaba con el Rey Brujo con la ayuda de Merry",
+        "fr": "Théoden tombe devant Minas Tirith, et Éowyn anéantit le Roi-Sorcier avec l'aide de Merry",
+        "it": "Théoden cade davanti a Minas Tirith ed Éowyn annienta il Re Stregone con l'aiuto di Merry",
+        "ja": "セオデンがミナス・ティリスの前で討ち死にし、エオウィンがメリーの助けを得て魔王を滅ぼす",
+        "ko": "세오덴이 미나스 티리스 앞에서 쓰러지고, 에오윈이 메리의 도움으로 마술사왕을 없앤다",
+        "pt": "Théoden tomba diante de Minas Tirith, e Éowyn destrói o Rei dos Bruxos com a ajuda de Merry",
+        "ru": "Теоден гибнет под стенами Минас Тирита, а Эовин с помощью Мерри сражает Короля-чародея",
+        "tr": "Théoden Minas Tirith önünde can verir; Éowyn, Merry'nin yardımıyla Cadı Kral'ı yok eder",
+        "zh": "希奥顿在米那斯提力斯城前阵亡，伊奥温在梅里相助下消灭巫王"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "King Brand and Dáin Ironfoot die at the gate of Erebor, but the Mountain holds",
+        "de": "König Brand und Dáin Eisenfuß fallen am Tor von Erebor, doch der Berg hält stand",
+        "es": "El rey Brand y Dáin Pie de Hierro mueren ante la puerta de Erebor, pero la Montaña resiste",
+        "fr": "Le roi Brand et Dáin Pied d'Acier meurent à la porte d'Erebor, mais la Montagne tient bon",
+        "it": "Re Brand e Dáin Piediferro muoiono davanti alla porta di Erebor, ma la Montagna resiste",
+        "ja": "ブランド王とくろがね足のダインがエレボールの門前で討ち死にするが、はなれ山は持ちこたえる",
+        "ko": "브란드 왕과 무쇠발 다인이 에레보르 정문에서 전사하지만, 산은 함락되지 않는다",
+        "pt": "O Rei Brand e Dáin Pé de Ferro morrem junto ao portão de Erebor, mas a Montanha resiste",
+        "ru": "Король Бранд и Даин Железностоп погибают у врат Эребора, но Гора держится",
+        "tr": "Kral Brand ile Dáin Demirayak Erebor'un kapısında ölür, ama Dağ düşmez",
+        "zh": "布兰德王与戴因·铁足战死于埃瑞博大门前，但孤山没有失守"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum bites the Ring from Frodo's hand and falls with it into Mount Doom, ending Sauron's power",
+        "de": "Gollum beißt Frodo den Ring von der Hand und stürzt mit ihm in den Schicksalsberg; Saurons Macht endet",
+        "es": "De un mordisco, Gollum arranca a Frodo el Anillo y cae con él en el Monte del Destino; Sauron pierde su poder",
+        "fr": "Gollum arrache l'Anneau à Frodon avec les dents et l'entraîne dans la Montagne du Destin : Sauron est déchu",
+        "it": "Gollum strappa con un morso l'Anello di mano a Frodo e cade con esso nel Monte Fato: Sauron perde ogni potere",
+        "ja": "ゴクリがフロドの手から指輪を食いちぎり、もろともに滅びの山の火口へ落ちて、サウロンの力が潰える",
+        "ko": "골룸이 프로도의 손에서 반지를 물어뜯어 함께 운명의 산 속으로 떨어지고, 사우론의 권능이 끝난다",
+        "pt": "Gollum morde a mão de Frodo, toma o Anel e cai com ele na Montanha da Perdição, pondo fim ao poder de Sauron",
+        "ru": "Голлум зубами срывает Кольцо с руки Фродо и падает с ним в недра Роковой горы: власть Саурона рушится",
+        "tr": "Gollum, Yüzük'ü Frodo'nun elinden ısırarak koparır ve onunla Hüküm Dağı'nın içine düşer; Sauron'un gücü biter",
+        "zh": "咕噜从弗罗多手上咬下魔戒，带着它一同坠入末日山，索隆的力量就此终结"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry and Pippin lead the Hobbits to victory over Saruman's ruffians at Bywater",
+        "de": "Merry und Pippin führen die Hobbits bei Wasserau zum Sieg über Sarumans Strolche",
+        "es": "Merry y Pippin conducen a los hobbits a la victoria sobre los bandidos de Saruman en Delagua",
+        "fr": "Merry et Pippin mènent les Hobbits à la victoire contre les bandits de Saroumane à Lézeau",
+        "it": "Merry e Pipino guidano gli Hobbit alla vittoria sui Furfanti di Saruman a Lungacque",
+        "ja": "メリーとピピンがホビットを率い、水の辺村でサルマンのならず者どもを打ち破る",
+        "ko": "메리와 피핀이 호빗들을 이끌고 강변마을에서 사루만의 불한당들을 물리친다",
+        "pt": "Merry e Pippin conduzem os hobbits à vitória sobre os rufiões de Saruman em Beirágua",
+        "ru": "Мерри и Пиппин ведут хоббитов к победе над громилами Сарумана у Байуотера",
+        "tr": "Merry ile Pippin, Subaşı'nda hobbitleri Saruman'ın haydutlarına karşı zafere taşır",
+        "zh": "梅里和皮平率领霍比特人在傍水镇击败萨茹曼手下的恶棍"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Frodo sails into the West with Gandalf, Elrond, Galadriel and Bilbo",
+        "de": "Frodo segelt mit Gandalf, Elrond, Galadriel und Bilbo in den Westen",
+        "es": "Frodo zarpa hacia el Oeste con Gandalf, Elrond, Galadriel y Bilbo",
+        "fr": "Frodon fait voile vers l'Ouest avec Gandalf, Elrond, Galadriel et Bilbon",
+        "it": "Frodo salpa per l'Ovest con Gandalf, Elrond, Galadriel e Bilbo",
+        "ja": "フロドがガンダルフ、エルロンド、ガラドリエル、ビルボと共に西方へ船出する",
+        "ko": "프로도가 간달프, 엘론드, 갈라드리엘, 빌보와 함께 배를 타고 서녘으로 떠난다",
+        "pt": "Frodo parte de navio para o Oeste com Gandalf, Elrond, Galadriel e Bilbo",
+        "ru": "Фродо уплывает на Запад с Гэндальфом, Элрондом, Галадриэлью и Бильбо",
+        "tr": "Frodo; Gandalf, Elrond, Galadriel ve Bilbo'yla birlikte Batı'ya yelken açar",
+        "zh": "弗罗多与甘道夫、埃尔隆德、加拉德瑞尔和比尔博一同渡海前往西方"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "theoden",
+      "occasion": {
+        "en": "to Hirgon, Gondor's messenger, on the morning when no dawn comes",
+        "de": "zu Hirgon, dem Boten Gondors, am Morgen, an dem es nicht hell wird",
+        "es": "a Hirgon, mensajero de Gondor, la mañana en que no llega el alba",
+        "fr": "à Hirgon, messager du Gondor, le matin où l'aube ne vient pas",
+        "it": "a Hirgon, messaggero di Gondor, il mattino in cui l'alba non viene",
+        "ja": "夜の明けぬ朝、ゴンドールの使者ヒルゴンに",
+        "ko": "새벽이 오지 않는 아침, 곤도르의 전령 히르곤에게",
+        "pt": "a Hirgon, mensageiro de Gondor, na manhã em que o dia não nasce",
+        "ru": "Хиргону, гонцу Гондора, в утро, когда рассвет так и не наступил",
+        "tr": "Gondor'un habercisi Hirgon'a, şafağın sökmediği sabah",
+        "zh": "对刚铎信使希尔巩，于黎明未至的早晨"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](hobbits/1.jpg)
+![Frodo'nun kılıcı Sting mavi mavi parlarken dört hobbit Moria'da (film)](hobbits/1.jpg)
 
 > *"Daha önce de söylediğim gibi, hobbitler gerçekten hayret verici yaratıklar."*
 >> \- Gandalf, Çıkın Çıkmazı'nda Frodo'ya, Yüzük Kardeşliği
@@ -24,7 +24,7 @@
 
 ## **Kendilerine Ait Bir Ülke**
 
-![](theShire/1.jpg)
+![Hobbitköy'deki Tepe, en üstteki ağacın altında Çıkın Çıkmazı (film seti)](theShire/1.jpg)
 
 #### Hobbitköy'de yeşil tepeler ve yuvarlak kapılar
 

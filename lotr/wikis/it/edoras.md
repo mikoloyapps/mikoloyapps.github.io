@@ -1,4 +1,4 @@
-![](edoras/1.jpg)
+![Edoras e il Palazzo d'Oro ai piedi delle Montagne Bianche](edoras/1.jpg)
 
 > *"La sua luce risplende lontano su tutta la contrada."*
 >> \- Legolas a Gandalf, Aragorn e Gimli, in Le due torri

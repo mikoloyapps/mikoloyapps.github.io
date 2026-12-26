@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Um Nazgûl alado voa entre Barad-dûr e a Montanha da Perdição em chamas](mordor/1.jpg)
 
 <53>**Mordor** era uma planície negra e vulcânica no sudeste da Terra-média, a leste de Gondor, de Ithilien e do grande rio Anduin. Mordor foi escolhida por Sauron como seu reino devido às cadeias de montanhas que a cercavam por três lados, criando uma fortaleza natural contra seus inimigos.
 
@@ -8,13 +8,13 @@
 
 <53>Mordor era protegida em três lados por grandes cadeias de montanhas, dispostas mais ou menos em forma de retângulo: as Montanhas de Cinza ("Ered Lithui") ao norte e as Ephel Dúath ("Montanhas da Sombra") a oeste e ao sul. No canto noroeste de Mordor, o vale profundo de Udûn era uma das poucas entradas para grandes exércitos. Guardando a entrada estava o Portão Negro de Mordor. Em frente ao Portão Negro ficava Dagorlad, ou Planície da Batalha. A principal fortaleza de Sauron, Barad-dûr, situava-se na extremidade de um contraforte das Ered Lithui. A sudoeste de Barad-dûr ficavam o árido planalto de Gorgoroth e a Montanha da Perdição; a leste ficava a planície de Lithlad. A geografia de Mordor era excelente para a defesa contra inimigos que atacassem em todas as frentes, pois montanhas quase impossíveis de escalar a defendiam em três lados, enquanto o terreno acidentado e recortado de Gorgoroth e Núrn dificultaria muito o avanço de qualquer exército que conseguisse romper as defesas.
 
-![](mordor/2.jpg)
+![Mapa da Terra-média com Mordor destacada em vermelho](mordor/2.jpg)
 
 <53>O terreno seco e devastado de Mordor também seria extremamente hostil a qualquer exército acampado nas planícies, forçando uma retirada em poucos dias (a menos que ele tivesse provisões suficientes para meses). Os únicos outros caminhos para um exército entrar em Mordor pelo oeste, atravessando as Ephel Dúath, eram o Passo de Morgul e o Passo de Cirith Ungol. Isildur construiu originalmente a cidade de Minas Ithil para proteger a extremidade oeste dos dois passos de qualquer ameaça vinda de Mordor, mas na Terceira Era a população da cidade minguou e ela foi conquistada pelos Nazgûl. Tornou-se o lar dos Espectros do Anel e foi rebatizada de Minas Morgul, sendo daí em diante um grande reduto do mal, sempre em guerra com Gondor, a oeste, até o fim da Guerra do Anel. Mesmo depois de escapar à vigilância de Morgul, quem quisesse entrar em Mordor ainda teria de passar pela toca de Laracna e pela Torre de Cirith Ungol — um feito que apenas Frodo Bolseiro e Samwise Gamgi (guiados por Gollum) conseguiram realizar —, embora não sem cair na emboscada da grande e temível aranha Laracna e sem que Frodo fosse levado prisioneiro para a Torre de Cirith Ungol.
 
 <53>A parte sul de Mordor, chamada Núrn, era ligeiramente mais fértil e tinha água suficiente para abrigar o Mar de Núrnen, um mar interior. Núrn era um pouco fértil porque as cinzas sopradas da Montanha da Perdição deixavam seu solo rico em nutrientes, permitindo assim a agricultura de sequeiro.
 
-![](mordor/3.jpg)
+![Mapa de Mordor com o Planalto de Gorgoroth, Núrn e o Mar de Núrnen](mordor/3.jpg)
 
 <53>A oeste de Mordor ficava a estreita terra de Ithilien, com a cidade de Osgiliath e o grande rio Anduin, enquanto diretamente a leste ficava Rhûn e, a sudeste, Khand.
 
@@ -48,7 +48,7 @@
 
 ---
 
-![](mordor/4.jpg)
+![Barad-dûr com o Olho de Sauron junto à Montanha da Perdição em erupção (filme)](mordor/4.jpg)
 
 #### A Montanha da Perdição e a Torre Escura
 

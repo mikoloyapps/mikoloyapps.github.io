@@ -1,4 +1,4 @@
-![](gimli/1.jpg)
+![Glóin oğlu Gimli, başında miğferi ve örgülü kızıl sakalıyla (film)](gimli/1.jpg)
 
 > *"Yol karardığında elveda diyen kişi vefasızdır."*
 >> \- Gimli, Ayrıkvadi'de Elrond'a, Yüzük Kardeşliği'nde
@@ -74,7 +74,7 @@
 
 ## **Savaştan Sonra**
 
-![](gondor/12.jpg)
+![Gandalf, Gölgeyele'yi kırlardan Minas Tirith'e doğru sürüyor (film)](gondor/12.jpg)
 
 #### Kapısını sonradan Gimli'nin halkının yeniden yaptığı Minas Tirith (film)
 

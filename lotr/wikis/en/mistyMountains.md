@@ -1,4 +1,4 @@
-![](mistyMountains/1.jpg)
+![A high pass in the Misty Mountains (film)](mistyMountains/1.jpg)
 
 > *"Far over the misty mountains cold / To dungeons deep and caverns old"*
 >> \- Thorin's Dwarves, singing in Bilbo's home at Bag End, in The Hobbit

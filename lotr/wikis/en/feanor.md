@@ -1,4 +1,4 @@
-![](feanor/1.jpg)
+![Fëanor with the three shining Silmarils above his hands](feanor/1.jpg)
 
 <53>**Fëanor** was a Ñoldorin Elf, second King of the Ñoldor, and one of the Elven kindred that departed from Valinor in the land of Aman, where they had lived with the Valar.
 

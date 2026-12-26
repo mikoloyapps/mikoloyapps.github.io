@@ -1,4 +1,4 @@
-![](gandalf/1.jpg)
+![Sivri şapkası ve ahşap asasıyla Gri Gandalf](gandalf/1.jpg)
 
 <53>Daha sonraları **Ak Gandalf** olarak bilinen ve asıl adı **Olórin** olan **Gri Gandalf**, Üçüncü Çağ'da Sauron tehdidiyle savaşmak üzere Orta Dünya'ya gönderilen bir Istar'dı (büyücü). Yalnız Dağ'ı Smaug'dan geri almak için II. Thorin Meşekalkan'a ve kafilesine katıldı, Tek Yüzük'ü yok edecek Yüzük Kardeşliği'nin kurulmasına yardım etti ve Yüzük Savaşı'nın son harekâtında Özgür Halklar'a önderlik etti.
 
@@ -69,7 +69,7 @@
 
 ## *Kafileye Önderlik*
 
-![](gandalf/0.jpg)
+![Gri Gandalf, geniş kenarlı şapkasının altından bakıyor (film)](gandalf/0.jpg)
 
 <53>Bu işte bir hobbitin de yer alması gerektiğini hisseden Gandalf'ın aklına Bilbo Baggins geldi. İlk gidişinde yalnızca Holman Yeşilel'i bulabildi, çünkü Bilbo elflerin yeni yılı dolayısıyla evden ayrılmıştı; bu da Gandalf'ı Bilbo'nun bu iş için doğru kişi olduğuna ikna etti. Daha sonra Thorin'in akrabalarını da yanına alarak Bilbo'yu ziyaret etti. Sonunda gönülsüz Baggins'i Thorin'in hırsızı olmaya razı etti. Ardından Thorin ve Ortakları'na Ayrıkvadi'ye kadar eşlik etti. Yolculuk sırasında yolcuların hayatını birkaç felaketten kurtarmakta büyük rol oynadı. Onları üç Taş Trolü'nün elinden kurtardı, sonra da trollerin definesinden efsanevi kılıç Glamdring'i aldı; o günden sonra kılıcı hep Gandalf taşıdı.
 
@@ -235,7 +235,7 @@
 
 <53>Ama asıl Sauron, Gandalf'ın tuzağına düştü. Kimsenin haberi yoktu, ama Frodo ile Sam Hüküm Dağı'na tırmanmayı başarmıştı ve Kara Kapı Savaşı başlarken Frodo, Hüküm Çatlakları'nın başında duruyordu. Ne var ki Yüzük'ün gücü ve cazibesi sonunda iradesine galip geldi; Frodo Yüzük'ü parmağına taktı ve onun kendisine ait olduğunu ilan etti. Dehşet içinde hatasını fark eden Sauron, Nazgûlleri derhal yanına çağırdı: Düşmanları Yüzük'ünü yok etmek niyetindeydi.
 
-![](gandalf/22.jpg)
+![Bir Kartal, Hüküm Dağı'nın yamaçlarında Frodo ile Sam'i almaya geliyor](gandalf/22.jpg)
 
 #### Gandalf, Gwaihir'le birlikte Frodo ve Sam'i kurtarırken
 
@@ -286,7 +286,7 @@
 
 ---
 
-![](gandalf/25.jpg)
+![Gri Gandalf uzun saplı piposunu tüttürüyor (film)](gandalf/25.jpg)
 
 <53>Gandalf, Yüzüklerin Efendisi'nde çoğu kez çabuk öfkelenen ve aynı ölçüde çabuk gülen biri olarak tasvir edilir. Derin bilgeliği ve şefkati, Valinor'da öğrendiği sabırdan geliyordu; iyi niyetli bütün yaratıklara gösterdiği özen de zayıflara duyduğu güçlü acıma duygusundan kaynaklanıyor olmalıydı. Hem sabrı hem de acıma duygusu defalarca ortaya çıktı, hatta düşmanlarının hizmetkârlarına bile uzandı.
 

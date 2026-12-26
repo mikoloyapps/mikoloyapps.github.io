@@ -1,4 +1,4 @@
-![](urukHai/1.jpg)
+![Uruk-hai de armadura sob a chuva no Abismo de Helm (filme)](urukHai/1.jpg)
 
 > *"Somos os combatentes Uruk-hai! Matamos o grande guerreiro."*
 >> \- Uglúk, aos orcs de Mordor e de Moria, em As Duas Torres

@@ -1,4 +1,4 @@
-![](dorthonion/1.jpg)
+![The pine-clad highlands of Dorthonion, with a castle above a lake](dorthonion/1.jpg)
 
 <53>**Dorthonion**, later **Taur-nu-Fuin** (also called **Orod-na-Thôn** and **Deldúwath**), was a highland region of the First Age lying immediately to the north of Beleriand, and south of the plains of Ard-galen (later Anfauglith) bordering Morgoth's stronghold of Thangorodrim.
 

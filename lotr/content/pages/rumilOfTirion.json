@@ -1,0 +1,149 @@
+{
+  "sentence": {
+    "en": "Rúmil of Tirion was the first Elf to set words down in writing: he invented the Sarati, the letters that Fëanor later reworked into the Tengwar.",
+    "de": "Rúmil von Tirion hielt als erster Elb Worte schriftlich fest: Er erfand die Sarati, jene Buchstaben, die Feanor später zu den Tengwar umgestaltete.",
+    "es": "Rúmil de Tirion fue el primer elfo que puso palabras por escrito: inventó las Sarati, las letras que Fëanor transformaría más tarde en las Tengwar.",
+    "fr": "Rúmil de Tirion fut le premier Elfe à consigner des mots par écrit : il inventa les Sarati, ces lettres que Fëanor remania plus tard pour en faire les Tengwar.",
+    "it": "Rúmil di Tirion fu il primo Elfo a fissare le parole per iscritto: inventò le Sarati, le lettere che Fëanor avrebbe poi rielaborato nelle Tengwar.",
+    "ja": "ティリオンのルーミルは、言葉を初めて文字に書き留めたエルフである。彼が考案したサラティは、後にフェアノールの手でテングワールへと作り変えられた。",
+    "ko": "티리온의 루밀은 말을 글로 적은 최초의 요정으로, 훗날 페아노르가 텡과르로 다듬어 낸 문자 사라티를 창안했다.",
+    "pt": "Rúmil de Tirion foi o primeiro elfo a registrar palavras por escrito: inventou as Sarati, as letras que Fëanor mais tarde reelaborou, criando as Tengwar.",
+    "ru": "Румил из Тириона первым из эльфов стал записывать слова: он изобрёл сарати — письмена, которые Феанор позднее переработал в тенгвар.",
+    "tr": "Tirionlu Rúmil, sözcükleri yazıya döken ilk elfti: Fëanor'un sonradan yeniden işleyip Tengwar'a dönüştürdüğü harfleri, Sarati'yi o icat etti.",
+    "zh": "提力安的儒米尔是第一个用文字记录话语的精灵：他发明了萨拉提字母，后来费艾诺将其改造成滕格瓦。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The Sarati, the first Elvish alphabet",
+        "de": "Die Sarati, das erste elbische Alphabet",
+        "es": "Las Sarati, el primer alfabeto élfico",
+        "fr": "Les Sarati, premier alphabet elfique",
+        "it": "Le Sarati, il primo alfabeto elfico",
+        "ja": "最初のエルフ文字サラティ",
+        "ko": "최초의 요정 문자 사라티",
+        "pt": "As Sarati, o primeiro alfabeto élfico",
+        "ru": "Сарати, первый эльфийский алфавит",
+        "tr": "İlk elf alfabesi Sarati",
+        "zh": "萨拉提，最早的精灵语字母"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Tirion, in Valinor",
+        "de": "Tirion in Valinor",
+        "es": "Tirion, en Valinor",
+        "fr": "Tirion, en Valinor",
+        "it": "Tirion, a Valinor",
+        "ja": "ヴァリノールのティリオン",
+        "ko": "발리노르의 티리온",
+        "pt": "Tirion, em Valinor",
+        "ru": "Тирион в Валиноре",
+        "tr": "Valinor'daki Tirion",
+        "zh": "维林诺的提力安"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Loremaster, one of the Lambengolmor",
+        "de": "Gelehrter, einer der Lambengolmor",
+        "es": "Maestro de saber, de los Lambengolmor",
+        "fr": "Maître du savoir, l'un des Lambengolmor",
+        "it": "Maestro del sapere dei Lambengolmor",
+        "ja": "伝承の大家、ランベンゴルモールの一人",
+        "ko": "람벵골모르에 속한 전승학자",
+        "pt": "Mestre da tradição, um dos Lambengolmor",
+        "ru": "Хранитель знаний, один из ламбенголмор",
+        "tr": "Bilgi üstadı, Lambengolmor'dan biri",
+        "zh": "博学士，兰本戈尔墨的一员"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Stayed in Tirion with Finarfin's people",
+        "de": "Blieb mit Finarfins Volk in Tirion",
+        "es": "Se quedó en Tirion con los de Finarfin",
+        "fr": "Resté à Tirion avec les gens de Finarfin",
+        "it": "Restò a Tirion con la gente di Finarfin",
+        "ja": "フィナルフィンの民とティリオンに残留",
+        "ko": "피나르핀의 백성과 함께 티리온에 남음",
+        "pt": "Ficou em Tirion com o povo de Finarfin",
+        "ru": "Остался в Тирионе с народом Финарфина",
+        "tr": "Finarfin'in halkıyla Tirion'da kaldı",
+        "zh": "与菲纳芬的族人留在提力安"
+      },
+      "wiki": "finarfin"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Teleri reach Valinor, and Rúmil is first to discover how their language has changed",
+        "de": "Die Teleri erreichen Valinor, und Rúmil entdeckt als Erster, wie sich ihre Sprache verändert hat",
+        "es": "Los Teleri llegan a Valinor, y Rúmil es el primero en descubrir cómo ha cambiado su lengua",
+        "fr": "Les Teleri atteignent Valinor, et Rúmil est le premier à découvrir en quoi leur langue a changé",
+        "it": "I Teleri giungono a Valinor e Rúmil è il primo a scoprire come è mutata la loro lingua",
+        "ja": "テレリがヴァリノールに着き、ルーミルが彼らの言語の変化に最初に気づく",
+        "ko": "텔레리가 발리노르에 이르자, 루밀이 그들의 언어가 어떻게 변했는지 가장 먼저 알아낸다",
+        "pt": "Os Teleri chegam a Valinor, e Rúmil é o primeiro a descobrir como a língua deles mudou",
+        "ru": "Телери прибывают в Валинор, и Румил первым обнаруживает, как изменился их язык",
+        "tr": "Teleri Valinor'a varır; dillerinin nasıl değiştiğini ilk fark eden Rúmil olur",
+        "zh": "泰勒瑞族抵达维林诺，儒米尔最先发现他们的语言已如何改变"
+      }
+    },
+    {
+      "text": {
+        "en": "Rúmil invents the Sarati, the first letters for writing down words with pen or brush",
+        "de": "Rúmil erfindet die Sarati, die ersten Buchstaben, um Wörter mit Feder oder Pinsel niederzuschreiben",
+        "es": "Rúmil inventa las Sarati, las primeras letras para escribir palabras con pluma o pincel",
+        "fr": "Rúmil invente les Sarati, premières lettres permettant de noter les mots à la plume ou au pinceau",
+        "it": "Rúmil inventa le Sarati, le prime lettere per scrivere le parole con la penna o il pennello",
+        "ja": "ルーミルが、ペンや筆で言葉を書き記す最初の文字サラティを考案する",
+        "ko": "루밀이 펜이나 붓으로 말을 적는 최초의 문자 사라티를 창안한다",
+        "pt": "Rúmil inventa as Sarati, as primeiras letras para registrar palavras com pena ou pincel",
+        "ru": "Румил изобретает сарати — первые письмена для записи слов пером или кистью",
+        "tr": "Rúmil, sözcükleri kalem veya fırçayla yazmaya yarayan ilk harfleri, Sarati'yi icat eder",
+        "zh": "儒米尔发明萨拉提，这是最早可用笔或刷子书写话语的字母"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor expands and perfects Rúmil's alphabet as the Tengwar",
+        "de": "Feanor erweitert und vervollkommnet Rúmils Alphabet zu den Tengwar",
+        "es": "Fëanor amplía y perfecciona el alfabeto de Rúmil y crea las Tengwar",
+        "fr": "Fëanor enrichit et perfectionne l'alphabet de Rúmil, qui devient les Tengwar",
+        "it": "Fëanor amplia e perfeziona l'alfabeto di Rúmil creando le Tengwar",
+        "ja": "フェアノールがルーミルの文字を拡充し、テングワールとして完成させる",
+        "ko": "페아노르가 루밀의 문자를 확장하고 완성하여 텡과르를 만든다",
+        "pt": "Fëanor amplia e aperfeiçoa o alfabeto de Rúmil, dando origem às Tengwar",
+        "ru": "Феанор дополняет и совершенствует алфавит Румила, создавая тенгвар",
+        "tr": "Fëanor, Rúmil'in alfabesini genişletip kusursuzlaştırarak Tengwar'ı oluşturur",
+        "zh": "费艾诺将儒米尔的字母扩充完善，创制出滕格瓦"
+      }
+    },
+    {
+      "text": {
+        "en": "Rúmil refuses Fëanor's summons to pursue Morgoth and remains in Tirion",
+        "de": "Rúmil verweigert sich Feanors Aufruf, Morgoth zu verfolgen, und bleibt in Tirion",
+        "es": "Rúmil desoye el llamamiento de Fëanor a perseguir a Morgoth y permanece en Tirion",
+        "fr": "Rúmil refuse de répondre à l'appel de Fëanor à poursuivre Morgoth et demeure à Tirion",
+        "it": "Rúmil rifiuta l'appello di Fëanor a inseguire Morgoth e rimane a Tirion",
+        "ja": "ルーミルがモルゴス追撃を求めるフェアノールの召集を拒み、ティリオンに残る",
+        "ko": "루밀이 모르고스를 추격하자는 페아노르의 부름을 거절하고 티리온에 남는다",
+        "pt": "Rúmil recusa o chamado de Fëanor para perseguir Morgoth e permanece em Tirion",
+        "ru": "Румил отвергает призыв Феанора преследовать Моргота и остаётся в Тирионе",
+        "tr": "Rúmil, Fëanor'un Morgoth'un peşine düşme çağrısını reddeder ve Tirion'da kalır",
+        "zh": "儒米尔拒绝响应费艾诺追击魔苟斯的号召，留在提力安"
+      }
+    }
+  ]
+}

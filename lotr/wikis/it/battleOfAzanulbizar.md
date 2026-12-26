@@ -1,4 +1,4 @@
-![](battleOfAzanulbizar/1.jpg)
+![Un Nano con l'ascia levata sfida gli Orchi davanti a un grande cancello nanico](battleOfAzanulbizar/1.jpg)
 
 > *"Se questa è una vittoria, allora le nostre mani sono troppo piccole per contenerla."*
 >> \- I Nani, a Thráin dopo la battaglia, in Il ritorno del re, Appendice A

@@ -1,4 +1,4 @@
-![](radagast/1.jpg)
+![Radagast, o Castanho, com seu cajado na floresta (filme)](radagast/1.jpg)
 
 > *"Acho que ele é um grande mago à sua maneira. É uma alma gentil que prefere a companhia dos animais à dos outros."*
 >> \- Gandalf sobre Radagast, *"O Hobbit: Uma Jornada Inesperada"*

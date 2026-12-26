@@ -1,4 +1,4 @@
-![](denethorII/1.jpg)
+![Denethor sur le siège noir de l'Intendant, au pied du trône vide (film)](denethorII/1.jpg)
 
 > *« Mon Boromir ! C'est maintenant que nous avons besoin de vous. »*
 >> \- Denethor, à Gandalf et Pippin, dans Le Retour du Roi
@@ -14,7 +14,7 @@
 
 <53>Denethor naquit en 2930 du Troisième Âge. Il était le fils d'Ecthelion II, le vingt-cinquième Intendant Régnant. Sa famille gouvernait le Gondor depuis que le roi Eärnur était parti à cheval pour Minas Morgul et avait disparu, près de neuf siècles plus tôt. Les Intendants détenaient le pouvoir des rois, mais ils siégeaient sur un simple fauteuil noir, au pied d'un trône vide. En grandissant, Denethor devint un homme de haute taille, brave et savant, au port plus royal que tout ce que le Gondor avait vu depuis des générations.
 
-![](gondor/12.jpg)
+![Gandalf chevauche Gripoil à travers les champs, vers Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith, la cité des Intendants
 
@@ -101,7 +101,7 @@
 # Noms
 ---
 
-![](denethor/1.jpg)
+![Denethor des Laiquendi, accroupi sur une branche avec sa lance](denethor/1.jpg)
 
 #### Le premier Denethor, chef des Elfes Verts
 

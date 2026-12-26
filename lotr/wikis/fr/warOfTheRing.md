@@ -1,4 +1,4 @@
-![](warOfTheRing/1.jpg)
+![L'armée de Sauron devant les murs de Minas Tirith (film)](warOfTheRing/1.jpg)
 
 > *« la grande bataille de notre temps, dans laquelle bien des choses disparaîtront. »*
 >> \- Théoden, à Dunharrow, dans Le Retour du Roi

@@ -1,4 +1,4 @@
-![](wraithWorld/0.jpg)
+![Un Spectre de l'Anneau couronné, vu dans le monde des Spectres](wraithWorld/0.jpg)
 
 <53>Le **monde des Spectres** était le royaume invisible dans lequel les esprits maudits tels que les Spectres de l'Anneau possédaient une forme.
 

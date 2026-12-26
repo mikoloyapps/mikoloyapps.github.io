@@ -1,4 +1,4 @@
-![](downfallOfNumenor/1.jpg)
+![La gran ola rompe sobre Númenor (serie)](downfallOfNumenor/1.jpg)
 
 > *"la gran ola oscura que trepaba sobre las tierras verdes y por encima de las colinas"*
 >> \- Faramir, a Éowyn en los muros de Minas Tirith, en El retorno del Rey
@@ -48,7 +48,7 @@
 
 ## **La ola**
 
-![](valinor/2.jpg)
+![Las cumbres de Valinor sobre las nubes](valinor/2.jpg)
 
 #### Las cumbres de las Tierras Imperecederas por encima de las nubes
 

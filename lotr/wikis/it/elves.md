@@ -1,4 +1,4 @@
-![](elves/1.jpg)
+![Gran Burrone, il rifugio elfico tra le cascate della sua valle nascosta](elves/1.jpg)
 
 <53>Gli **Elfi** furono i primi e i più anziani dei Figli di Ilúvatar, considerati la più bella e la più saggia delle razze terrene di Arda. Chiamavano se stessi **Quendi**, poiché al momento della loro creazione erano le uniche creature viventi a loro note in grado di parlare.
 

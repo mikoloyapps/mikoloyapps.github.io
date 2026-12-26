@@ -1,4 +1,4 @@
-![](warOfTheRing/1.jpg)
+![Sauron'un ordusu Minas Tirith surlarının önünde (film)](warOfTheRing/1.jpg)
 
 > *"nice şeyin yitip gideceği, çağımızın büyük savaşı."*
 >> \- Théoden, Dunharrow'da konuşurken, Kralın Dönüşü

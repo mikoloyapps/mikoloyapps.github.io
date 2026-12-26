@@ -1,4 +1,4 @@
-![](eomer/1.jpg)
+![Éomer ante Jinetes de Rohan con yelmo y su estandarte verde (película)](eomer/1.jpg)
 
 > *"Habéis prestado juramentos. ¡Cumplidlos ahora todos, por vuestro señor y por vuestra tierra!"*
 >> \- Éomer, a los Jinetes en Edoras, en El retorno del Rey (película)
@@ -38,7 +38,7 @@
 
 <53>Durante el asedio nocturno de Cuernavilla, orcos y hombres salvajes de las Tierras Brunas arremetieron contra la puerta con grandes troncos de árbol. Éomer y Aragorn se deslizaron fuera por una pequeña puerta lateral con un puñado de espadachines y los barrieron de la calzada. Cuando ya regresaban, unos orcos que se fingían muertos se levantaron de un salto y derribaron a Éomer. Gimli, que los había seguido sin que nadie lo advirtiera, mató a dos de ellos con el hacha. El enano había salvado al hombre que cuatro días antes se había ofrecido a decapitarlo.
 
-![](battleOfTheHornburg/1.jpg)
+![Los Uruk-hai suben con escalas al Muro del Bajo en el asalto nocturno (película)](battleOfTheHornburg/1.jpg)
 
 #### Cuernavilla, sitiada bajo la lluvia (película)
 

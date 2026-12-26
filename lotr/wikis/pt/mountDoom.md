@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Um Nazgûl alado voa entre Barad-dûr e a Montanha da Perdição em chamas](mordor/1.jpg)
 
 > *"Não realizarei este feito. O Anel é meu!"*
 >> \- Frodo, para Sam nas Fendas da Perdição, em O Retorno do Rei
@@ -12,7 +12,7 @@
 
 ## **A forja do Anel**
 
-![](oneRing/1.jpg)
+![O Um Anel no dedo encouraçado de Sauron, com a inscrição em brasa (filme)](oneRing/1.jpg)
 
 #### O Um Anel e suas letras de fogo (filme)
 
@@ -56,7 +56,7 @@
 
 <53>Lá dentro, à beira do fogo, Frodo reivindicou o Anel e o pôs no dedo. Sauron jamais imaginara que alguém pudesse querer destruí-lo. Agora via seu erro: esqueceu os exércitos no Portão Negro e enviou os Nazgûl, seus Espectros do Anel, a toda a velocidade para a montanha. Gollum foi mais rápido: com uma mordida, arrancou o Anel da mão de Frodo, junto com o dedo, dançou de alegria e pisou no vazio.
 
-![](gandalf/22.jpg)
+![Uma águia vem buscar Frodo e Sam nas encostas da Montanha da Perdição](gandalf/22.jpg)
 
 #### Uma águia vem buscar Frodo e Sam em meio à lava
 

@@ -1,4 +1,4 @@
-![](dale/1.jpg)
+![La Compagnie de Thorin contemple les ruines de Dale (film)](dale/1.jpg)
 
 > *« Les cloches sonnaient dans le val / Et les hommes levaient un visage pâle »*
 >> \- Les Nains de Thorin, chantant pour Bilbon à Cul-de-Sac dans Le Hobbit

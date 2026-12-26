@@ -1,4 +1,4 @@
-![](nandor/1.jpg)
+![Ein Elb der Nandor zwischen den Bäumen eines sonnenhellen Waldes](nandor/1.jpg)
 
 <53>Die **Nandor** (Quenya; Singular Nando) waren Elben telerischer Abstammung, die die Große Wanderung von Cuiviénen nach Valinor abbrachen, als die Elben das Nebelgebirge erreichten.
 

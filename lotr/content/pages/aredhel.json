@@ -1,0 +1,202 @@
+{
+  "sentence": {
+    "en": "Aredhel, the White Lady of the Ñoldor, left the safety of hidden Gondolin for the open forests and died shielding her son from his father's poisoned javelin.",
+    "de": "Aredhel, die Weiße Herrin der Noldor, tauschte die Sicherheit des verborgenen Gondolin gegen die Weite der Wälder und starb, als sie ihren Sohn vor dem vergifteten Speer seines Vaters schützte.",
+    "es": "Aredhel, la Dama Blanca de los Noldor, dejó el refugio de la oculta Gondolin por los bosques abiertos y murió al proteger a su hijo de la jabalina envenenada de su padre, Eöl.",
+    "fr": "Aredhel, la Dame Blanche des Noldor, quitta l'abri de Gondolin la cachée pour les vastes forêts et mourut en protégeant son fils, visé par le javelot empoisonné de son propre père.",
+    "it": "Aredhel, la Bianca Signora dei Noldor, lasciò il rifugio sicuro di Gondolin nascosta per le foreste aperte e morì facendo scudo al figlio contro il giavellotto avvelenato del padre di lui.",
+    "ja": "ノルドールの白い姫アレゼルは、隠れ都市ゴンドリンの安全を捨てて広々とした森へ向かい、父親の放った毒の投げ槍から息子をかばって命を落とした。",
+    "ko": "놀도르의 백색 숙녀 아레델은 안전한 은둔의 도시 곤돌린을 떠나 드넓은 숲으로 향했고, 남편이 던진 독 묻은 투창에서 아들을 감싸다 숨졌다.",
+    "pt": "Aredhel, a Senhora Branca dos Noldor, trocou a segurança da oculta Gondolin pelas florestas abertas e morreu ao proteger o filho do dardo envenenado do pai dele.",
+    "ru": "Арэдель, Белая Дева нолдор, сменила безопасность сокрытого Гондолина на вольные леса и погибла, заслонив сына от отравленного дротика его отца.",
+    "tr": "Noldor'un Ak Hanımı Aredhel, saklı Gondolin'in güvenliğini uçsuz bucaksız ormanlar uğruna geride bıraktı ve oğlunu kocasının zehirli ciridinden korurken can verdi.",
+    "zh": "诺多族的白公主阿瑞蒂尔离开隐匿而安全的刚多林，奔向开阔的森林，最终为儿子挡下他父亲掷出的毒标枪而死。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Fingolfin and Anairë",
+        "de": "Fingolfin und Anaire",
+        "es": "Fingolfin y Anairë",
+        "fr": "Fingolfin et Anairë",
+        "it": "Fingolfin e Anairë",
+        "ja": "フィンゴルフィンとアナイレ",
+        "ko": "핑골핀과 아나이레",
+        "pt": "Fingolfin e Anairë",
+        "ru": "Финголфин и Анайрэ",
+        "tr": "Fingolfin ve Anairë",
+        "zh": "芬国昐与阿奈瑞"
+      },
+      "wiki": "fingolfin"
+    },
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Fingon, Turgon and Argon",
+        "de": "Fingon, Turgon und Argon",
+        "es": "Fingon, Turgon y Argon",
+        "fr": "Fingon, Turgon et Argon",
+        "it": "Fingon, Turgon e Argon",
+        "ja": "フィンゴン、トゥアゴン、アルゴン",
+        "ko": "핑곤, 투르곤, 아르곤",
+        "pt": "Fingon, Turgon e Argon",
+        "ru": "Фингон, Тургон и Аргон",
+        "tr": "Fingon, Turgon ve Argon",
+        "zh": "芬巩、图尔巩与阿尔巩"
+      }
+    },
+    {
+      "label": "spouse",
+      "wiki": "eol"
+    },
+    {
+      "label": "son",
+      "wiki": "maeglin"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Eöl's javelin, meant for their son",
+        "de": "Eols Wurfspeer, der dem Sohn galt",
+        "es": "Jabalina de Eöl, destinada a su hijo",
+        "fr": "Le javelot d'Eöl, destiné à leur fils",
+        "it": "Giavellotto di Eöl, destinato al figlio",
+        "ja": "息子を狙ったエオルの投げ槍",
+        "ko": "아들을 노린 에올의 투창",
+        "pt": "Dardo de Eöl, destinado ao filho deles",
+        "ru": "Дротик Эола, предназначенный их сыну",
+        "tr": "Eöl'ün oğluna fırlattığı cirit",
+        "zh": "埃欧尔掷向两人之子的标枪"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "YT 1362",
+      "text": {
+        "en": "Aredhel is born in the same year as her cousin Galadriel",
+        "de": "Aredhel wird im selben Jahr geboren wie ihre Base Galadriel",
+        "es": "Aredhel nace el mismo año que su prima Galadriel",
+        "fr": "Aredhel naît la même année que sa cousine Galadriel",
+        "it": "Aredhel nasce nello stesso anno della cugina Galadriel",
+        "ja": "アレゼルが、いとこのガラドリエルと同じ年に生まれる",
+        "ko": "아레델이 사촌 갈라드리엘과 같은 해에 태어난다",
+        "pt": "Aredhel nasce no mesmo ano que sua prima Galadriel",
+        "ru": "Арэдель рождается в один год со своей двоюродной сестрой Галадриэлью",
+        "tr": "Aredhel, kuzeni Galadriel'le aynı yıl doğar",
+        "zh": "阿瑞蒂尔出生，与堂亲加拉德瑞尔同年"
+      }
+    },
+    {
+      "text": {
+        "en": "Aredhel crosses the ice of the Helcaraxë with her father and brothers",
+        "de": "Aredhel überquert mit ihrem Vater und ihren Brüdern das Eis der Helcaraxe",
+        "es": "Aredhel cruza los hielos del Helcaraxë con su padre y sus hermanos",
+        "fr": "Aredhel franchit les glaces de l'Helcaraxë avec son père et ses frères",
+        "it": "Aredhel attraversa i ghiacci dell'Helcaraxë con il padre e i fratelli",
+        "ja": "アレゼルが父や兄弟とともにヘルカラクセの氷原を越える",
+        "ko": "아레델이 아버지와 형제들과 함께 헬카락세의 얼음을 건넌다",
+        "pt": "Aredhel atravessa o gelo da Helcaraxë com o pai e os irmãos",
+        "ru": "Арэдель с отцом и братьями переходит льды Хелкараксэ",
+        "tr": "Aredhel, babası ve erkek kardeşleriyle birlikte Helcaraxë'nin buzlarını aşar",
+        "zh": "阿瑞蒂尔随父亲和兄弟越过赫尔卡拉克西的坚冰"
+      }
+    },
+    {
+      "when": "FA 116",
+      "text": {
+        "en": "Aredhel moves from Nevrast to the hidden city of Gondolin with her brother Turgon",
+        "de": "Aredhel zieht mit ihrem Bruder Turgon von Nevrast in die Verborgene Stadt Gondolin",
+        "es": "Aredhel se traslada de Nevrast a la ciudad escondida de Gondolin con su hermano Turgon",
+        "fr": "Aredhel quitte Nevrast pour la Cité Cachée de Gondolin avec son frère Turgon",
+        "it": "Aredhel si trasferisce da Nevrast nella Città Nascosta di Gondolin con il fratello Turgon",
+        "ja": "アレゼルが兄トゥアゴンとともにネヴラストから隠れ都市ゴンドリンへ移り住む",
+        "ko": "아레델이 오빠 투르곤과 함께 네브라스트에서 은둔의 도시 곤돌린으로 옮겨 간다",
+        "pt": "Aredhel muda-se de Nevrast para a cidade oculta de Gondolin com o irmão Turgon",
+        "ru": "Арэдель вместе с братом Тургоном перебирается из Невраста в сокрытый город Гондолин",
+        "tr": "Aredhel, ağabeyi Turgon'la birlikte Nevrast'tan Saklı Şehir Gondolin'e taşınır",
+        "zh": "阿瑞蒂尔随哥哥图尔巩从奈芙拉斯特迁往隐匿之城刚多林"
+      }
+    },
+    {
+      "when": "FA 316",
+      "text": {
+        "en": "Longing for the forests, Aredhel wins Turgon's reluctant leave and rides out of Gondolin",
+        "de": "Aus Sehnsucht nach den Wäldern ringt Aredhel Turgon die Erlaubnis ab und reitet aus Gondolin fort",
+        "es": "Aredhel añora los bosques, obtiene el permiso de Turgon, que cede a disgusto, y sale a caballo de Gondolin",
+        "fr": "Les forêts lui manquent : Aredhel arrache à Turgon son consentement et quitte Gondolin à cheval",
+        "it": "Per nostalgia delle foreste, Aredhel strappa a Turgon un riluttante consenso e lascia Gondolin a cavallo",
+        "ja": "森に焦がれるアレゼルが、渋るトゥアゴンから許しを得て、馬でゴンドリンを出る",
+        "ko": "숲을 그리워하던 아레델이 투르곤의 마지못한 허락을 얻어 말을 타고 곤돌린을 떠난다",
+        "pt": "Com saudade das florestas, Aredhel obtém a relutante permissão de Turgon e parte a cavalo de Gondolin",
+        "ru": "Тоскуя по лесам, Арэдель добивается от Тургона неохотного согласия и уезжает из Гондолина",
+        "tr": "Ormanları özleyen Aredhel, Turgon'dan gönülsüz bir izin koparır ve atıyla Gondolin'den ayrılır",
+        "zh": "阿瑞蒂尔向往森林，终使图尔巩勉强应允，策马离开刚多林"
+      }
+    },
+    {
+      "text": {
+        "en": "Eöl's enchantments draw Aredhel to his dwelling in Nan Elmoth, and she marries him",
+        "de": "Eols Zauber lockt Aredhel zu seiner Behausung in Nan Elmoth, und sie wird seine Frau",
+        "es": "Los encantamientos de Eöl atraen a Aredhel a su morada de Nan Elmoth, y ella se casa con él",
+        "fr": "Les enchantements d'Eöl attirent Aredhel jusqu'à sa demeure de Nan Elmoth, et elle l'épouse",
+        "it": "Gli incantesimi di Eöl attirano Aredhel nella sua dimora di Nan Elmoth, e lei lo sposa",
+        "ja": "アレゼルがエオルの魔法でナン・エルモスの住まいへ引き寄せられ、その妻となる",
+        "ko": "아레델이 에올의 마법에 이끌려 난 엘모스에 있는 그의 거처에 이르고 그와 혼인한다",
+        "pt": "Os encantamentos de Eöl atraem Aredhel à morada dele em Nan Elmoth, e ela se casa com ele",
+        "ru": "Чары Эола приводят Арэдель к его жилищу в Нан Эльмоте, и она становится его женой",
+        "tr": "Eöl'ün büyüleri Aredhel'i Nan Elmoth'taki evine çeker ve Aredhel onunla evlenir",
+        "zh": "埃欧尔施展魔法，将阿瑞蒂尔引至他在南埃尔莫斯的居所，她嫁给了他"
+      }
+    },
+    {
+      "when": "FA 320",
+      "text": {
+        "en": "Aredhel bears Eöl a son, Maeglin, in the forest of Nan Elmoth",
+        "de": "Im Wald von Nan Elmoth bringt Aredhel Eols Sohn Maeglin zur Welt",
+        "es": "Aredhel da a Eöl un hijo, Maeglin, en el bosque de Nan Elmoth",
+        "fr": "Aredhel donne à Eöl un fils, Maeglin, dans la forêt de Nan Elmoth",
+        "it": "Aredhel dà a Eöl un figlio, Maeglin, nella foresta di Nan Elmoth",
+        "ja": "アレゼルがナン・エルモスの森でエオルの息子マイグリンを産む",
+        "ko": "아레델이 난 엘모스 숲에서 에올의 아들 마에글린을 낳는다",
+        "pt": "Aredhel dá a Eöl um filho, Maeglin, na floresta de Nan Elmoth",
+        "ru": "В лесу Нан Эльмот Арэдель рожает Эолу сына, Маэглина",
+        "tr": "Aredhel, Nan Elmoth ormanında Eöl'ün oğlu Maeglin'i dünyaya getirir",
+        "zh": "阿瑞蒂尔在南埃尔莫斯森林中为埃欧尔生下一子，即迈格林"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Aredhel flees to Gondolin with Maeglin while Eöl follows them in secret",
+        "de": "Aredhel flieht mit Maeglin nach Gondolin, und Eol folgt ihnen heimlich",
+        "es": "Aredhel huye a Gondolin con Maeglin mientras Eöl los sigue en secreto",
+        "fr": "Aredhel s'enfuit à Gondolin avec Maeglin, tandis qu'Eöl les suit en secret",
+        "it": "Aredhel fugge a Gondolin con Maeglin, mentre Eöl li segue di nascosto",
+        "ja": "アレゼルがマイグリンを連れてゴンドリンへ逃れ、エオルがひそかにその後を追う",
+        "ko": "아레델이 마에글린과 함께 곤돌린으로 달아나고 에올이 몰래 뒤를 밟는다",
+        "pt": "Aredhel foge para Gondolin com Maeglin, enquanto Eöl os segue em segredo",
+        "ru": "Арэдель бежит с Маэглином в Гондолин, а Эол тайно следует за ними",
+        "tr": "Aredhel, Maeglin'le birlikte Gondolin'e kaçar; Eöl de gizlice peşlerine düşer",
+        "zh": "阿瑞蒂尔带着迈格林逃往刚多林，埃欧尔暗中尾随"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Aredhel steps in front of Eöl's poisoned javelin to save Maeglin and dies that night",
+        "de": "Aredhel tritt vor Eols vergifteten Wurfspeer, um Maeglin zu retten, und stirbt noch in derselben Nacht",
+        "es": "Aredhel se interpone ante la jabalina envenenada de Eöl para salvar a Maeglin y muere esa noche",
+        "fr": "Aredhel s'interpose devant le javelot empoisonné d'Eöl pour sauver Maeglin et meurt la nuit même",
+        "it": "Aredhel si para davanti al giavellotto avvelenato di Eöl per salvare Maeglin e muore quella notte stessa",
+        "ja": "アレゼルがマイグリンを救おうとエオルの毒の投げ槍の前に身を投げ出し、その夜に息絶える",
+        "ko": "아레델이 마에글린을 구하려 에올의 독 묻은 투창을 막아서고 그날 밤 숨을 거둔다",
+        "pt": "Aredhel se põe diante do dardo envenenado de Eöl para salvar Maeglin e morre naquela noite",
+        "ru": "Арэдель заслоняет Маэглина от отравленного дротика Эола и той же ночью умирает",
+        "tr": "Aredhel, Maeglin'i kurtarmak için Eöl'ün zehirli ciridinin önüne atılır ve o gece ölür",
+        "zh": "阿瑞蒂尔挺身挡住埃欧尔的毒标枪，救下迈格林，当夜身亡"
+      }
+    }
+  ]
+}

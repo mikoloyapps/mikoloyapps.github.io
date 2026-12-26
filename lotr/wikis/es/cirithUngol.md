@@ -1,4 +1,4 @@
-![](cirithUngol/1.jpg)
+![La Torre de Cirith Ungol, entre las Montañas de la Sombra (película)](cirithUngol/1.jpg)
 
 > *"Su nombre era Cirith Ungol, un nombre de siniestra fama."*
 >> \- El narrador, acerca del paso que Gollum propone a Frodo, en Las dos torres

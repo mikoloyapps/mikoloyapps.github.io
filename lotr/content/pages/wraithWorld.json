@@ -1,0 +1,71 @@
+{
+  "sentence": {
+    "en": "The wraith-world is the unseen realm where the Ringwraiths have visible form, and where Frodo, wounded by a Morgul-blade, saw Glorfindel as a shining figure.",
+    "de": "Die Geisterwelt ist das unsichtbare Reich, in dem die Ringgeister sichtbare Gestalt haben und in dem Frodo, von einer Morgul-Klinge verwundet, Glorfindel als strahlende Erscheinung sah.",
+    "es": "El mundo de los espectros es el reino invisible donde los Espectros del Anillo tienen forma visible y donde Frodo, herido por una hoja de Morgul, vio a Glorfindel como una figura resplandeciente.",
+    "fr": "Le monde des Spectres est le domaine invisible où les Spectres de l'Anneau ont une forme visible ; Frodon, blessé par une lame de Morgul, y vit Glorfindel en silhouette éclatante.",
+    "it": "Il mondo degli Spettri è il regno invisibile in cui gli Spettri dell'Anello rivelano la loro forma e dove Frodo, ferito da una lama Morgul, vide Glorfindel come una figura splendente.",
+    "ja": "幽鬼の世界は、指輪の幽鬼が目に見える姿をとる不可視の領域であり、モルグルの刃に傷ついたフロドはそこに、光り輝くグロールフィンデルの姿を見た。",
+    "ko": "악령의 세계는 반지악령들이 뚜렷한 형체로 드러나는 보이지 않는 영역으로, 모르굴 칼에 다친 프로도는 이곳에서 빛나는 모습의 글로르핀델을 보았다.",
+    "pt": "O mundo dos espectros é o reino invisível onde os Espectros do Anel têm forma visível e onde Frodo, ferido por uma lâmina de Morgul, viu Glorfindel como uma figura resplandecente.",
+    "ru": "Мир призраков — незримая область, где призраки Кольца обретают видимый облик и где Фродо, раненный моргульским клинком, увидел Глорфинделя в сиянии света.",
+    "tr": "Tayf dünyası, Yüzüktayflarının görünür bir surete büründüğü, Morgul bıçağıyla yaralanan Frodo'nun da Glorfindel'i ışıl ışıl parlarken gördüğü görünmeyen diyardır.",
+    "zh": "幽灵世界是肉眼不可见的国度，戒灵在那里显露形体；弗罗多被魔古尔之刃所伤后，也曾在其中看见格罗芬德尔光芒四射的身影。"
+  },
+  "facts": [
+    {
+      "label": "inhabitants",
+      "wiki": "nazgul"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Hides the Ring-bearer from most eyes",
+        "de": "Ringträger für fast alle unsichtbar",
+        "es": "Oculta al Portador a casi todos los ojos",
+        "fr": "Cache le Porteur à presque tous les yeux",
+        "it": "Cela il Portatore dell'Anello ai più",
+        "ja": "指輪所持者の姿をほぼ誰の目からも隠す",
+        "ko": "반지의 사자를 거의 모두에게서 감춤",
+        "pt": "Oculta da maioria o Portador do Anel",
+        "ru": "Скрывает Хранителя Кольца почти от всех",
+        "tr": "Yüzük Taşıyıcısı'nı çoğu gözden gizlemek",
+        "zh": "使持戒人在多数人眼前隐形"
+      },
+      "wiki": "oneRing"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Morgul-knife, which makes new wraiths",
+        "de": "Morgul-Messer, das neue Geister schafft",
+        "es": "Puñal de Morgul, que crea espectros",
+        "fr": "Poignard de Morgul, faiseur de Spectres",
+        "it": "Pugnale Morgul, che crea nuovi Spettri",
+        "ja": "新たな幽鬼を生むモルグルの短剣",
+        "ko": "새 악령을 만드는 모르굴 칼",
+        "pt": "Faca de Morgul, que cria novos espectros",
+        "ru": "Моргульский нож, создающий призраков",
+        "tr": "Yeni tayflar yaratan Morgul Bıçağı",
+        "zh": "魔古尔刀，能造出新的幽灵"
+      },
+      "wiki": "morgulKnife"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "The Unseen",
+        "de": "Das Unsichtbare",
+        "es": "Lo Invisible",
+        "fr": "L'Invisible",
+        "it": "L'Invisibile",
+        "ja": "見えざる世界",
+        "ko": "보이지 않는 세계",
+        "pt": "O Invisível",
+        "ru": "Незримый мир",
+        "tr": "Görünmeyen",
+        "zh": "不可见之界"
+      }
+    }
+  ]
+}

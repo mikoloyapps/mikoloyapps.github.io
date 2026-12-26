@@ -1,4 +1,4 @@
-![](argon/1.jpg)
+![Argon, karlı bir ormanda gümüş zırhı ve kürk astarlı peleriniyle](argon/1.jpg)
 
 <53>**Argon**, Beleriand'daki Noldor'un Yüce Kralı Fingolfin'in dördüncü çocuğu ve en küçük oğluydu. Valinor'daki Tirion'da yaşayan kudretli Noldor Prenslerinden biriydi. Ayrıca Argon, Noldor sürgüne çıkıp Orta Dünya'ya gidene dek Valinor'da büyüdü; bu yolculukta babası Fingolfin'in ve kardeşlerinin yanında yer aldı.
 

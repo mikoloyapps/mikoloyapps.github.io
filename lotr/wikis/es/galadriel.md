@@ -1,4 +1,4 @@
-![](galadriel/1.jpg)
+![Galadriel bajo la luna creciente en Rivendel (película)](galadriel/1.jpg)
 
 > *"Este es Nenya, el Anillo de Diamante, y yo soy su guardiana."*
 >> \- Galadriel a Frodo Bolsón

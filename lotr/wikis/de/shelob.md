@@ -1,4 +1,4 @@
-![](shelob/1.jpg)
+![Kankra ragt bei den Felsen von Cirith Ungol hinter Frodo auf (Film)](shelob/1.jpg)
 
 > *„sie diente niemandem als sich selbst, trank das Blut von Elben und Menschen“*
 >> \- Der Erzähler über Kankra, in „Die zwei Türme“

@@ -1,4 +1,4 @@
-![](mouthOfSauron/1.jpg)
+![A Boca de Sauron, com os olhos ocultos sob o elmo alto (filme)](mouthOfSauron/1.jpg)
 
 > *"Eu sou a Boca de Sauron."*
 >> \- A Boca de Sauron, como ele próprio se denomina no capítulo sobre o Portão Negro, em O Retorno do Rei

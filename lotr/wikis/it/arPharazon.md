@@ -1,4 +1,4 @@
-![](arPharazon/1.jpg)
+![Pharazôn chino su un palantír luminoso (serie)](arPharazon/1.jpg)
 
 > *"Ma i grandi re non tollerano rifiuti: si prendono ciò che è loro dovuto."*
 >> \- Sauron, ad Ar-Pharazôn a Númenor, da Il Silmarillion

@@ -1,4 +1,4 @@
-![](sindar/1.jpg)
+![Thingol ile Melian, Menegroth'ta maiyetlerinin ortasında, tahtlarında](sindar/1.jpg)
 
 <53>**Sindar** (Q.: "Gri Olanlar"), tekil **Sinda**, diğer adıyla **Gri Elfler**, Teleri Elflerinin, Beleriand'da kalmayı seçen ve bu yüzden Aman'a yapılan Büyük Yolculuk'u tamamlamayan bir alt grubuydu. Bu elfler Noldorin Sürgünler tarafından muhtemelen "gri" sayılıyordu; çünkü Ölümsüz Topraklar'a hiç ayak basmadıkları için Işığın Elfleri değillerdi, yolculuğa çıkmış ve dolayısıyla Eldar'dan sayılmış oldukları için Avari, yani Karanlığın Elfleri de değillerdi. Sonunda Sindar, bir kısmı Ossiriand'ın Laiquendi'si haline gelen Nandorin kardeşleriyle birlikte Úmanyar, yani Alacakaranlığın Elfleri olarak görülmeye başlandı.
 

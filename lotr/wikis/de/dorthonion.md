@@ -1,4 +1,4 @@
-![](dorthonion/1.jpg)
+![Das kiefernbestandene Hochland von Dorthonion mit einer Burg über einem See](dorthonion/1.jpg)
 
 <53>**Dorthonion**, später **Taur-nu-Fuin** (auch **Orod-na-Thôn** und **Deldúwath** genannt), war eine Hochlandregion des Ersten Zeitalters, die unmittelbar nördlich von Beleriand lag und südlich der Ebenen von Ard-galen (später Anfauglith), die an Morgoths Festung Thangorodrim grenzten.
 

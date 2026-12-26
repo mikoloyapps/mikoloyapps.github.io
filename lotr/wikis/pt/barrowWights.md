@@ -1,4 +1,4 @@
-![](barrowWights/1.jpg)
+![Um túmulo com runas luminosas e uma pálida luz verde na entrada](barrowWights/1.jpg)
 
 > *"Frios sejam mão e osso e coração, e frio seja o sono sob a pedra do chão"*
 >> \- A Criatura Tumular, em seu canto sobre os hobbits cativos, em A Sociedade do Anel

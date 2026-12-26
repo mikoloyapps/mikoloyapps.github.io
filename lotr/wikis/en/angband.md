@@ -1,4 +1,4 @@
-![](angband/1.jpg)
+![Angband, fortress of Morgoth, beneath the fiery peaks of Thangorodrim](angband/1.jpg)
 
 > *"the Elves deemed that evil was ended for ever, and it was not so"*
 >> \- Elrond, to his Council in Rivendell, on the fall of Thangorodrim, in The Fellowship of the Ring
@@ -73,7 +73,7 @@
 
 ## **The captives**
 
-![](turinTurambar/2.jpg)
+![Húrin in the stone chair on Thangorodrim, captive of Morgoth](turinTurambar/2.jpg)
 
 #### Húrin in his stone chair, high on Thangorodrim
 

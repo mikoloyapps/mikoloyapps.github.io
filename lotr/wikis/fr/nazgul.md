@@ -1,4 +1,4 @@
-![](nazgul/1.jpg)
+![Les Nazgûl en cape et capuchon, l'épée tirée, dans des tourbillons de brume](nazgul/1.jpg)
 
 > *« Il en donna neuf aux Hommes Mortels, fiers et grands, et les prit ainsi au piège. Il y a longtemps, ils tombèrent sous la domination de l'Unique, et ils devinrent des Spectres de l'Anneau, des ombres sous sa grande Ombre, ses serviteurs les plus terribles. Il y a longtemps. Voilà bien des années que les Neuf n'ont plus parcouru le monde. Pourtant, qui sait ? Tandis que l'Ombre grandit à nouveau, eux aussi pourraient reparaître. »*
 >> \- Gandalf expliquant à Frodon ce que sont les Nazgûl
@@ -18,7 +18,7 @@
 
 <53>Seuls deux des Neuf furent jamais nommés : le Roi-Sorcier d'Angmar et Khamûl l'Oriental.
 
-![](nazgul/3.jpg)
+![Un Spectre de l'Anneau encapuchonné lève l'épée d'une main gantée de fer (film)](nazgul/3.jpg)
 
 <53>Les Neuf furent observés pour la première fois vers 2251 du Second Âge, et devinrent bientôt les principaux serviteurs de Sauron. Malgré leur grand pouvoir et leur rôle d'instruments de la volonté de Sauron, on sait peu de choses de leurs activités au cours du Second Âge. Ils furent temporairement dispersés après la chute de Sauron, en 3441 du Second Âge, lors de la Guerre de la Dernière Alliance. Bien qu'ils ne fussent plus capables de conserver une forme physique, tout comme Sauron après la perte de l'Anneau Unique, les Nazgûl et Sauron purent perdurer tant que l'Anneau subsistait.
 

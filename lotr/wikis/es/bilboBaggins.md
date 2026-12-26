@@ -1,4 +1,4 @@
-![](bilboBaggins/1.jpg)
+![Bilbo corre por Hobbiton con su contrato para unirse a los enanos (película)](bilboBaggins/1.jpg)
 
 > *"Si muchos de nosotros dieran más valor a la comida, la alegría y las canciones que al oro atesorado, este sería un mundo más feliz."*
 >> \- Thorin, a Bilbo (y sobre él)

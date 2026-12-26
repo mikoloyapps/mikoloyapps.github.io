@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "Ar-Pharazôn, the last King of Númenor, took Sauron prisoner without a battle; fifty-seven years later his captive's advice sent him and his whole fleet to their ruin.",
+    "de": "Ar-Pharazôn, der letzte König von Númenor, nahm Sauron kampflos gefangen; siebenundfünfzig Jahre später trieb ihn der Rat seines Gefangenen samt seiner ganzen Flotte ins Verderben.",
+    "es": "Ar-Pharazôn, el último Rey de Númenor, hizo prisionero a Sauron sin librar batalla; cincuenta y siete años después, los consejos de su cautivo lo llevaron a la ruina con toda su flota.",
+    "fr": "Dernier Roi de Númenor, Ar-Pharazôn fit Sauron prisonnier sans livrer bataille ; cinquante-sept ans plus tard, les conseils de son captif le menèrent à sa perte, lui et toute sa flotte.",
+    "it": "Ar-Pharazôn, ultimo Re di Númenor, fece prigioniero Sauron senza combattere; cinquantasette anni dopo, i consigli del prigioniero condussero alla rovina lui e tutta la sua flotta.",
+    "ja": "ヌーメノール最後の王アル＝ファラゾーンは、戦わずしてサウロンを虜囚とした。だが五十七年後、その虜囚の進言に乗せられ、全艦隊もろとも破滅へと突き進むことになる。",
+    "ko": "누메노르의 마지막 왕 아르파라존은 싸움 한 번 없이 사우론을 사로잡았으나, 57년 뒤 그 포로의 조언에 넘어가 온 함대와 함께 파멸을 맞았다.",
+    "pt": "Ar-Pharazôn, o último Rei de Númenor, fez de Sauron seu prisioneiro sem travar batalha; cinquenta e sete anos depois, os conselhos do cativo levaram o rei e toda a sua frota à ruína.",
+    "ru": "Ар-Фаразон, последний король Нуменора, без боя взял в плен Саурона, а пятьдесят семь лет спустя по совету своего пленника повёл весь флот на верную гибель.",
+    "tr": "Son Númenor Kralı Ar-Pharazôn, Sauron'u savaşmadan esir aldı; elli yedi yıl sonra tutsağının öğütleri onu da bütün donanmasını da felakete sürükledi.",
+    "zh": "努门诺尔末代国王阿尔-法拉宗兵不血刃便俘虏了索隆；五十七年后，正是这名阶下囚的进言，将他和他的整支舰队送上了绝路。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "25th and last ruler of Númenor",
+        "de": "25. und letzter Herrscher von Númenor",
+        "es": "25.º y último soberano de Númenor",
+        "fr": "25e et dernier souverain de Númenor",
+        "it": "25° e ultimo sovrano di Númenor",
+        "ja": "第25代にして最後のヌーメノール王",
+        "ko": "누메노르 제25대이자 마지막 왕",
+        "pt": "25º e último soberano de Númenor",
+        "ru": "25-й и последний правитель Нуменора",
+        "tr": "Númenor'un 25. ve son hükümdarı",
+        "zh": "努门诺尔第二十五代暨末代君主"
+      },
+      "wiki": "numenor"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Míriel, his cousin, against her will",
+        "de": "Míriel, seine Base, gegen ihren Willen",
+        "es": "Míriel, su prima, contra su voluntad",
+        "fr": "Míriel, sa cousine, mariée de force",
+        "it": "La cugina Míriel, sposata a forza",
+        "ja": "従妹ミーリエル（本人の意に反し）",
+        "ko": "사촌 미리엘(강제 혼인)",
+        "pt": "Míriel, sua prima, casada à força",
+        "ru": "Мириэль, его кузина, против её воли",
+        "tr": "Kuzeni Míriel (rızası olmadan)",
+        "zh": "堂姐弥瑞尔，被迫成婚"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Buried under falling hills in Aman",
+        "de": "Unter stürzenden Hügeln in Aman begraben",
+        "es": "Sepultado en Aman al caer las colinas",
+        "fr": "Enseveli sous les collines d'Aman",
+        "it": "Sepolto sotto colline crollate in Aman",
+        "ja": "アマンで崩れ落ちた丘の下に埋没",
+        "ko": "아만에서 무너진 언덕에 파묻힘",
+        "pt": "Soterrado em Aman por colinas desabadas",
+        "ru": "Погребён под рухнувшими холмами в Амане",
+        "tr": "Aman'da çöken tepelerin altında kaldı",
+        "zh": "在阿门洲被崩塌的山丘掩埋"
+      },
+      "wiki": "downfallOfNumenor"
+    },
+    {
+      "label": "reigned",
+      "when": "SA 3255-3319"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Trystan Gravelle (The Rings of Power)",
+        "de": "Trystan Gravelle (Die Ringe der Macht)",
+        "es": "Trystan Gravelle (Los Anillos de Poder)",
+        "fr": "Trystan Gravelle, Les Anneaux de pouvoir",
+        "it": "Trystan Gravelle (Gli Anelli del Potere)",
+        "ja": "トリスタン・グラヴェル（『力の指輪』）",
+        "ko": "트리스탄 그라벨(〈힘의 반지〉)",
+        "pt": "Trystan Gravelle (Os Anéis de Poder)",
+        "ru": "Тристан Гравелль («Кольца власти»)",
+        "tr": "Trystan Gravelle (Güç Yüzükleri)",
+        "zh": "特里斯坦·格拉维尔（《力量之戒》）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3255",
+      "text": {
+        "en": "Pharazôn marries his cousin Míriel against her will and takes the sceptre of Númenor",
+        "de": "Pharazôn nimmt seine Base Míriel gegen ihren Willen zur Frau und ergreift das Zepter von Númenor",
+        "es": "Pharazôn se casa con su prima Míriel contra la voluntad de ella y toma el cetro de Númenor",
+        "fr": "Pharazôn épouse sa cousine Míriel contre le gré de celle-ci et s'empare du sceptre de Númenor",
+        "it": "Pharazôn sposa la cugina Míriel contro la volontà di lei e s'impadronisce dello scettro di Númenor",
+        "ja": "ファラゾーンが従妹ミーリエルを無理やり妻とし、ヌーメノールの王笏を手にする",
+        "ko": "파라존이 사촌 미리엘을 강제로 아내로 삼고 누메노르의 왕홀을 차지한다",
+        "pt": "Pharazôn casa-se com a prima Míriel contra a vontade dela e toma para si o cetro de Númenor",
+        "ru": "Фаразон берёт в жёны двоюродную сестру Мириэль против её воли и завладевает скипетром Нуменора",
+        "tr": "Pharazôn, kuzeni Míriel'i zorla kendine eş yapar ve Númenor'un hükümdarlık asasını alır",
+        "zh": "法拉宗强娶堂姐弥瑞尔，执掌努门诺尔的权杖"
+      }
+    },
+    {
+      "when": "SA 3261",
+      "text": {
+        "en": "Ar-Pharazôn lands at Umbar with a great army to challenge Sauron",
+        "de": "Ar-Pharazôn landet mit einem großen Heer in Umbar, um Sauron herauszufordern",
+        "es": "Ar-Pharazôn desembarca en Umbar con un gran ejército para desafiar a Sauron",
+        "fr": "Ar-Pharazôn débarque à Umbar avec une grande armée pour défier Sauron",
+        "it": "Ar-Pharazôn sbarca a Umbar con un grande esercito per sfidare Sauron",
+        "ja": "アル＝ファラゾーンが大軍を率いてウンバールに上陸し、サウロンに挑む",
+        "ko": "아르파라존이 사우론에게 맞서고자 대군을 이끌고 움바르에 상륙한다",
+        "pt": "Ar-Pharazôn desembarca em Umbar com um grande exército para desafiar Sauron",
+        "ru": "Ар-Фаразон высаживается в Умбаре с огромным войском, чтобы бросить вызов Саурону",
+        "tr": "Ar-Pharazôn, Sauron'a meydan okumak için büyük bir orduyla Umbar'da karaya çıkar",
+        "zh": "阿尔-法拉宗率大军在乌姆巴尔登陆，向索隆挑战"
+      }
+    },
+    {
+      "when": "SA 3262",
+      "text": {
+        "en": "Sauron submits without a battle and is brought to Númenor as a hostage",
+        "de": "Sauron unterwirft sich kampflos und wird als Geisel nach Númenor gebracht",
+        "es": "Sauron se somete sin presentar batalla y es llevado a Númenor como rehén",
+        "fr": "Sauron se soumet sans combattre et est emmené en otage à Númenor",
+        "it": "Sauron si sottomette senza dare battaglia ed è condotto a Númenor come ostaggio",
+        "ja": "サウロンが戦わずして降伏し、人質としてヌーメノールに連行される",
+        "ko": "사우론이 싸우지 않고 항복하여 누메노르에 볼모로 끌려간다",
+        "pt": "Sauron se rende sem luta e é levado a Númenor como refém",
+        "ru": "Саурон покоряется без боя, и его привозят в Нуменор заложником",
+        "tr": "Sauron savaşmadan boyun eğer ve rehine olarak Númenor'a götürülür",
+        "zh": "索隆不战而降，作为人质被带往努门诺尔"
+      }
+    },
+    {
+      "text": {
+        "en": "Ar-Pharazôn has the White Tree Nimloth felled, and its wood feeds the first fire in Sauron's temple",
+        "de": "Ar-Pharazôn lässt den Weißen Baum Nimloth fällen, dessen Holz das erste Feuer in Saurons Tempel nährt",
+        "es": "Ar-Pharazôn manda talar Nimloth, el Árbol Blanco, y su leña alimenta el primer fuego del templo de Sauron",
+        "fr": "Ar-Pharazôn fait abattre Nimloth, l'Arbre Blanc, dont le bois nourrit le premier feu du Temple de Sauron",
+        "it": "Ar-Pharazôn fa abbattere Nimloth, l'Albero Bianco, il cui legno alimenta il primo fuoco nel Tempio di Sauron",
+        "ja": "アル＝ファラゾーンが白の木ニムロスを切り倒させ、その木がサウロンの神殿の最初の火にくべられる",
+        "ko": "아르파라존이 백색성수 님로스를 베게 하고, 그 장작으로 사우론의 신전에 첫 불이 타오른다",
+        "pt": "Ar-Pharazôn manda derrubar Nimloth, a Árvore Branca, cuja lenha alimenta o primeiro fogo do templo de Sauron",
+        "ru": "Ар-Фаразон велит срубить Белое Древо Нимлот, и его древесина питает первый огонь в храме Саурона",
+        "tr": "Ar-Pharazôn, Ak Ağaç Nimloth'u kestirir; odunu Sauron'un tapınağındaki ilk ateşi besler",
+        "zh": "阿尔-法拉宗命人砍倒白树宁洛丝，其木材燃起索隆神庙中的第一把火"
+      }
+    },
+    {
+      "when": "SA 3310",
+      "text": {
+        "en": "Promised endless life by Sauron, Ar-Pharazôn begins to arm for war against the Valar",
+        "de": "Ar-Pharazôn, dem Sauron endloses Leben verspricht, beginnt zum Krieg gegen die Valar zu rüsten",
+        "es": "Ar-Pharazôn, a quien Sauron promete una vida sin fin, empieza a armarse para la guerra contra los Valar",
+        "fr": "Ar-Pharazôn, à qui Sauron promet une vie sans fin, commence à s'armer pour faire la guerre aux Valar",
+        "it": "Ar-Pharazôn, cui Sauron ha promesso una vita senza fine, comincia ad armarsi per la guerra contro i Valar",
+        "ja": "サウロンに永遠の命を約束されたアル＝ファラゾーンが、ヴァラールとの戦に向けて軍備を始める",
+        "ko": "사우론에게서 영생을 약속받은 아르파라존이 발라들과 벌일 전쟁을 준비하기 시작한다",
+        "pt": "Sauron lhe promete vida sem fim, e Ar-Pharazôn começa a se armar para a guerra contra os Valar",
+        "ru": "Саурон сулит Ар-Фаразону бесконечную жизнь, и тот начинает готовиться к войне с валар",
+        "tr": "Sauron'dan sonsuz yaşam vaadi alan Ar-Pharazôn, Valar'a karşı savaşmak üzere silahlanmaya başlar",
+        "zh": "索隆许以永生，阿尔-法拉宗开始整军备战，准备进攻维拉"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Ar-Pharazôn sets foot in the Undying Lands, and falling hills bury him and his men",
+        "de": "Ar-Pharazôn betritt die Unsterblichen Lande, und stürzende Hügel begraben ihn und seine Männer",
+        "es": "Ar-Pharazôn pisa las Tierras Imperecederas, y las colinas se desploman y lo sepultan con sus hombres",
+        "fr": "Ar-Pharazôn foule le sol des Terres Immortelles, et l'écroulement des collines l'ensevelit avec ses hommes",
+        "it": "Ar-Pharazôn mette piede nelle Terre Imperiture e le colline, crollando, seppelliscono lui e i suoi uomini",
+        "ja": "アル＝ファラゾーンが不死の国に足を踏み入れ、崩れ落ちる丘に兵もろとも埋もれる",
+        "ko": "아르파라존이 불사의 땅에 발을 딛자 언덕들이 무너져 그와 부하들을 파묻는다",
+        "pt": "Ar-Pharazôn pisa nas Terras Imortais, e colinas desabam sobre ele e seus homens, soterrando-os",
+        "ru": "Ар-Фаразон ступает на берег Бессмертных земель, и рухнувшие холмы погребают его вместе с войском",
+        "tr": "Ar-Pharazôn Ölümsüz Topraklar'a ayak basar; çöken tepeler onu adamlarıyla birlikte gömer",
+        "zh": "阿尔-法拉宗踏上不死之地，山丘崩塌，将他与部下一同掩埋"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Númenor sinks into the sea, while Elendil and his sons escape with nine ships",
+        "de": "Númenor versinkt im Meer, während Elendil und seine Söhne mit neun Schiffen entkommen",
+        "es": "Númenor se hunde en el mar, mientras Elendil y sus hijos escapan con nueve barcos",
+        "fr": "Númenor s'abîme dans la mer, tandis qu'Elendil et ses fils s'échappent avec neuf navires",
+        "it": "Númenor sprofonda nel Mare, mentre Elendil e i suoi figli si salvano con nove navi",
+        "ja": "ヌーメノールが海に沈み、エレンディルと息子たちは九隻の船で逃れる",
+        "ko": "누메노르가 바다에 가라앉고, 엘렌딜과 아들들은 배 아홉 척으로 탈출한다",
+        "pt": "Númenor afunda no mar, enquanto Elendil e os filhos escapam com nove navios",
+        "ru": "Нуменор погружается в море, а Элендил с сыновьями спасается на девяти кораблях",
+        "tr": "Númenor denize gömülür; Elendil ile oğulları dokuz gemiyle kurtulur",
+        "zh": "努门诺尔沉入大海，埃兰迪尔父子率九艘船逃出生天"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "sauron",
+      "occasion": {
+        "en": "to Ar-Pharazôn in Númenor, urging him to war against the Valar",
+        "de": "zu Ar-Pharazôn in Númenor, den er zum Krieg gegen die Valar drängt",
+        "es": "a Ar-Pharazôn en Númenor, incitándolo a la guerra contra los Valar",
+        "fr": "à Ar-Pharazôn, à Númenor, pour le pousser à la guerre contre les Valar",
+        "it": "ad Ar-Pharazôn, a Númenor, per spingerlo alla guerra contro i Valar",
+        "ja": "ヌーメノールにて、アル＝ファラゾーンにヴァラールとの戦をけしかけて",
+        "ko": "누메노르에서 아르파라존에게, 발라들과의 전쟁을 부추기며",
+        "pt": "a Ar-Pharazôn, em Númenor, incitando-o à guerra contra os Valar",
+        "ru": "Ар-Фаразону в Нуменоре, подстрекая его к войне против валар",
+        "tr": "Númenor'da Ar-Pharazôn'a, onu Valar'a karşı savaşa kışkırtırken",
+        "zh": "对阿尔-法拉宗，于努门诺尔，怂恿他向维拉开战"
+      }
+    }
+  ]
+}

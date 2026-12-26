@@ -1,4 +1,4 @@
-![](fellbeast/1.jpg)
+![Frodo faces a Nazgûl on its fellbeast in ruined Osgiliath (film)](fellbeast/1.jpg)
 
 <53>The term "**Fellbeast**" refers to the flying creatures that the Nazgûl rode after being unhorsed at the Ford of Bruinen, in The Lord of the Rings.
 

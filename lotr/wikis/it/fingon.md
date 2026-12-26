@@ -1,4 +1,4 @@
-![](fingon/1.jpg)
+![Fingon il Valoroso con un rapace sulla mano guantata](fingon/1.jpg)
 
 <53>**Fingon** il "Valoroso" era un Elfo Noldorin, figlio maggiore di Fingolfin e fratello maggiore di Turgon, Aredhel e Argon.
 

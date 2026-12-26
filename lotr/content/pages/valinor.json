@@ -1,0 +1,227 @@
+{
+  "sentence": {
+    "en": "Valinor is the home of the Valar in the far West, the land for which Frodo's ship is bound; when a king of Men came to conquer it, the flat world was made round.",
+    "de": "Valinor, die Heimat der Valar im Fernen Westen, ist das Ziel von Frodos Schiff; als ein König der Menschen kam, um das Land zu erobern, wurde die flache Welt zur Kugel.",
+    "es": "Valinor es el hogar de los Valar en el Extremo Occidente, la tierra a la que se dirige el barco de Frodo; cuando un rey de los Hombres fue a conquistarla, el mundo plano se volvió redondo.",
+    "fr": "Valinor est la demeure des Valar dans l'Extrême Ouest, la terre vers laquelle vogue le navire de Frodon ; quand un roi des Hommes vint la conquérir, le monde, jusque-là plat, fut rendu rond.",
+    "it": "Valinor è la dimora dei Valar nell'Estremo Occidente, la terra a cui è diretta la nave di Frodo; quando un re degli Uomini venne a conquistarla, il mondo, allora piatto, fu reso rotondo.",
+    "ja": "ヴァリノールは、はるか西方にあるヴァラールの住まい、フロドの船が向かう地であり、かつて人間の王が征服に来たときには、平らな世界が丸く変えられた。",
+    "ko": "발리노르는 머나먼 서녘에 있는 발라들의 본향이자 프로도의 배가 향하는 땅으로, 인간의 왕이 이곳을 정복하러 오자 평평하던 세상이 둥글게 바뀌었다.",
+    "pt": "Valinor é o lar dos Valar no Extremo Oeste, a terra a que se destina o navio de Frodo; quando um rei dos homens foi conquistá-la, o mundo, antes plano, tornou-se redondo.",
+    "ru": "Валинор — обитель валар на Дальнем Западе, край, куда держит путь корабль Фродо; когда король людей явился его завоевать, плоский мир стал круглым.",
+    "tr": "Valinor, Valar'ın Uzak Batı'daki yurdu, Frodo'nun gemisinin yol aldığı diyardır; bir insan kralı onu fethetmeye gelince düz dünya yuvarlak kılındı.",
+    "zh": "维林诺是维拉在极西之地的家园，也是弗罗多所乘之船的归宿；曾有一位人类之王前来征服，平坦的世界从此变圆。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "In Aman, beyond the Great Sea",
+        "de": "In Aman, jenseits des Großen Meeres",
+        "es": "En Aman, más allá del Gran Mar",
+        "fr": "Aman, au-delà de la Grande Mer",
+        "it": "In Aman, oltre il Grande Mare",
+        "ja": "大海のかなたのアマン",
+        "ko": "대해 너머 아만",
+        "pt": "Em Aman, além do Grande Mar",
+        "ru": "Аман, за Великим морем",
+        "tr": "Büyük Deniz'in ötesindeki Aman",
+        "zh": "大海彼岸的阿门洲"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "The Valar and many of the Elves",
+        "de": "Die Valar und viele der Elben",
+        "es": "Los Valar y muchos de los Elfos",
+        "fr": "Les Valar et de nombreux Elfes",
+        "it": "I Valar e molti degli Elfi",
+        "ja": "ヴァラールと多くのエルフ",
+        "ko": "발라들과 많은 요정",
+        "pt": "Os Valar e muitos dos elfos",
+        "ru": "Валар и многие из эльфов",
+        "tr": "Valar ve elflerin birçoğu",
+        "zh": "维拉与众多精灵"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Manwë, king of the Valar",
+        "de": "Manwe, König der Valar",
+        "es": "Manwë, rey de los Valar",
+        "fr": "Manwë, roi des Valar",
+        "it": "Manwë, re dei Valar",
+        "ja": "ヴァラールの王マンウェ",
+        "ko": "발라들의 왕 만웨",
+        "pt": "Manwë, rei dos Valar",
+        "ru": "Манвэ, король валар",
+        "tr": "Valar'ın kralı Manwë",
+        "zh": "维拉之王曼威"
+      }
+    },
+    {
+      "label": "famousFor",
+      "wiki": "twoTreesOfValinor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "The Undying Lands, the Blessed Realm",
+        "de": "Unsterbliche Lande, Segensreich",
+        "es": "Tierras Imperecederas, Reino Bendecido",
+        "fr": "Terres Immortelles, Royaume Béni",
+        "it": "Terre Imperiture, Reame Beato",
+        "ja": "不死の国、至福の国",
+        "ko": "불사의 땅, 축복의 땅",
+        "pt": "Terras Imortais, Reino Abençoado",
+        "ru": "Бессмертные земли, Благословенный край",
+        "tr": "Ölümsüz Topraklar, Kutsanmış Diyar",
+        "zh": "不死之地、蒙福之地"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Valar leave ruined Almaren and raise the Pelóri to guard a new home in Aman",
+        "de": "Die Valar verlassen das zerstörte Almaren und türmen zum Schutz ihrer neuen Heimat in Aman die Pelóri auf",
+        "es": "Los Valar dejan la devastada Almaren y alzan las Pelóri para proteger su nuevo hogar en Aman",
+        "fr": "Les Valar quittent Almaren en ruine et dressent les Pelóri pour protéger leur nouvelle demeure en Aman",
+        "it": "I Valar lasciano Almaren in rovina e innalzano i monti Pelóri a difesa di una nuova dimora in Aman",
+        "ja": "ヴァラールが荒廃したアルマレンを去り、アマンの新たな住まいを守るためペローリを築く",
+        "ko": "발라들이 폐허가 된 알마렌을 떠나 아만에 새 터전을 잡고 이를 지킬 펠로리산맥을 세운다",
+        "pt": "Os Valar abandonam as ruínas de Almaren e erguem as Pelóri para proteger um novo lar em Aman",
+        "ru": "Валар покидают разрушенный Алмарен и воздвигают Пелори для защиты нового дома в Амане",
+        "tr": "Valar, yıkılan Almaren'den ayrılır ve Aman'daki yeni yurtlarını korumak için Pelóri'yi yükseltir",
+        "zh": "维拉离开已成废墟的阿尔玛仁，在阿门洲筑起佩罗瑞山脉，守护新家园"
+      }
+    },
+    {
+      "text": {
+        "en": "Yavanna sings the Two Trees, Telperion and Laurelin, out of a green mound near Valmar",
+        "de": "Yavanna singt die Zwei Bäume, Telperion und Laurelin, aus einem grünen Hügel bei Valmar hervor",
+        "es": "Yavanna hace brotar con su canto los Dos Árboles, Telperion y Laurelin, de un montículo verde cerca de Valmar",
+        "fr": "Par son chant, Yavanna fait naître les Deux Arbres, Telperion et Laurelin, d'un tertre vert près de Valmar",
+        "it": "Col suo canto Yavanna fa nascere i Due Alberi, Telperion e Laurelin, da un verde poggio presso Valmar",
+        "ja": "ヤヴァンナが歌い、ヴァルマールに近い緑の丘から二つの木テルペリオンとラウレリンを芽生えさせる",
+        "ko": "야반나가 노래로 발마르 인근 푸른 언덕에서 두 나무 텔페리온과 라우렐린을 돋아나게 한다",
+        "pt": "O canto de Yavanna faz brotar as Duas Árvores, Telperion e Laurelin, numa colina verde perto de Valmar",
+        "ru": "Песнь Йаванны взращивает на зелёном холме близ Валмара Два Древа — Тельперион и Лаурелин",
+        "tr": "Yavanna'nın şarkısıyla Valmar yakınındaki yeşil tepede İki Ağaç, Telperion ile Laurelin, boy verir",
+        "zh": "雅凡娜放声歌唱，双圣树泰尔佩瑞安与劳瑞林从维尔玛附近的青丘上破土而出"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar invite the Elves to Aman, and the Vanyar, the Noldor and many of the Teleri settle there",
+        "de": "Die Valar laden die Elben nach Aman ein, wo sich die Vanyar, die Noldor und viele der Teleri niederlassen",
+        "es": "Los Valar invitan a los Elfos a Aman, y allí se establecen los Vanyar, los Noldor y muchos de los Teleri",
+        "fr": "Les Valar invitent les Elfes en Aman ; les Vanyar, les Noldor et nombre de Teleri s'y établissent",
+        "it": "I Valar invitano gli Elfi in Aman, dove si stabiliscono i Vanyar, i Noldor e molti dei Teleri",
+        "ja": "ヴァラールがエルフをアマンに招き、ヴァンヤール、ノルドール、そしてテレリの多くが移り住む",
+        "ko": "발라들이 요정을 아만으로 초대하고, 바냐르와 놀도르, 많은 텔레리가 그곳에 정착한다",
+        "pt": "Os Valar convidam os elfos a Aman, e os Vanyar, os Noldor e muitos dos Teleri se estabelecem lá",
+        "ru": "Валар зовут эльфов в Аман, и там селятся ваньяр, нолдор и многие из телери",
+        "tr": "Valar elfleri Aman'a çağırır; Vanyar ve Noldor ile Teleri'nin birçoğu oraya yerleşir",
+        "zh": "维拉邀请精灵前往阿门洲，凡雅族、诺多族和许多泰勒瑞族在那里定居"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor and Ungoliant kill the Two Trees while the Valar hold a festival on Taniquetil",
+        "de": "Melkor und Ungolianth töten die Zwei Bäume, während die Valar auf dem Taniquetil ein Fest feiern",
+        "es": "Melkor y Ungoliant matan a los Dos Árboles mientras los Valar celebran una fiesta en Taniquetil",
+        "fr": "Melkor et Ungoliant tuent les Deux Arbres pendant que les Valar sont en fête sur le Taniquetil",
+        "it": "Melkor e Ungoliant uccidono i Due Alberi mentre i Valar sono in festa sul Taniquetil",
+        "ja": "ヴァラールがタニクウェティルで祝宴を開くさなか、メルコールとウンゴリアントが二つの木を枯らす",
+        "ko": "발라들이 타니퀘틸에서 축제를 벌이는 사이 멜코르와 웅골리안트가 두 나무를 죽인다",
+        "pt": "Melkor e Ungoliant matam as Duas Árvores enquanto os Valar celebram uma festa em Taniquetil",
+        "ru": "Мелькор и Унголиант губят Два Древа, пока валар празднуют на горе Таникветиль",
+        "tr": "Valar Taniquetil'de şenlik yaparken Melkor ile Ungoliant İki Ağaç'ı öldürür",
+        "zh": "维拉在塔尼魁提尔山上欢庆节日时，米尔寇与乌苟立安特毁灭双圣树"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor leads most of the Noldor into exile and takes the ships of the Teleri by force",
+        "de": "Feanor führt die meisten Noldor in die Verbannung und raubt den Teleri gewaltsam ihre Schiffe",
+        "es": "Fëanor conduce al exilio a la mayoría de los Noldor y toma por la fuerza los barcos de los Teleri",
+        "fr": "Fëanor entraîne la plupart des Noldor en exil et s'empare par la force des navires des Teleri",
+        "it": "Fëanor guida in esilio gran parte dei Noldor e prende con la forza le navi dei Teleri",
+        "ja": "フェアノールがノルドールの大半を率いて流謫の途につき、テレリの船を力ずくで奪う",
+        "ko": "페아노르가 놀도르 대부분을 이끌고 망명길에 오르며 텔레리의 배를 강제로 빼앗는다",
+        "pt": "Fëanor conduz a maioria dos Noldor ao exílio e toma à força os navios dos Teleri",
+        "ru": "Феанор уводит большую часть нолдор в изгнание и силой захватывает корабли телери",
+        "tr": "Fëanor, Noldor'un çoğunu sürgüne götürür ve Teleri'nin gemilerini zorla alır",
+        "zh": "费艾诺率领大部分诺多族踏上流亡之路，并强夺泰勒瑞族的船只"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil reaches Valinor with a Silmaril and begs the Valar for mercy on Elves and Men",
+        "de": "Earendil erreicht Valinor mit einem Silmaril und erfleht von den Valar Gnade für Elben und Menschen",
+        "es": "Eärendil llega a Valinor con un Silmaril y suplica a los Valar clemencia para Elfos y Hombres",
+        "fr": "Eärendil atteint Valinor avec un Silmaril et implore la pitié des Valar pour les Elfes et les Hommes",
+        "it": "Eärendil giunge a Valinor con un Silmaril e implora la pietà dei Valar per Elfi e Uomini",
+        "ja": "エアレンディルがシルマリルを携えてヴァリノールに至り、エルフと人間への慈悲をヴァラールに乞う",
+        "ko": "에아렌딜이 실마릴을 지니고 발리노르에 이르러 발라들에게 요정과 인간을 향한 자비를 간청한다",
+        "pt": "Eärendil chega a Valinor com uma Silmaril e suplica aos Valar misericórdia para elfos e homens",
+        "ru": "Эарендиль достигает Валинора с Сильмариллом и молит валар о милости к эльфам и людям",
+        "tr": "Eärendil bir Silmaril'le Valinor'a ulaşır ve Valar'dan elfler ile insanlar için merhamet diler",
+        "zh": "埃雅仁迪尔携一颗精灵宝钻抵达维林诺，恳求维拉怜悯精灵与人类"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "King Ar-Pharazôn lands in Aman, Númenor sinks, and the Undying Lands are lifted out of the world",
+        "de": "König Ar-Pharazôn landet in Aman, Númenor versinkt, und die Unsterblichen Lande werden der Welt entrückt",
+        "es": "El rey Ar-Pharazôn desembarca en Aman, Númenor se hunde y las Tierras Imperecederas son apartadas del mundo",
+        "fr": "Le roi Ar-Pharazôn débarque en Aman, Númenor sombre et les Terres Immortelles sont retirées du monde",
+        "it": "Re Ar-Pharazôn sbarca in Aman, Númenor s'inabissa e le Terre Imperiture sono sottratte al mondo",
+        "ja": "アル＝ファラゾーン王がアマンに上陸し、ヌーメノールは沈み、不死の国は世界の外へ移される",
+        "ko": "아르파라존 왕이 아만에 상륙하자 누메노르는 가라앉고 불사의 땅은 세상 밖으로 들어 올려진다",
+        "pt": "O rei Ar-Pharazôn desembarca em Aman, Númenor afunda, e as Terras Imortais são retiradas do mundo",
+        "ru": "Король Ар-Фаразон высаживается в Амане, Нуменор тонет, а Бессмертные земли покидают пределы мира",
+        "tr": "Kral Ar-Pharazôn Aman'a çıkar, Númenor batar ve Ölümsüz Topraklar dünyadan koparılıp alınır",
+        "zh": "阿尔-法拉宗王登陆阿门洲，努门诺尔沉没，不死之地被移出尘世"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Frodo sails into the West from the Grey Havens with Bilbo, Gandalf, Elrond and Galadriel",
+        "de": "Frodo segelt mit Bilbo, Gandalf, Elrond und Galadriel von den Grauen Anfurten in den Westen",
+        "es": "Frodo zarpa hacia el Oeste desde los Puertos Grises con Bilbo, Gandalf, Elrond y Galadriel",
+        "fr": "Frodon quitte les Havres Gris et fait voile vers l'Ouest avec Bilbon, Gandalf, Elrond et Galadriel",
+        "it": "Frodo salpa dai Porti Grigi verso l'Ovest con Bilbo, Gandalf, Elrond e Galadriel",
+        "ja": "フロドがビルボ、ガンダルフ、エルロンド、ガラドリエルとともに灰色港から西方へ船出する",
+        "ko": "프로도가 빌보, 간달프, 엘론드, 갈라드리엘과 함께 회색항구에서 배를 타고 서녘으로 떠난다",
+        "pt": "Frodo parte dos Portos Cinzentos para o Oeste com Bilbo, Gandalf, Elrond e Galadriel",
+        "ru": "Фродо уплывает из Серых Гаваней на Запад вместе с Бильбо, Гэндальфом, Элрондом и Галадриэлью",
+        "tr": "Frodo; Bilbo, Gandalf, Elrond ve Galadriel'le birlikte Gri Limanlar'dan Batı'ya yelken açar",
+        "zh": "弗罗多与比尔博、甘道夫、埃尔隆德和加拉德瑞尔一同从灰港启航，驶向西方"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Pippin in Minas Tirith, while a troll batters the gate",
+        "de": "zu Pippin in Minas Tirith, während ein Troll gegen das Tor hämmert",
+        "es": "a Pippin en Minas Tirith, mientras un troll golpea la puerta",
+        "fr": "à Pippin, à Minas Tirith, tandis qu'un Troll martèle la porte",
+        "it": "a Pipino a Minas Tirith, mentre un Troll tempesta di colpi la porta",
+        "ja": "トロルが門を打ち叩くさなか、ミナス・ティリスでピピンに",
+        "ko": "트롤이 성문을 두들겨 대는 미나스 티리스에서 피핀에게",
+        "pt": "a Pippin em Minas Tirith, enquanto um troll golpeia o portão",
+        "ru": "Пиппину в Минас Тирите, пока тролль ломится в ворота",
+        "tr": "Minas Tirith'te Pippin'e, bir trol kapıyı döverken",
+        "zh": "在米那斯提力斯对皮平说，食人妖正猛砸城门"
+      }
+    }
+  ]
+}

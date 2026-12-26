@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![O Portão Negro de Mordor, fechado, entre suas duas torres de vigia (filme)](battleOfTheBlackGate/1.jpg)
 
 > *"Devemos fazer de nós mesmos a isca, ainda que as mandíbulas dele se fechem sobre nós."*
 >> \- Gandalf, aos Capitães do Oeste, em O Retorno do Rei

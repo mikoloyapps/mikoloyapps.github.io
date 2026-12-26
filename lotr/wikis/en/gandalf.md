@@ -1,4 +1,4 @@
-![](gandalf/1.jpg)
+![Gandalf the Grey with his pointed hat and wooden staff](gandalf/1.jpg)
 
 <53>**Gandalf the Grey**, later known as **Gandalf the White**, and originally named **Olórin**, was an Istar (Wizard), dispatched to Middle-earth in the Third Age to combat the threat of Sauron. He joined Thorin II Oakenshield and his company to reclaim the Lonely Mountain from Smaug, helped form the Fellowship of the Ring to destroy the One Ring, and led the Free Peoples in the final campaign of the War of the Ring.
 
@@ -69,7 +69,7 @@
 
 ## *Leading the company*
 
-![](gandalf/0.jpg)
+![Gandalf the Grey looks out from under his wide-brimmed hat (film)](gandalf/0.jpg)
 
 <53>Feeling that a Hobbit should be involved, Gandalf remembered Bilbo Baggins. At first he found only Holman Greenhand as Bilbo had left on the occasion of the Elven new year, something that persuaded Gandalf that Bilbo was the right person for the job. He visited Bilbo later, bringing along the kinsmen of Thorin. In the end, Gandalf convinced the reluctant Baggins to become a burglar for Thorin. Gandalf then accompanied Thorin and Company to Rivendell. During the journey Gandalf was instrumental in saving the travellers' lives from several calamities. He saved them from a trio of Stone-trolls, and later obtained the legendary sword Glamdring from their Troll-hoard; Gandalf bore it thenceforth.
 
@@ -235,7 +235,7 @@
 
 <53>Yet Sauron himself became the victim of Gandalf's trap. Unbeknownst to all, Frodo and Sam had succeeded in scaling Mount Doom and even as the Battle of the Black Gate began Frodo stood at the Cracks of Doom. But the power and lure of the Ring finally overcame his will and he placed the Ring upon his finger, claiming it as his own. Immediately the Nazgûl were summoned by their lord, as he in terror realised his blunder: his enemies intended to destroy his Ring.
 
-![](gandalf/22.jpg)
+![An Eagle comes for Frodo and Sam on the slopes of Mount Doom](gandalf/22.jpg)
 
 #### Gandalf with Gwaihir rescues Frodo and Sam
 
@@ -286,7 +286,7 @@
 
 ---
 
-![](gandalf/25.jpg)
+![Gandalf the Grey smoking his long-stemmed pipe (film)](gandalf/25.jpg)
 
 <53>Gandalf is often described in The Lord of the Rings as quick to anger, and equally quick to laugh. His deep wisdom and compassion clearly derived from the patience he learned in Valinor, just as his care for all creatures of good will must have come from his strong sense of pity for the weak. Both his patience and sense of pity were revealed again and again, extending even to the servants of his enemies.
 

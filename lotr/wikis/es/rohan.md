@@ -1,4 +1,4 @@
-![](rohan/1.jpg)
+![Jinetes de Rohan con largas lanzas avanzan por un valle entre montañas](rohan/1.jpg)
 
 > *"¿Dónde están ahora el caballo y el caballero? ¿Dónde está el cuerno que sonaba?"*
 >> \- Aragorn, a sus compañeros ante Edoras, en Las dos torres
@@ -82,7 +82,7 @@
 # Los Rohirrim
 ---
 
-![](rohan/8.jpg)
+![Jinetes con largas lanzas y estandartes verdes en la llanura](rohan/8.jpg)
 
 #### Jinetes con largas lanzas y estandartes verdes en las llanuras
 
@@ -106,7 +106,7 @@
 # En las películas
 ---
 
-![](battleOfTheHornburg/1.jpg)
+![Los Uruk-hai suben con escalas al Muro del Bajo en el asalto nocturno (película)](battleOfTheHornburg/1.jpg)
 
 #### Cuernavilla y el Muro del Bajo bajo la lluvia (película)
 

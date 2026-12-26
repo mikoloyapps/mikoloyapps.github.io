@@ -1,4 +1,4 @@
-![](merry/1.jpg)
+![Merry com o elmo de Rohan, a capa élfica e o broche em forma de folha (filme)](merry/1.jpg)
 
 > *"Não quero me separar do senhor desta maneira, Théoden Rei."*
 >> \- Merry, ao Rei Théoden, no Templo da Colina, em O Retorno do Rei
@@ -82,7 +82,7 @@
 
 <53>Merry casou-se com Estella Bolger, irmã de Fredegar, e tornou-se Mestre da Terra dos Buques no ano 1432 do calendário do Condado, treze anos depois da guerra. Também se fez erudito. Escreveu Registro das Ervas do Condado, que conta a história da erva-de-fumo, justamente o assunto que um dia começara a explicar a Théoden, e estudou os calendários e o parentesco entre antigas palavras do Condado e a língua de Rohan. Todos os anos, em 2 de novembro, sua trompa era tocada ao pôr do sol na Terra dos Buques, e seguiam-se fogueiras e banquetes.
 
-![](gondor/1.jpg)
+![Muralhas e torres brancas de Minas Tirith acima dos Campos de Pelennor (filme)](gondor/1.jpg)
 
 #### Minas Tirith, onde Merry e Pippin encontraram sua última morada
 

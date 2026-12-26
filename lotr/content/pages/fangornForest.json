@@ -1,0 +1,216 @@
+{
+  "sentence": {
+    "en": "Fangorn Forest was the last home of the Ents; Saruman fed its trees to his furnaces until the wood rose and took his fortress and his army within three days.",
+    "de": "Der Fangorn-Wald war die letzte Heimat der Ents; Saruman verfeuerte seine Bäume, bis der Wald sich erhob und ihm binnen drei Tagen Festung und Heer nahm.",
+    "es": "El Bosque de Fangorn fue el último hogar de los Ents; Saruman alimentó sus hornos con aquellos árboles hasta que el bosque se alzó y en tres días le arrebató la fortaleza y el ejército.",
+    "fr": "Dernière demeure des Ents, la Forêt de Fangorn vit ses arbres nourrir les fournaises de Saroumane, puis se souleva et lui prit en trois jours sa forteresse et son armée.",
+    "it": "La Foresta di Fangorn fu l'ultima dimora degli Ent: Saruman ne diede gli alberi in pasto alle sue fornaci, finché il bosco insorse e in tre giorni gli tolse fortezza ed esercito.",
+    "ja": "ファンゴルンの森はエントに残された最後の住処であり、その木々を炉にくべ続けたサルマンは、ついに立ち上がった森に、わずか三日で砦も軍勢も奪われた。",
+    "ko": "엔트의 마지막 보금자리 팡고른숲은 사루만이 그 나무를 베어 용광로에 처넣자 마침내 떨쳐 일어나, 사흘 만에 그의 요새와 군대를 무너뜨렸다.",
+    "pt": "A Floresta de Fangorn foi o último lar dos Ents; Saruman alimentou suas fornalhas com as árvores dela, até que a mata se ergueu e, em três dias, lhe tomou a fortaleza e o exército.",
+    "ru": "Фангорн — последний приют энтов: Саруман скармливал его деревья своим печам, пока лес не поднялся и за три дня не лишил его и крепости, и войска.",
+    "tr": "Entlerin son yurdu Fangorn Ormanı'nın ağaçları Saruman'ın ocaklarını besledi; ta ki orman ayaklanıp üç gün içinde onun hem kalesini hem ordusunu elinden alana dek.",
+    "zh": "范贡森林是恩特最后的家园；萨茹曼不断砍伐林木填进熔炉，终于激得森林奋起，三天之内便攻陷了他的要塞，葬送了他的大军。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Foot of the Misty Mountains, by Rohan",
+        "de": "Am Fuß des Nebelgebirges, bei Rohan",
+        "es": "Entre las Montañas Nubladas y Rohan",
+        "fr": "Pied des Monts Brumeux, près du Rohan",
+        "it": "Sotto le Montagne Nebbiose, presso Rohan",
+        "ja": "霧ふり山脈の麓、ローハンに隣接",
+        "ko": "안개산맥 기슭, 로한 접경",
+        "pt": "Junto a Rohan, sob as Montanhas Sombrias",
+        "ru": "Подножие Мглистых гор, близ Рохана",
+        "tr": "Dumanlı Dağlar'ın eteği, Rohan sınırı",
+        "zh": "迷雾山脉脚下，毗邻洛汗"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Ents and Huorns",
+        "de": "Ents und Huorns",
+        "es": "Ents y Ucornos",
+        "fr": "Ents et Huorns",
+        "it": "Ent e Ucorni",
+        "ja": "エントとフオルン",
+        "ko": "엔트와 후오른",
+        "pt": "Ents e Huorns",
+        "ru": "Энты и хуорны",
+        "tr": "Entler ve huornlar",
+        "zh": "恩特与胡奥恩"
+      },
+      "wiki": "ents"
+    },
+    {
+      "label": "keeper",
+      "wiki": "treebeard"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Eastern end of a far greater wood",
+        "de": "Ostende eines weit größeren Waldes",
+        "es": "Extremo este de un bosque mucho mayor",
+        "fr": "Extrémité est d'un bois bien plus vaste",
+        "it": "Lembo orientale d'un bosco ben più vasto",
+        "ja": "はるかに広大な森の東端",
+        "ko": "훨씬 더 컸던 숲의 동쪽 끝자락",
+        "pt": "Extremo leste de uma mata bem maior",
+        "ru": "Восточная окраина куда большего леса",
+        "tr": "Çok daha büyük bir ormanın doğu ucu",
+        "zh": "一片辽阔得多的森林的东端"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Entwood, among the Rohirrim",
+        "de": "Entwald (bei den Rohirrim)",
+        "es": "Bosque de los Ents, entre los Rohirrim",
+        "fr": "Bois des Ents, chez les Rohirrim",
+        "it": "Bosco degli Ent, per i Rohirrim",
+        "ja": "エント森（ロヒアリムの呼称）",
+        "ko": "엔트숲(로히림이 부르는 이름)",
+        "pt": "Floresta dos Ents, entre os Rohirrim",
+        "ru": "Энтвальд — у рохиррим",
+        "tr": "Entormanı (Rohirrim arasında)",
+        "zh": "恩特森林（洛希尔人的叫法）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Númenórean axes and Sauron's war destroy most of the great wood that Fangorn once belonged to",
+        "de": "Númenórische Äxte und Saurons Krieg vernichten den Großteil des großen Waldes, zu dem Fangorn einst gehörte",
+        "es": "Las hachas númenóreanas y la guerra de Sauron arrasan casi todo el gran bosque del que Fangorn era parte",
+        "fr": "Les haches númenóréennes et la guerre de Sauron rasent presque tout le grand bois dont Fangorn faisait partie",
+        "it": "Le asce númenóreane e la guerra di Sauron distruggono gran parte dell'immensa selva cui apparteneva Fangorn",
+        "ja": "かつてファンゴルンもその一部だった大森林の大半が、ヌーメノール人の斧とサウロンの戦争で失われる",
+        "ko": "누메노르인의 도끼와 사우론의 전쟁으로 팡고른이 속했던 대삼림이 대부분 사라진다",
+        "pt": "Machados númenorianos e a guerra de Sauron destroem quase toda a grande floresta de que Fangorn fazia parte",
+        "ru": "Топоры нуменорцев и война Саурона губят большую часть великого леса, частью которого некогда был Фангорн",
+        "tr": "Númenorluların baltaları ve Sauron'un savaşı, Fangorn'un da parçası olduğu büyük ormanın çoğunu yok eder",
+        "zh": "努门诺尔人的斧头与索隆的战火，毁去范贡昔日所属的那片大森林的大半"
+      }
+    },
+    {
+      "text": {
+        "en": "Saruman's Orcs fell trees in Fangorn for the fires of Isengard and leave others to rot",
+        "de": "Sarumans Orks fällen in Fangorn Bäume für die Feuer von Isengart und lassen andere einfach verrotten",
+        "es": "Los orcos de Saruman talan árboles en Fangorn para los fuegos de Isengard y dejan pudrirse otros",
+        "fr": "Pour les feux de l'Isengard, les Orques de Saroumane abattent des arbres à Fangorn et en laissent pourrir",
+        "it": "Gli Orchi di Saruman abbattono alberi a Fangorn per i fuochi di Isengard e altri li lasciano a marcire",
+        "ja": "サルマンのオークがアイゼンガルドの火にくべるためファンゴルンの木を伐り、一部は朽ちるまま打ち捨てる",
+        "ko": "사루만의 오르크들이 아이센가드의 불을 때려고 팡고른의 나무를 베고, 일부는 썩게 버려둔다",
+        "pt": "Os orcs de Saruman derrubam árvores em Fangorn para os fogos de Isengard e deixam outras apodrecendo",
+        "ru": "Орки Сарумана рубят деревья Фангорна для печей Изенгарда, а иные бросают гнить",
+        "tr": "Saruman'ın orkları Isengard'ın ateşleri için Fangorn'da ağaç keser, kimini de çürümeye bırakır",
+        "zh": "萨茹曼的奥克在范贡伐木，供艾森加德的炉火之用，另一些树砍倒后便任其腐烂"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry and Pippin escape the Orcs into the forest and meet Treebeard on a rocky shelf",
+        "de": "Merry und Pippin entkommen den Orks in den Wald und begegnen auf einem Felsabsatz Baumbart",
+        "es": "Merry y Pippin huyen de los orcos, se internan en el bosque y encuentran a Bárbol en una repisa rocosa",
+        "fr": "Merry et Pippin échappent aux Orques, gagnent la forêt et rencontrent Sylvebarbe sur une corniche rocheuse",
+        "it": "Merry e Pipino, in fuga dagli Orchi, entrano nella foresta e incontrano Barbalbero su un ripiano di roccia",
+        "ja": "メリーとピピンがオークから逃れて森に入り、岩棚で木の鬚（きのひげ）に出会う",
+        "ko": "메리와 피핀이 오르크에게서 벗어나 숲으로 달아나고, 바위 턱에서 나무수염을 만난다",
+        "pt": "Merry e Pippin escapam dos orcs, entram na floresta e encontram Barbárvore numa saliência rochosa",
+        "ru": "Мерри и Пиппин спасаются от орков в лесу и на скалистом уступе встречают Древоборода",
+        "tr": "Merry ile Pippin orklardan kaçıp ormana sığınır ve bir kaya sekisinde Ağaçsakal'la karşılaşır",
+        "zh": "梅里和皮平从奥克手中逃进森林，在一处岩石平台上遇见树须"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn, Legolas and Gimli find Gandalf alive among the trees, clad in white",
+        "de": "Aragorn, Legolas und Gimli finden unter den Bäumen Gandalf wieder, lebendig und in Weiß gekleidet",
+        "es": "Aragorn, Legolas y Gimli encuentran entre los árboles a Gandalf, vivo y vestido de blanco",
+        "fr": "Aragorn, Legolas et Gimli retrouvent parmi les arbres Gandalf, vivant et vêtu de blanc",
+        "it": "Aragorn, Legolas e Gimli ritrovano Gandalf tra gli alberi, vivo e vestito di bianco",
+        "ja": "アラゴルン、レゴラス、ギムリが、生きて白衣をまとったガンダルフを木々の間で見いだす",
+        "ko": "아라고른과 레골라스, 김리가 숲속에서 흰옷을 입고 살아 있는 간달프를 만난다",
+        "pt": "Aragorn, Legolas e Gimli encontram Gandalf vivo entre as árvores, vestido de branco",
+        "ru": "Арагорн, Леголас и Гимли встречают среди деревьев живого Гэндальфа, облачённого в белое",
+        "tr": "Aragorn, Legolas ve Gimli, Gandalf'ı ağaçların arasında, beyazlara bürünmüş halde hayatta bulur",
+        "zh": "阿拉贡、莱戈拉斯和吉姆利在林中发现甘道夫还活着，一身白衣"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "After a three-day Entmoot, the Ents march on Isengard and tear down its ring wall",
+        "de": "Nach dreitägigem Entthing ziehen die Ents gegen Isengart und reißen den Ringwall nieder",
+        "es": "Tras los tres días de la Cámara de los Ents, estos marchan sobre Isengard y derriban su muralla circular",
+        "fr": "Après trois jours de Chambre des Ents, les Ents marchent sur l'Isengard et abattent son mur d'enceinte",
+        "it": "Dopo un'Entaconsulta di tre giorni, gli Ent marciano su Isengard e ne abbattono la cinta di mura",
+        "ja": "三日にわたるエントの寄合の末、エントがアイゼンガルドに進軍し、環状の城壁を打ち壊す",
+        "ko": "사흘에 걸친 엔트뭇 끝에 엔트들이 아이센가드로 진군해 원형 성벽을 허문다",
+        "pt": "Após um Entebate de três dias, os Ents marcham sobre Isengard e derrubam sua muralha circular",
+        "ru": "После трёхдневного Энтмута энты идут на Изенгард и сокрушают кольцо его стен",
+        "tr": "Üç gün süren Ent Meclisi'nin ardından entler Isengard'a yürür ve çevresindeki surları yıkar",
+        "zh": "恩特大会历时三天，会后恩特进军艾森加德，拆毁环形围墙"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Huorns swallow Saruman's fleeing Orcs in the valley of Helm's Deep",
+        "de": "Die Huorns verschlingen Sarumans fliehende Orks im Tal von Helms Klamm",
+        "es": "Los Ucornos engullen en el valle del Abismo de Helm a los orcos de Saruman que huyen",
+        "fr": "Les Huorns engloutissent les Orques de Saroumane en fuite dans la vallée du Gouffre de Helm",
+        "it": "Nella valle del Fosso di Helm gli Ucorni inghiottono gli Orchi di Saruman in fuga",
+        "ja": "ヘルム峡谷の谷間で、敗走するサルマンのオークをフオルンが呑み込む",
+        "ko": "후오른들이 헬름협곡 골짜기에서 달아나는 사루만의 오르크들을 집어삼킨다",
+        "pt": "Os Huorns engolem os orcs de Saruman que fogem pelo vale do Abismo de Helm",
+        "ru": "В долине Хельмовой Пади хуорны поглощают бегущих орков Сарумана",
+        "tr": "Huornlar, Saruman'ın kaçan orklarını Miğfer Dibi vadisinde yutar",
+        "zh": "胡奥恩在海尔姆深谷的山谷中吞没萨茹曼溃逃的奥克"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "King Aragorn gives Treebeard the valley of Isengard and leaves the forest free to spread west",
+        "de": "König Aragorn überlässt Baumbart das Tal von Isengart; der Wald darf sich frei nach Westen ausbreiten",
+        "es": "El rey Aragorn concede a Bárbol el valle de Isengard y deja que el bosque se extienda libre hacia el oeste",
+        "fr": "Le roi Aragorn donne à Sylvebarbe la vallée de l'Isengard et laisse la forêt libre de s'étendre vers l'ouest",
+        "it": "Re Aragorn dona a Barbalbero la valle di Isengard e lascia la foresta libera di estendersi a ovest",
+        "ja": "アラゴルン王が木の鬚にアイゼンガルドの谷を与え、森が西へ自由に広がることを認める",
+        "ko": "아라고른 왕이 나무수염에게 아이센가드 골짜기를 주고, 숲이 서쪽으로 마음껏 뻗어 나가게 한다",
+        "pt": "O Rei Aragorn dá a Barbárvore o vale de Isengard e deixa a floresta livre para avançar rumo ao oeste",
+        "ru": "Король Арагорн дарит Древобороду долину Изенгарда и позволяет лесу свободно разрастаться на запад",
+        "tr": "Kral Aragorn, Isengard vadisini Ağaçsakal'a verir, ormanı da batıya doğru yayılmakta serbest bırakır",
+        "zh": "阿拉贡王将艾森加德的山谷赠予树须，并任由森林向西自由扩展"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "legolas",
+      "occasion": {
+        "en": "to Aragorn and Gimli under the eaves of the forest",
+        "de": "zu Aragorn und Gimli am Saum des Waldes",
+        "es": "a Aragorn y Gimli, en la linde del bosque",
+        "fr": "à Aragorn et Gimli, à l'orée de la forêt",
+        "it": "ad Aragorn e Gimli, al limitare della foresta",
+        "ja": "森の外れで、アラゴルンとギムリに",
+        "ko": "숲 언저리에서 아라고른과 김리에게",
+        "pt": "a Aragorn e Gimli, sob as primeiras árvores da floresta",
+        "ru": "Арагорну и Гимли, на опушке леса",
+        "tr": "ormanın kıyısındaki ağaçların altında, Aragorn ile Gimli'ye",
+        "zh": "在森林边缘的树下，对阿拉贡和吉姆利说"
+      }
+    }
+  ]
+}

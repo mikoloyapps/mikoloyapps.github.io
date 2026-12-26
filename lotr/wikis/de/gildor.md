@@ -1,4 +1,4 @@
-![](gildor/1.jpg)
+![Gildor Inglorion nachts im Wald](gildor/1.jpg)
 
 > *„Mut findet sich an unerwarteten Orten.“* 
 >> \- Gildor zu Frodo

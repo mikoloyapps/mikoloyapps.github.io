@@ -1,4 +1,4 @@
-![](silmarils/1.jpg)
+![Die drei Silmaril, erstrahlend im Licht der Zwei Bäume](silmarils/1.jpg)
 
 > *„... wenn ich sie zerbrechen muss, so zerbreche ich mein Herz ...“*
 >> \- Feanor zu den Valar, im „Silmarillion“
@@ -75,7 +75,7 @@
 
 <53>Der Krieg des Zorns brach Morgoths Macht und ließ den größten Teil Beleriands im Meer versinken, jenes Landes, in dem sich all dies zugetragen hatte. Eonwe, der das Heer der Valar anführte, nahm die beiden anderen Silmaril aus der Krone. Maedhros und Maglor, die einzigen noch lebenden Brüder, forderten sie, und Eonwe entgegnete, durch ihre Verbrechen sei ihr Anrecht erloschen. Maglor wollte sich dem Urteil unterwerfen. Maedhros wandte ein, der Eid würde sie auch dann binden, wenn die Valar Nein sagten, und so töteten sie nachts die Wachen und nahmen jeder ein Juwel an sich.
 
-![](maglor/1.jpg)
+![Maglor spielt am Meer die Harfe und beklagt den Verlust des Silmaril](maglor/1.jpg)
 
 #### Maglor mit seiner Harfe am Meer
 

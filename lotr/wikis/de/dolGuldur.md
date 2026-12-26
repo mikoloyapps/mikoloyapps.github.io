@@ -1,4 +1,4 @@
-![](dolGuldur/1.jpg)
+![Die verfallene Festung Dol Guldur auf ihrem Hügel im Düsterwald (Film)](dolGuldur/1.jpg)
 
 > *„Wir fürchten, dass es jetzt wieder bewohnt ist, und zwar mit siebenfacher Macht.“*
 >> \- Haldir im Gespräch mit Frodo in „Die Gefährten“

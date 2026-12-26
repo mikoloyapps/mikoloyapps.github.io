@@ -1,4 +1,4 @@
-![](eowyn/1.jpg)
+![Éowyn sorri, com um diadema dourado de flores nos cabelos (filme)](eowyn/1.jpg)
 
 > *"Mas não sou um homem vivo! Você está olhando para uma mulher."*
 >> \- Éowyn, ao Rei dos Bruxos, nos Campos de Pelennor, em O Retorno do Rei

@@ -1,0 +1,215 @@
+{
+  "sentence": {
+    "en": "Weathertop is the hill east of Bree where the Witch-king's army burned a royal tower, and where he returned sixteen centuries later to stab Frodo Baggins.",
+    "de": "Die Wetterspitze ist der Hügel östlich von Bree, auf dem das Heer des Hexenkönigs einen Königsturm niederbrannte und er selbst sechzehn Jahrhunderte später Frodo Beutlin niederstach.",
+    "es": "La Cima de los Vientos es la colina al este de Bree donde el ejército del Rey Brujo quemó una torre real y adonde él volvió dieciséis siglos después para apuñalar a Frodo Bolsón.",
+    "fr": "À l'est de Bree se dresse le Mont Venteux, où l'armée du Roi-Sorcier brûla une tour royale et où lui-même revint, seize siècles plus tard, poignarder Frodon Sacquet.",
+    "it": "Colle Vento è l'altura a est di Brea dove l'esercito del Re Stregone incendiò una torre regale e dove lui stesso, sedici secoli dopo, tornò per pugnalare Frodo Baggins.",
+    "ja": "風見が丘はブリー村の東にある丘で、かつて魔王の軍勢が王家の塔を焼き払い、千六百年の時を経て舞い戻った魔王がフロド・バギンズを刺した地である。",
+    "ko": "브리 동쪽의 언덕 바람마루는 마술사왕의 군대가 왕의 탑을 불태운 곳이자, 천육백 년 뒤 그가 돌아와 골목쟁이네 프로도를 칼로 찌른 곳이다.",
+    "pt": "O Topo do Vento é a colina a leste de Bri onde o exército do Rei dos Bruxos queimou uma torre real e aonde ele voltou, dezesseis séculos depois, para apunhalar Frodo Bolseiro.",
+    "ru": "Заверть — холм к востоку от Бри, где войско Короля-чародея сожгло королевскую башню и куда он сам вернулся шестнадцать веков спустя, чтобы ранить кинжалом Фродо Бэггинса.",
+    "tr": "Fırtınabaşı, Cadı Kral'ın ordusunun bir kraliyet kulesini yaktığı, on altı yüzyıl sonra da kendisinin dönüp Frodo Baggins'i bıçakladığı, Bree'nin doğusundaki tepedir.",
+    "zh": "风云顶是布理以东的一座山丘，巫王的大军曾在此焚毁王家塔楼；十六个世纪后，他重返此地，刺伤了弗罗多·巴金斯。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The wounding of Frodo",
+        "de": "Frodos Verwundung",
+        "es": "La herida de Frodo",
+        "fr": "La blessure de Frodon",
+        "it": "Il ferimento di Frodo",
+        "ja": "フロドの負傷",
+        "ko": "프로도의 부상",
+        "pt": "O ferimento de Frodo",
+        "ru": "Ранение Фродо",
+        "tr": "Frodo'nun yaralanması",
+        "zh": "弗罗多在此受伤"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "East of Bree, above the great East Road",
+        "de": "Über der Oststraße, östlich von Bree",
+        "es": "Este de Bree, sobre el Camino del Este",
+        "fr": "Est de Bree, dominant la Route de l'Est",
+        "it": "A est di Brea, sopra la Grande Via Est",
+        "ja": "ブリー村の東、東街道を見下ろす地",
+        "ko": "브리 동쪽, 동부대로 위",
+        "pt": "A leste de Bri, acima da Estrada Leste",
+        "ru": "К востоку от Бри, над Восточным трактом",
+        "tr": "Bree'nin doğusu, Doğu Yolu'nun yukarısı",
+        "zh": "布理以东，俯临东大道"
+      },
+      "wiki": "bree"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Amon Sûl, Hill of the Wind",
+        "de": "Amon Sûl, Hügel des Windes",
+        "es": "Amon Sûl, Colina del Viento",
+        "fr": "Amon Sûl, la Colline du Vent",
+        "it": "Amon Sûl, Colle del Vento",
+        "ja": "アモン・スール、風の丘",
+        "ko": "아몬 술, 바람의 언덕",
+        "pt": "Amon Sûl, Colina do Vento",
+        "ru": "Амон Сул, холм Ветра",
+        "tr": "Amon Sûl, Rüzgâr Tepesi",
+        "zh": "阿蒙苏尔，风之丘"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "The kings of Arnor, then of Arthedain",
+        "de": "Könige von Arnor, dann von Arthedain",
+        "es": "Reyes de Arnor, luego de Arthedain",
+        "fr": "Les rois d'Arnor, puis d'Arthedain",
+        "it": "I re di Arnor, poi di Arthedain",
+        "ja": "アルノール、のちにアルセダインの諸王",
+        "ko": "아르노르 왕, 이후 아르세다인 왕",
+        "pt": "Reis de Arnor e, depois, de Arthedain",
+        "ru": "Короли Арнора, затем Артедайна",
+        "tr": "Önce Arnor, sonra Arthedain kralları",
+        "zh": "先为阿尔诺诸王，后为阿塞丹诸王"
+      }
+    },
+    {
+      "label": "destroyed",
+      "text": {
+        "en": "The tower, burned by Angmar in TA 1409",
+        "de": "Der Turm, 1409 D. Z. durch Angmars Feuer",
+        "es": "Torre quemada por Angmar en 1409 T. E.",
+        "fr": "Tour brûlée par Angmar en T.A. 1409",
+        "it": "La torre, arsa da Angmar nel 1409 T.E.",
+        "ja": "第三紀1409年、アングマールが塔を焼く",
+        "ko": "제3시대 1409년 앙그마르가 불태움",
+        "pt": "Torre queimada por Angmar em 1409 T.E.",
+        "ru": "Башню сжёг Ангмар в 1409 г. Т. Э.",
+        "tr": "Kulenin Angmar'ca yakılışı, Ü.Ç. 1409",
+        "zh": "塔楼于第三纪元1409年被安格玛焚毁"
+      },
+      "wiki": "witchKing"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Elendil waits at Amon Sûl for Gil-galad before the two march against Sauron",
+        "de": "Elendil wartet am Amon Sûl auf Gil-galad, ehe beide gegen Sauron ziehen",
+        "es": "Elendil espera a Gil-galad en Amon Sûl antes de que ambos marchen contra Sauron",
+        "fr": "À Amon Sûl, Elendil attend Gil-galad avant de marcher avec lui contre Sauron",
+        "it": "Elendil attende Gil-galad ad Amon Sûl prima di marciare con lui contro Sauron",
+        "ja": "エレンディルが、ともにサウロンへ進軍するギル＝ガラドをアモン・スールで待つ",
+        "ko": "엘렌딜이 사우론을 치러 함께 진군하기에 앞서 아몬 술에서 길갈라드를 기다린다",
+        "pt": "Elendil espera Gil-galad em Amon Sûl antes de os dois marcharem contra Sauron",
+        "ru": "Элендил ждёт на Амон Суле Гил-галада, чтобы вместе выступить против Саурона",
+        "tr": "Elendil, Sauron'un üzerine birlikte yürümeden önce Amon Sûl tepesinde Gil-galad'ı bekler",
+        "zh": "埃兰迪尔在阿蒙苏尔等候吉尔-加拉德，随后两人一同进军讨伐索隆"
+      }
+    },
+    {
+      "when": "TA 861",
+      "text": {
+        "en": "Arnor is divided, and three rival kingdoms now meet near Weathertop",
+        "de": "Arnor wird geteilt, und nahe der Wetterspitze stoßen nun drei rivalisierende Königreiche aneinander",
+        "es": "Arnor se divide, y tres reinos rivales confluyen ahora cerca de la Cima de los Vientos",
+        "fr": "L'Arnor est divisé, et trois royaumes rivaux se touchent désormais près du Mont Venteux",
+        "it": "Arnor si divide, e tre regni rivali confinano ormai nei pressi di Colle Vento",
+        "ja": "アルノールが分裂し、競い合う三つの王国が風見が丘の近くで境を接する",
+        "ko": "아르노르가 분열되어 서로 다투는 세 왕국의 경계가 바람마루 부근에서 맞닿는다",
+        "pt": "Arnor se divide, e três reinos rivais passam a fazer fronteira perto do Topo do Vento",
+        "ru": "Арнор разделён, и близ Заверти теперь сходятся границы трёх враждующих королевств",
+        "tr": "Arnor bölünür; artık üç rakip krallığın sınırları Fırtınabaşı yakınında birleşir",
+        "zh": "阿尔诺一分为三，三个相互争雄的王国在风云顶附近接壤"
+      }
+    },
+    {
+      "when": "TA 1409",
+      "text": {
+        "en": "A host from Angmar kills King Arveleg I and burns the tower of Amon Sûl",
+        "de": "Ein Heer aus Angmar tötet König Arveleg I. und brennt den Turm auf dem Amon Sûl nieder",
+        "es": "Una hueste de Angmar mata al rey Arveleg I y quema la torre de Amon Sûl",
+        "fr": "Une armée d'Angmar tue le roi Arveleg Ier et brûle la tour d'Amon Sûl",
+        "it": "Un esercito di Angmar uccide re Arveleg I e incendia la torre di Amon Sûl",
+        "ja": "アングマールの軍勢がアルヴェレグ一世を討ち、アモン・スールの塔を焼き払う",
+        "ko": "앙그마르의 군대가 국왕 아르벨레그 1세를 죽이고 아몬 술의 탑을 불태운다",
+        "pt": "Um exército de Angmar mata o Rei Arveleg I e queima a torre de Amon Sûl",
+        "ru": "Войско Ангмара убивает короля Арвелега I и сжигает башню Амон Сул",
+        "tr": "Angmar'dan gelen bir ordu Kral I. Arveleg'i öldürür ve Amon Sûl kulesini yakar",
+        "zh": "安格玛大军杀死国王阿维烈格一世，焚毁阿蒙苏尔的塔楼"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gandalf holds off the Ringwraiths on Weathertop all night with light and flame",
+        "de": "Gandalf wehrt auf der Wetterspitze die ganze Nacht lang die Ringgeister mit Licht und Flammen ab",
+        "es": "Gandalf resiste toda la noche a los Espectros del Anillo en la Cima de los Vientos con luz y llamas",
+        "fr": "Au Mont Venteux, Gandalf repousse toute la nuit les Spectres de l'Anneau par la lumière et la flamme",
+        "it": "Su Colle Vento Gandalf tiene testa per tutta la notte agli Spettri dell'Anello con luce e fiamme",
+        "ja": "ガンダルフが風見が丘で光と炎を放ち、指輪の幽鬼を相手に一夜を持ちこたえる",
+        "ko": "간달프가 바람마루에서 빛과 불꽃으로 밤새 반지악령들을 막아 낸다",
+        "pt": "Gandalf resiste aos Espectros do Anel no Topo do Vento a noite inteira, com luz e chamas",
+        "ru": "Гэндальф всю ночь отбивается на Заверти от призраков Кольца светом и пламенем",
+        "tr": "Gandalf, Fırtınabaşı'nda bütün gece ışık ve alevle Yüzüktayflarına karşı koyar",
+        "zh": "甘道夫在风云顶上以光与火彻夜抵挡戒灵"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Witch-king stabs Frodo with a Morgul-knife in the dell below the summit",
+        "de": "Der Hexenkönig verwundet Frodo in der Mulde unterhalb des Gipfels mit einem Morgul-Messer",
+        "es": "El Rey Brujo hiere a Frodo con un puñal de Morgul en la hondonada que hay bajo la cumbre",
+        "fr": "Le Roi-Sorcier frappe Frodon d'un Poignard de Morgul dans le vallon, sous le sommet",
+        "it": "Il Re Stregone ferisce Frodo con un Pugnale Morgul nella conca sotto la cima",
+        "ja": "頂の下の窪地で、魔王がフロドをモルグルの短剣で刺す",
+        "ko": "마술사왕이 꼭대기 아래 작은 골짜기에서 모르굴 칼로 프로도를 찌른다",
+        "pt": "O Rei dos Bruxos apunhala Frodo com uma Faca de Morgul no pequeno vale logo abaixo do cume",
+        "ru": "Король-чародей ранит Фродо моргульским ножом в лощине под вершиной",
+        "tr": "Cadı Kral, zirvenin altındaki küçük vadide Frodo'ya Morgul Bıçağı'nı saplar",
+        "zh": "巫王在山顶下方的小谷地里用魔古尔刀刺伤弗罗多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Frodo rides home past Weathertop and does not raise his eyes to the hill",
+        "de": "Auf dem Heimweg reitet Frodo an der Wetterspitze vorbei, ohne den Blick zu dem Hügel zu heben",
+        "es": "De vuelta a casa, Frodo pasa a caballo junto a la Cima de los Vientos y no alza los ojos hacia la colina",
+        "fr": "Sur le chemin du retour, Frodon passe au pied du Mont Venteux sans lever les yeux vers la colline",
+        "it": "Sulla via di casa Frodo passa accanto a Colle Vento senza alzare gli occhi verso l'altura",
+        "ja": "故郷へ帰るフロドが風見が丘のそばを通るが、丘に目を上げようとはしない",
+        "ko": "말을 타고 고향으로 돌아가던 프로도가 바람마루를 지나며 언덕 쪽으로 눈을 들지 않는다",
+        "pt": "Na volta para casa, Frodo passa pelo Topo do Vento e não ergue os olhos para a colina",
+        "ru": "Возвращаясь домой, Фродо проезжает мимо Заверти и не поднимает глаз на холм",
+        "tr": "Frodo eve dönerken Fırtınabaşı'nın yanından atıyla geçer, başını kaldırıp tepeye bakmaz",
+        "zh": "弗罗多归乡途中骑马经过风云顶，始终没有抬眼望向那座山丘"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to the hobbits, on the way from Bree to Rivendell",
+        "de": "zu den Hobbits, auf dem Weg von Bree nach Bruchtal",
+        "es": "a los hobbits, en el camino de Bree a Rivendel",
+        "fr": "aux Hobbits, sur le chemin de Bree à Fondcombe",
+        "it": "agli Hobbit, in cammino da Brea a Gran Burrone",
+        "ja": "ブリー村から裂け谷へ向かう道中、ホビットたちに",
+        "ko": "브리에서 깊은골로 가는 길에 호빗들에게",
+        "pt": "aos hobbits, no caminho de Bri a Valfenda",
+        "ru": "хоббитам, по пути из Бри в Ривенделл",
+        "tr": "hobbitlere, Bree'den Ayrıkvadi'ye giderken",
+        "zh": "从布理前往幽谷途中，对霍比特人"
+      }
+    }
+  ]
+}

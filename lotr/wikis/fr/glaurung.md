@@ -1,4 +1,4 @@
-![](glaurung/1.jpg)
+![Glaurung crache le feu sur les Nains à la Bataille des Larmes Innombrables](glaurung/1.jpg)
 
 > *« Salut à toi, fils de Húrin. Heureuse rencontre ! »*
 >> \- Glaurung, à Túrin devant les portes de Nargothrond, dans Le Silmarillion
@@ -58,7 +58,7 @@
 
 ## **Mort au ravin**
 
-![](turinTurambar/5.jpg)
+![Túrin gît sans connaissance près de Glaurung mourant, sous les yeux de Níniel](turinTurambar/5.jpg)
 
 #### Glaurung dans la gorge, et Túrin étendu près de son épée
 

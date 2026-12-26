@@ -1,4 +1,4 @@
-![](mumakil/1.jpg)
+![Des Mûmakil à tours de guerre avancent parmi les Haradrim au Pelennor (film)](mumakil/1.jpg)
 
 > *« Alors, il y a bien des Oliphants, et j'en ai vu un. Quelle vie ! »*
 >> \- Samsagace Gamegie, après l'embuscade en Ithilien, dans Les Deux Tours

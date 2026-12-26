@@ -1,4 +1,4 @@
-![](gondolin/1.jpg)
+![Çevreleyen Dağlar'ın önünde Gondolin'in ak surları](gondolin/1.jpg)
 
 > *"Ellerinin eserini haddinden fazla sevme..."*
 >> \- Ulmo, Nevrast'tan ayrılmak üzere olan Turgon'a, Silmarillion'da

@@ -1,4 +1,4 @@
-![](thorinII/1.jpg)
+![Thorin Eichenschild im Mantel mit Pelzkragen, mitten im Schneetreiben (Film)](thorinII/1.jpg)
 
 > *„Wenn mehr von uns Essen, Frohsinn und Gesang höher schätzten als gehortetes Gold, wäre die Welt fröhlicher. Doch ob traurig oder fröhlich, ich muss sie nun verlassen. Leb wohl.“*
 >> \- *Der Hobbit*, Die Rückreise
@@ -48,7 +48,7 @@
 
 ---
 
-![](thorinII/6.jpg)
+![Thorin hält einen leuchtenden goldenen Stein an die Brust](thorinII/6.jpg)
 
 <53>Thorin war klug, stolz, tapfer, intelligent, rachsüchtig und ein wenig eigensinnig. Er war kultiviert und edel, neigte jedoch dazu, seine Verbündeten als Gleichgestellte zu behandeln. Er wurde von vielen in ganz Mittelerde geachtet.
 

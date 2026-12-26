@@ -1,4 +1,4 @@
-![](mouthOfSauron/1.jpg)
+![The Mouth of Sauron, his eyes hidden beneath his tall helmet (film)](mouthOfSauron/1.jpg)
 
 > *"I am the Mouth of Sauron."*
 >> \- The Mouth of Sauron, as he names himself in the chapter on the Black Gate, in The Return of the King

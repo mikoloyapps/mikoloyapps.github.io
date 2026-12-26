@@ -1,4 +1,4 @@
-![](witchKing/1.jpg)
+![Der Hexenkönig reckt auf seiner Geflügelten Bestie das Flammenschwert (Film)](witchKing/1.jpg)
 
 > *„Auf ihm saß eine Gestalt, in einen schwarzen Mantel gehüllt, riesig und drohend. Eine Krone aus Stahl trug sie, doch zwischen Kronreif und Gewand war nichts zu sehen als ein tödliches Funkeln von Augen: der Herr der Nazgûl ... nun war er wiedergekommen, brachte Verderben, verwandelte Hoffnung in Verzweiflung und Sieg in Tod. Eine große schwarze Keule schwang er.“*
 >> \- Die Rückkehr des Königs
@@ -46,7 +46,7 @@
 
 <53>Nun leistete ihm nur noch das Königreich Arthedain Widerstand. Die Heere des Hexenkönigs fielen in Arthedain ein und hätten es beinahe vernichtet, aber König Araphor gelang es mit der Hilfe der Elben aus Lindon und Bruchtal, die Hauptstadt Fornost Erain zu verteidigen und die Eindringlinge zurückzuschlagen.
 
-![](witchKing/6.jpg)
+![Der Hexenkönig inmitten von Flammen, die Hände auf einem glühenden Schwert](witchKing/6.jpg)
 
 <53>Ein unsicherer Friede kehrte ein, aber der unsterbliche Herr der Nazgûl konnte seinen Krieg über Hunderte von Jahren führen. Nachdem der letzte überlebende Dúnadan von Cardolan 1636 D. Z. gestorben war, schickte er böse Geister, die Grabunholde, auf die Hügelgräberhöhen, um das Wiedererstehen jenes Königreichs zu verhindern. Im Jahr 1974 D. Z. errang der Hexenkönig schließlich den Sieg im Norden, als seine Streitkräfte Fornost Erain eroberten. Mit dessen Fall brach die letzte Bastion des alten Nördlichen Königreichs zusammen. Arvedui Letztkönig versuchte zwar, über den hohen Norden zu entkommen, ertrank jedoch in der Eisbucht von Forochel, und die letzten Überreste des Königreichs Arnor waren ausgelöscht.
 

@@ -1,4 +1,4 @@
-![](samwiseGamgee/1.jpg)
+![Samsagaz Gamyi con flores ante un agujero-hobbit de puerta amarilla (película)](samwiseGamgee/1.jpg)
 
 > *"Sé que vamos a emprender un camino muy largo, hacia la oscuridad; pero sé que no puedo dar marcha atrás. No es que ahora quiera ver Elfos, ni dragones, ni montañas. No sé bien lo que quiero, pero tengo algo que hacer antes del final, y está más adelante, no en la Comarca."*
 >> \- La Comunidad del Anillo
@@ -13,7 +13,7 @@
 
 ## **Primeros años**
 
-![](samwiseGamgee/2.jpg)
+![Sam con su capa élfica entre colinas rocosas durante la Misión (película)](samwiseGamgee/2.jpg)
 
 <53>Sam era el hijo menor de Hamfast y Bell Gamyi, y tenía muchos hermanos y hermanas. Jardinero de oficio, Sam parecía un hobbit sencillo, de habla llana. Sin embargo, su amor por los Elfos, su talento para la poesía y su convicción de que el mundo contenía maravillas mayores de lo que la mayoría de los hobbits imaginaba (todo ello fomentado por su tutor, Bilbo Bolsón) lo distinguieron desde el principio. Fue Sam quien introdujo por primera vez (en las novelas de J. R. R. Tolkien) el tema de los Elfos que zarpan de la Tierra Media, un sutil presagio del último viaje de Bilbo y Frodo a través del mar desde los Puertos Grises. Vivía con su padre, Hamfast Gamyi, conocido comúnmente como "el Tío", en Bolsón de Tirada, en la Comarca, cerca de Bolsón Cerrado. Tenía cinco hermanos: Hamson, Halfred, Margarita, May y Caléndula.
 

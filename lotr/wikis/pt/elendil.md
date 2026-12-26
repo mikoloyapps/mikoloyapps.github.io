@@ -1,4 +1,4 @@
-![](elendil/1.jpg)
+![Um dos Argonath, os gigantescos reis de pedra acima do Anduin (filme)](elendil/1.jpg)
 
 > *"Do Grande Mar vim para a Terra-média."*
 >> \- Elendil, ao desembarcar na Terra-média, em O Retorno do Rei

@@ -1,4 +1,4 @@
-![](nerdanel/1.jpg)
+![Nerdanel e Fëanor se beijam em seu casamento, diante dos convidados reunidos](nerdanel/1.jpg)
 
 <53>**Nerdanel**, também conhecida como **Nerdanel, a Sábia**, era filha do ferreiro noldorin Mahtan e esposa do famigerado Fëanor, o filho mais velho do Rei Finwë.
 

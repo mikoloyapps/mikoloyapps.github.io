@@ -1,4 +1,4 @@
-![](arkenstone/1.jpg)
+![Der Arkenstein, eingelassen über dem Thron König Thrórs im Erebor (Film)](arkenstone/1.jpg)
 
 > *„er glänzte wie Silber im Feuerschein, wie Wasser in der Sonne“*
 >> \- Thorin, halb im Traum murmelnd, im dunklen Tunnel unter dem Berg, in „Der Hobbit“
@@ -23,7 +23,7 @@
 
 ## **Das Herz des Berges**
 
-![](erebor/1.jpg)
+![Das Vordertor von Erebor zwischen seinen riesigen Standbildern (Film)](erebor/1.jpg)
 
 #### Das Große Tor von Erebor, dem Königreich unter dem Berg (Film)
 
@@ -77,7 +77,7 @@
 # Die Silmaril-Theorie
 ---
 
-![](silmarils/1.jpg)
+![Die drei Silmaril, erstrahlend im Licht der Zwei Bäume](silmarils/1.jpg)
 
 #### Die drei Silmaril, wie ein Künstler sie sich vorgestellt hat
 

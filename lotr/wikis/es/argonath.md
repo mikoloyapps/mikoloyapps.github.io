@@ -1,4 +1,4 @@
-![](argonath/1.jpg)
+![Las tres barcas de la Comunidad ante los Argonath, en el Anduin (película)](argonath/1.jpg)
 
 > *"¡Contemplad los Argonath, los Pilares de los Reyes!"*
 >> \- Aragorn, a la Comunidad, en el Anduin, en La Comunidad del Anillo

@@ -1,4 +1,4 @@
-![](barrowWights/1.jpg)
+![Hügelgrab mit glühenden Runen und fahlgrünem Licht im Eingang](barrowWights/1.jpg)
 
 > *„Kalt sei Hand und Herz und Gebein, und kalt sei der Schlaf unter dem Stein“*
 >> \- Der Grabunhold in seinem Gesang über den gefangenen Hobbits in „Die Gefährten“

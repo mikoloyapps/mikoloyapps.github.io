@@ -1,4 +1,4 @@
-![](sting/1.jpg#1354x1108)
+![Bilbo Bolseiro empunha a lâmina reluzente de Ferroada (filme)](sting/1.jpg#1354x1108)
 
 > *"Vou lhe dar um nome... e vou chamá-la de Ferroada."*
 >> \- Bilbo Bolseiro, à sua espada, na Floresta das Trevas, em O Hobbit
@@ -12,7 +12,7 @@
 
 ## **De Gondolin à caverna dos trolls**
 
-![](gondolin/1.jpg)
+![As muralhas brancas de Gondolin diante das Montanhas Circundantes](gondolin/1.jpg)
 
 #### As muralhas brancas de Gondolin
 

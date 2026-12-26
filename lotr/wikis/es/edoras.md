@@ -1,4 +1,4 @@
-![](edoras/1.jpg)
+![Edoras y el Castillo de Oro al pie de las Montañas Blancas](edoras/1.jpg)
 
 > *"Su luz brilla hasta muy lejos sobre el país."*
 >> \- Legolas, a Gandalf, Aragorn y Gimli, en Las dos torres

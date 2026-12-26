@@ -1,4 +1,4 @@
-![](mirkwood/1.jpg)
+![Ragni giganti in agguato nelle loro tele tra gli alberi di Bosco Atro (film)](mirkwood/1.jpg)
 
 > *"Non ci sono sentieri sicuri in questa parte del mondo."*
 >> \- Gandalf a Bilbo, al limitare della foresta, ne Lo Hobbit

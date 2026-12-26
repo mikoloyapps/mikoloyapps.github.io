@@ -1,4 +1,4 @@
-![](bilboBaggins/1.jpg)
+![Bilbo, cücelere katılma sözleşmesi elinde, Hobbitköy'de koşuyor (film)](bilboBaggins/1.jpg)
 
 > *"İçimizden daha çok kişi yemeği, neşeyi ve şarkıyı istiflenmiş altından üstün tutsaydı, dünya daha neşeli bir yer olurdu."*
 >> \- Thorin'den Bilbo'ya (ve onun hakkında)

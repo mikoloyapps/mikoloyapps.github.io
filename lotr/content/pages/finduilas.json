@@ -1,0 +1,200 @@
+{
+  "sentence": {
+    "en": "Finduilas, princess of Nargothrond, was betrothed to Gwindor but loved Túrin, who stood spellbound before a dragon while Orcs dragged her away.",
+    "de": "Finduilas, Prinzessin von Nargothrond, war Gwindor versprochen, liebte aber Túrin, der gebannt vor einem Drachen stand, während Orks sie verschleppten.",
+    "es": "Finduilas, princesa de Nargothrond, estaba prometida a Gwindor, pero amaba a Túrin, que permaneció hechizado ante un dragón mientras los Orcos se la llevaban a rastras.",
+    "fr": "Princesse de Nargothrond fiancée à Gwindor, Finduilas aimait Túrin, qui resta figé sous le charme d'un dragon tandis que des Orques la traînaient au loin.",
+    "it": "Finduilas, principessa di Nargothrond, era promessa a Gwindor ma amava Túrin, che rimase ammaliato davanti a un drago mentre gli Orchi la trascinavano via.",
+    "ja": "ナルゴスロンドの王女フィンドゥイラスは、グウィンドールと婚約しながらトゥーリンを愛したが、彼が竜の前で呪縛され立ち尽くす間に、オークに引きずられていった。",
+    "ko": "나르고스론드의 공주 핀두일라스는 귄도르와 약혼했으나 투린을 사랑했고, 투린이 용 앞에서 주문에 묶여 서 있는 동안 오르크에게 끌려갔다.",
+    "pt": "Finduilas, princesa de Nargothrond, era noiva de Gwindor, mas amava Túrin, que ficou enfeitiçado diante de um dragão enquanto orcs a arrastavam para longe.",
+    "ru": "Финдуилас, принцесса Нарготронда, была обручена с Гвиндором, но любила Турина — а тот стоял перед драконом, скованный чарами, пока орки тащили её прочь.",
+    "tr": "Nargothrond prensesi Finduilas, Gwindor'la nişanlıydı ama Túrin'i seviyordu; orklar onu sürükleyip götürürken Túrin bir ejderhanın karşısında büyülenmiş halde duruyordu.",
+    "zh": "纳国斯隆德的公主芬杜伊拉丝与格温多订有婚约，却爱上了图林；当奥克将她拖走时，图林正中了龙的魔咒，呆立不动。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "orodreth"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Nargothrond, the hidden realm",
+        "de": "Nargothrond, das verborgene Reich",
+        "es": "Nargothrond, el reino escondido",
+        "fr": "Nargothrond, le royaume caché",
+        "it": "Nargothrond, il reame nascosto",
+        "ja": "隠された王国ナルゴスロンド",
+        "ko": "숨은 왕국 나르고스론드",
+        "pt": "Nargothrond, o reino oculto",
+        "ru": "Нарготронд, потаённое королевство",
+        "tr": "Gizli krallık Nargothrond",
+        "zh": "隐匿的王国纳国斯隆德"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Faelivrin, a name given by Gwindor",
+        "de": "Faelivrin, so von Gwindor genannt",
+        "es": "Faelivrin, nombre que le dio Gwindor",
+        "fr": "Faelivrin, nom donné par Gwindor",
+        "it": "Faelivrin, nome datole da Gwindor",
+        "ja": "ファイリヴリン（グウィンドールの命名）",
+        "ko": "파엘리브린(귄도르가 붙인 이름)",
+        "pt": "Faelivrin, nome dado por Gwindor",
+        "ru": "Фаэливрин — имя, данное Гвиндором",
+        "tr": "Faelivrin, Gwindor'un verdiği ad",
+        "zh": "法埃丽芙林，格温多所取"
+      }
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Orcs, at the Crossings of Taeglin",
+        "de": "Orks, an den Teiglin-Stegen",
+        "es": "Orcos, en las Cruces del Teiglin",
+        "fr": "Des Orques, à la Croisée du Taeglin",
+        "it": "Orchi, ai Guadi del Taeglin",
+        "ja": "オーク（テイグリンの渡り瀬にて）",
+        "ko": "테이글린건널목의 오르크",
+        "pt": "Orcs, nas Travessias do Teiglin",
+        "ru": "Орки, у переправы Тейглина",
+        "tr": "Orklar, Taeglin Geçitleri'nde",
+        "zh": "奥克，于泰格林渡口"
+      },
+      "wiki": "orcs"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Gwindor, betrothed to Finduilas, gives her the name Faelivrin",
+        "de": "Gwindor, mit Finduilas verlobt, gibt ihr den Namen Faelivrin",
+        "es": "Gwindor, prometido de Finduilas, le da el nombre de Faelivrin",
+        "fr": "Gwindor, fiancé à Finduilas, lui donne le nom de Faelivrin",
+        "it": "Gwindor, promesso sposo di Finduilas, le dà il nome di Faelivrin",
+        "ja": "フィンドゥイラスの婚約者グウィンドールが、彼女にファイリヴリンの名を贈る",
+        "ko": "귄도르가 약혼녀 핀두일라스에게 파엘리브린이라는 이름을 지어 준다",
+        "pt": "Gwindor, noivo de Finduilas, dá a ela o nome de Faelivrin",
+        "ru": "Гвиндор, обручённый с Финдуилас, даёт ей имя Фаэливрин",
+        "tr": "Finduilas'ın nişanlısı Gwindor, ona Faelivrin adını verir",
+        "zh": "格温多与芬杜伊拉丝订有婚约，为她取名法埃丽芙林"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Gwindor is captured by Morgoth in the Nírnaeth Arnoediad",
+        "de": "Gwindor gerät in der Nirnaeth Arnoediad in Morgoths Gefangenschaft",
+        "es": "Morgoth hace prisionero a Gwindor en la Nirnaeth Arnoediad",
+        "fr": "Gwindor est capturé par Morgoth lors de la Nírnaeth Arnoediad",
+        "it": "Gwindor è catturato da Morgoth nella Nírnaeth Arnoediad",
+        "ja": "グウィンドールがニアナイス・アルノイディアドでモルゴスに捕らえられる",
+        "ko": "귄도르가 니르나에스 아르노에디아드에서 모르고스에게 사로잡힌다",
+        "pt": "Gwindor é capturado por Morgoth na Nirnaeth Arnoediad",
+        "ru": "Гвиндор попадает в плен к Морготу в битве Нирнаэт Арноэдиад",
+        "tr": "Gwindor, Nírnaeth Arnoediad'da Morgoth'a esir düşer",
+        "zh": "格温多在尼尔耐斯·阿诺迪亚德中被魔苟斯俘虏"
+      }
+    },
+    {
+      "when": "FA 490",
+      "text": {
+        "en": "Gwindor returns to Nargothrond with Túrin, who hides his true name",
+        "de": "Gwindor kehrt mit Túrin, der seinen wahren Namen verschweigt, nach Nargothrond zurück",
+        "es": "Gwindor regresa a Nargothrond con Túrin, que oculta su verdadero nombre",
+        "fr": "Gwindor regagne Nargothrond avec Túrin, qui cache son vrai nom",
+        "it": "Gwindor torna a Nargothrond con Túrin, che cela il suo vero nome",
+        "ja": "グウィンドールが、本名を隠すトゥーリンを伴ってナルゴスロンドに帰還する",
+        "ko": "귄도르가 본명을 숨긴 투린과 함께 나르고스론드로 돌아온다",
+        "pt": "Gwindor volta a Nargothrond com Túrin, que esconde seu verdadeiro nome",
+        "ru": "Гвиндор возвращается в Нарготронд с Турином, который скрывает своё настоящее имя",
+        "tr": "Gwindor, gerçek adını gizleyen Túrin'le birlikte Nargothrond'a döner",
+        "zh": "格温多带着图林重返纳国斯隆德，图林隐瞒了真名"
+      }
+    },
+    {
+      "text": {
+        "en": "Finduilas falls in love with Túrin, but he does not see it",
+        "de": "Finduilas verliebt sich in Túrin, doch er bemerkt es nicht",
+        "es": "Finduilas se enamora de Túrin, pero él no se da cuenta",
+        "fr": "Finduilas s'éprend de Túrin, qui ne s'en aperçoit pas",
+        "it": "Finduilas s'innamora di Túrin, ma lui non se ne accorge",
+        "ja": "フィンドゥイラスがトゥーリンに恋するが、彼はそれに気づかない",
+        "ko": "핀두일라스가 투린을 사랑하게 되지만 투린은 이를 알아채지 못한다",
+        "pt": "Finduilas se apaixona por Túrin, mas ele não percebe",
+        "ru": "Финдуилас влюбляется в Турина, но он этого не замечает",
+        "tr": "Finduilas Túrin'e âşık olur ama Túrin bunu fark etmez",
+        "zh": "芬杜伊拉丝爱上图林，他却浑然不觉"
+      }
+    },
+    {
+      "text": {
+        "en": "Gwindor tells Finduilas who Túrin really is and warns her against loving him",
+        "de": "Gwindor verrät Finduilas, wer Túrin wirklich ist, und warnt sie davor, ihn zu lieben",
+        "es": "Gwindor le revela a Finduilas quién es Túrin en realidad y le advierte que no lo ame",
+        "fr": "Gwindor révèle à Finduilas la véritable identité de Túrin et la met en garde contre cet amour",
+        "it": "Gwindor rivela a Finduilas chi è davvero Túrin e la mette in guardia dall'amarlo",
+        "ja": "グウィンドールがフィンドゥイラスにトゥーリンの正体を明かし、彼を愛してはならないと戒める",
+        "ko": "귄도르가 핀두일라스에게 투린의 정체를 밝히고 그를 사랑하지 말라고 경고한다",
+        "pt": "Gwindor revela a Finduilas quem Túrin é de fato e a adverte a não amá-lo",
+        "ru": "Гвиндор открывает Финдуилас, кто такой Турин на самом деле, и предостерегает её от любви к нему",
+        "tr": "Gwindor, Finduilas'a Túrin'in gerçekte kim olduğunu söyler ve onu sevmemesi için uyarır",
+        "zh": "格温多向芬杜伊拉丝道出图林的真实身份，并告诫她不要爱上他"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Glaurung holds Túrin in a trance while Orcs drag Finduilas out of Nargothrond",
+        "de": "Glaurung hält Túrin in seinem Bann, während Orks Finduilas aus Nargothrond fortschleppen",
+        "es": "Glaurung mantiene a Túrin en trance mientras los Orcos sacan a rastras a Finduilas de Nargothrond",
+        "fr": "Glaurung tient Túrin sous son charme pendant que des Orques traînent Finduilas hors de Nargothrond",
+        "it": "Glaurung tiene Túrin in trance mentre gli Orchi trascinano Finduilas fuori da Nargothrond",
+        "ja": "グラウルングがトゥーリンを呪縛する間に、オークがフィンドゥイラスをナルゴスロンドから引きずり出す",
+        "ko": "글라우룽이 투린을 홀린 사이, 오르크가 핀두일라스를 나르고스론드에서 끌고 나간다",
+        "pt": "Glaurung mantém Túrin em transe enquanto orcs arrastam Finduilas para fora de Nargothrond",
+        "ru": "Глаурунг держит Турина в оцепенении, пока орки силой уводят Финдуилас из Нарготронда",
+        "tr": "Glaurung Túrin'i büyüsüyle kıpırtısız tutarken orklar Finduilas'ı Nargothrond'dan sürükleyerek çıkarır",
+        "zh": "格劳龙以魔咒定住图林，奥克趁机将芬杜伊拉丝拖出纳国斯隆德"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Orcs pin Finduilas to a tree with a spear when the Haladin waylay them at the Crossings of Taeglin",
+        "de": "Orks heften Finduilas mit einem Speer an einen Baum, als ihnen die Haladin an den Teiglin-Stegen auflauern",
+        "es": "Los Orcos clavan a Finduilas a un árbol con una lanza al asaltarlos los Haladin en las Cruces del Teiglin",
+        "fr": "Surpris par les Haladin à la Croisée du Taeglin, les Orques clouent Finduilas à un arbre d'un coup de lance",
+        "it": "Assaliti dagli Haladin ai Guadi del Taeglin, gli Orchi inchiodano Finduilas a un albero con una lancia",
+        "ja": "テイグリンの渡り瀬でハラディンに待ち伏せされたオークが、フィンドゥイラスを槍で木に刺し留める",
+        "ko": "할라딘이 테이글린건널목에서 매복 습격하자 오르크가 핀두일라스를 창으로 나무에 꿰어 박는다",
+        "pt": "Emboscados pelos Haladin nas Travessias do Teiglin, os orcs cravam Finduilas numa árvore com uma lança",
+        "ru": "Халадины устраивают засаду у переправы Тейглина, и орки копьём пригвождают Финдуилас к дереву",
+        "tr": "Haladin, Taeglin Geçitleri'nde yollarını kesince orklar Finduilas'ı mızrakla bir ağaca mıhlar",
+        "zh": "哈拉丁人在泰格林渡口伏击奥克，奥克用长矛将芬杜伊拉丝钉在树上"
+      }
+    },
+    {
+      "text": {
+        "en": "The Haladin bury Finduilas in Haudh-en-Elleth, the Mound of the Elf-maiden",
+        "de": "Die Haladin begraben Finduilas im Haudh-en-Elleth, dem Hügel der Elbenmaid",
+        "es": "Los Haladin entierran a Finduilas en Haudh-en-Elleth, el Túmulo de la Doncella Elfa",
+        "fr": "Les Haladin enterrent Finduilas à Haudh-en-Elleth, le Tertre de la Jeune Elfe",
+        "it": "Gli Haladin seppelliscono Finduilas a Haudh-en-Elleth, il Tumulo della Fanciulla Elfica",
+        "ja": "ハラディンがフィンドゥイラスをハウズ＝エン＝エルレス、すなわちエルフの乙女の塚に葬る",
+        "ko": "할라딘이 핀두일라스를 하우드엔엘레스, 곧 요정 처녀의 무덤에 묻는다",
+        "pt": "Os Haladin sepultam Finduilas em Haudh-en-Elleth, o Túmulo da Donzela Élfica",
+        "ru": "Халадины хоронят Финдуилас в Хауд-эн-Эллет, Кургане Эльфийской Девы",
+        "tr": "Haladin, Finduilas'ı Haudh-en-Elleth'e, yani Elf Kızının Höyüğü'ne gömer",
+        "zh": "哈拉丁人将芬杜伊拉丝葬于豪兹-恩-埃列斯，即精灵少女之丘"
+      }
+    }
+  ]
+}

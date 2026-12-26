@@ -1,4 +1,4 @@
-![](nerdanel/1.jpg)
+![Nerdanel and Fëanor kiss at their wedding before the gathered guests](nerdanel/1.jpg)
 
 <53>**Nerdanel**, also known as **Nerdanel the Wise**, was the daughter of the Ñoldorin smith Mahtan and the wife of the infamous Fëanor, eldest son of King Finwë.
 

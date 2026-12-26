@@ -1,4 +1,4 @@
-![](dainII/1.jpg)
+![Dáin Ironfoot under the crown of Erebor (film)](dainII/1.jpg)
 
 > *"The time of my thought is my own to spend."*
 >> \- Dáin, to the messenger of Sauron, in The Fellowship of the Ring

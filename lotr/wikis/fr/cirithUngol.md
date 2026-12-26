@@ -1,4 +1,4 @@
-![](cirithUngol/1.jpg)
+![La Tour de Cirith Ungol au milieu des Montagnes de l'Ombre (film)](cirithUngol/1.jpg)
 
 > *« Son nom était Cirith Ungol, un nom de sinistre renommée. »*
 >> \- Le narrateur, à propos du col que Gollum propose à Frodon, dans Les Deux Tours

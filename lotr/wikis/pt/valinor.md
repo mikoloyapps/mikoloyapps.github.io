@@ -1,4 +1,4 @@
-![](valinor/1.jpg)
+![Um navio élfico branco diante de um porto de cúpulas douradas](valinor/1.jpg)
 
 > *"Praias brancas e, além delas, um distante país verde sob um rápido nascer do sol."*
 >> \- Gandalf, a Pippin, em Minas Tirith, em O Retorno do Rei (filme)
@@ -10,7 +10,7 @@
 # Geografia
 ---
 
-![](valinor/2.jpg)
+![As alturas de Valinor acima das nuvens](valinor/2.jpg)
 
 #### As alturas de Valinor acima das nuvens
 

@@ -1,0 +1,246 @@
+{
+  "sentence": {
+    "en": "Hobbits are a people half as tall as Men who love a full larder and a quiet road; the Dark Lord overlooked them, and they carried his Ring to the fire.",
+    "de": "Hobbits sind ein Volk, halb so groß wie die Menschen, das volle Speisekammern und ruhige Wege liebt; der Dunkle Herrscher übersah sie, und sie trugen seinen Ring ins Feuer.",
+    "es": "Los hobbits, un pueblo la mitad de alto que los Hombres, aman la despensa llena y los caminos tranquilos; el Señor Oscuro los pasó por alto, y ellos llevaron su Anillo hasta el fuego.",
+    "fr": "Peuple deux fois plus petit que les Hommes, les Hobbits aiment les garde-manger pleins et les routes tranquilles ; le Seigneur Ténébreux les négligea, et ils portèrent son Anneau jusqu'au feu.",
+    "it": "Gli Hobbit sono un popolo alto la metà degli Uomini, che ama dispense piene e strade tranquille; l'Oscuro Signore non badò a loro, e loro portarono il suo Anello fino al fuoco.",
+    "ja": "ホビットは背丈が人間の半分ほどで、満杯の食料庫と静かな道をこよなく愛する種族だが、冥王が見落としていたこの民こそが、その指輪を火の中へと運んだのである。",
+    "ko": "호빗은 키가 인간의 절반만 하고 가득 찬 식품 저장실과 한적한 길을 사랑하는 종족으로, 암흑의 군주가 눈여겨보지 않은 그들이 그의 반지를 불길까지 가져갔다.",
+    "pt": "Os hobbits são um povo com metade da altura dos homens, que ama uma despensa cheia e uma estrada tranquila; o Senhor do Escuro não reparou neles, e foram eles que levaram o Anel dele ao fogo.",
+    "ru": "Хоббиты — народ вдвое ниже людей, любящий полные кладовые и тихие дороги; Тёмный Властелин их проглядел, а они донесли его Кольцо до огня.",
+    "tr": "Hobbitler, insanların yarı boyunda, dolu kileri ve sakin yolları seven bir halktır; Karanlıklar Efendisi onları gözden kaçırdı, onlar da onun Yüzük'ünü ateşe taşıdılar.",
+    "zh": "霍比特人只有人类一半高，爱的是满满的食品储藏室和清静的小路；黑暗魔君不曾留意他们，而正是他们把他的魔戒带到了烈火之前。"
+  },
+  "facts": [
+    {
+      "label": "home",
+      "text": {
+        "en": "The Shire and Bree",
+        "de": "Das Auenland und Bree",
+        "es": "La Comarca y Bree",
+        "fr": "La Comté et Bree",
+        "it": "La Contea e Brea",
+        "ja": "ホビット庄とブリー村",
+        "ko": "샤이어와 브리",
+        "pt": "O Condado e Bri",
+        "ru": "Шир и Бри",
+        "tr": "Shire ve Bree",
+        "zh": "夏尔和布理"
+      },
+      "wiki": "theShire"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Frodo, who bore the Ring to Mount Doom",
+        "de": "Frodo, Ringträger bis zum Schicksalsberg",
+        "es": "Frodo, que llevó el Anillo a Mordor",
+        "fr": "Frodon, qui porta l'Anneau jusqu'au feu",
+        "it": "Frodo, che portò l'Anello al Monte Fato",
+        "ja": "指輪を滅びの山へ運んだフロド",
+        "ko": "반지를 운명의 산까지 나른 프로도",
+        "pt": "Frodo, que levou o Anel a Mordor",
+        "ru": "Фродо, донёсший Кольцо до Роковой горы",
+        "tr": "Yüzük'ü Hüküm Dağı'na taşıyan Frodo",
+        "zh": "携魔戒前往末日山的弗罗多"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "people",
+      "text": {
+        "en": "Harfoots, Stoors and Fallohides",
+        "de": "Harfüße, Starren und Falbhäute",
+        "es": "Pelosos, Fuertes y Albos",
+        "fr": "Pieds Velus, Forts et Pâles",
+        "it": "Pelopiedi, Sturoi e Paloidi",
+        "ja": "ハーフット、ストゥア、ファロハイド",
+        "ko": "털발, 풍채, 하얀금발 혈통",
+        "pt": "Pés-Peludos, Grados e Cascalvas",
+        "ru": "Мохноноги, струсы и беляки",
+        "tr": "Harfootlar, Stoorlar ve Fallohidelar",
+        "zh": "毛脚族、斯图尔族和白肤族"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Upper valley of the Anduin",
+        "de": "Oberes Tal des Anduin",
+        "es": "Valle alto del Anduin",
+        "fr": "Haute vallée de l'Anduin",
+        "it": "Alta valle dell'Anduin",
+        "ja": "アンドゥイン上流の谷間",
+        "ko": "안두인 상류 골짜기",
+        "pt": "Alto vale do Anduin",
+        "ru": "Долина в верховьях Андуина",
+        "tr": "Anduin'in yukarı vadisi",
+        "zh": "安都因河上游河谷"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Halflings, Periannath, holbytlan",
+        "de": "Halblinge, Periannath, Holbytlan",
+        "es": "Medianos, Periannath, holbytlan",
+        "fr": "Semi-hommes, Periannath, Holbytlan",
+        "it": "Mezzuomini, Periannath, holbytlan",
+        "ja": "小さい人、ペリアンナス、ホルビトラン",
+        "ko": "반인족, 페리안나스, 홀뷔틀란",
+        "pt": "Pequenos, Periannath, holbytlan",
+        "ru": "Полурослики, перианнат, холбитлан",
+        "tr": "Buçukluklar, Periannath, holbytlan",
+        "zh": "半身人、佩瑞安纳斯、霍尔比特兰"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "About TA 1050 the first hobbits, the Harfoots, cross the Misty Mountains into Eriador",
+        "de": "Um 1050 D. Z. überqueren die Harfüße als erste Hobbits das Nebelgebirge und gelangen nach Eriador",
+        "es": "Hacia 1050 T. E., los primeros hobbits, los Pelosos, cruzan las Montañas Nubladas y entran en Eriador",
+        "fr": "Vers T.A. 1050, les premiers Hobbits, les Pieds Velus, franchissent les Monts Brumeux et gagnent l'Eriador",
+        "it": "Verso il 1050 T.E. i primi Hobbit, i Pelopiedi, valicano le Montagne Nebbiose ed entrano nell'Eriador",
+        "ja": "第三紀1050年頃、ホビットの先陣を切ってハーフットが霧ふり山脈を越え、エリアドールに入る",
+        "ko": "제3시대 1050년경 호빗 가운데 처음으로 털발 혈통이 안개산맥을 넘어 에리아도르로 들어온다",
+        "pt": "Por volta de 1050 T.E., os primeiros hobbits, os Pés-Peludos, cruzam as Montanhas Sombrias rumo a Eriador",
+        "ru": "Около 1050 г. Т. Э. первые хоббиты, мохноноги, переходят через Мглистые горы в Эриадор",
+        "tr": "İlk hobbitler olan Harfootlar, Ü.Ç. 1050 dolaylarında Dumanlı Dağlar'ı aşıp Eriador'a geçer",
+        "zh": "约第三纪元1050年，最早的一批霍比特人毛脚族翻越迷雾山脉，进入埃利阿多"
+      }
+    },
+    {
+      "when": "TA 1601",
+      "text": {
+        "en": "Marcho and Blanco lead a great crowd of hobbits over the Brandywine and settle the Shire",
+        "de": "Marcho und Blanco führen eine große Schar Hobbits über den Brandywein und besiedeln das Auenland",
+        "es": "Marcho y Blanco cruzan el Brandivino al frente de una multitud de hobbits y colonizan la Comarca",
+        "fr": "Marcho et Blanco mènent une grande foule de Hobbits au-delà du Brandevin et colonisent la Comté",
+        "it": "Marcho e Blanco guidano una gran folla di Hobbit oltre il Brandivino e si stabiliscono nella Contea",
+        "ja": "マルコとブランコが大勢のホビットを率いてブランディワイン川を渡り、ホビット庄に住み着く",
+        "ko": "마르초와 블랑코가 수많은 호빗을 이끌고 브랜디와인강을 건너 샤이어에 정착한다",
+        "pt": "Marcho e Blanco atravessam o Brandevin à frente de uma multidão de hobbits e colonizam o Condado",
+        "ru": "Марчо и Бланко переводят множество хоббитов через Брендивайн и заселяют Шир",
+        "tr": "Marcho ile Blanco, kalabalık bir hobbit topluluğunu Brendibadesi'nin ötesine geçirip Shire'a yerleştirir",
+        "zh": "马尔科和布兰科率领大批霍比特人渡过白兰地河，定居夏尔"
+      }
+    },
+    {
+      "when": "TA 2747",
+      "text": {
+        "en": "Bandobras Took routs the Orcs who break into the Shire from the north",
+        "de": "Bandobras Tuk schlägt die Orks in die Flucht, die von Norden ins Auenland einfallen",
+        "es": "Bandobras Tuk pone en fuga a los orcos que irrumpen en la Comarca desde el norte",
+        "fr": "Bandobras Touque met en déroute les Orques qui ont pénétré dans la Comté par le nord",
+        "it": "Bandobras Tuc sbaraglia gli Orchi penetrati nella Contea da nord",
+        "ja": "バンドブラス・トゥックが、北からホビット庄に侵入したオークを打ち破る",
+        "ko": "툭네 반도브라스가 북쪽에서 샤이어로 쳐들어온 오르크들을 물리친다",
+        "pt": "Bandobras Tûk põe em fuga os orcs que invadem o Condado pelo norte",
+        "ru": "Бандобрас Тук разбивает орков, вторгшихся в Шир с севера",
+        "tr": "Bandobras Took, kuzeyden Shire'a giren orkları bozguna uğratır",
+        "zh": "班多布拉斯·图克击溃从北方闯入夏尔的奥克"
+      }
+    },
+    {
+      "when": "TA 2758",
+      "text": {
+        "en": "Gandalf grows fond of hobbits as they help one another through the Long Winter",
+        "de": "Gandalf gewinnt die Hobbits lieb, als sie einander durch den Langen Winter helfen",
+        "es": "Gandalf se encariña con los hobbits al ver cómo se ayudan unos a otros durante el Largo Invierno",
+        "fr": "Gandalf se prend d'affection pour les Hobbits en les voyant s'entraider durant le Long Hiver",
+        "it": "Gandalf si affeziona agli Hobbit vedendoli aiutarsi a vicenda durante il Lungo Inverno",
+        "ja": "長い冬のさなか、互いに助け合うホビットの姿に、ガンダルフが彼らへの愛着を深める",
+        "ko": "간달프가 긴 겨울 내내 서로 돕는 호빗들을 보며 깊은 정을 느끼게 된다",
+        "pt": "Gandalf se afeiçoa aos hobbits ao ver como se ajudam uns aos outros durante o Inverno Longo",
+        "ru": "Гэндальф проникается любовью к хоббитам, видя, как они помогают друг другу в Долгую зиму",
+        "tr": "Uzun Kış'ta birbirlerinin yardımına koşan hobbitler Gandalf'ın gönlünü kazanır",
+        "zh": "漫长冬季里，霍比特人彼此扶助，甘道夫由此对他们心生喜爱"
+      }
+    },
+    {
+      "when": "TA 2942",
+      "text": {
+        "en": "Bilbo Baggins comes home from the Lonely Mountain with the Ring",
+        "de": "Bilbo Beutlin kehrt mit dem Ring vom Einsamen Berg heim",
+        "es": "Bilbo Bolsón regresa a casa desde la Montaña Solitaria con el Anillo",
+        "fr": "Bilbon Sacquet rentre de la Montagne Solitaire avec l'Anneau",
+        "it": "Bilbo Baggins torna a casa dalla Montagna Solitaria con l'Anello",
+        "ja": "ビルボ・バギンズが指輪を携えてはなれ山から帰郷する",
+        "ko": "골목쟁이네 빌보가 반지를 지니고 외로운 산에서 집으로 돌아온다",
+        "pt": "Bilbo Bolseiro volta da Montanha Solitária para casa com o Anel",
+        "ru": "Бильбо Бэггинс возвращается домой от Одинокой горы с Кольцом",
+        "tr": "Bilbo Baggins, Yalnız Dağ'dan evine Yüzük'le döner",
+        "zh": "比尔博·巴金斯从孤山返回家乡，带回了魔戒"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Frodo carries the Ring out of the Shire with Sam, Merry and Pippin",
+        "de": "Frodo bringt den Ring mit Sam, Merry und Pippin aus dem Auenland fort",
+        "es": "Frodo saca el Anillo de la Comarca en compañía de Sam, Merry y Pippin",
+        "fr": "Frodon emporte l'Anneau hors de la Comté avec Sam, Merry et Pippin",
+        "it": "Frodo porta l'Anello fuori dalla Contea insieme a Sam, Merry e Pipino",
+        "ja": "フロドがサム、メリー、ピピンとともに、指輪を携えてホビット庄を旅立つ",
+        "ko": "프로도가 샘, 메리, 피핀과 함께 반지를 지니고 샤이어를 떠난다",
+        "pt": "Frodo deixa o Condado levando o Anel, na companhia de Sam, Merry e Pippin",
+        "ru": "Фродо уносит Кольцо из Шира вместе с Сэмом, Мерри и Пиппином",
+        "tr": "Frodo, yanında Sam, Merry ve Pippin'le Yüzük'ü Shire'dan çıkarır",
+        "zh": "弗罗多携魔戒离开夏尔，山姆、梅里和皮平同行"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Ring is destroyed when Gollum bites it from Frodo's hand and falls into the fire",
+        "de": "Der Ring wird vernichtet, als Gollum ihn Frodo von der Hand beißt und ins Feuer stürzt",
+        "es": "El Anillo se destruye cuando Gollum se lo arranca a Frodo de la mano de un mordisco y cae al fuego",
+        "fr": "L'Anneau est détruit quand Gollum l'arrache d'un coup de dents à la main de Frodon et tombe dans le feu",
+        "it": "L'Anello è distrutto quando Gollum lo strappa a morsi dalla mano di Frodo e cade nel fuoco",
+        "ja": "ゴクリがフロドの手から指輪を食いちぎって火の中に落ち、指輪が滅びる",
+        "ko": "골룸이 프로도의 손에서 반지를 물어뜯어 불 속으로 떨어지면서 반지가 파괴된다",
+        "pt": "O Anel é destruído quando Gollum o arranca da mão de Frodo com uma mordida e cai no fogo",
+        "ru": "Кольцо гибнет: Голлум откусывает его вместе с пальцем Фродо и падает в огонь",
+        "tr": "Gollum, Yüzük'ü Frodo'nun elinden ısırarak koparıp ateşe düşer ve Yüzük yok olur",
+        "zh": "咕噜从弗罗多手上咬下魔戒，失足坠入烈火，魔戒就此销毁"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The hobbits win the Battle of Bywater and free the Shire from Saruman's ruffians",
+        "de": "Die Hobbits siegen in der Schlacht von Wasserau und befreien das Auenland von Sarumans Strolchen",
+        "es": "Los hobbits ganan la Batalla de Delagua y liberan la Comarca de los bandidos de Saruman",
+        "fr": "Les Hobbits gagnent la Bataille de Lézeau et libèrent la Comté des bandits de Saroumane",
+        "it": "Gli Hobbit vincono la Battaglia di Lungacque e liberano la Contea dai furfanti di Saruman",
+        "ja": "ホビットが水の辺村の合戦に勝利し、サルマンのならず者からホビット庄を解放する",
+        "ko": "호빗들이 강변마을 전투에서 승리해 사루만의 불한당들에게서 샤이어를 해방한다",
+        "pt": "Os hobbits vencem a Batalha de Beirágua e livram o Condado dos rufiões de Saruman",
+        "ru": "Хоббиты побеждают в Битве при Байуотере и освобождают Шир от громил Сарумана",
+        "tr": "Hobbitler Subaşı Savaşı'nı kazanır ve Shire'ı Saruman'ın haydutlarından kurtarır",
+        "zh": "霍比特人打赢傍水镇之战，把夏尔从萨茹曼的恶棍手中解放出来"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Frodo at Bag End, when Frodo offers to leave the Shire with the Ring",
+        "de": "zu Frodo in Beutelsend, als er anbietet, mit dem Ring das Auenland zu verlassen",
+        "es": "a Frodo en Bolsón Cerrado, cuando se ofrece a dejar la Comarca con el Anillo",
+        "fr": "à Cul-de-Sac, à Frodon qui offre de quitter la Comté avec l'Anneau",
+        "it": "a Frodo che, a Casa Baggins, si offre di lasciare la Contea con l'Anello",
+        "ja": "袋小路屋敷で、指輪を持ってホビット庄を去ると申し出たフロドに",
+        "ko": "골목쟁이집에서, 반지를 지니고 샤이어를 떠나겠다는 프로도에게",
+        "pt": "a Frodo, em Bolsão, quando ele se oferece para deixar o Condado com o Anel",
+        "ru": "обращаясь к Фродо в Бэг-Энде, когда тот вызывается уйти из Шира с Кольцом",
+        "tr": "Çıkın Çıkmazı'nda, Yüzük'le birlikte Shire'dan ayrılmayı öneren Frodo'ya",
+        "zh": "在袋底洞对弗罗多，当他提出要带着魔戒离开夏尔时"
+      }
+    }
+  ]
+}

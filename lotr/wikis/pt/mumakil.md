@@ -1,4 +1,4 @@
-![](mumakil/1.jpg)
+![Mûmakil com torres de guerra avançam entre os Haradrim em Pelennor (filme)](mumakil/1.jpg)
 
 > *"Então os olifantes existem, e eu vi um. Que vida!"*
 >> \- Samwise Gamgi, depois da emboscada em Ithilien, em As Duas Torres

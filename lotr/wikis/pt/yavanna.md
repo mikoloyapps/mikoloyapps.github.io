@@ -1,4 +1,4 @@
-![](ents/2.jpg)
+![Yavanna entre as árvores que trouxe ao mundo](ents/2.jpg)
 
 > *"Quem dera as árvores pudessem falar em nome de todos os seres que têm raízes..."*
 >> \- Yavanna, a Manwë, em Valinor, em O Silmarillion

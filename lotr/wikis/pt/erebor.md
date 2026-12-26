@@ -1,4 +1,4 @@
-![](erebor/1.jpg)
+![O Portão Dianteiro de Erebor entre suas estátuas gigantescas (filme)](erebor/1.jpg)
 
 > *"Fumegava a montanha sob o luar; Os anões ouviram a ruína a marchar."*
 >> \- Os anões, cantando para Bilbo em Bolsão, em O Hobbit
@@ -73,7 +73,7 @@
 
 <53>Dáin veio das Colinas de Ferro com mais de quinhentos guerreiros, e as primeiras flechas já voavam quando goblins e lobos surgiram do norte como uma torrente. Anões, elfos e homens voltaram-se juntos contra eles. Thorin irrompeu do Portão e abriu caminho a golpes em direção ao líder dos goblins, Bolg, até ser derrubado por lanças; seus sobrinhos Fíli e Kíli morreram defendendo-o. As águias e o troca-peles Beorn decidiram a batalha.
 
-![](battleOfFiveArmies/1.jpg)
+![Azog conclama seu exército de orcs na marcha para Erebor (filme)](battleOfFiveArmies/1.jpg)
 
 #### Azog e seus exércitos diante da Montanha (filme)
 
@@ -88,7 +88,7 @@
 # Nos filmes
 ---
 
-![](thror/1.jpg)
+![O Rei Thrór em seu trono, em Erebor (filme)](thror/1.jpg)
 
 #### O Rei Thrór em seu trono (filme)
 

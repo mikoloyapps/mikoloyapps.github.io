@@ -1,4 +1,4 @@
-![](erebor/1.jpg)
+![La Porte Principale d'Erebor entre ses statues géantes (film)](erebor/1.jpg)
 
 > *« La montagne fumait sous la lune ; Les Nains, eux, entendirent le pas lourd du destin. »*
 >> \- Les Nains, chantant pour Bilbon à Cul-de-Sac, dans Le Hobbit
@@ -73,7 +73,7 @@
 
 <53>Dáin arriva des Monts de Fer avec plus de cinq cents guerriers, et les premières flèches volaient déjà quand Gobelins et loups déferlèrent du nord. Nains, Elfes et Hommes se retournèrent ensemble contre eux. Thorin surgit de la Porte et se tailla un chemin vers Bolg, le chef des Gobelins, jusqu'à ce que les coups de lance l'abattent ; ses neveux Fíli et Kíli moururent en le défendant. Les Aigles et Beorn, le changeur de peau, décidèrent de l'issue de la journée.
 
-![](battleOfFiveArmies/1.jpg)
+![Azog rallie son armée d'Orques en marche vers Erebor (film)](battleOfFiveArmies/1.jpg)
 
 #### Azog et ses armées devant la Montagne (film)
 
@@ -88,7 +88,7 @@
 # Dans les films
 ---
 
-![](thror/1.jpg)
+![Le roi Thrór sur son trône, à Erebor (film)](thror/1.jpg)
 
 #### Le roi Thrór sur son trône (film)
 

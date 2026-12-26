@@ -1,4 +1,4 @@
-![](beorn/1.jpg)
+![Die Zwerge drücken die Tür gegen Beorn in Bärengestalt zu (Film)](beorn/1.jpg)
 
 > *„Er ist sehr stark, und er ist ein Hautwechsler.“*
 >> \- Gandalf zu Bilbo in der Nähe des Carrock, im „Hobbit“

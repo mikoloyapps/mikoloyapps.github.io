@@ -1,4 +1,4 @@
-![](elladanAndElrohir/1.jpg)
+![İkiz kardeşler Elladan ve Elrohir, yıldızlı gece göğünün altında](elladanAndElrohir/1.jpg)
 
 <53>**Elladan** ve **Elrohir**, Yarımelf Elrond ile Ayrıkvadili Celebrían'ın ikiz oğullarıydı; Kuzey Dúnedain'i, Kuzey Kolcuları ve genel olarak insanlarla kurdukları yakın dostluk ve işbirliğiyle, ayrıca Yüzük Savaşı sırasında yaptıklarıyla tanınırlardı.
 

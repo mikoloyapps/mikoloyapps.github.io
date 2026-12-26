@@ -1,4 +1,4 @@
-![](earnur/1.jpg)
+![Glorfindel and Eärnur face the Witch-king at the Battle of Fornost](earnur/1.jpg)
 
 <53>**Eärnur** was the thirty-third and last King of Gondor until the accession of Aragorn II Elessar. He took the throne upon the death of his father Eärnil II in TA 2043, and after his disappearance the Stewards of Gondor ruled in his name for many generations.
 

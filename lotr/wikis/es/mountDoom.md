@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Un Nazgûl alado vuela entre Barad-dûr y el Monte del Destino en llamas](mordor/1.jpg)
 
 > *"No lo haré. ¡El Anillo es mío!"*
 >> \- Frodo, a Sam en las Grietas del Destino, en El retorno del Rey
@@ -12,7 +12,7 @@
 
 ## **La forja del Anillo**
 
-![](oneRing/1.jpg)
+![La inscripción del Anillo Único reluce en el dedo acorazado de Sauron (película)](oneRing/1.jpg)
 
 #### El Anillo Único y sus letras de fuego (película)
 
@@ -56,7 +56,7 @@
 
 <53>Dentro, al borde del fuego, Frodo reclamó el Anillo para sí y se lo puso. Sauron jamás había imaginado que alguien quisiera destruirlo. Ahora vio su error, se olvidó de sus ejércitos ante la Puerta Negra y envió a los Nazgûl, sus Espectros del Anillo, a toda velocidad hacia la montaña. Gollum fue más rápido: de un mordisco le arrancó a Frodo el Anillo de la mano, junto con el dedo, bailó de alegría y dio un paso más allá del borde.
 
-![](gandalf/22.jpg)
+![Un águila viene a buscar a Frodo y Sam en las laderas del Monte del Destino](gandalf/22.jpg)
 
 #### Un Águila acude en busca de Frodo y Sam en medio de la lava
 

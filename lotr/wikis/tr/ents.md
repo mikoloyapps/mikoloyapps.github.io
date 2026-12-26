@@ -1,4 +1,4 @@
-![](treebeard/7.jpg)
+![Ağaçsakal, dallarının arasında bir hobbitle (film)](treebeard/7.jpg)
 
 > *"Ben tam olarak kimsenin tarafında değilim, çünkü kimse tam olarak benim tarafımda değil"*
 >> \- Ağaçsakal, İki Kule'de Merry ile Pippin'e
@@ -12,7 +12,7 @@
 
 ## **Yavanna'nın Dileği**
 
-![](ents/2.jpg)
+![Yavanna, var ettiği ağaçların arasında](ents/2.jpg)
 
 #### Yavanna, dünyaya kazandırdığı ağaçların arasında
 
@@ -61,7 +61,7 @@
 # Görünüm ve Yaradılış
 ---
 
-![](treebeard/1.jpg)
+![Ağaçsakal Isengard'da (film)](treebeard/1.jpg)
 
 #### Kabuğu ve yosunlu sakalıyla Ağaçsakal
 

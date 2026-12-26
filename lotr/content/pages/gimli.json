@@ -1,0 +1,220 @@
+{
+  "sentence": {
+    "en": "Gimli, the only Dwarf in the Fellowship, sets out with old grudges against Elves and ends with an Elf for his closest friend and three hairs from Galadriel's head.",
+    "de": "Gimli, der einzige Zwerg der Gemeinschaft, bricht mit altem Groll gegen die Elben auf – und am Ende ist ein Elb sein engster Freund, und er besitzt drei Haare von Galadriels Haupt.",
+    "es": "Gimli, el único enano de la Comunidad, parte con viejos rencores contra los Elfos y termina con un elfo como amigo más íntimo y tres cabellos de Galadriel en su poder.",
+    "fr": "Seul Nain de la Communauté, Gimli part lourd de vieilles rancunes contre les Elfes ; il en revient avec un Elfe pour meilleur ami et trois cheveux de Galadriel.",
+    "it": "Gimli, l'unico Nano della Compagnia, parte con vecchi rancori verso gli Elfi e finisce per avere un Elfo come amico più caro e tre capelli di Galadriel in dono.",
+    "ja": "旅の仲間でただ一人のドワーフであるギムリは、エルフへの古い恨みを抱えて旅立ちながら、ついにはエルフを無二の友とし、ガラドリエルの髪を三筋授かる身となった。",
+    "ko": "반지 원정대의 유일한 난쟁이 김리는 요정에 대한 해묵은 원한을 품고 길을 떠나지만, 여정의 끝에는 요정을 가장 가까운 벗으로 얻고 갈라드리엘의 머리카락 세 올을 간직한다.",
+    "pt": "Gimli, o único anão da Sociedade, parte com velhos rancores contra os elfos e termina com um elfo como melhor amigo e três fios de cabelo de Galadriel.",
+    "ru": "Гимли, единственный гном в Братстве, пускается в путь со старыми обидами на эльфов, а в конце его лучший друг — эльф, и он хранит три волоса с головы Галадриэли.",
+    "tr": "Kardeşlik'in tek cücesi Gimli, elflere duyduğu eski kinle yola çıkar; yolun sonunda en yakın dostu bir elftir, yanında da Galadriel'in saçından üç tel taşır.",
+    "zh": "吉姆利是魔戒同盟中唯一的矮人，启程时对精灵满怀宿怨，最终却与一位精灵结为挚友，还得到了加拉德瑞尔的三根头发。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "gloin"
+    },
+    {
+      "label": "friend",
+      "wiki": "legolas"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of the Glittering Caves",
+        "de": "Herr der Glitzernden Höhlen",
+        "es": "Señor de las Cavernas Centelleantes",
+        "fr": "Seigneur des Cavernes Étincelantes",
+        "it": "Signore delle Caverne Scintillanti",
+        "ja": "燦光洞の領主",
+        "ko": "찬란한 동굴의 영주",
+        "pt": "Senhor das Cavernas Cintilantes",
+        "ru": "Владыка Блистающих пещер",
+        "tr": "Pırıltılı Mağaralar'ın Efendisi",
+        "zh": "晶辉洞领主"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Said to have sailed West with Legolas",
+        "de": "Wohl mit Legolas in den Westen gesegelt",
+        "es": "Se dice que zarpó al Oeste con Legolas",
+        "fr": "Parti vers l'Ouest avec Legolas, dit-on",
+        "it": "Salpato per l'Ovest con Legolas, si dice",
+        "ja": "レゴラスと西方へ船出したと伝わる",
+        "ko": "레골라스와 서녘으로 항해했다고 함",
+        "pt": "Teria navegado para o Oeste com Legolas",
+        "ru": "По преданию, уплыл на Запад с Леголасом",
+        "tr": "Legolas'la Batı'ya açıldığı söylenir",
+        "zh": "据说与莱戈拉斯一同渡海西去"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "John Rhys-Davies",
+        "de": "John Rhys-Davies",
+        "es": "John Rhys-Davies",
+        "fr": "John Rhys-Davies",
+        "it": "John Rhys-Davies",
+        "ja": "ジョン・リス＝デイヴィス",
+        "ko": "존 라이스데이비스",
+        "pt": "John Rhys-Davies",
+        "ru": "Джон Рис-Дэвис",
+        "tr": "John Rhys-Davies",
+        "zh": "约翰·瑞斯-戴维斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gimli, judged too young at sixty-two, stays behind when Glóin leaves for the Lonely Mountain",
+        "de": "Gimli gilt mit zweiundsechzig als zu jung und bleibt zurück, als Glóin zum Einsamen Berg aufbricht",
+        "es": "A Gimli, con sesenta y dos años, lo creen demasiado joven para partir con Glóin hacia la Montaña Solitaria",
+        "fr": "Jugé trop jeune à soixante-deux ans, Gimli reste au logis quand Glóin part pour la Montagne Solitaire",
+        "it": "Gimli, ritenuto troppo giovane a sessantadue anni, non parte con Glóin per la Montagna Solitaria",
+        "ja": "62歳のギムリは若すぎるとされ、はなれ山へ旅立つグローインを見送って留守に残る",
+        "ko": "예순두 살의 김리가 너무 어리다는 이유로 글로인의 외로운 산 원정에 따라가지 못하고 남는다",
+        "pt": "Considerado jovem demais aos 62 anos, Gimli fica para trás quando Glóin parte para a Montanha Solitária",
+        "ru": "Гимли в свои шестьдесят два сочтён слишком юным и остаётся дома, когда Глоин уходит к Одинокой горе",
+        "tr": "Altmış iki yaşındaki Gimli çok genç bulunur ve Glóin Yalnız Dağ'a giderken geride kalır",
+        "zh": "格罗因动身前往孤山，六十二岁的吉姆利被认为年纪太轻，只得留下"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Elrond chooses Gimli to stand for the Dwarves in the Fellowship of the Ring",
+        "de": "Elrond bestimmt Gimli zum Vertreter der Zwerge in der Gemeinschaft des Ringes",
+        "es": "Elrond elige a Gimli para representar a los Enanos en la Comunidad del Anillo",
+        "fr": "Elrond choisit Gimli pour représenter les Nains au sein de la Communauté de l'Anneau",
+        "it": "Elrond sceglie Gimli per rappresentare i Nani nella Compagnia dell'Anello",
+        "ja": "エルロンドが、旅の仲間に加わるドワーフの代表としてギムリを選ぶ",
+        "ko": "엘론드가 반지 원정대에서 난쟁이를 대표할 인물로 김리를 선택한다",
+        "pt": "Elrond escolhe Gimli para representar os anões na Sociedade do Anel",
+        "ru": "Элронд избирает Гимли представлять гномов в Братстве Кольца",
+        "tr": "Elrond, Yüzük Kardeşliği'nde cüceleri temsil etmek üzere Gimli'yi seçer",
+        "zh": "埃尔隆德选定吉姆利代表矮人加入魔戒同盟"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gimli finds Balin's tomb in Moria and learns that the Dwarf colony was wiped out",
+        "de": "Gimli findet in Moria Balins Grab und erfährt, dass die Zwergenkolonie ausgelöscht wurde",
+        "es": "Gimli encuentra en Moria la tumba de Balin y descubre que la colonia de los Enanos fue aniquilada",
+        "fr": "Gimli découvre la tombe de Balin dans la Moria et apprend que la colonie des Nains a été anéantie",
+        "it": "Gimli trova a Moria la Tomba di Balin e scopre che la colonia dei Nani è stata sterminata",
+        "ja": "ギムリがモリアでバーリンの墓を見つけ、ドワーフの入植地が全滅したことを知る",
+        "ko": "김리가 모리아에서 발린의 무덤을 발견하고 난쟁이 개척단이 전멸했음을 알게 된다",
+        "pt": "Gimli encontra o Túmulo de Balin em Moria e descobre que a colônia dos anões foi exterminada",
+        "ru": "Гимли находит в Мории гробницу Балина и узнаёт, что колония гномов истреблена",
+        "tr": "Gimli, Moria'da Balin'in mezarını bulur ve cüce kolonisinin yok edildiğini öğrenir",
+        "zh": "吉姆利在墨瑞亚发现巴林之墓，得知来此定居的矮人已全部遇难"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Galadriel gives Gimli three hairs from her head as a parting gift in Lothlórien",
+        "de": "Galadriel schenkt Gimli zum Abschied in Lothlórien drei Haare von ihrem Haupt",
+        "es": "En Lothlórien, Galadriel entrega a Gimli tres de sus cabellos como regalo de despedida",
+        "fr": "En Lothlórien, Galadriel offre à Gimli trois de ses cheveux en cadeau d'adieu",
+        "it": "Al commiato da Lothlórien, Galadriel dona a Gimli tre dei suoi capelli",
+        "ja": "ガラドリエルがロスロリアンでの別れの贈り物として、ギムリに自分の髪を三筋与える",
+        "ko": "로스로리엔에서 갈라드리엘이 김리에게 작별 선물로 자신의 머리카락 세 올을 준다",
+        "pt": "Galadriel dá a Gimli três fios de seu cabelo como presente de despedida em Lothlórien",
+        "ru": "Галадриэль на прощание дарит Гимли в Лотлориэне три волоса со своей головы",
+        "tr": "Galadriel, Lothlórien'de Gimli'ye veda armağanı olarak saçından üç tel verir",
+        "zh": "在洛丝罗瑞恩临别之际，加拉德瑞尔将自己的三根头发赠给吉姆利"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gimli beats Legolas by forty-two to forty-one in their count of slain foes at Helm's Deep",
+        "de": "Gimli besiegt Legolas in Helms Klamm im Wettstreit um die erschlagenen Feinde mit 42 zu 41",
+        "es": "En el Abismo de Helm, Gimli vence a Legolas por 42 a 41 en la cuenta de enemigos abatidos",
+        "fr": "Au Gouffre de Helm, Gimli bat Legolas : quarante-deux ennemis abattus contre quarante et un",
+        "it": "Al Fosso di Helm Gimli batte Legolas quarantadue a quarantuno nella conta dei nemici uccisi",
+        "ja": "ヘルム峡谷で討ち取った敵の数を競い、ギムリが42対41でレゴラスに勝つ",
+        "ko": "헬름협곡에서 김리가 쓰러뜨린 적의 수를 겨루어 42 대 41로 레골라스를 이긴다",
+        "pt": "Gimli vence Legolas por 42 a 41 na contagem de inimigos abatidos no Abismo de Helm",
+        "ru": "В Хельмовой Пади Гимли побеждает Леголаса в счёте убитых врагов: сорок два против сорока одного",
+        "tr": "Miğfer Dibi'ndeki düşman öldürme yarışında Gimli, Legolas'ı kırk bire karşı kırk ikiyle geçer",
+        "zh": "海尔姆深谷一战，吉姆利以四十二比四十一的杀敌数胜过莱戈拉斯"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gimli pulls Pippin out alive from under a dead troll after the battle at the Black Gate",
+        "de": "Nach der Schlacht am Schwarzen Tor zieht Gimli Pippin lebend unter einem toten Troll hervor",
+        "es": "Gimli saca a Pippin con vida de debajo de un troll muerto tras la batalla ante la Puerta Negra",
+        "fr": "Après la bataille de la Porte Noire, Gimli dégage Pippin, vivant, de sous le cadavre d'un Troll",
+        "it": "Dopo la battaglia al Cancello Nero, Gimli estrae Pipino ancora vivo da sotto il cadavere di un Troll",
+        "ja": "黒門の戦いの後、ギムリが死んだトロルの下からピピンを生きたまま引き出す",
+        "ko": "암흑의 성문 앞 전투가 끝난 뒤 김리가 죽은 트롤 밑에 깔린 피핀을 산 채로 끌어낸다",
+        "pt": "Gimli retira Pippin com vida de debaixo de um troll morto após a batalha no Portão Negro",
+        "ru": "После битвы у Чёрных врат Гимли вытаскивает живого Пиппина из-под мёртвого тролля",
+        "tr": "Kara Kapı'daki savaşın ardından Gimli, Pippin'i ölü bir trolün altından sağ çıkarır",
+        "zh": "黑门前的战斗结束后，吉姆利从死去的食人妖身下救出还活着的皮平"
+      }
+    },
+    {
+      "text": {
+        "en": "Gimli leads Dwarves of the Lonely Mountain south and becomes Lord of the Glittering Caves",
+        "de": "Gimli führt Zwerge vom Einsamen Berg nach Süden und wird Herr der Glitzernden Höhlen",
+        "es": "Gimli lleva al sur a enanos de la Montaña Solitaria y se convierte en Señor de las Cavernas Centelleantes",
+        "fr": "Gimli mène au sud des Nains de la Montagne Solitaire et devient Seigneur des Cavernes Étincelantes",
+        "it": "Gimli guida a sud alcuni Nani della Montagna Solitaria e diventa Signore delle Caverne Scintillanti",
+        "ja": "ギムリがはなれ山のドワーフを率いて南へ移り、燦光洞の領主となる",
+        "ko": "김리가 외로운 산의 난쟁이들을 이끌고 남쪽으로 가 찬란한 동굴의 영주가 된다",
+        "pt": "Gimli conduz anões da Montanha Solitária para o sul e se torna Senhor das Cavernas Cintilantes",
+        "ru": "Гимли уводит на юг часть гномов Одинокой горы и становится Владыкой Блистающих пещер",
+        "tr": "Gimli, Yalnız Dağ'ın cücelerinden bir grubu güneye götürür ve Pırıltılı Mağaralar'ın Efendisi olur",
+        "zh": "吉姆利率领孤山的一批矮人南下，成为晶辉洞领主"
+      }
+    },
+    {
+      "when": "FO 120",
+      "text": {
+        "en": "Gimli, aged 262, is said to sail into the West with Legolas after King Aragorn's death",
+        "de": "Nach König Aragorns Tod segelt Gimli, 262 Jahre alt, der Überlieferung nach mit Legolas in den Westen",
+        "es": "Se dice que Gimli, a los 262 años, zarpa hacia el Oeste con Legolas tras la muerte del rey Aragorn",
+        "fr": "À 262 ans, après la mort du roi Aragorn, Gimli s'embarque, dit-on, vers l'Ouest avec Legolas",
+        "it": "Dopo la morte di re Aragorn, Gimli, a 262 anni, salpa con Legolas verso l'Ovest, a quanto si narra",
+        "ja": "アラゴルン王の死後、262歳のギムリがレゴラスとともに西方へ船出したと伝えられる",
+        "ko": "아라고른 왕이 죽은 뒤 262세의 김리가 레골라스와 함께 배를 타고 서녘으로 떠났다고 전한다",
+        "pt": "Conta-se que Gimli, aos 262 anos, navega para o Oeste com Legolas após a morte do Rei Aragorn",
+        "ru": "После смерти короля Арагорна 262-летний Гимли, по преданию, уплывает с Леголасом на Запад",
+        "tr": "Kral Aragorn'un ölümünden sonra 262 yaşındaki Gimli'nin Legolas'la Batı'ya yelken açtığı söylenir",
+        "zh": "阿拉贡王去世后，262岁的吉姆利据说与莱戈拉斯一同扬帆前往西方"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gimli",
+      "occasion": {
+        "en": "to Elrond, as the Fellowship sets out from Rivendell",
+        "de": "zu Elrond, beim Aufbruch der Gemeinschaft aus Bruchtal",
+        "es": "a Elrond, cuando la Comunidad parte de Rivendel",
+        "fr": "à Elrond, quand la Communauté quitte Fondcombe",
+        "it": "a Elrond, mentre la Compagnia parte da Gran Burrone",
+        "ja": "エルロンドに、旅の仲間が裂け谷を発つとき",
+        "ko": "원정대가 깊은골을 떠날 때 엘론드에게",
+        "pt": "a Elrond, quando a Sociedade parte de Valfenda",
+        "ru": "Элронду, когда Братство выступает из Ривенделла",
+        "tr": "Elrond'a, Kardeşlik Ayrıkvadi'den yola çıkarken",
+        "zh": "魔戒同盟从幽谷启程时，对埃尔隆德"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](lothlorien/1.jpg)
+![Galadriel diante da Sociedade, entre os mallorns de Lothlórien](lothlorien/1.jpg)
 
 > *"Não há árvores como as árvores daquela terra."*
 >> \- Legolas, à Sociedade, no caminho depois de Moria, em A Sociedade do Anel
@@ -51,7 +51,7 @@
 
 ## **Galadriel e Celeborn**
 
-![](galadriel/1.jpg)
+![Galadriel sob a lua crescente em Valfenda (filme)](galadriel/1.jpg)
 
 #### Galadriel, Senhora da Floresta Dourada (filme)
 

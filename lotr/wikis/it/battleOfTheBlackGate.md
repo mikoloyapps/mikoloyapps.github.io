@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![Il Cancello Nero di Mordor, chiuso tra le sue due torri di guardia (film)](battleOfTheBlackGate/1.jpg)
 
 > *"Dobbiamo fare di noi stessi l'esca, anche se le sue fauci dovessero chiudersi su di noi."*
 >> \- Gandalf, ai Capitani dell'Ovest, in Il ritorno del re

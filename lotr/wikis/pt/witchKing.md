@@ -1,4 +1,4 @@
-![](witchKing/1.jpg)
+![O Rei dos Bruxos ergue a espada flamejante, montado em sua besta alada (filme)](witchKing/1.jpg)
 
 > *"Sobre ela sentava-se um vulto de manto negro, enorme e ameaçador. Usava uma coroa de aço, mas entre o aro e o manto nada se via, a não ser um brilho mortal de olhos: o Senhor dos Nazgûl... agora ele tinha voltado, trazendo a ruína, transformando a esperança em desespero e a vitória em morte. Empunhava uma grande maça negra."*
 >> \- O Retorno do Rei
@@ -46,7 +46,7 @@
 
 <53>Agora, a única resistência contra suas forças era o Reino de Arthedain. Os exércitos do Rei dos Bruxos invadiram Arthedain e chegaram perto de destruí-lo, mas o Rei Araphor, com a ajuda dos elfos de Lindon e de Valfenda, conseguiu defender a capital, Fornost Erain, e repelir os invasores.
 
-![](witchKing/6.jpg)
+![O Rei dos Bruxos entre chamas, as mãos apoiadas numa espada incandescente](witchKing/6.jpg)
 
 <53>Uma paz inquieta se instaurou, mas o imortal Senhor dos Nazgûl podia travar sua guerra ao longo de centenas de anos. Após a morte do último Dúnadan sobrevivente de Cardolan, em 1636 T.E., ele enviou espíritos malignos, as Criaturas Tumulares, para as Colinas dos Túmulos, a fim de evitar o renascimento daquele reino. Finalmente, em 1974 T.E., o Rei dos Bruxos proclamou vitória no norte, quando suas forças capturaram Fornost Erain. Com a queda da cidade, ruiu o último bastião do antigo Reino do Norte e, embora Arvedui Último Rei tenha tentado escapar pelo extremo norte, ele se afogou na Baía Gelada de Forochel, e os últimos vestígios do reino de Arnor foram extintos.
 

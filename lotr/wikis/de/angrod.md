@@ -1,4 +1,4 @@
-![](angrod/1.jpg)
+![Angrod mit einem weißen Pferd zwischen hohem Gras und Blumen](angrod/1.jpg)
 
 <53>**Angrod** war ein Elb aus dem Volk der Noldor, der zweite Sohn von Finarfin und Herr der Noldor von Dorthonion. Er war der Vater von Orodreth und somit der Großvater des berühmten Gil-galad.
 

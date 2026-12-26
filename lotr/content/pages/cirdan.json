@@ -1,0 +1,199 @@
+{
+  "sentence": {
+    "en": "Círdan the Shipwright longed for Valinor, yet stayed behind through three Ages to build ships for others, and gave his Ring of Fire to Gandalf.",
+    "de": "Círdan der Schiffbauer sehnte sich nach Valinor, blieb aber drei Zeitalter lang zurück, um Schiffe für andere zu bauen, und gab seinen Ring des Feuers Gandalf.",
+    "es": "Círdan el Carpintero de Barcos añoraba Valinor, pero se quedó durante tres Edades construyendo barcos para otros, y entregó su Anillo del Fuego a Gandalf.",
+    "fr": "Círdan le Charpentier de Navires se languissait de Valinor, mais il resta trois Âges durant à bâtir des vaisseaux pour autrui, et remit son Anneau du Feu à Gandalf.",
+    "it": "Círdan il Carpentiere anelava a Valinor, eppure per tre Ere rimase a costruire navi per gli altri, e donò a Gandalf il suo Anello del Fuoco.",
+    "ja": "船造りのキーアダンは、ヴァリノールに焦がれながらも三つの時代にわたってとどまり、他の者たちのために船を造り続け、自らの火の指輪をガンダルフに託した。",
+    "ko": "조선공 키르단은 발리노르를 동경하면서도 세 시대가 지나도록 뒤에 남아 다른 이들을 위해 배를 지었고, 자신이 지닌 불의 반지를 간달프에게 내주었다.",
+    "pt": "Círdan, o Armador, ansiava por Valinor, mas ficou para trás durante três Eras, construindo navios para os outros, e entregou a Gandalf seu Anel do Fogo.",
+    "ru": "Кирдан Корабел тосковал по Валинору, но три Эпохи не покидал Средиземья, строил корабли для других, а своё Кольцо Огня отдал Гэндальфу.",
+    "tr": "Gemi Yapımcısı Círdan Valinor'un özlemini çekti, yine de üç Çağ boyunca geride kalıp başkaları için gemiler yaptı ve taşıdığı Ateş Yüzüğü'nü Gandalf'a verdi.",
+    "zh": "造船者奇尔丹向往维林诺，却在中洲留守了三个纪元，为他人造船，并将自己的火之戒赠给了甘道夫。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "wiki": "sindar"
+    },
+    {
+      "label": "home",
+      "wiki": "greyHavens"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of the Falathrim",
+        "de": "Herr der Falathrim",
+        "es": "Señor de los Falathrim",
+        "fr": "Seigneur des Falathrim",
+        "it": "Signore dei Falathrim",
+        "ja": "ファラスリムの君主",
+        "ko": "팔라스림의 군주",
+        "pt": "Senhor dos Falathrim",
+        "ru": "Владыка фалатрим",
+        "tr": "Falathrim'in Efendisi",
+        "zh": "法拉斯民之主"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Nowë, his original name",
+        "de": "Nowe, sein ursprünglicher Name",
+        "es": "Nowë, su nombre original",
+        "fr": "Nowë, son nom d'origine",
+        "it": "Nowë, il suo nome originario",
+        "ja": "ノウェ（本来の名）",
+        "ko": "노웨(본명)",
+        "pt": "Nowë, seu nome original",
+        "ru": "Новэ, изначальное имя",
+        "tr": "Nowë, ilk adı",
+        "zh": "诺威（本名）"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Sailed West aboard the last ship",
+        "de": "Fahrt nach Westen auf dem letzten Schiff",
+        "es": "Partió al Oeste en el último barco",
+        "fr": "Parti vers l'Ouest sur le dernier navire",
+        "it": "Salpato per l'Ovest sull'ultima nave",
+        "ja": "最後の船で西方へ去った",
+        "ko": "마지막 배로 서녘을 향해 떠남",
+        "pt": "Partida para o Oeste no último navio",
+        "ru": "Уплыл на Запад на последнем корабле",
+        "tr": "Son gemiyle Batı'ya yelken açtı",
+        "zh": "乘最后一艘船西渡"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Círdan searches so long for his lost kinsman Elwë that he misses the crossing to Valinor",
+        "de": "Círdan sucht so lange nach seinem verschollenen Verwandten Elwe, dass er die Überfahrt nach Valinor versäumt",
+        "es": "Círdan busca tanto tiempo a su pariente perdido Elwë que pierde la ocasión de cruzar a Valinor",
+        "fr": "Círdan cherche si longtemps Elwë, son parent disparu, qu'il manque la traversée vers Valinor",
+        "it": "Círdan cerca così a lungo il parente scomparso Elwë da perdere la traversata per Valinor",
+        "ja": "キーアダンが行方知れずの同族エルウェを長く捜し続け、ヴァリノールへ渡る機会を逃す",
+        "ko": "키르단이 사라진 친족 엘웨를 오래 찾아 헤매다 발리노르로 건너갈 기회를 놓친다",
+        "pt": "Círdan procura por tanto tempo Elwë, seu parente perdido, que perde a travessia para Valinor",
+        "ru": "Кирдан так долго ищет пропавшего родича Эльвэ, что опаздывает к переправе в Валинор",
+        "tr": "Círdan kayıp akrabası Elwë'yi öyle uzun arar ki Valinor'a geçiş fırsatını kaçırır",
+        "zh": "奇尔丹久久寻找失踪的亲族埃尔威，错过了前往维林诺的渡海之行"
+      }
+    },
+    {
+      "when": "FA 473",
+      "text": {
+        "en": "Morgoth's armies destroy Círdan's havens in the Falas, and he escapes by sea to the Isle of Balar",
+        "de": "Morgoths Heere zerstören Círdans Häfen in der Falas, und er entkommt übers Meer zur Insel Balar",
+        "es": "Los ejércitos de Morgoth destruyen los puertos de Círdan en las Falas, y él huye por mar a la Isla de Balar",
+        "fr": "Les armées de Morgoth détruisent les havres de Círdan aux Falas, et il s'enfuit par mer vers l'Île de Balar",
+        "it": "Distrutti dagli eserciti di Morgoth i suoi porti nelle Falas, Círdan fugge per mare all'Isola di Balar",
+        "ja": "モルゴスの軍勢がファラスにあるキーアダンの港を滅ぼし、彼は海路バラール島へ逃れる",
+        "ko": "모르고스의 군대가 팔라스에 있는 키르단의 항구들을 파괴하자 그는 바닷길로 발라르섬으로 피신한다",
+        "pt": "Os exércitos de Morgoth destroem os portos de Círdan nas Falas, e ele foge por mar para a Ilha de Balar",
+        "ru": "Войска Моргота разрушают гавани Кирдана в Фаласе, и он морем уходит на остров Балар",
+        "tr": "Morgoth'un orduları Círdan'ın Falas'taki limanlarını yıkar, Círdan denizden Balar Adası'na kaçar",
+        "zh": "魔苟斯的军队摧毁奇尔丹在法拉斯的海港，他从海上逃往巴拉尔岛"
+      }
+    },
+    {
+      "text": {
+        "en": "Círdan helps Eärendil build Vingilot, the ship that will reach Valinor",
+        "de": "Círdan hilft Earendil beim Bau von Vingilot, dem Schiff, das Valinor erreichen wird",
+        "es": "Círdan ayuda a Eärendil a construir Vingilot, el barco que llegará a Valinor",
+        "fr": "Círdan aide Eärendil à construire Vingilot, le navire qui atteindra Valinor",
+        "it": "Círdan aiuta Eärendil a costruire Vingilot, la nave che raggiungerà Valinor",
+        "ja": "キーアダンが、のちにヴァリノールへ至る船ヴィンギロトの建造でエアレンディルを助ける",
+        "ko": "키르단이 에아렌딜을 도와 훗날 발리노르에 닿을 배 빙길로트를 만든다",
+        "pt": "Círdan ajuda Eärendil a construir Vingilot, o navio que chegará a Valinor",
+        "ru": "Кирдан помогает Эарендилю построить Вингилот — корабль, который достигнет Валинора",
+        "tr": "Círdan, Valinor'a ulaşacak olan Vingilot gemisinin yapımında Eärendil'e yardım eder",
+        "zh": "奇尔丹帮助埃雅仁迪尔建造汶基洛特，这艘船日后将抵达维林诺"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Círdan and Elrond urge Isildur to throw the One Ring into the fire, but he refuses",
+        "de": "Círdan und Elrond drängen Isildur, den Einen Ring ins Feuer zu werfen, doch er weigert sich",
+        "es": "Círdan y Elrond instan a Isildur a arrojar el Anillo Único al fuego, pero él se niega",
+        "fr": "Círdan et Elrond pressent Isildur de jeter l'Anneau Unique au feu, mais il refuse",
+        "it": "Círdan ed Elrond esortano Isildur a gettare l'Unico Anello nel fuoco, ma egli rifiuta",
+        "ja": "キーアダンとエルロンドが一つの指輪を火に投じるよう強く促すが、イシルドゥアは拒む",
+        "ko": "키르단과 엘론드가 절대반지를 불 속에 던지라고 권하지만 이실두르는 거부한다",
+        "pt": "Círdan e Elrond insistem com Isildur para que lance o Um Anel ao fogo, mas ele se recusa",
+        "ru": "Кирдан и Элронд убеждают Исилдура бросить Кольцо Всевластья в огонь, но он отказывается",
+        "tr": "Círdan ile Elrond, Isildur'u Tek Yüzük'ü ateşe atmaya çağırır ama Isildur reddeder",
+        "zh": "奇尔丹和埃尔隆德力劝伊熙尔杜将至尊戒投入火中，却遭到拒绝"
+      }
+    },
+    {
+      "text": {
+        "en": "Círdan foresees Gandalf's future and gives him Narya, the Ring of Fire",
+        "de": "Círdan sieht Gandalfs Zukunft voraus und gibt ihm Narya, den Ring des Feuers",
+        "es": "Círdan prevé el futuro de Gandalf y le entrega Narya, el Anillo del Fuego",
+        "fr": "Círdan entrevoit l'avenir de Gandalf et lui remet Narya, l'Anneau du Feu",
+        "it": "Círdan prevede il futuro di Gandalf e gli dona Narya, l'Anello del Fuoco",
+        "ja": "キーアダンがガンダルフの行く末を見通し、火の指輪ナルヤを授ける",
+        "ko": "키르단이 간달프의 앞날을 내다보고 그에게 불의 반지 나랴를 준다",
+        "pt": "Círdan prevê o futuro de Gandalf e lhe dá Narya, o Anel do Fogo",
+        "ru": "Кирдан прозревает будущее Гэндальфа и отдаёт ему Нарью, Кольцо Огня",
+        "tr": "Círdan Gandalf'ın geleceğini sezer ve ona Ateş Yüzüğü Narya'yı verir",
+        "zh": "奇尔丹预见到甘道夫的未来，将火之戒纳雅赠给他"
+      }
+    },
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "Círdan and the Elves of Lindon help to defeat Angmar in the Battle of Fornost",
+        "de": "Círdan und die Elben von Lindon helfen, Angmar in der Schlacht von Fornost zu besiegen",
+        "es": "Círdan y los Elfos de Lindon ayudan a derrotar a Angmar en la Batalla de Fornost",
+        "fr": "Círdan et les Elfes du Lindon contribuent à la défaite d'Angmar lors de la Bataille de Fornost",
+        "it": "Círdan e gli Elfi del Lindon contribuiscono a sconfiggere Angmar nella Battaglia di Fornost",
+        "ja": "キーアダンとリンドンのエルフが、フォルノストの合戦でアングマールを破るのに力を貸す",
+        "ko": "키르단과 린돈의 요정들이 포르노스트 전투에서 앙그마르를 무찌르는 데 힘을 보탠다",
+        "pt": "Círdan e os elfos de Lindon ajudam a derrotar Angmar na Batalha de Fornost",
+        "ru": "Кирдан и эльфы Линдона помогают разгромить Ангмар в Битве при Форносте",
+        "tr": "Círdan ve Lindon elfleri, Fornost Savaşı'nda Angmar'ın yenilmesine yardım eder",
+        "zh": "奇尔丹与林顿的精灵在佛诺斯特之战中协力击败安格玛"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Círdan greets the Ring-bearers at the Grey Havens, where the ship he built takes them West",
+        "de": "Círdan empfängt die Ringträger an den Grauen Anfurten, wo sein Schiff sie nach Westen trägt",
+        "es": "Círdan recibe a los Portadores en los Puertos Grises, donde el barco que ha construido los lleva al Oeste",
+        "fr": "Círdan accueille les Porteurs de l'Anneau aux Havres Gris, d'où le navire qu'il a bâti les mène vers l'Ouest",
+        "it": "Ai Porti Grigi Círdan accoglie i Portatori dell'Anello, che la nave da lui costruita porta all'Ovest",
+        "ja": "キーアダンが灰色港で指輪所持者たちを迎え、彼の造った船が一行を西方へ運ぶ",
+        "ko": "키르단이 회색항구에서 반지의 사자들을 맞이하고, 그가 만든 배가 그들을 서녘으로 실어 간다",
+        "pt": "Círdan recebe os Portadores do Anel nos Portos Cinzentos, de onde o navio que construiu os leva ao Oeste",
+        "ru": "Кирдан встречает Хранителей Кольца в Серых Гаванях, откуда построенный им корабль увозит их на Запад",
+        "tr": "Círdan, Yüzük Taşıyıcılarını Gri Limanlar'da karşılar; yaptığı gemi onları Batı'ya götürür",
+        "zh": "奇尔丹在灰港迎接持戒人，他所造的船将载着他们前往西方"
+      }
+    },
+    {
+      "text": {
+        "en": "Círdan leaves Middle-earth on the last ship with the last of the High Elves",
+        "de": "Círdan verlässt Mittelerde auf dem letzten Schiff mit den letzten der Hochelben",
+        "es": "Círdan abandona la Tierra Media en el último barco con los últimos Altos Elfos",
+        "fr": "Círdan quitte la Terre du Milieu sur le dernier navire, avec les derniers Hauts Elfes",
+        "it": "Círdan lascia la Terra di Mezzo sull'ultima nave, con gli ultimi degli Alti Elfi",
+        "ja": "キーアダンが、最後まで残った上のエルフ（かみのエルフ）とともに、最後の船で中つ国（なかつくに）を去る",
+        "ko": "키르단이 마지막 남은 높은요정들과 함께 마지막 배를 타고 가운데땅을 떠난다",
+        "pt": "Círdan deixa a Terra-média no último navio, com os últimos altos elfos",
+        "ru": "Кирдан покидает Средиземье на последнем корабле вместе с последними из высоких эльфов",
+        "tr": "Círdan, Yüce Elflerin sonuncularıyla birlikte son gemiyle Orta Dünya'dan ayrılır",
+        "zh": "奇尔丹与最后的高等精灵一起，乘最后一艘船离开中洲"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](tomBombadil/7.jpg)
+![Baccador tira Tom Bombadil in acqua per la barba](tomBombadil/7.jpg)
 
 > *"Ridete e siate allegri! Io sono Baccador, figlia del Fiume."*
 >> \- Baccador, a Frodo in La Compagnia dell'Anello

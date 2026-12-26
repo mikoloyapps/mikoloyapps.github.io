@@ -1,4 +1,4 @@
-![](treebeard/7.jpg)
+![Barbalbero con uno Hobbit tra i rami (film)](treebeard/7.jpg)
 
 > *"Non sono del tutto dalla parte di nessuno, perché nessuno è del tutto dalla mia parte"*
 >> \- Barbalbero, a Merry e Pipino in Le due torri
@@ -12,7 +12,7 @@
 
 ## **Il desiderio di Yavanna**
 
-![](ents/2.jpg)
+![Yavanna tra gli alberi che ha portato nel mondo](ents/2.jpg)
 
 #### Yavanna tra gli alberi che ha portato nel mondo
 
@@ -61,7 +61,7 @@
 # Aspetto e natura
 ---
 
-![](treebeard/1.jpg)
+![Barbalbero a Isengard (film)](treebeard/1.jpg)
 
 #### Barbalbero, con la sua corteccia e la barba muschiosa
 

@@ -1,0 +1,344 @@
+{
+  "sentence": {
+    "en": "Aragorn grew up in Rivendell without knowing his true name, roamed the wild as the Ranger Strider, and at 88 was crowned King of Gondor and Arnor.",
+    "de": "Aragorn wuchs in Bruchtal auf, ohne seinen wahren Namen zu kennen, durchstreifte als Waldläufer Streicher die Wildnis und wurde mit 88 Jahren zum König von Gondor und Arnor gekrönt.",
+    "es": "Aragorn creció en Rivendel sin conocer su verdadero nombre, recorrió el Yermo como el Montaraz Trancos y a los 88 años fue coronado Rey de Gondor y Arnor.",
+    "fr": "Élevé à Fondcombe sans connaître son vrai nom, Aragorn devint Grands-Pas, le Rôdeur des Terres Sauvages, avant d'être couronné, à 88 ans, Roi du Gondor et d'Arnor.",
+    "it": "Aragorn crebbe a Gran Burrone ignaro del suo vero nome, percorse le Terre Selvagge come il Ramingo Grampasso e a 88 anni fu incoronato Re di Gondor e Arnor.",
+    "ja": "真の名を知らぬまま裂け谷で育ち、野伏の馳夫（はせお）として荒野をさすらったアラゴルンは、88歳でゴンドールとアルノールの王として冠を戴いた。",
+    "ko": "깊은골에서 자신의 본명을 모른 채 자란 아라고른은 순찰자 성큼걸이로 황야를 떠돌다가 88세에 곤도르와 아르노르의 왕으로 즉위했다.",
+    "pt": "Aragorn cresceu em Valfenda sem saber seu verdadeiro nome, percorreu o Ermo como o Guardião Passolargo e, aos 88 anos, foi coroado Rei de Gondor e Arnor.",
+    "ru": "Арагорн вырос в Ривенделле, не зная своего настоящего имени, скитался по глуши как следопыт Бродяжник, а в 88 лет был коронован как Король Гондора и Арнора.",
+    "tr": "Aragorn, gerçek adını bilmeden Ayrıkvadi'de büyüdü, Kolcu Yolgezer adıyla yabanda dolaştı ve 88 yaşında Gondor ve Arnor Kralı olarak taç giydi.",
+    "zh": "阿拉贡在幽谷长大，却不知道自己的真名；他曾是浪迹荒野的游民“大步佬”，88岁时加冕为刚铎与阿尔诺的国王。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "High King of Gondor and Arnor",
+        "de": "Hochkönig von Gondor und Arnor",
+        "es": "Rey Supremo de Gondor y Arnor",
+        "fr": "Haut Roi du Gondor et d'Arnor",
+        "it": "Re Supremo di Gondor e Arnor",
+        "ja": "ゴンドールとアルノールの上級王",
+        "ko": "곤도르와 아르노르의 대왕",
+        "pt": "Alto Rei de Gondor e Arnor",
+        "ru": "Верховный король Гондора и Арнора",
+        "tr": "Gondor ve Arnor Yüce Kralı",
+        "zh": "刚铎与阿尔诺至高王"
+      }
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Arathorn II and Gilraen",
+        "de": "Arathorn II. und Gilraen",
+        "es": "Arathorn II y Gilraen",
+        "fr": "Arathorn II et Gilraen",
+        "it": "Arathorn II e Gilraen",
+        "ja": "アラソルン二世とギルライン",
+        "ko": "아라소른 2세와 길라엔",
+        "pt": "Arathorn II e Gilraen",
+        "ru": "Араторн II и Гилраэн",
+        "tr": "II. Arathorn ve Gilraen",
+        "zh": "阿拉松二世与吉尔蕾恩"
+      }
+    },
+    {
+      "label": "spouse",
+      "wiki": "arwen"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Andúril, reforged from Narsil",
+        "de": "Andúril, aus Narsil neu geschmiedet",
+        "es": "Andúril, la Narsil forjada de nuevo",
+        "fr": "Andúril, reforgée à partir de Narsil",
+        "it": "Andúril, forgiata di nuovo da Narsil",
+        "ja": "アンドゥリル（ナルシルを鍛え直した剣）",
+        "ko": "안두릴(나르실을 다시 벼린 검)",
+        "pt": "Andúril, reforjada a partir de Narsil",
+        "ru": "Андуриль, перекованный из Нарсила",
+        "tr": "Narsil'den yeniden dövülen Andúril",
+        "zh": "安督利尔，由纳熙尔重铸而成"
+      },
+      "wiki": "anduril"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Viggo Mortensen",
+        "de": "Viggo Mortensen",
+        "es": "Viggo Mortensen",
+        "fr": "Viggo Mortensen",
+        "it": "Viggo Mortensen",
+        "ja": "ヴィゴ・モーテンセン",
+        "ko": "비고 모텐슨",
+        "pt": "Viggo Mortensen",
+        "ru": "Вигго Мортенсен",
+        "tr": "Viggo Mortensen",
+        "zh": "维果·莫腾森"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2933",
+      "text": {
+        "en": "Elrond takes the two-year-old Aragorn into Rivendell after the death of his father Arathorn",
+        "de": "Elrond nimmt den zweijährigen Aragorn nach dem Tod seines Vaters Arathorn in Bruchtal auf",
+        "es": "Elrond acoge en Rivendel a Aragorn, de dos años, tras la muerte de su padre, Arathorn",
+        "fr": "Elrond recueille à Fondcombe Aragorn, âgé de deux ans, après la mort de son père Arathorn",
+        "it": "Elrond accoglie a Gran Burrone Aragorn, di due anni, dopo la morte del padre Arathorn",
+        "ja": "父アラソルンの死後、エルロンドが二歳のアラゴルンを裂け谷に引き取る",
+        "ko": "아버지 아라소른이 죽자 엘론드가 두 살배기 아라고른을 깊은골에 거둔다",
+        "pt": "Elrond acolhe em Valfenda Aragorn, de dois anos, após a morte do pai do menino, Arathorn",
+        "ru": "Элронд берёт двухлетнего Арагорна в Ривенделл после смерти его отца Араторна",
+        "tr": "İki yaşındaki Aragorn'u, babası Arathorn'un ölümünden sonra Elrond Ayrıkvadi'ye alır",
+        "zh": "父亲阿拉松死后，两岁的阿拉贡被埃尔隆德收养在幽谷"
+      }
+    },
+    {
+      "when": "TA 2951",
+      "text": {
+        "en": "Elrond tells Aragorn his true name and gives him the shards of Narsil",
+        "de": "Elrond nennt Aragorn seinen wahren Namen und übergibt ihm die Bruchstücke von Narsil",
+        "es": "Elrond revela a Aragorn su verdadero nombre y le entrega los fragmentos de Narsil",
+        "fr": "Elrond révèle à Aragorn son vrai nom et lui remet les fragments de Narsil",
+        "it": "Elrond rivela ad Aragorn il suo vero nome e gli consegna i frammenti di Narsil",
+        "ja": "エルロンドがアラゴルンに真の名を明かし、ナルシルの破片を授ける",
+        "ko": "엘론드가 아라고른에게 본명을 알려 주고 나르실의 파편을 건넨다",
+        "pt": "Elrond revela a Aragorn seu verdadeiro nome e lhe entrega os fragmentos de Narsil",
+        "ru": "Элронд открывает Арагорну его настоящее имя и вручает ему обломки Нарсила",
+        "tr": "Elrond, Aragorn'a gerçek adını açıklar ve Narsil'in Parçaları'nı verir",
+        "zh": "埃尔隆德将真名告诉阿拉贡，并把纳熙尔的碎片交给他"
+      }
+    },
+    {
+      "when": "TA 2980",
+      "text": {
+        "en": "Arwen pledges her hand to Aragorn on the hill of Cerin Amroth in Lothlórien",
+        "de": "Arwen verlobt sich auf dem Hügel Cerin Amroth in Lothlórien mit Aragorn",
+        "es": "Arwen se promete a Aragorn en la colina de Cerin Amroth, en Lothlórien",
+        "fr": "Arwen promet sa main à Aragorn sur la colline de Cerin Amroth, en Lothlórien",
+        "it": "Arwen si promette ad Aragorn sul colle di Cerin Amroth, a Lothlórien",
+        "ja": "ロスロリアンのケリン・アムロスの丘で、アルウェンがアラゴルンに結婚を誓う",
+        "ko": "아르웬이 로스로리엔의 케린 암로스 언덕에서 아라고른에게 결혼을 약속한다",
+        "pt": "Arwen promete sua mão a Aragorn na colina de Cerin Amroth, em Lothlórien",
+        "ru": "На холме Керин Амрот в Лотлориэне Арвен обещает Арагорну свою руку",
+        "tr": "Arwen, Lothlórien'deki Cerin Amroth tepesinde Aragorn'a evlilik sözü verir",
+        "zh": "在洛丝罗瑞恩的凯林阿姆洛斯山丘上，阿尔玟与阿拉贡许下婚约"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Aragorn meets Frodo at the Prancing Pony in Bree and leads the hobbits to Rivendell",
+        "de": "Aragorn trifft Frodo im Tänzelnden Pony in Bree und führt die Hobbits nach Bruchtal",
+        "es": "Aragorn conoce a Frodo en El Poney Pisador, en Bree, y guía a los hobbits hasta Rivendel",
+        "fr": "Aragorn rencontre Frodon au Poney Fringant, à Bree, et conduit les Hobbits à Fondcombe",
+        "it": "Aragorn incontra Frodo al Puledro Impennato di Brea e guida gli Hobbit a Gran Burrone",
+        "ja": "アラゴルンがブリー村の躍る小馬亭でフロドと出会い、ホビットたちを裂け谷へ導く",
+        "ko": "아라고른이 브리의 달리는 조랑말에서 프로도를 만나 호빗들을 깊은골로 이끈다",
+        "pt": "Aragorn conhece Frodo no Pônei Saltitante, em Bri, e conduz os hobbits a Valfenda",
+        "ru": "Арагорн встречает Фродо в «Гарцующем пони» в Бри и ведёт хоббитов в Ривенделл",
+        "tr": "Aragorn, Bree'deki Sıçrayan Midilli'de Frodo'yla tanışır ve hobbitleri Ayrıkvadi'ye götürür",
+        "zh": "阿拉贡在布理的跃马客栈遇见弗罗多，带领霍比特人前往幽谷"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn takes the Paths of the Dead and summons the Dead Men of Dunharrow",
+        "de": "Aragorn beschreitet die Pfade der Toten und ruft die Toten von Dunharg herbei",
+        "es": "Aragorn toma los Senderos de los Muertos y convoca a los Hombres Muertos del Sagrario",
+        "fr": "Aragorn emprunte les Chemins des Morts et appelle à lui les Hommes Morts de Dunharrow",
+        "it": "Aragorn percorre i Sentieri dei Morti e chiama a raccolta gli Uomini Morti di Dunclivo",
+        "ja": "アラゴルンが死者の道を通り、馬鍬砦の死者を召集する",
+        "ko": "아라고른이 사자의 길로 들어가 검산오름의 사자들을 소집한다",
+        "pt": "Aragorn toma as Sendas dos Mortos e convoca os Homens Mortos do Templo da Colina",
+        "ru": "Арагорн вступает на Тропу Мёртвых и призывает Мёртвых из Дунхарроу",
+        "tr": "Aragorn, Ölülerin Yolları'ndan geçer ve Dunharrow'un Ölü İnsanları'nı çağırır",
+        "zh": "阿拉贡踏上亡者之路，召集黑蛮祠的亡者"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn leads the Army of the West to the Black Gate to draw Sauron's gaze from Frodo",
+        "de": "Aragorn führt das Heer des Westens vor das Schwarze Tor, um Saurons Blick von Frodo abzulenken",
+        "es": "Aragorn conduce al Ejército del Oeste a la Puerta Negra para apartar de Frodo la mirada de Sauron",
+        "fr": "Aragorn mène l'Armée de l'Ouest à la Porte Noire pour détourner de Frodon le regard de Sauron",
+        "it": "Aragorn guida l'Esercito dell'Ovest al Cancello Nero per distogliere da Frodo lo sguardo di Sauron",
+        "ja": "アラゴルンがサウロンの目をフロドからそらすため、西軍を率いて黒門へ進む",
+        "ko": "아라고른이 프로도에게서 사우론의 시선을 돌리려 서부군을 이끌고 암흑의 성문으로 간다",
+        "pt": "Aragorn conduz o Exército do Oeste ao Portão Negro para desviar de Frodo o olhar de Sauron",
+        "ru": "Арагорн ведёт Армию Запада к Чёрным вратам, чтобы отвлечь взор Саурона от Фродо",
+        "tr": "Aragorn, Sauron'un bakışını Frodo'dan uzaklaştırmak için Batı Ordusu'nu Kara Kapı'ya götürür",
+        "zh": "阿拉贡率领西方大军进逼黑门，引开索隆的目光，掩护弗罗多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn is crowned King Elessar and marries Arwen",
+        "de": "Aragorn wird als König Elessar gekrönt und heiratet Arwen",
+        "es": "Aragorn es coronado como Rey Elessar y se casa con Arwen",
+        "fr": "Aragorn est couronné sous le nom de Roi Elessar et épouse Arwen",
+        "it": "Aragorn viene incoronato Re Elessar e sposa Arwen",
+        "ja": "アラゴルンがエレスサール王として即位し、アルウェンと結婚する",
+        "ko": "아라고른이 엘렛사르 왕으로 즉위하고 아르웬과 결혼한다",
+        "pt": "Aragorn é coroado Rei Elessar e casa-se com Arwen",
+        "ru": "Арагорн коронуется как король Элессар и берёт в жёны Арвен",
+        "tr": "Aragorn, Kral Elessar olarak taç giyer ve Arwen'le evlenir",
+        "zh": "阿拉贡加冕为埃莱萨王，并迎娶阿尔玟"
+      }
+    },
+    {
+      "when": "FO 120",
+      "text": {
+        "en": "Aragorn hands crown and sceptre to his son Eldarion and dies in the House of the Kings",
+        "de": "Aragorn übergibt Krone und Szepter seinem Sohn Eldarion und stirbt im Haus der Könige",
+        "es": "Aragorn entrega la corona y el cetro a su hijo Eldarion y muere en la Casa de los Reyes",
+        "fr": "Aragorn remet la couronne et le sceptre à son fils Eldarion et meurt dans la Maison des Rois",
+        "it": "Aragorn cede corona e scettro al figlio Eldarion e muore nella Casa dei Re",
+        "ja": "アラゴルンが王冠と王笏を息子エルダリオンに譲り、王たちの廟で世を去る",
+        "ko": "아라고른이 아들 엘다리온에게 왕관과 홀을 물려주고 왕들의 집에서 숨을 거둔다",
+        "pt": "Aragorn entrega a coroa e o cetro ao filho Eldarion e morre na Casa dos Reis",
+        "ru": "Арагорн передаёт корону и скипетр сыну Эльдариону и умирает в Доме Королей",
+        "tr": "Aragorn, tacını ve asasını oğlu Eldarion'a devreder ve Kralların Evi'nde ölür",
+        "zh": "阿拉贡将王冠与权杖传给儿子埃尔达瑞安，在诸王殿堂辞世"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to Éomer, at their first meeting on the plains of Rohan",
+        "de": "zu Éomer, bei ihrer ersten Begegnung in den Ebenen von Rohan",
+        "es": "a Éomer, en su primer encuentro en las llanuras de Rohan",
+        "fr": "à Éomer, lors de leur première rencontre dans les plaines du Rohan",
+        "it": "a Éomer, al loro primo incontro nelle pianure di Rohan",
+        "ja": "ローハンの平原で、初めて出会ったエオメルに",
+        "ko": "로한 평원에서 처음 만난 에오메르에게",
+        "pt": "a Éomer, no primeiro encontro dos dois, nas planícies de Rohan",
+        "ru": "обращаясь к Эомеру при первой встрече на равнинах Рохана",
+        "tr": "Éomer'e, Rohan ovalarındaki ilk karşılaşmalarında",
+        "zh": "在洛汗平原初次相遇时，对伊奥梅尔"
+      }
+    },
+    {},
+    {
+      "speaker": {
+        "en": "Barliman Butterbur",
+        "de": "Gerstenmann Butterblume",
+        "es": "Cebadilla Mantecona",
+        "fr": "Prosper Poiredebeurré",
+        "it": "Omorzo Cactaceo",
+        "ja": "バーリマン・バタバー",
+        "ko": "머위네 보리아재",
+        "pt": "Cevado Carrapicho",
+        "ru": "Барлиман Баттербур",
+        "tr": "Arpadam Kaymakpürüzü",
+        "zh": "麦曼·黄油菊"
+      },
+      "occasion": {
+        "en": "to Frodo, at the Prancing Pony in Bree",
+        "de": "zu Frodo, im Tänzelnden Pony in Bree",
+        "es": "a Frodo, en El Poney Pisador, en Bree",
+        "fr": "à Frodon, au Poney Fringant, à Bree",
+        "it": "a Frodo, al Puledro Impennato di Brea",
+        "ja": "ブリー村の躍る小馬亭で、フロドに",
+        "ko": "브리의 달리는 조랑말에서 프로도에게",
+        "pt": "a Frodo, no Pônei Saltitante, em Bri",
+        "ru": "обращаясь к Фродо в «Гарцующем пони» в Бри",
+        "tr": "Frodo'ya, Bree'deki Sıçrayan Midilli'de",
+        "zh": "在布理的跃马客栈，对弗罗多"
+      }
+    },
+    {
+      "speaker": "bilboBaggins",
+      "occasion": {
+        "en": "at the Council of Elrond, when Boromir doubts Aragorn",
+        "de": "beim Rat von Elrond, als Boromir an Aragorn zweifelt",
+        "es": "en el Concilio de Elrond, cuando Boromir duda de Aragorn",
+        "fr": "au Conseil d'Elrond, quand Boromir doute d'Aragorn",
+        "it": "al Consiglio di Elrond, quando Boromir dubita di Aragorn",
+        "ja": "エルロンドの会議で、ボロミアがアラゴルンを疑ったとき",
+        "ko": "엘론드의 회의에서, 보로미르가 아라고른을 의심하자",
+        "pt": "no Conselho de Elrond, quando Boromir duvida de Aragorn",
+        "ru": "на Совете Элронда, когда Боромир сомневается в Арагорне",
+        "tr": "Elrond'un Divanı'nda, Boromir Aragorn'dan şüphe edince",
+        "zh": "在埃尔隆德的会议上，当波洛米尔质疑阿拉贡时"
+      }
+    },
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "in the boat, as the Fellowship passes the Argonath",
+        "de": "im Boot, als die Gemeinschaft an den Argonath vorüberfährt",
+        "es": "en la barca, al pasar la Comunidad ante los Argonath",
+        "fr": "dans la barque, tandis que la Communauté franchit l'Argonath",
+        "it": "sulla barca, mentre la Compagnia passa davanti agli Argonath",
+        "ja": "旅の仲間がアルゴナスを通り過ぎるとき、舟の中で",
+        "ko": "원정대가 아르고나스를 지날 때, 배 위에서",
+        "pt": "no barco, quando a Sociedade passa pelos Argonath",
+        "ru": "в лодке, когда Братство проплывает мимо Аргоната",
+        "tr": "kayıkta, Kardeşlik Argonath'tan geçerken",
+        "zh": "在小船上，魔戒同盟经过阿刚那斯时"
+      }
+    },
+    {
+      "speaker": "galadriel",
+      "occasion": {
+        "en": "to Aragorn, in a message that Gandalf brings him in Fangorn",
+        "de": "an Aragorn, in einer Botschaft, die Gandalf ihm in Fangorn überbringt",
+        "es": "a Aragorn, en un mensaje que Gandalf le transmite en Fangorn",
+        "fr": "à Aragorn, dans un message que Gandalf lui apporte à Fangorn",
+        "it": "ad Aragorn, in un messaggio che Gandalf gli porta a Fangorn",
+        "ja": "ファンゴルンでガンダルフが伝える、アラゴルンへの言づて",
+        "ko": "아라고른에게, 간달프가 팡고른에서 전해 준 전갈로",
+        "pt": "a Aragorn, em mensagem que Gandalf lhe traz em Fangorn",
+        "ru": "в послании Арагорну, которое Гэндальф передаёт ему в Фангорне",
+        "tr": "Aragorn'a, Gandalf'ın Fangorn'da ilettiği mesajda",
+        "zh": "致阿拉贡的口信，由甘道夫在范贡森林带到"
+      }
+    },
+    {
+      "speaker": "faramir",
+      "occasion": {
+        "en": "at the coronation before the gates of Minas Tirith",
+        "de": "bei der Krönung vor den Toren von Minas Tirith",
+        "es": "en la coronación, ante las puertas de Minas Tirith",
+        "fr": "au couronnement, devant les portes de Minas Tirith",
+        "it": "all'incoronazione, davanti alle porte di Minas Tirith",
+        "ja": "ミナス・ティリスの城門前での戴冠式で",
+        "ko": "미나스 티리스 성문 앞 대관식에서",
+        "pt": "na coroação, diante dos portões de Minas Tirith",
+        "ru": "на коронации перед вратами Минас Тирита",
+        "tr": "taç giyme töreninde, Minas Tirith'in kapıları önünde",
+        "zh": "在米那斯提力斯城门前的加冕典礼上"
+      }
+    },
+    {},
+    {
+      "speaker": "pippin",
+      "occasion": {
+        "en": "to Merry, in the Houses of Healing",
+        "de": "zu Merry, in den Häusern der Heilung",
+        "es": "a Merry, en las Casas de Curación",
+        "fr": "à Merry, dans les Maisons de Guérison",
+        "it": "a Merry, nelle Case di Guarigione",
+        "ja": "療病院で、メリーに",
+        "ko": "치유의 집에서 메리에게",
+        "pt": "a Merry, nas Casas de Cura",
+        "ru": "обращаясь к Мерри в Палатах Врачевания",
+        "tr": "Merry'ye, Şifa Evleri'nde",
+        "zh": "在诊疗院，对梅里"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](mumakil/1.jpg)
+![Savaş kuleli mûmakil, Pelennor'da Haradrim'in arasında ilerliyor (film)](mumakil/1.jpg)
 
 > *"Demek Olifantlar gerçekten varmış, ben de bir tane gördüm. Ne hayat ama!"*
 >> \- Samwise Gamgee, Ithilien'deki pusudan sonra, İki Kule

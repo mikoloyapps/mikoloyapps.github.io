@@ -1,4 +1,4 @@
-![](balin/1.jpg)
+![Balin figlio di Fundin (film)](balin/1.jpg)
 
 > *"BALIN FIGLIO DI FUNDIN SIGNORE DI MORIA"*
 >> \- Gandalf, mentre legge alla Compagnia le rune sulla tomba, in La Compagnia dell'Anello

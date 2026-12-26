@@ -1,4 +1,4 @@
-![](rohan/8.jpg)
+![Reiter mit langen Speeren und grünen Bannern auf der Ebene](rohan/8.jpg)
 
 > *„Komm her, Menschenfluch, und empfange einen neuen Namen!“*
 >> \- Eorl zu dem wilden Pferd, das seinen Vater getötet hatte, in „Die Rückkehr des Königs“, Anhang A

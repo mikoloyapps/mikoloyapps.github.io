@@ -1,4 +1,4 @@
-![](ungoliant/1.jpg)
+![Ungoliant sovrasta Morgoth, che leva in alto i Silmaril splendenti](ungoliant/1.jpg)
 
 > *"Ti darò qualunque cosa la tua brama possa chiedere. Sì, con entrambe le mani."*
 >> \- Melkor a Ungoliant, ad Avathar, in Il Silmarillion

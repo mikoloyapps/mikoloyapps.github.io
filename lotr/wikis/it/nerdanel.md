@@ -1,4 +1,4 @@
-![](nerdanel/1.jpg)
+![Nerdanel e Fëanor si baciano alle nozze davanti agli invitati riuniti](nerdanel/1.jpg)
 
 <53>**Nerdanel**, nota anche come **Nerdanel la Saggia**, era la figlia del fabbro Noldorin Mahtan e la moglie del famigerato Fëanor, figlio maggiore di Re Finwë.
 

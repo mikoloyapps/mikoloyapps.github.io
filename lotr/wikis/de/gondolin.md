@@ -1,4 +1,4 @@
-![](gondolin/1.jpg)
+![Die weißen Mauern Gondolins vor den Umzingelnden Bergen](gondolin/1.jpg)
 
 > *„Liebe das Werk deiner Hände nicht zu sehr …“*
 >> \- Ulmo zu Turgon, bevor dieser Nevrast verlässt, im „Silmarillion“

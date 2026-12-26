@@ -1,4 +1,4 @@
-![](salgant/0.jpg)
+![Salgant, Senhor da Casa da Harpa em Gondolin, com sua harpa](salgant/0.jpg)
 
 <53>**Salgant** era um elfo de Gondolin.
 

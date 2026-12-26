@@ -1,4 +1,4 @@
-![](treebeard/1.jpg)
+![Ağaçsakal Isengard'da (film)](treebeard/1.jpg)
 
 > *"Ormanları kimse benim gözettiğim gibi gözetmiyor, bugünlerde elfler bile."*
 >> \- Ağaçsakal, Fangorn Ormanı'nda Merry ile Pippin'e, İki Kule'de
@@ -71,7 +71,7 @@
 
 <53>Ağaçsakal'ın boyu en az on dört fittir; başı uzundur, boynu yok gibidir, her ayağında da yedi parmak vardır. Yüzünden, dipleri ince dalları, uçları yosunu andıran gri bir sakal sarkar. Gövdesini kaplayan yeşilli grili şeyin giysi mi yoksa ağaç kabuğu mu olduğunu hobbitler kestiremez. Pippin'in asla unutamadığı şey ise gözleridir: Yeşil bir pırıltı taşıyan bu kahverengi gözlerde, içinde bulunulan ana açık, capcanlı bir yüzeyin altında uçsuz bucaksız bir bellek yatar.
 
-![](treebeard/7.jpg)
+![Ağaçsakal, dallarının arasında bir hobbitle (film)](treebeard/7.jpg)
 
 #### Ağaçsakal'ın derin gözleri ve yosunlu sakalı
 

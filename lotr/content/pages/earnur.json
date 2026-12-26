@@ -1,0 +1,185 @@
+{
+  "sentence": {
+    "en": "Eärnur was the last King of Gondor before Aragorn: he accepted the Witch-king's challenge, rode into Minas Morgul with a small escort and was never heard from again.",
+    "de": "Earnur war der letzte König von Gondor vor Aragorn: Er nahm die Herausforderung des Hexenkönigs an, ritt mit kleinem Geleit nach Minas Morgul und blieb für immer verschollen.",
+    "es": "Eärnur fue el último Rey de Gondor antes de Aragorn: aceptó el desafío del Rey Brujo, entró en Minas Morgul con una pequeña escolta y nunca más se supo de él.",
+    "fr": "Dernier Roi du Gondor avant Aragorn, Eärnur releva le défi du Roi-Sorcier, entra à cheval dans Minas Morgul avec une petite escorte, et nul n'entendit plus jamais parler de lui.",
+    "it": "Eärnur fu l'ultimo Re di Gondor prima di Aragorn: accettò la sfida del Re Stregone, entrò a cavallo in Minas Morgul con una piccola scorta e di lui non si seppe più nulla.",
+    "ja": "エアルヌアは、アラゴルン以前では最後のゴンドールの王。魔王の挑戦を受けて立ち、わずかな供を連れてミナス・モルグルに馬を進めたまま、その消息は二度と聞かれなかった。",
+    "ko": "아라고른 이전 곤도르의 마지막 왕 에아르누르는 마술사왕의 도전을 받아들여 소수의 호위대만 거느리고 미나스 모르굴로 들어간 뒤 영영 소식이 끊겼다.",
+    "pt": "Eärnur foi o último Rei de Gondor antes de Aragorn: aceitou o desafio do Rei dos Bruxos, entrou em Minas Morgul com uma pequena escolta e nunca mais se ouviu falar dele.",
+    "ru": "Эарнур был последним Королём Гондора до Арагорна: он принял вызов Короля-чародея, с малой свитой въехал в Минас Моргул и сгинул без вести.",
+    "tr": "Aragorn'dan önceki son Gondor Kralı Eärnur, Cadı Kral'ın meydan okumasını kabul edip küçük bir maiyetle Minas Morgul'a girdi ve ondan bir daha haber alınamadı.",
+    "zh": "埃雅努尔是阿拉贡之前刚铎的最后一位国王：他接受了巫王的挑战，只带少数护卫驰入米那斯魔古尔，从此音讯全无。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Thirty-third King of Gondor",
+        "de": "Dreiunddreißigster König von Gondor",
+        "es": "Trigésimo tercer Rey de Gondor",
+        "fr": "Trente-troisième Roi du Gondor",
+        "it": "Trentatreesimo Re di Gondor",
+        "ja": "第33代ゴンドールの王",
+        "ko": "곤도르의 제33대 왕",
+        "pt": "Trigésimo terceiro Rei de Gondor",
+        "ru": "Тридцать третий Король Гондора",
+        "tr": "Otuz Üçüncü Gondor Kralı",
+        "zh": "刚铎第三十三代国王"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "reigned",
+      "when": "TA 2043-2050"
+    },
+    {
+      "label": "father",
+      "text": {
+        "en": "King Eärnil II",
+        "de": "König Earnil II",
+        "es": "Rey Eärnil II",
+        "fr": "Le Roi Eärnil II",
+        "it": "Re Eärnil II",
+        "ja": "エアルニル二世王",
+        "ko": "에아르닐 2세",
+        "pt": "Rei Eärnil II",
+        "ru": "Король Эарнил II",
+        "tr": "Kral II. Eärnil",
+        "zh": "国王埃雅尼尔二世"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Vanished in Minas Morgul",
+        "de": "In Minas Morgul verschollen",
+        "es": "Desaparecido en Minas Morgul",
+        "fr": "Disparu à Minas Morgul",
+        "it": "Scomparso a Minas Morgul",
+        "ja": "ミナス・モルグルで消息を絶つ",
+        "ko": "미나스 모르굴에서 실종",
+        "pt": "Desaparecido em Minas Morgul",
+        "ru": "Сгинул в Минас Моргуле",
+        "tr": "Minas Morgul'da kayboldu",
+        "zh": "在米那斯魔古尔失踪"
+      },
+      "wiki": "minasMorgul"
+    },
+    {
+      "label": "heir",
+      "text": {
+        "en": "None; the Stewards ruled after him",
+        "de": "Niemand; nach ihm regierten Truchsesse",
+        "es": "Ninguno; tras él rigieron los Senescales",
+        "fr": "Aucun ; puis règne des Intendants",
+        "it": "Nessuno; dopo di lui, i Sovrintendenti",
+        "ja": "なし（以後は執政が統治）",
+        "ko": "없음, 이후 섭정들이 통치",
+        "pt": "Nenhum; os Regentes governam depois",
+        "ru": "Нет; после него правили Наместники",
+        "tr": "Yok; ardından Vekilharçlar yönetti",
+        "zh": "无；此后由宰相执政"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "Eärnur leads the army of Gondor to victory over the Witch-king of Angmar in the Battle of Fornost",
+        "de": "Earnur führt Gondors Heer in der Schlacht von Fornost zum Sieg über den Hexenkönig von Angmar",
+        "es": "Eärnur conduce al ejército de Gondor a la victoria sobre el Rey Brujo de Angmar en la Batalla de Fornost",
+        "fr": "Eärnur mène l'armée du Gondor à la victoire sur le Roi-Sorcier d'Angmar à la Bataille de Fornost",
+        "it": "Eärnur guida l'esercito di Gondor alla vittoria sul Re Stregone di Angmar nella Battaglia di Fornost",
+        "ja": "エアルヌアがゴンドール軍を率い、フォルノストの合戦でアングマールの魔王を破る",
+        "ko": "에아르누르가 곤도르군을 이끌고 포르노스트 전투에서 앙그마르의 마술사왕을 무찌른다",
+        "pt": "Eärnur conduz o exército de Gondor à vitória sobre o Rei dos Bruxos de Angmar na Batalha de Fornost",
+        "ru": "Эарнур ведёт войско Гондора к победе над Королём-чародеем Ангмара в Битве при Форносте",
+        "tr": "Eärnur, Fornost Savaşı'nda Gondor ordusunun başında Angmar'ın Cadı Kralı'nı yenilgiye uğratır",
+        "zh": "埃雅努尔率领刚铎大军，在佛诺斯特之战中击败安格玛巫王"
+      }
+    },
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "Glorfindel foretells to Eärnur that the fleeing Witch-king will not fall by the hand of man",
+        "de": "Glorfindel weissagt Earnur, dass der fliehende Hexenkönig nicht durch die Hand eines Mannes fallen wird",
+        "es": "Glorfindel predice a Eärnur que el Rey Brujo, que huye, no caerá por mano de hombre",
+        "fr": "Glorfindel prédit à Eärnur que le Roi-Sorcier en fuite ne tombera pas de la main d'un homme",
+        "it": "Glorfindel predice a Eärnur che il Re Stregone in fuga non cadrà per mano d'uomo",
+        "ja": "グロールフィンデルがエアルヌアに、逃げゆく魔王は人間の男の手では倒れないと予言する",
+        "ko": "글로르핀델이 에아르누르에게 달아나는 마술사왕은 인간의 손에 쓰러지지 않으리라고 예언한다",
+        "pt": "Glorfindel prediz a Eärnur que o Rei dos Bruxos, em fuga, não cairá pela mão de um homem",
+        "ru": "Глорфиндель предрекает Эарнуру, что бежавший Король-чародей падёт не от руки мужа",
+        "tr": "Glorfindel, kaçan Cadı Kral'ın insan eliyle can vermeyeceğini Eärnur'a önceden bildirir",
+        "zh": "格罗芬德尔向埃雅努尔预言，逃走的巫王不会死于人类男子之手"
+      }
+    },
+    {
+      "when": "TA 2043",
+      "text": {
+        "en": "Eärnur becomes King of Gondor on the death of his father Eärnil II",
+        "de": "Nach dem Tod seines Vaters Earnil II. wird Earnur König von Gondor",
+        "es": "Eärnur se convierte en Rey de Gondor a la muerte de su padre, Eärnil II",
+        "fr": "Eärnur devient Roi du Gondor à la mort de son père, Eärnil II",
+        "it": "Eärnur diventa Re di Gondor alla morte del padre Eärnil II",
+        "ja": "父エアルニル二世の死を受け、エアルヌアがゴンドールの王となる",
+        "ko": "에아르누르가 아버지 에아르닐 2세의 죽음으로 곤도르의 왕위에 오른다",
+        "pt": "Eärnur torna-se Rei de Gondor com a morte de seu pai, Eärnil II",
+        "ru": "После смерти своего отца, Эарнила II, Эарнур становится Королём Гондора",
+        "tr": "Eärnur, babası II. Eärnil'in ölümü üzerine Gondor Kralı olur",
+        "zh": "父亲埃雅尼尔二世去世，埃雅努尔继位为刚铎国王"
+      }
+    },
+    {
+      "when": "TA 2043",
+      "text": {
+        "en": "The Witch-king challenges the new King, but the Steward Mardil holds Eärnur back",
+        "de": "Der Hexenkönig fordert den neuen König heraus, doch der Truchsess Mardil hält Earnur zurück",
+        "es": "El Rey Brujo desafía al nuevo rey, pero el Senescal Mardil contiene a Eärnur",
+        "fr": "Le Roi-Sorcier défie le nouveau Roi, mais l'Intendant Mardil retient Eärnur",
+        "it": "Il Re Stregone sfida il nuovo Re, ma il Sovrintendente Mardil trattiene Eärnur",
+        "ja": "魔王が新王に挑戦するが、執政マルディルがエアルヌアを引き止める",
+        "ko": "마술사왕이 새 왕에게 도전하지만 섭정 마르딜이 에아르누르를 만류한다",
+        "pt": "O Rei dos Bruxos desafia o novo Rei, mas o Regente Mardil contém Eärnur",
+        "ru": "Король-чародей бросает вызов новому Королю, но Наместник Мардил удерживает Эарнура",
+        "tr": "Cadı Kral yeni krala meydan okur, ama Vekilharç Mardil Eärnur'u gitmekten alıkoyar",
+        "zh": "巫王向新王发出挑战，宰相马迪尔劝阻了埃雅努尔"
+      }
+    },
+    {
+      "when": "TA 2050",
+      "text": {
+        "en": "Eärnur accepts a second challenge, rides into Minas Morgul and is never heard from again",
+        "de": "Earnur nimmt eine zweite Herausforderung an, reitet nach Minas Morgul und bleibt für immer verschollen",
+        "es": "Eärnur acepta un segundo desafío, entra a caballo en Minas Morgul y nunca más se sabe de él",
+        "fr": "Eärnur relève un second défi, entre à cheval dans Minas Morgul et ne donne plus jamais signe de vie",
+        "it": "Eärnur accetta una seconda sfida, entra a cavallo in Minas Morgul e di lui non si sa più nulla",
+        "ja": "エアルヌアが二度目の挑戦に応じてミナス・モルグルに乗り入れ、そのまま消息を絶つ",
+        "ko": "에아르누르가 두 번째 도전에 응해 미나스 모르굴로 들어간 뒤 영영 소식이 끊긴다",
+        "pt": "Eärnur aceita um segundo desafio, entra a cavalo em Minas Morgul e nunca mais se ouve falar dele",
+        "ru": "Эарнур принимает второй вызов, уезжает в Минас Моргул и пропадает без вести",
+        "tr": "Eärnur ikinci meydan okumayı kabul edip Minas Morgul'a girer ve ondan bir daha haber alınamaz",
+        "zh": "埃雅努尔接受第二次挑战，驰入米那斯魔古尔，从此音讯全无"
+      }
+    },
+    {
+      "when": "TA 2050",
+      "text": {
+        "en": "Mardil Voronwë becomes the first Steward to rule Gondor in the absent King's name",
+        "de": "Mardil Voronwe herrscht als erster Truchsess im Namen des abwesenden Königs über Gondor",
+        "es": "Mardil Voronwë es el primer Senescal que gobierna Gondor en nombre del rey ausente",
+        "fr": "Mardil Voronwë devient le premier Intendant à gouverner le Gondor au nom du Roi absent",
+        "it": "Mardil Voronwë diventa il primo Sovrintendente a governare Gondor in nome del Re assente",
+        "ja": "マルディル・ヴォロンウェが、不在の王の名においてゴンドールを治める最初の執政となる",
+        "ko": "마르딜 보론웨가 부재중인 왕의 이름으로 곤도르를 다스리는 첫 섭정이 된다",
+        "pt": "Mardil Voronwë torna-se o primeiro Regente a governar Gondor em nome do Rei ausente",
+        "ru": "Мардил Воронвэ первым из Наместников начинает править Гондором от имени отсутствующего Короля",
+        "tr": "Kralın yokluğunda Gondor'u onun adına yöneten ilk Vekilharç, Mardil Voronwë olur",
+        "zh": "马迪尔·沃隆威以缺位国王之名治理刚铎，成为首位执政宰相"
+      }
+    }
+  ]
+}

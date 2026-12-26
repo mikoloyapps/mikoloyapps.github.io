@@ -1,4 +1,4 @@
-![](downfallOfNumenor/1.jpg)
+![La grande onda si abbatte su Númenor (serie)](downfallOfNumenor/1.jpg)
 
 > *"la grande onda oscura che monta sulle verdi terre e s'innalza al di sopra dei colli"*
 >> \- Faramir a Éowyn, sulle mura di Minas Tirith, ne Il ritorno del re
@@ -48,7 +48,7 @@
 
 ## **L'onda**
 
-![](valinor/2.jpg)
+![Le vette di Valinor sopra le nubi](valinor/2.jpg)
 
 #### Le vette delle Terre Imperiture sopra le nuvole
 

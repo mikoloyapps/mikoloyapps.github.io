@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Rohirrim, Minas Tirith'i kuşatan orklara hücum ediyor](battleOfThePelennorFields/1.jpg)
 
 > *"Kalkın, kalkın, Théoden'in Süvarileri! Amansız işler uyanıyor: ateş ve kıyım!"*
 >> \- Théoden, Kralın Dönüşü'nde, hücumdan önce Rohirrim'e seslenirken

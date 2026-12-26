@@ -1,4 +1,4 @@
-![](durinsBane/1.jpg)
+![König Durin III. steht tief unter Khazad-dûm dem Balrog gegenüber (Serie)](durinsBane/1.jpg)
 
 > *„Das dunkle Feuer wird dir nichts nützen, Flamme von Udûn.“*
 >> \- Gandalf zum Balrog auf der Brücke von Khazad-dûm, in „Die Gefährten“

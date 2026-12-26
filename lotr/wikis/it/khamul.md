@@ -1,4 +1,4 @@
-![](khamul/1.jpg)
+![Khamûl a cavallo, spada in pugno, davanti a una rocca, tra torce e luce lunare](khamul/1.jpg)
 
 > *"Contea... Baggins..."*
 >> \- Khamûl, al Vecchio Maggot (film)

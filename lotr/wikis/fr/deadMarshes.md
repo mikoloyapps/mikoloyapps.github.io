@@ -1,4 +1,4 @@
-![](deadMarshes/1.jpg)
+![Gollum guide Frodon et Sam à travers les Marais des Morts (film)](deadMarshes/1.jpg)
 
 > *« Ils gisent dans toutes les mares, visages pâles, tout au fond, tout au fond de l'eau sombre. »*
 >> \- Frodon, à Sam pendant la traversée, dans Les Deux Tours

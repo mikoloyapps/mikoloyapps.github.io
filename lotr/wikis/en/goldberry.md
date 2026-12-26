@@ -1,4 +1,4 @@
-![](tomBombadil/7.jpg)
+![Goldberry pulls Tom Bombadil into the water by his beard](tomBombadil/7.jpg)
 
 > *"Laugh and be merry! I am Goldberry, daughter of the River."*
 >> \- Goldberry, to Frodo in The Fellowship of the Ring

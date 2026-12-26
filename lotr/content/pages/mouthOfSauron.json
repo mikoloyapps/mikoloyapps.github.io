@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "The Mouth of Sauron is a living Man who has forgotten his own name, and with a small bundle of stolen things he nearly breaks the leaders of the West.",
+    "de": "Saurons Mund ist ein lebender Mensch, der den eigenen Namen vergessen hat, und mit einem kleinen Bündel gestohlener Dinge zwingt er die Anführer des Westens beinahe in die Knie.",
+    "es": "La Boca de Sauron es un hombre vivo que ha olvidado su propio nombre, y con un pequeño fardo de objetos robados casi logra quebrar a los jefes del Oeste.",
+    "fr": "La Bouche de Sauron est un Homme bien vivant qui a oublié jusqu'à son nom ; avec un petit paquet d'objets volés, il manque de briser les chefs de l'Ouest.",
+    "it": "La Bocca di Sauron è un Uomo vivo che ha dimenticato il proprio nome, e con un fagottino di cose rubate per poco non spezza l'animo dei capi dell'Ovest.",
+    "ja": "サウロンの口は、自分の名前すら忘れた生身の人間である。奪った品々の小さな包みひとつで、西軍の大将たちの心をあわや打ち砕きかける。",
+    "ko": "사우론의 입은 제 이름마저 잊어버린 살아 있는 인간으로, 빼앗은 물건이 든 작은 꾸러미 하나로 서부의 대장들을 무너뜨릴 뻔한다.",
+    "pt": "A Boca de Sauron é um homem vivo que esqueceu o próprio nome e que, com uma pequena trouxa de objetos roubados, quase faz desmoronar os líderes do Oeste.",
+    "ru": "Голос Саурона — живой человек, забывший собственное имя; с небольшим свёртком украденных вещей он едва не сломил вождей Запада.",
+    "tr": "Sauron'un Ağzı, kendi adını unutmuş, canlı kanlı bir insandır ve küçük bir bohça çalıntı eşyayla Batı'nın önderlerini az kalsın çökertir.",
+    "zh": "索隆之口是个活生生的人类，却早已忘了自己的名字；他只凭一小包夺来的物件，就险些击垮西方的众位首领。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "text": {
+        "en": "Black Númenóreans",
+        "de": "Schwarze Númenórer",
+        "es": "Númenóreanos Negros",
+        "fr": "Númenóréens Noirs",
+        "it": "Númenóreani Neri",
+        "ja": "黒きヌーメノール人",
+        "ko": "검은 누메노르인",
+        "pt": "Númenorianos negros",
+        "ru": "Чёрные нуменорцы",
+        "tr": "Kara Númenorlular",
+        "zh": "黑努门诺尔人"
+      },
+      "wiki": "numenor"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Lieutenant of the Dark Tower",
+        "de": "Statthalter des Dunklen Turms",
+        "es": "Lugarteniente de la Torre Oscura",
+        "fr": "Lieutenant de la Tour Sombre",
+        "it": "Luogotenente della Torre Oscura",
+        "ja": "暗黒の塔の副官",
+        "ko": "암흑의 탑의 부관",
+        "pt": "Lugar-tenente da Torre Escura",
+        "ru": "Наместник Тёмной башни",
+        "tr": "Karanlık Kule'nin Kumandanı",
+        "zh": "邪黑塔副官"
+      },
+      "wiki": "baradDur"
+    },
+    {
+      "label": "steed",
+      "text": {
+        "en": "Huge, skull-headed, with fiery nostrils",
+        "de": "Riesig, Schädelkopf, feurige Nüstern",
+        "es": "Enorme, cara de calavera, ollares ígneos",
+        "fr": "Énorme, tête de mort, naseaux de feu",
+        "it": "Enorme, testa a teschio, froge di fuoco",
+        "ja": "髑髏の頭と燃える鼻孔をもつ巨獣",
+        "ko": "해골 머리에 콧구멍이 불타는 큰 짐승",
+        "pt": "Enorme, cara de caveira, ventas em fogo",
+        "ru": "Огромный, морда-череп, пламя из ноздрей",
+        "tr": "Devasa, kurukafa başlı, burnu alevli",
+        "zh": "身形巨大，头如骷髅，鼻孔喷火"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Unknown, last seen fleeing to the Gate",
+        "de": "Ungewiss, zuletzt auf der Flucht zum Tor",
+        "es": "Incierto; huyó hacia la Puerta",
+        "fr": "Inconnu après sa fuite vers la Porte",
+        "it": "Ignoto; visto infine fuggire al Cancello",
+        "ja": "不明（黒門へ逃げる姿が最後）",
+        "ko": "불명, 성문으로 달아난 것이 마지막",
+        "pt": "Desconhecido após a fuga para o Portão",
+        "ru": "Неизвестна; видели, как бежал к вратам",
+        "tr": "Meçhul; en son Kapı'ya kaçarken görüldü",
+        "zh": "不明，最后现身时正逃向黑门"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Bruce Spence",
+        "de": "Bruce Spence",
+        "es": "Bruce Spence",
+        "fr": "Bruce Spence",
+        "it": "Bruce Spence",
+        "ja": "ブルース・スペンス",
+        "ko": "브루스 스펜스",
+        "pt": "Bruce Spence",
+        "ru": "Брюс Спенс",
+        "tr": "Bruce Spence",
+        "zh": "布鲁斯·斯彭斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "A Black Númenórean enters Sauron's service as the Dark Tower is being raised anew",
+        "de": "Ein Schwarzer Númenórer tritt in Saurons Dienste, als der Dunkle Turm neu errichtet wird",
+        "es": "Un númenóreano negro entra al servicio de Sauron cuando la Torre Oscura vuelve a alzarse",
+        "fr": "Un Númenóréen Noir entre au service de Sauron alors que la Tour Sombre s'élève de nouveau",
+        "it": "Un Númenóreano Nero entra al servizio di Sauron mentre la Torre Oscura viene riedificata",
+        "ja": "暗黒の塔が再建されるころ、ひとりの黒きヌーメノール人がサウロンに仕える",
+        "ko": "암흑의 탑이 다시 세워질 무렵 한 검은 누메노르인이 사우론을 섬기기 시작한다",
+        "pt": "Um númenoriano negro entra para o serviço de Sauron quando a Torre Escura está sendo reerguida",
+        "ru": "Чёрный нуменорец поступает на службу к Саурону, когда Тёмная башня отстраивается заново",
+        "tr": "Karanlık Kule yeniden yükselirken bir Kara Númenorlu Sauron'un hizmetine girer",
+        "zh": "邪黑塔重建之际，一名黑努门诺尔人投到索隆麾下"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron makes the clever and cruel sorcerer lieutenant of Barad-dûr",
+        "de": "Sauron macht den schlauen und grausamen Hexenmeister zum Statthalter von Barad-dûr",
+        "es": "Sauron nombra lugarteniente de Barad-dûr al astuto y cruel hechicero",
+        "fr": "Sauron fait de ce sorcier habile et cruel le lieutenant de Barad-dûr",
+        "it": "Sauron fa dell'astuto e crudele maestro di sortilegi il luogotenente di Barad-dûr",
+        "ja": "サウロンが、狡猾で残忍な妖術師をバラド＝ドゥアの副官に取り立てる",
+        "ko": "사우론이 영리하고 잔혹한 그 마술사를 바랏두르의 부관으로 삼는다",
+        "pt": "Sauron faz do feiticeiro astuto e cruel o lugar-tenente de Barad-dûr",
+        "ru": "Саурон ставит умного и жестокого чародея наместником Барад-дура",
+        "tr": "Sauron, bu zeki ve zalim büyü ustasını Barad-dûr'un kumandanı yapar",
+        "zh": "索隆任命这个狡诈残忍的妖术师为巴拉督尔的副官"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Mouth of Sauron rides out of the Black Gate and mocks Aragorn, but shrinks from his gaze",
+        "de": "Saurons Mund reitet aus dem Schwarzen Tor und verhöhnt Aragorn, weicht aber vor dessen Blick zurück",
+        "es": "La Boca de Sauron sale a caballo por la Puerta Negra y se burla de Aragorn, pero se encoge ante su mirada",
+        "fr": "La Bouche de Sauron sort par la Porte Noire et raille Aragorn, mais se dérobe devant son regard",
+        "it": "La Bocca di Sauron esce a cavallo dal Cancello Nero e schernisce Aragorn, ma non ne regge lo sguardo",
+        "ja": "サウロンの口が黒門から馬を進めてアラゴルンを嘲るが、その眼光にひるむ",
+        "ko": "사우론의 입이 암흑의 성문에서 말을 타고 나와 아라고른을 조롱하지만 그의 눈빛에 움츠러든다",
+        "pt": "A Boca de Sauron sai a cavalo do Portão Negro e zomba de Aragorn, mas se encolhe diante de seu olhar",
+        "ru": "Голос Саурона выезжает из Чёрных врат и глумится над Арагорном, но не выдерживает его взгляда",
+        "tr": "Sauron'un Ağzı Kara Kapı'dan bineğiyle çıkar, Aragorn'la alay eder ama onun bakışları karşısında siner",
+        "zh": "索隆之口骑马出黑门，嘲弄阿拉贡，却在他的注视下畏缩"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The envoy holds up Frodo's mithril coat, and Pippin cries out in grief",
+        "de": "Der Gesandte hält Frodos Mithrilhemd in die Höhe, und Pippin schreit vor Kummer auf",
+        "es": "El emisario muestra en alto la cota de mithril de Frodo, y Pippin lanza un grito de dolor",
+        "fr": "L'émissaire brandit la cotte de mithril de Frodon, et Pippin pousse un cri de douleur",
+        "it": "L'emissario mostra la cotta di mithril di Frodo, e Pipino lancia un grido di dolore",
+        "ja": "使者がフロドのミスリルの鎖かたびらを掲げ、ピピンが悲嘆の叫びをあげる",
+        "ko": "사절이 프로도의 미스릴 갑옷을 들어 보이자 피핀이 비통하게 울부짖는다",
+        "pt": "O emissário ergue o colete de mithril de Frodo, e Pippin solta um grito de dor",
+        "ru": "Посланец поднимает мифриловую кольчугу Фродо, и Пиппин вскрикивает от горя",
+        "tr": "Elçi, Frodo'nun mithril zırhını havaya kaldırır ve Pippin kederle haykırır",
+        "zh": "使者举起弗罗多的秘银锁子甲，皮平悲痛地喊出声来"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "For Frodo's life the envoy demands the retreat of the armies and all land east of the Anduin",
+        "de": "Für Frodos Leben fordert der Gesandte den Abzug der Heere und alles Land östlich des Anduin",
+        "es": "A cambio de la vida de Frodo, el emisario exige la retirada y todas las tierras al este del Anduin",
+        "fr": "Contre la vie de Frodon, l'émissaire exige le retrait des armées et toutes les terres à l'est de l'Anduin",
+        "it": "In cambio della vita di Frodo, l'emissario esige la ritirata degli eserciti e ogni terra a est dell'Anduin",
+        "ja": "使者がフロドの命と引き換えに、軍勢の撤退とアンドゥイン以東の全土を要求する",
+        "ko": "사절이 프로도의 목숨을 대가로 군대의 철수와 안두인 동쪽의 모든 땅을 요구한다",
+        "pt": "Em troca da vida de Frodo, o emissário exige a retirada dos exércitos e todas as terras a leste do Anduin",
+        "ru": "За жизнь Фродо посланец требует отвода войск и всех земель к востоку от Андуина",
+        "tr": "Elçi, Frodo'nun canına karşılık orduların çekilmesini ve Anduin'in doğusundaki bütün toprakları ister",
+        "zh": "使者以弗罗多的性命为筹码，要求对方退兵，并交出安都因河以东的全部土地"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf takes sword, cloak and mail from the envoy and refuses every one of the terms",
+        "de": "Gandalf nimmt dem Gesandten Schwert, Mantel und Kettenhemd ab und weist jede einzelne Bedingung zurück",
+        "es": "Gandalf le arrebata al emisario la espada, la capa y la cota, y rechaza todas y cada una de las condiciones",
+        "fr": "Gandalf reprend à l'émissaire l'épée, la cape et la cotte de mailles, et rejette toutes ses conditions",
+        "it": "Gandalf strappa all'emissario spada, mantello e cotta e respinge le condizioni, dalla prima all'ultima",
+        "ja": "ガンダルフが使者から剣とマントと鎖かたびらを取り上げ、条件をことごとくはねつける",
+        "ko": "간달프가 사절에게서 칼과 망토와 갑옷을 빼앗고 모든 조건을 거부한다",
+        "pt": "Gandalf toma do emissário a espada, a capa e o colete e recusa cada um dos termos",
+        "ru": "Гэндальф забирает у посланца меч, плащ и кольчугу и отвергает все условия до единого",
+        "tr": "Gandalf kılıcı, pelerini ve zırhı elçinin elinden alır, şartların hepsini geri çevirir",
+        "zh": "甘道夫从使者手中夺过剑、斗篷和锁子甲，将条件悉数回绝"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The envoy flees towards the Gate, and Sauron's armies pour out on every side",
+        "de": "Der Gesandte flieht zum Tor, und von allen Seiten strömen Saurons Heere hervor",
+        "es": "El emisario huye hacia la Puerta, y los ejércitos de Sauron irrumpen por todos lados",
+        "fr": "L'émissaire s'enfuit vers la Porte, et les armées de Sauron déferlent de toutes parts",
+        "it": "L'emissario fugge verso il Cancello, e gli eserciti di Sauron si riversano fuori da ogni lato",
+        "ja": "使者が黒門へ向かって逃げ、サウロンの軍勢が四方からあふれ出る",
+        "ko": "사절이 성문 쪽으로 달아나고 사우론의 군대가 사방에서 쏟아져 나온다",
+        "pt": "O emissário foge em direção ao Portão, e os exércitos de Sauron irrompem por todos os lados",
+        "ru": "Посланец мчится к вратам, и со всех сторон устремляются войска Саурона",
+        "tr": "Elçi Kapı'ya doğru kaçar ve Sauron'un orduları dört bir yandan boşanır",
+        "zh": "使者朝黑门奔逃，索隆的军队从四面八方涌出"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "mouthOfSauron",
+      "occasion": {
+        "en": "to the Captains of the West at the parley before the Black Gate",
+        "de": "zu den Heerführern des Westens, bei der Unterredung vor dem Schwarzen Tor",
+        "es": "a los Capitanes del Oeste, en el parlamento ante la Puerta Negra",
+        "fr": "aux Capitaines de l'Ouest, lors des pourparlers devant la Porte Noire",
+        "it": "ai Capitani dell'Ovest, durante le trattative davanti al Cancello Nero",
+        "ja": "黒門前の談判で、西軍の大将たちに",
+        "ko": "암흑의 성문 앞 협상에서 서부의 대장들에게",
+        "pt": "aos Capitães do Oeste, na negociação diante do Portão Negro",
+        "ru": "Полководцам Запада на переговорах перед Чёрными вратами",
+        "tr": "Kara Kapı'nın önündeki görüşmede Batı'nın Komutanları'na",
+        "zh": "在黑门前谈判时对西方将领说"
+      }
+    }
+  ]
+}

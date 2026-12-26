@@ -1,4 +1,4 @@
-![](irime/1.jpg)
+![Des adieux, alors que les Noldor quittent Valinor](irime/1.jpg)
 
 <53>**Írimë** était une Elfe noldorine, la fille cadette de Finwë, Haut Roi des Noldor, et d'Indis ; sœur de Fingolfin, de Finarfin et de Findis, et demi-sœur de Fëanor.
 

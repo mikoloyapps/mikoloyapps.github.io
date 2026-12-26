@@ -1,4 +1,4 @@
-![](nandor/1.jpg)
+![Güneşli bir ormanda, ağaçların arasında bir Nandor elfi](nandor/1.jpg)
 
 <53>**Nandor** (Quenya; tekil biçimi Nando), elfler Dumanlı Dağlar'a ulaştığında Cuiviénen'den Valinor'a uzanan Büyük Yolculuk'tan ayrılan Telerin kökenli elflerdi.
 

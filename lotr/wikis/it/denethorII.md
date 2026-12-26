@@ -1,4 +1,4 @@
-![](denethorII/1.jpg)
+![Denethor sul nero seggio del Sovrintendente, sotto il trono vuoto (film)](denethorII/1.jpg)
 
 > *"Mio Boromir! Ora abbiamo bisogno di te."*
 >> \- Denethor, a Gandalf e Pipino, in Il ritorno del re
@@ -14,7 +14,7 @@
 
 <53>Denethor nacque nel 2930 T.E., figlio di Ecthelion II, il venticinquesimo Sovrintendente Regnante. La sua famiglia governava Gondor da quando Re Eärnur era partito a cavallo per Minas Morgul ed era scomparso, quasi nove secoli prima. I Sovrintendenti detenevano il potere dei re, ma sedevano su un semplice seggio nero ai piedi di un trono vuoto. Denethor crebbe alto, coraggioso e colto, con un portamento regale quale a Gondor non si vedeva da generazioni.
 
-![](gondor/12.jpg)
+![In sella a Ombromanto, Gandalf attraversa i campi verso Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith, la città dei Sovrintendenti
 
@@ -101,7 +101,7 @@
 # Nomi
 ---
 
-![](denethor/1.jpg)
+![Denethor dei Laiquendi accovacciato su un ramo con la sua lancia](denethor/1.jpg)
 
 #### Il primo Denethor, capo degli Elfi Verdi
 

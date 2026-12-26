@@ -1,0 +1,217 @@
+{
+  "sentence": {
+    "en": "Elwing leapt into the Sea with a Silmaril rather than surrender it, and flew as a white bird to the ship of her husband Eärendil.",
+    "de": "Elwing sprang lieber mit einem Silmaril ins Meer, als ihn herzugeben, und flog als weißer Vogel zum Schiff ihres Gemahls Earendil.",
+    "es": "Elwing saltó al Mar con un Silmaril antes que entregarlo, y voló convertida en un ave blanca hasta el barco de su esposo, Eärendil.",
+    "fr": "Plutôt que de livrer un Silmaril, Elwing se jeta avec lui dans la Mer, puis vola sous la forme d'un oiseau blanc jusqu'au navire d'Eärendil, son époux.",
+    "it": "Elwing si gettò in Mare con un Silmaril pur di non cederlo, e in forma di uccello bianco volò fino alla nave del marito Eärendil.",
+    "ja": "エルウィングはシルマリルを引き渡すよりはと、宝玉とともに大海へ身を投げ、白い鳥となって夫エアレンディルの船へ飛んだ。",
+    "ko": "엘윙은 실마릴을 내주느니 그것을 지닌 채 바다로 뛰어들었고, 흰 새가 되어 남편 에아렌딜의 배로 날아갔다.",
+    "pt": "Elwing saltou no Mar com uma Silmaril para não entregá-la e voou, na forma de uma ave branca, até o navio de Eärendil, seu marido.",
+    "ru": "Эльвинг бросилась в Море с Сильмариллом, лишь бы не отдать его, и белой птицей долетела до корабля своего мужа Эарендиля.",
+    "tr": "Elwing, elindeki Silmaril'i teslim etmektense onunla birlikte Deniz'e atladı ve ak bir kuş olup kocası Eärendil'in gemisine uçtu.",
+    "zh": "埃尔汶宁可带着精灵宝钻跃入大海，也不肯将它交出；她化作白鸟，飞向丈夫埃雅仁迪尔的航船。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Half-elven, counted among the Elves",
+        "de": "Halbelbin, zu den Elben gezählt",
+        "es": "Medio elfa, contada entre los Elfos",
+        "fr": "Semi-elfe, comptée parmi les Elfes",
+        "it": "Mezzelfa, annoverata tra gli Elfi",
+        "ja": "半エルフ（エルフに数えられる）",
+        "ko": "반요정, 요정으로 헤아려짐",
+        "pt": "Meio-elfa, contada entre os elfos",
+        "ru": "Полуэльф, причислена к эльфам",
+        "tr": "Yarımelf, elflerden sayılır",
+        "zh": "半精灵，归入精灵之列"
+      },
+      "wiki": "elves"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Dior the Fair and Nimloth",
+        "de": "Dior der Schöne und Nimloth",
+        "es": "Dior el Hermoso y Nimloth",
+        "fr": "Dior le Beau et Nimloth",
+        "it": "Dior il Bello e Nimloth",
+        "ja": "美しきディオルとニムロス",
+        "ko": "아름다운 디오르와 님로스",
+        "pt": "Dior, o Belo, e Nimloth",
+        "ru": "Диор Прекрасный и Нимлот",
+        "tr": "Güzel Dior ve Nimloth",
+        "zh": "俊美的迪奥与宁洛丝"
+      },
+      "wiki": "dior"
+    },
+    {
+      "label": "spouse",
+      "wiki": "earendil"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Elrond and Elros",
+        "de": "Elrond und Elros",
+        "es": "Elrond y Elros",
+        "fr": "Elrond et Elros",
+        "it": "Elrond ed Elros",
+        "ja": "エルロンドとエルロス",
+        "ko": "엘론드와 엘로스",
+        "pt": "Elrond e Elros",
+        "ru": "Элронд и Элрос",
+        "tr": "Elrond ve Elros",
+        "zh": "埃尔隆德与埃尔洛斯"
+      },
+      "wiki": "elrond"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Havens of Sirion, later a white tower",
+        "de": "Häfen des Sirion, dann ein weißer Turm",
+        "es": "Puertos del Sirion; luego, torre blanca",
+        "fr": "Havres du Sirion, puis une tour blanche",
+        "it": "Porti del Sirion, poi una torre bianca",
+        "ja": "シリオンの港、のちに白い塔",
+        "ko": "시리온 항구, 훗날 백색탑",
+        "pt": "Portos do Sirion; depois, torre branca",
+        "ru": "Гавани Сириона, позже белая башня",
+        "tr": "Sirion Limanları, sonra ak bir kule",
+        "zh": "西瑞安港，后居一座白塔"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 506-507",
+      "text": {
+        "en": "Loyal followers carry Elwing and the Silmaril from ruined Doriath to the Havens of Sirion",
+        "de": "Getreue bringen Elwing und den Silmaril aus dem zerstörten Doriath zu den Häfen des Sirion",
+        "es": "Unos fieles llevan a Elwing y el Silmaril desde la arruinada Doriath hasta los Puertos del Sirion",
+        "fr": "Des fidèles emportent Elwing et le Silmaril de Doriath en ruine jusqu'aux Havres du Sirion",
+        "it": "Seguaci fedeli portano Elwing e il Silmaril dal Doriath in rovina ai Porti del Sirion",
+        "ja": "忠実な従者たちが、滅びたドリアスからエルウィングとシルマリルをシリオンの港へ送り届ける",
+        "ko": "충직한 이들이 엘윙을 실마릴과 함께 폐허가 된 도리아스에서 시리온 항구로 피신시킨다",
+        "pt": "Seguidores leais levam Elwing e a Silmaril das ruínas de Doriath aos Portos do Sirion",
+        "ru": "Верные подданные уносят Эльвинг и Сильмарилл из разорённого Дориата в Гавани Сириона",
+        "tr": "Sadık yandaşları, Elwing'i ve Silmaril'i yıkılan Doriath'tan Sirion Limanları'na götürür",
+        "zh": "忠心的随从带着埃尔汶和精灵宝钻逃离覆灭的多瑞亚斯，来到西瑞安港"
+      }
+    },
+    {
+      "when": "FA 525",
+      "text": {
+        "en": "Elwing marries Eärendil the Mariner at the Havens of Sirion",
+        "de": "Elwing vermählt sich an den Häfen des Sirion mit Earendil dem Seefahrer",
+        "es": "Elwing se casa con Eärendil el Marinero en los Puertos del Sirion",
+        "fr": "Elwing épouse Eärendil le Marin aux Havres du Sirion",
+        "it": "Elwing sposa Eärendil il Marinaio ai Porti del Sirion",
+        "ja": "エルウィングがシリオンの港で航海者エアレンディルと結婚する",
+        "ko": "엘윙이 시리온 항구에서 항해자 에아렌딜과 결혼한다",
+        "pt": "Elwing se casa com Eärendil, o Marinheiro, nos Portos do Sirion",
+        "ru": "Эльвинг выходит замуж за Эарендиля Морехода в Гаванях Сириона",
+        "tr": "Elwing, Sirion Limanları'nda Denizci Eärendil'le evlenir",
+        "zh": "埃尔汶在西瑞安港与水手埃雅仁迪尔成婚"
+      }
+    },
+    {
+      "when": "FA 532",
+      "text": {
+        "en": "Elwing gives birth to the twins Elrond and Elros",
+        "de": "Elwing bringt die Zwillinge Elrond und Elros zur Welt",
+        "es": "Elwing da a luz a los gemelos Elrond y Elros",
+        "fr": "Elwing donne naissance aux jumeaux Elrond et Elros",
+        "it": "Elwing dà alla luce i gemelli Elrond ed Elros",
+        "ja": "エルウィングが双子のエルロンドとエルロスを産む",
+        "ko": "엘윙이 쌍둥이 엘론드와 엘로스를 낳는다",
+        "pt": "Elwing dá à luz os gêmeos Elrond e Elros",
+        "ru": "Эльвинг рожает близнецов Элронда и Элроса",
+        "tr": "Elwing, ikizleri Elrond ile Elros'u dünyaya getirir",
+        "zh": "埃尔汶生下孪生子埃尔隆德与埃尔洛斯"
+      }
+    },
+    {
+      "when": "FA 538",
+      "text": {
+        "en": "Elwing leaps into the Sea with the Silmaril as the Sons of Fëanor attack the Havens",
+        "de": "Beim Angriff der Söhne Feanors auf die Häfen stürzt sich Elwing mit dem Silmaril ins Meer",
+        "es": "Elwing salta al Mar con el Silmaril cuando los Hijos de Fëanor atacan los Puertos",
+        "fr": "Elwing se jette dans la Mer avec le Silmaril quand les Fils de Fëanor attaquent les Havres",
+        "it": "Elwing si getta in Mare con il Silmaril mentre i Figli di Fëanor attaccano i Porti",
+        "ja": "フェアノールの息子たちが港を襲い、エルウィングはシルマリルとともに大海へ身を投げる",
+        "ko": "페아노르의 아들들이 항구를 습격하자 엘윙이 실마릴을 지닌 채 바다로 뛰어든다",
+        "pt": "Elwing salta no Mar com a Silmaril quando os Filhos de Fëanor atacam os Portos",
+        "ru": "Сыновья Феанора нападают на Гавани, и Эльвинг бросается в Море с Сильмариллом",
+        "tr": "Fëanor'un Oğulları Limanlar'a saldırırken Elwing, Silmaril'le birlikte Deniz'e atlar",
+        "zh": "费艾诺众子攻打西瑞安港，埃尔汶带着精灵宝钻跃入大海"
+      }
+    },
+    {
+      "when": "FA 538",
+      "text": {
+        "en": "Ulmo turns Elwing into a great white bird, and she flies to Eärendil's ship Vingilot",
+        "de": "Ulmo verwandelt Elwing in einen großen weißen Vogel, und sie fliegt zu Earendils Schiff Vingilot",
+        "es": "Ulmo transforma a Elwing en una gran ave blanca, y ella vuela hasta Vingilot, el barco de Eärendil",
+        "fr": "Ulmo change Elwing en un grand oiseau blanc, et elle vole jusqu'au Vingilot, le navire d'Eärendil",
+        "it": "Ulmo trasforma Elwing in un grande uccello bianco, che vola fino a Vingilot, la nave di Eärendil",
+        "ja": "ウルモがエルウィングを大きな白い鳥に変え、彼女はエアレンディルの船ヴィンギロトへ飛ぶ",
+        "ko": "울모가 엘윙을 커다란 흰 새로 바꾸고, 엘윙은 에아렌딜의 배 빙길로트로 날아간다",
+        "pt": "Ulmo transforma Elwing em uma grande ave branca, e ela voa até Vingilot, o navio de Eärendil",
+        "ru": "Улмо превращает Эльвинг в большую белую птицу, и она летит к Вингилоту, кораблю Эарендиля",
+        "tr": "Ulmo, Elwing'i büyük, ak bir kuşa dönüştürür; Elwing de Eärendil'in gemisi Vingilot'a uçar",
+        "zh": "乌欧牟将埃尔汶变成一只巨大的白鸟，她飞向埃雅仁迪尔的航船汶基洛特"
+      }
+    },
+    {
+      "when": "FA 542",
+      "text": {
+        "en": "Elwing tells the Teleri of Alqualondë of Middle-earth's suffering and wins their love",
+        "de": "Elwing erzählt den Teleri von Alqualonde vom Leid Mittelerdes und gewinnt ihre Liebe",
+        "es": "Elwing cuenta a los Teleri de Alqualondë los sufrimientos de la Tierra Media y se gana su amor",
+        "fr": "Elwing conte aux Teleri d'Alqualondë les souffrances de la Terre du Milieu et gagne leur amour",
+        "it": "Elwing narra ai Teleri di Alqualondë le sofferenze della Terra di Mezzo e ne conquista l'affetto",
+        "ja": "エルウィングがアルクウァロンデのテレリに中つ国の苦難を語り、彼らに愛される",
+        "ko": "엘윙이 알쿠알론데의 텔레리에게 가운데땅의 고통을 전하고 그들의 사랑을 얻는다",
+        "pt": "Elwing conta aos Teleri de Alqualondë os sofrimentos da Terra-média e conquista o amor deles",
+        "ru": "Эльвинг рассказывает телери Альквалондэ о страданиях Средиземья и завоёвывает их любовь",
+        "tr": "Elwing, Alqualondë'deki Teleri'ye Orta Dünya'nın çektiği acıları anlatır ve sevgilerini kazanır",
+        "zh": "埃尔汶向澳阔泷迪的泰勒瑞族讲述中洲的苦难，赢得他们的爱戴"
+      }
+    },
+    {
+      "when": "FA 542",
+      "text": {
+        "en": "Elwing chooses for herself and Eärendil to be counted among the Elves",
+        "de": "Elwing entscheidet für sich und Earendil, dass sie zu den Elben gezählt werden",
+        "es": "Elwing elige para sí y para Eärendil ser contados entre los Elfos",
+        "fr": "Elwing choisit, pour elle-même et pour Eärendil, de compter parmi les Elfes",
+        "it": "Elwing sceglie per sé e per Eärendil di essere annoverati tra gli Elfi",
+        "ja": "エルウィングが自らとエアレンディルのために、エルフの一員となる道を選ぶ",
+        "ko": "엘윙이 자신과 에아렌딜을 위해 요정으로 헤아려지는 길을 택한다",
+        "pt": "Elwing escolhe, por si e por Eärendil, que os dois sejam contados entre os elfos",
+        "ru": "Эльвинг выбирает для себя и Эарендиля удел эльфов",
+        "tr": "Elwing, kendisinin ve Eärendil'in elflerden sayılmasını seçer",
+        "zh": "埃尔汶为自己和埃雅仁迪尔作出抉择，归入精灵之列"
+      }
+    },
+    {
+      "text": {
+        "en": "From her white tower Elwing flies out to meet Eärendil as he returns from his voyages",
+        "de": "Von ihrem weißen Turm fliegt Elwing Earendil entgegen, wenn er von seinen Fahrten heimkehrt",
+        "es": "Desde su torre blanca, Elwing sale volando al encuentro de Eärendil cuando él regresa de sus viajes",
+        "fr": "De sa tour blanche, Elwing s'envole à la rencontre d'Eärendil lorsqu'il revient de ses voyages",
+        "it": "Dalla sua torre bianca Elwing vola incontro a Eärendil che ritorna dai suoi viaggi",
+        "ja": "航海から戻るエアレンディルを迎えに、エルウィングが白い塔から飛び立つ",
+        "ko": "엘윙이 항해에서 돌아오는 에아렌딜을 맞으러 백색탑에서 날아오른다",
+        "pt": "De sua torre branca, Elwing voa ao encontro de Eärendil quando ele retorna de suas viagens",
+        "ru": "Эльвинг вылетает из своей белой башни навстречу Эарендилю, когда он возвращается из плаваний",
+        "tr": "Elwing, seferlerinden dönen Eärendil'i karşılamak için ak kulesinden havalanır",
+        "zh": "埃雅仁迪尔远航归来时，埃尔汶从她的白塔飞出，前去相迎"
+      }
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "sentence": {
+    "en": "Dale was the town of Men at the gate of Erebor, known for its toys and bells, lost once to a dragon and once to an army, and twice won back by its people.",
+    "de": "Thal, die Menschenstadt am Tor von Erebor, bekannt für Spielzeug und Glocken, fiel einmal einem Drachen und einmal einem Heer zum Opfer, und zweimal gewann ihr Volk sie zurück.",
+    "es": "Valle fue la ciudad de los Hombres a las puertas de Erebor, célebre por sus juguetes y campanas, perdida una vez ante un dragón y otra ante un ejército, y dos veces recuperada por su pueblo.",
+    "fr": "Ville des Hommes aux portes d'Erebor, réputée pour ses jouets et ses cloches, Dale fut prise une fois par un dragon, une fois par une armée, et deux fois reconquise par les siens.",
+    "it": "Dale, la città degli Uomini alle porte di Erebor, celebre per i giocattoli e le campane, fu perduta una volta per un drago e una per un esercito, e due volte riconquistata dalla sua gente.",
+    "ja": "谷間の国は、玩具と鐘で名高いエレボールの門前の人間の町で、一度は竜に、一度は軍勢に奪われながら、二度ともその民が取り戻した。",
+    "ko": "너른골은 에레보르 성문 앞에 자리한 인간들의 도시로, 장난감과 종으로 이름났고, 한 번은 용에게, 한 번은 군대에 빼앗겼으나 두 번 다 주민들이 되찾았다.",
+    "pt": "Valle, a cidade dos homens às portas de Erebor, famosa por seus brinquedos e sinos, foi perdida uma vez para um dragão e outra para um exército, e duas vezes reconquistada por seu povo.",
+    "ru": "Дейл — город людей у врат Эребора, славный игрушками и колоколами: один раз его отнял дракон, другой — вражеское войско, и оба раза жители его вернули.",
+    "tr": "Erebor'un kapısındaki insan kenti Dale, oyuncakları ve çanlarıyla ün salmış, bir kez ejderhaya, bir kez de bir orduya yenik düşmüş, ama halkı onu iki seferinde de geri almıştı.",
+    "zh": "河谷城是埃瑞博大门前的人类城镇，以玩具和钟声闻名；它一次毁于恶龙，一次陷于大军，又两度被自己的子民夺回。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Valley below the Lonely Mountain",
+        "de": "Tal unterhalb des Einsamen Berges",
+        "es": "Valle al pie de la Montaña Solitaria",
+        "fr": "Vallée au pied de la Montagne Solitaire",
+        "it": "Valle ai piedi della Montagna Solitaria",
+        "ja": "はなれ山のふもとの谷",
+        "ko": "외로운 산 아래 골짜기",
+        "pt": "Vale ao pé da Montanha Solitária",
+        "ru": "Долина у подножия Одинокой горы",
+        "tr": "Yalnız Dağ'ın eteğindeki vadi",
+        "zh": "孤山脚下的山谷"
+      },
+      "wiki": "erebor"
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Bardings, Men related to the Rohirrim",
+        "de": "Bardinger, Verwandte der Rohirrim",
+        "es": "Bárdidos, Hombres afines a los Rohirrim",
+        "fr": "Bardides, Hommes parents des Rohirrim",
+        "it": "Bardiani, Uomini affini ai Rohirrim",
+        "ja": "バルド一党（ロヒアリムと同系の人間）",
+        "ko": "바르드족(로히림과 친족인 인간)",
+        "pt": "Bardings, homens parentes dos Rohirrim",
+        "ru": "Бардинги — люди, родственные рохиррим",
+        "tr": "Bardingler, Rohirrim'le akraba insanlar",
+        "zh": "巴德族人，与洛希尔人有亲缘的人类"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Toy market famous all over the North",
+        "de": "Spielzeugmarkt, im ganzen Norden berühmt",
+        "es": "Mercado de juguetes famoso en el Norte",
+        "fr": "Marché aux jouets connu de tout le Nord",
+        "it": "Mercato di giocattoli famoso nel Nord",
+        "ja": "北方一帯に名高い玩具市",
+        "ko": "북부 전역에 이름난 장난감 시장",
+        "pt": "Feira de brinquedos famosa no Norte todo",
+        "ru": "Рынок игрушек, известный всему Северу",
+        "tr": "Tüm Kuzey'de ünlü oyuncak pazarı",
+        "zh": "驰名整个北方的玩具市场"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Girion, later King Bard and his heirs",
+        "de": "Girion, später König Bard und Erben",
+        "es": "Girion; luego, el rey Bardo y su linaje",
+        "fr": "Girion, puis le roi Bard et sa lignée",
+        "it": "Girion, poi re Bard e i suoi eredi",
+        "ja": "ギリオン、のちにバルド王とその世継ぎ",
+        "ko": "기리온, 훗날 바르드 왕과 후계자들",
+        "pt": "Girion; depois, o rei Bard e herdeiros",
+        "ru": "Гирион, позже король Бард и его потомки",
+        "tr": "Girion, sonra Kral Bard ve varisleri",
+        "zh": "吉瑞安，后为巴德王及其继承人"
+      },
+      "wiki": "bard"
+    },
+    {
+      "label": "destroyed",
+      "when": "TA 2770"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Men from the south build the famous town of Dale while Thrór is king in Erebor",
+        "de": "Menschen aus dem Süden erbauen die berühmte Stadt Thal, während Thrór König in Erebor ist",
+        "es": "Hombres del sur levantan la famosa ciudad de Valle mientras Thrór es rey en Erebor",
+        "fr": "Des Hommes venus du sud bâtissent la célèbre ville de Dale, sous le règne de Thrór à Erebor",
+        "it": "Uomini venuti dal sud costruiscono la celebre città di Dale mentre Thrór è re a Erebor",
+        "ja": "スロールがエレボールの王であった頃、南から来た人間が名高い谷間の国の町を築く",
+        "ko": "스로르가 에레보르의 왕으로 있을 때 남쪽에서 온 인간들이 이름난 도시 너른골을 세운다",
+        "pt": "Homens vindos do sul constroem a famosa cidade de Valle, no tempo em que Thrór é rei em Erebor",
+        "ru": "Люди с юга строят знаменитый город Дейл, пока в Эреборе правит король Трор",
+        "tr": "Thrór Erebor'da kralken güneyden gelen insanlar ünlü Dale kentini kurar",
+        "zh": "瑟罗尔在埃瑞博为王期间，南方来的人类建起名城河谷城"
+      }
+    },
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug kills most of Dale's warriors, takes Erebor and begins to carry off townspeople by night",
+        "de": "Smaug tötet die meisten Krieger Thals, nimmt Erebor ein und verschleppt fortan nachts Bewohner der Stadt",
+        "es": "Smaug mata a casi todos los guerreros de Valle, toma Erebor y empieza a llevarse vecinos por la noche",
+        "fr": "Smaug tue la plupart des guerriers de Dale, prend Erebor et se met à enlever des habitants la nuit",
+        "it": "Smaug uccide gran parte dei guerrieri di Dale, prende Erebor e comincia a rapire di notte i cittadini",
+        "ja": "スマウグが谷間の国の戦士の大半を殺してエレボールを奪い、夜ごと町の人々をさらい始める",
+        "ko": "스마우그가 너른골의 전사 대부분을 죽이고 에레보르를 차지한 뒤 밤마다 주민들을 잡아가기 시작한다",
+        "pt": "Smaug mata a maioria dos guerreiros de Valle, toma Erebor e passa a raptar moradores da cidade à noite",
+        "ru": "Смауг убивает большинство воинов Дейла, захватывает Эребор и начинает по ночам уносить горожан",
+        "tr": "Smaug Dale savaşçılarının çoğunu öldürür, Erebor'u ele geçirir ve geceleri kent halkını kaçırmaya başlar",
+        "zh": "斯毛格杀死河谷城的大半战士，占据埃瑞博，并开始趁夜掳走城中居民"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard, heir of Girion of Dale, kills Smaug above Lake-town with the black arrow",
+        "de": "Bard, Erbe Girions von Thal, tötet Smaug über Seestadt mit dem Schwarzen Pfeil",
+        "es": "Bardo, heredero de Girion de Valle, mata a Smaug sobre la Ciudad del Lago con la Flecha Negra",
+        "fr": "Bard, héritier de Girion de Dale, abat Smaug au-dessus de Lacville avec la Flèche Noire",
+        "it": "Bard, erede di Girion di Dale, uccide Smaug sopra Pontelagolungo con la Freccia Nera",
+        "ja": "谷間の国のギリオンの世継ぎバルドが、湖の町の上空でスマウグを黒い矢で射殺す",
+        "ko": "너른골 영주 기리온의 후계자 바르드가 호수마을 상공의 스마우그를 검은 화살로 쏘아 죽인다",
+        "pt": "Bard, herdeiro de Girion de Valle, mata Smaug sobre a Cidade do Lago com a Flecha Negra",
+        "ru": "Бард, потомок Гириона из Дейла, убивает Смауга над Озёрным городом Чёрной стрелой",
+        "tr": "Daleli Girion'un varisi Bard, Göl Kasabası'nın üzerinde Smaug'u Kara Ok'la öldürür",
+        "zh": "河谷城吉瑞安的后裔巴德在长湖镇上空用黑箭射杀斯毛格"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Dwarves, Elves and Men fight Goblins and Wargs in the valley around the ruined town",
+        "de": "Zwerge, Elben und Menschen kämpfen im Tal rings um die zerstörte Stadt gegen Orks und Warge",
+        "es": "Enanos, Elfos y Hombres combaten contra Trasgos y Huargos en el valle que rodea la ciudad en ruinas",
+        "fr": "Nains, Elfes et Hommes affrontent Gobelins et Wargs dans la vallée, autour de la ville en ruine",
+        "it": "Nani, Elfi e Uomini combattono contro Goblin e Mannari nella valle intorno alla città in rovina",
+        "ja": "廃墟の町を囲む谷で、ドワーフとエルフと人間がゴブリンとワーグを相手に戦う",
+        "ko": "난쟁이, 요정, 인간이 폐허가 된 도시 주변 골짜기에서 고블린과 와르그들에 맞서 싸운다",
+        "pt": "Anões, elfos e homens combatem goblins e wargs no vale, em torno da cidade em ruínas",
+        "ru": "Гномы, эльфы и люди бьются с гоблинами и варгами в долине вокруг разрушенного города",
+        "tr": "Cüceler, elfler ve insanlar, yıkık kentin çevresindeki vadide goblinlerle warglara karşı savaşır",
+        "zh": "矮人、精灵和人类在城镇废墟周围的山谷中与半兽人和座狼交战"
+      }
+    },
+    {
+      "when": "TA 2944",
+      "text": {
+        "en": "Bard becomes King of Dale, where his forefather Girion was called lord",
+        "de": "Bard wird König von Thal, wo sein Vorfahr Girion noch Fürst hieß",
+        "es": "Bardo se convierte en rey de Valle, donde su antepasado Girion llevaba el título de señor",
+        "fr": "Bard devient roi de Dale, là où son ancêtre Girion portait le titre de seigneur",
+        "it": "Bard diventa re di Dale, dove il suo antenato Girion portava il titolo di signore",
+        "ja": "かつて祖先ギリオンが領主と呼ばれた谷間の国で、バルドが王となる",
+        "ko": "바르드가 선조 기리온이 영주로 불리던 너른골의 왕이 된다",
+        "pt": "Bard torna-se rei de Valle, onde seu antepassado Girion tinha o título de senhor",
+        "ru": "Бард становится королём Дейла, где его предок Гирион звался правителем",
+        "tr": "Bard, atası Girion'un bey diye anıldığı Dale'in kralı olur",
+        "zh": "巴德成为河谷城之王，而他的先祖吉瑞安当年在此只称领主"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Easterlings overrun Dale, and King Brand and Dáin fall before the gate of Erebor",
+        "de": "Ostlinge überrennen Thal, und König Brand und Dáin fallen vor dem Tor von Erebor",
+        "es": "Los Orientales invaden Valle, y el rey Brand y Dáin caen ante la puerta de Erebor",
+        "fr": "Les Orientaux envahissent Dale, et le roi Brand et Dáin tombent devant la porte d'Erebor",
+        "it": "Gli Esterling travolgono Dale, e re Brand e Dáin cadono davanti alla porta di Erebor",
+        "ja": "東夷が谷間の国を席巻し、ブランド王とダインがエレボールの門前で討ち死にする",
+        "ko": "동부인이 너른골을 휩쓸고, 브란드 왕과 다인이 에레보르 성문 앞에서 전사한다",
+        "pt": "Orientais invadem Valle, e o rei Brand e Dáin tombam diante do portão de Erebor",
+        "ru": "Вастаки захватывают Дейл, а король Бранд и Даин гибнут перед вратами Эребора",
+        "tr": "Doğulular Dale'i istila eder, Kral Brand ile Dáin Erebor'un kapısı önünde can verir",
+        "zh": "东夷攻占河谷城，布兰德王与戴因在埃瑞博大门前战死"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Bard II and Thorin III Stonehelm break out of Erebor and drive the besiegers from the valley",
+        "de": "Bard II. und Thorin III. Steinhelm brechen aus Erebor aus und vertreiben die Belagerer aus dem Tal",
+        "es": "Bardo II y Thorin III Yelmo de Piedra hacen una salida desde Erebor y expulsan del valle a los sitiadores",
+        "fr": "Bard II et Thorin III Heaume de Pierre font une sortie d'Erebor et chassent les assiégeants de la vallée",
+        "it": "Bard II e Thorin III Elminpietra fanno una sortita da Erebor e scacciano gli assedianti dalla valle",
+        "ja": "バルド二世と石の兜のトーリン三世がエレボールから打って出て、包囲軍を谷から追い払う",
+        "ko": "바르드 2세와 돌투구 소린 3세가 에레보르에서 치고 나와 포위군을 골짜기에서 몰아낸다",
+        "pt": "Bard II e Thorin III Elmo de Pedra irrompem de Erebor e expulsam do vale os sitiantes",
+        "ru": "Бард II и Торин III Каменный Шлем вырываются из Эребора и прогоняют осаждающих из долины",
+        "tr": "II. Bard ile III. Thorin Taşmiğfer Erebor'dan bir çıkış yapıp kuşatmacıları vadiden sürer",
+        "zh": "巴德二世与梭林三世·石盔从埃瑞博杀出，将围城之敌逐出山谷"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Thorin's Dwarves",
+        "de": "Thorins Zwerge",
+        "es": "Los Enanos de Thorin",
+        "fr": "Les Nains de Thorin",
+        "it": "I Nani di Thorin",
+        "ja": "トーリンのドワーフたち",
+        "ko": "소린의 난쟁이들",
+        "pt": "Os anões de Thorin",
+        "ru": "Гномы Торина",
+        "tr": "Thorin'in cüceleri",
+        "zh": "梭林的矮人"
+      },
+      "occasion": {
+        "en": "sung to Bilbo at Bag End, the evening before the journey to Erebor",
+        "de": "für Bilbo gesungen in Beutelsend, am Abend vor der Reise nach Erebor",
+        "es": "cantado a Bilbo en Bolsón Cerrado, la noche antes del viaje a Erebor",
+        "fr": "chantant pour Bilbon à Cul-de-Sac, la veille au soir du départ pour Erebor",
+        "it": "cantando per Bilbo a Casa Baggins, la sera prima del viaggio verso Erebor",
+        "ja": "エレボールへ旅立つ前夜、袋小路屋敷でビルボに聞かせた歌",
+        "ko": "에레보르로 떠나기 전날 저녁, 골목쟁이집에서 빌보에게 부르는 노래",
+        "pt": "cantando para Bilbo em Bolsão, na noite anterior à partida para Erebor",
+        "ru": "поют при Бильбо в Бэг-Энде вечером накануне похода к Эребору",
+        "tr": "Erebor yolculuğundan önceki akşam, Çıkın Çıkmazı'nda Bilbo'ya şarkı söylerken",
+        "zh": "在袋底洞唱给比尔博听，启程前往埃瑞博的前夜"
+      }
+    }
+  ]
+}

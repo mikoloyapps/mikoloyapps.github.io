@@ -1,4 +1,4 @@
-![](mithril/1.jpg)
+![Elrond examina um pedaço de mithril sob o olhar do Príncipe Durin (série)](mithril/1.jpg)
 
 > *"Mithril! Todos os povos o desejavam."*
 >> \- Gandalf, à Sociedade, em Moria, em A Sociedade do Anel

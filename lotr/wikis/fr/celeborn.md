@@ -1,4 +1,4 @@
-![](celeborn/1.jpg)
+![Celeborn, Seigneur de Lothlórien, dans la lumière bleue de Caras Galadhon (film)](celeborn/1.jpg)
 
 <53>**Celeborn** était le Seigneur de Lothlórien et l'époux de Galadriel, Dame du Bois d'Or. On disait de lui qu'il était l'un des Elfes les plus sages de la Terre du Milieu à la fin du Troisième Âge.
 
@@ -55,7 +55,7 @@
 
 <53>Celebrían, la fille de Celeborn et Galadriel, épousa Elrond en 109 du Troisième Âge. Elrond et Celebrían eurent trois enfants : des fils jumeaux, Elladan et Elrohir, nés en 130 du Troisième Âge, et une fille, Arwen, née en 241 du Troisième Âge.
 
-![](celeborn/0.jpg)
+![Celeborn aux Havres Gris, près du navire pour les Terres Immortelles (film)](celeborn/0.jpg)
 
 <53>Vers 1050 TA, le Nécromancien, qui était en réalité Sauron, bâtit la forteresse de Dol Guldur de l'autre côté de l'Anduin, face à la Lothlórien. On dit que Celeborn et Galadriel retournèrent en Lothlórien pour enquêter sur le Nécromancien et veiller à la sécurité du pays. Mais après un certain temps, ils repartirent, peut-être pour Fondcombe. La Lothlórien demeura sous le règne du Roi Amroth.
 

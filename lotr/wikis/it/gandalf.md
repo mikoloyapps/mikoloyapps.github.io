@@ -1,4 +1,4 @@
-![](gandalf/1.jpg)
+![Gandalf il Grigio con il cappello a punta e il bastone di legno](gandalf/1.jpg)
 
 <53>**Gandalf il Grigio**, più tardi conosciuto come **Gandalf il Bianco**, e originariamente chiamato **Olórin**, era un Istar (Stregone), inviato nella Terra di Mezzo nella Terza Era per combattere la minaccia di Sauron. Si unì a Thorin II Scudodiquercia e alla sua compagnia per riconquistare la Montagna Solitaria sottraendola a Smaug, contribuì a formare la Compagnia dell'Anello per distruggere l'Unico Anello e guidò i Popoli Liberi nella campagna finale della Guerra dell'Anello.
 
@@ -69,7 +69,7 @@
 
 ## *Alla guida della compagnia*
 
-![](gandalf/0.jpg)
+![Gandalf il Grigio guarda da sotto il cappello a tesa larga (film)](gandalf/0.jpg)
 
 <53>Convinto che si dovesse coinvolgere uno Hobbit, Gandalf si ricordò di Bilbo Baggins. All'inizio trovò solo Holman Manoverde, poiché Bilbo era partito in occasione del capodanno elfico, cosa che persuase Gandalf che Bilbo fosse la persona giusta per quel compito. Fece visita a Bilbo in seguito, portando con sé i congiunti di Thorin. Alla fine, Gandalf convinse il riluttante Baggins a diventare lo scassinatore di Thorin. Gandalf accompagnò quindi Thorin e Compagnia a Gran Burrone. Durante il viaggio il suo intervento fu decisivo nel salvare la vita dei viaggiatori da diverse calamità. Li salvò da un trio di Troll di Pietra, e in seguito ottenne dal tesoro dei Troll la leggendaria spada Glamdring; da quel momento Gandalf la portò sempre con sé.
 
@@ -235,7 +235,7 @@
 
 <53>Eppure Sauron stesso cadde vittima della trappola di Gandalf. All'insaputa di tutti, Frodo e Sam erano riusciti a scalare il Monte Fato e, proprio mentre iniziava la Battaglia del Cancello Nero, Frodo si trovava presso la Voragine del Fato. Ma il potere e il richiamo dell'Anello vinsero infine la sua volontà, ed egli si infilò l'Anello al dito, rivendicandolo come proprio. Immediatamente i Nazgûl furono richiamati dal loro signore, che si era reso conto con terrore del proprio madornale errore: i suoi nemici intendevano distruggere il suo Anello.
 
-![](gandalf/22.jpg)
+![Un'Aquila giunge a salvare Frodo e Sam sulle pendici del Monte Fato](gandalf/22.jpg)
 
 #### Gandalf con Gwaihir salva Frodo e Sam
 
@@ -286,7 +286,7 @@
 
 ---
 
-![](gandalf/25.jpg)
+![Gandalf il Grigio fuma la sua pipa dal lungo cannello (film)](gandalf/25.jpg)
 
 <53>Ne Il Signore degli Anelli Gandalf è spesso descritto come pronto all'ira, e altrettanto pronto al riso. La sua profonda saggezza e la sua compassione derivavano chiaramente dalla pazienza che aveva appreso a Valinor, così come la sua premura per tutte le creature di buona volontà doveva venire dal suo forte senso di pietà per i deboli. Sia la sua pazienza sia il suo senso di pietà si manifestarono più e più volte, estendendosi perfino ai servitori dei suoi nemici.
 

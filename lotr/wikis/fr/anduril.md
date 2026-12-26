@@ -1,4 +1,4 @@
-![](aragorn/9.jpg)
+![Aragorn, Legolas et Gimli face à une troupe en armes, la nuit](aragorn/9.jpg)
 
 > *« Renouvelée sera l'épée qui fut brisée, Le sans-couronne sera de nouveau roi. »*
 >> \- Gandalf, dans sa lettre à Frodon, à Bree, dans La Communauté de l'Anneau
@@ -36,7 +36,7 @@
 
 ## **Reforgée**
 
-![](rivendell/1.jpg)
+![La Communauté quitte Fondcombe par le pont de pierre (film)](rivendell/1.jpg)
 
 #### Fondcombe, où des forgerons elfes reforgèrent l'épée (film)
 

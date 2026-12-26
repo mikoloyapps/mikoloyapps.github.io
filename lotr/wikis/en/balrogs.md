@@ -1,4 +1,4 @@
-![](moria/4.jpg)
+![Durin's Bane, the Balrog of Moria, roars amid fire and smoke (series)](moria/4.jpg)
 
 > *"I am a servant of the Secret Fire, wielder of the flame of Anor."*
 >> \- Gandalf, to the Balrog on the Bridge of Khazad-dûm, in The Fellowship of the Ring
@@ -85,7 +85,7 @@
 # In the films
 ---
 
-![](durinsBane/1.jpg)
+![King Durin III faces the Balrog deep beneath Khazad-dûm (series)](durinsBane/1.jpg)
 
 #### The horned Balrog rises out of the flames (film)
 

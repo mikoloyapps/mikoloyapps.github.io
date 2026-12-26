@@ -1,4 +1,4 @@
-![](warOfWrath/1.jpg)
+![Dragões alados se abatem sobre a hoste dos Valar](warOfWrath/1.jpg)
 
 > *"os elfos julgaram que o mal estava acabado para sempre, e não era assim"*
 >> \- Elrond, ao Conselho em Valfenda, em A Sociedade do Anel
@@ -12,7 +12,7 @@
 
 ## **Um apelo do outro lado do Mar**
 
-![](elwing/1.jpg)
+![Elwing, a Branca, com aves brancas voando a seu lado entre as nuvens](elwing/1.jpg)
 
 #### Elwing entre as aves brancas do Mar
 

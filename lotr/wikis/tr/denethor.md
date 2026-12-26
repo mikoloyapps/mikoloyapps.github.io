@@ -1,4 +1,4 @@
-![](denethor/1.jpg)
+![Laiquendi'den Denethor, elinde mızrağıyla bir dalın üzerinde çömelmiş](denethor/1.jpg)
 
 <53>**Denethor**, Nandorin bir elf ve Lenwë'nin oğluydu. Ağaçların Yılları'nda yaşadı; Ossiriand'daki Laiquendi'nin ilk ve son kralıydı.
 

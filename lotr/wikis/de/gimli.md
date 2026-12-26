@@ -1,4 +1,4 @@
-![](gimli/1.jpg)
+![Gimli, Glóins Sohn, mit Helm und geflochtenem rotem Bart (Film)](gimli/1.jpg)
 
 > *„Treulos ist, wer Lebewohl sagt, wenn die Straße dunkel wird.“*
 >> \- Gimli zu Elrond in Bruchtal, in „Die Gefährten“
@@ -74,7 +74,7 @@
 
 ## **Nach dem Krieg**
 
-![](gondor/12.jpg)
+![Gandalf reitet auf Schattenfell über die Felder nach Minas Tirith (Film)](gondor/12.jpg)
 
 #### Minas Tirith, dessen Tor Gimlis Leute später erneuerten (Film)
 

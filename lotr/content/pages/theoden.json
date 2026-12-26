@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Théoden, King of Rohan, sat bent and helpless in his own hall, and thirteen days later he led six thousand riders to Minas Tirith and died before its walls.",
+    "de": "Théoden, König von Rohan, saß gebeugt und hilflos in seiner eigenen Halle; dreizehn Tage später führte er sechstausend Reiter nach Minas Tirith und fiel vor den Mauern der Stadt.",
+    "es": "Théoden, Rey de Rohan, languidecía encorvado e impotente en su propio palacio; trece días después condujo a seis mil jinetes hasta Minas Tirith y murió ante sus murallas.",
+    "fr": "Théoden, Roi du Rohan, se tenait voûté et impuissant dans sa propre salle ; treize jours plus tard, il menait six mille Cavaliers à Minas Tirith et mourait devant ses murs.",
+    "it": "Théoden, Re di Rohan, sedeva curvo e impotente nella sua stessa dimora; tredici giorni dopo guidò seimila Cavalieri a Minas Tirith e morì davanti alle sue mura.",
+    "ja": "ローハンの王セオデンは、己の館で背を曲げて力なく座していたが、その十三日後には六千の騎士を率いてミナス・ティリスに馳せ参じ、城壁の前で命を落とした。",
+    "ko": "로한의 왕 세오덴은 자신의 궁전에서 등이 굽은 채 무력하게 앉아 있었으나, 열사흘 뒤 기사 육천을 이끌고 미나스 티리스로 달려가 그 성벽 앞에서 숨을 거두었다.",
+    "pt": "Théoden, Rei de Rohan, estava curvado e sem forças no próprio palácio e, treze dias depois, conduziu seis mil cavaleiros a Minas Tirith e morreu diante de suas muralhas.",
+    "ru": "Теоден, Король Рохана, сидел согбенный и беспомощный в собственном чертоге, а тринадцать дней спустя привёл к Минас Тириту шесть тысяч всадников и пал у его стен.",
+    "tr": "Rohan Kralı Théoden kendi salonunda iki büklüm ve çaresiz oturuyordu; on üç gün sonra altı bin atlıyı Minas Tirith'e götürdü ve surlarının önünde can verdi.",
+    "zh": "洛汗国王希奥顿曾佝偻着身子，无力地枯坐在自己的宫殿里；十三天后，他率领六千骠骑驰援米那斯提力斯，战死在城下。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Seventeenth King of Rohan",
+        "de": "Siebzehnter König von Rohan",
+        "es": "Decimoséptimo Rey de Rohan",
+        "fr": "Dix-septième Roi du Rohan",
+        "it": "Diciassettesimo Re di Rohan",
+        "ja": "第十七代ローハンの王",
+        "ko": "로한의 제17대 왕",
+        "pt": "Décimo sétimo Rei de Rohan",
+        "ru": "Семнадцатый Король Рохана",
+        "tr": "On yedinci Rohan Kralı",
+        "zh": "第十七代洛汗国王"
+      },
+      "wiki": "rohan"
+    },
+    {
+      "label": "reigned",
+      "when": "TA 2980-3019"
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "Crushed by his horse Snowmane",
+        "de": "Von seinem Pferd Schneemähne erdrückt",
+        "es": "Aplastado por su caballo Crinblanca",
+        "fr": "Écrasé par son cheval Nivacrin",
+        "it": "Schiacciato dal suo cavallo Nevecrino",
+        "ja": "愛馬の雪の鬣の下敷きとなり死亡",
+        "ko": "애마 스노마나에 깔려 죽음",
+        "pt": "Esmagado por seu cavalo, Snawmana",
+        "ru": "Раздавлен своим конём Белогривом",
+        "tr": "Atı Karyele'nin altında ezildi",
+        "zh": "被坐骑雪鬃压倒，伤重而死"
+      }
+    },
+    {
+      "label": "heir",
+      "text": {
+        "en": "His nephew Éomer",
+        "de": "Sein Neffe Éomer",
+        "es": "Su sobrino Éomer",
+        "fr": "Son neveu Éomer",
+        "it": "Il nipote Éomer",
+        "ja": "甥のエオメル",
+        "ko": "조카 에오메르",
+        "pt": "Seu sobrinho Éomer",
+        "ru": "Его племянник Эомер",
+        "tr": "Yeğeni Éomer",
+        "zh": "外甥伊奥梅尔"
+      },
+      "wiki": "eomer"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Bernard Hill",
+        "de": "Bernard Hill",
+        "es": "Bernard Hill",
+        "fr": "Bernard Hill",
+        "it": "Bernard Hill",
+        "ja": "バーナード・ヒル",
+        "ko": "버나드 힐",
+        "pt": "Bernard Hill",
+        "ru": "Бернард Хилл",
+        "tr": "Bernard Hill",
+        "zh": "伯纳德·希尔"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2948",
+      "text": {
+        "en": "Théoden is born in Gondor, where his father Thengel has gone to serve",
+        "de": "Théoden kommt in Gondor zur Welt, wohin sein Vater Thengel in Dienst gegangen ist",
+        "es": "Nace Théoden en Gondor, adonde su padre, Thengel, ha ido a servir",
+        "fr": "Théoden naît au Gondor, où son père Thengel est parti servir",
+        "it": "Théoden nasce a Gondor, dove il padre Thengel si è recato a prestare servizio",
+        "ja": "父センゲルが仕えに赴いていたゴンドールで、セオデンが生まれる",
+        "ko": "세오덴이 아버지 셍겔이 봉직하러 가 있던 곤도르에서 태어난다",
+        "pt": "Théoden nasce em Gondor, para onde seu pai, Thengel, foi servir",
+        "ru": "Теоден рождается в Гондоре, куда его отец Тенгель ушёл на службу",
+        "tr": "Théoden, babası Thengel'in hizmet etmek için gittiği Gondor'da doğar",
+        "zh": "希奥顿生于刚铎，其父森格尔当时正在那里效力"
+      }
+    },
+    {
+      "when": "TA 2980",
+      "text": {
+        "en": "Théoden succeeds his father Thengel as King of Rohan",
+        "de": "Théoden folgt seinem Vater Thengel als König von Rohan nach",
+        "es": "Théoden sucede a su padre, Thengel, como Rey de Rohan",
+        "fr": "Théoden succède à son père Thengel comme Roi du Rohan",
+        "it": "Théoden succede al padre Thengel come Re di Rohan",
+        "ja": "セオデンが父センゲルの跡を継ぎ、ローハンの王となる",
+        "ko": "세오덴이 아버지 셍겔의 뒤를 이어 로한의 왕이 된다",
+        "pt": "Théoden sucede ao pai, Thengel, como Rei de Rohan",
+        "ru": "Теоден наследует своему отцу Тенгелю и становится Королём Рохана",
+        "tr": "Théoden, babası Thengel'in ardından Rohan Kralı olur",
+        "zh": "希奥顿继承父亲森格尔之位，成为洛汗国王"
+      }
+    },
+    {
+      "text": {
+        "en": "Théoden's health fails while his counsellor Gríma Wormtongue secretly serves Saruman",
+        "de": "Théodens Gesundheit verfällt, während sein Ratgeber Gríma Schlangenzunge heimlich Saruman dient",
+        "es": "La salud de Théoden decae mientras su consejero Gríma Lengua de Serpiente sirve en secreto a Saruman",
+        "fr": "La santé de Théoden décline tandis que son conseiller Gríma Langue de Serpent sert Saroumane en secret",
+        "it": "La salute di Théoden declina mentre il consigliere Gríma Vermilinguo serve in segreto Saruman",
+        "ja": "セオデンの体が衰えてゆく一方、相談役の蛇の舌グリマはひそかにサルマンに仕える",
+        "ko": "세오덴이 쇠약해지는 동안 조언자 뱀혓바닥 그리마는 남몰래 사루만을 섬긴다",
+        "pt": "A saúde de Théoden definha enquanto seu conselheiro Gríma Língua de Cobra serve Saruman em segredo",
+        "ru": "Здоровье Теодена слабеет, а его советник Грима Гнилоуст тайно служит Саруману",
+        "tr": "Théoden'in sağlığı bozulurken danışmanı Gríma Solucandil gizlice Saruman'a hizmet eder",
+        "zh": "希奥顿日渐衰弱，而他的谋臣格里马·佞舌暗中为萨茹曼效力"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf rouses Théoden from his throne, and the king takes hold of a sword again",
+        "de": "Gandalf bringt Théoden dazu, sich vom Thron zu erheben, und der König ergreift wieder ein Schwert",
+        "es": "Gandalf logra que Théoden se levante del trono, y el rey vuelve a empuñar una espada",
+        "fr": "Gandalf tire Théoden de son trône, et le roi reprend une épée en main",
+        "it": "Gandalf riscuote Théoden dal trono, e il re torna a impugnare una spada",
+        "ja": "ガンダルフがセオデンを玉座から立ち上がらせ、王は再び剣を手に取る",
+        "ko": "간달프가 세오덴을 옥좌에서 일으켜 세우고, 왕은 다시 검을 쥔다",
+        "pt": "Gandalf faz Théoden erguer-se do trono, e o rei volta a empunhar uma espada",
+        "ru": "Гэндальф поднимает Теодена с трона, и король вновь берётся за меч",
+        "tr": "Gandalf, Théoden'i tahtından kaldırır ve kral yeniden eline kılıç alır",
+        "zh": "甘道夫使希奥顿振作起来，离开王座，国王再度握起了剑"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden charges out of the Hornburg at daybreak with Aragorn beside him",
+        "de": "Bei Tagesanbruch stürmt Théoden mit Aragorn an seiner Seite aus der Hornburg",
+        "es": "Al despuntar el día, Théoden sale a la carga desde Cuernavilla con Aragorn a su lado",
+        "fr": "Au point du jour, Théoden charge hors du Fort le Cor, Aragorn à ses côtés",
+        "it": "All'alba Théoden esce alla carica dal Trombatorrione con Aragorn al fianco",
+        "ja": "夜明けとともに、セオデンがアラゴルンと並んで角笛城から討って出る",
+        "ko": "동틀 녘 세오덴이 아라고른과 나란히 나팔산성에서 돌격해 나간다",
+        "pt": "Ao raiar do dia, Théoden sai em carga do Forte da Trombeta com Aragorn a seu lado",
+        "ru": "На рассвете Теоден вырывается из Хорнбурга на врага, и рядом с ним скачет Арагорн",
+        "tr": "Théoden, şafak sökerken yanında Aragorn'la Boruşehir'den hücuma kalkar",
+        "zh": "破晓时分，希奥顿与阿拉贡并肩冲出号角堡"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden resists Saruman's voice at Isengard and refuses his offer of peace",
+        "de": "In Isengart widersteht Théoden Sarumans Stimme und schlägt dessen Friedensangebot aus",
+        "es": "En Isengard, Théoden resiste la voz de Saruman y rechaza su oferta de paz",
+        "fr": "En Isengard, Théoden résiste à la voix de Saroumane et rejette son offre de paix",
+        "it": "A Isengard Théoden resiste alla voce di Saruman e rifiuta la sua offerta di pace",
+        "ja": "セオデンがアイゼンガルドでサルマンの声に抗い、和平の申し出を退ける",
+        "ko": "세오덴이 아이센가드에서 사루만의 목소리를 이겨 내고 그의 화평 제안을 물리친다",
+        "pt": "Em Isengard, Théoden resiste à voz de Saruman e recusa sua oferta de paz",
+        "ru": "В Изенгарде Теоден не поддаётся голосу Сарумана и отвергает предложенный им мир",
+        "tr": "Théoden, Isengard'da Saruman'ın sesine direnir ve barış teklifini geri çevirir",
+        "zh": "希奥顿在艾森加德抵住萨茹曼话音的蛊惑，拒绝他的议和"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden blows a horn until it bursts and leads the Rohirrim across the Pelennor Fields",
+        "de": "Théoden bläst ein Horn, bis es zerspringt, und führt die Rohirrim über die Pelennor-Felder",
+        "es": "Théoden sopla un cuerno hasta hacerlo estallar y guía a los Rohirrim por los Campos del Pelennor",
+        "fr": "Théoden sonne du cor à le faire éclater et mène les Rohirrim à travers les Champs du Pelennor",
+        "it": "Théoden suona un corno fino a spezzarlo e guida i Rohirrim attraverso i Campi del Pelennor",
+        "ja": "セオデンが角笛を破れるまで吹き鳴らし、ロヒアリムを率いてペレンノール野を駆ける",
+        "ko": "세오덴이 뿔나팔을 터지도록 불고 로히림을 이끌어 펠렌노르 평원을 내달린다",
+        "pt": "Théoden toca uma trompa até fazê-la estourar e conduz os Rohirrim através dos Campos de Pelennor",
+        "ru": "Теоден трубит в рог так, что тот разлетается на куски, и ведёт рохиррим через Пеленнорские поля",
+        "tr": "Théoden bir boruyu çatlayana dek öttürür ve Rohirrim'in başında Pelennor Çayırları'nı aşar",
+        "zh": "希奥顿吹响号角，直至号角迸裂，随即率领洛希尔人驰过佩兰诺平野"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Witch-king attacks, and Théoden is fatally crushed when his horse Snowmane falls",
+        "de": "Der Hexenkönig greift an, und Théoden wird tödlich verletzt, als sein Pferd Schneemähne auf ihn stürzt",
+        "es": "El Rey Brujo ataca, y Théoden queda mortalmente aplastado al caer su caballo Crinblanca",
+        "fr": "Le Roi-Sorcier attaque, et Théoden est mortellement écrasé par la chute de son cheval Nivacrin",
+        "it": "Il Re Stregone attacca e Théoden resta schiacciato a morte dalla caduta del suo cavallo Nevecrino",
+        "ja": "魔王が襲いかかり、セオデンは倒れた愛馬、雪の鬣（ゆきのたてがみ）の下敷きとなって致命傷を負う",
+        "ko": "마술사왕이 습격하고, 세오덴은 쓰러지는 애마 스노마나에 깔려 치명상을 입는다",
+        "pt": "O Rei dos Bruxos ataca, e Théoden é mortalmente esmagado quando seu cavalo Snawmana cai",
+        "ru": "Нападает Король-чародей; конь Белогрив падает и насмерть придавливает Теодена",
+        "tr": "Cadı Kral saldırır; Théoden, devrilen atı Karyele'nin altında kalıp ölümcül biçimde ezilir",
+        "zh": "巫王来袭，坐骑雪鬃倒下，将希奥顿压成致命重伤"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "theoden",
+      "occasion": {
+        "en": "to Merry, as he lies dying on the Pelennor Fields",
+        "de": "zu Merry, als er sterbend auf den Pelennor-Feldern liegt",
+        "es": "a Merry, mientras agoniza en los Campos del Pelennor",
+        "fr": "à Merry, en mourant sur les Champs du Pelennor",
+        "it": "a Merry, mentre il re giace morente sui Campi del Pelennor",
+        "ja": "ペレンノール野で、死に瀕してメリーに",
+        "ko": "펠렌노르 평원에서 죽어 가며 메리에게",
+        "pt": "a Merry, enquanto agoniza nos Campos de Pelennor",
+        "ru": "Мерри, умирая на Пеленнорских полях",
+        "tr": "Merry'ye, Pelennor Çayırları'nda can verirken",
+        "zh": "在佩兰诺平野上，临终时对梅里所说"
+      }
+    }
+  ]
+}

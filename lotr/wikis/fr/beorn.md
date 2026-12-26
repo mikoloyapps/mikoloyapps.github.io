@@ -1,4 +1,4 @@
-![](beorn/1.jpg)
+![Les Nains referment de force la porte devant Beorn changé en ours (film)](beorn/1.jpg)
 
 > *« Il est très fort, et c'est un changeur de peau. »*
 >> \- Gandalf, à Bilbon près du Carrock, dans Le Hobbit

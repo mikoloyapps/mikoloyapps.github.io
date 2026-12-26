@@ -1,4 +1,4 @@
-![](finarfin/1.jpg)
+![菲纳芬跪在青冢旁的雪地里](finarfin/1.jpg)
 
 <53>**菲纳芬**（Finarfin）是维林诺的一位诺多族精灵。
 

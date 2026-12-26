@@ -1,4 +1,4 @@
-![](bard/1.jpg)
+![Bard entre fileiras de arqueiros élficos nas ruínas de Valle (filme)](bard/1.jpg)
 
 > *"Flecha! Flecha negra! Guardei você para o final."*
 >> \- Bard, falando com sua última flecha em O Hobbit

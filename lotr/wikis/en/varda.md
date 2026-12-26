@@ -1,4 +1,4 @@
-![](varda/1.jpg)
+![Varda, crowned, before a ring of white light](varda/1.jpg)
 
 > *"More deadly to him was the name of Elbereth."*
 >> \- Aragorn, to the hobbits after the attack at Weathertop, in The Fellowship of the Ring
@@ -28,7 +28,7 @@
 
 ## **New stars for the Elves**
 
-![](cuivienen/1.jpg)
+![The first Elves under the stars on the shore of Cuiviénen](cuivienen/1.jpg)
 
 #### The first Elves wake under the stars at Cuiviénen
 
@@ -76,7 +76,7 @@
 # The Lady on the mountain
 ---
 
-![](valinor/2.jpg)
+![The heights of Valinor above the clouds](valinor/2.jpg)
 
 #### The heights of Valinor above the clouds
 

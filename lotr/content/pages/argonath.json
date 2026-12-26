@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "Two giant stone kings, the Argonath, stand in the river Anduin, each with a hand raised to guard a border that Gondor's soldiers left long ago.",
+    "de": "Zwei riesige Könige aus Stein, die Argonath, stehen im Anduin und wachen mit erhobener Hand über eine Grenze, die Gondors Soldaten längst verlassen haben.",
+    "es": "Dos gigantescos reyes de piedra, los Argonath, se alzan en el río Anduin, cada uno con una mano en alto para guardar una frontera que los soldados de Gondor abandonaron hace mucho.",
+    "fr": "Deux gigantesques rois de pierre, l'Argonath, se dressent dans les eaux de l'Anduin, chacun la main levée pour garder une frontière que les soldats du Gondor ont depuis longtemps quittée.",
+    "it": "Due giganteschi re di pietra, gli Argonath, si ergono nell'Anduin, ciascuno con una mano levata a guardia di un confine che i soldati di Gondor hanno abbandonato da tempo.",
+    "ja": "大河アンドゥインにそびえ立つ二体の巨大な石の王、アルゴナス。ゴンドールの兵がとうに去った国境を、今も片手を挙げて守りつづけている。",
+    "ko": "안두인강에 우뚝 선 거대한 두 석상 왕 아르고나스는 곤도르 병사들이 오래전에 떠난 국경을 지키려는 듯 저마다 한 손을 쳐들고 있다.",
+    "pt": "Dois gigantescos reis de pedra, os Argonath, erguem-se no rio Anduin, cada um com a mão levantada, guardando uma fronteira que os soldados de Gondor abandonaram há muito tempo.",
+    "ru": "Два каменных короля-исполина, Аргонат, стоят в водах Андуина, и каждый поднятой рукой хранит границу, которую воины Гондора давно оставили.",
+    "tr": "Argonath, yani Anduin Nehri'nde yükselen iki dev taş kral, birer elini kaldırmış, Gondor askerlerinin çok uzun zaman önce bıraktığı bir sınırı bekler.",
+    "zh": "阿刚那斯是矗立在安都因河中的两尊巨大国王石像，各举一手，守卫着刚铎士兵早已撤离的边界。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Statues of Isildur and Anárion",
+        "de": "Standbilder von Isildur und Anárion",
+        "es": "Estatuas de Isildur y Anárion",
+        "fr": "Statues d'Isildur et d'Anárion",
+        "it": "Statue di Isildur e Anárion",
+        "ja": "イシルドゥアとアナーリオンの像",
+        "ko": "이실두르와 아나리온의 석상",
+        "pt": "Estátuas de Isildur e Anárion",
+        "ru": "Статуи Исилдура и Анариона",
+        "tr": "Isildur ve Anárion heykelleri",
+        "zh": "伊熙尔杜与阿纳瑞安的雕像"
+      },
+      "wiki": "isildur"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "On the Anduin, in the Emyn Muil",
+        "de": "Am Anduin, in den Emyn Muil",
+        "es": "En el Anduin, en Emyn Muil",
+        "fr": "Sur l'Anduin, dans l'Emyn Muil",
+        "it": "Sull'Anduin, negli Emyn Muil",
+        "ja": "エミン・ムイルのアンドゥイン河畔",
+        "ko": "에뮌 무일의 안두인강",
+        "pt": "Rio Anduin, nas Emyn Muil",
+        "ru": "На Андуине, среди холмов Эмин Муил",
+        "tr": "Anduin'in Emyn Muil'den geçen kesimi",
+        "zh": "安都因河上，埃敏穆伊境内"
+      }
+    },
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Rómendacil II of Gondor",
+        "de": "Rómendacil II. von Gondor",
+        "es": "Rómendacil II de Gondor",
+        "fr": "Rómendacil II du Gondor",
+        "it": "Rómendacil II di Gondor",
+        "ja": "ゴンドールのローメンダキル二世",
+        "ko": "곤도르의 로멘다킬 2세",
+        "pt": "Rómendacil II de Gondor",
+        "ru": "Ромендакил II, король Гондора",
+        "tr": "Gondorlu II. Rómendacil",
+        "zh": "刚铎的罗门达奇尔二世"
+      }
+    },
+    {
+      "label": "made",
+      "text": {
+        "en": "After Gondor's victory of TA 1248",
+        "de": "Nach Gondors Sieg von 1248 D. Z.",
+        "es": "Tras la victoria de Gondor en 1248 T. E.",
+        "fr": "Après la victoire du Gondor (T.A. 1248)",
+        "it": "Dopo la vittoria di Gondor del 1248 T.E.",
+        "ja": "第三紀1248年のゴンドールの勝利後",
+        "ko": "제3시대 1248년 곤도르 승전 후",
+        "pt": "Após a vitória de Gondor em 1248 T.E.",
+        "ru": "После победы Гондора в 1248 г. Т. Э.",
+        "tr": "Ü.Ç. 1248'deki Gondor zaferinden sonra",
+        "zh": "第三纪元1248年刚铎得胜之后"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Pillars of the Kings, Gates of Argonath",
+        "de": "Säulen der Könige, Tore von Argonath",
+        "es": "Pilares de los Reyes/Puertas de Argonath",
+        "fr": "Piliers des Rois, Portes d'Argonath",
+        "it": "Pilastri dei Re, Cancelli di Argonath",
+        "ja": "王たちの柱、アルゴナスの門",
+        "ko": "왕들의 기둥, 아르고나스의 문",
+        "pt": "Pilares dos Reis, Portões de Argonath",
+        "ru": "Столпы Королей, Врата Аргоната",
+        "tr": "Kralların Sütunları, Argonath Kapıları",
+        "zh": "双王之柱、阿刚那斯之门"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 1248",
+      "text": {
+        "en": "Gondor's regent Minalcar breaks a great Easterling army and takes the name Rómendacil, East-victor",
+        "de": "Gondors Regent Minalcar zerschlägt ein großes Ostlingheer und nennt sich fortan Rómendacil, Ostsieger",
+        "es": "Minalcar, regente de Gondor, vence a una gran hueste de Orientales y pasa a ser Rómendacil, Vencedor del Este",
+        "fr": "Régent du Gondor, Minalcar écrase une grande armée d'Orientaux et devient Rómendacil, Vainqueur de l'Est",
+        "it": "Minalcar, reggente di Gondor, batte una grande armata di Esterling e diventa Rómendacil, Vincitore dell'Est",
+        "ja": "ゴンドールの摂政ミナルカールが東夷の大軍を破り、「東方の勝利者」を意味するローメンダキルを名乗る",
+        "ko": "곤도르 섭정왕 미날카르가 동부인 대군을 꺾고 동부의 승리자를 뜻하는 로멘다킬을 칭한다",
+        "pt": "Minalcar, regente de Gondor, esmaga um grande exército oriental e adota o nome Rómendacil, Vencedor do Leste",
+        "ru": "Регент Гондора Миналкар разбивает большое войско вастаков и берёт имя Ромендакил, «Победитель Востока»",
+        "tr": "Gondor naibi Minalcar, büyük bir Doğulu ordusunu ezer ve Rómendacil, yani Doğu Fatihi adını alır",
+        "zh": "刚铎摄政米纳尔卡大破东夷大军，取名罗门达奇尔，意为“东方胜利者”"
+      }
+    },
+    {
+      "text": {
+        "en": "Rómendacil II closes the Anduin to strangers and raises two stone kings as a warning",
+        "de": "Rómendacil II. sperrt den Anduin für Fremde und lässt als Warnung zwei steinerne Könige errichten",
+        "es": "Rómendacil II cierra el Anduin a los extranjeros y alza dos reyes de piedra a modo de advertencia",
+        "fr": "Rómendacil II ferme l'Anduin aux étrangers et dresse deux rois de pierre en guise d'avertissement",
+        "it": "Rómendacil II chiude l'Anduin agli stranieri e innalza due re di pietra come monito",
+        "ja": "ローメンダキル二世がアンドゥインをよそ者に閉ざし、警告として二体の石の王を建てる",
+        "ko": "로멘다킬 2세가 이방인의 안두인강 통행을 막고 경고의 뜻으로 두 왕의 석상을 세운다",
+        "pt": "Rómendacil II fecha o Anduin aos estrangeiros e ergue dois reis de pedra como advertência",
+        "ru": "Ромендакил II закрывает Андуин для чужаков и в знак предостережения воздвигает двух каменных королей",
+        "tr": "II. Rómendacil Anduin'i yabancılara kapatır ve uyarı olarak iki taş kral diktirir",
+        "zh": "罗门达奇尔二世禁止外人通行安都因河，并立起两尊国王石像以示警告"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "The Steward Cirion gives the grasslands west of the Emyn Muil to the future people of Rohan",
+        "de": "Der Truchsess Cirion überlässt das Grasland westlich der Emyn Muil dem künftigen Volk von Rohan",
+        "es": "El Senescal Cirion cede las praderas al oeste de Emyn Muil al futuro pueblo de Rohan",
+        "fr": "L'Intendant Cirion cède les prairies à l'ouest de l'Emyn Muil au futur peuple du Rohan",
+        "it": "Il Sovrintendente Cirion cede le praterie a ovest degli Emyn Muil al futuro popolo di Rohan",
+        "ja": "執政キリオンが、エミン・ムイルの西に広がる草原を、のちのローハンの民に与える",
+        "ko": "섭정 키리온이 에뮌 무일 서쪽의 초원을 훗날 로한인이 될 이들에게 내준다",
+        "pt": "O Regente Cirion cede as pradarias a oeste das Emyn Muil ao futuro povo de Rohan",
+        "ru": "Наместник Кирион отдаёт степи к западу от Эмин Муила будущему народу Рохана",
+        "tr": "Vekilharç Cirion, Emyn Muil'in batısındaki otlakları geleceğin Rohan halkına verir",
+        "zh": "宰相奇瑞安将埃敏穆伊以西的草原赠予日后的洛汗人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Fellowship's three boats pass between the statues, and Frodo closes his eyes in fear",
+        "de": "Die drei Boote der Gemeinschaft gleiten zwischen den Statuen hindurch, und Frodo schließt vor Angst die Augen",
+        "es": "Las tres barcas de la Comunidad pasan entre las estatuas, y Frodo cierra los ojos de miedo",
+        "fr": "Les trois barques de la Communauté passent entre les statues, et Frodon, effrayé, ferme les yeux",
+        "it": "Le tre barche della Compagnia passano tra le statue e Frodo chiude gli occhi per la paura",
+        "ja": "旅の仲間の三艘の小舟が二つの像の間を通り、フロドは恐ろしさに目を閉じる",
+        "ko": "원정대의 배 세 척이 두 석상 사이를 지나고, 프로도는 두려움에 눈을 감는다",
+        "pt": "Os três barcos da Sociedade passam entre as estátuas, e Frodo fecha os olhos de medo",
+        "ru": "Три лодки Братства проплывают между статуями, и Фродо в страхе закрывает глаза",
+        "tr": "Kardeşlik'in üç kayığı heykellerin arasından geçer, Frodo korkuyla gözlerini yumar",
+        "zh": "魔戒同盟的三条小船从两尊石像之间穿过，弗罗多吓得闭上双眼"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn sits upright before the images of his forefathers and calls himself Elessar",
+        "de": "Aragorn sitzt aufrecht vor den Bildnissen seiner Vorväter und nennt sich Elessar",
+        "es": "Aragorn, sentado muy erguido ante las efigies de sus antepasados, se llama a sí mismo Elessar",
+        "fr": "Aragorn se tient droit devant les effigies de ses ancêtres et se donne le nom d'Elessar",
+        "it": "Aragorn siede eretto davanti alle effigi dei suoi antenati e dà a sé stesso il nome di Elessar",
+        "ja": "アラゴルンが父祖の像を前に背筋を伸ばして座り、みずからエレスサールと名乗る",
+        "ko": "아라고른이 선조들의 석상 앞에 꼿꼿이 앉아 스스로를 엘렛사르라 부른다",
+        "pt": "Aragorn se mantém ereto diante das imagens de seus antepassados e chama a si mesmo de Elessar",
+        "ru": "Арагорн сидит, гордо выпрямившись, перед изваяниями своих предков и называет себя Элессаром",
+        "tr": "Aragorn atalarının suretleri karşısında dimdik oturur ve kendini Elessar diye anar",
+        "zh": "阿拉贡在先祖的石像前挺身端坐，自称埃莱萨"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Boromir tries to seize the Ring a day after the passage, and the Fellowship breaks apart",
+        "de": "Einen Tag nach der Durchfahrt versucht Boromir, den Ring an sich zu reißen, und die Gemeinschaft zerbricht",
+        "es": "Boromir intenta apoderarse del Anillo un día después del paso, y la Comunidad se rompe",
+        "fr": "Boromir tente de s'emparer de l'Anneau un jour après le passage, et la Communauté se disloque",
+        "it": "Il giorno dopo il passaggio Boromir tenta di impadronirsi dell'Anello e la Compagnia si scioglie",
+        "ja": "通過の翌日、ボロミアが指輪を奪おうとし、旅の仲間は離散する",
+        "ko": "석상을 지난 이튿날 보로미르가 반지를 빼앗으려 하고, 원정대는 뿔뿔이 흩어진다",
+        "pt": "Boromir tenta tomar o Anel um dia após a passagem, e a Sociedade se desfaz",
+        "ru": "На другой день после прохода через Аргонат Боромир пытается отнять Кольцо, и Братство распадается",
+        "tr": "Geçişten bir gün sonra Boromir Yüzük'ü zorla almaya kalkar ve Kardeşlik dağılır",
+        "zh": "穿过阿刚那斯一天后，波洛米尔企图夺取魔戒，魔戒同盟分崩离析"
+      }
+    },
+    {
+      "when": "2001",
+      "text": {
+        "en": "Peter Jackson's film shows Elendil with a sword in place of Anárion with his axe",
+        "de": "Peter Jacksons Film zeigt Elendil mit einem Schwert anstelle von Anárion mit seiner Axt",
+        "es": "La película de Peter Jackson muestra a Elendil con una espada en lugar de a Anárion con su hacha",
+        "fr": "Le film de Peter Jackson montre Elendil et son épée à la place d'Anárion et de sa hache",
+        "it": "Il film di Peter Jackson mostra Elendil con la spada al posto di Anárion con l'ascia",
+        "ja": "ピーター・ジャクソンの映画では、斧を持つアナーリオンに代わり、剣を持つエレンディルの像が立つ",
+        "ko": "피터 잭슨의 영화에는 도끼를 든 아나리온 대신 검을 든 엘렌딜의 석상이 나온다",
+        "pt": "O filme de Peter Jackson mostra Elendil com uma espada no lugar de Anárion com seu machado",
+        "ru": "В фильме Питера Джексона вместо Анариона с топором изображён Элендил с мечом",
+        "tr": "Peter Jackson'ın filmi, baltalı Anárion'un yerine kılıçlı Elendil'i gösterir",
+        "zh": "在彼得·杰克逊的电影中，持斧的阿纳瑞安换成了持剑的埃兰迪尔"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to the Fellowship, as their boats near the gorge on the Anduin",
+        "de": "zur Gemeinschaft, als sich ihre Boote der Schlucht am Anduin nähern",
+        "es": "a la Comunidad, cuando las barcas se acercan a la garganta del Anduin",
+        "fr": "à la Communauté, alors que leurs barques approchent de la gorge de l'Anduin",
+        "it": "alla Compagnia, mentre le barche si avvicinano alla gola dell'Anduin",
+        "ja": "アンドゥインの峡谷に舟が近づくなか、旅の仲間に",
+        "ko": "안두인강 협곡에 배가 가까워질 때 원정대에게",
+        "pt": "à Sociedade, quando os barcos se aproximam da garganta no Anduin",
+        "ru": "Братству, когда лодки приближаются к ущелью на Андуине",
+        "tr": "Kardeşlik'e, kayıklar Anduin'deki boğaza yaklaşırken",
+        "zh": "对魔戒同盟，小船驶近安都因河峡谷时"
+      }
+    }
+  ]
+}

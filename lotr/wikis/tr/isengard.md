@@ -1,4 +1,4 @@
-![](isengard/1.jpg)
+![Saruman'ın harap ettiği Isengard, Orthanc'ın çevresinde tüten çukurlar (film)](isengard/1.jpg)
 
 > *"Isengard ne kadar güçlü, ne kadar çetin olsa da, taş gibi soğuk, kemik gibi çıplak olsa da"*
 >> \- Entler, savaşa yürürken söyledikleri şarkıda, İki Kule
@@ -75,7 +75,7 @@
 
 <53>Miğfer Dibi'ndeki zaferinden yeni çıkmış olan Kral Théoden 5 Mart'ta atıyla geldiğinde molozlar, sel suları ve kapıda tütün tüttüren karnı tok iki hobbit buldu. Saruman, sesinin büyüsüne güvenerek atlılara yukarıdan seslendi. Théoden onu reddetti, Gandalf da Saruman'ın asasını kırdı. Derken, bir zamanlar Saruman'ın Théoden'in sarayındaki casusu olan Gríma Solucandil, pencereden ağır bir kristal küre fırlattı. Bu, palantírdi; kulenin en büyük hazinesi bir öfke nöbetinde atılıvermişti.
 
-![](pippin/1.jpg)
+![Pippin ve Merry, elf pelerinleriyle yan yana (film)](pippin/1.jpg)
 
 #### Merry ile Pippin yıkıntıların arasında keyif yaparken (film)
 

@@ -1,4 +1,4 @@
-![](oneRing/1.jpg)
+![Der Eine Ring an Saurons gepanzertem Finger, mit glühender Inschrift (Film)](oneRing/1.jpg)
 
 > *„Ein Ring, sie zu knechten, sie alle zu finden“*
 >> \- Gandalf, der Frodo in Beutelsend die Inschrift übersetzt, in „Die Gefährten“
@@ -12,7 +12,7 @@
 
 ## **Das Schmieden**
 
-![](mordor/4.jpg)
+![Barad-dûr mit dem Auge Saurons neben dem ausbrechenden Schicksalsberg (Film)](mordor/4.jpg)
 
 #### Der Schicksalsberg und der Dunkle Turm, wo der Ring entstand und verging (Film)
 

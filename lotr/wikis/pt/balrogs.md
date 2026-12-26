@@ -1,4 +1,4 @@
-![](moria/4.jpg)
+![A Ruína de Durin, o Balrog de Moria, ruge em meio a fogo e fumaça (série)](moria/4.jpg)
 
 > *"Sou um servidor do Fogo Secreto, que controla a chama de Anor."*
 >> \- Gandalf, ao Balrog na Ponte de Khazad-dûm, em A Sociedade do Anel
@@ -85,7 +85,7 @@
 # Nos filmes
 ---
 
-![](durinsBane/1.jpg)
+![O Rei Durin III enfrenta o Balrog nas profundezas de Khazad-dûm (série)](durinsBane/1.jpg)
 
 #### O Balrog de chifres ergue-se das chamas (filme)
 

@@ -1,4 +1,4 @@
-![](tomBombadil/1.jpg)
+![Tom Bombadil in the dry lands of Rhûn (series)](tomBombadil/1.jpg)
 
 > *"Tom remembers the first raindrop and the first acorn."*
 >> \- Tom Bombadil, to Frodo and his friends in his house, in The Fellowship of the Ring
@@ -73,7 +73,7 @@
 
 ## **Hat, beard and yellow boots**
 
-![](tomBombadil/7.jpg)
+![Goldberry pulls Tom Bombadil into the water by his beard](tomBombadil/7.jpg)
 
 #### Tom in his blue jacket and yellow boots
 

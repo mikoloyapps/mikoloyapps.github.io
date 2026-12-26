@@ -1,4 +1,4 @@
-![](fellbeast/1.jpg)
+![Frodo affronta un Nazgûl sulla bestia alata tra le rovine di Osgiliath (film)](fellbeast/1.jpg)
 
 <53>Il termine "**bestia alata**" (in inglese "fellbeast") indica le creature volanti che i Nazgûl cavalcarono dopo aver perso i cavalli al Guado del Bruinen, ne Il Signore degli Anelli.
 

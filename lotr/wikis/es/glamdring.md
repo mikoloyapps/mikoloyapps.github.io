@@ -1,4 +1,4 @@
-![](glamdring/1.jpg)
+![Gandalf examina Glamdring, llena de telarañas, en la cueva de trolls (película)](glamdring/1.jpg)
 
 > *"Esta, Gandalf, era Glamdring, Martillo de Enemigos, que una vez llevó el rey de Gondolin."*
 >> \- Elrond, a Gandalf en Rivendel, en El hobbit

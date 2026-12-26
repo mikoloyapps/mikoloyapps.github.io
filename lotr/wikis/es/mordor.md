@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Un Nazgûl alado vuela entre Barad-dûr y el Monte del Destino en llamas](mordor/1.jpg)
 
 <53>**Mordor** era una planicie negra y volcánica en el sureste de la Tierra Media, al este de Gondor, Ithilien y el gran río Anduin. Sauron eligió Mordor como su reino por las cadenas montañosas que lo rodeaban por tres lados y formaban una fortaleza natural contra sus enemigos.
 
@@ -8,13 +8,13 @@
 
 <53>Mordor estaba protegido por tres lados por grandes cadenas montañosas, dispuestas más o menos en forma de rectángulo: las Montañas de Ceniza ("Ered Lithui") en el norte, y las Ephel Dúath ("Montañas de la Sombra") en el oeste y el sur. En la esquina noroeste de Mordor, el profundo valle de Udûn era una de las pocas entradas para grandes ejércitos. Custodiaba la entrada la Puerta Negra de Mordor. Frente a la Puerta Negra se extendía Dagorlad, o la Llanura de la Batalla. La fortaleza principal de Sauron, Barad-dûr, se alzaba en el extremo de un espolón de las Ered Lithui. Al suroeste de Barad-dûr se encontraban la árida meseta de Gorgoroth y el Monte del Destino; al este se extendía la llanura de Lithlad. La geografía de Mordor era excelente para defenderse de enemigos que atacaran por todos los frentes, ya que unas montañas casi inescalables lo protegían por tres lados, mientras que la tierra quebrada y escarpada de Gorgoroth y Núrn dificultaría enormemente el avance de cualquier ejército que lograra abrirse paso.
 
-![](mordor/2.jpg)
+![Mapa de la Tierra Media con Mordor resaltado en rojo](mordor/2.jpg)
 
 <53>La geografía seca y asolada de Mordor también resultaría extremadamente hostil para cualquier ejército acampado en las llanuras, y lo obligaría a retirarse en pocos días (a menos que tuviera provisiones suficientes para meses). Los únicos otros caminos por los que un ejército podía entrar en Mordor desde el oeste, a través de las Ephel Dúath, eran el Paso de Morgul y el Paso de Cirith Ungol. Isildur construyó originalmente la ciudad de Minas Ithil para proteger el extremo occidental de ambos pasos de cualquier amenaza procedente de Mordor, pero en la Tercera Edad la población de la ciudad menguó y los Nazgûl la conquistaron. Se convirtió en el hogar de los Espectros del Anillo y recibió el nuevo nombre de Minas Morgul, y a partir de entonces fue un gran baluarte del mal, siempre en guerra con Gondor, al oeste, hasta el final de la Guerra del Anillo. Incluso después de burlar la vigilancia de Morgul, para entrar en Mordor aún había que atravesar la guarida de Ella-Laraña y dejar atrás la Torre de Cirith Ungol, una hazaña que solo Frodo Bolsón y Samsagaz Gamyi (guiados por Gollum) lograron realizar, aunque no sin que la enorme y temible araña Ella-Laraña les tendiera una emboscada y Frodo fuera llevado prisionero a la Torre de Cirith Ungol.
 
 <53>La parte sur de Mordor, llamada Núrn, era ligeramente más fértil y tenía agua suficiente para albergar el Mar de Núrnen, un mar interior. Núrn debía esa relativa fertilidad a la ceniza que el viento arrastraba desde el Monte del Destino, que dejaba el suelo rico en nutrientes y permitía así la agricultura de secano.
 
-![](mordor/3.jpg)
+![Mapa de Mordor con la Meseta de Gorgoroth, Núrn y el Mar de Núrnen](mordor/3.jpg)
 
 <53>Al oeste de Mordor se encontraba la estrecha tierra de Ithilien, con la ciudad de Osgiliath y el gran río Anduin, mientras que directamente al este estaba Rhûn, y al sureste, Khand.
 
@@ -48,7 +48,7 @@
 
 ---
 
-![](mordor/4.jpg)
+![Barad-dûr y el Ojo de Sauron junto al Monte del Destino en erupción (película)](mordor/4.jpg)
 
 #### El Monte del Destino y la Torre Oscura
 

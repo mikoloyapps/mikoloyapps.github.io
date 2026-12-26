@@ -1,4 +1,4 @@
-![](maeglin/1.jpg)
+![Maeglin, Eols Sohn, ein Schwert mit dunkler Klinge in der Hand](maeglin/1.jpg)
 
 <53>**Maeglin** war ein Elb, der Sohn Eols, des „Dunkelelben“, und Aredhels, der Tochter Fingolfins. Er lebte während des Ersten Zeitalters der Sonne in Mittelerde und war ein Fürst des verborgenen Elbenreiches Gondolin. Er erlangte traurige Berühmtheit durch seinen Verrat, bei dem er dem Dunklen Herrscher Morgoth die Lage Gondolins preisgab.
 

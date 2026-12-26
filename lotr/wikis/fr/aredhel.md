@@ -1,4 +1,4 @@
-![](aredhel/1.jpg)
+![Aredhel prend la main d'Eöl, l'Elfe Sombre, dans la forêt de Nan Elmoth](aredhel/1.jpg)
 
 <53>**Aredhel**, également connue sous le nom d'Aredhel Ar-Feiniel, la « Dame Blanche des Noldor », était la seule fille et le troisième enfant du Haut Prince noldorin Fingolfin et de son épouse Anairë. Aredhel était la sœur de Fingon, Turgon et Argon, et la mère de Maeglin.
 

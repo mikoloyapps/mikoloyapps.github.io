@@ -1,4 +1,4 @@
-![](wargs/1.jpg)
+![A snarling Warg prowls among the pines by night (film)](wargs/1.jpg)
 
 <53>**Wargs** were a breed of wolves who lived in the Misty Mountains. Some were used by Orcs of Isengard and Mordor in the Third Age, and others had an allegiance with the northern goblins. They appear first in The Hobbit, attacking Thorin and Company as they traveled east from the Misty Mountains.
 

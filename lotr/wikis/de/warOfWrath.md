@@ -1,4 +1,4 @@
-![](warOfWrath/1.jpg)
+![Geflügelte Drachen stürzen auf das Heer der Valar herab](warOfWrath/1.jpg)
 
 > *„die Elben glaubten, das Böse sei für immer vernichtet, und dem war nicht so“*
 >> \- Elrond vor dem Rat in Bruchtal, in „Die Gefährten“
@@ -12,7 +12,7 @@
 
 ## **Eine Bitte über das Meer hinweg**
 
-![](elwing/1.jpg)
+![Elwing die Weiße, neben ihr weiße Vögel, die in den Wolken fliegen](elwing/1.jpg)
 
 #### Elwing unter den weißen Vögeln des Meeres
 

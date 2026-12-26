@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "The Ents are shepherds of trees who need three days to decide on war and a few hours to break Isengard; their wives are lost, and no child has been born since.",
+    "de": "Die Ents sind Baumhirten, die drei Tage brauchen, um den Krieg zu beschließen, und wenige Stunden, um Isengart zu zerstören; ihre Frauen sind verschollen, und seither kam kein Kind zur Welt.",
+    "es": "Pastores de árboles, los Ents tardan tres días en decidir la guerra y unas horas en destruir Isengard; perdieron a sus esposas, y desde entonces no ha nacido ningún niño.",
+    "fr": "Bergers des arbres, les Ents mettent trois jours à se résoudre à la guerre et quelques heures à briser l'Isengard ; leurs femmes sont perdues, et nul enfant ne leur est né depuis.",
+    "it": "Gli Ent sono pastori d'alberi: impiegano tre giorni a decidere la guerra e poche ore a demolire Isengard; le loro spose sono perdute, e da allora non è più nato un figlio.",
+    "ja": "エントは、戦を決めるのに三日をかけ、アイゼンガルドを打ち破るのには数時間しかかからない木々の牧者だが、妻たちは行方知れずとなり、以来子供は一人も生まれていない。",
+    "ko": "엔트는 나무의 목자로, 전쟁을 결정하는 데는 사흘이 걸려도 아이센가드를 무너뜨리는 데는 몇 시간이면 족하지만, 아내들을 잃은 뒤로 아이가 하나도 태어나지 않았다.",
+    "pt": "Os Ents são pastores de árvores que levam três dias para decidir ir à guerra e poucas horas para arrasar Isengard; suas esposas se perderam, e desde então não nasceu nenhuma criança.",
+    "ru": "Энты — пастухи деревьев: три дня они решают, идти ли на войну, и за несколько часов сокрушают Изенгард; жёны их потеряны, и с тех пор у них не родилось ни одного ребёнка.",
+    "tr": "Entler, savaşa karar vermeleri üç gün, Isengard'ı yıkmaları birkaç saat süren ağaç çobanlarıdır; eşleri kayıptır ve o zamandan beri hiç çocukları olmamıştır.",
+    "zh": "恩特是树木的牧人，决定开战要花三天，攻破艾森加德却只需几个小时；他们的妻子早已失散，此后再没有孩子降生。"
+  },
+  "facts": [
+    {
+      "label": "home",
+      "wiki": "fangornForest"
+    },
+    {
+      "label": "leader",
+      "wiki": "treebeard"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Storming Isengard, Saruman's stronghold",
+        "de": "Sturm auf Isengart, Sarumans Festung",
+        "es": "Asalto a Isengard, bastión de Saruman",
+        "fr": "Assaut de l'Isengard, fief de Saroumane",
+        "it": "Assalto a Isengard, rocca di Saruman",
+        "ja": "サルマンの砦アイゼンガルドへの襲撃",
+        "ko": "사루만의 요새 아이센가드 습격",
+        "pt": "Assalto a Isengard, bastião de Saruman",
+        "ru": "Штурм Изенгарда, крепости Сарумана",
+        "tr": "Saruman'ın kalesi Isengard'ı basmaları",
+        "zh": "攻破萨茹曼的要塞艾森加德"
+      },
+      "wiki": "isengard"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Yavanna's wish to protect the trees",
+        "de": "Yavannas Wunsch, die Bäume zu schützen",
+        "es": "Deseo de Yavanna de proteger los árboles",
+        "fr": "Vœu de Yavanna de protéger les arbres",
+        "it": "Volere di Yavanna a difesa degli alberi",
+        "ja": "木々を守りたいというヤヴァンナの願い",
+        "ko": "나무를 지키려는 야반나의 소망",
+        "pt": "Desejo de Yavanna de proteger as árvores",
+        "ru": "Желание Йаванны защитить деревья",
+        "tr": "Yavanna'nın ağaçları koruma dileği",
+        "zh": "雅凡娜保护树木的心愿"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Childless since the Entwives were lost",
+        "de": "Kinderlos seit dem Verlust der Entfrauen",
+        "es": "Sin hijos tras perder a las Ents-mujeres",
+        "fr": "Sans enfants, les Ents-femmes perdues",
+        "it": "Senza figli da quando persero le Entesse",
+        "ja": "エント女を失って以来、子は生まれず",
+        "ko": "엔트부인들을 잃은 뒤 자손이 없음",
+        "pt": "Sem filhos desde a perda das Entesposas",
+        "ru": "Бездетны с тех пор, как потеряли жён",
+        "tr": "Enthanımlar yittiğinden beri çocuksuz",
+        "zh": "恩特婆失散后，再无子嗣"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Yavanna tells Manwë she wishes that trees could speak and punish those who harm them",
+        "de": "Yavanna sagt zu Manwe, sie wünschte, Bäume könnten sprechen und jene bestrafen, die ihnen schaden",
+        "es": "Yavanna le dice a Manwë que desearía que los árboles hablaran y castigaran a quienes les hacen daño",
+        "fr": "Yavanna confie à Manwë son désir que les arbres puissent parler et punir ceux qui leur font du mal",
+        "it": "Yavanna confida a Manwë che vorrebbe alberi capaci di parlare e di punire chi fa loro del male",
+        "ja": "ヤヴァンナがマンウェに、木々が口をきき、害する者を罰することができればと願いを語る",
+        "ko": "야반나가 만웨에게 나무가 말을 하고 자신을 해치는 자들을 벌할 수 있기를 바란다고 말한다",
+        "pt": "Yavanna diz a Manwë que gostaria que as árvores pudessem falar e punir quem lhes faz mal",
+        "ru": "Йаванна делится с Манвэ мечтой, чтобы деревья могли говорить и карать тех, кто им вредит",
+        "tr": "Yavanna, Manwë'ye ağaçların konuşup kendilerine zarar verenleri cezalandırabilmesini dilediğini söyler",
+        "zh": "雅凡娜向曼威诉说心愿：愿树木能开口说话，并惩罚伤害它们的人"
+      }
+    },
+    {
+      "text": {
+        "en": "The Elves teach the first Ents, until then silent beings, how to speak",
+        "de": "Die Elben lehren die ersten Ents, bis dahin stumme Wesen, das Sprechen",
+        "es": "Los Elfos enseñan a hablar a los primeros Ents, hasta entonces seres silenciosos",
+        "fr": "Les Elfes apprennent à parler aux premiers Ents, jusque-là silencieux",
+        "it": "Gli Elfi insegnano a parlare ai primi Ent, fino ad allora creature silenziose",
+        "ja": "エルフが、それまで物言わぬ存在だった最初のエントに言葉を教える",
+        "ko": "요정들이 그때까지 말이 없던 최초의 엔트들에게 말하는 법을 가르친다",
+        "pt": "Os elfos ensinam os primeiros Ents, até então seres silenciosos, a falar",
+        "ru": "Эльфы учат говорить первых энтов, до того безмолвных",
+        "tr": "Elfler, o zamana dek sessiz varlıklar olan ilk Entlere konuşmayı öğretir",
+        "zh": "精灵教最早的恩特学会说话，在此之前他们一直默然无语"
+      }
+    },
+    {
+      "text": {
+        "en": "The Ents drive the Dwarves who plundered Doriath into the dark woods, and none of them gets home",
+        "de": "Die Ents treiben die Zwerge, die Doriath geplündert haben, in die dunklen Wälder, und keiner kehrt heim",
+        "es": "Los Ents empujan a los bosques oscuros a los Enanos que saquearon Doriath, y ninguno regresa a su hogar",
+        "fr": "Les Ents repoussent dans les bois sombres les Nains qui ont pillé Doriath, et aucun ne rentre chez lui",
+        "it": "Gli Ent spingono nei boschi oscuri i Nani che hanno saccheggiato Doriath, e nessuno di loro torna a casa",
+        "ja": "ドリアスを略奪したドワーフをエントが暗い森へ追い込み、故郷に帰り着く者は一人もない",
+        "ko": "엔트들이 도리아스를 약탈한 난쟁이들을 어두운 숲으로 몰아넣고, 아무도 고향에 돌아가지 못한다",
+        "pt": "Os Ents acuam na mata escura os anões que saquearam Doriath, e nenhum deles volta para casa",
+        "ru": "Энты загоняют гномов, разграбивших Дориат, в тёмные леса, и ни один из них не возвращается домой",
+        "tr": "Entler, Doriath'ı yağmalayan cüceleri karanlık ormanlara sürer; hiçbiri yurduna dönemez",
+        "zh": "恩特把洗劫多瑞亚斯的矮人赶进幽暗的森林，无一人得以还乡"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron's war burns the gardens of the Entwives, and the Ents search in vain for their lost wives",
+        "de": "In Saurons Krieg verbrennen die Gärten der Entfrauen, und die Ents suchen ihre verlorenen Frauen vergebens",
+        "es": "La guerra de Sauron quema los jardines de las Ents-mujeres, y los Ents buscan en vano a sus esposas perdidas",
+        "fr": "La guerre de Sauron brûle les jardins des Ents-femmes, et les Ents cherchent en vain leurs épouses perdues",
+        "it": "La guerra di Sauron brucia i giardini delle Entesse, e gli Ent cercano invano le spose perdute",
+        "ja": "サウロンの戦でエント女の庭が焼かれ、エントは失われた妻たちをむなしく探し歩く",
+        "ko": "사우론의 전쟁으로 엔트부인들의 정원이 불타고, 엔트들은 사라진 아내들을 찾아 헛되이 헤맨다",
+        "pt": "A guerra de Sauron queima os jardins das Entesposas, e os Ents procuram em vão as companheiras perdidas",
+        "ru": "В войне Саурона сгорают сады энтийских жён, и энты тщетно ищут своих пропавших подруг",
+        "tr": "Sauron'un savaşı Enthanımların bahçelerini yakıp kül eder; Entler yitik eşlerini boş yere arar",
+        "zh": "索隆的战火焚毁恩特婆的园圃，恩特四处寻找失散的妻子，却徒劳无果"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "After an Entmoot of three days, Treebeard leads the Ents to war against Saruman",
+        "de": "Nach einem dreitägigen Entthing führt Baumbart die Ents in den Krieg gegen Saruman",
+        "es": "Tras una Cámara de los Ents de tres días, Bárbol conduce a los Ents a la guerra contra Saruman",
+        "fr": "Après une Chambre des Ents de trois jours, Sylvebarbe mène les Ents en guerre contre Saroumane",
+        "it": "Dopo un'Entaconsulta di tre giorni, Barbalbero guida gli Ent in guerra contro Saruman",
+        "ja": "三日にわたるエントの寄合の末、木の鬚（きのひげ）がエントを率いてサルマンとの戦に向かう",
+        "ko": "사흘간의 엔트뭇 끝에 나무수염이 엔트들을 이끌고 사루만과 싸우러 나선다",
+        "pt": "Depois de um Entebate de três dias, Barbárvore conduz os Ents à guerra contra Saruman",
+        "ru": "После трёхдневного Энтмута Древобород ведёт энтов войной на Сарумана",
+        "tr": "Üç günlük Ent Meclisi'nin ardından Ağaçsakal, Entleri Saruman'a karşı savaşa götürür",
+        "zh": "历时三天的恩特大会过后，树须率领恩特向萨茹曼开战"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Ents tear down the ring wall of Isengard and flood Saruman's furnaces with the river Isen",
+        "de": "Die Ents reißen den Ringwall von Isengart nieder und fluten Sarumans Feueröfen mit dem Wasser des Isen",
+        "es": "Los Ents derriban la muralla circular de Isengard e inundan con el río Isen los hornos de Saruman",
+        "fr": "Les Ents abattent l'enceinte de l'Isengard et noient les fourneaux de Saroumane sous les eaux de l'Isen",
+        "it": "Gli Ent abbattono la cerchia di mura di Isengard e allagano le fornaci di Saruman con le acque dell'Isen",
+        "ja": "エントがアイゼンガルドの環状の城壁を打ち壊し、アイゼン川の水を引いてサルマンの炉を沈める",
+        "ko": "엔트들이 아이센가드의 원형 성벽을 허물고 아이센강 물로 사루만의 용광로를 잠기게 한다",
+        "pt": "Os Ents derrubam a muralha circular de Isengard e inundam as fornalhas de Saruman com as águas do Isen",
+        "ru": "Энты сносят кольцевую стену Изенгарда и затапливают горнила Сарумана водами Изена",
+        "tr": "Entler Isengard'ın çember surunu yıkar, Saruman'ın ocaklarını Isen Nehri'nin sularına boğar",
+        "zh": "恩特拆毁艾森加德的环形围墙，引艾森河水淹没萨茹曼的熔炉"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Huorns, trees that can move, destroy Saruman's fleeing Orcs at Helm's Deep",
+        "de": "Die Huorns, Bäume, die sich bewegen können, vernichten Sarumans fliehende Orks bei Helms Klamm",
+        "es": "Los Ucornos, árboles capaces de moverse, aniquilan en el Abismo de Helm a los orcos fugitivos de Saruman",
+        "fr": "Les Huorns, arbres capables de se mouvoir, anéantissent au Gouffre de Helm les Orques de Saroumane en fuite",
+        "it": "Gli Ucorni, alberi capaci di muoversi, annientano gli Orchi di Saruman in fuga al Fosso di Helm",
+        "ja": "動く木々フオルンが、ヘルム峡谷で敗走するサルマンのオークを滅ぼす",
+        "ko": "움직이는 나무 후오른이 헬름협곡에서 달아나는 사루만의 오르크를 전멸시킨다",
+        "pt": "Os Huorns, árvores capazes de se mover, destroem os orcs de Saruman em fuga no Abismo de Helm",
+        "ru": "Хуорны, деревья, способные двигаться, уничтожают бегущих орков Сарумана у Хельмовой Пади",
+        "tr": "Hareket edebilen ağaçlar olan Huornlar, Saruman'ın kaçan orklarını Miğfer Dibi'nde yok eder",
+        "zh": "能够移动的树木胡奥恩在海尔姆深谷歼灭萨茹曼溃逃的奥克"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn gives the valley of Isengard to the Ents, who plant trees where the wall stood",
+        "de": "Aragorn schenkt den Ents das Tal von Isengart, und sie pflanzen Bäume, wo einst der Ringwall stand",
+        "es": "Aragorn entrega el valle de Isengard a los Ents, que plantan árboles donde se alzaba la muralla",
+        "fr": "Aragorn donne la vallée de l'Isengard aux Ents, qui plantent des arbres là où se dressait l'enceinte",
+        "it": "Aragorn dona la valle di Isengard agli Ent, che piantano alberi dove sorgevano le mura",
+        "ja": "アラゴルンがアイゼンガルドの谷をエントに与え、エントは城壁の跡に木を植える",
+        "ko": "아라고른이 아이센가드 골짜기를 엔트들에게 주고, 엔트들은 성벽이 있던 자리에 나무를 심는다",
+        "pt": "Aragorn entrega o vale de Isengard aos Ents, que plantam árvores onde ficava a muralha",
+        "ru": "Арагорн отдаёт долину Изенгарда энтам, и те сажают деревья там, где стояла стена",
+        "tr": "Aragorn, Isengard vadisini Entlere verir; onlar da bir zamanlar surun durduğu yere ağaç diker",
+        "zh": "阿拉贡将艾森加德的山谷赠予恩特，他们在昔日围墙所在之处种上树木"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "treebeard",
+      "occasion": {
+        "en": "to Merry and Pippin, on the day they meet in Fangorn",
+        "de": "zu Merry und Pippin, am Tag ihrer Begegnung in Fangorn",
+        "es": "a Merry y Pippin, el día en que se conocen en Fangorn",
+        "fr": "à Merry et Pippin, le jour de leur rencontre dans la forêt de Fangorn",
+        "it": "a Merry e Pipino, il giorno del loro incontro a Fangorn",
+        "ja": "ファンゴルンで出会った日、メリーとピピンに",
+        "ko": "팡고른에서 처음 만난 날, 메리와 피핀에게",
+        "pt": "a Merry e Pippin, no dia em que se conhecem em Fangorn",
+        "ru": "Мерри и Пиппину, в день их встречи в Фангорне",
+        "tr": "Fangorn'da karşılaştıkları gün Merry ile Pippin'e",
+        "zh": "在范贡森林相遇当天，对梅里和皮平"
+      }
+    }
+  ]
+}

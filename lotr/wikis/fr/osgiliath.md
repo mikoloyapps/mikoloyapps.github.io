@@ -1,4 +1,4 @@
-![](osgiliath/1.jpg)
+![Des soldats du Gondor dans les ruines d'Osgiliath, Minas Tirith au loin (film)](osgiliath/1.jpg)
 
 > *« Leur cité principale était Osgiliath, Citadelle des Étoiles »*
 >> \- Elrond, devant le Conseil réuni à Fondcombe, dans La Communauté de l'Anneau
@@ -83,7 +83,7 @@
 
 <53>Le peuple d'Elendil avait sauvé de Númenor sept palantíri, des pierres qui montraient les choses lointaines et permettaient à leurs utilisateurs de converser d'esprit à esprit. Celle d'Osgiliath, conservée sous le Dôme des Étoiles, était la première d'entre toutes. Elle était trop lourde pour qu'un homme seul pût la soulever, et elle seule pouvait surprendre les échanges entre les autres.
 
-![](pippin/5.jpg)
+![Saroumane tend la main au-dessus du palantír où brûle l'Œil de Sauron (film)](pippin/5.jpg)
 
 #### Saroumane avec un palantír, l'une des sept pierres de vision (film)
 

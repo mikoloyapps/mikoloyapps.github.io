@@ -1,0 +1,183 @@
+{
+  "sentence": {
+    "en": "Nimrodel loved Amroth, King of Lórien, but would not marry him; when they fled for the sea, he drowned swimming back for her, and no one knows what became of her.",
+    "de": "Nimrodel liebte Amroth, den König von Lórien, wollte ihn aber nicht heiraten; auf der Flucht zum Meer ertrank er, als er zu ihr zurückschwamm, und niemand weiß, was aus ihr wurde.",
+    "es": "Nimrodel amaba a Amroth, rey de Lórien, pero no quiso casarse con él; cuando huyeron hacia el mar, él se ahogó al volver a nado por ella, y nadie sabe qué fue de Nimrodel.",
+    "fr": "Nimrodel aimait Amroth, Roi de Lórien, mais refusait de l'épouser ; dans leur fuite vers la mer, il se noya en revenant vers elle à la nage, et nul ne sait ce qu'elle devint.",
+    "it": "Nimrodel amava Amroth, Re di Lórien, ma non volle sposarlo; quando fuggirono verso il mare, lui annegò per tornare a nuoto da lei, e nessuno sa che cosa ne fu di Nimrodel.",
+    "ja": "ニムロデルはロリアンの王アムロスを愛しながらも結婚を拒み、二人で海を目指して逃れたすえ、王は彼女のもとへ泳ぎ戻ろうとして溺れ、彼女の行方は誰も知らない。",
+    "ko": "님로델은 로리엔의 왕 암로스를 사랑했지만 혼인은 마다했고, 둘이 바다로 달아나던 길에 암로스는 그녀에게 헤엄쳐 돌아가다 익사했으며 님로델이 어찌 되었는지는 아무도 모른다.",
+    "pt": "Nimrodel amava Amroth, Rei de Lórien, mas não queria desposá-lo; na fuga rumo ao mar, ele se afogou ao voltar a nado para buscá-la, e ninguém sabe que fim ela levou.",
+    "ru": "Нимродель любила Амрота, короля Лориэна, но не соглашалась стать его женой; когда они бежали к морю, он утонул, пытаясь вплавь вернуться к ней, а что стало с ней самой, не знает никто.",
+    "tr": "Nimrodel, Lórien Kralı Amroth'u sevdi ama onunla evlenmeye yanaşmadı; denize doğru kaçtıklarında Amroth ona dönmek için yüzerken boğuldu, Nimrodel'in akıbetini ise kimse bilmiyor.",
+    "zh": "宁姆洛德尔爱着罗瑞恩之王阿姆洛斯，却不肯嫁给他；两人逃往海边途中失散，他为寻她跃海回游，溺水而亡，而她的下落无人知晓。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "wiki": "nandor"
+    },
+    {
+      "label": "home",
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The river in Lórien that bears her name",
+        "de": "Der nach ihr benannte Fluss in Lórien",
+        "es": "El río de Lórien que lleva su nombre",
+        "fr": "La rivière de Lórien qui porte son nom",
+        "it": "Il fiume di Lórien che porta il suo nome",
+        "ja": "その名を負うロリアンの川",
+        "ko": "그녀의 이름을 딴 로리엔의 강",
+        "pt": "O rio de Lórien que leva seu nome",
+        "ru": "Река в Лориэне, названная её именем",
+        "tr": "Lórien'de adını taşıyan nehir",
+        "zh": "罗瑞恩那条以她为名的河"
+      }
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Only her native Silvan tongue",
+        "de": "Nur ihr heimatliches Waldelbisch",
+        "es": "Solo el silvano, su lengua materna",
+        "fr": "Sa seule langue natale, le sylvain",
+        "it": "Solo il Silvano, la sua lingua natia",
+        "ja": "母語のシルヴァン語のみ",
+        "ko": "고향의 숲요정어만 사용",
+        "pt": "Só o silvestre, sua língua natal",
+        "ru": "Только родное лесное наречие",
+        "tr": "Yalnızca anadili olan Silvan dili",
+        "zh": "只说母语西尔凡语"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Unknown after she reached Edhellond",
+        "de": "Nach der Ankunft in Edhellond unbekannt",
+        "es": "Desconocido tras llegar a Edhellond",
+        "fr": "Inconnu après son arrivée à Edhellond",
+        "it": "Ignoto dopo l'arrivo a Edhellond",
+        "ja": "エゼルロンド到着後は不明",
+        "ko": "에델론드 도착 이후 행방불명",
+        "pt": "Desconhecido após chegar a Edhellond",
+        "ru": "Неизвестна после прихода в Эделлонд",
+        "tr": "Edhellond'a vardıktan sonrası bilinmiyor",
+        "zh": "抵达埃德尔隆德后下落不明"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Nimrodel and Amroth, King of Lórien, fall in love, but she refuses to marry him",
+        "de": "Nimrodel und Amroth, der König von Lórien, verlieben sich, doch sie weigert sich, ihn zu heiraten",
+        "es": "Nimrodel y Amroth, rey de Lórien, se enamoran, pero ella se niega a casarse con él",
+        "fr": "Nimrodel et Amroth, Roi de Lórien, s'éprennent l'un de l'autre, mais elle refuse de l'épouser",
+        "it": "Nimrodel e Amroth, Re di Lórien, si innamorano, ma lei rifiuta di sposarlo",
+        "ja": "ニムロデルとロリアンの王アムロスが恋に落ちるが、彼女は結婚を拒む",
+        "ko": "님로델과 로리엔의 왕 암로스가 사랑에 빠지지만, 님로델은 혼인을 거절한다",
+        "pt": "Nimrodel e Amroth, Rei de Lórien, se apaixonam, mas ela se recusa a casar com ele",
+        "ru": "Нимродель и Амрот, король Лориэна, влюбляются друг в друга, но стать его женой она отказывается",
+        "tr": "Lórien Kralı Amroth ile Nimrodel birbirine âşık olur, ama Nimrodel onunla evlenmeyi reddeder",
+        "zh": "宁姆洛德尔与罗瑞恩之王阿姆洛斯相爱，却拒绝嫁给他"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "A Balrog awakes in Khazad-dûm, and Nimrodel no longer feels safe in nearby Lórien",
+        "de": "In Khazad-dûm erwacht ein Balrog, und Nimrodel fühlt sich im nahen Lórien nicht mehr sicher",
+        "es": "Un Balrog despierta en Khazad-dûm, y Nimrodel ya no se siente segura en la cercana Lórien",
+        "fr": "Un Balrog s'éveille à Khazad-dûm, et Nimrodel ne se sent plus en sécurité dans la Lórien toute proche",
+        "it": "Un Balrog si desta a Khazad-dûm, e Nimrodel non si sente più al sicuro nella vicina Lórien",
+        "ja": "カザド＝ドゥムでバルログが目覚め、ニムロデルは近くのロリアンにいても安心できなくなる",
+        "ko": "크하잣둠에서 발로그가 깨어나자, 님로델은 가까운 로리엔에서 더는 안전하다고 느끼지 못한다",
+        "pt": "Um Balrog desperta em Khazad-dûm, e Nimrodel já não se sente segura na vizinha Lórien",
+        "ru": "В Кхазад-думе пробуждается балрог, и в соседнем Лориэне Нимродель уже не чувствует себя в безопасности",
+        "tr": "Khazad-dûm'da bir Balrog uyanır; Nimrodel yakındaki Lórien'de artık kendini güvende hissetmez",
+        "zh": "炎魔在卡扎督姆苏醒，宁姆洛德尔觉得邻近的罗瑞恩不再安全"
+      }
+    },
+    {
+      "text": {
+        "en": "Amroth finds the fleeing Nimrodel at the edge of Fangorn Forest and promises her a land of peace",
+        "de": "Amroth findet die fliehende Nimrodel am Rand des Fangorn-Waldes und verspricht ihr ein Land des Friedens",
+        "es": "Amroth encuentra a la fugitiva Nimrodel en el linde del Bosque de Fangorn y le promete una tierra en paz",
+        "fr": "Amroth retrouve Nimrodel en fuite à l'orée de la Forêt de Fangorn et lui promet un pays en paix",
+        "it": "Amroth trova Nimrodel in fuga ai margini della Foresta di Fangorn e le promette una terra di pace",
+        "ja": "アムロスが逃げるニムロデルをファンゴルンの森の外れで見つけ、平和な地を約束する",
+        "ko": "암로스가 팡고른숲 언저리에서 달아나던 님로델을 찾아내고 평화로운 땅으로 데려가겠다고 약속한다",
+        "pt": "Amroth encontra Nimrodel em fuga na orla da Floresta de Fangorn e lhe promete uma terra de paz",
+        "ru": "Амрот находит беглянку Нимродель на опушке Леса Фангорн и обещает ей край, где царит мир",
+        "tr": "Amroth, kaçan Nimrodel'i Fangorn Ormanı'nın kıyısında bulur ve ona huzurlu bir ülke vaat eder",
+        "zh": "阿姆洛斯在范贡森林边缘找到出逃的宁姆洛德尔，许诺带她去一片安宁的土地"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "Nimrodel and Amroth lose each other in the White Mountains on the way to Edhellond",
+        "de": "Nimrodel und Amroth verlieren einander auf dem Weg nach Edhellond im Weißen Gebirge",
+        "es": "Nimrodel y Amroth se pierden el uno al otro en las Montañas Blancas, camino de Edhellond",
+        "fr": "Nimrodel et Amroth se perdent l'un l'autre dans les Montagnes Blanches, sur la route d'Edhellond",
+        "it": "Sulle Montagne Bianche, in viaggio verso Edhellond, Nimrodel e Amroth si perdono l'un l'altra",
+        "ja": "エゼルロンドへ向かう途中、ニムロデルとアムロスが白の山脈で離れ離れになる",
+        "ko": "님로델과 암로스가 에델론드로 가던 중 백색산맥에서 서로 헤어지고 만다",
+        "pt": "Nimrodel e Amroth se perdem um do outro nas Montanhas Brancas, a caminho de Edhellond",
+        "ru": "По пути в Эделлонд Нимродель и Амрот теряют друг друга в Белых горах",
+        "tr": "Nimrodel ile Amroth, Edhellond yolunda Ak Dağlar'da birbirini kaybeder",
+        "zh": "前往埃德尔隆德途中，宁姆洛德尔与阿姆洛斯在白色山脉失散"
+      }
+    },
+    {
+      "text": {
+        "en": "Nimrodel rests by the river Gilrain, which reminds her of home, and falls into a long sleep",
+        "de": "Nimrodel rastet am Fluss Gilrain, der sie an die Heimat erinnert, und sinkt in einen langen Schlaf",
+        "es": "Nimrodel descansa junto al río Gilrain, que le recuerda a su hogar, y cae en un largo sueño",
+        "fr": "Nimrodel se repose au bord du Gilrain, qui lui rappelle son pays, et sombre dans un long sommeil",
+        "it": "Nimrodel si riposa presso il fiume Gilrain, che le ricorda casa, e cade in un lungo sonno",
+        "ja": "ニムロデルが故郷を思わせるギルライン川のほとりで休み、長い眠りに落ちる",
+        "ko": "님로델이 고향을 떠올리게 하는 길라인강 강가에서 쉬다가 긴 잠에 빠진다",
+        "pt": "Nimrodel repousa junto ao rio Gilrain, que lhe lembra sua terra, e cai num longo sono",
+        "ru": "Нимродель садится отдохнуть у реки Гилрайн, напомнившей ей о доме, и погружается в долгий сон",
+        "tr": "Nimrodel, kendisine yurdunu hatırlatan Gilrain Nehri'nin kıyısında dinlenir ve uzun bir uykuya dalar",
+        "zh": "宁姆洛德尔在令她想起家乡的吉尔莱恩河边歇息，陷入长眠"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "Amroth leaps from his storm-driven ship to swim back to Nimrodel and drowns in the sea",
+        "de": "Amroth springt von seinem sturmgetriebenen Schiff, um zu Nimrodel zurückzuschwimmen, und ertrinkt im Meer",
+        "es": "Amroth salta de su barco, arrastrado por la tormenta, para volver a nado con Nimrodel y se ahoga en el mar",
+        "fr": "Amroth saute de son navire emporté par la tempête pour rejoindre Nimrodel à la nage et se noie en mer",
+        "it": "Amroth si getta dalla nave in balia della tempesta per tornare a nuoto da Nimrodel e annega in mare",
+        "ja": "アムロスが嵐に流される船から飛び込み、ニムロデルのもとへ泳ぎ戻ろうとして大海で溺れる",
+        "ko": "암로스가 폭풍에 떠밀려 가는 배에서 뛰어내려 님로델에게 헤엄쳐 가다 바다에서 익사한다",
+        "pt": "Amroth salta do navio arrastado pela tempestade para voltar a nado até Nimrodel e se afoga no mar",
+        "ru": "Амрот прыгает с уносимого бурей корабля, чтобы вплавь вернуться к Нимродели, и тонет в море",
+        "tr": "Amroth, Nimrodel'e yüzerek dönmek için fırtınanın sürüklediği gemisinden atlar ve denizde boğulur",
+        "zh": "阿姆洛斯从被风暴卷走的船上跃下，想游回宁姆洛德尔身边，却溺死在大海中"
+      }
+    },
+    {
+      "text": {
+        "en": "Nimrodel comes to Edhellond at last and finds neither the ship nor Amroth",
+        "de": "Nimrodel erreicht endlich Edhellond und findet weder das Schiff noch Amroth vor",
+        "es": "Nimrodel llega por fin a Edhellond y no encuentra ni el barco ni a Amroth",
+        "fr": "Nimrodel atteint enfin Edhellond et n'y trouve ni le navire ni Amroth",
+        "it": "Nimrodel giunge infine a Edhellond e non trova né la nave né Amroth",
+        "ja": "ニムロデルがようやくエゼルロンドにたどり着くが、船もアムロスの姿もすでにない",
+        "ko": "님로델이 마침내 에델론드에 다다르지만 배도 암로스도 찾지 못한다",
+        "pt": "Nimrodel chega enfim a Edhellond e não encontra nem o navio nem Amroth",
+        "ru": "Нимродель наконец добирается до Эделлонда, но не находит там ни корабля, ни Амрота",
+        "tr": "Nimrodel sonunda Edhellond'a ulaşır, ama ne gemiyi bulur ne de Amroth'u",
+        "zh": "宁姆洛德尔终于来到埃德尔隆德，却既不见船，也不见阿姆洛斯"
+      }
+    }
+  ]
+}

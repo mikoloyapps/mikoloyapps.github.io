@@ -1,0 +1,206 @@
+{
+  "sentence": {
+    "en": "Boromir is the only member of the Fellowship who tries to take the Ring by force, and he dies the same day defending two hobbits against a hundred Orcs.",
+    "de": "Boromir ist der Einzige aus der Gemeinschaft, der den Ring mit Gewalt an sich bringen will; noch am selben Tag fällt er, als er zwei Hobbits gegen hundert Orks verteidigt.",
+    "es": "Boromir es el único miembro de la Comunidad que intenta apoderarse del Anillo por la fuerza, y ese mismo día muere defendiendo a dos hobbits frente a un centenar de orcos.",
+    "fr": "Seul membre de la Communauté à tenter de prendre l'Anneau par la force, Boromir meurt le jour même en défendant deux Hobbits contre une centaine d'Orques.",
+    "it": "Boromir è l'unico della Compagnia che tenti di prendere l'Anello con la forza, e quello stesso giorno muore difendendo due Hobbit contro cento Orchi.",
+    "ja": "旅の仲間のうちただ一人、力ずくで指輪を奪おうとしたボロミアは、その同じ日、百人ものオークから二人のホビットを守って戦い、命を落とす。",
+    "ko": "보로미르는 원정대에서 유일하게 반지를 힘으로 빼앗으려 한 인물로, 바로 그날 백 명의 오르크에 맞서 두 호빗을 지키다 목숨을 잃는다.",
+    "pt": "Boromir é o único membro da Sociedade que tenta tomar o Anel à força, e morre no mesmo dia, defendendo dois hobbits contra uma centena de orcs.",
+    "ru": "Боромир — единственный из Братства, кто попытался отнять Кольцо силой; в тот же день он погиб, защищая двух хоббитов от сотни орков.",
+    "tr": "Boromir, Kardeşlik'in Yüzük'ü zorla almaya kalkışan tek üyesidir; aynı gün iki hobbiti yüz orka karşı savunurken can verir.",
+    "zh": "魔戒同盟之中，只有波洛米尔曾试图强夺魔戒；就在同一天，他为保护两个霍比特人，独力迎战上百个奥克，最终战死。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Heir to the Steward of Gondor",
+        "de": "Erbe des Truchsessen von Gondor",
+        "es": "Heredero del Senescal de Gondor",
+        "fr": "Héritier de l'Intendant du Gondor",
+        "it": "Erede del Sovrintendente di Gondor",
+        "ja": "ゴンドールの執政の世継ぎ",
+        "ko": "곤도르 섭정의 후계자",
+        "pt": "Herdeiro do Regente de Gondor",
+        "ru": "Наследник Наместника Гондора",
+        "tr": "Gondor Vekilharcı'nın varisi",
+        "zh": "刚铎宰相的继承人"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "father",
+      "wiki": "denethorII"
+    },
+    {
+      "label": "brother",
+      "wiki": "faramir"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Shot by Orcs at Amon Hen in TA 3019",
+        "de": "Tod durch Orkpfeile, Amon Hen 3019 D. Z.",
+        "es": "Abatido por orcos, Amon Hen, 3019 T. E.",
+        "fr": "Tué par des Orques à Amon Hen (3019 TA)",
+        "it": "Trafitto da Orchi ad Amon Hen, 3019 T.E.",
+        "ja": "第三紀3019年アモン・ヘンで矢に倒れる",
+        "ko": "제3시대 3019년 아몬 헨에서 전사",
+        "pt": "Flechado por orcs em Amon Hen, 3019 T.E.",
+        "ru": "Убит орками на Амон Хене, 3019 г. Т. Э.",
+        "tr": "Amon Hen'de orklarca vuruldu, Ü.Ç. 3019",
+        "zh": "第三纪元3019年在阿蒙汉被奥克射杀"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Sean Bean",
+        "de": "Sean Bean",
+        "es": "Sean Bean",
+        "fr": "Sean Bean",
+        "it": "Sean Bean",
+        "ja": "ショーン・ビーン",
+        "ko": "숀 빈",
+        "pt": "Sean Bean",
+        "ru": "Шон Бин",
+        "tr": "Sean Bean",
+        "zh": "肖恩·宾"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2978",
+      "text": {
+        "en": "Boromir is born as the first child of Denethor and Finduilas of Dol Amroth",
+        "de": "Boromir wird als erstes Kind von Denethor und Finduilas von Dol Amroth geboren",
+        "es": "Nace Boromir, primogénito de Denethor y Finduilas de Dol Amroth",
+        "fr": "Boromir, premier enfant de Denethor et de Finduilas de Dol Amroth, voit le jour",
+        "it": "Nasce Boromir, primogenito di Denethor e di Finduilas di Dol Amroth",
+        "ja": "ボロミアが、デネソールとドル・アムロスのフィンドゥイラスの第一子として生まれる",
+        "ko": "보로미르가 데네소르와 돌 암로스의 핀두일라스 사이에서 맏이로 태어난다",
+        "pt": "Nasce Boromir, primeiro filho de Denethor e Finduilas de Dol Amroth",
+        "ru": "Рождается Боромир, первенец Денетора и Финдуилас из Дол Амрота",
+        "tr": "Boromir, Denethor ile Dol Amrothlu Finduilas'ın ilk çocuğu olarak dünyaya gelir",
+        "zh": "波洛米尔出生，他是德内梭尔与多阿姆洛斯的芬杜伊拉丝的长子"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Boromir and Faramir swim to safety after the last bridge of Osgiliath is broken",
+        "de": "Boromir und Faramir retten sich schwimmend, nachdem die letzte Brücke von Osgiliath zerstört ist",
+        "es": "Boromir y Faramir se salvan a nado tras la destrucción del último puente de Osgiliath",
+        "fr": "Boromir et Faramir se sauvent à la nage après la destruction du dernier pont d'Osgiliath",
+        "it": "Boromir e Faramir si salvano a nuoto dopo la distruzione dell'ultimo ponte di Osgiliath",
+        "ja": "オスギリアスの最後の橋が落とされ、ボロミアとファラミアは泳いで難を逃れる",
+        "ko": "오스길리아스의 마지막 남은 다리가 끊기자 보로미르와 파라미르가 헤엄쳐 살아남는다",
+        "pt": "Boromir e Faramir salvam-se a nado depois que a última ponte de Osgiliath é destruída",
+        "ru": "Боромир и Фарамир спасаются вплавь, после того как разрушен последний мост Осгилиата",
+        "tr": "Osgiliath'ın son köprüsü yıkılınca Boromir ile Faramir yüzerek kurtulur",
+        "zh": "欧斯吉利亚斯的最后一座桥被毁，波洛米尔与法拉米尔泅水脱险"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Boromir reaches Rivendell after 110 days and learns that Isildur's Bane is the Ring",
+        "de": "Nach 110 Tagen erreicht Boromir Bruchtal und erfährt, dass Isildurs Fluch der Ring ist",
+        "es": "Tras 110 días de viaje, Boromir llega a Rivendel y descubre que el Daño de Isildur es el Anillo",
+        "fr": "Boromir atteint Fondcombe après 110 jours de voyage et apprend que le Fléau d'Isildur est l'Anneau",
+        "it": "Dopo 110 giorni Boromir giunge a Gran Burrone e apprende che il Flagello d'Isildur è l'Anello",
+        "ja": "ボロミアが110日の旅の末に裂け谷に着き、イシルドゥアの禍とは指輪のことだと知る",
+        "ko": "보로미르가 110일 만에 깊은골에 닿아 이실두르의 재앙이 곧 반지임을 알게 된다",
+        "pt": "Após 110 dias, Boromir chega a Valfenda e descobre que a Ruína de Isildur é o Anel",
+        "ru": "Через 110 дней пути Боромир достигает Ривенделла и узнаёт, что Проклятие Исилдура — это Кольцо",
+        "tr": "Boromir 110 günün sonunda Ayrıkvadi'ye varır ve Isildur'un Felaketi'nin Yüzük olduğunu öğrenir",
+        "zh": "波洛米尔跋涉110天抵达幽谷，得知“伊熙尔杜的克星”就是魔戒"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Boromir and Aragorn break a path through the snow of Caradhras and carry the hobbits down",
+        "de": "Boromir und Aragorn bahnen einen Weg durch den Schnee des Caradhras und tragen die Hobbits hinab",
+        "es": "Boromir y Aragorn abren paso en la nieve de Caradhras y bajan a cuestas a los hobbits",
+        "fr": "Boromir et Aragorn ouvrent un passage dans la neige du Caradhras et portent les Hobbits jusqu'en bas",
+        "it": "Boromir e Aragorn aprono un varco nella neve del Caradhras e portano giù gli Hobbit",
+        "ja": "ボロミアとアラゴルンがカラズラスの雪をかき分けて道を開き、ホビットたちを運び下ろす",
+        "ko": "보로미르와 아라고른이 카라드라스의 눈을 헤쳐 길을 내고 호빗들을 업어 내린다",
+        "pt": "Boromir e Aragorn abrem caminho na neve de Caradhras e carregam os hobbits montanha abaixo",
+        "ru": "Боромир и Арагорн пробивают тропу в снегах Карадраса и выносят хоббитов вниз",
+        "tr": "Boromir ile Aragorn, Caradhras'ın karını yararak yol açar ve hobbitleri aşağı taşır",
+        "zh": "波洛米尔与阿拉贡在卡拉兹拉斯的积雪中开出一条路，把霍比特人背下山"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Boromir tries to take the Ring from Frodo on Amon Hen and repents too late",
+        "de": "Boromir versucht, Frodo auf dem Amon Hen den Ring zu entreißen, und bereut es zu spät",
+        "es": "En Amon Hen, Boromir intenta arrebatarle el Anillo a Frodo y se arrepiente demasiado tarde",
+        "fr": "À Amon Hen, Boromir tente de prendre l'Anneau à Frodon et se repent trop tard",
+        "it": "Su Amon Hen Boromir tenta di togliere l'Anello a Frodo e si pente troppo tardi",
+        "ja": "ボロミアがアモン・ヘンでフロドから指輪を奪おうとし、悔いたときにはもう遅い",
+        "ko": "보로미르가 아몬 헨에서 프로도의 반지를 빼앗으려 하다가 뒤늦게 뉘우친다",
+        "pt": "Em Amon Hen, Boromir tenta tomar o Anel de Frodo e se arrepende tarde demais",
+        "ru": "На Амон Хене Боромир пытается отнять у Фродо Кольцо и раскаивается слишком поздно",
+        "tr": "Boromir, Amon Hen'de Yüzük'ü Frodo'dan almaya kalkışır; pişman olduğunda iş işten geçmiştir",
+        "zh": "波洛米尔在阿蒙汉企图夺走弗罗多的魔戒，待到悔悟，为时已晚"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Boromir falls to Orc arrows while defending Merry and Pippin",
+        "de": "Boromir fällt unter den Pfeilen der Orks, als er Merry und Pippin verteidigt",
+        "es": "Boromir cae bajo las flechas de los orcos mientras defiende a Merry y Pippin",
+        "fr": "Boromir tombe sous les flèches des Orques en défendant Merry et Pippin",
+        "it": "Boromir cade sotto le frecce degli Orchi mentre difende Merry e Pipino",
+        "ja": "ボロミアがメリーとピピンを守って戦い、オークの矢に倒れる",
+        "ko": "보로미르가 메리와 피핀을 지키다 오르크의 화살에 쓰러진다",
+        "pt": "Boromir tomba sob as flechas dos orcs ao defender Merry e Pippin",
+        "ru": "Боромир гибнет от орочьих стрел, защищая Мерри и Пиппина",
+        "tr": "Boromir, Merry ile Pippin'i savunurken ork oklarıyla can verir",
+        "zh": "波洛米尔为保护梅里和皮平，倒在奥克的箭下"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Faramir sees a boat with his dead brother in it glide past on the Anduin",
+        "de": "Faramir sieht auf dem Anduin ein Boot vorübergleiten, in dem sein toter Bruder liegt",
+        "es": "Faramir ve deslizarse por el Anduin una barca en la que yace su hermano muerto",
+        "fr": "Faramir voit glisser sur l'Anduin une barque qui porte son frère mort",
+        "it": "Faramir vede scivolare sull'Anduin una barca con il corpo del fratello",
+        "ja": "ファラミアが、亡き兄を乗せた小舟がアンドゥインを滑るように過ぎてゆくのを見る",
+        "ko": "파라미르가 죽은 형을 실은 배가 안두인을 따라 미끄러져 가는 것을 본다",
+        "pt": "Faramir vê passar, deslizando pelo Anduin, um barco com o irmão morto",
+        "ru": "Фарамир видит, как по Андуину проплывает лодка с телом его брата",
+        "tr": "Faramir, içinde ölü ağabeyinin yattığı bir kayığın Anduin'de süzülüp geçtiğini görür",
+        "zh": "法拉米尔看见一条小船载着亡兄，沿安都因河漂流而过"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "boromir",
+      "occasion": {
+        "en": "his last words, spoken to Aragorn near Parth Galen",
+        "de": "seine letzten Worte, zu Aragorn nahe Parth Galen",
+        "es": "sus últimas palabras, dirigidas a Aragorn cerca de Parth Galen",
+        "fr": "ses dernières paroles, à Aragorn, près de Parth Galen",
+        "it": "ultime parole, rivolte ad Aragorn nei pressi di Parth Galen",
+        "ja": "パルス・ガレンの近くでアラゴルンに遺した最期の言葉",
+        "ko": "파르스 갈렌 근처에서 아라고른에게 남긴 마지막 말",
+        "pt": "suas últimas palavras, ditas a Aragorn perto de Parth Galen",
+        "ru": "последние слова, Арагорну близ Парт Галена",
+        "tr": "son sözleri, Parth Galen yakınında Aragorn'a",
+        "zh": "临终遗言，在帕斯嘉兰附近对阿拉贡所说"
+      }
+    }
+  ]
+}

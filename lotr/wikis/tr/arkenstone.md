@@ -1,4 +1,4 @@
-![](arkenstone/1.jpg)
+![Erebor'da Kral Thrór'un tahtının üstüne yerleştirilmiş Arkentaşı (film)](arkenstone/1.jpg)
 
 > *"ateşin ışığında gümüş gibi parlardı, güneşin altında su gibi"*
 >> \- Hobbit'te, Dağ'ın altındaki karanlık tünelde yarı düşteymiş gibi mırıldanan Thorin
@@ -23,7 +23,7 @@
 
 ## **Dağın Kalbi**
 
-![](erebor/1.jpg)
+![Dev heykellerin arasında Erebor'un Ön Kapısı (film)](erebor/1.jpg)
 
 #### Dağın Altındaki Krallık Erebor'un büyük kapısı (film)
 
@@ -77,7 +77,7 @@
 # Silmaril Kuramı
 ---
 
-![](silmarils/1.jpg)
+![İki Ağaç'ın ışığıyla parlayan üç Silmaril](silmarils/1.jpg)
 
 #### Bir sanatçının hayalindeki üç Silmaril
 

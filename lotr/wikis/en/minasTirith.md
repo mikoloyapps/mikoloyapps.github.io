@@ -1,4 +1,4 @@
-![](gondor/12.jpg)
+![Gandalf rides Shadowfax across the fields towards Minas Tirith (film)](gondor/12.jpg)
 
 > *"I will not let the White City fall, nor our people fail."*
 >> \- Aragorn, to the dying Boromir, in The Fellowship of the Ring (film)

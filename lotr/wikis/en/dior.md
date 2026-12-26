@@ -1,4 +1,4 @@
-![](dior/1.jpg)
+![Dior, King of Doriath, with a crown of leaves and a drawn sword](dior/1.jpg)
 
 <53>**Dior**, also known as **Dior Eluchíl**, was the son of Beren Erchamion of the House of Bëor and the princess Lúthien Tinúviel, daughter of King Thingol and Melian. He later became the second (and the last) King of Doriath as the only heir of Thingol, and thus also became the High King of the Sindar. Dior was called the Fair and was the first Half-elven in Middle-earth's history, for his father was of the race of Men, and his mother was an Elf-maiden.
 

@@ -1,4 +1,4 @@
-![](downfallOfNumenor/1.jpg)
+![Die große Welle bricht über Númenor herein (Serie)](downfallOfNumenor/1.jpg)
 
 > *„die große dunkle Woge, die über die grünen Lande und bis über die Berge emporsteigt“*
 >> \- Faramir zu Éowyn auf den Mauern von Minas Tirith, in „Die Rückkehr des Königs“
@@ -48,7 +48,7 @@
 
 ## **Die Woge**
 
-![](valinor/2.jpg)
+![Die Höhen von Valinor über den Wolken](valinor/2.jpg)
 
 #### Die Höhen der Unsterblichen Lande über den Wolken
 

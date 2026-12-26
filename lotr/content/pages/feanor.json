@@ -1,0 +1,224 @@
+{
+  "sentence": {
+    "en": "Fëanor made the Silmarils, the greatest jewels of the Elves, and the oath he swore to win them back from Morgoth brought ruin on his seven sons and his people.",
+    "de": "Feanor schuf die Silmaril, die herrlichsten Juwelen der Elben, und sein Eid, sie Morgoth wieder zu entreißen, stürzte seine sieben Söhne und sein Volk ins Verderben.",
+    "es": "Fëanor creó los Silmarils, las joyas más excelsas de los Elfos, y el juramento que hizo de arrebatárselos a Morgoth llevó a la ruina a sus siete hijos y a su pueblo.",
+    "fr": "Fëanor créa les Silmarils, les plus beaux joyaux des Elfes, et le serment qu'il prêta de les reprendre à Morgoth causa la ruine de ses sept fils et de son peuple.",
+    "it": "Fëanor creò i Silmaril, i più grandi gioielli degli Elfi, e il giuramento di riprenderli a Morgoth portò alla rovina i suoi sette figli e il suo popolo.",
+    "ja": "フェアノールはエルフの至宝シルマリルを作り上げたが、それをモルゴスから奪い返すと立てた誓いは、七人の息子と一族の民に破滅をもたらした。",
+    "ko": "페아노르는 요정의 보석 가운데 가장 위대한 실마릴들을 만들었으나, 모르고스에게서 이를 되찾겠다는 맹세로 일곱 아들과 백성을 파멸로 몰아넣었다.",
+    "pt": "Fëanor criou as Silmarils, as maiores joias dos elfos, e o juramento que fez de recuperá-las de Morgoth trouxe a ruína a seus sete filhos e a seu povo.",
+    "ru": "Феанор создал Сильмариллы, величайшие самоцветы эльфов, а его клятва отвоевать их у Моргота навлекла беду на семерых его сыновей и весь его народ.",
+    "tr": "Fëanor, elflerin en büyük mücevherleri olan Silmarilleri yarattı; onları Morgoth'tan geri almak için ettiği yemin ise yedi oğluna da halkına da felaket getirdi.",
+    "zh": "费艾诺造出了精灵最伟大的珍宝精灵宝钻，又立誓要从魔苟斯手中将其夺回，这誓言却给他的七个儿子和族人带来了毁灭。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The Silmarils and the Tengwar script",
+        "de": "Die Silmaril und die Tengwar-Schrift",
+        "es": "Los Silmarils y la escritura Tengwar",
+        "fr": "Les Silmarils et l'écriture tengwar",
+        "it": "I Silmaril e la scrittura Tengwar",
+        "ja": "シルマリルとテングワール文字",
+        "ko": "실마릴들과 텡과르 문자",
+        "pt": "As Silmarils e a escrita tengwar",
+        "ru": "Сильмариллы и письменность тенгвар",
+        "tr": "Silmariller ve Tengwar yazısı",
+        "zh": "精灵宝钻与滕格瓦字母"
+      },
+      "wiki": "silmarils"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Second King of the Ñoldor",
+        "de": "Zweiter König der Noldor",
+        "es": "Segundo Rey de los Noldor",
+        "fr": "Deuxième Roi des Noldor",
+        "it": "Secondo Re dei Noldor",
+        "ja": "ノルドールの第二代の王",
+        "ko": "놀도르의 두 번째 왕",
+        "pt": "Segundo Rei dos Noldor",
+        "ru": "Второй король нолдор",
+        "tr": "Noldor'un İkinci Kralı",
+        "zh": "第二任诺多族之王"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Finwë and Míriel Therindë",
+        "de": "Finwe und Míriel Therinde",
+        "es": "Finwë y Míriel Therindë",
+        "fr": "Finwë et Míriel Therindë",
+        "it": "Finwë e Míriel Therindë",
+        "ja": "フィンウェとミーリエル・セリンデ",
+        "ko": "핀웨와 미리엘 세린데",
+        "pt": "Finwë e Míriel Therindë",
+        "ru": "Финвэ и Мириэль Териндэ",
+        "tr": "Finwë ve Míriel Therindë",
+        "zh": "芬威与弥瑞尔·瑟琳迪"
+      },
+      "wiki": "finwe"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Seven, from Maedhros to Amras",
+        "de": "Sieben, von Maedhros bis Amras",
+        "es": "Siete, de Maedhros a Amras",
+        "fr": "Sept, de Maedhros à Amras",
+        "it": "Sette, da Maedhros ad Amras",
+        "ja": "マイズロスからアムラスまでの七人",
+        "ko": "마에드로스부터 암라스까지 일곱",
+        "pt": "Sete, de Maedhros a Amras",
+        "ru": "Семеро, от Маэдроса до Амраса",
+        "tr": "Maedhros'tan Amras'a yedi oğul",
+        "zh": "七子，自迈兹洛斯至阿姆拉斯"
+      },
+      "wiki": "sonsOfFeanor"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Gothmog, Lord of Balrogs",
+        "de": "Gothmog, Fürst der Balrogs",
+        "es": "Gothmog, Señor de los Balrogs",
+        "fr": "Gothmog, Seigneur des Balrogs",
+        "it": "Gothmog, Signore dei Balrog",
+        "ja": "バルログの王ゴスモグ",
+        "ko": "발로그의 군주 고스모그",
+        "pt": "Gothmog, Senhor dos Balrogs",
+        "ru": "Готмог, Повелитель балрогов",
+        "tr": "Balrogların Efendisi Gothmog",
+        "zh": "炎魔之首勾斯魔格"
+      },
+      "wiki": "balrogs"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Fëanor is born in Valinor, and his mother Míriel, weary of life, leaves for the Halls of Mandos",
+        "de": "Feanor wird in Valinor geboren, und seine Mutter Míriel geht, des Lebens müde, in die Hallen von Mandos",
+        "es": "Fëanor nace en Valinor, y su madre, Míriel, cansada de vivir, parte hacia las Estancias de Mandos",
+        "fr": "Fëanor naît en Valinor, et sa mère Míriel, lasse de vivre, part pour les Salles de Mandos",
+        "it": "Fëanor nasce a Valinor e la madre Míriel, stanca di vivere, si ritira nelle Aule di Mandos",
+        "ja": "ヴァリノールにフェアノールが生まれ、生に倦んだ母ミーリエルはマンドスの館へ去る",
+        "ko": "페아노르가 발리노르에서 태어나고, 삶에 지친 어머니 미리엘은 만도스의 궁정으로 떠난다",
+        "pt": "Fëanor nasce em Valinor, e sua mãe, Míriel, cansada da vida, parte para os Salões de Mandos",
+        "ru": "В Валиноре рождается Феанор, а его мать Мириэль, устав от жизни, уходит в чертоги Мандоса",
+        "tr": "Fëanor Valinor'da doğar; yaşamaktan yorulan annesi Míriel, Mandos'un Salonları'na gider",
+        "zh": "费艾诺生于维林诺，母亲弥瑞尔厌倦了生命，前往曼督斯的殿堂"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor locks the mingled light of the Two Trees into three jewels, the Silmarils",
+        "de": "Feanor schließt das vermischte Licht der Zwei Bäume in drei Juwelen ein, die Silmaril",
+        "es": "Fëanor encierra la luz entremezclada de los Dos Árboles en tres joyas, los Silmarils",
+        "fr": "Fëanor enferme la lumière mêlée des Deux Arbres dans trois joyaux, les Silmarils",
+        "it": "Fëanor racchiude la luce commista dei Due Alberi in tre gioielli, i Silmaril",
+        "ja": "フェアノールが二つの木の混じり合う光を三つの宝玉シルマリルに封じ込める",
+        "ko": "페아노르가 두 나무의 어우러진 빛을 세 보석 실마릴에 가둔다",
+        "pt": "Fëanor encerra a luz mesclada das Duas Árvores em três joias, as Silmarils",
+        "ru": "Феанор заключает слитый воедино свет Двух Древ в три самоцвета — Сильмариллы",
+        "tr": "Fëanor, İki Ağaç'ın birbirine karışan ışığını üç mücevhere, Silmarillere hapseder",
+        "zh": "费艾诺将双圣树交融的光辉封存于三颗宝石之中，是为精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar exile Fëanor to Formenos for threatening his half-brother Fingolfin",
+        "de": "Die Valar verbannen Feanor nach Formenos, weil er seinen Halbbruder Fingolfin bedroht hat",
+        "es": "Los Valar destierran a Fëanor a Formenos por amenazar a su medio hermano Fingolfin",
+        "fr": "Les Valar exilent Fëanor à Formenos pour avoir menacé son demi-frère Fingolfin",
+        "it": "I Valar esiliano Fëanor a Formenos per aver minacciato il fratellastro Fingolfin",
+        "ja": "ヴァラールが、異母弟フィンゴルフィンを脅したフェアノールをフォルメノスへ追放する",
+        "ko": "발라들이 이복동생 핑골핀을 위협한 페아노르를 포르메노스로 추방한다",
+        "pt": "Os Valar exilam Fëanor em Formenos por ter ameaçado seu meio-irmão Fingolfin",
+        "ru": "Валар изгоняют Феанора в Форменос за угрозы единокровному брату Финголфину",
+        "tr": "Valar, üvey kardeşi Fingolfin'i tehdit eden Fëanor'u Formenos'a sürer",
+        "zh": "费艾诺因威胁异母弟弟芬国昐，被维拉放逐到佛米诺斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor kills Finwë at Formenos and steals the Silmarils",
+        "de": "Melkor erschlägt Finwe in Formenos und raubt die Silmaril",
+        "es": "Melkor mata a Finwë en Formenos y roba los Silmarils",
+        "fr": "Melkor tue Finwë à Formenos et vole les Silmarils",
+        "it": "Melkor uccide Finwë a Formenos e ruba i Silmaril",
+        "ja": "メルコールがフォルメノスでフィンウェを殺し、シルマリルを奪う",
+        "ko": "멜코르가 포르메노스에서 핀웨를 죽이고 실마릴들을 훔친다",
+        "pt": "Melkor mata Finwë em Formenos e rouba as Silmarils",
+        "ru": "Мелькор убивает Финвэ в Форменосе и похищает Сильмариллы",
+        "tr": "Melkor, Formenos'ta Finwë'yi öldürür ve Silmarilleri çalar",
+        "zh": "米尔寇在佛米诺斯杀害芬威，盗走精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor and his seven sons swear in Tirion to pursue anyone who withholds a Silmaril",
+        "de": "Feanor und seine sieben Söhne schwören in Tirion, jeden zu verfolgen, der ihnen einen Silmaril vorenthält",
+        "es": "Fëanor y sus siete hijos juran en Tirion perseguir a todo aquel que retenga un Silmaril",
+        "fr": "À Tirion, Fëanor et ses sept fils jurent de poursuivre quiconque leur refusera un Silmaril",
+        "it": "A Tirion Fëanor e i suoi sette figli giurano di perseguitare chiunque trattenga un Silmaril",
+        "ja": "フェアノールと七人の息子が、シルマリルを渡さぬ者は誰であれ追い詰めるとティリオンで誓う",
+        "ko": "페아노르와 일곱 아들이 티리온에서 실마릴을 내놓지 않는 자는 누구든 뒤쫓겠다고 맹세한다",
+        "pt": "Em Tirion, Fëanor e seus sete filhos juram perseguir quem quer que retenha uma Silmaril",
+        "ru": "В Тирионе Феанор и семь его сыновей клянутся преследовать всякого, кто удержит у себя Сильмарилл",
+        "tr": "Fëanor ile yedi oğlu, bir Silmaril'i alıkoyan herkesin peşine düşeceklerine Tirion'da ant içer",
+        "zh": "费艾诺与七个儿子在提力安立誓，凡扣留精灵宝钻者，必追究到底"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor's host kills many of the Teleri at Alqualondë and seizes their ships",
+        "de": "Feanors Heer tötet in Alqualonde viele der Teleri und bemächtigt sich ihrer Schiffe",
+        "es": "La hueste de Fëanor mata a muchos de los Teleri en Alqualondë y se apodera de sus barcos",
+        "fr": "L'armée de Fëanor massacre de nombreux Teleri à Alqualondë et s'empare de leurs navires",
+        "it": "La schiera di Fëanor uccide molti Teleri ad Alqualondë e s'impadronisce delle loro navi",
+        "ja": "フェアノールの軍勢がアルクウァロンデで多くのテレリを殺し、船を奪う",
+        "ko": "페아노르의 군대가 알쿠알론데에서 수많은 텔레리를 죽이고 배를 빼앗는다",
+        "pt": "A hoste de Fëanor mata muitos dos Teleri em Alqualondë e toma seus navios",
+        "ru": "Войско Феанора убивает многих телери в Альквалондэ и захватывает их корабли",
+        "tr": "Fëanor'un ordusu Alqualondë'de Teleri'den pek çok kişiyi öldürür ve gemilerini ele geçirir",
+        "zh": "费艾诺的大军在澳阔泷迪杀害许多泰勒瑞族精灵，夺走他们的船只"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor burns the ships at Losgar and abandons Fingolfin's people in Aman",
+        "de": "Feanor verbrennt die Schiffe in Losgar und lässt Fingolfins Volk in Aman im Stich",
+        "es": "Fëanor quema los barcos en Losgar y abandona en Aman al pueblo de Fingolfin",
+        "fr": "Fëanor brûle les navires à Losgar et abandonne le peuple de Fingolfin en Aman",
+        "it": "Fëanor brucia le navi a Losgar e abbandona in Aman la gente di Fingolfin",
+        "ja": "フェアノールがロスガルで船を焼き、フィンゴルフィンの民をアマンに置き去りにする",
+        "ko": "페아노르가 로스가르에서 배를 불태우고 핑골핀의 백성을 아만에 버려둔다",
+        "pt": "Fëanor queima os navios em Losgar e abandona o povo de Fingolfin em Aman",
+        "ru": "Феанор сжигает корабли в Лосгаре и бросает народ Финголфина в Амане",
+        "tr": "Fëanor gemileri Losgar'da yakar ve Fingolfin'in halkını Aman'da yüzüstü bırakır",
+        "zh": "费艾诺在洛斯加尔焚毁船只，将芬国昐的族人抛弃在阿门洲"
+      }
+    },
+    {
+      "text": {
+        "en": "Struck down by Gothmog near Angband, Fëanor dies, and his fiery spirit burns his body to ash",
+        "de": "Nahe Angband von Gothmog gefällt, stirbt Feanor, und sein feuriger Geist verbrennt den Leib zu Asche",
+        "es": "Abatido por Gothmog cerca de Angband, Fëanor muere, y su espíritu ardiente reduce su cuerpo a cenizas",
+        "fr": "Terrassé par Gothmog près d'Angband, Fëanor meurt, et son esprit ardent réduit son corps en cendres",
+        "it": "Abbattuto da Gothmog presso Angband, Fëanor muore e il suo spirito di fuoco ne riduce il corpo in cenere",
+        "ja": "アングバンド近くでゴスモグに討たれてフェアノールは死に、火のような魂が亡骸を焼いて灰にする",
+        "ko": "앙반드 근처에서 고스모그에게 쓰러진 페아노르가 죽고, 불같은 영혼이 그 육신을 태워 재로 만든다",
+        "pt": "Abatido por Gothmog perto de Angband, Fëanor morre, e seu espírito ardente reduz o corpo a cinzas",
+        "ru": "Сражённый Готмогом близ Ангбанда, Феанор умирает, и его пламенный дух обращает тело в пепел",
+        "tr": "Angband yakınlarında Gothmog'un yere serdiği Fëanor ölür; ateşten ruhu bedenini küle çevirir",
+        "zh": "费艾诺在安格班附近被勾斯魔格击倒，伤重而死，炽烈的灵魂将身躯焚为灰烬"
+      }
+    }
+  ]
+}

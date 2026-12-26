@@ -1,4 +1,4 @@
-![](silmarils/1.jpg)
+![The three Silmarils, shining with the light of the Two Trees](silmarils/1.jpg)
 
 > *"...if I must break them, I shall break my heart..."*
 >> \- Fëanor, to the Valar, in The Silmarillion
@@ -75,7 +75,7 @@
 
 <53>The War of Wrath broke Morgoth's power and drowned most of Beleriand, the land where all this had happened. Eönwë, who led the host of the Valar, took the two other Silmarils from the crown. Maedhros and Maglor, the only brothers still alive, demanded them, and Eönwë replied that their crimes had cancelled their right. Maglor wished to submit to judgement. Maedhros argued that the oath would bind them even if the Valar said no, so they killed the guards at night and took one jewel each.
 
-![](maglor/1.jpg)
+![Maglor plays his harp by the sea, lamenting the loss of the Silmaril](maglor/1.jpg)
 
 #### Maglor with his harp by the sea
 

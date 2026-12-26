@@ -1,4 +1,4 @@
-![](helmHammerhand/1.jpg)
+![Helm Poing-de-Marteau en armure et casque à cornes, ses guerriers derrière lui](helmHammerhand/1.jpg)
 
 <53>**Helm Poing-de-Marteau** était le neuvième Roi du Rohan, et le dernier de la première lignée de ses Rois. Son règne fut troublé par la guerre contre les Dunlendings, qui tentèrent d'usurper son autorité sur le Rohan.
 

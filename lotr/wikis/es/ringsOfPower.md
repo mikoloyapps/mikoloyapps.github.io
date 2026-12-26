@@ -1,4 +1,4 @@
-![](ringsOfPower/1.jpg)
+![Los Tres Anillos de los Elfos (serie)](ringsOfPower/1.jpg)
 
 > *"Un Anillo para gobernarlos a todos. Un Anillo para encontrarlos"*
 >> \- Gandalf, recitando a Frodo los versos del Anillo en Bolsón Cerrado, en La Comunidad del Anillo

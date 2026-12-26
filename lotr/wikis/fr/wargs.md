@@ -1,4 +1,4 @@
-![](wargs/1.jpg)
+![Un Warg montrant les crocs rôde la nuit parmi les pins (film)](wargs/1.jpg)
 
 <53>Les **Wargs** étaient une race de loups qui vivaient dans les Monts Brumeux. Certains furent utilisés par des Orques de l'Isengard et du Mordor au Troisième Âge, et d'autres étaient alliés aux Gobelins du Nord. Ils apparaissent pour la première fois dans Le Hobbit, où ils attaquent Thorin et Compagnie, en route vers l'est depuis les Monts Brumeux.
 

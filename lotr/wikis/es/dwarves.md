@@ -1,4 +1,4 @@
-![](dwarves/1.jpg)
+![Thorin Escudo de Roble y los enanos de su Compañía (película)](dwarves/1.jpg)
 
 > *"Más allá de las frías y brumosas montañas, a mazmorras profundas y cavernas antiguas"*
 >> \- La Compañía de Thorin, cantando en casa de Bilbo, en Bolsón Cerrado, en El hobbit
@@ -58,7 +58,7 @@
 
 <53>En el año 1980 de la Tercera Edad, los mineros de Khazad-dûm, que seguían el mithril a una profundidad cada vez mayor, despertaron a un Balrog, un demonio de fuego y sombra que se ocultaba allí desde la caída de Morgoth. Mató al rey Durin VI y después a su hijo, y el pueblo huyó. Thráin I fundó un nuevo reino en Erebor, la Montaña Solitaria. Sus riquezas se hicieron célebres en tiempos de su descendiente Thrór, hasta que el dragón Smaug vino por ellas en el año 2770 de la Tercera Edad.
 
-![](battleOfAzanulbizar/1.jpg)
+![Un enano, hacha en alto, desafía a los orcos ante una gran puerta enana](battleOfAzanulbizar/1.jpg)
 
 #### La Batalla de Azanulbizar ante las puertas de Moria
 

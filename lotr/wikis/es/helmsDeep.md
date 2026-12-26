@@ -1,4 +1,4 @@
-![](helmsDeep/1.jpg)
+![Un jinete solitario mira hacia Cuernavilla al otro lado del valle (película)](helmsDeep/1.jpg)
 
 > *"Hay buena roca aquí. Esta tierra tiene los huesos duros."*
 >> \- Gimli, a Legolas en el Muro del Bajo, en Las dos torres

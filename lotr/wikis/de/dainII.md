@@ -1,4 +1,4 @@
-![](dainII/1.jpg)
+![Dáin Eisenfuß unter der Krone des Erebor (Film)](dainII/1.jpg)
 
 > *„Wie lange ich nachdenke, bestimme ich allein.“*
 >> \- Dáin zum Boten Saurons, in „Die Gefährten“

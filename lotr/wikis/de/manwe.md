@@ -1,4 +1,4 @@
-![](valinor/2.jpg)
+![Die Höhen von Valinor über den Wolken](valinor/2.jpg)
 
 > *„Teuer erkauft sollen diese Lieder heißen, und doch wohl erkauft.“*
 >> \- Manwe, als er Feanors Antwort an seinen Herold vernimmt, im „Silmarillion“

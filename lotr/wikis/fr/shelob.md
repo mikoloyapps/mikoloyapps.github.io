@@ -1,4 +1,4 @@
-![](shelob/1.jpg)
+![Arachne se dresse derrière Frodon dans les rochers de Cirith Ungol (film)](shelob/1.jpg)
 
 > *« elle ne servait qu'elle-même, buvant le sang des Elfes et des Hommes »*
 >> \- Le narrateur, décrivant Arachne, dans Les Deux Tours

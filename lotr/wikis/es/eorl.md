@@ -1,4 +1,4 @@
-![](rohan/8.jpg)
+![Jinetes con largas lanzas y estandartes verdes en la llanura](rohan/8.jpg)
 
 > *"¡Ven aquí, Daño del Hombre, y recibe un nuevo nombre!"*
 >> \- Eorl, al caballo salvaje que mató a su padre, en El retorno del Rey, Apéndice A

@@ -1,4 +1,4 @@
-![](mirkwood/1.jpg)
+![Dev örümcekler Kuyutorman'ın ağaçları arasındaki ağlarında pusuda (film)](mirkwood/1.jpg)
 
 > *"Dünyanın bu tarafında güvenli yol yoktur."*
 >> \- Gandalf, ormanın kenarında Bilbo'ya, Hobbit

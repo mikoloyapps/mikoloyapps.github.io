@@ -1,4 +1,4 @@
-![](amarie/1.jpg)
+![Vanyar'dan Amarië, Aman dağlarının önünde](amarie/1.jpg)
 
 <53>**Amarië**, Aman'daki Valinor'da yaşayan bir Vanyar Elfi'ydi.
 

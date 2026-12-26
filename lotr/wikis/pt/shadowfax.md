@@ -1,4 +1,4 @@
-![](shadowfax/1.jpg)
+![Scadufax leva Gandalf e Pippin rumo a Minas Tirith](shadowfax/1.jpg)
 
 > *"Ele não brilha como a prata e não corre suave como um riacho veloz?"*
 >> \- Gandalf, a Legolas, perto da Floresta de Fangorn, em As Duas Torres

@@ -1,4 +1,4 @@
-![](pippin/1.jpg)
+![Pippin ve Merry, elf pelerinleriyle yan yana (film)](pippin/1.jpg)
 
 > *"Hayır, yüreğim henüz umutsuzluğa kapılmayacak."*
 >> \- Pippin, Minas Tirith'te Beregond'a, Kralın Dönüşü'nde
@@ -50,7 +50,7 @@
 
 <53>Saruman'ın uşağı Gríma, Orthanc'ın bir penceresinden aşağı ağır bir kristal küre fırlattı. Pippin küreyi yerden kaldırdı, Gandalf da çabucak elinden aldı. Bu bir palantírdi, eski kralların görü taşlarından biriydi; ona bir kez dokunmuş olan Pippin artık huzur bulamıyordu. O gece kampta küreyi uyuyan büyücünün yanından usulca çekip aldı, yerine sıradan bir taş bıraktı ve içine baktı.
 
-![](pippin/5.jpg)
+![Saruman, içinde Sauron'un Gözü yanan palantírin üzerine elini uzatırken (film)](pippin/5.jpg)
 
 #### Orthanc'ın palantíri, Pippin'in içine baktığı taş (film)
 

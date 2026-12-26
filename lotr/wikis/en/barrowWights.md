@@ -1,4 +1,4 @@
-![](barrowWights/1.jpg)
+![A barrow with glowing runes and a pale green light in its doorway](barrowWights/1.jpg)
 
 > *"Cold be hand and heart and bone, and cold be sleep under stone"*
 >> \- The Barrow-wight, chanting over the captive hobbits in The Fellowship of the Ring

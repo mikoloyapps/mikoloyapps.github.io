@@ -1,4 +1,4 @@
-![](rohan/1.jpg)
+![Des Cavaliers de Rohan aux longues lances avancent dans une vallée de montagne](rohan/1.jpg)
 
 > *« Où sont maintenant le cheval et le cavalier ? Où est le cor qui sonnait ? »*
 >> \- Aragorn, à ses compagnons devant Edoras, dans Les Deux Tours
@@ -82,7 +82,7 @@
 # Les Rohirrim
 ---
 
-![](rohan/8.jpg)
+![Cavaliers aux longues lances et aux bannières vertes dans la plaine](rohan/8.jpg)
 
 #### Des Cavaliers aux longues lances et aux bannières vertes dans les plaines
 
@@ -106,7 +106,7 @@
 # Dans les films
 ---
 
-![](battleOfTheHornburg/1.jpg)
+![Assaut de nuit : des Uruk-hai escaladent le Mur du Gouffre à l'échelle (film)](battleOfTheHornburg/1.jpg)
 
 #### Fort le Cor et le Mur du Gouffre sous la pluie (film)
 

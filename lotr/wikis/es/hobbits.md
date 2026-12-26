@@ -1,4 +1,4 @@
-![](hobbits/1.jpg)
+![Los cuatro hobbits en Moria; Dardo, la espada de Frodo, brilla azul (película)](hobbits/1.jpg)
 
 > *"Los hobbits son criaturas realmente sorprendentes, como ya he dicho."*
 >> \- Gandalf, a Frodo en Bolsón Cerrado, en La Comunidad del Anillo
@@ -24,7 +24,7 @@
 
 ## **Un país propio**
 
-![](theShire/1.jpg)
+![La Colina de Hobbiton y Bolsón Cerrado, bajo el árbol de la cima (set de rodaje)](theShire/1.jpg)
 
 #### Colinas verdes y puertas redondas en Hobbiton
 

@@ -1,4 +1,4 @@
-![](avari/1.jpg)
+![Un Elfe avarin accroupi dans une forêt sombre, avec son arc et son carquois](avari/1.jpg)
 
 <53>Les **Avari** étaient une branche de la race elfique en Terre du Milieu, le groupe de Moriquendi (« Elfes des Ténèbres ») qui n'entreprit jamais le voyage vers Aman, ainsi que ses descendants. Ils étaient également connus sous le nom d'**Avamanyar** (terme quenya signifiant « Ceux qui ne voulurent pas aller à Aman »), par opposition aux Amanyar, « Ceux d'Aman », et aux Úmanyar, « Ceux qui ne sont pas d'Aman ».
 

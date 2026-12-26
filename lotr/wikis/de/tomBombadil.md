@@ -1,4 +1,4 @@
-![](tomBombadil/1.jpg)
+![Tom Bombadil im dürren Land von Rhûn (Serie)](tomBombadil/1.jpg)
 
 > *„Tom erinnert sich an den ersten Regentropfen und die erste Eichel.“*
 >> \- Tom Bombadil zu Frodo und seinen Freunden in seinem Haus, in „Die Gefährten“
@@ -73,7 +73,7 @@
 
 ## **Hut, Bart und gelbe Stiefel**
 
-![](tomBombadil/7.jpg)
+![Goldbeere zieht Tom Bombadil am Bart ins Wasser](tomBombadil/7.jpg)
 
 #### Tom in seiner blauen Jacke und den gelben Stiefeln
 

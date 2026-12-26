@@ -1,4 +1,4 @@
-![](fangornForest/1.jpg)
+![Zwei Gestalten in Umhängen an einem steinigen Bach unter Fangorns alten Bäumen](fangornForest/1.jpg)
 
 > *„Er ist alt und voller Erinnerung.“*
 >> \- Legolas zu Aragorn und Gimli am Saum des Waldes, in „Die zwei Türme“
@@ -99,7 +99,7 @@
 
 <53>Die größte Änderung betrifft die Entscheidung für den Krieg. Im Film beschließt das Entthing, sich herauszuhalten, und Pippin bringt Baumbart dazu, sie an Isengart vorbeizutragen, wo der Ent ein Feld von Baumstümpfen vorfindet und brüllend sein Volk herbeiruft. Tolkiens Ents wissen von den gefällten Bäumen und treffen ihre Entscheidung von sich aus. Der Film gewinnt dadurch einen jähen Wendepunkt; das Buch zeigt langsame Geschöpfe, die nichts mehr aufhalten kann, wenn ihr Entschluss einmal feststeht.
 
-![](treebeard/1.jpg)
+![Baumbart in Isengart (Film)](treebeard/1.jpg)
 
 #### Baumbart, der älteste der Ents (Film)
 

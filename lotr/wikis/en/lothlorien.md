@@ -1,4 +1,4 @@
-![](lothlorien/1.jpg)
+![Galadriel before the Fellowship among the mallorns of Lothlórien](lothlorien/1.jpg)
 
 > *"There are no trees like the trees of that land."*
 >> \- Legolas, to the Fellowship on the road from Moria, in The Fellowship of the Ring
@@ -51,7 +51,7 @@
 
 ## **Galadriel and Celeborn**
 
-![](galadriel/1.jpg)
+![Galadriel beneath a crescent moon in Rivendell (film)](galadriel/1.jpg)
 
 #### Galadriel, Lady of the Golden Wood (film)
 

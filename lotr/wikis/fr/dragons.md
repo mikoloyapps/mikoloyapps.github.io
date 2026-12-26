@@ -1,4 +1,4 @@
-![](dragons/6.jpg)
+![Smaug embrase Lacville du haut des airs (film)](dragons/6.jpg)
 
 > *« Je tue où je veux, et nul n'ose résister. »*
 >> \- Smaug, à Bilbon, au cœur de la Montagne Solitaire, dans Le Hobbit

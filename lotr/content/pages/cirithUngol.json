@@ -1,0 +1,245 @@
+{
+  "sentence": {
+    "en": "Cirith Ungol is the back door of Mordor: a giant spider haunts the pass, and the tower beside it was built by Gondor to keep Sauron's creatures in.",
+    "de": "Cirith Ungol ist die Hintertür nach Mordor: Am Pass lauert eine Riesenspinne, und den Turm daneben erbaute Gondor, um Saurons Kreaturen drinnen zu halten.",
+    "es": "Cirith Ungol es la puerta trasera de Mordor: una araña gigante acecha en el paso, y la torre que se alza al lado la construyó Gondor para que no salieran las criaturas de Sauron.",
+    "fr": "Cirith Ungol est la porte de derrière du Mordor : une araignée géante hante le col, et la tour voisine fut bâtie par le Gondor pour empêcher les créatures de Sauron d'en sortir.",
+    "it": "Cirith Ungol è la porta sul retro di Mordor: un ragno gigante infesta il valico, e la torre che lo affianca fu eretta da Gondor per tenere dentro le creature di Sauron.",
+    "ja": "キリス・ウンゴルはモルドールの裏口で、峠には大蜘蛛が棲みつき、傍らの塔は、サウロンの手下を外へ出さないためにゴンドールが築いたものである。",
+    "ko": "키리스 웅골은 모르도르의 뒷문으로, 고개에는 거대 거미가 출몰하고 그 곁의 탑은 본래 곤도르가 사우론의 부하들을 가두어 두려고 세운 것이다.",
+    "pt": "Cirith Ungol é a porta dos fundos de Mordor: uma aranha gigante assombra o passo, e a torre ao lado foi erguida por Gondor para impedir a saída das criaturas de Sauron.",
+    "ru": "Кирит Унгол — чёрный ход в Мордор: на перевале обитает гигантская паучиха, а башню рядом построил Гондор, чтобы не выпускать наружу тварей Саурона.",
+    "tr": "Cirith Ungol, Mordor'un arka kapısıdır: Geçitte dev bir örümcek kol gezer, yanındaki kuleyi ise Gondor, Sauron'un yaratıklarını içeride tutmak için yaptırmıştır.",
+    "zh": "奇立斯乌苟是魔多的后门：一只巨蜘蛛在隘口出没，而旁边的塔楼本是刚铎所建，为的是把索隆的爪牙关在里面。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "High pass above Minas Morgul",
+        "de": "Hochgelegener Pass über Minas Morgul",
+        "es": "Paso elevado sobre Minas Morgul",
+        "fr": "Col élevé au-dessus de Minas Morgul",
+        "it": "Alto valico sopra Minas Morgul",
+        "ja": "ミナス・モルグルの上方の高い峠",
+        "ko": "미나스 모르굴 위의 높은 고개",
+        "pt": "Passo elevado acima de Minas Morgul",
+        "ru": "Высокий перевал над Минас Моргулом",
+        "tr": "Minas Morgul üzerindeki yüksek geçit",
+        "zh": "米那斯魔古尔上方的高山隘口"
+      },
+      "wiki": "minasMorgul"
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Shelob, and the Orcs of the tower",
+        "de": "Kankra und die Orks des Turms",
+        "es": "Ella-Laraña y los orcos de la torre",
+        "fr": "Arachne et les Orques de la tour",
+        "it": "Shelob e gli Orchi della torre",
+        "ja": "シェロブと、塔のオーク",
+        "ko": "쉴로브와 탑의 오르크",
+        "pt": "Laracna e os orcs da torre",
+        "ru": "Шелоб и орки из башни",
+        "tr": "Shelob ve kuledeki orklar",
+        "zh": "希洛布，以及塔中的奥克"
+      },
+      "wiki": "shelob"
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Gondor, after the Last Alliance",
+        "de": "Gondor, nach dem Letzten Bündnis",
+        "es": "Gondor, tras la Última Alianza",
+        "fr": "Gondor, après la Dernière Alliance",
+        "it": "Gondor, dopo l'Ultima Alleanza",
+        "ja": "ゴンドール（最後の同盟の後）",
+        "ko": "최후의 동맹 이후의 곤도르",
+        "pt": "Gondor, após a Última Aliança",
+        "ru": "Гондор, после войны Последнего союза",
+        "tr": "Gondor, Son İttifak'tan sonra",
+        "zh": "刚铎，建于最后联盟之后"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "leader",
+      "text": {
+        "en": "Shagrat, the Orc captain of the tower",
+        "de": "Shagrat, der Orkhauptmann des Turms",
+        "es": "Shagrat, capitán orco de la torre",
+        "fr": "Shagrat, capitaine orque de la tour",
+        "it": "Shagrat, Orco capitano della torre",
+        "ja": "塔のオークの隊長シャグラト",
+        "ko": "탑의 오르크 대장 샤그라트",
+        "pt": "Shagrat, o capitão orc da torre",
+        "ru": "Шаграт, капитан орков башни",
+        "tr": "Shagrat, kulenin ork komutanı",
+        "zh": "沙格拉特，塔中的奥克队长"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Cirith Dúath, \"Cleft of Shadow\"",
+        "de": "Cirith Dúath, „Schattenkluft“",
+        "es": "Cirith Dúath, \"Hendidura de la Sombra\"",
+        "fr": "Cirith Dúath, « Faille de l'Ombre »",
+        "it": "Cirith Dúath, \"Fenditura dell'Ombra\"",
+        "ja": "キリス・ドゥーアス（「影の裂け目」）",
+        "ko": "키리스 두아스(어둠의 틈새)",
+        "pt": "Cirith Dúath, “Fenda da Sombra”",
+        "ru": "Кирит Дуат, «Расселина Тени»",
+        "tr": "Cirith Dúath, \"Gölge Yarığı\"",
+        "zh": "奇立斯度阿斯，意为“黯影裂口”"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "After Sauron's defeat Gondor builds a tower at the pass to keep his creatures penned in",
+        "de": "Nach Saurons Niederlage baut Gondor am Pass einen Turm, der dessen Kreaturen eingesperrt halten soll",
+        "es": "Vencido Sauron, Gondor construye una torre en el paso para mantener encerradas a las criaturas de este",
+        "fr": "Après la défaite de Sauron, le Gondor bâtit une tour au col pour contenir les créatures de celui-ci",
+        "it": "Dopo la sconfitta di Sauron, Gondor erige al valico una torre per tenerne rinchiuse le creature",
+        "ja": "サウロンの敗北後、ゴンドールがその手下を封じ込めるため峠に塔を築く",
+        "ko": "사우론이 패한 뒤 곤도르가 그의 부하들을 가두어 두려고 고개에 탑을 세운다",
+        "pt": "Após a derrota de Sauron, Gondor ergue uma torre no passo para manter encurraladas as criaturas dele",
+        "ru": "После поражения Саурона Гондор строит у перевала башню, чтобы держать его тварей взаперти",
+        "tr": "Sauron'un yenilgisinden sonra Gondor, onun yaratıklarını içeride tutmak için geçide bir kule diker",
+        "zh": "索隆战败后，刚铎在隘口筑起塔楼，把他的爪牙困在魔多境内"
+      }
+    },
+    {
+      "when": "TA 1636",
+      "text": {
+        "en": "The Great Plague strikes Gondor, and the forts on the border of Mordor lose their garrisons",
+        "de": "Die Große Pest sucht Gondor heim, und die Festungen an der Grenze zu Mordor verlieren ihre Besatzungen",
+        "es": "La Gran Peste azota Gondor, y los fuertes de la frontera de Mordor se quedan sin guarnición",
+        "fr": "La Grande Peste frappe le Gondor, et les forts de la frontière du Mordor perdent leurs garnisons",
+        "it": "La Grande Peste colpisce Gondor, e i forti al confine di Mordor restano senza guarnigione",
+        "ja": "大悪疫がゴンドールを襲い、モルドール国境の砦から守備隊が姿を消す",
+        "ko": "대역병이 곤도르를 덮치고, 모르도르 경계의 요새들에서 수비대가 사라진다",
+        "pt": "A Grande Peste assola Gondor, e os fortes na fronteira de Mordor ficam sem guarnição",
+        "ru": "Великая чума поражает Гондор, и крепости на границе Мордора остаются без гарнизонов",
+        "tr": "Büyük Veba Gondor'u vurur, Mordor sınırındaki kaleler askersiz kalır",
+        "zh": "大瘟疫侵袭刚铎，魔多边境的堡垒从此无人驻守"
+      }
+    },
+    {
+      "when": "TA 2002",
+      "text": {
+        "en": "The Nazgûl take Minas Ithil below the pass, and the city becomes Minas Morgul",
+        "de": "Die Nazgûl nehmen Minas Ithil unterhalb des Passes ein, und die Stadt wird zu Minas Morgul",
+        "es": "Los Nazgûl toman Minas Ithil, al pie del paso, y la ciudad pasa a ser Minas Morgul",
+        "fr": "Les Nazgûl prennent Minas Ithil, en contrebas du col, et la cité devient Minas Morgul",
+        "it": "I Nazgûl prendono Minas Ithil, ai piedi del valico, e la città diventa Minas Morgul",
+        "ja": "ナズグルが峠の下のミナス・イシルを奪い、都はミナス・モルグルとなる",
+        "ko": "나즈굴이 고개 아래 미나스 이실을 점령하고, 도시는 미나스 모르굴이 된다",
+        "pt": "Os Nazgûl tomam Minas Ithil, abaixo do passo, e a cidade se torna Minas Morgul",
+        "ru": "Назгулы захватывают Минас Итиль под перевалом, и город становится Минас Моргулом",
+        "tr": "Nazgûller geçidin aşağısındaki Minas Ithil'i alır, kent Minas Morgul'a dönüşür",
+        "zh": "那兹古尔攻占隘口下方的米那斯伊希尔，此城变为米那斯魔古尔"
+      }
+    },
+    {
+      "text": {
+        "en": "Through treachery the tower passes to the lord of the Nazgûl",
+        "de": "Durch Verrat fällt der Turm an den Herrn der Nazgûl",
+        "es": "Por traición, la torre cae en manos del Señor de los Nazgûl",
+        "fr": "Par trahison, la tour passe aux mains du Seigneur des Nazgûl",
+        "it": "Per tradimento la torre passa al Signore dei Nazgûl",
+        "ja": "裏切りによって塔がナズグルの首領の手に渡る",
+        "ko": "배신으로 탑이 나즈굴의 군주에게 넘어간다",
+        "pt": "Por traição, a torre passa às mãos do Senhor dos Nazgûl",
+        "ru": "Из-за предательства башня переходит к Повелителю назгулов",
+        "tr": "Kule, ihanet sonucu Nazgûllerin Efendisi'nin eline geçer",
+        "zh": "因有人背叛，塔楼落入那兹古尔之首手中"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum leads Frodo and Sam up the stairs and into Shelob's tunnel",
+        "de": "Gollum führt Frodo und Sam die Treppen hinauf und in Kankras Tunnel hinein",
+        "es": "Gollum guía a Frodo y Sam escaleras arriba y los mete en el túnel de Ella-Laraña",
+        "fr": "Gollum conduit Frodon et Sam en haut des escaliers, puis dans le tunnel d'Arachne",
+        "it": "Gollum conduce Frodo e Sam su per le scale e dentro la galleria di Shelob",
+        "ja": "ゴクリがフロドとサムを導いて階段を上り、シェロブのトンネルに誘い込む",
+        "ko": "골룸이 프로도와 샘을 계단 위로 이끌어 쉴로브의 굴로 데려간다",
+        "pt": "Gollum conduz Frodo e Sam pelas escadarias e para dentro do túnel de Laracna",
+        "ru": "Голлум ведёт Фродо и Сэма вверх по лестницам и заводит в туннель Шелоб",
+        "tr": "Gollum, Frodo ile Sam'i merdivenlerden çıkarıp Shelob'un tüneline sokar",
+        "zh": "咕噜领着弗罗多和山姆爬上阶梯，走进希洛布的隧道"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Shelob stings Frodo, and Sam, who believes him dead, takes the Ring",
+        "de": "Kankra sticht Frodo, und Sam, der ihn für tot hält, nimmt den Ring an sich",
+        "es": "Ella-Laraña pica a Frodo, y Sam, que lo cree muerto, toma el Anillo",
+        "fr": "Arachne pique Frodon, et Sam, qui le croit mort, prend l'Anneau",
+        "it": "Shelob punge Frodo, e Sam, che lo crede morto, prende l'Anello",
+        "ja": "シェロブがフロドを刺し、主人が死んだと信じたサムは指輪を取る",
+        "ko": "쉴로브가 프로도를 찌르고, 그가 죽었다고 믿은 샘은 반지를 챙긴다",
+        "pt": "Laracna pica Frodo, e Sam, julgando-o morto, pega o Anel",
+        "ru": "Шелоб жалит Фродо, и Сэм, считая его мёртвым, забирает Кольцо",
+        "tr": "Shelob Frodo'yu sokar, onu öldü sanan Sam de Yüzük'ü alır",
+        "zh": "希洛布蜇伤弗罗多，山姆以为他已经死去，便带走了魔戒"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Orcs of Shagrat and Gorbag slaughter each other over Frodo's mithril shirt",
+        "de": "Shagrats und Gorbags Orks metzeln einander wegen Frodos Mithrilhemd nieder",
+        "es": "Los orcos de Shagrat y Gorbag se matan entre sí por la cota de mithril de Frodo",
+        "fr": "Les Orques de Shagrat et de Gorbag s'entre-tuent pour la cotte de mithril de Frodon",
+        "it": "Gli Orchi di Shagrat e Gorbag si massacrano a vicenda per la cotta di mithril di Frodo",
+        "ja": "シャグラトとゴルバグの配下のオークが、フロドのミスリルの鎖かたびらをめぐって殺し合う",
+        "ko": "샤그라트와 고르바그의 오르크들이 프로도의 미스릴 갑옷을 두고 서로를 도륙한다",
+        "pt": "Os orcs de Shagrat e de Gorbag massacram-se uns aos outros por causa da camisa de mithril de Frodo",
+        "ru": "Орки Шаграта и Горбага истребляют друг друга из-за мифриловой кольчуги Фродо",
+        "tr": "Shagrat ile Gorbag'ın orkları, Frodo'nun mithril gömleği yüzünden birbirini kırıp geçirir",
+        "zh": "沙格拉特与戈巴格手下的奥克为争夺弗罗多的秘银衫自相残杀"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam frees Frodo from the tower, and the two escape into Mordor dressed as Orcs",
+        "de": "Sam befreit Frodo aus dem Turm, und als Orks verkleidet entkommen die beiden nach Mordor",
+        "es": "Sam libera a Frodo de la torre, y los dos escapan y se adentran en Mordor disfrazados de orcos",
+        "fr": "Sam délivre Frodon de la tour, et tous deux s'échappent dans le Mordor, déguisés en Orques",
+        "it": "Sam libera Frodo dalla torre, e i due fuggono nella terra di Mordor travestiti da Orchi",
+        "ja": "サムがフロドを塔から救い出し、二人はオークに身をやつしてモルドールの奥へ逃れる",
+        "ko": "샘이 탑에서 프로도를 구해 내고, 둘은 오르크로 변장해 모르도르로 빠져나간다",
+        "pt": "Sam liberta Frodo da torre, e os dois fogem para dentro de Mordor disfarçados de orcs",
+        "ru": "Сэм освобождает Фродо из башни, и оба бегут в Мордор, переодевшись орками",
+        "tr": "Sam Frodo'yu kuleden kurtarır, ikisi ork kılığında Mordor'un içlerine kaçar",
+        "zh": "山姆从塔中救出弗罗多，两人扮成奥克逃入魔多"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "on the pass Gollum offers to Frodo",
+        "de": "über den Pass, den Gollum Frodo vorschlägt",
+        "es": "sobre el paso que Gollum propone a Frodo",
+        "fr": "à propos du col que Gollum propose à Frodon",
+        "it": "a proposito del valico che Gollum propone a Frodo",
+        "ja": "ゴクリがフロドに勧める峠について",
+        "ko": "골룸이 프로도에게 제안한 고갯길에 대해",
+        "pt": "sobre o passo que Gollum propõe a Frodo",
+        "ru": "о перевале, который Голлум предлагает Фродо",
+        "tr": "Gollum'un Frodo'ya önerdiği geçit hakkında",
+        "zh": "谈及咕噜向弗罗多提议的那处隘口"
+      }
+    }
+  ]
+}

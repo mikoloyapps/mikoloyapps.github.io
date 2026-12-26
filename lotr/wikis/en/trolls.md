@@ -1,4 +1,4 @@
-![](trolls/1.jpg)
+![A troll beside a Balrog with a black axe](trolls/1.jpg)
 
 > *"They have a cave troll."*
 >> \- Boromir, to the Fellowship in Balin's tomb, in The Fellowship of the Ring (film)

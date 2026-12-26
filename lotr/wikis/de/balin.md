@@ -1,4 +1,4 @@
-![](balin/1.jpg)
+![Balin, Fundins Sohn (Film)](balin/1.jpg)
 
 > *„BALIN FUNDINS SOHN HERR VON MORIA“*
 >> \- Gandalf, als er der Gemeinschaft die Runen auf dem Grab vorliest, in „Die Gefährten“

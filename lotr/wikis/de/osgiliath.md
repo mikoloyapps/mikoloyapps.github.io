@@ -1,4 +1,4 @@
-![](osgiliath/1.jpg)
+![Gondors Soldaten in den Ruinen von Osgiliath, weit dahinter Minas Tirith (Film)](osgiliath/1.jpg)
 
 > *„Ihre Hauptstadt war Osgiliath, Zitadelle der Sterne“*
 >> \- Elrond vor dem Rat in Bruchtal, in „Die Gefährten“
@@ -83,7 +83,7 @@
 
 <53>Elendils Volk hatte sieben Palantíri aus Númenor gerettet, Steine, die Fernes zeigten und ihre Benutzer von Geist zu Geist miteinander sprechen ließen. Der Stein von Osgiliath, der unter der Sternenkuppel verwahrt wurde, war der oberste von allen. Er war zu schwer, als dass ein einzelner Mann ihn hätte heben können, und er allein vermochte in den Austausch zwischen den anderen Einblick zu nehmen.
 
-![](pippin/5.jpg)
+![Saruman hält die Hand über den Palantír, in dem das Auge Saurons lodert (Film)](pippin/5.jpg)
 
 #### Saruman mit einem Palantír, einem der sieben Sehenden Steine (Film)
 

@@ -1,4 +1,4 @@
-![](khamul/1.jpg)
+![Ay ışığında, meşaleli bir kalenin önünde, at sırtında kılıcını çekmiş Khamûl](khamul/1.jpg)
 
 > *"Shire... Baggins..."*
 >> \- Khamûl, Çiftçi Maggot'a (film)

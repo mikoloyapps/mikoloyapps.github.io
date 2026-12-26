@@ -1,0 +1,169 @@
+{
+  "sentence": {
+    "en": "Egalmoth, the wealthy Lord of the House of the Heavenly Arch, escaped the fall of Gondolin by a secret way, only to be slain later at the Mouths of Sirion.",
+    "de": "Egalmoth, der reiche Herr des Hauses des Himmelsbogens, entkam dem Fall von Gondolin auf einem geheimen Weg, doch später wurde er an den Mündungen des Sirion erschlagen.",
+    "es": "Egalmoth, el acaudalado Señor de la Casa del Arco Celestial, escapó de la caída de Gondolin por un camino secreto, pero halló la muerte más tarde en las Bocas del Sirion.",
+    "fr": "Egalmoth, le riche seigneur de la Maison de l'Arc Céleste, échappa à la Chute de Gondolin par une voie secrète, mais ce fut pour périr plus tard, tué aux Bouches du Sirion.",
+    "it": "Egalmoth, il ricco Signore della Casa dell'Arco Celeste, sfuggì alla Caduta di Gondolin per una via segreta, ma fu ucciso più tardi alle Bocche del Sirion.",
+    "ja": "富裕で知られた天弓家の長エガルモスは、秘密の道を通ってゴンドリンの陥落を逃れたが、のちにシリオンの河口で討たれる運命にあった。",
+    "ko": "천상의 아치 가문의 부유한 영주 에갈모스는 비밀 통로로 곤돌린의 몰락에서 벗어났지만, 훗날 시리온강 하구에서 끝내 죽임을 당했다.",
+    "pt": "Egalmoth, o rico Senhor da Casa do Arco Celestial, escapou da queda de Gondolin por um caminho secreto, mas acabou morto mais tarde nas Fozes do Sirion.",
+    "ru": "Эгалмот, богатый глава Дома Небесной Дуги, спасся из гибнущего Гондолина тайным ходом, но позже был убит в устьях Сириона.",
+    "tr": "Göksel Kemer Hanesi'nin varlıklı beyi Egalmoth, Gondolin'in Düşüşü'nden gizli bir yolla kurtuldu, ama sonradan Sirion Ağızları'nda öldürüldü.",
+    "zh": "富有的天虹家族领主埃加尔莫斯经由密道逃离了陷落的刚多林，日后却仍在西瑞安河口遇害。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of the House of the Heavenly Arch",
+        "de": "Herr des Hauses des Himmelsbogens",
+        "es": "Señor de la Casa del Arco Celestial",
+        "fr": "Seigneur de la Maison de l'Arc Céleste",
+        "it": "Signore della Casa dell'Arco Celeste",
+        "ja": "天弓家の長",
+        "ko": "천상의 아치 가문의 영주",
+        "pt": "Senhor da Casa do Arco Celestial",
+        "ru": "Глава Дома Небесной Дуги",
+        "tr": "Göksel Kemer Hanesi'nin Beyi",
+        "zh": "天虹家族领主"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "home",
+      "wiki": "gondolin"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Curved sword and far-shooting bow",
+        "de": "Krummschwert und weittragender Bogen",
+        "es": "Espada curva y arco de largo alcance",
+        "fr": "Épée courbe et arc à longue portée",
+        "it": "Spada ricurva e arco a lunga gittata",
+        "ja": "湾曲した剣と、遠くまで届く弓",
+        "ko": "휘어진 검과 멀리 쏘는 활",
+        "pt": "Espada curva e arco de longo alcance",
+        "ru": "Кривой меч и дальнобойный лук",
+        "tr": "Eğri kılıç ve uzun menzilli yay",
+        "zh": "弯剑与射程极远的弓"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Slain at the Mouths of Sirion",
+        "de": "An den Mündungen des Sirion erschlagen",
+        "es": "Muerto en las Bocas del Sirion",
+        "fr": "Tué aux Bouches du Sirion",
+        "it": "Ucciso alle Bocche del Sirion",
+        "ja": "シリオンの河口で討ち死に",
+        "ko": "시리온강 하구에서 전사",
+        "pt": "Morto nas Fozes do Sirion",
+        "ru": "Убит в устьях Сириона",
+        "tr": "Sirion Ağızları'nda öldürüldü",
+        "zh": "在西瑞安河口被杀"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 316",
+      "text": {
+        "en": "Egalmoth, Glorfindel and Ecthelion escort Aredhel when she leaves Gondolin",
+        "de": "Egalmoth, Glorfindel und Ecthelion geleiten Aredhel, als sie Gondolin verlässt",
+        "es": "Egalmoth, Glorfindel y Ecthelion escoltan a Aredhel cuando abandona Gondolin",
+        "fr": "Egalmoth, Glorfindel et Ecthelion escortent Aredhel lorsqu'elle quitte Gondolin",
+        "it": "Egalmoth, Glorfindel ed Ecthelion scortano Aredhel quando lascia Gondolin",
+        "ja": "ゴンドリンを去るアレゼルを、エガルモス、グロールフィンデル、エクセリオンが護衛する",
+        "ko": "에갈모스, 글로르핀델, 엑셀리온이 곤돌린을 떠나는 아레델을 호위한다",
+        "pt": "Egalmoth, Glorfindel e Ecthelion escoltam Aredhel quando ela deixa Gondolin",
+        "ru": "Эгалмот, Глорфиндель и Эктелион сопровождают Арэдель, когда она покидает Гондолин",
+        "tr": "Egalmoth, Glorfindel ve Ecthelion, Gondolin'den ayrılan Aredhel'e eşlik eder",
+        "zh": "阿瑞蒂尔离开刚多林，埃加尔莫斯、格罗芬德尔与埃克塞理安随行护送"
+      }
+    },
+    {
+      "when": "FA 316",
+      "text": {
+        "en": "Refused entry to Doriath, the escort turns to Ered Gorgoroth and loses Aredhel",
+        "de": "In Doriath abgewiesen, wendet sich das Geleit den Ered Gorgoroth zu und verliert Aredhel",
+        "es": "Al negársele la entrada en Doriath, la escolta se desvía hacia Ered Gorgoroth y pierde a Aredhel",
+        "fr": "Se voyant refuser l'entrée de Doriath, l'escorte se tourne vers les Ered Gorgoroth et perd Aredhel",
+        "it": "Non ammessa nel Doriath, la scorta piega verso gli Ered Gorgoroth e perde Aredhel",
+        "ja": "ドリアスに入ることを拒まれた一行はエレド・ゴルゴロスへ向かい、アレゼルを見失う",
+        "ko": "도리아스에 들어가지 못한 호위대가 에레드 고르고로스로 향했다가 아레델을 놓친다",
+        "pt": "Impedida de entrar em Doriath, a escolta segue para as Ered Gorgoroth e perde Aredhel",
+        "ru": "Не получив доступа в Дориат, свита сворачивает к Эред Горгороту и теряет Арэдель",
+        "tr": "Doriath'a alınmayan maiyet Ered Gorgoroth'a yönelir ve Aredhel'i kaybeder",
+        "zh": "护卫一行被拒于多瑞亚斯之外，转向埃瑞德戈埚洛斯，与阿瑞蒂尔失散"
+      }
+    },
+    {
+      "text": {
+        "en": "Egalmoth and his companions return to Gondolin without Aredhel",
+        "de": "Egalmoth und seine Gefährten kehren ohne Aredhel nach Gondolin zurück",
+        "es": "Egalmoth y sus compañeros regresan a Gondolin sin Aredhel",
+        "fr": "Egalmoth et ses compagnons regagnent Gondolin sans Aredhel",
+        "it": "Egalmoth e i suoi compagni tornano a Gondolin senza Aredhel",
+        "ja": "エガルモスと仲間たちが、アレゼルを伴わずにゴンドリンへ帰還する",
+        "ko": "에갈모스와 동료들이 아레델 없이 곤돌린으로 돌아온다",
+        "pt": "Egalmoth e seus companheiros voltam a Gondolin sem Aredhel",
+        "ru": "Эгалмот и его спутники возвращаются в Гондолин без Арэдели",
+        "tr": "Egalmoth ve yoldaşları Gondolin'e Aredhel olmadan döner",
+        "zh": "埃加尔莫斯与同伴返回刚多林，阿瑞蒂尔未能同归"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Egalmoth and Tuor fight the enemy in the Square as Gondolin falls",
+        "de": "Beim Fall von Gondolin kämpfen Egalmoth und Tuor auf dem Platz gegen den Feind",
+        "es": "Egalmoth y Tuor combaten al enemigo en la Plaza durante la caída de Gondolin",
+        "fr": "Egalmoth et Tuor combattent l'ennemi sur la Place pendant la Chute de Gondolin",
+        "it": "Egalmoth e Tuor combattono il nemico nella Piazza durante la Caduta di Gondolin",
+        "ja": "ゴンドリンの陥落のさなか、エガルモスとトゥオルが広場で敵と戦う",
+        "ko": "곤돌린이 무너지는 가운데 에갈모스와 투오르가 광장에서 적과 싸운다",
+        "pt": "Egalmoth e Tuor combatem o inimigo na Praça durante a queda de Gondolin",
+        "ru": "Эгалмот и Туор бьются с врагом на площади гибнущего Гондолина",
+        "tr": "Gondolin düşerken Egalmoth ile Tuor, Meydan'da düşmana karşı savaşır",
+        "zh": "刚多林陷落之际，埃加尔莫斯与图奥在广场上迎战敌军"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Egalmoth flees the burning city with other survivors through Idril's Secret Way",
+        "de": "Egalmoth flieht mit anderen Überlebenden über Idrils Geheimen Weg aus der brennenden Stadt",
+        "es": "Egalmoth huye de la ciudad en llamas con otros supervivientes por el Camino Secreto de Idril",
+        "fr": "Egalmoth fuit la cité en flammes avec d'autres survivants par la Voie Secrète d'Idril",
+        "it": "Egalmoth fugge dalla città in fiamme con altri superstiti per la Via Segreta di Idril",
+        "ja": "エガルモスがほかの生存者とともに、イドリルの秘密の道を通って燃える都を脱出する",
+        "ko": "에갈모스가 다른 생존자들과 함께 이드릴의 비밀 통로로 불타는 도시를 빠져나간다",
+        "pt": "Egalmoth foge da cidade em chamas com outros sobreviventes pelo Caminho Secreto de Idril",
+        "ru": "Эгалмот с другими уцелевшими бежит из горящего города через тайный ход Идрили",
+        "tr": "Egalmoth, sağ kalan başkalarıyla birlikte Idril'in Gizli Yolu'ndan geçerek yanan şehirden kaçar",
+        "zh": "埃加尔莫斯与其他幸存者经由伊缀尔的密道逃出燃烧的城市"
+      }
+    },
+    {
+      "text": {
+        "en": "Egalmoth is slain in battle at the Mouths of Sirion, where the survivors had found refuge",
+        "de": "Egalmoth fällt im Kampf an den Mündungen des Sirion, wo die Überlebenden Zuflucht gefunden haben",
+        "es": "Egalmoth cae en combate en las Bocas del Sirion, donde los supervivientes habían hallado refugio",
+        "fr": "Egalmoth est tué au combat aux Bouches du Sirion, où les survivants avaient trouvé refuge",
+        "it": "Egalmoth è ucciso in battaglia alle Bocche del Sirion, dove i superstiti avevano trovato rifugio",
+        "ja": "生存者たちが身を寄せていたシリオンの河口で、エガルモスが戦いのうちに討たれる",
+        "ko": "에갈모스가 생존자들의 피난처였던 시리온강 하구에서 싸우다 전사한다",
+        "pt": "Egalmoth morre em combate nas Fozes do Sirion, onde os sobreviventes haviam encontrado refúgio",
+        "ru": "Эгалмот гибнет в битве в устьях Сириона, где уцелевшие нашли прибежище",
+        "tr": "Egalmoth, sağ kalanların sığındığı Sirion Ağızları'nda çarpışırken öldürülür",
+        "zh": "埃加尔莫斯在幸存者的避难地西瑞安河口战死"
+      }
+    }
+  ]
+}

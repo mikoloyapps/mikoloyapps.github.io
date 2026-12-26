@@ -1,4 +1,4 @@
-![](blueWizards/1.jpg)
+![I due Stregoni Blu in cammino con i loro bastoni lungo un lago di montagna](blueWizards/1.jpg)
 
 > *"Il loro compito era ostacolare Sauron: portare aiuto alle poche tribù di Uomini che si erano ribellate al culto di Melkor, fomentare la ribellione... e, dopo la sua prima caduta, scoprire il suo nascondiglio (impresa in cui fallirono) e seminare discordia e scompiglio nell'oscuro Est... Devono aver avuto una grandissima influenza sulla storia della Seconda Era e della Terza Era, indebolendo e scompaginando le forze dell'Est... che altrimenti, sia nella Seconda Era sia nella Terza Era, avrebbero... superato in numero l'Ovest."*
 >> \- J.R.R. Tolkien

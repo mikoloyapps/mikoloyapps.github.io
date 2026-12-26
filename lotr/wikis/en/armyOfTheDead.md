@@ -1,4 +1,4 @@
-![](armyOfTheDead/1.jpg)
+![Aragorn charges into battle with the Army of the Dead behind him (film)](armyOfTheDead/1.jpg)
 
 > *"The Dead needed no longer any weapon but fear."*
 >> \- Gimli, to Merry and Pippin in The Return of the King

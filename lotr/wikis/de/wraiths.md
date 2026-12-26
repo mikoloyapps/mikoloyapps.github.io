@@ -1,4 +1,4 @@
-![](wraiths/0.jpg)
+![Die Ringgeister, wie der Träger des Ringes sie sieht](wraiths/0.jpg)
 
 <53>Ein **Geist** ist jemand, der dahingeschwunden ist oder getötet wurde, aber durch dunkle Zauberei (Nekromantie oder eine Morgul-Klinge) weiterlebt, oder jemand, der in Dunkelheit oder großer Schande gestorben ist (Letztere sind mit der Vorstellung von Gespenstern in der Popkultur vergleichbar).
 

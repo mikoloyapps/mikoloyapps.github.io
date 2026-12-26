@@ -1,4 +1,4 @@
-![](barrowWights/1.jpg)
+![Un tertre aux runes luisantes, une pâle lueur verte dans l'entrée](barrowWights/1.jpg)
 
 > *« Froids soient la main, le cœur et les os, et froid soit le sommeil sous la pierre »*
 >> \- L'Être des Galgals, psalmodiant au-dessus des Hobbits captifs dans La Communauté de l'Anneau

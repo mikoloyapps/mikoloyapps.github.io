@@ -1,4 +1,4 @@
-![](wargs/1.jpg)
+![Rosnando, um warg ronda entre os pinheiros à noite (filme)](wargs/1.jpg)
 
 <53>Os **wargs** eram uma raça de lobos que vivia nas Montanhas Sombrias. Alguns foram usados pelos orcs de Isengard e de Mordor na Terceira Era, e outros tinham uma aliança com os goblins do norte. Aparecem pela primeira vez em O Hobbit, atacando Thorin e Companhia quando estes viajavam para o leste, vindos das Montanhas Sombrias.
 

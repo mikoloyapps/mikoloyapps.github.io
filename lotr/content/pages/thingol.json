@@ -1,0 +1,170 @@
+{
+  "sentence": {
+    "en": "Thingol, Elf-king of Doriath, wed a Maia and named a Silmaril as the price of his daughter's hand; when the jewel came to him, it cost him his life.",
+    "de": "Thingol, Elbenkönig von Doriath, nahm eine Maia zur Frau und forderte für die Hand seiner Tochter einen Silmaril; als das Juwel in seinen Besitz kam, kostete es ihn das Leben.",
+    "es": "Thingol, rey elfo de Doriath, desposó a una Maia y pidió un Silmaril a cambio de la mano de su hija; cuando la joya llegó a su poder, le costó la vida.",
+    "fr": "Thingol, roi elfe de Doriath, épousa une Maia et exigea un Silmaril pour prix de la main de sa fille ; quand le joyau lui parvint, il lui coûta la vie.",
+    "it": "Thingol, re elfico del Doriath, sposò una Maia e chiese un Silmaril come prezzo per la mano della figlia; quando il gioiello giunse a lui, gli costò la vita.",
+    "ja": "ドリアスのエルフ王シンゴルはマイアを妃に迎え、娘を与える代償としてシルマリルを求めた。だが、ついに手にしたその宝玉は、彼の命を奪うことになった。",
+    "ko": "도리아스의 요정왕 싱골은 마이아를 아내로 맞고 딸을 내주는 대가로 실마릴을 요구했으나, 마침내 그 보석을 손에 넣자 그 때문에 목숨을 잃었다.",
+    "pt": "Thingol, rei élfico de Doriath, desposou uma Maia e exigiu uma Silmaril como preço pela mão da filha; quando a joia chegou a ele, custou-lhe a vida.",
+    "ru": "Тингол, эльфийский король Дориата, взял в жёны майа, а за руку дочери потребовал Сильмарилл; когда же камень достался ему, он заплатил за него жизнью.",
+    "tr": "Doriath'ın elf kralı Thingol bir Maia ile evlendi, kızının eline karşılık bir Silmaril istedi; mücevher ona ulaştığında bedelini canıyla ödedi.",
+    "zh": "多瑞亚斯的精灵王辛葛娶了一位迈雅为妻，又索要一颗精灵宝钻作为女儿的聘礼；宝钻终于到手，却也让他丢了性命。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Doriath, High King of the Sindar",
+        "de": "König von Doriath, Hochkönig der Sindar",
+        "es": "Rey Supremo de los Sindar, en Doriath",
+        "fr": "Roi de Doriath, Haut Roi des Sindar",
+        "it": "Re del Doriath, Re Supremo dei Sindar",
+        "ja": "ドリアスの王、シンダールの上級王",
+        "ko": "도리아스의 왕, 신다르의 대왕",
+        "pt": "Rei de Doriath, Alto Rei dos Sindar",
+        "ru": "Король Дориата, Верховный король синдар",
+        "tr": "Doriath Kralı, Sindar'ın Yüce Kralı",
+        "zh": "多瑞亚斯国王，辛达族至高王"
+      },
+      "wiki": "sindar"
+    },
+    {
+      "label": "spouse",
+      "wiki": "melian"
+    },
+    {
+      "label": "daughter",
+      "wiki": "luthien"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Dwarves of Nogrod, in Menegroth",
+        "de": "Zwerge von Nogrod, in Menegroth",
+        "es": "Enanos de Nogrod, en Menegroth",
+        "fr": "Nains de Nogrod, à Menegroth",
+        "it": "Nani di Nogrod, a Menegroth",
+        "ja": "ノグロドのドワーフ（メネグロスにて）",
+        "ko": "노그로드의 난쟁이(메네그로스에서)",
+        "pt": "Anões de Nogrod, em Menegroth",
+        "ru": "Гномы Ногрода, в Менегроте",
+        "tr": "Nogrod Cüceleri, Menegroth'ta",
+        "zh": "诺格罗德的矮人，于明霓国斯"
+      },
+      "wiki": "dwarves"
+    },
+    {
+      "label": "brother",
+      "wiki": "olwe"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Elwë, later called Thingol, travels with Oromë to Valinor as ambassador of the Teleri",
+        "de": "Elwe, der spätere Thingol, reist mit Orome als Gesandter der Teleri nach Valinor",
+        "es": "Elwë, más tarde llamado Thingol, viaja con Oromë a Valinor como embajador de los Teleri",
+        "fr": "Elwë, le futur Thingol, accompagne Oromë en Valinor comme ambassadeur des Teleri",
+        "it": "Elwë, poi chiamato Thingol, si reca a Valinor con Oromë come ambasciatore dei Teleri",
+        "ja": "のちにシンゴルと呼ばれるエルウェが、テレリの使者としてオロメとともにヴァリノールへ赴く",
+        "ko": "훗날 싱골로 불리는 엘웨가 텔레리의 사절로서 오로메와 함께 발리노르로 간다",
+        "pt": "Elwë, mais tarde chamado Thingol, viaja com Oromë a Valinor como embaixador dos Teleri",
+        "ru": "Эльвэ, позднее прозванный Тинголом, отправляется с Оромэ в Валинор как посланник телери",
+        "tr": "Sonradan Thingol diye anılacak Elwë, Teleri'nin elçisi olarak Oromë'yle Valinor'a gider",
+        "zh": "埃尔威（后称辛葛）作为泰勒瑞族的使者，随欧洛米前往维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Elwë meets Melian the Maia in the woods of Nan Elmoth and is lost to his people for years",
+        "de": "Elwe begegnet Melian der Maia in den Wäldern von Nan Elmoth und bleibt für sein Volk jahrelang verschollen",
+        "es": "Elwë encuentra a Melian la Maia en los bosques de Nan Elmoth, y su pueblo lo pierde durante años",
+        "fr": "Elwë rencontre Melian la Maia dans les bois de Nan Elmoth et reste perdu pour les siens durant des années",
+        "it": "Elwë incontra Melian la Maia nei boschi di Nan Elmoth e per anni la sua gente ne perde le tracce",
+        "ja": "エルウェがナン・エルモスの森でマイアのメリアンと出会い、長い年月、民の前から姿を消す",
+        "ko": "엘웨가 난 엘모스 숲에서 마이아 멜리안을 만나 여러 해 동안 백성 앞에서 자취를 감춘다",
+        "pt": "Elwë encontra Melian, a Maia, nos bosques de Nan Elmoth e fica anos perdido para seu povo",
+        "ru": "Эльвэ встречает майа Мелиан в лесах Нан Эльмота и на долгие годы пропадает для своего народа",
+        "tr": "Elwë, Nan Elmoth ormanında Maia Melian'la karşılaşır; halkı onu yıllarca bulamaz",
+        "zh": "埃尔威在南埃尔莫斯的树林中遇见迈雅美丽安，从此与族人失散多年"
+      }
+    },
+    {
+      "text": {
+        "en": "Elwë returns as Elu Thingol and rules the Sindar of Beleriand with Melian as his queen",
+        "de": "Elwe kehrt als Elu Thingol zurück und herrscht mit Melian als seiner Königin über die Sindar von Beleriand",
+        "es": "Elwë regresa como Elu Thingol y gobierna a los Sindar de Beleriand con Melian como reina",
+        "fr": "Elwë revient sous le nom d'Elu Thingol et règne sur les Sindar du Beleriand, avec Melian pour reine",
+        "it": "Elwë ritorna come Elu Thingol e regna sui Sindar del Beleriand con Melian come regina",
+        "ja": "エルウェがエル・シンゴルとして戻り、メリアンを妃としてベレリアンドのシンダールを治める",
+        "ko": "엘웨가 엘루 싱골로 돌아와 왕비 멜리안과 함께 벨레리안드의 신다르를 다스린다",
+        "pt": "Elwë retorna como Elu Thingol e governa os Sindar de Beleriand, tendo Melian como rainha",
+        "ru": "Эльвэ возвращается под именем Элу Тингол и правит синдар Белерианда вместе с королевой Мелиан",
+        "tr": "Elwë, Elu Thingol adıyla döner ve kraliçesi Melian'la birlikte Beleriand'daki Sindar'a hükmeder",
+        "zh": "埃尔威以埃路·辛葛之名归来，立美丽安为王后，统治贝烈瑞安德的辛达族"
+      }
+    },
+    {
+      "text": {
+        "en": "Thingol defeats the eastern host of the Orcs, and Melian sets her Girdle around his kingdom",
+        "de": "Thingol schlägt das östliche Heer der Orks, und Melian legt ihren Gürtel um sein Reich",
+        "es": "Thingol derrota a la hueste oriental de los Orcos, y Melian tiende su Cintura en torno al reino",
+        "fr": "Thingol défait l'armée orientale des Orques, et Melian déploie sa Ceinture autour du royaume",
+        "it": "Thingol sconfigge l'armata orientale degli Orchi e Melian stende la sua Cintura intorno al regno",
+        "ja": "シンゴルがオークの東の軍勢を破り、メリアンが王国の周囲に魔法帯を巡らす",
+        "ko": "싱골이 오르크의 동쪽 군대를 물리치고, 멜리안이 그의 왕국 둘레에 장막을 두른다",
+        "pt": "Thingol derrota a hoste oriental dos orcs, e Melian estende seu Cinturão em torno do reino",
+        "ru": "Тингол разбивает восточное войско орков, и Мелиан окружает его королевство Завесой",
+        "tr": "Thingol doğudaki ork ordusunu yener, Melian da onun krallığının çevresine Kuşak'ını çeker",
+        "zh": "辛葛击败东路的奥克大军，美丽安在他的王国四周布下环带"
+      }
+    },
+    {
+      "text": {
+        "en": "Thingol learns of the Kinslaying at Alqualondë and outlaws Quenya in his kingdom",
+        "de": "Thingol erfährt vom Sippenmord von Alqualonde und verbietet in seinem Reich das Quenya",
+        "es": "Thingol se entera de la Matanza de los Hermanos en Alqualondë y prohíbe el quenya en su reino",
+        "fr": "Thingol apprend le Massacre Fratricide d'Alqualondë et proscrit le quenya dans son royaume",
+        "it": "Thingol viene a sapere del Fratricidio di Alqualondë e bandisce il Quenya dal suo regno",
+        "ja": "シンゴルがアルクウァロンデの同族殺害を知り、王国でクウェンヤの使用を禁じる",
+        "ko": "싱골이 알쿠알론데의 동족살해를 알고 자기 왕국에서 퀘냐 사용을 금한다",
+        "pt": "Thingol fica sabendo do Fratricídio de Alqualondë e proíbe o quenya em seu reino",
+        "ru": "Тингол узнаёт о Братоубийстве в Альквалондэ и запрещает квенья в своём королевстве",
+        "tr": "Thingol, Alqualondë Akraba Kıyımı'nı öğrenir ve krallığında Quenya'yı yasaklar",
+        "zh": "辛葛得知澳阔泷迪的亲族残杀，下令在国中禁用昆雅语"
+      }
+    },
+    {
+      "text": {
+        "en": "Thingol asks Beren for a Silmaril from Morgoth's crown as the bride-price for Lúthien",
+        "de": "Thingol verlangt von Beren einen Silmaril aus Morgoths Krone als Brautpreis für Lúthien",
+        "es": "Thingol exige a Beren un Silmaril de la corona de Morgoth como precio por la mano de Lúthien",
+        "fr": "Thingol demande à Beren un Silmaril de la couronne de Morgoth pour prix de la main de Lúthien",
+        "it": "Thingol chiede a Beren un Silmaril della corona di Morgoth come prezzo per la mano di Lúthien",
+        "ja": "シンゴルがルーシエンとの結婚の代価として、モルゴスの王冠のシルマリルをベレンに求める",
+        "ko": "싱골이 베렌에게 루시엔의 신붓값으로 모르고스의 왕관에 박힌 실마릴 하나를 요구한다",
+        "pt": "Thingol pede a Beren uma Silmaril da coroa de Morgoth como preço pela mão de Lúthien",
+        "ru": "Тингол требует от Берена Сильмарилл из короны Моргота как выкуп за Лутиэн",
+        "tr": "Thingol, Lúthien'in başlık bedeli olarak Beren'den Morgoth'un tacındaki Silmarillerden birini ister",
+        "zh": "辛葛要贝伦从魔苟斯的王冠上取来一颗精灵宝钻，作为迎娶露西恩的聘礼"
+      }
+    },
+    {
+      "text": {
+        "en": "The Dwarves of Nogrod slay Thingol in Menegroth over the Nauglamír and its Silmaril",
+        "de": "Die Zwerge von Nogrod erschlagen Thingol in Menegroth wegen des Nauglamír und seines Silmaril",
+        "es": "Los Enanos de Nogrod matan a Thingol en Menegroth por el Nauglamír y su Silmaril",
+        "fr": "Les Nains de Nogrod tuent Thingol à Menegroth pour le Nauglamír et son Silmaril",
+        "it": "I Nani di Nogrod uccidono Thingol a Menegroth per la Nauglamír e il suo Silmaril",
+        "ja": "ナウグラミーアとそのシルマリルをめぐり、ノグロドのドワーフがメネグロスでシンゴルを殺す",
+        "ko": "노그로드의 난쟁이들이 나우글라미르와 거기 박힌 실마릴을 노려 메네그로스에서 싱골을 죽인다",
+        "pt": "Os anões de Nogrod matam Thingol em Menegroth por causa do Nauglamír e de sua Silmaril",
+        "ru": "Гномы Ногрода убивают Тингола в Менегроте из-за Наугламира и вправленного в него Сильмарилла",
+        "tr": "Nogrod Cüceleri, Nauglamír ve üzerindeki Silmaril yüzünden Thingol'ü Menegroth'ta öldürür",
+        "zh": "诺格罗德的矮人为争夺瑙格拉弥尔及其上的精灵宝钻，在明霓国斯杀死辛葛"
+      }
+    }
+  ]
+}

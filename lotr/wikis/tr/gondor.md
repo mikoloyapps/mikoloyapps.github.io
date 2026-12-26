@@ -1,4 +1,4 @@
-![](gondor/1.jpg)
+![Pelennor Çayırları'na bakan Minas Tirith'in ak surları ve kuleleri (film)](gondor/1.jpg)
 
 <53>**Gondor**, Orta Dünya'nın en önde gelen insan krallığıydı; kuzeyde Rohan, güneyde Harad, batıda Andrast Burnu ve Deniz, doğuda ise Mordor ile çevriliydi. İlk başkenti Osgiliath'tı; başkent, Üçüncü Çağ'ın 1640 yılında Minas Anor'a taşındı. Sonradan Minas Tirith adını alan bu şehir, Üçüncü Çağ'ın geri kalanında ve Dördüncü Çağ'a girildiğinde de Gondor'un başkenti olarak kaldı; diğer büyük kaleler arasında Pelargir, Belfalas'taki Dol Amroth ve Minas Ithil vardı.
 
@@ -159,7 +159,7 @@
 
 ---
 
-![](gondor/12.jpg)
+![Gandalf, Gölgeyele'yi kırlardan Minas Tirith'e doğru sürüyor (film)](gondor/12.jpg)
 
 #### Minas Tirith
 

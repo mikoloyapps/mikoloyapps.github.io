@@ -1,4 +1,4 @@
-![](weathertop/1.jpg)
+![Ruinas de Amon Sûl en la Cima de los Vientos bajo oscuros nubarrones (película)](weathertop/1.jpg)
 
 > *"Esta fue la gran atalaya de Amon Sûl. Descansaremos aquí esta noche."*
 >> \- Trancos, a los hobbits, en La Comunidad del Anillo (película)

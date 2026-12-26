@@ -1,4 +1,4 @@
-![](celeborn/1.jpg)
+![Celeborn, Lord of Lothlórien, in the blue light of Caras Galadhon (film)](celeborn/1.jpg)
 
 <53>**Celeborn** was the Lord of Lothlórien, and the husband of Galadriel, Lady of the Golden Wood. He was said to be one of the wisest Elves in Middle-earth at the end of the Third Age.
 
@@ -55,7 +55,7 @@
 
 <53>Celeborn and Galadriel's daughter Celebrían married Elrond in TA 109. Elrond and Celebrían had three children: twin sons Elladan and Elrohir, born in TA 130, and a daughter, Arwen, born in TA 241.
 
-![](celeborn/0.jpg)
+![Celeborn at the Grey Havens, beside the ship to the Undying Lands (film)](celeborn/0.jpg)
 
 <53>Around TA 1050, the Necromancer, who was actually Sauron, built the stronghold of Dol Guldur across the Anduin from Lothlórien. Celeborn and Galadriel are said to have returned to Lothlórien to investigate the Necromancer and ensure the safety of Lothlórien. But after a time, they once again departed, possibly for Rivendell. Lothlórien remained under the rule of King Amroth.
 

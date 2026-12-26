@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "Húrin, a mortal Man, kept the secret of Gondolin through twenty-eight years as Morgoth's captive, then gave it away in grief once he was free.",
+    "de": "Húrin, ein sterblicher Mensch, wahrte als Morgoths Gefangener achtundzwanzig Jahre lang das Geheimnis Gondolins und gab es, endlich frei, in seinem Gram doch preis.",
+    "es": "Húrin, un hombre mortal, guardó el secreto de Gondolin durante los veintiocho años que fue cautivo de Morgoth, y lo delató en su dolor cuando ya era libre.",
+    "fr": "Homme mortel, Húrin garda le secret de Gondolin durant vingt-huit ans de captivité chez Morgoth, puis, une fois libre, le livra dans sa douleur.",
+    "it": "Húrin, Uomo mortale, custodì il segreto di Gondolin nei ventotto anni in cui fu prigioniero di Morgoth; poi, ormai libero, lo svelò nel suo dolore.",
+    "ja": "死すべき人間フーリンは、モルゴスに囚われた二十八年の間、ゴンドリンの秘密を守り抜いた。だが自由の身となったのち、悲嘆のあまりそれを漏らしてしまう。",
+    "ko": "필멸의 인간 후린은 모르고스에게 사로잡힌 28년 동안 곤돌린의 비밀을 지켰으나, 정작 풀려난 뒤 비탄에 잠겨 그 비밀을 드러내고 만다.",
+    "pt": "Húrin, um homem mortal, guardou o segredo de Gondolin durante vinte e oito anos como cativo de Morgoth e, já em liberdade, acabou por revelá-lo em sua dor.",
+    "ru": "Смертный человек Хурин двадцать восемь лет хранил тайну Гондолина в плену у Моргота, а выйдя на свободу, в горе выдал её.",
+    "tr": "Ölümlü bir insan olan Húrin, Morgoth'un elinde tutsak geçirdiği yirmi sekiz yıl boyunca Gondolin'in sırrını korumuş, özgür kaldığında ise kederine yenilip onu ele vermiştir.",
+    "zh": "凡人胡林被魔苟斯囚禁二十八年，始终守住刚多林的秘密，重获自由后却在悲痛中将它泄露。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of Dor-lómin, House of Hador",
+        "de": "Herr von Dor-lómin, Haus Hadors",
+        "es": "Señor de Dor-lómin, de la Casa de Hador",
+        "fr": "Seigneur de Dor-lómin, Maison de Hador",
+        "it": "Signore di Dor-lómin, Casa di Hador",
+        "ja": "ハドル家のドル＝ローミン領主",
+        "ko": "하도르 가문의 도르로민 영주",
+        "pt": "Senhor de Dor-lómin, da Casa de Hador",
+        "ru": "Владыка Дор-ломина из Дома Хадора",
+        "tr": "Dor-lómin Beyi, Hador Hanedanı",
+        "zh": "多尔-罗明领主，出身哈多家族"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "28 years in Morgoth's stone chair",
+        "de": "28 Jahre auf Morgoths steinernem Stuhl",
+        "es": "28 años en la silla de piedra de Morgoth",
+        "fr": "28 ans sur le siège de pierre de Morgoth",
+        "it": "28 anni sul seggio di pietra di Morgoth",
+        "ja": "モルゴスの石の椅子での28年",
+        "ko": "모르고스의 돌의자에서 보낸 28년",
+        "pt": "28 anos na cadeira de pedra de Morgoth",
+        "ru": "28 лет в каменном кресле Моргота",
+        "tr": "Morgoth'un taş koltuğunda geçen 28 yıl",
+        "zh": "在魔苟斯的石椅上受困28年"
+      },
+      "wiki": "morgoth"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Morwen, called Elf-sheen",
+        "de": "Morwen, genannt Elbenglanz",
+        "es": "Morwen, llamada Resplandor Élfico",
+        "fr": "Morwen, dite Éclat des Elfes",
+        "it": "Morwen, detta Splendore Elfico",
+        "ja": "モルウェン（エルフの輝き）",
+        "ko": "요정의 광채 모르웬",
+        "pt": "Morwen, chamada Brilho Élfico",
+        "ru": "Морвен по прозванию Эльфийское Сияние",
+        "tr": "Morwen, nam-ı diğer Elf Işıltısı",
+        "zh": "墨玟，人称“精灵光彩”"
+      }
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Túrin, Lalaith and Niënor",
+        "de": "Túrin, Lalaith und Nienor",
+        "es": "Túrin, Lalaith y Niënor",
+        "fr": "Túrin, Lalaith et Niënor",
+        "it": "Túrin, Lalaith e Niënor",
+        "ja": "トゥーリン、ラライス、ニエノール",
+        "ko": "투린, 랄라이스, 니에노르",
+        "pt": "Túrin, Lalaith e Niënor",
+        "ru": "Турин, Лалайт и Ниэнор",
+        "tr": "Túrin, Lalaith ve Niënor",
+        "zh": "图林、拉莱丝和涅诺尔"
+      },
+      "wiki": "turinTurambar"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Said to have died in the western sea",
+        "de": "Angeblich Tod im westlichen Meer",
+        "es": "Se dice que murió en el mar del Oeste",
+        "fr": "Mort, dit-on, dans la mer occidentale",
+        "it": "Morto, si dice, nel mare occidentale",
+        "ja": "西の海で没したと伝わる",
+        "ko": "서쪽 바다에서 죽었다고 전함",
+        "pt": "Diz-se que morreu no mar do oeste",
+        "ru": "По преданию, погиб в западном море",
+        "tr": "Rivayete göre batı denizinde ölüm",
+        "zh": "据说死于西方大海"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 458",
+      "text": {
+        "en": "Eagles carry Húrin and his brother Huor to the hidden city of Gondolin",
+        "de": "Adler tragen Húrin und seinen Bruder Huor in die Verborgene Stadt Gondolin",
+        "es": "Las Águilas llevan a Húrin y a su hermano Huor a la ciudad escondida de Gondolin",
+        "fr": "Les Aigles emportent Húrin et son frère Huor jusqu'à la cité cachée de Gondolin",
+        "it": "Le Aquile portano Húrin e suo fratello Huor nella città nascosta di Gondolin",
+        "ja": "大鷲がフーリンと弟フオルを隠れ都市ゴンドリンへ運ぶ",
+        "ko": "독수리들이 후린과 동생 후오르를 은둔의 도시 곤돌린으로 데려간다",
+        "pt": "Águias levam Húrin e seu irmão Huor à cidade oculta de Gondolin",
+        "ru": "Орлы переносят Хурина и его брата Хуора в сокрытый город Гондолин",
+        "tr": "Kartallar, Húrin ile kardeşi Huor'u saklı şehir Gondolin'e taşır",
+        "zh": "大鹰将胡林和弟弟胡奥送往隐匿之城刚多林"
+      }
+    },
+    {
+      "when": "FA 462",
+      "text": {
+        "en": "Galdor falls, and his son Húrin drives back Morgoth's army and becomes lord of Dor-lómin",
+        "de": "Galdor fällt; sein Sohn Húrin schlägt Morgoths Heer zurück und wird Herr von Dor-lómin",
+        "es": "Galdor cae; su hijo Húrin rechaza al ejército de Morgoth y se convierte en señor de Dor-lómin",
+        "fr": "Galdor tombe ; son fils Húrin repousse l'armée de Morgoth et devient seigneur de Dor-lómin",
+        "it": "Galdor cade; suo figlio Húrin respinge l’esercito di Morgoth e diventa signore di Dor-lómin",
+        "ja": "ガルドールが討ち死にし、息子フーリンがモルゴスの軍勢を撃退してドル＝ローミンの領主となる",
+        "ko": "갈도르가 전사하자 아들 후린이 모르고스의 군대를 물리치고 도르로민의 영주가 된다",
+        "pt": "Galdor tomba, e seu filho Húrin repele o exército de Morgoth e se torna senhor de Dor-lómin",
+        "ru": "Галдор гибнет, а его сын Хурин отбрасывает войско Моргота и становится владыкой Дор-ломина",
+        "tr": "Galdor ölür; oğlu Húrin, Morgoth'un ordusunu püskürtür ve Dor-lómin beyi olur",
+        "zh": "加尔多阵亡，其子胡林击退魔苟斯的军队，成为多尔-罗明领主"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "At the Battle of Unnumbered Tears Húrin covers Turgon's retreat, fights on alone and is taken alive",
+        "de": "In der Schlacht der Ungezählten Tränen deckt Húrin Turgons Rückzug, kämpft allein fort und wird lebend gefasst",
+        "es": "En la Batalla de las Lágrimas Innumerables, Húrin cubre la retirada de Turgon, resiste solo y cae prisionero",
+        "fr": "À la Bataille des Larmes Innombrables, Húrin couvre la retraite de Turgon, puis lutte seul et est pris vivant",
+        "it": "Nella Battaglia delle Innumerevoli Lacrime Húrin copre la ritirata di Turgon, resiste solo ed è preso vivo",
+        "ja": "涙尽きざる合戦でフーリンがトゥアゴンの退却を守り、ただ一人戦い続けた末に生け捕りにされる",
+        "ko": "한없는 눈물의 전투에서 후린이 투르곤의 퇴각을 엄호하고 홀로 싸우다 생포된다",
+        "pt": "Na Batalha das Lágrimas Incontáveis, Húrin cobre a retirada de Turgon, segue lutando só e é capturado vivo",
+        "ru": "В Битве Бессчётных Слёз Хурин прикрывает отход Тургона, сражается дальше один, и его берут живым",
+        "tr": "Sayısız Gözyaşı Savaşı'nda Húrin, Turgon'un çekilişini korur, sonra tek başına savaşır ve sağ ele geçirilir",
+        "zh": "泪雨之战中，胡林掩护图尔巩撤退，独自奋战到最后，遭到生擒"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Húrin refuses to betray Gondolin, and Morgoth curses his family and sets him in a stone seat",
+        "de": "Húrin weigert sich, Gondolin zu verraten; Morgoth verflucht seine Sippe und setzt ihn auf einen Steinstuhl",
+        "es": "Húrin se niega a traicionar a Gondolin; Morgoth maldice a su familia y lo sienta en una silla de piedra",
+        "fr": "Húrin refuse de livrer Gondolin ; Morgoth maudit sa famille et l'assied sur un siège de pierre",
+        "it": "Húrin rifiuta di tradire Gondolin; Morgoth ne maledice la famiglia e lo pone su un seggio di pietra",
+        "ja": "フーリンがゴンドリンを売ることを拒み、モルゴスは一族に呪いをかけ、彼を石の椅子に据える",
+        "ko": "후린이 곤돌린을 배신하지 않자 모르고스가 그 일가를 저주하고 그를 돌의자에 앉힌다",
+        "pt": "Húrin se recusa a trair Gondolin, e Morgoth amaldiçoa a família dele e o põe num assento de pedra",
+        "ru": "Хурин отказывается выдать Гондолин; Моргот проклинает его семью, а самого сажает в каменное кресло",
+        "tr": "Húrin Gondolin'i ele vermez; Morgoth da ailesini lanetleyip onu taştan bir koltuğa oturtur",
+        "zh": "胡林拒不出卖刚多林，魔苟斯诅咒他的家人，并将他困在石椅上"
+      }
+    },
+    {
+      "when": "FA 500",
+      "text": {
+        "en": "Morgoth frees Húrin, whose cry before the silent cliffs betrays where Gondolin lies",
+        "de": "Morgoth lässt Húrin frei, dessen Ruf vor den schweigenden Felswänden verrät, wo Gondolin liegt",
+        "es": "Morgoth libera a Húrin, cuyo grito ante los riscos silenciosos delata dónde se encuentra Gondolin",
+        "fr": "Libéré par Morgoth, Húrin crie devant les falaises muettes et trahit ainsi l'emplacement de Gondolin",
+        "it": "Morgoth libera Húrin, che con il suo grido davanti alle rupi silenziose rivela dove si trova Gondolin",
+        "ja": "モルゴスに解放されたフーリンが沈黙の断崖に向かって叫び、ゴンドリンの在りかを漏らしてしまう",
+        "ko": "모르고스에게서 풀려난 후린이 말 없는 절벽 앞에서 외치는 바람에 곤돌린의 위치가 드러난다",
+        "pt": "Morgoth liberta Húrin, cujo grito diante dos penhascos silenciosos denuncia onde fica Gondolin",
+        "ru": "Моргот отпускает Хурина, и тот криком перед безмолвными скалами выдаёт, где лежит Гондолин",
+        "tr": "Morgoth, Húrin'i serbest bırakır; onun sessiz yarlar önündeki haykırışı Gondolin'in yerini ele verir",
+        "zh": "魔苟斯释放胡林，胡林对着沉寂的峭壁呼喊，暴露了刚多林的所在"
+      }
+    },
+    {
+      "text": {
+        "en": "Húrin finds Morwen at the stone of their dead children, and she dies holding his hand",
+        "de": "Húrin findet Morwen am Stein ihrer toten Kinder, und sie stirbt, seine Hand in ihrer",
+        "es": "Húrin encuentra a Morwen junto a la piedra de sus hijos muertos, y ella muere tomada de su mano",
+        "fr": "Húrin retrouve Morwen près de la pierre de leurs enfants morts, et elle s'éteint en lui tenant la main",
+        "it": "Húrin trova Morwen presso la pietra dei loro figli morti, e lei si spegne tenendogli la mano",
+        "ja": "フーリンが亡き子らの墓石のもとでモルウェンと再会し、彼女は夫の手を握ったまま息を引き取る",
+        "ko": "후린이 죽은 자식들의 비석 곁에서 모르웬을 찾고, 모르웬은 그의 손을 잡은 채 숨진다",
+        "pt": "Húrin encontra Morwen junto à pedra dos filhos mortos, e ela morre segurando a mão dele",
+        "ru": "Хурин находит Морвен у камня их погибших детей, и она умирает, держа его за руку",
+        "tr": "Húrin, Morwen'i ölen çocuklarının mezar taşı başında bulur; Morwen onun elini tutarak ölür",
+        "zh": "胡林在亡故儿女的墓石旁找到墨玟，她握着他的手离世"
+      }
+    },
+    {
+      "text": {
+        "en": "Húrin flings the necklace Nauglamír at Thingol's feet, but Melian opens his eyes to Morgoth's lies",
+        "de": "Húrin wirft Thingol das Halsband Nauglamír vor die Füße, doch Melian öffnet ihm die Augen für Morgoths Lügen",
+        "es": "Húrin arroja el collar Nauglamír a los pies de Thingol, pero Melian le hace ver las mentiras de Morgoth",
+        "fr": "Húrin jette le collier Nauglamír aux pieds de Thingol, mais Melian lui dévoile les mensonges de Morgoth",
+        "it": "Húrin getta la collana Nauglamír ai piedi di Thingol, ma Melian gli apre gli occhi sulle menzogne di Morgoth",
+        "ja": "フーリンがシンゴルの足もとに首飾りナウグラミーアを投げつけるが、メリアンにモルゴスの嘘を悟らされる",
+        "ko": "후린이 목걸이 나우글라미르를 싱골의 발치에 내던지지만, 멜리안이 모르고스의 거짓을 깨우쳐 준다",
+        "pt": "Húrin atira o colar Nauglamír aos pés de Thingol, mas Melian lhe abre os olhos para as mentiras de Morgoth",
+        "ru": "Хурин швыряет к ногам Тингола ожерелье Наугламир, но Мелиан открывает ему глаза на ложь Моргота",
+        "tr": "Húrin, Nauglamír gerdanlığını Thingol'ün ayaklarına fırlatır, ama Melian ona Morgoth'un yalanlarını gösterir",
+        "zh": "胡林将项链瑙格拉弥尔掷在辛葛脚下，美丽安则使他看清魔苟斯的谎言"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "hurin",
+      "occasion": {
+        "en": "to Gothmog's trolls, in the last stand of the Battle of Unnumbered Tears",
+        "de": "zu Gothmogs Trollen, im letzten Gefecht der Schlacht der Ungezählten Tränen",
+        "es": "a los trolls de Gothmog, en la última resistencia de las Lágrimas Innumerables",
+        "fr": "aux Trolls de Gothmog, dans son dernier combat aux Larmes Innombrables",
+        "it": "ai Troll di Gothmog, nell’ultima resistenza durante le Innumerevoli Lacrime",
+        "ja": "ゴスモグのトロルたちに、涙尽きざる合戦の最後の抵抗で",
+        "ko": "한없는 눈물의 전투 최후의 항전에서, 고스모그의 트롤들에게",
+        "pt": "aos trolls de Gothmog, na resistência final da Batalha das Lágrimas Incontáveis",
+        "ru": "троллям Готмога, в последней схватке Битвы Бессчётных Слёз",
+        "tr": "Gothmog'un trollerine, Sayısız Gözyaşı Savaşı'ndaki son direnişinde",
+        "zh": "泪雨之战的最后死守中，对勾斯魔格的食人妖"
+      }
+    }
+  ]
+}

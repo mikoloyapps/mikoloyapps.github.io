@@ -1,0 +1,214 @@
+{
+  "sentence": {
+    "en": "In Edoras, Rohan's timber-built capital, a straw roof shines like gold above a throne lost once to a conqueror and once to an adviser's whispers.",
+    "de": "In Edoras, Rohans aus Holz erbauter Hauptstadt, glänzt ein Strohdach wie Gold über einem Thron, der einmal an einen Eroberer und einmal an die Einflüsterungen eines Ratgebers verloren ging.",
+    "es": "En Edoras, la capital de madera de Rohan, un techo de paja brilla como el oro sobre un trono perdido una vez ante un conquistador y otra por los susurros de un consejero.",
+    "fr": "À Edoras, capitale du Rohan bâtie en bois, un toit de chaume brille comme l'or au-dessus d'un trône perdu deux fois : l'une face à un conquérant, l'autre sous les murmures d'un conseiller.",
+    "it": "A Edoras, la capitale di Rohan costruita in legno, un tetto di paglia splende come oro su un trono perduto una volta per mano di un conquistatore e una per i sussurri di un consigliere.",
+    "ja": "木造りのローハンの都エドラスでは、黄金さながらに輝く藁葺き屋根の下、玉座が一度は征服者に、一度は相談役の囁きに奪われた。",
+    "ko": "나무로 지은 로한의 수도 에도라스에는 황금처럼 빛나는 짚 지붕 아래, 한 번은 정복자에게, 또 한 번은 조언자의 속삭임에 넘어갔던 왕좌가 있다.",
+    "pt": "Em Edoras, a capital de Rohan erguida em madeira, um telhado de palha brilha como ouro sobre um trono perdido uma vez para um conquistador e outra para os sussurros de um conselheiro.",
+    "ru": "В Эдорасе, деревянной столице Рохана, соломенная кровля сияет золотом над троном, который был утрачен дважды: сперва его отнял завоеватель, потом — нашёптывания советника.",
+    "tr": "Rohan'ın ahşaptan kurulu başkenti Edoras'ta, altın gibi parlayan saman çatının altında, önce bir fatihe, sonra bir danışmanın fısıltılarına kaptırılmış bir taht durur.",
+    "zh": "洛汗的都城埃多拉斯以木材筑成，茅草屋顶灿然如金，其下的王座曾两度失落：一次败给征服者，一次败给谋臣的低语。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Green hill at the mouth of Harrowdale",
+        "de": "Grüner Hügel am Ausgang des Hargtals",
+        "es": "Loma verde en la boca del Valle Sagrado",
+        "fr": "Colline verte à l'entrée de Harrowdale",
+        "it": "Verde colle all'imbocco di Clivovalle",
+        "ja": "馬鍬谷の入口にある緑の丘",
+        "ko": "검산골 어귀의 푸른 언덕",
+        "pt": "Colina verde na entrada do Vale Harg",
+        "ru": "Зелёный холм у входа в Харроудейл",
+        "tr": "Harrowdale'in ağzında yeşil bir tepe",
+        "zh": "祠边谷谷口的青翠山丘"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Meduseld, the Golden Hall",
+        "de": "Meduseld, die Goldene Halle",
+        "es": "Meduseld, el Castillo de Oro",
+        "fr": "Meduseld, le Château d'Or",
+        "it": "Meduseld, il Palazzo d'Oro",
+        "ja": "黄金館メドゥセルド",
+        "ko": "황금궁전 메두셀드",
+        "pt": "Meduseld, o Palácio Dourado",
+        "ru": "Медусельд, Золотой чертог",
+        "tr": "Meduseld, Altın Konak",
+        "zh": "金殿美杜塞尔德"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "The kings of Rohan, Théoden among them",
+        "de": "Die Könige von Rohan, darunter Théoden",
+        "es": "Los reyes de Rohan, entre ellos Théoden",
+        "fr": "Les rois du Rohan, dont Théoden",
+        "it": "I re di Rohan, tra cui Théoden",
+        "ja": "セオデンをはじめとするローハン諸王",
+        "ko": "세오덴을 비롯한 로한의 왕들",
+        "pt": "Os reis de Rohan, entre eles Théoden",
+        "ru": "Короли Рохана, в их числе Теоден",
+        "tr": "Théoden ve diğer Rohan kralları",
+        "zh": "洛汗诸王，希奥顿为其中之一"
+      },
+      "wiki": "theoden"
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Brego, son of Eorl the Young",
+        "de": "Brego, Sohn Eorls des Jungen",
+        "es": "Brego, hijo de Eorl el Joven",
+        "fr": "Brego, fils d'Eorl le Jeune",
+        "it": "Brego, figlio di Eorl il Giovane",
+        "ja": "青年王エオルの子ブレゴ",
+        "ko": "청년왕 에오를의 아들 브레고",
+        "pt": "Brego, filho de Eorl, o Jovem",
+        "ru": "Брего, сын Эорла Юного",
+        "tr": "Genç Eorl'un oğlu Brego",
+        "zh": "布雷戈，年少的埃奥尔之子"
+      }
+    },
+    {
+      "label": "fell",
+      "text": {
+        "en": "To Wulf and his Dunlendings, TA 2758",
+        "de": "2758 D. Z., an Wulf und seine Dunländer",
+        "es": "Ante Wulf y sus dunlendinos, 2758 T. E.",
+        "fr": "Wulf et ses Dunlendings, T.A. 2758",
+        "it": "Wulf e i suoi Dunlandiani, 2758 T.E.",
+        "ja": "第三紀2758年（ウルフ率いる褐色人）",
+        "ko": "제3시대 2758년, 울프와 던랜드인",
+        "pt": "2758 T.E., ante Wulf e os terrapardenses",
+        "ru": "Вульф с дунландцами, 2758 г. Т. Э.",
+        "tr": "Wulf ve Dunlandlıları, Ü.Ç. 2758",
+        "zh": "第三纪元2758年，伍尔夫率黑蛮地人攻占"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2569",
+      "text": {
+        "en": "Brego completes Meduseld, and at the feast his son Baldor vows to walk the Paths of the Dead",
+        "de": "Brego vollendet Meduseld; beim Festmahl gelobt sein Sohn Baldor, die Pfade der Toten zu beschreiten",
+        "es": "Brego termina Meduseld, y en el banquete su hijo Baldor jura recorrer los Senderos de los Muertos",
+        "fr": "Brego achève Meduseld et, au festin, son fils Baldor fait vœu de parcourir les Chemins des Morts",
+        "it": "Brego completa Meduseld e al banchetto suo figlio Baldor giura di percorrere i Sentieri dei Morti",
+        "ja": "ブレゴがメドゥセルドを完成させ、その祝宴で息子バルドールが死者の道を行くと誓う",
+        "ko": "브레고가 메두셀드를 완공하고, 축하연에서 아들 발도르가 사자의 길을 걷겠다고 맹세한다",
+        "pt": "Brego conclui Meduseld e, no banquete, seu filho Baldor jura percorrer as Sendas dos Mortos",
+        "ru": "Брего завершает постройку Медусельда, и на пиру его сын Балдор клянётся пройти Тропой Мёртвых",
+        "tr": "Brego Meduseld'i tamamlar; şölende oğlu Baldor, Ölülerin Yolları'nda yürüyeceğine ant içer",
+        "zh": "布雷戈建成美杜塞尔德，其子巴尔多在庆宴上立誓要踏上亡者之路"
+      }
+    },
+    {
+      "when": "TA 2758",
+      "text": {
+        "en": "Helm's son Haleth falls defending the doors of Meduseld, and Wulf takes the throne of Rohan",
+        "de": "Helms Sohn Haleth fällt bei der Verteidigung der Tore von Meduseld, und Wulf besteigt Rohans Thron",
+        "es": "Haleth, hijo de Helm, cae defendiendo las puertas de Meduseld, y Wulf se apodera del trono de Rohan",
+        "fr": "Haleth, fils de Helm, tombe en défendant les portes de Meduseld, et Wulf s'empare du trône du Rohan",
+        "it": "Haleth, figlio di Helm, cade difendendo le porte di Meduseld e Wulf s'impadronisce del trono di Rohan",
+        "ja": "ヘルムの子ハレスがメドゥセルドの扉を守って討ち死にし、ウルフがローハンの王位を奪う",
+        "ko": "헬름의 아들 할레스가 메두셀드의 문을 지키다 쓰러지고, 울프가 로한의 왕좌를 차지한다",
+        "pt": "Haleth, filho de Helm, tomba defendendo as portas de Meduseld, e Wulf toma o trono de Rohan",
+        "ru": "Халет, сын Хельма, гибнет, защищая двери Медусельда, и Вульф захватывает трон Рохана",
+        "tr": "Miğfer'in oğlu Haleth, Meduseld'in kapılarını savunurken can verir; Rohan tahtına Wulf oturur",
+        "zh": "海尔姆之子哈烈斯为守卫美杜塞尔德的大门战死，伍尔夫夺取洛汗王位"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "Fréaláf comes down from Dunharrow after the Long Winter and kills Wulf in the Golden Hall",
+        "de": "Fréaláf kommt nach dem Langen Winter von Dunharg herab und tötet Wulf in der Goldenen Halle",
+        "es": "Fréaláf baja del Sagrario tras el Largo Invierno y mata a Wulf en el Castillo de Oro",
+        "fr": "Après le Long Hiver, Fréaláf descend de Dunharrow et tue Wulf dans le Château d'Or",
+        "it": "Dopo il Lungo Inverno Fréaláf scende da Dunclivo e uccide Wulf nel Palazzo d'Oro",
+        "ja": "長い冬が明け、フレアラフが馬鍬砦から下って黄金館でウルフを討つ",
+        "ko": "긴 겨울이 지난 뒤 프레알라프가 검산오름에서 내려와 황금궁전에서 울프를 죽인다",
+        "pt": "Fréaláf desce do Templo da Colina após o Inverno Longo e mata Wulf no Palácio Dourado",
+        "ru": "После Долгой зимы Фреалаф спускается из Дунхарроу и убивает Вульфа в Золотом чертоге",
+        "tr": "Fréaláf, Uzun Kış'ın ardından Dunharrow'dan iner ve Wulf'u Altın Konak'ta öldürür",
+        "zh": "漫长冬季过后，弗雷亚拉夫从黑蛮祠下山，在金殿中杀死伍尔夫"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf frees King Théoden from Gríma Wormtongue's hold, and the king rides to war the same day",
+        "de": "Gandalf befreit Théoden aus Gríma Schlangenzunges Bann, und der König reitet noch am selben Tag in den Krieg",
+        "es": "Gandalf libra a Théoden del dominio de Gríma Lengua de Serpiente, y el rey parte a la guerra ese mismo día",
+        "fr": "Gandalf délivre le roi Théoden de l'emprise de Gríma Langue de Serpent, et le roi part en guerre le jour même",
+        "it": "Gandalf libera re Théoden dal giogo di Gríma Vermilinguo e il re parte per la guerra il giorno stesso",
+        "ja": "ガンダルフがセオデン王を蛇の舌グリマの支配から解き放ち、王はその日のうちに出陣する",
+        "ko": "간달프가 세오덴 왕을 뱀혓바닥 그리마의 손아귀에서 구해 내고, 왕은 그날로 출정한다",
+        "pt": "Gandalf livra o Rei Théoden do domínio de Gríma Língua de Cobra, e o rei parte para a guerra no mesmo dia",
+        "ru": "Гэндальф избавляет короля Теодена от власти Гримы Гнилоуста, и в тот же день король выступает на войну",
+        "tr": "Gandalf, Kral Théoden'i Gríma Solucandil'in pençesinden kurtarır; kral aynı gün savaşa gider",
+        "zh": "甘道夫使希奥顿王摆脱格里马·佞舌的控制，国王当天便策马出征"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden is laid in his mound outside Edoras, and the Rohirrim drink to Éomer as their new king",
+        "de": "Théoden wird in seinem Hügelgrab vor Edoras beigesetzt, und die Rohirrim trinken auf Éomer, ihren neuen König",
+        "es": "Théoden es sepultado en su túmulo a las afueras de Edoras, y los Rohirrim brindan por Éomer, su nuevo rey",
+        "fr": "Théoden est couché dans son tertre devant Edoras, et les Rohirrim boivent à Éomer, leur nouveau roi",
+        "it": "Théoden è deposto nel suo tumulo fuori Edoras e i Rohirrim brindano a Éomer, loro nuovo re",
+        "ja": "セオデンがエドラス郊外の塚に葬られ、ロヒアリムが新王エオメルに杯を捧げる",
+        "ko": "세오덴이 에도라스 밖 봉분에 안장되고, 로히림은 새 왕 에오메르를 위해 잔을 든다",
+        "pt": "Théoden é sepultado sob um monte de terra junto a Edoras, e os Rohirrim brindam a Éomer, seu novo rei",
+        "ru": "Теодена хоронят в кургане близ Эдораса, и рохиррим пьют за Эомера, своего нового короля",
+        "tr": "Théoden Edoras'ın dışındaki höyüğüne gömülür, Rohirrim yeni kralı Éomer'in şerefine kadeh kaldırır",
+        "zh": "希奥顿葬入埃多拉斯城外的坟冢，洛希尔人举杯向新王伊奥梅尔致敬"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Elrond and Arwen go up alone into the hills near Edoras before their final parting",
+        "de": "Elrond und Arwen steigen vor ihrem letzten Abschied allein in die Hügel bei Edoras hinauf",
+        "es": "Elrond y Arwen suben solos a las colinas cercanas a Edoras antes de su despedida definitiva",
+        "fr": "Elrond et Arwen montent seuls dans les collines près d'Edoras avant leur ultime séparation",
+        "it": "Elrond e Arwen salgono da soli sui colli vicino a Edoras prima dell'addio definitivo",
+        "ja": "エルロンドとアルウェンが、最後の別れを前に二人きりでエドラス近くの山中へ登っていく",
+        "ko": "엘론드와 아르웬이 마지막 작별을 앞두고 단둘이 에도라스 인근 언덕으로 올라간다",
+        "pt": "Elrond e Arwen sobem sozinhos às colinas perto de Edoras antes da despedida final",
+        "ru": "Элронд и Арвен вдвоём уходят в холмы близ Эдораса перед последним расставанием",
+        "tr": "Elrond ile Arwen, son vedalarından önce Edoras yakınlarındaki tepelere baş başa çıkar",
+        "zh": "埃尔隆德与阿尔玟在最终诀别之前，两人单独走进埃多拉斯附近的山中"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "legolas",
+      "occasion": {
+        "en": "to Gandalf, Aragorn and Gimli, on first seeing Meduseld from afar at sunrise",
+        "de": "zu Gandalf, Aragorn und Gimli, als bei Sonnenaufgang fern Meduseld auftaucht",
+        "es": "a Gandalf, Aragorn y Gimli, al divisar Meduseld por primera vez, al amanecer",
+        "fr": "à Gandalf, Aragorn et Gimli, en découvrant Meduseld au loin au soleil levant",
+        "it": "a Gandalf, Aragorn e Gimli, alla prima vista di Meduseld, da lontano, all'alba",
+        "ja": "日の出に遠くメドゥセルドを初めて望み、ガンダルフ、アラゴルン、ギムリに",
+        "ko": "해 뜰 녘 멀리 메두셀드를 처음 보고, 간달프와 아라고른, 김리에게",
+        "pt": "a Gandalf, Aragorn e Gimli, ao avistar Meduseld pela primeira vez, ao amanhecer",
+        "ru": "Гэндальфу, Арагорну и Гимли, впервые завидев вдали Медусельд на восходе",
+        "tr": "gün doğarken Meduseld'i ilk kez uzaktan görünce Gandalf, Aragorn ve Gimli'ye",
+        "zh": "日出时分初次远望美杜塞尔德，对甘道夫、阿拉贡和吉姆利说"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](edoras/1.jpg)
+![Ak Dağlar'ın eteğinde Edoras ve Altın Konak](edoras/1.jpg)
 
 > *"Işıltısı bu toprakların ta uzaklarına kadar vuruyor."*
 >> \- Legolas'tan Gandalf, Aragorn ve Gimli'ye, İki Kule

@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "To win the Elf Lúthien, the mortal outlaw Beren cut a jewel from Morgoth's crown, lost his hand and his life, and came back from the dead.",
+    "de": "Um die Elbin Lúthien zu gewinnen, schnitt der sterbliche Geächtete Beren ein Juwel aus Morgoths Krone, verlor die Hand und das Leben und kehrte von den Toten zurück.",
+    "es": "Por ganar a la elfa Lúthien, el proscrito mortal Beren arrancó una joya de la corona de Morgoth, perdió la mano y la vida, y regresó de entre los muertos.",
+    "fr": "Pour conquérir l'Elfe Lúthien, Beren, un mortel hors-la-loi, détacha un joyau de la couronne de Morgoth, y perdit la main et la vie, et revint d'entre les morts.",
+    "it": "Per conquistare l'Elfa Lúthien, Beren, mortale e fuorilegge, staccò un gioiello dalla corona di Morgoth, perse la mano e la vita, e tornò dal regno dei morti.",
+    "ja": "エルフのルーシエンを得るため、定命の人間でお尋ね者のベレンは、モルゴスの王冠から宝玉を切り取り、片手と命を失い、そして死者の中から帰ってきた。",
+    "ko": "필멸의 무법자 베렌은 요정 루시엔을 얻으려고 모르고스의 왕관에서 보석을 떼어 냈고, 한 손과 목숨을 잃었다가 죽음에서 돌아왔다.",
+    "pt": "Para conquistar a elfa Lúthien, Beren, mortal e proscrito, arrancou uma joia da coroa de Morgoth, perdeu a mão e a vida e voltou dos mortos.",
+    "ru": "Чтобы добиться эльфийки Лутиэн, смертный изгой Берен вырезал самоцвет из короны Моргота, потерял руку и жизнь — и вернулся из мёртвых.",
+    "tr": "Ölümlü kanun kaçağı Beren, elf Lúthien'e kavuşmak için Morgoth'un tacından bir mücevher söktü, elini ve canını yitirdi, sonra ölümden döndü.",
+    "zh": "为了赢得精灵露西恩，凡人逃亡者贝伦从魔苟斯的王冠上撬下一颗宝石，为此失去了一只手，也丢了性命，却又死而复生。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Mortal Man of the House of Bëor",
+        "de": "Sterblicher Mensch aus dem Haus Beors",
+        "es": "Hombre mortal de la Casa de Bëor",
+        "fr": "Homme mortel de la Maison de Bëor",
+        "it": "Uomo mortale della Casa di Bëor",
+        "ja": "ベオル家の定命の人間",
+        "ko": "베오르 가문의 필멸의 인간",
+        "pt": "Homem mortal da Casa de Bëor",
+        "ru": "Смертный человек из Дома Беора",
+        "tr": "Bëor Hanedanı'ndan ölümlü bir insan",
+        "zh": "凡人，出身贝奥家族"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Taking a Silmaril from Morgoth's crown",
+        "de": "Raub eines Silmaril aus Morgoths Krone",
+        "es": "Arrebatar un Silmaril a Morgoth",
+        "fr": "Silmaril pris à la couronne de Morgoth",
+        "it": "Un Silmaril tolto alla corona di Morgoth",
+        "ja": "モルゴスの王冠からシルマリルを奪取",
+        "ko": "모르고스 왕관의 실마릴을 탈취",
+        "pt": "Tirar uma Silmaril da coroa de Morgoth",
+        "ru": "Добыл Сильмарилл из короны Моргота",
+        "tr": "Morgoth'un tacından bir Silmaril alması",
+        "zh": "从魔苟斯的王冠上夺得精灵宝钻"
+      },
+      "wiki": "silmarils"
+    },
+    {
+      "label": "spouse",
+      "wiki": "luthien"
+    },
+    {
+      "label": "son",
+      "wiki": "dior"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Died twice, the last time about FA 503",
+        "de": "Starb zweimal, zuletzt um 503 E. Z.",
+        "es": "Murió dos veces, la última hacia 503 P. E.",
+        "fr": "Deux morts, la dernière vers P.A. 503",
+        "it": "Morto due volte, l'ultima ca. 503 P.E.",
+        "ja": "二度の死、最後は第一紀503年頃",
+        "ko": "제1시대 503년경 두 번째 죽음",
+        "pt": "Morreu duas vezes, a última c. 503 P.E.",
+        "ru": "Умер дважды, второй раз ок. 503 г. П. Э.",
+        "tr": "İki kez öldü; ikincisi B.Ç. 503 civarı",
+        "zh": "两度死去，末次约在第一纪元503年"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Beren stays to fight beside his father Barahir when Morgoth's forces overrun Dorthonion",
+        "de": "Als Morgoths Heere Dorthonion überrennen, bleibt Beren und kämpft an der Seite seines Vaters Barahir",
+        "es": "Beren se queda a luchar junto a su padre Barahir cuando las huestes de Morgoth invaden Dorthonion",
+        "fr": "Beren reste combattre aux côtés de son père Barahir quand les armées de Morgoth envahissent le Dorthonion",
+        "it": "Beren resta a combattere accanto al padre Barahir quando le forze di Morgoth invadono il Dorthonion",
+        "ja": "モルゴスの軍勢がドルソニオンを席巻するなか、ベレンは父バラヒアのもとに残って戦う",
+        "ko": "모르고스의 군대가 도르소니온을 휩쓸 때 베렌은 남아 아버지 바라히르 곁에서 싸운다",
+        "pt": "Beren fica para lutar ao lado do pai, Barahir, quando as forças de Morgoth tomam Dorthonion",
+        "ru": "Берен остаётся сражаться рядом с отцом Барахиром, когда войска Моргота захватывают Дортонион",
+        "tr": "Morgoth'un kuvvetleri Dorthonion'u istila edince Beren, babası Barahir'in yanında kalıp savaşır",
+        "zh": "魔苟斯的大军攻占多松尼安，贝伦留下来与父亲巴拉希尔并肩作战"
+      }
+    },
+    {
+      "when": "FA 460",
+      "text": {
+        "en": "Beren finds his father slain, kills the Orc captain and wins back the ring of Barahir",
+        "de": "Beren findet seinen Vater erschlagen, tötet den Orkhauptmann und gewinnt Barahirs Ring zurück",
+        "es": "Beren halla muerto a su padre, mata al capitán de los orcos y recupera el Anillo de Barahir",
+        "fr": "Beren trouve son père massacré, tue le capitaine des Orques et reprend l'Anneau de Barahir",
+        "it": "Beren trova il padre assassinato, uccide il capitano degli Orchi e riconquista l'Anello di Barahir",
+        "ja": "ベレンが討たれた父を見つけ、オークの隊長を殺してバラヒアの指輪を取り戻す",
+        "ko": "베렌이 살해된 아버지를 발견하고, 오르크 대장을 죽여 바라히르의 반지를 되찾는다",
+        "pt": "Beren encontra o pai morto, mata o capitão dos orcs e recupera o Anel de Barahir",
+        "ru": "Берен находит отца мёртвым, убивает главаря орков и отвоёвывает Кольцо Барахира",
+        "tr": "Beren babasını öldürülmüş bulur, ork reisini öldürür ve Barahir'in Yüzüğü'nü geri alır",
+        "zh": "贝伦发现父亲遇害，便杀死奥克头目，夺回巴拉希尔之戒"
+      }
+    },
+    {
+      "when": "FA 464",
+      "text": {
+        "en": "Beren sees Lúthien dancing in the forest of Doriath and is struck dumb",
+        "de": "Beren sieht Lúthien im Wald von Doriath tanzen, und es verschlägt ihm die Sprache",
+        "es": "Beren ve a Lúthien bailar en el bosque de Doriath y se queda sin habla",
+        "fr": "Beren voit Lúthien danser dans la forêt de Doriath et en reste muet",
+        "it": "Beren vede Lúthien danzare nella foresta del Doriath e ammutolisce",
+        "ja": "ベレンがドリアスの森で踊るルーシエンを目にし、言葉を失う",
+        "ko": "베렌이 도리아스 숲에서 춤추는 루시엔을 보고 말을 잃는다",
+        "pt": "Beren vê Lúthien dançar na floresta de Doriath e fica sem fala",
+        "ru": "Берен видит, как Лутиэн танцует в лесу Дориата, и теряет дар речи",
+        "tr": "Beren, Doriath ormanında dans eden Lúthien'i görür ve dili tutulur",
+        "zh": "贝伦在多瑞亚斯的森林中看见露西恩起舞，一时失语"
+      }
+    },
+    {
+      "text": {
+        "en": "King Thingol demands a Silmaril from Beren as the price for his daughter Lúthien",
+        "de": "König Thingol fordert von Beren einen Silmaril als Preis für seine Tochter Lúthien",
+        "es": "El rey Thingol exige a Beren un Silmaril como precio por la mano de su hija Lúthien",
+        "fr": "Le roi Thingol exige de Beren un Silmaril pour prix de la main de sa fille Lúthien",
+        "it": "Re Thingol esige da Beren un Silmaril come prezzo per la mano della figlia Lúthien",
+        "ja": "シンゴル王が、娘ルーシエンを与える代償としてベレンにシルマリルを要求する",
+        "ko": "싱골 왕이 딸 루시엔을 주는 대가로 베렌에게 실마릴을 요구한다",
+        "pt": "O Rei Thingol exige de Beren uma Silmaril como preço pela mão da filha, Lúthien",
+        "ru": "Король Тингол требует от Берена Сильмарилл как выкуп за свою дочь Лутиэн",
+        "tr": "Kral Thingol, kızı Lúthien'e karşılık Beren'den bir Silmaril ister",
+        "zh": "辛葛王要贝伦拿一颗精灵宝钻来，作为迎娶他女儿露西恩的代价"
+      }
+    },
+    {
+      "when": "FA 465",
+      "text": {
+        "en": "Finrod dies in Sauron's pit after killing the werewolf that comes for Beren",
+        "de": "Finrod stirbt in Saurons Verlies, nachdem er den Werwolf getötet hat, der Beren holen will",
+        "es": "Finrod muere en el foso de Sauron tras matar al licántropo que viene a por Beren",
+        "fr": "Finrod meurt dans la fosse de Sauron après avoir tué le loup-garou venu dévorer Beren",
+        "it": "Finrod muore nella fossa di Sauron dopo aver ucciso il Lupo Mannaro venuto per Beren",
+        "ja": "フィンロドが、ベレンを襲う巨狼を倒したのち、サウロンの地下牢で息絶える",
+        "ko": "핀로드가 베렌을 노리고 온 늑대인간을 죽인 뒤 사우론의 구덩이에서 숨을 거둔다",
+        "pt": "Finrod morre no fosso de Sauron após matar o lobisomem que viera atacar Beren",
+        "ru": "Финрод гибнет в подземелье Саурона, убив волколака, который пришёл за Береном",
+        "tr": "Finrod, Sauron'un zindanında Beren'e saldıran kurtadamı öldürür, ardından kendisi de can verir",
+        "zh": "芬罗德在索隆的地牢中杀死扑向贝伦的妖狼，自己也伤重而死"
+      }
+    },
+    {
+      "text": {
+        "en": "Beren cuts a Silmaril from Morgoth's crown, but the wolf Carcharoth bites off the hand that holds it",
+        "de": "Beren schneidet einen Silmaril aus Morgoths Krone, doch der Wolf Carcharoth beißt die Hand ab, die ihn hält",
+        "es": "Beren arranca un Silmaril de la corona de Morgoth, pero el lobo Carcharoth le devora la mano que lo sostiene",
+        "fr": "Beren détache un Silmaril de la couronne de Morgoth, mais le loup Carcharoth tranche la main qui le tient",
+        "it": "Beren stacca un Silmaril dalla corona di Morgoth, ma il lupo Carcharoth gli mozza la mano che lo stringe",
+        "ja": "ベレンがモルゴスの王冠からシルマリルを切り取るが、それを握った手を狼カルハロスに食いちぎられる",
+        "ko": "베렌이 모르고스의 왕관에서 실마릴을 떼어 내지만, 늑대 카르카로스가 그것을 쥔 손을 물어 끊는다",
+        "pt": "Beren corta uma Silmaril da coroa de Morgoth, mas o lobo Carcharoth arranca numa dentada a mão que a segura",
+        "ru": "Берен вырезает Сильмарилл из короны Моргота, но волк Кархарот откусывает ему руку с камнем",
+        "tr": "Beren Morgoth'un tacından bir Silmaril söker, ama kurt Carcharoth onu tutan elini ısırıp koparır",
+        "zh": "贝伦从魔苟斯的王冠上撬下一颗精灵宝钻，握着宝钻的手却被巨狼卡哈洛斯咬断"
+      }
+    },
+    {
+      "text": {
+        "en": "Beren shields Thingol from Carcharoth and dies after handing him the Silmaril",
+        "de": "Beren schirmt Thingol gegen Carcharoth ab, übergibt dem König den Silmaril und stirbt",
+        "es": "Beren protege a Thingol de Carcharoth y muere tras entregarle el Silmaril",
+        "fr": "Beren protège Thingol de Carcharoth et meurt après avoir remis le Silmaril au roi",
+        "it": "Beren fa scudo a Thingol contro Carcharoth e muore dopo aver consegnato al re il Silmaril",
+        "ja": "ベレンがカルハロスからシンゴルをかばい、シルマリルを手渡して息を引き取る",
+        "ko": "베렌이 카르카로스를 막아서서 싱골을 지키고, 그에게 실마릴을 건넨 뒤 숨진다",
+        "pt": "Beren protege Thingol de Carcharoth e morre depois de lhe entregar a Silmaril",
+        "ru": "Берен заслоняет Тингола от Кархарота и умирает, вручив королю Сильмарилл",
+        "tr": "Beren, Thingol'ü Carcharoth'tan korur ve Silmaril'i ona teslim ettikten sonra ölür",
+        "zh": "贝伦挺身为辛葛挡住卡哈洛斯，将精灵宝钻交给他后死去"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien's song moves Mandos, keeper of the dead, and she returns with Beren for a second life",
+        "de": "Lúthiens Lied rührt Mandos, den Hüter der Toten, und sie kehrt mit Beren in ein zweites Leben zurück",
+        "es": "El canto de Lúthien conmueve a Mandos, guardián de los muertos, y ella vuelve con Beren a una segunda vida",
+        "fr": "Le chant de Lúthien émeut Mandos, gardien des morts, et elle revient avec Beren pour une seconde vie",
+        "it": "Il canto di Lúthien commuove Mandos, custode dei morti, e lei torna con Beren per una seconda vita",
+        "ja": "ルーシエンの歌が死者を司るマンドスの心を動かし、彼女はベレンとともに二度目の生へ戻る",
+        "ko": "루시엔의 노래가 사자들의 수호자 만도스를 움직여, 그녀는 베렌과 함께 돌아와 두 번째 삶을 산다",
+        "pt": "O canto de Lúthien comove Mandos, guardião dos mortos, e ela volta com Beren para uma segunda vida",
+        "ru": "Песнь Лутиэн трогает Мандоса, хранителя мёртвых, и она возвращается с Береном ради второй жизни",
+        "tr": "Lúthien'in şarkısı ölülerin bekçisi Mandos'u duygulandırır; Lúthien, Beren'le ikinci bir hayata döner",
+        "zh": "露西恩的歌声打动了亡者的看守者曼督斯，她与贝伦一同重返人世，开始第二次生命"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "beren",
+      "occasion": {
+        "en": "to King Thingol in Menegroth, on his return from Angband",
+        "de": "zu König Thingol in Menegroth, bei der Rückkehr aus Angband",
+        "es": "al rey Thingol en Menegroth, a su regreso de Angband",
+        "fr": "au roi Thingol, à Menegroth, à son retour d'Angband",
+        "it": "a re Thingol, a Menegroth, al ritorno da Angband",
+        "ja": "アングバンドから戻り、メネグロスでシンゴル王に",
+        "ko": "앙반드에서 돌아와 메네그로스에서 싱골 왕에게",
+        "pt": "ao Rei Thingol em Menegroth, ao retornar de Angband",
+        "ru": "королю Тинголу в Менегроте, по возвращении из Ангбанда",
+        "tr": "Angband'dan dönüşünde, Menegroth'ta Kral Thingol'e",
+        "zh": "从安格班归来后，在明霓国斯对辛葛王所说"
+      }
+    }
+  ]
+}

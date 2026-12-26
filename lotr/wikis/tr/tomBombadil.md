@@ -1,4 +1,4 @@
-![](tomBombadil/1.jpg)
+![Tom Bombadil, Rhûn'un kurak topraklarında (dizi)](tomBombadil/1.jpg)
 
 > *"Tom ilk yağmur damlasını ve ilk meşe palamudunu hatırlar."*
 >> \- Tom Bombadil, Yüzük Kardeşliği'nde, kendi evinde Frodo ile arkadaşlarına
@@ -73,7 +73,7 @@
 
 ## **Şapka, sakal ve sarı çizmeler**
 
-![](tomBombadil/7.jpg)
+![Altınyemiş, Tom Bombadil'i sakalından tutup suya çekerken](tomBombadil/7.jpg)
 
 #### Mavi ceketi ve sarı çizmeleriyle Tom
 

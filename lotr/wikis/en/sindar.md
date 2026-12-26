@@ -1,4 +1,4 @@
-![](sindar/1.jpg)
+![Thingol and Melian enthroned among their court in Menegroth](sindar/1.jpg)
 
 <53>The **Sindar** (Q.: "Grey Ones"), singular **Sinda**, also known as the **Grey-elves**, were a sub-group of the Telerin Elves, who chose to stay in Beleriand and thus did not complete the Great Journey to Aman. These Elves were likely considered "grey" by the Ñoldorin Exiles because they were neither Elves of the Light, having never set foot in the Undying Lands, nor Avari, or the Elves of Darkness, since they had set out on the journey and therefore counted among the Eldar. Eventually, the Sindar were reconsidered as Úmanyar, or the Elves of the Twilight, along with their Nandorin brethren, some of whom became the Laiquendi of Ossiriand.
 

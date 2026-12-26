@@ -1,4 +1,4 @@
-![](mordor/4.jpg)
+![Barad-dûr con l'Occhio di Sauron accanto a Monte Fato in eruzione (film)](mordor/4.jpg)
 
 > *"Barad-dûr, la Fortezza di Sauron. Ogni speranza lo abbandonò."*
 >> \- Il narratore, sulla visione di Frodo da Amon Hen, in La Compagnia dell'Anello
@@ -73,7 +73,7 @@
 
 <53>In alto nella fortezza si apriva la Finestra dell'Occhio, rivolta verso la porta nel Monte Fato. Nel libro l'Occhio è l'emblema di Sauron, portato dai suoi Orchi, e anche la sua volontà che scruta e cerca. Frodo la avverte su Amon Hen, quando si infila l'Anello e qualcosa nella torre si desta e si protende verso di lui. Sauron, dal canto suo, ha un corpo. Gollum, che lo aveva incontrato, ricorda che la Mano Nera ha solo quattro dita: la ferita infertagli da Isildur, dunque, non fu mai risanata.
 
-![](pippin/5.jpg)
+![Saruman protende la mano sul palantír in cui arde l'Occhio di Sauron (film)](pippin/5.jpg)
 
 #### Il palantír, attraverso il quale Sauron parlava dalla sua torre (film)
 

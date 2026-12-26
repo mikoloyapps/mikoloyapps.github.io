@@ -1,4 +1,4 @@
-![](hobbits/1.jpg)
+![Les quatre Hobbits dans la Moria ; Dard, l'épée de Frodon, luit en bleu (film)](hobbits/1.jpg)
 
 > *« Les Hobbits sont vraiment des créatures étonnantes, comme je l'ai déjà dit. »*
 >> \- Gandalf, à Frodon, à Cul-de-Sac, dans La Communauté de l'Anneau
@@ -24,7 +24,7 @@
 
 ## **Un pays à eux**
 
-![](theShire/1.jpg)
+![La Colline à Hobbitebourg, et Cul-de-Sac sous l'arbre du sommet (décor de film)](theShire/1.jpg)
 
 #### Collines vertes et portes rondes à Hobbitebourg
 

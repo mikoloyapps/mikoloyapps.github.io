@@ -1,4 +1,4 @@
-![](beren/1.jpg)
+![Beren et Lúthien devant le roi Thingol à Menegroth](beren/1.jpg)
 
 > *« C'est accompli. À cette heure même, un Silmaril est dans ma main. »*
 >> \- Beren, au roi Thingol, à Menegroth, dans Le Silmarillion

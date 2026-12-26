@@ -1,4 +1,4 @@
-![](eomer/1.jpg)
+![Éomer, miğferli Rohan Süvarileri ile yeşil sancaklarının önünde (film)](eomer/1.jpg)
 
 > *"Ant içtiniz; şimdi efendinize ve yurdunuza ettiğiniz yeminlerin hepsini yerine getirin!"*
 >> \- Éomer, Edoras'ta Süvarilere, Kralın Dönüşü (film)
@@ -38,7 +38,7 @@
 
 <53>Boruşehir'in gece kuşatmasında orklar ve Dunlandlı vahşi insanlar koca ağaç gövdeleriyle kapıya yüklendi. Éomer ile Aragorn, yanlarında bir avuç kılıçlı askerle küçük bir yan kapıdan süzülüp onları kapıya uzanan set yolundan süpürüp attı. Onlar geri dönerken, ölü numarası yapan orklar yerlerinden fırlayıp Éomer'i yere devirdi. Kimseye fark ettirmeden peşlerinden gelmiş olan Gimli, bunlardan ikisini baltasıyla öldürdü. Cüce, dört gün önce kellesini uçurmaktan söz eden adamı kurtarmıştı.
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai, gece saldırısında merdivenlerle Dip Duvarı'na tırmanırken (film)](battleOfTheHornburg/1.jpg)
 
 #### Yağmur altında kuşatılan Boruşehir (film)
 

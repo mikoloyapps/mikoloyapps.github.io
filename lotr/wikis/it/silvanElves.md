@@ -1,4 +1,4 @@
-![](silvanElves/1.jpg)
+![Un Elfo Silvano, accovacciato e vigile nel sottobosco](silvanElves/1.jpg)
 
 <53>Gli **Elfi Silvani**, o **Tawarwaith** in Sindarin (chiamati anche **Elfi dei Boschi** o **Elfi Orientali**), erano un sottogruppo dei Nandor, in ultima analisi di ascendenza Telerin. In quanto Úmanyar, al pari dei Sindar, iniziarono il Grande Viaggio ma non lo completarono. Nella Terza Era, la maggior parte degli Elfi Silvani rimasti viveva a Lothlórien o nel Reame Boscoso.
 
@@ -14,7 +14,7 @@
 
 <53>Gli Elfi Silvani erano di origine Nandorin: discendevano dai seguaci di Lenwë, che erano affascinati dalle terre a est delle Montagne Nebbiose e avevano paura di tentarne la traversata. Abbandonarono così il Grande Viaggio, scegliendo invece di restare nelle vaste foreste, dove divennero un popolo disperso.
 
-![](silvanElves/2.jpg)
+![Un Elfo dei Boschi con il volto dipinto di verde e un bastone ritorto](silvanElves/2.jpg)
 
 <53>Poco si sa delle peregrinazioni dei Nandor, se non che si diffusero nelle Valli dell'Anduin nel corso di molti secoli. Alcuni seguirono il Grande Fiume verso sud, stabilendosi infine alle Bocche dell'Anduin oppure volgendo di nuovo a nord, fino all'Eriador, dove in seguito Denethor ne radunò quanti più poté e attraversò i Monti Azzurri per entrare nel Beleriand. Questi furono poi conosciuti come gli Elfi Verdi dell'Ossiriand, e Thingol li accolse come parenti perduti da lungo tempo.
 

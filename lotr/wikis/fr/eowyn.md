@@ -1,4 +1,4 @@
-![](eowyn/1.jpg)
+![Éowyn souriante, un diadème de fleurs d'or dans les cheveux (film)](eowyn/1.jpg)
 
 > *« Mais je ne suis pas un homme vivant ! C'est une femme que vous avez devant vous. »*
 >> \- Éowyn, au Roi-Sorcier, sur les Champs du Pelennor, dans Le Retour du Roi

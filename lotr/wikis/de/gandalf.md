@@ -1,4 +1,4 @@
-![](gandalf/1.jpg)
+![Gandalf der Graue mit spitzem Hut und hölzernem Stab](gandalf/1.jpg)
 
 <53>**Gandalf der Graue**, später bekannt als **Gandalf der Weiße** und ursprünglich **Olórin** genannt, war ein Istar (Zauberer), der im Dritten Zeitalter nach Mittelerde entsandt wurde, um der Bedrohung durch Sauron entgegenzutreten. Er schloss sich Thorin II. Eichenschild und dessen Gefährten an, um den Einsamen Berg von Smaug zurückzuerobern, half bei der Gründung der Gemeinschaft des Ringes, die den Einen Ring vernichten sollte, und führte die Freien Völker im letzten Feldzug des Ringkrieges.
 
@@ -69,7 +69,7 @@
 
 ## *An der Spitze der Gemeinschaft*
 
-![](gandalf/0.jpg)
+![Gandalf der Graue blickt unter seinem breitkrempigen Hut hervor (Film)](gandalf/0.jpg)
 
 <53>Gandalf hatte das Gefühl, dass ein Hobbit dabei sein sollte, und erinnerte sich an Bilbo Beutlin. Zuerst traf er nur Holman Grünhand an, da Bilbo anlässlich des elbischen Neujahrs fortgegangen war, was Gandalf davon überzeugte, dass Bilbo der Richtige für diese Aufgabe war. Später besuchte er Bilbo und brachte Thorins Verwandte mit. Am Ende überredete Gandalf den widerstrebenden Beutlin, Thorins Meisterdieb zu werden. Gandalf begleitete daraufhin Thorin und Kompanie nach Bruchtal. Unterwegs war es vor allem Gandalf zu verdanken, dass die Reisenden mehrere Gefahren überlebten. Er rettete sie vor drei Steintrollen und nahm später das legendäre Schwert Glamdring aus deren Trollhort an sich; Gandalf trug es von da an.
 
@@ -235,7 +235,7 @@
 
 <53>Doch Sauron selbst wurde zum Opfer von Gandalfs Falle. Ohne dass jemand davon wusste, hatten Frodo und Sam den Schicksalsberg erklommen, und gerade als die Schlacht am Schwarzen Tor begann, stand Frodo an den Schicksalsklüften. Aber die Macht und die Verlockung des Ringes überwanden schließlich seinen Willen, und er steckte sich den Ring an den Finger und beanspruchte ihn für sich. Sofort rief der Herr der Nazgûl seine Diener herbei, als er voller Entsetzen seinen Fehler erkannte: Seine Feinde wollten seinen Ring vernichten.
 
-![](gandalf/22.jpg)
+![Ein Adler holt Frodo und Sam von den Hängen des Schicksalsbergs](gandalf/22.jpg)
 
 #### Gandalf rettet mit Gwaihir Frodo und Sam
 
@@ -286,7 +286,7 @@
 
 ---
 
-![](gandalf/25.jpg)
+![Gandalf der Graue raucht seine langstielige Pfeife (Film)](gandalf/25.jpg)
 
 <53>Gandalf wird im „Herrn der Ringe“ oft als jemand beschrieben, der schnell zornig wird und ebenso schnell lacht. Seine tiefe Weisheit und sein Mitgefühl rührten eindeutig von der Geduld her, die er in Valinor gelernt hatte, so wie seine Fürsorge für alle Geschöpfe guten Willens aus seinem tiefen Mitleid mit den Schwachen erwachsen sein muss. Sowohl seine Geduld als auch sein Mitleid zeigten sich immer wieder und erstreckten sich sogar auf die Diener seiner Feinde.
 

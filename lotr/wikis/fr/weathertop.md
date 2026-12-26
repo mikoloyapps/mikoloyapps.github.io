@@ -1,4 +1,4 @@
-![](weathertop/1.jpg)
+![Les ruines d'Amon Sûl sur le Mont Venteux, sous un ciel noir d'orage (film)](weathertop/1.jpg)
 
 > *« C'était la grande tour de guet d'Amon Sûl. Nous nous reposerons ici cette nuit. »*
 >> \- Grands-Pas, aux Hobbits, dans La Communauté de l'Anneau (film)

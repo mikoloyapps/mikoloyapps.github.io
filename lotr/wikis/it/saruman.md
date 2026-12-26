@@ -1,4 +1,4 @@
-![](saruman/1.jpg)
+![Saruman solleva il palantír in cima a Orthanc (film)](saruman/1.jpg)
 
 > *"Un tempo era davvero grande quanto la sua fama. La sua conoscenza era profonda, il suo pensiero sottile e le sue mani meravigliosamente abili; e aveva potere sulle menti degli altri. I saggi riusciva a persuaderli, e la gente più umile a intimidirla. Quel potere lo conserva certamente ancora. Non sono molti nella Terra di Mezzo quelli che direi al sicuro se venissero lasciati soli a parlare con lui, anche ora che ha subito una sconfitta. Gandalf, Elrond e Galadriel, forse, ora che la sua malvagità è stata messa a nudo, ma pochissimi altri."*
 >> \- Aragorn II Elessar, *"Le due torri"*
@@ -96,13 +96,13 @@
 
 ## Eredità
 
-![](saruman/11.jpg)
+![Saruman vede l'Occhio di Sauron nel palantír di Orthanc (film)](saruman/11.jpg)
 
 <53>Dopo che Saruman ebbe lasciato Orthanc, Re Elessar entrò nella torre con l'intenzione di risistemarla. All'interno, gli uomini di Elessar trovarono molti tesori che Saruman aveva sottratto con l'inganno a Re Théoden. C'era un ripostiglio segreto che poté essere trovato solo con l'aiuto di Gimli; conteneva l'Elendilmir originale, che si credeva perduto per sempre da quando Isildur era perito ai Campi Iridati, nonché una catena d'oro alla quale si presumeva fosse stato un tempo appeso l'Unico Anello.
 
 ## Destino
 
-![](saruman/12.jpg)
+![Saruman brandisce il bastone nella Torre di Orthanc (film)](saruman/12.jpg)
 
 <53>Saruman, essendo un Maia, non morì davvero. Il suo spirito si separò dal corpo, proprio come quello del suo signore Sauron dopo la Caduta di Númenor. Come spirito incorporeo, avrebbe dovuto essere chiamato nelle Aule di Mandos, ma il racconto lascia intendere che gli fu impedito di tornare. Tolkien indicò che il suo spirito fu lasciato nudo, impotente ed errante, destinato a non tornare mai più nella Terra di Mezzo:
 
@@ -127,7 +127,7 @@
 
 ---
 
-![](saruman/13.jpg)
+![Saruman contempla dall'alto il suo esercito di Uruk-hai a Isengard (film)](saruman/13.jpg)
 
 <53>La posizione di Saruman come capo degli Stregoni e guida del Bianco Consiglio (prima di Gandalf) gli dava accesso a una varietà di poteri. Sebbene alla fine sarebbe stato sconfitto da Gandalf il Bianco, all'apice del suo potere Saruman era davvero molto potente e riuscì a imprigionare Gandalf il Grigio. Gandalf descrisse Saruman come un individuo di grande conoscenza, astuzia e abilità. Era capace di allevare i propri Uruk-hai e aveva molte spie, che camminassero su due gambe o fossero uccelli, capaci di passare inosservate. Era estremamente versato nella scienza degli Anelli e nella meccanica, e la sua conoscenza gli permise di creare grandi fucine ed esplosivi in grado di aprire una breccia nelle mura del Fosso di Helm e di bruciare vivo un Ent. Sfortunatamente, proprio la vasta conoscenza che Saruman aveva degli Anelli del Potere fu una delle ragioni che portarono alla sua rovina, poiché si invaghì del potere degli anelli, e in particolare dell'Unico Anello.
 

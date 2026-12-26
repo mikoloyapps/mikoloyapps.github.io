@@ -1,4 +1,4 @@
-![](weathertop/1.jpg)
+![Karanlık, fırtınalı göğün altında Fırtınabaşı'ndaki Amon Sûl harabeleri (film)](weathertop/1.jpg)
 
 > *"Burası, Amon Sûl'ün büyük gözcü kulesiydi. Bu gece burada dinleneceğiz."*
 >> \- Yolgezer'den hobbitlere, Yüzük Kardeşliği (film)

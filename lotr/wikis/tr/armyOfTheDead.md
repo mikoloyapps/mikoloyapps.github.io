@@ -1,4 +1,4 @@
-![](armyOfTheDead/1.jpg)
+![Aragorn, ardında Ölüler Ordusu'yla savaşa atılıyor (film)](armyOfTheDead/1.jpg)
 
 > *"Ölülerin artık korkudan başka bir silaha ihtiyacı yoktu."*
 >> \- Gimli, Kralın Dönüşü'nde Merry ile Pippin'e

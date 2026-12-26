@@ -1,4 +1,4 @@
-![](rivendell/1.jpg)
+![Kardeşlik, taş köprüden geçerek Ayrıkvadi'den yola çıkıyor (film)](rivendell/1.jpg)
 
 > *"Sadece orada bulunmak bile yorgunluğa, korkuya ve kedere devaydı."*
 >> \- Anlatıcı, Elrond'un evi hakkında, Yüzük Kardeşliği

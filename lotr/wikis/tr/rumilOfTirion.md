@@ -1,4 +1,4 @@
-![](rumilOfTirion/1.jpg)
+![Rúmil, yıldızların altında, bir ağacın dibinde tüy kalemle yazıyor](rumilOfTirion/1.jpg)
 
 <53>**Rúmil**, Valinor'daki Tirion şehrinde yaşayan, Noldor'a mensup, bilgili bir ilim ustasıydı.
 

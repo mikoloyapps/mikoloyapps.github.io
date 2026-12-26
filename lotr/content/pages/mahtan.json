@@ -1,0 +1,166 @@
+{
+  "sentence": {
+    "en": "Mahtan, a smith who loved copper more than gold, taught his son-in-law Fëanor the craft and came to regret it when the Ñoldor began to forge weapons.",
+    "de": "Mahtan, ein Schmied, der Kupfer mehr liebte als Gold, lehrte seinen Schwiegersohn Feanor das Handwerk und bereute es, als die Noldor begannen, Waffen zu schmieden.",
+    "es": "Mahtan, un herrero que amaba el cobre más que el oro, enseñó el oficio a su yerno Fëanor y acabó lamentándolo cuando los Noldor empezaron a forjar armas.",
+    "fr": "Mahtan, forgeron qui aimait le cuivre plus que l'or, enseigna son art à son gendre Fëanor et en vint à le regretter quand les Noldor se mirent à forger des armes.",
+    "it": "Mahtan, un fabbro che amava il rame più dell'oro, insegnò il mestiere al genero Fëanor e finì per pentirsene quando i Noldor cominciarono a forgiare armi.",
+    "ja": "金よりも銅を愛した鍛冶師マハタンは、娘婿のフェアノールにその技を教えたが、ノルドールが武器を鍛えはじめると、それを悔いるようになった。",
+    "ko": "금보다 구리를 사랑한 대장장이 마흐탄은 사위 페아노르에게 기예를 가르쳤으나, 놀도르가 무기를 벼리기 시작하자 이를 후회하게 되었다.",
+    "pt": "Mahtan, ferreiro que amava o cobre mais que o ouro, ensinou o ofício ao genro, Fëanor, e veio a se arrepender quando os Noldor começaram a forjar armas.",
+    "ru": "Кузнец Махтан, любивший медь больше золота, обучил ремеслу своего зятя Феанора и пожалел об этом, когда нолдор начали ковать оружие.",
+    "tr": "Bakırı altından çok seven demirci Mahtan, damadı Fëanor'a zanaatını öğretti; Noldor silah dövmeye başlayınca da buna pişman oldu.",
+    "zh": "玛赫坦是一位爱铜胜过爱金的工匠，他把手艺传给女婿费艾诺，待到诺多族开始锻造武器，却为此追悔不已。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Teaching Fëanor metal and stonework",
+        "de": "Feanors Lehrmeister in Metall und Stein",
+        "es": "Enseñar a Fëanor a labrar metal y piedra",
+        "fr": "Maître de Fëanor (métal et pierre)",
+        "it": "Maestro di Fëanor per metalli e pietra",
+        "ja": "フェアノールに金属と石の技を教えたこと",
+        "ko": "페아노르에게 금속·석공 기술 전수",
+        "pt": "Ensinar Fëanor a lavrar metal e pedra",
+        "ru": "Учил Феанора работе с металлом и камнем",
+        "tr": "Fëanor'a maden ve taş işlemeyi öğretmesi",
+        "zh": "向费艾诺传授金工与石工技艺"
+      },
+      "wiki": "feanor"
+    },
+    {
+      "label": "daughter",
+      "wiki": "nerdanel"
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "master",
+      "text": {
+        "en": "The Vala Aulë",
+        "de": "Der Vala Aule",
+        "es": "El Vala Aulë",
+        "fr": "Le Vala Aulë",
+        "it": "Il Vala Aulë",
+        "ja": "ヴァラのアウレ",
+        "ko": "발라 아울레",
+        "pt": "O Vala Aulë",
+        "ru": "Вала Аулэ",
+        "tr": "Vala Aulë",
+        "zh": "维拉奥力"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Urundil, Aulendur, Rusco",
+        "de": "Urundil, Aulendur, Rusco",
+        "es": "Urundil, Aulendur, Rusco",
+        "fr": "Urundil, Aulendur, Rusco",
+        "it": "Urundil, Aulendur, Rusco",
+        "ja": "ウルンディル、アウレンドゥア、ルスコ",
+        "ko": "우룬딜, 아울렌두르, 루스코",
+        "pt": "Urundil, Aulendur, Rusco",
+        "ru": "Урундил, Аулендур, Руско",
+        "tr": "Urundil, Aulendur, Rusco",
+        "zh": "乌伦迪尔、奥伦都尔、茹斯科"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Mahtan learns the arts of metal and stonework from the Vala Aulë",
+        "de": "Mahtan erlernt beim Vala Aule die Kunst der Metall- und Steinbearbeitung",
+        "es": "Mahtan aprende del Vala Aulë las artes del metal y de la piedra",
+        "fr": "Mahtan apprend du Vala Aulë les arts du métal et de la pierre",
+        "it": "Mahtan apprende dal Vala Aulë l'arte di lavorare i metalli e la pietra",
+        "ja": "マハタンがヴァラのアウレから金属と石の細工の技を学ぶ",
+        "ko": "마흐탄이 발라 아울레에게서 금속과 돌을 다루는 기예를 배운다",
+        "pt": "Mahtan aprende com o Vala Aulë as artes do metal e da pedra",
+        "ru": "Махтан учится у валы Аулэ искусству обработки металла и камня",
+        "tr": "Mahtan, maden ve taş işleme sanatlarını Vala Aulë'den öğrenir",
+        "zh": "玛赫坦师从维拉奥力，学习金工与石工技艺"
+      }
+    },
+    {
+      "text": {
+        "en": "Mahtan passes on his knowledge to Fëanor, his eager pupil and son-in-law",
+        "de": "Mahtan gibt sein Wissen an Feanor weiter, seinen eifrigen Schüler und Schwiegersohn",
+        "es": "Mahtan transmite sus conocimientos a Fëanor, su yerno y ávido discípulo",
+        "fr": "Mahtan transmet son savoir à Fëanor, son gendre et élève avide d'apprendre",
+        "it": "Mahtan trasmette il suo sapere a Fëanor, allievo appassionato e suo genero",
+        "ja": "マハタンが、熱心な弟子で娘婿でもあるフェアノールに自らの知識を伝える",
+        "ko": "마흐탄이 열성적인 제자이자 사위인 페아노르에게 자신의 지식을 전수한다",
+        "pt": "Mahtan transmite seu saber a Fëanor, seu genro e ávido discípulo",
+        "ru": "Махтан передаёт свои знания Феанору, увлечённому ученику и зятю",
+        "tr": "Mahtan, bilgisini hevesli öğrencisi ve damadı Fëanor'a aktarır",
+        "zh": "玛赫坦将学识传给费艾诺，这个求知若渴的学生也是他的女婿"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor surpasses Mahtan and becomes the greatest of all Elven craftsmen",
+        "de": "Feanor übertrifft Mahtan und wird zum größten aller elbischen Handwerker",
+        "es": "Fëanor supera a Mahtan y se convierte en el más grande de todos los artífices élficos",
+        "fr": "Fëanor surpasse Mahtan et devient le plus grand de tous les artisans elfiques",
+        "it": "Fëanor supera Mahtan e diventa il più grande di tutti gli artefici elfici",
+        "ja": "フェアノールがマハタンを凌ぎ、すべてのエルフの工人のうち最も優れた者となる",
+        "ko": "페아노르가 마흐탄을 뛰어넘어 모든 요정 장인 가운데 으뜸이 된다",
+        "pt": "Fëanor supera Mahtan e se torna o maior de todos os artífices élficos",
+        "ru": "Феанор превосходит Махтана и становится величайшим из всех эльфийских мастеров",
+        "tr": "Fëanor, Mahtan'ı geride bırakır ve bütün elf zanaatkârlarının en büyüğü olur",
+        "zh": "费艾诺超越玛赫坦，成为精灵中最伟大的工匠"
+      }
+    },
+    {
+      "text": {
+        "en": "Mahtan regrets his teaching when Fëanor and other Ñoldor begin to forge arms",
+        "de": "Mahtan bereut seinen Unterricht, als Feanor und andere Noldor Waffen zu schmieden beginnen",
+        "es": "Mahtan se arrepiente de sus enseñanzas cuando Fëanor y otros noldor empiezan a forjar armas",
+        "fr": "Mahtan regrette son enseignement quand Fëanor et d'autres Noldor commencent à forger des armes",
+        "it": "Mahtan si pente dei suoi insegnamenti quando Fëanor e altri Noldor cominciano a forgiare armi",
+        "ja": "フェアノールらノルドールが武器を鍛えはじめ、マハタンは技を教えたことを悔いる",
+        "ko": "페아노르를 비롯한 놀도르가 무기를 벼리기 시작하자 마흐탄이 자신의 가르침을 후회한다",
+        "pt": "Mahtan se arrepende de seus ensinamentos quando Fëanor e outros Noldor começam a forjar armas",
+        "ru": "Махтан жалеет о своих уроках, когда Феанор и другие нолдор начинают ковать оружие",
+        "tr": "Fëanor ile başka Noldor silah dövmeye başlayınca Mahtan öğrettiklerine pişman olur",
+        "zh": "费艾诺与其他诺多族精灵开始锻造兵器，玛赫坦后悔当初传授技艺"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel becomes estranged from Fëanor and returns to Mahtan's house",
+        "de": "Nerdanel entfremdet sich von Feanor und kehrt in Mahtans Haus zurück",
+        "es": "Nerdanel se distancia de Fëanor y regresa a la casa de Mahtan",
+        "fr": "Nerdanel se détache de Fëanor et retourne dans la maison de Mahtan",
+        "it": "Nerdanel, ormai lontana da Fëanor nell'animo, torna nella casa di Mahtan",
+        "ja": "ネアダネルがフェアノールと疎遠になり、マハタンの家に戻る",
+        "ko": "네르다넬이 페아노르와 사이가 멀어져 마흐탄의 집으로 돌아온다",
+        "pt": "Nerdanel se distancia de Fëanor e volta para a casa de Mahtan",
+        "ru": "Нерданель отдаляется от Феанора и возвращается в дом Махтана",
+        "tr": "Nerdanel'in Fëanor'la arası açılır, Nerdanel Mahtan'ın evine döner",
+        "zh": "诺丹妮尔与费艾诺日渐疏远，回到父亲玛赫坦家中"
+      }
+    },
+    {
+      "text": {
+        "en": "Mahtan refuses to join the Revolt of the Ñoldor and stays in Valinor",
+        "de": "Mahtan verweigert sich der Rebellion der Noldor und bleibt in Valinor",
+        "es": "Mahtan se niega a unirse a la Rebelión de los Noldor y permanece en Valinor",
+        "fr": "Mahtan refuse de se joindre à la Révolte des Noldor et reste en Valinor",
+        "it": "Mahtan rifiuta di unirsi alla Rivolta dei Noldor e resta a Valinor",
+        "ja": "マハタンがノルドールの反乱に加わることを拒み、ヴァリノールにとどまる",
+        "ko": "마흐탄이 놀도르의 반란에 가담하기를 거부하고 발리노르에 남는다",
+        "pt": "Mahtan se recusa a aderir à Revolta dos Noldor e permanece em Valinor",
+        "ru": "Махтан отказывается примкнуть к Мятежу нолдор и остаётся в Валиноре",
+        "tr": "Mahtan, Noldor'un İsyanı'na katılmayı reddeder ve Valinor'da kalır",
+        "zh": "玛赫坦拒绝参与诺多族的反叛，留在维林诺"
+      }
+    }
+  ]
+}

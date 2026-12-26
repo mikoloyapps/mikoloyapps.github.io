@@ -1,4 +1,4 @@
-![](blueWizards/1.jpg)
+![Bir dağ gölünün kıyısında asalarıyla yürüyen iki Mavi Büyücü](blueWizards/1.jpg)
 
 > *"Görevleri Sauron'un önünü kesmekti: Melkor'a tapınmaya başkaldırmış az sayıdaki insan kabilesine yardım götürmek, isyanı körüklemek... ve onun ilk düşüşünden sonra saklandığı yeri arayıp bulmak (ki bunu başaramadılar) ve karanlık Doğu'da ayrılık ve kargaşa yaratmak... Doğu'nun güçlerini zayıflatıp dağıtarak İkinci Çağ ve Üçüncü Çağ tarihi üzerinde çok büyük bir etkide bulunmuş olmalılar... yoksa bu güçler hem İkinci Çağ'da hem de Üçüncü Çağ'da... Batı'dan sayıca üstün olurdu."*
 >> \- J.R.R. Tolkien

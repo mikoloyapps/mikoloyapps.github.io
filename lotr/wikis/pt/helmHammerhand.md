@@ -1,4 +1,4 @@
-![](helmHammerhand/1.jpg)
+![Helm Mão de Martelo de armadura e elmo com chifres, com guerreiros atrás de si](helmHammerhand/1.jpg)
 
 <53>**Helm Mão de Martelo** foi o nono Rei de Rohan e o último da primeira linhagem de seus Reis. Seu governo foi assolado pela guerra com os terrapardenses, que tentaram usurpar seu domínio sobre Rohan.
 

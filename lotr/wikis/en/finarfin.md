@@ -1,4 +1,4 @@
-![](finarfin/1.jpg)
+![Finarfin kneels in the snow beside a green mound](finarfin/1.jpg)
 
 <53>**Finarfin** was a Ñoldorin Elf of Valinor.
 

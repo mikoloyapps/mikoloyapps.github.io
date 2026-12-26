@@ -1,4 +1,4 @@
-![](minasMorgul/1.jpg)
+![Steinerne Statuen bewachen die Brücke zum Tor von Minas Morgul (Film)](minasMorgul/1.jpg)
 
 > *„ein Leichenlicht, ein Licht, das nichts erhellte.“*
 >> \- Der Erzähler, als Frodo die Stadt zum ersten Mal erblickt, in „Die zwei Türme“

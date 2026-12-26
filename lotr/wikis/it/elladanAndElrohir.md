@@ -1,4 +1,4 @@
-![](elladanAndElrohir/1.jpg)
+![I fratelli gemelli Elladan e Elrohir sotto un cielo notturno stellato](elladanAndElrohir/1.jpg)
 
 <53>**Elladan** ed **Elrohir** erano i figli gemelli di Elrond Mezzelfo e di Celebrían di Gran Burrone, noti per la stretta amicizia e la collaborazione con i Dúnedain del Nord, i Raminghi del Nord e gli Uomini in generale, e per le loro gesta durante la Guerra dell'Anello.
 

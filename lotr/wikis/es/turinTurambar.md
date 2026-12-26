@@ -1,4 +1,4 @@
-![](turinTurambar/5.jpg)
+![Túrin yace sin sentido junto al moribundo Glaurung ante la mirada de Níniel](turinTurambar/5.jpg)
 
 > *"¡Amo del destino, por el destino dominado!"*
 >> \- Niënor, a Túrin inconsciente, en El Silmarillion
@@ -14,7 +14,7 @@
 
 <53>Túrin nació en el año 464 de la Primera Edad en Dor-lómin, una fría tierra del norte gobernada por su padre, Húrin. De su madre, Morwen, había heredado el cabello oscuro, el orgullo y el silencio. La alegre era su hermana pequeña, Urwen, a quien todos llamaban Lalaith, que significa risa. Una peste enviada desde Angband, la fortaleza de Morgoth, la mató cuando tenía tres años. Túrin también enfermó, y se recuperó en una casa donde el nombre de Lalaith ya no debía pronunciarse.
 
-![](turinTurambar/2.jpg)
+![Húrin en la silla de piedra de Thangorodrim, cautivo de Morgoth](turinTurambar/2.jpg)
 
 #### Húrin en la silla de piedra, en lo alto de Thangorodrim
 

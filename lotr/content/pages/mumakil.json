@@ -1,0 +1,214 @@
+{
+  "sentence": {
+    "en": "The mûmakil, giant war-beasts of Harad, were oliphaunts in a comic Shire rhyme; on the Pelennor Fields the horses of Rohan refused to go near them.",
+    "de": "Die Mûmakil, riesige Kriegstiere aus Harad, kannte man im Auenland als Olifanten aus einem drolligen Reim; auf den Pelennor-Feldern weigerten sich Rohans Pferde, ihnen nahe zu kommen.",
+    "es": "Los mûmakil, gigantescas bestias de guerra de Harad, eran los olifantes de unos versos cómicos de la Comarca; en los Campos del Pelennor, los caballos de Rohan se negaron a acercárseles.",
+    "fr": "Les Mûmakil, bêtes de guerre géantes du Harad, étaient des Oliphants dans une comptine cocasse de la Comté ; aux Champs du Pelennor, les chevaux de Rohan refusèrent de les approcher.",
+    "it": "I mûmakil, gigantesche bestie da guerra di Harad, erano gli olifanti di una buffa filastrocca della Contea; sui Campi del Pelennor i cavalli di Rohan si rifiutarono di avvicinarli.",
+    "ja": "ハラドの巨大な戦獣ムーマキルは、ホビット庄の戯れ歌では「じゅう」と歌われたが、ペレンノール野ではローハンの馬がどうしてもそばに寄ろうとしなかった。",
+    "ko": "하라드의 거대한 전투 짐승 무마킬은 샤이어의 익살스러운 노래에서는 올리폰트였지만, 펠렌노르 평원에서는 로한의 말들이 다가가기조차 거부했다.",
+    "pt": "Os mûmakil, gigantescas feras de guerra de Harad, eram olifantes numa cantiga cômica do Condado; nos Campos de Pelennor, os cavalos de Rohan se recusaram a chegar perto deles.",
+    "ru": "Мумаки, исполинские боевые звери Харада, в Шире были олифантами из шуточного стишка, а на Пеленнорских полях кони Рохана отказывались к ним приближаться.",
+    "tr": "Harad'ın dev savaş hayvanları mûmakil, Shire'ın gülünç bir tekerlemesinde olifant diye geçerdi; Pelennor Çayırları'nda ise Rohan'ın atları onlara yaklaşmayı reddetti.",
+    "zh": "哈拉德的巨型战兽姆马克，在夏尔的谐趣歌谣里叫作“毛象”；而到了佩兰诺平野上，洛汗的战马怎么也不肯靠近它们。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Giant relatives of the elephant",
+        "de": "Riesige Verwandte des Elefanten",
+        "es": "Parientes gigantes del elefante",
+        "fr": "Parents géants de l'éléphant",
+        "it": "Giganteschi parenti dell'elefante",
+        "ja": "象の巨大な近縁種",
+        "ko": "코끼리의 거대한 친척",
+        "pt": "Parentes gigantes do elefante",
+        "ru": "Исполинские родичи слона",
+        "tr": "Filin dev akrabaları",
+        "zh": "大象的巨型亲族"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Harad, the wide lands south of Gondor",
+        "de": "Harad, weite Lande südlich von Gondor",
+        "es": "Harad, vastas tierras al sur de Gondor",
+        "fr": "Harad, vastes terres au sud du Gondor",
+        "it": "Harad, le vaste terre a sud di Gondor",
+        "ja": "ハラド（ゴンドールの南の広大な地）",
+        "ko": "곤도르 남쪽의 넓은 땅 하라드",
+        "pt": "Harad, vastas terras ao sul de Gondor",
+        "ru": "Харад, обширные земли к югу от Гондора",
+        "tr": "Harad, Gondor'un güneyindeki engin ülke",
+        "zh": "哈拉德，刚铎以南的辽阔土地"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Oliphaunts, among hobbits",
+        "de": "Olifanten, bei den Hobbits",
+        "es": "Olifantes, entre los hobbits",
+        "fr": "Oliphants, chez les Hobbits",
+        "it": "Olifanti, tra gli Hobbit",
+        "ja": "じゅう（ホビットの呼び名）",
+        "ko": "올리폰트(호빗들의 호칭)",
+        "pt": "Olifantes, entre os hobbits",
+        "ru": "Олифанты (у хоббитов)",
+        "tr": "Olifant (hobbitler arasında)",
+        "zh": "毛象（霍比特人的叫法）"
+      }
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Three-layered hide that turns arrows",
+        "de": "Dreilagige Haut, an der Pfeile abprallen",
+        "es": "Piel de tres capas que desvía flechas",
+        "fr": "Triple cuir qui détourne les flèches",
+        "it": "Pelle a tre strati che devia le frecce",
+        "ja": "矢をはね返す三重の皮",
+        "ko": "화살을 튕겨 내는 세 겹 가죽",
+        "pt": "Couro de três camadas que desvia flechas",
+        "ru": "Трёхслойная шкура, неуязвимая для стрел",
+        "tr": "Okları sektiren üç katlı deri",
+        "zh": "皮厚三层，箭矢难入"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Halting Rohan's horses on the Pelennor",
+        "de": "Aufhalten der Pferde Rohans am Pelennor",
+        "es": "Frenar a la caballería de Rohan",
+        "fr": "Arrêt des chevaux de Rohan au Pelennor",
+        "it": "Fermare i cavalli di Rohan sul Pelennor",
+        "ja": "ペレンノールでのローハンの馬の足止め",
+        "ko": "펠렌노르에서 로한의 말들을 막아섬",
+        "pt": "Deter os cavalos de Rohan em Pelennor",
+        "ru": "Преграда коням Рохана на Пеленноре",
+        "tr": "Pelennor'da Rohan atlarını durdurması",
+        "zh": "在佩兰诺阻住洛汗战马"
+      },
+      "wiki": "battleOfThePelennorFields"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam recites the old Shire rhyme of the oliphaunt to Frodo and Gollum before the Black Gate",
+        "de": "Sam trägt Frodo und Gollum vor dem Schwarzen Tor den alten Auenland-Reim vom Olifanten vor",
+        "es": "Sam recita a Frodo y Gollum los viejos versos de la Comarca sobre el olifante ante la Puerta Negra",
+        "fr": "Devant la Porte Noire, Sam récite à Frodon et à Gollum la vieille comptine de la Comté sur l'Oliphant",
+        "it": "Davanti al Cancello Nero Sam recita a Frodo e Gollum la vecchia filastrocca della Contea sull'olifante",
+        "ja": "黒門の前で、サムがフロドとゴクリにホビット庄に伝わる古いじゅうの歌を暗唱する",
+        "ko": "샘이 암흑의 성문 앞에서 프로도와 골룸에게 샤이어의 옛 올리폰트 노래를 읊어 준다",
+        "pt": "Sam recita a Frodo e Gollum a velha cantiga do Condado sobre o olifante, diante do Portão Negro",
+        "ru": "Сэм читает Фродо и Голлуму перед Чёрными вратами старый ширский стишок об олифанте",
+        "tr": "Sam, Kara Kapı'nın önünde Frodo ile Gollum'a Shire'ın eski olifant tekerlemesini okur",
+        "zh": "山姆在黑门前为弗罗多和咕噜背诵夏尔的古老歌谣《毛象》"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "A maddened mûmak bursts from the trees of Ithilien and charges past Sam during the Rangers' ambush",
+        "de": "Beim Überfall der Waldläufer bricht ein rasender Mûmak aus den Bäumen Ithiliens und stürmt an Sam vorbei",
+        "es": "Un mûmak enloquecido surge de entre los árboles de Ithilien y pasa junto a Sam en la emboscada montaraz",
+        "fr": "Un Mûmak affolé surgit des arbres d'Ithilien et passe en trombe près de Sam lors de l'embuscade des Rôdeurs",
+        "it": "Un mûmak impazzito irrompe dagli alberi di Ithilien e carica sfiorando Sam durante l'imboscata dei Raminghi",
+        "ja": "野伏の待ち伏せのさなか、荒れ狂うムーマクがイシリアンの木立から飛び出し、サムの脇を駆け抜ける",
+        "ko": "순찰자들의 매복 공격 중 미쳐 날뛰는 무마크가 이실리엔 숲에서 튀어나와 샘 곁을 질주해 지나간다",
+        "pt": "Um mûmak enfurecido irrompe das árvores de Ithilien e passa por Sam em disparada na emboscada dos Guardiões",
+        "ru": "Обезумевший мумак вырывается из-за деревьев Итилиэна и проносится мимо Сэма во время засады следопытов",
+        "tr": "Kolcuların pususunda çılgına dönen bir mûmak Ithilien'in ağaçlarından fırlar, Sam'in yanından hızla geçer",
+        "zh": "游民伏击时，一头发狂的姆马克冲出伊希利恩的树林，从山姆身旁狂奔而过"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Mûmakil drag siege towers between trenches of fire towards the walls of Minas Tirith",
+        "de": "Mûmakil ziehen Belagerungstürme zwischen Feuergräben hindurch auf die Mauern von Minas Tirith zu",
+        "es": "Los mûmakil arrastran torres de asedio entre trincheras de fuego hacia los muros de Minas Tirith",
+        "fr": "Des Mûmakil traînent des tours de siège entre des tranchées de feu vers les murs de Minas Tirith",
+        "it": "I mûmakil trainano torri d'assedio fra trincee di fuoco verso le mura di Minas Tirith",
+        "ja": "ムーマキルが火の燃える塹壕の間を通り、ミナス・ティリスの城壁へ攻城塔を引いていく",
+        "ko": "무마킬이 불타는 참호 사이로 공성탑을 끌고 미나스 티리스 성벽으로 향한다",
+        "pt": "Mûmakil arrastam torres de cerco entre trincheiras de fogo rumo às muralhas de Minas Tirith",
+        "ru": "Мумаки тащат осадные башни между огненными рвами к стенам Минас Тирита",
+        "tr": "Mûmakil, kuşatma kulelerini ateş hendekleri arasından Minas Tirith surlarına doğru çeker",
+        "zh": "姆马克拖着攻城塔，穿行于一道道火壕之间，逼近米那斯提力斯的城墙"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The horses of Rohan shy from the mûmakil, and Éomer's charge on the Pelennor Fields stalls",
+        "de": "Rohans Pferde scheuen vor den Mûmakil, und Éomers Angriff auf den Pelennor-Feldern gerät ins Stocken",
+        "es": "Los caballos de Rohan rehúyen a los mûmakil, y la carga de Éomer en los Campos del Pelennor se frena",
+        "fr": "Les chevaux de Rohan se dérobent devant les Mûmakil, et la charge d'Éomer aux Champs du Pelennor s'enraye",
+        "it": "I cavalli di Rohan scartano davanti ai mûmakil, e la carica di Éomer sui Campi del Pelennor si arresta",
+        "ja": "ローハンの馬がムーマキルにおびえ、ペレンノール野でのエオメルの突撃が止まる",
+        "ko": "로한의 말들이 무마킬을 피해 물러서고 펠렌노르 평원에서 에오메르의 돌격이 멎는다",
+        "pt": "Os cavalos de Rohan refugam diante dos mûmakil, e a carga de Éomer nos Campos de Pelennor perde o ímpeto",
+        "ru": "Кони Рохана шарахаются от мумаков, и атака Эомера на Пеленнорских полях захлёбывается",
+        "tr": "Rohan'ın atları mûmakilden ürker ve Éomer'in Pelennor Çayırları'ndaki hücumu durma noktasına gelir",
+        "zh": "洛汗的战马畏避姆马克，伊奥梅尔在佩兰诺平野上的冲锋受阻"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Archers of Morthond aim for the mûmakil's eyes, and Duilin and his brother are trampled to death",
+        "de": "Bogenschützen aus Morthond zielen auf die Augen der Mûmakil; Duilin und sein Bruder werden zu Tode getrampelt",
+        "es": "Los arqueros de Morthond apuntan a los ojos de los mûmakil; Duilin y su hermano mueren pisoteados",
+        "fr": "Les archers du Morthond visent les yeux des Mûmakil ; Duilin et son frère meurent piétinés",
+        "it": "Gli arcieri di Morthond mirano agli occhi dei mûmakil, e Duilin e suo fratello muoiono calpestati",
+        "ja": "モルソンドの弓兵がムーマキルの目を狙い、ドゥイリンとその兄弟が踏み殺される",
+        "ko": "모르손드의 궁수들이 무마킬의 눈을 겨누고, 두일린과 그의 형제가 짓밟혀 죽는다",
+        "pt": "Arqueiros de Morthond miram os olhos dos mûmakil, e Duilin e seu irmão morrem pisoteados",
+        "ru": "Лучники Мортонда целят мумакам в глаза; Дуилина и его брата звери затаптывают насмерть",
+        "tr": "Morthondlu okçular mûmakilin gözlerine nişan alır; Duilin ile kardeşi ayaklar altında ezilip ölür",
+        "zh": "墨松德河的弓箭手瞄准姆马克的眼睛放箭，杜伊林和他的兄弟被踩踏而死"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "By sunset every mûmak that the Haradrim brought to the Pelennor Fields has been destroyed",
+        "de": "Bis Sonnenuntergang ist jeder Mûmak vernichtet, den die Haradrim auf die Pelennor-Felder geführt haben",
+        "es": "Al ponerse el sol han caído todos los mûmakil que los Haradrim llevaron a los Campos del Pelennor",
+        "fr": "Au coucher du soleil, tous les Mûmakil amenés par les Haradrim aux Champs du Pelennor ont été abattus",
+        "it": "Al tramonto tutti i mûmakil portati dagli Haradrim sui Campi del Pelennor sono stati annientati",
+        "ja": "日没までに、ハラドリムがペレンノール野に連れてきたムーマキルがすべて倒される",
+        "ko": "해 질 무렵까지 하라드림이 펠렌노르 평원에 끌고 온 무마킬이 모두 쓰러진다",
+        "pt": "Ao pôr do sol, todos os mûmakil que os Haradrim levaram aos Campos de Pelennor já foram abatidos",
+        "ru": "К закату на Пеленнорских полях не остаётся в живых ни одного мумака из тех, что привели харадрим",
+        "tr": "Haradrim'in Pelennor Çayırları'na getirdiği mûmakilin hepsi gün batımına kadar yok edilir",
+        "zh": "日落时分，哈拉德人带到佩兰诺平野的姆马克已全数覆灭"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "samwiseGamgee",
+      "occasion": {
+        "en": "after the ambush in Ithilien, once the beast has thundered away",
+        "de": "nach dem Überfall in Ithilien, als das Tier davongedonnert ist",
+        "es": "tras la emboscada en Ithilien, cuando la bestia ya se ha alejado con estruendo",
+        "fr": "après l'embuscade en Ithilien, une fois la bête repartie à grand fracas",
+        "it": "dopo l'imboscata in Ithilien, quando la bestia si è allontanata con fragore",
+        "ja": "イシリアンでの待ち伏せの後、獣が地響きを立てて去ったときに",
+        "ko": "이실리엔의 매복 공격 뒤, 짐승이 우레처럼 지나가고 나서",
+        "pt": "após a emboscada em Ithilien, depois que a fera se afasta com estrondo",
+        "ru": "после засады в Итилиэне, когда зверь с грохотом унёсся прочь",
+        "tr": "Ithilien'deki pusunun ardından, hayvan gümbürtüyle uzaklaşınca",
+        "zh": "伊希利恩伏击战后，巨兽轰然远去之时"
+      }
+    }
+  ]
+}

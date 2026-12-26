@@ -1,0 +1,232 @@
+{
+  "sentence": {
+    "en": "Moria was the greatest city of the Dwarves, rich in mithril, until its miners followed the vein too deep and woke a Balrog.",
+    "de": "Moria war die größte Stadt der Zwerge, reich an Mithril, bis ihre Bergleute der Ader zu tief folgten und einen Balrog weckten.",
+    "es": "Moria fue la mayor ciudad de los Enanos, rica en mithril, hasta que sus mineros siguieron la veta a demasiada profundidad y despertaron a un Balrog.",
+    "fr": "La Moria fut la plus grande cité des Nains, riche en mithril, jusqu'au jour où ses mineurs suivirent le filon trop profond et réveillèrent un Balrog.",
+    "it": "Moria fu la più grande città dei Nani, ricca di mithril, finché i suoi minatori non seguirono la vena troppo in profondità e destarono un Balrog.",
+    "ja": "モリアはミスリルに富むドワーフ最大の都だったが、鉱脈を深く追いすぎた坑夫たちが、ついにバルログを目覚めさせてしまった。",
+    "ko": "모리아는 미스릴이 풍부한 난쟁이 최대의 도시였으나, 광부들이 광맥을 좇아 너무 깊이 파 내려가다 발로그를 깨우고 말았다.",
+    "pt": "Moria foi a maior cidade dos anões, rica em mithril, até que seus mineiros seguiram o veio fundo demais e despertaram um Balrog.",
+    "ru": "Мория была величайшим городом гномов, богатым мифрилом, пока рудокопы не ушли вслед за жилой слишком глубоко и не разбудили балрога.",
+    "tr": "Cücelerin en büyük şehri Moria, mithril zenginiydi; ta ki madencileri damarın peşinden fazla derine inip bir Balrog'u uyandırana dek.",
+    "zh": "墨瑞亚曾是矮人最宏伟的城市，盛产秘银，直到矿工追着矿脉挖得太深，唤醒了一只炎魔。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Beneath the Misty Mountains",
+        "de": "Unter dem Nebelgebirge",
+        "es": "Bajo las Montañas Nubladas",
+        "fr": "Sous les Monts Brumeux",
+        "it": "Sotto le Montagne Nebbiose",
+        "ja": "霧ふり山脈の地下",
+        "ko": "안개산맥 아래",
+        "pt": "Sob as Montanhas Sombrias",
+        "ru": "Под Мглистыми горами",
+        "tr": "Dumanlı Dağlar'ın altı",
+        "zh": "迷雾山脉地下"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Khazad-dûm, Dwarrowdelf, Hadhodrond",
+        "de": "Khazad-dûm, Zwergenbinge, Hadhodrond",
+        "es": "Khazad-dûm, Mina del Enano, Hadhodrond",
+        "fr": "Khazad-dûm, Cavenain, Hadhodrond",
+        "it": "Khazad-dûm, Nanosterro, Hadhodrond",
+        "ja": "カザド＝ドゥム、ドワロウデルフ",
+        "ko": "크하잣둠, 난쟁이굴, 하도드론드",
+        "pt": "Khazad-dûm, Mina dos Anões, Hadhodrond",
+        "ru": "Кхазад-дум, Дварроуделф, Хадходронд",
+        "tr": "Khazad-dûm, Cüceoyuğu, Hadhodrond",
+        "zh": "卡扎督姆、矮人挖凿之所、哈佐德隆德"
+      }
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Durin the Deathless",
+        "de": "Durin der Unsterbliche",
+        "es": "Durin el Inmortal",
+        "fr": "Durin l'Immortel",
+        "it": "Durin l'Immortale",
+        "ja": "不死のドゥリン",
+        "ko": "불사의 두린",
+        "pt": "Durin, o Imortal",
+        "ru": "Дурин Бессмертный",
+        "tr": "Ölümsüz Durin",
+        "zh": "不死者都林"
+      }
+    },
+    {
+      "label": "famousFor",
+      "wiki": "mithril"
+    },
+    {
+      "label": "fell",
+      "text": {
+        "en": "TA 1981, to the Balrog",
+        "de": "1981 D. Z., durch den Balrog",
+        "es": "1981 T. E., ante el Balrog",
+        "fr": "T.A. 1981, face au Balrog",
+        "it": "1981 T.E., per mano del Balrog",
+        "ja": "第三紀1981年（バルログによる）",
+        "ko": "제3시대 1981년, 발로그에 의해",
+        "pt": "1981 T.E., diante do Balrog",
+        "ru": "1981 г. Т. Э., из-за балрога",
+        "tr": "Ü.Ç. 1981, Balrog'un eliyle",
+        "zh": "第三纪元1981年，亡于炎魔之手"
+      },
+      "wiki": "durinsBane"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Durin the Deathless sees a crown of stars in the Mirrormere and settles in the caves above it",
+        "de": "Durin der Unsterbliche sieht im Spiegelsee eine Sternenkrone und lässt sich in den Höhlen darüber nieder",
+        "es": "Durin el Inmortal ve una corona de estrellas en el Lago Espejo y se instala en las cuevas que hay encima",
+        "fr": "Durin l'Immortel voit une couronne d'étoiles dans le Lac du Miroir et s'établit dans les grottes en surplomb",
+        "it": "Durin l'Immortale vede una corona di stelle nel Mirolago e si stabilisce nelle caverne sovrastanti",
+        "ja": "不死のドゥリンが鏡の湖に星の冠を見て、湖の上手にある洞窟に住みつく",
+        "ko": "불사의 두린이 거울호수에서 별들의 왕관을 보고 그 위쪽 동굴에 정착한다",
+        "pt": "Durin, o Imortal, vê uma coroa de estrelas no Lago-espelho e se instala nas cavernas acima dele",
+        "ru": "Дурин Бессмертный видит в Зеркальном озере звёздный венец и поселяется в пещерах над ним",
+        "tr": "Ölümsüz Durin, Aynagöl'de yıldızlardan bir taç görür ve gölün yukarısındaki mağaralara yerleşir",
+        "zh": "不死者都林在镜影湖中看见群星如冠，便在湖上方的洞穴中定居"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "The Dwarves strike Sauron's army from behind in Eregion, then shut the gates of Khazad-dûm",
+        "de": "Die Zwerge fallen Saurons Heer in Eregion in den Rücken und schließen dann die Tore von Khazad-dûm",
+        "es": "Los Enanos atacan por la espalda al ejército de Sauron en Eregion y luego cierran las puertas de Khazad-dûm",
+        "fr": "Les Nains prennent à revers l'armée de Sauron en Eregion, puis ferment les portes de Khazad-dûm",
+        "it": "I Nani colpiscono alle spalle l'armata di Sauron nell'Eregion, poi chiudono i cancelli di Khazad-dûm",
+        "ja": "ドワーフがエレギオンでサウロン軍の背後を突き、その後カザド＝ドゥムの門を閉ざす",
+        "ko": "난쟁이들이 에레기온에서 사우론 군대의 배후를 친 뒤 크하잣둠의 문을 닫는다",
+        "pt": "Os anões atacam o exército de Sauron pela retaguarda em Eregion e depois fecham os portões de Khazad-dûm",
+        "ru": "Гномы бьют в тыл войску Саурона в Эрегионе, а затем затворяют врата Кхазад-дума",
+        "tr": "Cüceler Eregion'da Sauron'un ordusuna arkadan saldırır, sonra Khazad-dûm'un kapılarını kapatır",
+        "zh": "矮人在埃瑞吉安从背后袭击索隆的大军，随后关闭卡扎督姆的大门"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "Miners digging for mithril wake a Balrog, which kills King Durin VI",
+        "de": "Bergleute wecken bei der Suche nach Mithril einen Balrog, der König Durin VI. tötet",
+        "es": "Unos mineros que excavan en busca de mithril despiertan a un Balrog, que mata al rey Durin VI",
+        "fr": "Des mineurs en quête de mithril réveillent un Balrog, qui tue le roi Durin VI",
+        "it": "I minatori in cerca di mithril destano un Balrog, che uccide Re Durin VI",
+        "ja": "ミスリルを掘る坑夫たちがバルログを目覚めさせ、ドゥリン六世王が殺される",
+        "ko": "미스릴을 캐던 광부들이 발로그를 깨우고, 발로그가 두린 6세 왕을 죽인다",
+        "pt": "Mineiros em busca de mithril despertam um Balrog, que mata o Rei Durin VI",
+        "ru": "Рудокопы, добывая мифрил, будят балрога, и тот убивает короля Дурина VI",
+        "tr": "Mithril arayan madenciler bir Balrog'u uyandırır, Balrog Kral VI. Durin'i öldürür",
+        "zh": "矿工挖掘秘银时唤醒炎魔，国王都林六世被它杀死"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "The Balrog kills Náin I, and the surviving Dwarves abandon their city",
+        "de": "Der Balrog tötet Náin I., und die überlebenden Zwerge geben ihre Stadt auf",
+        "es": "El Balrog mata a Náin I, y los enanos supervivientes abandonan su ciudad",
+        "fr": "Le Balrog tue Náin I, et les Nains survivants abandonnent leur cité",
+        "it": "Il Balrog uccide Náin I e i Nani superstiti abbandonano la loro città",
+        "ja": "バルログがナイン一世を殺し、生き残ったドワーフが都を捨てる",
+        "ko": "발로그가 나인 1세를 죽이고, 살아남은 난쟁이들이 도시를 버린다",
+        "pt": "O Balrog mata Náin I, e os anões sobreviventes abandonam a cidade",
+        "ru": "Балрог убивает Наина I, и уцелевшие гномы покидают свой город",
+        "tr": "Balrog I. Náin'i öldürür, sağ kalan cüceler şehirlerini terk eder",
+        "zh": "炎魔杀死纳因一世，幸存的矮人弃城而去"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "The Dwarves win the Battle of Azanulbizar, but Dáin Ironfoot refuses to enter Moria",
+        "de": "Die Zwerge gewinnen die Schlacht von Azanulbizar, doch Dáin Eisenfuß weigert sich, Moria zu betreten",
+        "es": "Los Enanos ganan la Batalla de Azanulbizar, pero Dáin Pie de Hierro se niega a entrar en Moria",
+        "fr": "Les Nains gagnent la Bataille d'Azanulbizar, mais Dáin Pied d'Acier refuse d'entrer dans la Moria",
+        "it": "I Nani vincono la Battaglia di Azanulbizar, ma Dáin Piediferro rifiuta di entrare a Moria",
+        "ja": "ドワーフがアザヌルビザールの合戦に勝つが、くろがね足のダインはモリアに入ることを拒む",
+        "ko": "난쟁이들이 아자눌비자르 전투에서 이기지만, 무쇠발 다인은 모리아에 들어가기를 거부한다",
+        "pt": "Os anões vencem a Batalha de Azanulbizar, mas Dáin Pé de Ferro se recusa a entrar em Moria",
+        "ru": "Гномы побеждают в Битве при Азанулбизаре, но Даин Железностоп отказывается войти в Морию",
+        "tr": "Cüceler Azanulbizar Savaşı'nı kazanır ama Dáin Demirayak Moria'ya girmeyi reddeder",
+        "zh": "矮人赢得阿扎努比扎之战，戴因·铁足却拒绝进入墨瑞亚"
+      }
+    },
+    {
+      "when": "TA 2989",
+      "text": {
+        "en": "Balin leads a colony of Dwarves into Moria and is named its lord",
+        "de": "Balin führt eine Schar Zwerge zur Neubesiedlung nach Moria und wird zu dessen Herrn ausgerufen",
+        "es": "Balin lleva una colonia de enanos a Moria y es nombrado señor del lugar",
+        "fr": "Balin mène une colonie de Nains dans la Moria et en est proclamé seigneur",
+        "it": "Balin guida una colonia di Nani a Moria e ne viene nominato signore",
+        "ja": "バーリンがドワーフの一団を率いてモリアに入植し、その領主に推される",
+        "ko": "발린이 난쟁이 이주단을 이끌고 모리아에 들어가 영주로 추대된다",
+        "pt": "Balin conduz uma colônia de anões a Moria e é proclamado seu senhor",
+        "ru": "Балин приводит в Морию гномов-поселенцев, и его провозглашают её владыкой",
+        "tr": "Balin, bir cüce kolonisini Moria'ya götürür ve Moria Efendisi ilan edilir",
+        "zh": "巴林率领一批矮人进入墨瑞亚殖民，并被尊为墨瑞亚之主"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf breaks the Bridge of Khazad-dûm under the Balrog and is dragged down after it",
+        "de": "Gandalf zerbricht unter dem Balrog die Brücke von Khazad-dûm und wird mit in die Tiefe gerissen",
+        "es": "Gandalf rompe el Puente de Khazad-dûm bajo los pies del Balrog, que lo arrastra en su caída",
+        "fr": "Gandalf brise le Pont de Khazad-dûm sous le Balrog, qui l'entraîne dans sa chute",
+        "it": "Gandalf spezza il Ponte di Khazad-dûm sotto il Balrog, che lo trascina con sé nella caduta",
+        "ja": "ガンダルフがバルログの足元でカザド＝ドゥムの橋を砕き、続いて自らも引きずり落とされる",
+        "ko": "간달프가 발로그의 발밑에서 크하잣둠의 다리를 부수고 뒤이어 끌려 내려간다",
+        "pt": "Gandalf quebra a Ponte de Khazad-dûm sob o Balrog e é arrastado com ele na queda",
+        "ru": "Гэндальф обрушивает мост Кхазад-дума под балрогом, и тот увлекает его за собой",
+        "tr": "Gandalf, Khazad-dûm Köprüsü'nü Balrog'un altında yıkar ve onun ardından aşağı sürüklenir",
+        "zh": "甘道夫击断炎魔脚下的卡扎督姆桥，自己也被拖下深渊"
+      }
+    },
+    {
+      "text": {
+        "en": "Durin VII leads the Longbeards home to Khazad-dûm in the Fourth Age",
+        "de": "Durin VII. führt die Langbärte im Vierten Zeitalter heim nach Khazad-dûm",
+        "es": "Durin VII conduce a los Barbiluengos de vuelta a Khazad-dûm en la Cuarta Edad",
+        "fr": "Durin VII ramène les Longues-Barbes chez eux, à Khazad-dûm, au Quatrième Âge",
+        "it": "Nella Quarta Era Durin VII riconduce i Lungobarbi a casa, a Khazad-dûm",
+        "ja": "第四紀、ドゥリン七世が長鬚族を率いて故郷カザド＝ドゥムへ帰還する",
+        "ko": "제4시대에 두린 7세가 긴수염 일족을 이끌고 고향 크하잣둠으로 돌아간다",
+        "pt": "Durin VII leva os Barbas Longas de volta a Khazad-dûm na Quarta Era",
+        "ru": "В Четвёртую Эпоху Дурин VII приводит длиннобородов домой, в Кхазад-дум",
+        "tr": "VII. Durin, Dördüncü Çağ'da Uzunsakalları yurtları Khazad-dûm'a geri götürür",
+        "zh": "第四纪元，都林七世率领长须族重返故园卡扎督姆"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the Fellowship in the halls of Moria",
+        "de": "zur Gemeinschaft in den Hallen von Moria",
+        "es": "a la Comunidad, en las salas de Moria",
+        "fr": "à la Communauté, dans les salles de la Moria",
+        "it": "alla Compagnia, nelle sale di Moria",
+        "ja": "モリアの広間で、旅の仲間に",
+        "ko": "모리아의 전당에서 원정대에게",
+        "pt": "à Sociedade, nos salões de Moria",
+        "ru": "Братству, в залах Мории",
+        "tr": "Moria'nın salonlarında Kardeşlik'e",
+        "zh": "在墨瑞亚的厅堂中，对魔戒同盟"
+      }
+    }
+  ]
+}

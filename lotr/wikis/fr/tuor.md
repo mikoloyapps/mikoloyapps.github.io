@@ -1,4 +1,4 @@
-![](tuor/1.jpg)
+![Ulmo surgit de la mer déchaînée devant Tuor, sur le rivage de Vinyamar](tuor/1.jpg)
 
 > *« de vous et de moi se lèvera une étoile nouvelle »*
 >> \- Huor, père de Tuor, au roi Turgon de Gondolin, dans Le Silmarillion

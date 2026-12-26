@@ -1,4 +1,4 @@
-![](eowyn/1.jpg)
+![Éowyn lächelnd, mit goldenem Blütenreif im Haar (Film)](eowyn/1.jpg)
 
 > *„Doch kein lebender Mann bin ich! Du siehst eine Frau vor dir.“*
 >> \- Éowyn zum Hexenkönig auf den Pelennor-Feldern, in „Die Rückkehr des Königs“

@@ -1,4 +1,4 @@
-![](battleOfAzanulbizar/1.jpg)
+![Baltasını kaldırmış bir cüce, ulu bir cüce kapısı önünde orklara kafa tutuyor](battleOfAzanulbizar/1.jpg)
 
 > *"Eğer zafer buysa, ellerimiz onu tutamayacak kadar küçük demektir."*
 >> \- Cüceler, savaştan sonra Thráin'e, Kralın Dönüşü, Ek A

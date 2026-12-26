@@ -1,4 +1,4 @@
-![](aragorn/9.jpg)
+![Aragorn, Legolas und Gimli nachts vor einem bewaffneten Heer](aragorn/9.jpg)
 
 > *„Heil wird geborstnes Schwert, Und König, der die Krone verlor.“*
 >> \- Gandalf in seinem Brief an Frodo in Bree, in „Die Gefährten“
@@ -36,7 +36,7 @@
 
 ## **Neu geschmiedet**
 
-![](rivendell/1.jpg)
+![Die Gemeinschaft verlässt Bruchtal über die steinerne Brücke (Film)](rivendell/1.jpg)
 
 #### Bruchtal, wo Elbenschmiede das Schwert neu schmiedeten (Film)
 

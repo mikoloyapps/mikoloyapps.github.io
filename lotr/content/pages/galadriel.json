@@ -1,0 +1,251 @@
+{
+  "sentence": {
+    "en": "The Elf Galadriel left Valinor to rule a realm of her own; ages later, as Lady of Lothlórien, she was offered the One Ring and refused it.",
+    "de": "Die Elbin Galadriel verließ Valinor, um ein eigenes Reich zu regieren; Zeitalter später bot man ihr, der Herrin von Lothlórien, den Einen Ring an, und sie wies ihn zurück.",
+    "es": "La elfa Galadriel dejó Valinor para gobernar un reino propio; edades más tarde, ya Dama de Lothlórien, le ofrecieron el Anillo Único y lo rechazó.",
+    "fr": "L'Elfe Galadriel quitta Valinor pour régner sur son propre royaume ; bien des âges plus tard, devenue Dame de Lothlórien, elle se vit offrir l'Anneau Unique et le refusa.",
+    "it": "L'Elfa Galadriel lasciò Valinor per governare un regno tutto suo; intere ere più tardi, Dama di Lothlórien, si vide offrire l'Unico Anello e lo rifiutò.",
+    "ja": "エルフのガラドリエルは、自らの国を治めることを望んでヴァリノールを去り、幾時代ものちにロスロリアンの奥方として一つの指輪を差し出されたが、これを拒んだ。",
+    "ko": "요정 갈라드리엘은 자신만의 왕국을 다스리고자 발리노르를 떠났고, 오랜 세월이 흐른 뒤 로스로리엔의 귀부인으로서 절대반지를 건네받을 기회가 왔지만 거절했다.",
+    "pt": "A elfa Galadriel deixou Valinor para governar um reino só seu; eras depois, já Senhora de Lothlórien, ofereceram-lhe o Um Anel, e ela o recusou.",
+    "ru": "Галадриэль покинула Валинор, мечтая править собственным королевством; много веков спустя ей, Владычице Лотлориэна, предложили Кольцо Всевластья, и она его отвергла.",
+    "tr": "Elf Galadriel, kendi diyarına hükmetmek için Valinor'dan ayrıldı; çağlar sonra, Lothlórien Hanımı iken kendisine sunulan Tek Yüzük'ü geri çevirdi.",
+    "zh": "精灵加拉德瑞尔离开维林诺，一心想治理一方属于自己的国度；漫长岁月之后，已是洛丝罗瑞恩夫人的她面对献到眼前的至尊戒，选择了拒绝。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lady of Lothlórien",
+        "de": "Herrin von Lothlórien",
+        "es": "Dama de Lothlórien",
+        "fr": "Dame de Lothlórien",
+        "it": "Dama di Lothlórien",
+        "ja": "ロスロリアンの奥方",
+        "ko": "로스로리엔의 귀부인",
+        "pt": "Senhora de Lothlórien",
+        "ru": "Владычица Лотлориэна",
+        "tr": "Lothlórien Hanımı",
+        "zh": "洛丝罗瑞恩夫人"
+      },
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Bearing Nenya, one of the Three Rings",
+        "de": "Trägerin Nenyas, eines der Drei Ringe",
+        "es": "Portadora de Nenya, uno de los Tres",
+        "fr": "Porteuse de Nenya, un des Trois Anneaux",
+        "it": "Custode di Nenya, uno dei Tre Anelli",
+        "ja": "三つの指輪の一つ、ネンヤの所持者",
+        "ko": "세 반지 중 하나인 네냐를 지님",
+        "pt": "Portadora de Nenya, um dos Três Anéis",
+        "ru": "Владелица Нэньи, одного из Трёх колец",
+        "tr": "Üç Yüzük'ten biri olan Nenya'yı taşıması",
+        "zh": "持有三戒之一南雅"
+      }
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Finarfin and Eärwen",
+        "de": "Finarfin und Earwen",
+        "es": "Finarfin y Eärwen",
+        "fr": "Finarfin et Eärwen",
+        "it": "Finarfin ed Eärwen",
+        "ja": "フィナルフィンとエアルウェン",
+        "ko": "피나르핀과 에아르웬",
+        "pt": "Finarfin e Eärwen",
+        "ru": "Финарфин и Эарвен",
+        "tr": "Finarfin ve Eärwen",
+        "zh": "菲纳芬与埃雅玟"
+      },
+      "wiki": "finarfin"
+    },
+    {
+      "label": "spouse",
+      "wiki": "celeborn"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Cate Blanchett, Morfydd Clark",
+        "de": "Cate Blanchett, Morfydd Clark",
+        "es": "Cate Blanchett, Morfydd Clark",
+        "fr": "Cate Blanchett, Morfydd Clark",
+        "it": "Cate Blanchett, Morfydd Clark",
+        "ja": "C・ブランシェット、M・クラーク",
+        "ko": "케이트 블란쳇, 모르피드 클라크",
+        "pt": "Cate Blanchett, Morfydd Clark",
+        "ru": "Кейт Бланшетт, Морфид Кларк",
+        "tr": "Cate Blanchett, Morfydd Clark",
+        "zh": "凯特·布兰切特、墨菲德·克拉克"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Galadriel joins the rebellion of the Ñoldor and leaves Valinor, wanting a realm of her own",
+        "de": "Im Wunsch nach einem eigenen Reich schließt sich Galadriel der Rebellion der Noldor an und verlässt Valinor",
+        "es": "Galadriel se une a la Rebelión de los Noldor y abandona Valinor, deseosa de un reino propio",
+        "fr": "Galadriel se joint à la Rébellion des Noldor et quitte Valinor, désireuse d'avoir un royaume à elle",
+        "it": "Galadriel si unisce alla Ribellione dei Noldor e lascia Valinor, desiderosa di un regno tutto suo",
+        "ja": "ガラドリエルが自らの国を求めてノルドールの反乱に加わり、ヴァリノールを去る",
+        "ko": "갈라드리엘이 자신만의 왕국을 꿈꾸며 놀도르의 반란에 가담해 발리노르를 떠난다",
+        "pt": "Galadriel adere à rebelião dos Noldor e deixa Valinor, desejosa de um reino só seu",
+        "ru": "Галадриэль примыкает к мятежу нолдор и покидает Валинор, мечтая о собственном королевстве",
+        "tr": "Galadriel, kendi diyarını yönetme arzusuyla Noldor'un İsyanı'na katılır ve Valinor'dan ayrılır",
+        "zh": "加拉德瑞尔加入诺多族的反叛，离开维林诺，渴望拥有自己的国度"
+      }
+    },
+    {
+      "when": "FA 52",
+      "text": {
+        "en": "Galadriel arrives in Menegroth and is welcomed at the court of Thingol and Melian",
+        "de": "Galadriel kommt nach Menegroth und wird am Hof von Thingol und Melian willkommen geheißen",
+        "es": "Galadriel llega a Menegroth y es acogida en la corte de Thingol y Melian",
+        "fr": "Galadriel arrive à Menegroth, où Thingol et Melian l'accueillent à leur cour",
+        "it": "Galadriel giunge a Menegroth ed è accolta alla corte di Thingol e Melian",
+        "ja": "ガラドリエルがメネグロスに着き、シンゴルとメリアンの宮廷に迎えられる",
+        "ko": "갈라드리엘이 메네그로스에 이르러 싱골과 멜리안의 궁정에서 환대받는다",
+        "pt": "Galadriel chega a Menegroth e é acolhida na corte de Thingol e Melian",
+        "ru": "Галадриэль приходит в Менегрот, где её радушно принимают при дворе Тингола и Мелиан",
+        "tr": "Galadriel Menegroth'a varır; Thingol ile Melian'ın sarayında iyi karşılanır",
+        "zh": "加拉德瑞尔来到明霓国斯，在辛葛与美丽安的宫廷受到欢迎"
+      }
+    },
+    {
+      "text": {
+        "en": "Celebrimbor entrusts Galadriel with Nenya after she counsels him to hide the Three Rings from Sauron",
+        "de": "Celebrimbor vertraut Galadriel Nenya an, nachdem sie ihm geraten hat, die Drei Ringe vor Sauron zu verbergen",
+        "es": "Celebrimbor confía Nenya a Galadriel, que le ha aconsejado ocultar a Sauron los Tres Anillos",
+        "fr": "Celebrimbor confie Nenya à Galadriel, qui lui a conseillé de cacher les Trois Anneaux à Sauron",
+        "it": "Celebrimbor affida Nenya a Galadriel, che gli ha consigliato di nascondere a Sauron i Tre Anelli",
+        "ja": "ガラドリエルが三つの指輪をサウロンから隠すよう助言し、ケレブリンボールは彼女にネンヤを託す",
+        "ko": "세 반지를 사우론에게서 숨기라는 갈라드리엘의 조언을 듣고 켈레브림보르가 그녀에게 네냐를 맡긴다",
+        "pt": "Celebrimbor confia Nenya a Galadriel depois que ela o aconselha a esconder de Sauron os Três Anéis",
+        "ru": "Галадриэль советует Келебримбору скрыть Три кольца от Саурона, и он вверяет ей Нэнью",
+        "tr": "Celebrimbor, Üç Yüzük'ü Sauron'dan gizlemesini öğütleyen Galadriel'e Nenya'yı emanet eder",
+        "zh": "加拉德瑞尔劝凯勒布林博藏起三戒，以防落入索隆之手，他随后将南雅托付给她"
+      }
+    },
+    {
+      "when": "TA 2463",
+      "text": {
+        "en": "Galadriel wants Gandalf to lead the new White Council, but Saruman is chosen instead",
+        "de": "Galadriel wünscht sich Gandalf als Oberhaupt des neuen Weißen Rates, doch gewählt wird Saruman",
+        "es": "Galadriel quiere que Gandalf presida el nuevo Concilio Blanco, pero el elegido es Saruman",
+        "fr": "Galadriel veut voir Gandalf à la tête du nouveau Conseil Blanc, mais c'est Saroumane qui est choisi",
+        "it": "Galadriel vorrebbe Gandalf a capo del nuovo Bianco Consiglio, ma viene scelto Saruman",
+        "ja": "ガラドリエルは新たな白の会議の長にガンダルフを望むが、サルマンが選ばれる",
+        "ko": "갈라드리엘은 간달프가 새로 결성된 백색회의를 이끌기를 바라지만, 사루만이 대신 선출된다",
+        "pt": "Galadriel quer Gandalf à frente do novo Conselho Branco, mas Saruman é o escolhido",
+        "ru": "Галадриэль хочет, чтобы новый Белый Совет возглавил Гэндальф, но избирают Сарумана",
+        "tr": "Galadriel yeni kurulan Ak Divan'ın başına Gandalf'ın geçmesini ister, ama Saruman seçilir",
+        "zh": "加拉德瑞尔希望由甘道夫领导新成立的白道会，但最终当选的是萨茹曼"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Galadriel hides Eorl and his riders in a white mist on their way to the Field of Celebrant",
+        "de": "Galadriel verbirgt Eorl und seine Reiter auf dem Weg zum Feld von Celebrant in weißem Nebel",
+        "es": "Galadriel oculta en una niebla blanca a Eorl y sus jinetes, camino del Campo de Celebrant",
+        "fr": "Galadriel dissimule Eorl et ses cavaliers dans une brume blanche sur la route du Champ de Celebrant",
+        "it": "Galadriel cela in una bianca nebbia Eorl e i suoi cavalieri in marcia verso il Campo di Celebrant",
+        "ja": "ガラドリエルが、ケレブラントの野へ向かうエオルと騎兵たちを白い霧で隠す",
+        "ko": "켈레브란트 평원으로 향하는 에오를과 기사들을 갈라드리엘이 흰 안개로 감추어 준다",
+        "pt": "Galadriel oculta Eorl e seus cavaleiros numa névoa branca a caminho do Campo de Celebrant",
+        "ru": "Галадриэль укрывает белым туманом Эорла и его всадников на пути к полю Келебранта",
+        "tr": "Galadriel, Celebrant Çayırı'na giden Eorl ile süvarilerini beyaz bir sisle gizler",
+        "zh": "埃奥尔率骑兵奔赴凯勒布兰特原野，加拉德瑞尔以白雾掩护他们行军"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Frodo offers Galadriel the One Ring in Lothlórien, and she refuses it",
+        "de": "In Lothlórien bietet Frodo Galadriel den Einen Ring an, doch sie lehnt ab",
+        "es": "Frodo ofrece el Anillo Único a Galadriel en Lothlórien, y ella lo rechaza",
+        "fr": "En Lothlórien, Frodon offre l'Anneau Unique à Galadriel, qui le refuse",
+        "it": "A Lothlórien Frodo offre l'Unico Anello a Galadriel, che lo rifiuta",
+        "ja": "フロドがロスロリアンでガラドリエルに一つの指輪を差し出すが、彼女はこれを拒む",
+        "ko": "로스로리엔에서 프로도가 절대반지를 내주려 하지만 갈라드리엘은 거절한다",
+        "pt": "Em Lothlórien, Frodo oferece o Um Anel a Galadriel, e ela o recusa",
+        "ru": "В Лотлориэне Фродо предлагает Галадриэли Кольцо Всевластья, и она отказывается от него",
+        "tr": "Frodo Lothlórien'de Tek Yüzük'ü Galadriel'e sunar, ama Galadriel onu geri çevirir",
+        "zh": "弗罗多在洛丝罗瑞恩提出将至尊戒交给加拉德瑞尔，她拒绝了"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "After Sauron's fall, Galadriel throws down the walls of Dol Guldur and lays bare its pits",
+        "de": "Nach Saurons Sturz reißt Galadriel die Mauern von Dol Guldur nieder und legt seine Verliese bloß",
+        "es": "Tras la caída de Sauron, Galadriel derriba los muros de Dol Guldur y deja al descubierto sus fosos",
+        "fr": "Après la chute de Sauron, Galadriel abat les murs de Dol Guldur et met à nu ses fosses",
+        "it": "Caduto Sauron, Galadriel abbatte le mura di Dol Guldur e ne mette a nudo i pozzi",
+        "ja": "サウロンの没落後、ガラドリエルがドル・グルドゥアの城壁を崩し、地下の穴を白日の下にさらす",
+        "ko": "사우론이 몰락한 뒤 갈라드리엘이 돌 굴두르의 성벽을 무너뜨리고 그 구덩이들을 드러낸다",
+        "pt": "Após a queda de Sauron, Galadriel derruba as muralhas de Dol Guldur e põe a descoberto seus poços",
+        "ru": "После падения Саурона Галадриэль рушит стены Дол Гулдура и обнажает его подземелья",
+        "tr": "Sauron'un düşüşünün ardından Galadriel, Dol Guldur'un surlarını yıkar ve çukurlarını gözler önüne serer",
+        "zh": "索隆败亡后，加拉德瑞尔推倒多古尔都的城墙，使其中的坑牢暴露于天光之下"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Galadriel sails from the Grey Havens with the other Ring-bearers and returns to the Undying Lands",
+        "de": "Mit den anderen Ringträgern segelt Galadriel von den Grauen Anfurten zurück in die Unsterblichen Lande",
+        "es": "Galadriel zarpa de los Puertos Grises con los demás Portadores y regresa a las Tierras Imperecederas",
+        "fr": "Galadriel embarque aux Havres Gris avec les autres Porteurs d'Anneaux et regagne les Terres Immortelles",
+        "it": "Galadriel salpa dai Porti Grigi con gli altri Portatori degli Anelli e torna alle Terre Imperiture",
+        "ja": "ガラドリエルがほかの指輪所持者とともに灰色港から船出し、不死の国へ帰る",
+        "ko": "갈라드리엘이 다른 반지의 사자들과 함께 회색항구에서 배를 타고 불사의 땅으로 돌아간다",
+        "pt": "Galadriel parte dos Portos Cinzentos com os outros Portadores dos Anéis e volta às Terras Imortais",
+        "ru": "Галадриэль отплывает из Серых Гаваней с другими хранителями Колец и возвращается в Бессмертные земли",
+        "tr": "Galadriel, öteki Yüzük Taşıyıcılarıyla Gri Limanlar'dan yelken açıp Ölümsüz Topraklar'a döner",
+        "zh": "加拉德瑞尔与其他持戒人一同从灰港启航，重返不死之地"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "galadriel",
+      "occasion": {
+        "en": "to Frodo, beside her Mirror in Lothlórien",
+        "de": "zu Frodo, an ihrem Spiegel in Lothlórien",
+        "es": "a Frodo, junto a su Espejo en Lothlórien",
+        "fr": "à Frodon, auprès de son Miroir, en Lothlórien",
+        "it": "a Frodo, accanto al suo Specchio, a Lothlórien",
+        "ja": "フロドに、ロスロリアンにある自らの鏡のかたわらで",
+        "ko": "로스로리엔, 자신의 거울 곁에서 프로도에게",
+        "pt": "a Frodo, junto ao seu Espelho em Lothlórien",
+        "ru": "к Фродо, у её Зеркала в Лотлориэне",
+        "tr": "Frodo'ya, Lothlórien'de, Ayna'nın başında",
+        "zh": "对弗罗多，在洛丝罗瑞恩的水镜旁"
+      }
+    },
+    {
+      "speaker": "galadriel",
+      "occasion": {
+        "en": "to Frodo, beside her Mirror in Lothlórien",
+        "de": "zu Frodo, an ihrem Spiegel in Lothlórien",
+        "es": "a Frodo, junto a su Espejo en Lothlórien",
+        "fr": "à Frodon, auprès de son Miroir, en Lothlórien",
+        "it": "a Frodo, accanto al suo Specchio, a Lothlórien",
+        "ja": "フロドに、ロスロリアンにある自らの鏡のかたわらで",
+        "ko": "로스로리엔, 자신의 거울 곁에서 프로도에게",
+        "pt": "a Frodo, junto ao seu Espelho em Lothlórien",
+        "ru": "к Фродо, у её Зеркала в Лотлориэне",
+        "tr": "Frodo'ya, Lothlórien'de, Ayna'nın başında",
+        "zh": "对弗罗多，在洛丝罗瑞恩的水镜旁"
+      }
+    },
+    {},
+    {}
+  ]
+}

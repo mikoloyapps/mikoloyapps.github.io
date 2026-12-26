@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![Angband surlarının dibinde bir elf ordusu](nirnaethArnoediad/1.jpg)
 
 > *"Aurë entuluva! Gün yeniden doğacak!"*
 >> \- Húrin, Gothmog'un muhafız trollerine, Silmarillion'da

@@ -1,4 +1,4 @@
-![](salgant/0.jpg)
+![Salgant, Lord of the House of the Harp in Gondolin, with his harp](salgant/0.jpg)
 
 <53>**Salgant** was an Elf of Gondolin.
 

@@ -1,4 +1,4 @@
-![](valinor/1.jpg)
+![Una bianca nave elfica davanti a un porto dalle cupole dorate](valinor/1.jpg)
 
 > *"Bianche sponde, e al di là di queste un verde paesaggio sotto una lesta aurora."*
 >> \- Gandalf a Pipino, a Minas Tirith, in Il ritorno del re (film)
@@ -10,7 +10,7 @@
 # Geografia
 ---
 
-![](valinor/2.jpg)
+![Le vette di Valinor sopra le nubi](valinor/2.jpg)
 
 #### Le vette di Valinor sopra le nuvole
 

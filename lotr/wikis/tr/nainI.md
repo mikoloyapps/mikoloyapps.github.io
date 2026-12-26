@@ -1,4 +1,4 @@
-![](nainI/0.jpg)
+![Bir cüce kral, ordusunun başında baltasını kaldırıyor](nainI/0.jpg)
 
 <53>**Náin I**, Durin VI'nın oğluydu ve babasının ardından Khazad-dûm Kralı oldu.
 

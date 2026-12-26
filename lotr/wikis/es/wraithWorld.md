@@ -1,4 +1,4 @@
-![](wraithWorld/0.jpg)
+![Un Espectro del Anillo coronado, tal como se ve en el mundo de los espectros](wraithWorld/0.jpg)
 
 <53>El **mundo de los espectros** era el reino invisible en el que tenían forma los espíritus malditos, como los Espectros del Anillo.
 

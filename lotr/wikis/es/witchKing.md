@@ -1,4 +1,4 @@
-![](witchKing/1.jpg)
+![El Rey Brujo alza su espada llameante a lomos de su bestia alada (película)](witchKing/1.jpg)
 
 > *"Sobre ella se sentaba una figura envuelta en un manto negro, enorme y amenazadora. Llevaba una corona de acero, pero entre el borde de la corona y el manto no se veía nada, salvo el brillo mortal de unos ojos: el Señor de los Nazgûl... ahora había regresado, trayendo la ruina, convirtiendo la esperanza en desesperación y la victoria en muerte. Blandía una gran maza negra."*
 >> \- El retorno del Rey
@@ -46,7 +46,7 @@
 
 <53>Ahora, la única resistencia contra sus fuerzas era el Reino de Arthedain. Los ejércitos del Rey Brujo invadieron Arthedain y estuvieron a punto de destruirlo, pero el rey Araphor, con la ayuda de los Elfos de Lindon y Rivendel, logró defender la capital, Fornost Erain, y hacer retroceder a los invasores.
 
-![](witchKing/6.jpg)
+![El Rey Brujo entre llamas, con las manos apoyadas en una espada resplandeciente](witchKing/6.jpg)
 
 <53>Siguió una paz precaria, pero el inmortal Señor de los Nazgûl podía librar su guerra durante cientos de años. Tras la muerte del último Dúnadan superviviente de Cardolan en el año 1636 de la Tercera Edad, envió espíritus malignos, los Tumularios, a las Quebradas de los Túmulos para evitar el renacimiento de aquel reino. Finalmente, en el año 1974, el Rey Brujo se alzó con la victoria en el norte, cuando sus fuerzas tomaron Fornost Erain. Con su caída se derrumbó el último bastión del antiguo Reino del Norte, y aunque Arvedui Último Rey intentó escapar por el extremo norte, se ahogó en la Bahía de Hielo de Forochel y los últimos vestigios del reino de Arnor se extinguieron.
 

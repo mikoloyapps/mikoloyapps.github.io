@@ -1,0 +1,144 @@
+{
+  "sentence": {
+    "en": "Náin I ruled Khazad-dûm for a single year before the Balrog that had slain his father killed him too, and Durin's Folk fled their ancient home.",
+    "de": "Náin I. herrschte nur ein einziges Jahr über Khazad-dûm, ehe der Balrog, der schon seinen Vater erschlagen hatte, auch ihn tötete und Durins Volk aus seiner alten Heimat floh.",
+    "es": "Náin I reinó en Khazad-dûm un solo año antes de que el Balrog que había matado a su padre acabara también con él y el Pueblo de Durin huyera de su antiguo hogar.",
+    "fr": "Náin I ne régna qu'un an sur Khazad-dûm : le Balrog qui avait abattu son père le tua à son tour, et le Peuple de Durin s'enfuit de son antique demeure.",
+    "it": "Náin I regnò su Khazad-dûm un solo anno, prima che il Balrog che gli aveva ucciso il padre uccidesse anche lui e il Popolo di Durin fuggisse dalla sua antica dimora.",
+    "ja": "ナイン一世がカザド＝ドゥムを治めたのは、わずか一年であった。父を殺したバルログに自らも命を奪われ、ドゥリンの一族は古来の故郷を逃れた。",
+    "ko": "나인 1세가 크하잣둠을 다스린 지 겨우 한 해 만에 아버지를 죽인 발로그가 그마저 죽이자, 두린 일족은 오랜 고향을 버리고 달아났다.",
+    "pt": "Náin I reinou em Khazad-dûm por um único ano, até que o Balrog que matara seu pai também o matou, e o Povo de Durin fugiu de seu antigo lar.",
+    "ru": "Наин I правил Кхазад-думом всего год: балрог, сразивший его отца, убил и его самого, и народ Дурина бежал из своего древнего дома.",
+    "tr": "I. Náin, Khazad-dûm'a yalnızca bir yıl hükmetti; babasını öldüren Balrog onun da canını aldı ve Durin'in Halkı kadim yurdundan kaçtı.",
+    "zh": "纳因一世统治卡扎督姆仅仅一年，杀死他父亲的炎魔便也夺去了他的性命，都林一族就此逃离古老的家园。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Khazad-dûm",
+        "de": "König von Khazad-dûm",
+        "es": "Rey de Khazad-dûm",
+        "fr": "Roi de Khazad-dûm",
+        "it": "Re di Khazad-dûm",
+        "ja": "カザド＝ドゥムの王",
+        "ko": "크하잣둠의 왕",
+        "pt": "Rei de Khazad-dûm",
+        "ru": "Король Кхазад-дума",
+        "tr": "Khazad-dûm Kralı",
+        "zh": "卡扎督姆之王"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "killedBy",
+      "wiki": "durinsBane"
+    },
+    {
+      "label": "reigned",
+      "when": "TA 1980-1981"
+    },
+    {
+      "label": "father",
+      "wiki": "durinVI"
+    },
+    {
+      "label": "son",
+      "text": {
+        "en": "Thráin I",
+        "de": "Thráin I",
+        "es": "Thráin I",
+        "fr": "Thráin Ier",
+        "it": "Thráin I",
+        "ja": "スライン一世",
+        "ko": "스라인 1세",
+        "pt": "Thráin I",
+        "ru": "Траин I",
+        "tr": "I. Thráin",
+        "zh": "瑟莱因一世"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 1832",
+      "text": {
+        "en": "Náin is born, the son and heir of Durin VI",
+        "de": "Náin, Sohn und Erbe Durins VI., wird geboren",
+        "es": "Nace Náin, hijo y heredero de Durin VI",
+        "fr": "Náin, fils et héritier de Durin VI, voit le jour",
+        "it": "Nasce Náin, figlio ed erede di Durin VI",
+        "ja": "ドゥリン六世の息子にして世継のナインが生まれる",
+        "ko": "두린 6세의 아들이자 후계자인 나인이 태어난다",
+        "pt": "Nasce Náin, filho e herdeiro de Durin VI",
+        "ru": "Рождается Наин, сын и наследник Дурина VI",
+        "tr": "VI. Durin'in oğlu ve vârisi Náin doğar",
+        "zh": "都林六世之子、王位继承人纳因出生"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "The Balrog slays Durin VI, and Náin becomes King of Khazad-dûm",
+        "de": "Der Balrog erschlägt Durin VI., und Náin wird König von Khazad-dûm",
+        "es": "El Balrog mata a Durin VI, y Náin se convierte en Rey de Khazad-dûm",
+        "fr": "Le Balrog tue Durin VI, et Náin devient roi de Khazad-dûm",
+        "it": "Il Balrog uccide Durin VI, e Náin diventa re di Khazad-dûm",
+        "ja": "バルログがドゥリン六世を殺し、ナインがカザド＝ドゥムの王となる",
+        "ko": "발로그가 두린 6세를 죽이고, 나인이 크하잣둠의 왕이 된다",
+        "pt": "O Balrog mata Durin VI, e Náin se torna Rei de Khazad-dûm",
+        "ru": "Балрог убивает Дурина VI, и Наин становится королём Кхазад-дума",
+        "tr": "Balrog, VI. Durin'i öldürür ve Náin, Khazad-dûm Kralı olur",
+        "zh": "炎魔杀死都林六世，纳因成为卡扎督姆之王"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "The Balrog kills Náin a year after his father's death",
+        "de": "Der Balrog tötet Náin ein Jahr nach dem Tod seines Vaters",
+        "es": "El Balrog mata a Náin un año después de la muerte de su padre",
+        "fr": "Le Balrog tue Náin un an après la mort de son père",
+        "it": "Il Balrog uccide Náin un anno dopo la morte del padre",
+        "ja": "父の死の一年後、ナインもバルログに殺される",
+        "ko": "아버지가 죽은 지 1년 만에 나인도 발로그에게 죽는다",
+        "pt": "O Balrog mata Náin um ano após a morte de seu pai",
+        "ru": "Балрог убивает Наина через год после гибели его отца",
+        "tr": "Babasının ölümünden bir yıl sonra Náin'i de Balrog öldürür",
+        "zh": "父亲死后一年，纳因也被炎魔杀害"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "The remainder of Durin's Folk flee Khazad-dûm, which becomes known as Moria",
+        "de": "Der Rest von Durins Volk flieht aus Khazad-dûm, das fortan Moria genannt wird",
+        "es": "Los supervivientes del Pueblo de Durin huyen de Khazad-dûm, que pasa a conocerse como Moria",
+        "fr": "Les survivants du Peuple de Durin fuient Khazad-dûm, désormais connue sous le nom de Moria",
+        "it": "I superstiti del Popolo di Durin fuggono da Khazad-dûm, che prende il nome di Moria",
+        "ja": "ドゥリンの一族の生き残りがカザド＝ドゥムを逃れ、その地はモリアと呼ばれるようになる",
+        "ko": "남은 두린 일족이 크하잣둠에서 달아나고, 그곳은 모리아로 불리게 된다",
+        "pt": "O que resta do Povo de Durin foge de Khazad-dûm, que passa a ser conhecida como Moria",
+        "ru": "Уцелевшие из народа Дурина бегут из Кхазад-дума, который начинают называть Морией",
+        "tr": "Durin'in Halkı'ndan geriye kalanlar, sonradan Moria diye anılacak Khazad-dûm'dan kaçar",
+        "zh": "都林一族的幸存者逃离卡扎督姆，此地从此被称为墨瑞亚"
+      }
+    },
+    {
+      "when": "TA 1999",
+      "text": {
+        "en": "Náin's son Thráin I founds a new kingdom at the Lonely Mountain",
+        "de": "Náins Sohn Thráin I. gründet am Einsamen Berg ein neues Königreich",
+        "es": "Thráin I, hijo de Náin, funda un nuevo reino en la Montaña Solitaria",
+        "fr": "Thráin Ier, fils de Náin, fonde un nouveau royaume à la Montagne Solitaire",
+        "it": "Thráin I, figlio di Náin, fonda un nuovo regno alla Montagna Solitaria",
+        "ja": "ナインの息子スライン一世が、はなれ山に新たな王国を築く",
+        "ko": "나인의 아들 스라인 1세가 외로운 산에 새 왕국을 세운다",
+        "pt": "Thráin I, filho de Náin, funda um novo reino na Montanha Solitária",
+        "ru": "Сын Наина, Траин I, основывает новое королевство у Одинокой горы",
+        "tr": "Náin'in oğlu I. Thráin, Yalnız Dağ'da yeni bir krallık kurar",
+        "zh": "纳因之子瑟莱因一世在孤山建立新王国"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](wraithWorld/0.jpg)
+![Tayf dünyasında görüldüğü hâliyle taçlı bir Yüzüktayfı](wraithWorld/0.jpg)
 
 <53>**Tayf dünyası**, Yüzüktayfları gibi lanetli ruhların biçim kazandığı görünmez âlemdi.
 

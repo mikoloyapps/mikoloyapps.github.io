@@ -1,4 +1,4 @@
-![](mahtan/1.jpg)
+![Círdan und Mahtan, zwei der wenigen bärtigen Elben](mahtan/1.jpg)
 
 <53>**Mahtan** war ein berühmter Metallurg der Noldor aus Aman und der Vater von Nerdanel, der Frau Feanors.
 

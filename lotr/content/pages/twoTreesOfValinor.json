@@ -1,0 +1,243 @@
+{
+  "sentence": {
+    "en": "The Two Trees, silver Telperion and golden Laurelin, lit Valinor for ages and died in a single hour; their last flower and last fruit became the Moon and the Sun.",
+    "de": "Die Zwei Bäume, Telperion in Silber und Laurelin in Gold, erhellten Valinor über Zeitalter und starben in einer einzigen Stunde; aus ihrer letzten Blüte und letzten Frucht wurden Mond und Sonne.",
+    "es": "Los Dos Árboles, Telperion, de plata, y Laurelin, de oro, iluminaron Valinor durante edades y murieron en una sola hora; su última flor y su último fruto se convirtieron en la Luna y el Sol.",
+    "fr": "Les Deux Arbres, Telperion d'argent et Laurelin d'or, éclairèrent Valinor durant des âges et moururent en une seule heure ; leur dernière fleur et leur dernier fruit devinrent la Lune et le Soleil.",
+    "it": "I Due Alberi, Telperion d'argento e Laurelin d'oro, illuminarono Valinor per ere intere e morirono in una sola ora; l'ultimo fiore e l'ultimo frutto divennero la Luna e il Sole.",
+    "ja": "銀のテルペリオンと金のラウレリン、この二つの木は長きにわたりヴァリノールを照らしたのち、ひとときのうちに枯れ、最後の花と最後の実が月と太陽になった。",
+    "ko": "은빛 텔페리온과 금빛 라우렐린, 두 나무는 오랜 세월 발리노르를 밝히다 단 한 시간 만에 스러졌고, 마지막 꽃과 마지막 열매는 달과 해가 되었다.",
+    "pt": "As Duas Árvores, a prateada Telperion e a dourada Laurelin, iluminaram Valinor por eras e morreram em uma só hora; sua última flor e seu último fruto tornaram-se a Lua e o Sol.",
+    "ru": "Два Древа, серебряный Тельперион и золотая Лаурелин, веками освещали Валинор и погибли в один час; их последний цветок и последний плод стали Луной и Солнцем.",
+    "tr": "İki Ağaç, gümüş Telperion ile altın Laurelin, Valinor'u çağlar boyu aydınlattı ve tek bir saat içinde öldü; son çiçekleri Ay'a, son meyveleri Güneş'e dönüştü.",
+    "zh": "银色的泰尔佩瑞安与金色的劳瑞林照耀维林诺无数岁月，却在一时之间双双凋亡；最后的花与果化作了月亮和太阳。"
+  },
+  "facts": [
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Yavanna's song and Nienna's tears",
+        "de": "Yavannas Gesang und Niennas Tränen",
+        "es": "Canto de Yavanna y lágrimas de Nienna",
+        "fr": "Chant de Yavanna et larmes de Nienna",
+        "it": "Canto di Yavanna e lacrime di Nienna",
+        "ja": "ヤヴァンナの歌とニエンナの涙",
+        "ko": "야반나의 노래와 니엔나의 눈물",
+        "pt": "Canto de Yavanna e lágrimas de Nienna",
+        "ru": "Песнь Йаванны и слёзы Ниэнны",
+        "tr": "Yavanna'nın şarkısı, Nienna'nın gözyaşı",
+        "zh": "雅凡娜的歌声与涅娜的泪水"
+      },
+      "wiki": "nienna"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "The green mound Ezellohar, near Valmar",
+        "de": "Der grüne Hügel Ezellohar bei Valmar",
+        "es": "Ezellohar, loma verde cerca de Valmar",
+        "fr": "Tertre vert d'Ezellohar, près de Valmar",
+        "it": "Verde poggio Ezellohar, presso Valmar",
+        "ja": "ヴァルマール近郊の緑の丘エゼルロハール",
+        "ko": "발마르 인근 푸른 언덕 에젤로하르",
+        "pt": "Ezellohar, colina verde perto de Valmar",
+        "ru": "Зелёный холм Эзеллохар близ Валмара",
+        "tr": "Valmar yakınındaki yeşil tepe Ezellohar",
+        "zh": "维尔玛附近的青丘埃泽洛哈尔"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Gave Valinor its light and its hours",
+        "de": "Gaben Valinor Licht und Stundenmaß",
+        "es": "Daban a Valinor su luz y sus horas",
+        "fr": "Lumière et mesure des heures à Valinor",
+        "it": "Davano a Valinor la luce e le ore",
+        "ja": "ヴァリノールに光と時の区切りを与える",
+        "ko": "발리노르에 빛과 시간을 부여",
+        "pt": "Davam a Valinor a luz e as horas",
+        "ru": "Давали Валинору свет и счёт часов",
+        "tr": "Valinor'a ışığını ve saatlerini verme",
+        "zh": "赋予维林诺光明与时辰"
+      }
+    },
+    {
+      "label": "destroyed",
+      "text": {
+        "en": "By Melkor and Ungoliant",
+        "de": "Melkor und Ungolianth",
+        "es": "Obra de Melkor y Ungoliant",
+        "fr": "Melkor et Ungoliant",
+        "it": "Per mano di Melkor e Ungoliant",
+        "ja": "メルコールとウンゴリアント",
+        "ko": "멜코르와 웅골리안트",
+        "pt": "Obra de Melkor e Ungoliant",
+        "ru": "Мелькор и Унголиант",
+        "tr": "Melkor ve Ungoliant",
+        "zh": "米尔寇与乌苟立安特所为"
+      },
+      "wiki": "ungoliant"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Their light, kept in the Silmarils",
+        "de": "Ihr Licht, bewahrt in den Silmaril",
+        "es": "Su luz, guardada en los Silmarils",
+        "fr": "Leur lumière, gardée dans les Silmarils",
+        "it": "La loro luce, custodita nei Silmaril",
+        "ja": "シルマリルに残るその光",
+        "ko": "실마릴들에 담긴 두 나무의 빛",
+        "pt": "Sua luz, preservada nas Silmarils",
+        "ru": "Свет, сохранённый в Сильмариллах",
+        "tr": "Silmarillerde saklı kalan ışıkları",
+        "zh": "留存于精灵宝钻中的光芒"
+      },
+      "wiki": "silmarils"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Yavanna sings on the mound Ezellohar, Nienna weeps, and the Two Trees rise into flower",
+        "de": "Yavanna singt auf dem Hügel Ezellohar, Nienna weint, und die Zwei Bäume wachsen empor und erblühen",
+        "es": "Yavanna canta en la loma de Ezellohar, Nienna llora y los Dos Árboles brotan y florecen",
+        "fr": "Yavanna chante sur le tertre d'Ezellohar, Nienna pleure, et les Deux Arbres s'élèvent et fleurissent",
+        "it": "Yavanna canta sul poggio Ezellohar, Nienna piange, e i Due Alberi crescono e fioriscono",
+        "ja": "エゼルロハールの丘でヤヴァンナが歌い、ニエンナが涙を流すと、二つの木が生い立ち花開く",
+        "ko": "에젤로하르 언덕에서 야반나가 노래하고 니엔나가 눈물 흘리자, 두 나무가 자라나 꽃을 피운다",
+        "pt": "Yavanna canta na colina Ezellohar, Nienna chora, e as Duas Árvores crescem e florescem",
+        "ru": "Йаванна поёт на холме Эзеллохар, Ниэнна плачет, и Два Древа поднимаются и расцветают",
+        "tr": "Yavanna Ezellohar tepesinde şarkı söyler, Nienna ağlar, İki Ağaç yükselip çiçeğe durur",
+        "zh": "雅凡娜在埃泽洛哈尔山丘上歌唱，涅娜垂泪，双圣树生长绽放"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor captures the mingled light of both Trees in three jewels, the Silmarils",
+        "de": "Feanor fängt das vermischte Licht beider Bäume in drei Juwelen ein, den Silmaril",
+        "es": "Fëanor captura la luz entremezclada de ambos Árboles en tres joyas, los Silmarils",
+        "fr": "Fëanor capture la lumière mêlée des Deux Arbres dans trois joyaux, les Silmarils",
+        "it": "Fëanor racchiude la luce commista dei Due Alberi in tre gioielli, i Silmaril",
+        "ja": "フェアノールが二つの木の混じり合う光を三つの宝玉シルマリルに封じ込める",
+        "ko": "페아노르가 두 나무의 어우러진 빛을 세 보석 실마릴들에 담아낸다",
+        "pt": "Fëanor captura a luz mesclada das duas Árvores em três joias, as Silmarils",
+        "ru": "Феанор заключает смешанный свет обоих Древ в три драгоценных камня — Сильмариллы",
+        "tr": "Fëanor, İki Ağaç'ın birbirine karışan ışığını üç mücevhere, Silmarillere hapseder",
+        "zh": "费艾诺将双圣树交融的光芒封入三颗宝石，即精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor stabs the Trees during a festival, and Ungoliant drinks from the wounds and poisons them",
+        "de": "Melkor durchbohrt die Bäume während eines Festes, und Ungolianth trinkt aus den Wunden und vergiftet sie",
+        "es": "Melkor atraviesa los Árboles durante una fiesta, y Ungoliant bebe de las heridas y los envenena",
+        "fr": "Melkor transperce les Arbres pendant une fête ; Ungoliant boit à leurs plaies et les empoisonne",
+        "it": "Melkor trafigge gli Alberi durante una festa; Ungoliant beve dalle ferite e li avvelena",
+        "ja": "祝祭のさなかメルコールが二つの木を刺し、ウンゴリアントが傷口をすすって毒を注ぎ込む",
+        "ko": "축제 중에 멜코르가 두 나무를 찌르고, 웅골리안트가 상처를 빨아 마시고 나무에 독을 퍼뜨린다",
+        "pt": "Melkor trespassa as Árvores durante uma festa; Ungoliant bebe de suas feridas e as envenena",
+        "ru": "Во время празднества Мелькор пронзает Древа, а Унголиант пьёт из ран и отравляет их",
+        "tr": "Bir şenlik sırasında Melkor Ağaçlar'ı deşer, Ungoliant yaralarından içip onları zehirler",
+        "zh": "米尔寇趁节庆刺伤双圣树，乌苟立安特吸吮伤口中的汁液，并注入毒素"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor refuses to break the Silmarils, Yavanna's one chance to revive the Trees",
+        "de": "Feanor will die Silmaril nicht zerbrechen, obwohl Yavanna nur so die Bäume wiederbeleben könnte",
+        "es": "Fëanor se niega a romper los Silmarils, la única posibilidad de Yavanna de revivir los Árboles",
+        "fr": "Fëanor refuse de briser les Silmarils, seule chance pour Yavanna de ranimer les Arbres",
+        "it": "Fëanor rifiuta di spezzare i Silmaril, unica speranza di Yavanna di far rivivere gli Alberi",
+        "ja": "フェアノールが、二つの木を蘇らせるヤヴァンナの唯一の望みであるシルマリルを砕くことを拒む",
+        "ko": "페아노르가 실마릴들을 깨뜨리기를 거부해, 두 나무를 되살릴 야반나의 유일한 기회가 사라진다",
+        "pt": "Fëanor recusa-se a quebrar as Silmarils, única chance de Yavanna para reviver as Árvores",
+        "ru": "Феанор отказывается разбить Сильмариллы — единственную надежду Йаванны оживить Древа",
+        "tr": "Fëanor, Yavanna'nın Ağaçlar'ı diriltmek için tek umudu olan Silmarilleri kırmayı reddeder",
+        "zh": "费艾诺拒绝打破精灵宝钻，雅凡娜救活双圣树的唯一机会就此落空"
+      }
+    },
+    {
+      "text": {
+        "en": "Telperion bears a last silver flower and Laurelin a golden fruit, which become Moon and Sun",
+        "de": "Telperion trägt eine letzte silberne Blüte und Laurelin eine goldene Frucht; aus ihnen werden Mond und Sonne",
+        "es": "Telperion da una última flor de plata y Laurelin un fruto de oro, que se convierten en la Luna y el Sol",
+        "fr": "Telperion donne une dernière fleur d'argent et Laurelin un fruit d'or, qui deviennent la Lune et le Soleil",
+        "it": "Telperion dà un ultimo fiore d'argento e Laurelin un frutto d'oro, che diventano la Luna e il Sole",
+        "ja": "テルペリオンが最後の銀の花を、ラウレリンが金の実をつけ、それぞれ月と太陽になる",
+        "ko": "텔페리온이 마지막으로 피운 은빛 꽃과 라우렐린이 맺은 금빛 열매가 달과 해가 된다",
+        "pt": "Telperion dá uma última flor de prata e Laurelin, um fruto de ouro, que se tornam a Lua e o Sol",
+        "ru": "Тельперион даёт последний серебряный цветок, Лаурелин — золотой плод, и они становятся Луной и Солнцем",
+        "tr": "Telperion son bir gümüş çiçek, Laurelin altın bir meyve verir; bunlar Ay ve Güneş olur",
+        "zh": "泰尔佩瑞安开出最后一朵银花，劳瑞林结出一颗金果，化为月亮与太阳"
+      }
+    },
+    {
+      "text": {
+        "en": "Isildur steals a fruit of Nimloth, the White Tree of Númenor, and saves its line",
+        "de": "Isildur stiehlt eine Frucht von Nimloth, dem Weißen Baum von Númenor, und rettet so dessen Linie",
+        "es": "Isildur roba un fruto de Nimloth, el Árbol Blanco de Númenor, y salva su linaje",
+        "fr": "Isildur dérobe un fruit de Nimloth, l'Arbre Blanc de Númenor, et en sauve la lignée",
+        "it": "Isildur ruba un frutto di Nimloth, l'Albero Bianco di Númenor, e ne salva la stirpe",
+        "ja": "イシルドゥアがヌーメノールの白の木ニムロスの実を盗み出し、その血統を救う",
+        "ko": "이실두르가 누메노르의 백색성수 님로스의 열매를 훔쳐 그 혈통을 지켜 낸다",
+        "pt": "Isildur rouba um fruto de Nimloth, a Árvore Branca de Númenor, e salva a linhagem dela",
+        "ru": "Исилдур похищает плод Нимлота, Белого Древа Нуменора, и спасает его род",
+        "tr": "Isildur, Númenor'un Ak Ağacı Nimloth'un bir meyvesini çalar ve ağacın soyunu kurtarır",
+        "zh": "伊熙尔杜盗出努门诺尔的白树宁洛丝的一颗果实，保住它的血脉"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Galadriel gives Frodo a phial of Eärendil's starlight, a light that goes back to the Trees",
+        "de": "Galadriel schenkt Frodo eine Phiole mit Earendils Sternenlicht, dessen Ursprung die Bäume sind",
+        "es": "Galadriel da a Frodo un frasco con la luz de la estrella de Eärendil, que se remonta a los Árboles",
+        "fr": "Galadriel donne à Frodon une fiole contenant la lumière de l'étoile d'Eärendil, héritée des Arbres",
+        "it": "Galadriel dona a Frodo una fiala con la luce della stella di Eärendil, luce che risale agli Alberi",
+        "ja": "ガラドリエルがフロドに、二つの木に由来するエアレンディルの星の光を収めた玻璃瓶を贈る",
+        "ko": "갈라드리엘이 프로도에게 두 나무에서 비롯된 에아렌딜의 별빛을 담은 유리병을 준다",
+        "pt": "Galadriel dá a Frodo um frasco com a luz da estrela de Eärendil, luz que remonta às Árvores",
+        "ru": "Галадриэль дарит Фродо фиал со светом звезды Эарендиля, который восходит к свету Древ",
+        "tr": "Galadriel Frodo'ya, Eärendil'in yıldızının kökeni Ağaçlar'a uzanan ışığını taşıyan bir şişe verir",
+        "zh": "加拉德瑞尔赠给弗罗多一只水晶瓶，瓶中盛着埃雅仁迪尔的星光，这光源自双圣树"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf leads Aragorn to a sapling of the White Tree on Mount Mindolluin",
+        "de": "Gandalf führt Aragorn zu einem Schössling des Weißen Baumes am Berg Mindolluin",
+        "es": "Gandalf guía a Aragorn hasta un retoño del Árbol Blanco en el Monte Mindolluin",
+        "fr": "Gandalf conduit Aragorn à un jeune plant de l'Arbre Blanc sur le Mont Mindolluin",
+        "it": "Gandalf conduce Aragorn a un virgulto dell'Albero Bianco sul Monte Mindolluin",
+        "ja": "ガンダルフがアラゴルンをミンドルルイン山の白の木の若木へと導く",
+        "ko": "간달프가 아라고른을 민돌루인산의 백색성수 묘목이 있는 곳으로 이끈다",
+        "pt": "Gandalf leva Aragorn até uma muda da Árvore Branca no Monte Mindolluin",
+        "ru": "Гэндальф приводит Арагорна к молодому побегу Белого Древа на горе Миндоллуин",
+        "tr": "Gandalf, Aragorn'u Mindolluin Dağı'ndaki bir Ak Ağaç fidanına götürür",
+        "zh": "甘道夫带领阿拉贡在明多路因山上找到一株白树幼苗"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Pippin, on the ride to Minas Tirith",
+        "de": "zu Pippin, auf dem Ritt nach Minas Tirith",
+        "es": "a Pippin, mientras cabalgan hacia Minas Tirith",
+        "fr": "à Pippin, pendant la chevauchée vers Minas Tirith",
+        "it": "a Pipino, durante la cavalcata verso Minas Tirith",
+        "ja": "ミナス・ティリスへ馬を駆る道中、ピピンに",
+        "ko": "미나스 티리스로 말을 달리며 피핀에게",
+        "pt": "a Pippin, na cavalgada para Minas Tirith",
+        "ru": "Пиппину, по пути верхом в Минас Тирит",
+        "tr": "Pippin'e, Minas Tirith'e at sürerken",
+        "zh": "对皮平说，在策马前往米那斯提力斯的途中"
+      }
+    }
+  ]
+}

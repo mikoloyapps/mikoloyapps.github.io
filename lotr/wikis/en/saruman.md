@@ -1,4 +1,4 @@
-![](saruman/1.jpg)
+![Saruman holds up the palantír atop Orthanc (film)](saruman/1.jpg)
 
 > *"Once he was as great as his fame made him. His knowledge was deep, his thought was subtle, and his hands marvelously skilled; and he had a power over the minds of others. The wise he could persuade, and the smaller folk he could daunt. That power he certainly still keeps. There are not many in Middle-earth that I should say were safe, if they were left alone to talk with him, even now when he has suffered a defeat. Gandalf, Elrond, and Galadriel, perhaps, now that his wickedness has been laid bare, but very few others."*
 >> \- Aragorn II Elessar, *"The Two Towers"*
@@ -96,13 +96,13 @@
 
 ## Legacy
 
-![](saruman/11.jpg)
+![Saruman sees the Eye of Sauron in the palantír of Orthanc (film)](saruman/11.jpg)
 
 <53>After his departure from Orthanc, King Elessar entered the tower with the intent of re-ordering it. Inside, Elessar's men found many treasures that Saruman had conned out of King Théoden. There was a secret closet that could only be found with the aid of Gimli; it contained the original Elendilmir, which had been presumed to be lost forever when Isildur perished in the Gladden Fields, as well as a golden chain which was presumed to have once borne the One Ring.
 
 ## Fate
 
-![](saruman/12.jpg)
+![Saruman wields his staff in the Tower of Orthanc (film)](saruman/12.jpg)
 
 <53>Saruman, being a Maia, did not truly die. His spirit separated from his body much like his master Sauron's after the Downfall of Númenor. As an incorporeal spirit, he should have been called to the Halls of Mandos, but the tale implies that he was barred from returning. Tolkien indicated that his spirit was left naked, powerless and wandering, never to return to Middle-earth:
 
@@ -127,7 +127,7 @@
 
 ---
 
-![](saruman/13.jpg)
+![Saruman looks out over his Uruk-hai army at Isengard (film)](saruman/13.jpg)
 
 <53>Saruman's status as chief of the Wizards and head of the White Council (before Gandalf) gave him access to a variety of powers. Though he would eventually be defeated by Gandalf the White, Saruman was very mighty indeed at the peak of his power and he managed to imprison Gandalf the Grey. Gandalf described Saruman as an individual of great knowledge, cunning, and skill. He was capable of breeding his own Uruk-hai, and had many spies, be they walking on two legs or birds, that evaded detection. He was extremely learned in Ringlore and mechanics, and his knowledge enabled him to create great forges and explosives that could breach the walls of Helm's Deep and burn an Ent to death. Unfortunately, it was Saruman's extensive knowledge of the Rings of Power that was one of the reasons leading to his downfall, as he became enamored of the power of the rings, and particularly the One Ring.
 

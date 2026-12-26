@@ -1,4 +1,4 @@
-![](barrowWights/1.jpg)
+![Işıldayan rünleriyle bir höyük, girişinde soluk yeşil bir ışık](barrowWights/1.jpg)
 
 > *"Soğuk olsun el, yürek ve kemik, soğuk olsun taş altındaki uyku"*
 >> \- Höyüklü Kişi, Yüzük Kardeşliği'nde tutsak hobbitlerin başında ezgisini okurken

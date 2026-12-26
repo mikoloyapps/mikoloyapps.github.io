@@ -1,0 +1,176 @@
+{
+  "sentence": {
+    "en": "Nienna is the Vala who weeps for every wound of the world; she even pleaded for Melkor, who had dealt them, and she taught Gandalf pity.",
+    "de": "Nienna ist die Vala, die um jede Wunde der Welt weint; selbst für Melkor, der diese Wunden geschlagen hatte, legte sie Fürsprache ein, und Gandalf lehrte sie das Mitleid.",
+    "es": "Nienna es la Vala que llora por todas las heridas del mundo; intercedió incluso por Melkor, que las había causado, y enseñó a Gandalf la piedad.",
+    "fr": "Nienna est la Vala qui pleure chaque blessure du monde ; elle plaida même pour Melkor, qui les avait infligées, et enseigna la pitié à Gandalf.",
+    "it": "Nienna è la Vala che piange per ogni ferita del mondo; intercedette persino per Melkor, che quelle ferite le aveva inferte, e insegnò a Gandalf la pietà.",
+    "ja": "ニエンナは世界のあらゆる傷を嘆いて涙するヴァラであり、その傷を負わせたメルコールのためにさえ赦しを請い、ガンダルフには憐れみの心を教えた。",
+    "ko": "니엔나는 세상의 모든 상처를 슬퍼하며 우는 발라로, 그 상처를 입힌 멜코르를 위해서도 탄원했고 간달프에게 연민을 가르쳤다.",
+    "pt": "Nienna é a Vala que chora por todas as feridas do mundo; intercedeu até por Melkor, que as causara, e ensinou a compaixão a Gandalf.",
+    "ru": "Ниэнна — вала, оплакивающая каждую рану мира; она просила даже за Мелькора, который эти раны нанёс, а Гэндальфа научила состраданию.",
+    "tr": "Nienna, dünyanın her yarası için gözyaşı döken Vala'dır; o yaraları açan Melkor için bile af dilemiş, Gandalf'a da merhameti öğretmiştir.",
+    "zh": "涅娜是为世间每一处创伤哭泣的维拉；她甚至替造成这些创伤的米尔寇求过情，也教会了甘道夫怜悯。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Ainu, one of the Valar and Aratar",
+        "de": "Ainu, eine der Valar und der Aratar",
+        "es": "Ainu, de los Valar y los Aratar",
+        "fr": "Ainu, l'une des Valar et des Aratar",
+        "it": "Ainu, una dei Valar e degli Aratar",
+        "ja": "アイヌ（ヴァラール、アラタールの一員）",
+        "ko": "아이누, 발라이자 아라타르",
+        "pt": "Ainu, uma dos Valar e dos Aratar",
+        "ru": "Айну, одна из валар и аратар",
+        "tr": "Ainu, Valar'dan ve Aratar'dan biri",
+        "zh": "爱努，维拉与阿拉塔之一"
+      }
+    },
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Mandos and Irmo",
+        "de": "Mandos und Irmo",
+        "es": "Mandos e Irmo",
+        "fr": "Mandos et Irmo",
+        "it": "Mandos e Irmo",
+        "ja": "マンドスとイルモ",
+        "ko": "만도스와 이르모",
+        "pt": "Mandos e Irmo",
+        "ru": "Мандос и Ирмо",
+        "tr": "Mandos ve Irmo",
+        "zh": "曼督斯与伊尔牟"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Halls on the western edge of Valinor",
+        "de": "Hallen am Westrand Valinors",
+        "es": "Estancias en el confín oeste de Valinor",
+        "fr": "Salles à la lisière ouest de Valinor",
+        "it": "Aule al confine occidentale di Valinor",
+        "ja": "ヴァリノールの西の果ての館",
+        "ko": "발리노르 서쪽 끝의 전당",
+        "pt": "Palácios no extremo oeste de Valinor",
+        "ru": "Чертоги на западной окраине Валинора",
+        "tr": "Valinor'un batı ucundaki salonlar",
+        "zh": "维林诺西部边缘的殿堂"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Teaching Gandalf pity",
+        "de": "Lehrmeisterin Gandalfs im Mitleid",
+        "es": "Enseñar la piedad a Gandalf",
+        "fr": "Avoir enseigné la pitié à Gandalf",
+        "it": "Aver insegnato la pietà a Gandalf",
+        "ja": "ガンダルフに憐れみを教えたこと",
+        "ko": "간달프에게 연민을 가르침",
+        "pt": "Ensinar a compaixão a Gandalf",
+        "ru": "Научила Гэндальфа состраданию",
+        "tr": "Gandalf'a merhameti öğretmesi",
+        "zh": "教会甘道夫怜悯"
+      },
+      "wiki": "gandalf"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Tears that bring healing",
+        "de": "Tränen, die Heilung bringen",
+        "es": "Lágrimas que curan",
+        "fr": "Larmes qui guérissent",
+        "it": "Lacrime che portano guarigione",
+        "ja": "癒やしをもたらす涙",
+        "ko": "치유를 가져오는 눈물",
+        "pt": "Lágrimas que trazem cura",
+        "ru": "Слёзы, приносящие исцеление",
+        "tr": "Şifa veren gözyaşları",
+        "zh": "能带来治愈的眼泪"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Nienna sings of deep sadness in the Music of the Ainur, and grief enters the world at its beginning",
+        "de": "In der Musik der Ainur singt Nienna von tiefer Trauer, und so kommt das Leid schon am Anfang in die Welt",
+        "es": "Nienna canta una honda tristeza en la Música de los Ainur, y el dolor entra en el mundo desde su comienzo",
+        "fr": "Nienna chante un profond chagrin dans la Musique des Ainur, et la douleur entre dans le monde dès l'origine",
+        "it": "Nella Musica degli Ainur Nienna canta una profonda tristezza, e il dolore entra nel mondo fin dal principio",
+        "ja": "ニエンナがアイヌアの音楽で深い悲しみを歌い、世界にはその始まりから嘆きが入り込む",
+        "ko": "니엔나가 아이누의 음악에서 깊은 슬픔을 노래하여 태초부터 세상에 비탄이 깃든다",
+        "pt": "Nienna canta uma profunda tristeza na Música dos Ainur, e a dor entra no mundo desde o princípio",
+        "ru": "Ниэнна поёт о глубокой печали в Музыке айнур, и скорбь входит в мир при самом его начале",
+        "tr": "Nienna, Ainur'un Müziği'nde derin bir hüznü dile getirir; keder daha başlangıçta dünyaya girer",
+        "zh": "涅娜在爱努的大乐章中唱出深沉的悲伤，哀恸从世界之初便融入其中"
+      }
+    },
+    {
+      "text": {
+        "en": "As Yavanna sings the Two Trees into being, Nienna waters the mound they grow from with her tears",
+        "de": "Yavanna singt die Zwei Bäume ins Dasein, und Nienna tränkt den Hügel, aus dem sie wachsen, mit Tränen",
+        "es": "Mientras Yavanna da vida con su canto a los Dos Árboles, Nienna riega con lágrimas el montículo donde crecen",
+        "fr": "Quand le chant de Yavanna fait naître les Deux Arbres, Nienna arrose de ses larmes le tertre où ils poussent",
+        "it": "Mentre Yavanna fa nascere col canto i Due Alberi, Nienna irriga di lacrime il tumulo da cui crescono",
+        "ja": "ヤヴァンナが歌で二つの木を生み出すとき、ニエンナは木々の生い立つ塚を涙で潤す",
+        "ko": "야반나가 노래로 두 나무를 탄생시킬 때 니엔나가 나무가 자라는 언덕을 눈물로 적신다",
+        "pt": "Yavanna canta e faz nascer as Duas Árvores, enquanto Nienna rega com lágrimas o monte onde crescem",
+        "ru": "Йаванна песней пробуждает к жизни Два Древа, а Ниэнна орошает слезами холм, на котором они растут",
+        "tr": "Yavanna şarkısıyla İki Ağaç'a can verirken Nienna, yeşerdikleri tepeciği gözyaşlarıyla sular",
+        "zh": "雅凡娜以歌声唤出双圣树，涅娜用泪水浇灌双圣树生长的山丘"
+      }
+    },
+    {
+      "text": {
+        "en": "Nienna speaks for Melkor when he sues for pardon after three ages of captivity",
+        "de": "Nienna spricht für Melkor, als er nach drei Zeitaltern Gefangenschaft um Gnade bittet",
+        "es": "Nienna habla en favor de Melkor cuando este suplica el perdón tras tres edades de cautiverio",
+        "fr": "Nienna intercède pour Melkor lorsqu'il implore son pardon après trois âges de captivité",
+        "it": "Nienna parla in favore di Melkor quando questi chiede perdono dopo tre ere di prigionia",
+        "ja": "三紀に及ぶ虜囚ののち赦しを請うメルコールのために、ニエンナが口添えする",
+        "ko": "세 시대 동안 갇혀 있던 멜코르가 용서를 빌자 니엔나가 그를 위해 탄원한다",
+        "pt": "Nienna fala em favor de Melkor quando ele pede perdão após três eras de cativeiro",
+        "ru": "Ниэнна вступается за Мелькора, когда тот просит о помиловании после трёх эпох заточения",
+        "tr": "Melkor üç çağ süren tutsaklığının ardından af dilediğinde Nienna ondan yana konuşur",
+        "zh": "米尔寇被囚三个纪元后请求宽恕，涅娜为他说情"
+      }
+    },
+    {
+      "text": {
+        "en": "Nienna weeps over the dying Two Trees, whose last flower and fruit become the Moon and the Sun",
+        "de": "Nienna weint über den sterbenden Zwei Bäumen, aus deren letzter Blüte und Frucht Mond und Sonne werden",
+        "es": "Nienna llora sobre los Dos Árboles moribundos, cuya última flor y último fruto serán la Luna y el Sol",
+        "fr": "Nienna pleure les Deux Arbres mourants, dont l'ultime fleur et l'ultime fruit deviennent la Lune et le Soleil",
+        "it": "Nienna piange sui Due Alberi morenti: l'ultimo fiore e l'ultimo frutto diventano la Luna e il Sole",
+        "ja": "ニエンナが枯れゆく二つの木に涙を注ぎ、その最後の花と実が月と太陽になる",
+        "ko": "니엔나가 죽어 가는 두 나무 위로 눈물을 흘리고, 나무의 마지막 꽃과 열매가 달과 해가 된다",
+        "pt": "Nienna chora sobre as Duas Árvores moribundas, cuja última flor e último fruto se tornam a Lua e o Sol",
+        "ru": "Ниэнна плачет над гибнущими Двумя Древами, чьи последние цветок и плод становятся Луной и Солнцем",
+        "tr": "Nienna ölmekte olan İki Ağaç'a ağlar; ağaçların son çiçeği Ay, son meyvesi Güneş olur",
+        "zh": "涅娜为垂死的双圣树哭泣，双圣树最后的花与果化为月亮和太阳"
+      }
+    },
+    {
+      "text": {
+        "en": "Nienna teaches Gandalf pity before he is sent to Middle-earth as a wizard",
+        "de": "Nienna lehrt Gandalf das Mitleid, bevor er als Zauberer nach Mittelerde gesandt wird",
+        "es": "Nienna enseña a Gandalf la piedad antes de que lo envíen como mago a la Tierra Media",
+        "fr": "Nienna enseigne la pitié à Gandalf avant qu'il ne soit envoyé en Terre du Milieu comme magicien",
+        "it": "Nienna insegna la pietà a Gandalf prima che sia inviato nella Terra di Mezzo come Stregone",
+        "ja": "魔法使いとして中つ国へ遣わされる前のガンダルフに、ニエンナが憐れみを教える",
+        "ko": "간달프가 마법사로 가운데땅에 파견되기 전, 니엔나가 그에게 연민을 가르친다",
+        "pt": "Nienna ensina a compaixão a Gandalf antes que ele seja enviado à Terra-média como mago",
+        "ru": "Ниэнна учит Гэндальфа состраданию, прежде чем его посылают в Средиземье как волшебника",
+        "tr": "Gandalf büyücü olarak Orta Dünya'ya gönderilmeden önce Nienna ona merhameti öğretir",
+        "zh": "涅娜教甘道夫懂得怜悯，后来他以巫师的身份被派往中洲"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](finarfin/1.jpg)
+![Finarfin kniet im Schnee neben einem grünen Hügel](finarfin/1.jpg)
 
 <53>**Finarfin** war ein Elb der Noldor aus Valinor.
 

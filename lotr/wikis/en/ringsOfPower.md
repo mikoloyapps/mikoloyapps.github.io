@@ -1,4 +1,4 @@
-![](ringsOfPower/1.jpg)
+![The Three Rings of the Elves (series)](ringsOfPower/1.jpg)
 
 > *"One Ring to rule them all, One Ring to find them"*
 >> \- Gandalf, reciting the Ring-verse to Frodo at Bag End in The Fellowship of the Ring

@@ -1,0 +1,186 @@
+{
+  "sentence": {
+    "en": "Of all the mariners Turgon sent to seek the aid of the Valar, only Voronwë survived: Ulmo saved him from the sea so that he could lead Tuor to Gondolin.",
+    "de": "Von allen Seefahrern, die Turgon aussandte, um die Valar um Hilfe zu bitten, überlebte nur Voronwe: Ulmo rettete ihn aus dem Meer, damit er Tuor nach Gondolin führen konnte.",
+    "es": "De todos los marineros que Turgon envió a pedir la ayuda de los Valar, solo Voronwë sobrevivió: Ulmo lo salvó del mar para que guiara a Tuor hasta Gondolin.",
+    "fr": "De tous les marins que Turgon envoya chercher l'aide des Valar, seul Voronwë survécut : Ulmo le sauva de la mer pour qu'il conduise Tuor à Gondolin.",
+    "it": "Di tutti i marinai inviati da Turgon a chiedere l'aiuto dei Valar si salvò solo Voronwë: Ulmo lo strappò al mare perché guidasse Tuor a Gondolin.",
+    "ja": "トゥアゴンがヴァラールの助けを求めて送り出した船乗りのうち、生き残ったのはヴォロンウェただ一人で、トゥオルをゴンドリンへ導かせるためにウルモが海から救ったのである。",
+    "ko": "투르곤이 발라들의 도움을 청하러 보낸 뱃사람 중 보론웨만이 살아남았으니, 울모가 투오르를 곤돌린으로 이끌게 하려고 그를 바다에서 구한 것이다.",
+    "pt": "De todos os marinheiros que Turgon enviou em busca do auxílio dos Valar, só Voronwë sobreviveu: Ulmo o salvou do mar para que guiasse Tuor até Gondolin.",
+    "ru": "Из всех мореходов, которых Тургон послал просить помощи у валар, уцелел лишь Воронвэ: Улмо спас его из моря, чтобы он привёл Туора в Гондолин.",
+    "tr": "Turgon'un Valar'dan yardım istemek için gönderdiği denizcilerden yalnızca Voronwë sağ kaldı: Ulmo, Tuor'u Gondolin'e götürebilsin diye onu denizden kurtardı.",
+    "zh": "图尔巩派出众多水手，向维拉求援，唯有沃隆威一人生还：乌欧牟将他从大海中救起，好让他带领图奥前往刚多林。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Leading Tuor to Gondolin",
+        "de": "Tuors Geleit nach Gondolin",
+        "es": "Guiar a Tuor hasta Gondolin",
+        "fr": "Avoir guidé Tuor jusqu'à Gondolin",
+        "it": "Aver guidato Tuor a Gondolin",
+        "ja": "トゥオルをゴンドリンへ導いたこと",
+        "ko": "투오르를 곤돌린으로 인도함",
+        "pt": "Guiar Tuor até Gondolin",
+        "ru": "Привёл Туора в Гондолин",
+        "tr": "Tuor'u Gondolin'e götürmesi",
+        "zh": "带领图奥前往刚多林"
+      },
+      "wiki": "tuor"
+    },
+    {
+      "label": "home",
+      "wiki": "gondolin"
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Aranwë and a kinswoman of Círdan",
+        "de": "Aranwe und eine Verwandte Círdans",
+        "es": "Aranwë y una pariente de Círdan",
+        "fr": "Aranwë et une parente de Círdan",
+        "it": "Aranwë e una parente di Círdan",
+        "ja": "アランウェと、キーアダンの縁者の女性",
+        "ko": "아란웨와 키르단의 친족 여인",
+        "pt": "Aranwë e uma parenta de Círdan",
+        "ru": "Аранвэ и родственница Кирдана",
+        "tr": "Aranwë ve Círdan'ın bir kadın akrabası",
+        "zh": "阿兰威与奇尔丹的一位女性亲族"
+      },
+      "wiki": "cirdan"
+    },
+    {
+      "label": "born",
+      "text": {
+        "en": "In Nevrast, by the Great Sea",
+        "de": "In Nevrast, am Großen Meer",
+        "es": "En Nevrast, junto al Gran Mar",
+        "fr": "En Nevrast, au bord de la Grande Mer",
+        "it": "Nel Nevrast, presso il Grande Mare",
+        "ja": "大海のほとりのネヴラスト",
+        "ko": "대해 연안의 네브라스트",
+        "pt": "Em Nevrast, à beira do Grande Mar",
+        "ru": "Невраст, у Великого моря",
+        "tr": "Nevrast, Büyük Deniz kıyısı",
+        "zh": "大海之滨的奈芙拉斯特"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Voronwë is born in Nevrast to Aranwë and a Sindarin kinswoman of Círdan",
+        "de": "Voronwe wird in Nevrast als Sohn Aranwes und einer Sindarin aus Círdans Verwandtschaft geboren",
+        "es": "Voronwë nace en Nevrast, hijo de Aranwë y de una pariente sindarin de Círdan",
+        "fr": "Voronwë naît en Nevrast d'Aranwë et d'une parente sindarine de Círdan",
+        "it": "Voronwë nasce nel Nevrast da Aranwë e da una parente Sindarin di Círdan",
+        "ja": "ヴォロンウェが、アランウェとキーアダンの縁者であるシンダールの女性との間に、ネヴラストで生まれる",
+        "ko": "보론웨가 네브라스트에서 아란웨와, 키르단의 친족인 신다린 여인 사이에 태어난다",
+        "pt": "Voronwë nasce em Nevrast, filho de Aranwë e de uma parenta sindarin de Círdan",
+        "ru": "В Неврасте у Аранвэ и родственницы Кирдана из народа синдар рождается Воронвэ",
+        "tr": "Voronwë, Aranwë ile Círdan'ın Sindarin bir kadın akrabasının oğlu olarak Nevrast'ta doğar",
+        "zh": "沃隆威生于奈芙拉斯特，父亲是阿兰威，母亲是奇尔丹的辛达族亲属"
+      }
+    },
+    {
+      "text": {
+        "en": "Turgon sends Voronwë and other mariners to ask the Valar for aid",
+        "de": "Turgon schickt Voronwe und andere Seefahrer aus, die Valar um Hilfe zu bitten",
+        "es": "Turgon envía a Voronwë y a otros marineros a pedir ayuda a los Valar",
+        "fr": "Turgon envoie Voronwë et d'autres marins demander l'aide des Valar",
+        "it": "Turgon invia Voronwë e altri marinai a chiedere aiuto ai Valar",
+        "ja": "トゥアゴンがヴォロンウェら船乗りを送り出し、ヴァラールに助けを求めさせる",
+        "ko": "투르곤이 발라들에게 도움을 청하고자 보론웨와 다른 뱃사람들을 보낸다",
+        "pt": "Turgon envia Voronwë e outros marinheiros para pedir auxílio aos Valar",
+        "ru": "Тургон посылает Воронвэ и других мореходов просить помощи у валар",
+        "tr": "Turgon, Voronwë'yi ve başka denizcileri Valar'dan yardım istemeye gönderir",
+        "zh": "图尔巩派遣沃隆威与其他水手前去向维拉求援"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Voronwë's ship founders, and Ulmo saves him alone of all the mariners",
+        "de": "Voronwes Schiff geht unter, und von allen Seefahrern rettet Ulmo nur ihn",
+        "es": "El barco de Voronwë naufraga, y Ulmo lo salva solo a él de entre todos los marineros",
+        "fr": "Le navire de Voronwë sombre, et Ulmo le sauve, seul de tous les marins",
+        "it": "La nave di Voronwë affonda e, di tutti i marinai, Ulmo salva lui solo",
+        "ja": "ヴォロンウェの船が沈み、船乗りの中で彼だけがウルモに救われる",
+        "ko": "보론웨의 배가 침몰하고, 울모가 모든 뱃사람 가운데 그만을 구한다",
+        "pt": "O navio de Voronwë naufraga, e Ulmo salva somente a ele dentre todos os marinheiros",
+        "ru": "Корабль Воронвэ гибнет, и из всех мореходов Улмо спасает его одного",
+        "tr": "Voronwë'nin gemisi batar; Ulmo bütün denizciler arasından yalnızca onu kurtarır",
+        "zh": "沃隆威的船沉没，众水手中唯有他一人被乌欧牟救起"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Voronwë guides Tuor to the hidden city of Gondolin",
+        "de": "Voronwe führt Tuor zur Verborgenen Stadt Gondolin",
+        "es": "Voronwë guía a Tuor hasta la ciudad escondida de Gondolin",
+        "fr": "Voronwë guide Tuor jusqu'à la cité cachée de Gondolin",
+        "it": "Voronwë guida Tuor alla città nascosta di Gondolin",
+        "ja": "ヴォロンウェがトゥオルを隠れ都市ゴンドリンへ案内する",
+        "ko": "보론웨가 투오르를 은둔의 도시 곤돌린으로 안내한다",
+        "pt": "Voronwë guia Tuor até a cidade oculta de Gondolin",
+        "ru": "Воронвэ приводит Туора в сокрытый город Гондолин",
+        "tr": "Voronwë, saklı şehir Gondolin'e giden yolda Tuor'a kılavuzluk eder",
+        "zh": "沃隆威带领图奥前往隐匿之城刚多林"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Tuor asks Voronwë to guard Idril during the Fall of Gondolin",
+        "de": "Tuor bittet Voronwe, während des Falls von Gondolin Idril zu beschützen",
+        "es": "Tuor pide a Voronwë que proteja a Idril durante la Caída de Gondolin",
+        "fr": "Tuor demande à Voronwë de veiller sur Idril pendant la Chute de Gondolin",
+        "it": "Tuor chiede a Voronwë di proteggere Idril durante la Caduta di Gondolin",
+        "ja": "ゴンドリンの陥落のさなか、トゥオルがヴォロンウェにイドリルの護衛を頼む",
+        "ko": "곤돌린의 몰락 때 투오르가 보론웨에게 이드릴을 지켜 달라고 부탁한다",
+        "pt": "Tuor pede a Voronwë que proteja Idril durante a Queda de Gondolin",
+        "ru": "Во время Падения Гондолина Туор просит Воронвэ охранять Идриль",
+        "tr": "Tuor, Gondolin'in Düşüşü sırasında Voronwë'den Idril'i korumasını ister",
+        "zh": "刚多林陷落之际，图奥请沃隆威保护伊缀尔"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Voronwë escapes the sack with Tuor and Idril through the secret way",
+        "de": "Voronwe entkommt mit Tuor und Idril auf dem Geheimen Weg aus der geplünderten Stadt",
+        "es": "Voronwë escapa del saqueo con Tuor e Idril por el Camino Secreto",
+        "fr": "Voronwë échappe au sac de la cité avec Tuor et Idril par la Voie Secrète",
+        "it": "Voronwë sfugge al saccheggio con Tuor e Idril attraverso la Via Segreta",
+        "ja": "ヴォロンウェがトゥオルやイドリルとともに、秘密の道を通って落城の都を逃れる",
+        "ko": "보론웨가 투오르, 이드릴과 함께 비밀 통로로 함락된 도시를 빠져나간다",
+        "pt": "Voronwë escapa do saque da cidade com Tuor e Idril pelo Caminho Secreto",
+        "ru": "Воронвэ вместе с Туором и Идрилью спасается из разоряемого города тайным путём",
+        "tr": "Voronwë, Tuor ve Idril'le birlikte gizli yoldan geçerek yağmalanan şehirden kaçar",
+        "zh": "沃隆威与图奥、伊缀尔一同经密道逃出遭劫的城市"
+      }
+    },
+    {
+      "text": {
+        "en": "Voronwë leads the survivors of Gondolin as far as the river Sirion",
+        "de": "Voronwe führt die Überlebenden Gondolins bis an den Sirion",
+        "es": "Voronwë guía a los supervivientes de Gondolin hasta el río Sirion",
+        "fr": "Voronwë mène les survivants de Gondolin jusqu'au fleuve Sirion",
+        "it": "Voronwë guida i superstiti di Gondolin fino al fiume Sirion",
+        "ja": "ヴォロンウェがゴンドリンの生き残りをシリオン川まで導く",
+        "ko": "보론웨가 곤돌린의 생존자들을 시리온강까지 이끈다",
+        "pt": "Voronwë conduz os sobreviventes de Gondolin até o Rio Sirion",
+        "ru": "Воронвэ ведёт уцелевших жителей Гондолина до реки Сирион",
+        "tr": "Voronwë, Gondolin'den sağ kurtulanlara Sirion Nehri'ne kadar önderlik eder",
+        "zh": "沃隆威带领刚多林的幸存者一路抵达西瑞安河"
+      }
+    }
+  ]
+}

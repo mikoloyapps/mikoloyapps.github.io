@@ -1,4 +1,4 @@
-![](grimaWormtongue/1.jpg)
+![Gríma Lengua de Serpiente, el consejero traidor del rey Théoden (película)](grimaWormtongue/1.jpg)
 
 > *"Láthspell te nombro, Malas Nuevas; y las malas nuevas son malos huéspedes, según dicen."*
 >> \- Gríma, a Gandalf, en la sala de Meduseld, en Las dos torres

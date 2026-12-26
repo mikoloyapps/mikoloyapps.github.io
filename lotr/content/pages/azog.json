@@ -1,0 +1,231 @@
+{
+  "sentence": {
+    "en": "The Orc-chieftain Azog burned his name into a murdered Dwarf-king's brow; nine years later his own head stood on a stake before the gate of Moria.",
+    "de": "Der Orkhäuptling Azog brannte einem ermordeten Zwergenkönig seinen Namen in die Stirn; neun Jahre später steckte sein eigener Kopf auf einem Pfahl vor dem Tor von Moria.",
+    "es": "El cabecilla orco Azog grabó a fuego su nombre en la frente de un rey enano asesinado; nueve años después, su propia cabeza acabó en una estaca ante la puerta de Moria.",
+    "fr": "Le chef orque Azog grava au fer rouge son nom sur le front d'un roi nain assassiné ; neuf ans plus tard, sa propre tête se dressait sur un pieu devant la porte de la Moria.",
+    "it": "Il capo degli Orchi Azog marchiò a fuoco il proprio nome sulla fronte di un re dei Nani assassinato; nove anni dopo fu la sua testa a finire su un palo davanti al cancello di Moria.",
+    "ja": "オークの首領アゾグは、殺したドワーフ王の額に自分の名を焼きつけた。九年後、モリアの門前で杭の上にさらされたのは、アゾグ自身の首だった。",
+    "ko": "오르크 대장 아조그는 살해한 난쟁이 왕의 이마에 제 이름을 낙인으로 새겼고, 아홉 해 뒤에는 그 자신의 머리가 모리아 성문 앞 말뚝에 꽂혔다.",
+    "pt": "O chefe orc Azog gravou a fogo o próprio nome na testa de um rei anão assassinado; nove anos depois, era a sua cabeça que estava numa estaca diante do portão de Moria.",
+    "ru": "Вождь орков Азог выжег своё имя на лбу убитого короля гномов, а девять лет спустя его собственная голова торчала на колу перед вратами Мории.",
+    "tr": "Ork reisi Azog, öldürdüğü cüce kralın alnına kendi adını dağladı; dokuz yıl sonra kendi kellesi Moria'nın kapısı önünde bir kazığa geçirildi.",
+    "zh": "奥克头领阿佐格杀害了一位矮人王，还把自己的名字烙在死者额上；九年后，他自己的头颅也被插上木桩，立在墨瑞亚大门前。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Orc-chieftain of Moria",
+        "de": "Orkhäuptling von Moria",
+        "es": "Cabecilla orco de Moria",
+        "fr": "Chef orque de la Moria",
+        "it": "Capo degli Orchi di Moria",
+        "ja": "モリアのオークの首領",
+        "ko": "모리아의 오르크 대장",
+        "pt": "Chefe orc de Moria",
+        "ru": "Вождь орков Мории",
+        "tr": "Moria'nın Ork Reisi",
+        "zh": "墨瑞亚的奥克头领"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Murdering and branding King Thrór",
+        "de": "Ermordung und Brandmarkung König Thrórs",
+        "es": "Asesinar y marcar a fuego al rey Thrór",
+        "fr": "Meurtre du roi Thrór, marqué au fer",
+        "it": "Aver ucciso e marchiato re Thrór",
+        "ja": "スロール王の殺害と額への焼き印",
+        "ko": "스로르 왕을 살해하고 낙인을 새김",
+        "pt": "Assassinar e marcar a fogo o rei Thrór",
+        "ru": "Убийство и клеймение короля Трора",
+        "tr": "Kral Thrór'u öldürüp alnını dağlaması",
+        "zh": "杀害瑟罗尔王并在其额上烙名"
+      },
+      "wiki": "thror"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Dáin Ironfoot, at the gate of Moria",
+        "de": "Dáin Eisenfuß, am Tor von Moria",
+        "es": "Dáin Pie de Hierro, a la puerta de Moria",
+        "fr": "Dáin Pied d'Acier, porte de la Moria",
+        "it": "Dáin Piediferro, al cancello di Moria",
+        "ja": "くろがね足のダイン（モリアの門前）",
+        "ko": "무쇠발 다인(모리아 성문 앞)",
+        "pt": "Dáin Pé de Ferro, no portão de Moria",
+        "ru": "Даин Железностоп, у врат Мории",
+        "tr": "Dáin Demirayak, Moria'nın kapısında",
+        "zh": "戴因·铁足，于墨瑞亚大门前"
+      }
+    },
+    {
+      "label": "son",
+      "text": {
+        "en": "Bolg",
+        "de": "Bolg",
+        "es": "Bolg",
+        "fr": "Bolg",
+        "it": "Bolg",
+        "ja": "ボルグ",
+        "ko": "볼그",
+        "pt": "Bolg",
+        "ru": "Болг",
+        "tr": "Bolg",
+        "zh": "博尔格"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Manu Bennett",
+        "de": "Manu Bennett",
+        "es": "Manu Bennett",
+        "fr": "Manu Bennett",
+        "it": "Manu Bennett",
+        "ja": "マヌー・ベネット",
+        "ko": "마누 베넷",
+        "pt": "Manu Bennett",
+        "ru": "Ману Беннетт",
+        "tr": "Manu Bennett",
+        "zh": "马努·贝内特"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2790",
+      "text": {
+        "en": "Azog murders the old Dwarf-king Thrór in Moria and burns his own name into the dead man's brow",
+        "de": "Azog ermordet in Moria den alten Zwergenkönig Thrór und brennt dem Toten seinen Namen in die Stirn",
+        "es": "Azog asesina en Moria al viejo rey enano Thrór y le graba a fuego su nombre en la frente",
+        "fr": "Azog assassine Thrór, le vieux roi nain, dans la Moria et lui marque son nom au fer rouge sur le front",
+        "it": "Azog assassina a Moria il vecchio re dei Nani Thrór e gli marchia a fuoco il proprio nome sulla fronte",
+        "ja": "アゾグがモリアで老いたドワーフ王スロールを殺し、その額に自分の名を焼きつける",
+        "ko": "아조그가 모리아에서 늙은 난쟁이 왕 스로르를 살해하고 시신의 이마에 제 이름을 낙인으로 새긴다",
+        "pt": "Azog assassina Thrór, o velho rei anão, em Moria e grava a fogo o próprio nome na testa do morto",
+        "ru": "Азог убивает в Мории старого короля гномов Трора и выжигает на лбу мертвеца своё имя",
+        "tr": "Azog, yaşlı cüce kral Thrór'u Moria'da öldürür ve ölünün alnına kendi adını dağlar",
+        "zh": "阿佐格在墨瑞亚杀害年迈的矮人王瑟罗尔，并把自己的名字烙在死者额上"
+      }
+    },
+    {
+      "when": "TA 2790",
+      "text": {
+        "en": "Azog throws Thrór's companion Nár a purse of nearly worthless coins and sends him home with the news",
+        "de": "Azog wirft Thrórs Gefährten Nár einen Beutel fast wertloser Münzen hin und schickt ihn mit der Nachricht heim",
+        "es": "Azog arroja a Nár, compañero de Thrór, una bolsa de monedas casi sin valor y lo envía a casa con la noticia",
+        "fr": "Azog jette à Nár, compagnon de Thrór, une bourse de menue monnaie et le renvoie chez lui porter la nouvelle",
+        "it": "Azog getta a Nár, compagno di Thrór, una borsa di pochi spiccioli e lo rimanda a casa con la notizia",
+        "ja": "アゾグがスロールの供ナールにほとんど無価値な小銭の入った財布を投げ、知らせを持たせて帰す",
+        "ko": "아조그가 스로르의 동행 나르에게 푼돈이 든 주머니를 던져 주고 소식을 전하라며 돌려보낸다",
+        "pt": "Azog atira a Nár, companheiro de Thrór, uma bolsa de moedas quase sem valor e o manda para casa com a notícia",
+        "ru": "Азог швыряет Нару, спутнику Трора, кошель с жалкими грошами и отсылает его домой с вестью",
+        "tr": "Azog, Thrór'un yoldaşı Nár'a neredeyse değersiz sikkelerle dolu bir kese atar ve onu haberle evine yollar",
+        "zh": "阿佐格把一袋几乎不值钱的硬币扔给瑟罗尔的同伴纳尔，打发他回去报信"
+      }
+    },
+    {
+      "when": "TA 2793",
+      "text": {
+        "en": "Thrór's son Thráin leads the Dwarves against the Orc-holds of the Misty Mountains in search of Azog",
+        "de": "Auf der Suche nach Azog führt Thrórs Sohn Thráin die Zwerge gegen die Orkfesten im Nebelgebirge",
+        "es": "Thráin, hijo de Thrór, guía a los Enanos contra las guaridas orcas de las Montañas Nubladas en busca de Azog",
+        "fr": "Thráin, fils de Thrór, mène les Nains contre les repaires orques des Monts Brumeux, à la recherche d'Azog",
+        "it": "Thráin, figlio di Thrór, guida i Nani contro i covi degli Orchi nelle Montagne Nebbiose in cerca di Azog",
+        "ja": "スロールの息子スラインがドワーフを率い、アゾグを捜して霧ふり山脈のオークの砦を攻める",
+        "ko": "스로르의 아들 스라인이 난쟁이들을 이끌고 아조그를 찾아 안개산맥의 오르크 소굴을 공격한다",
+        "pt": "Thráin, filho de Thrór, lidera os anões contra os redutos orcs das Montanhas Sombrias à procura de Azog",
+        "ru": "Траин, сын Трора, ведёт гномов на орочьи логова Мглистых гор в поисках Азога",
+        "tr": "Thrór'un oğlu Thráin, Azog'u bulmak için cücelerin başında Dumanlı Dağlar'daki ork inlerine saldırır",
+        "zh": "瑟罗尔之子瑟莱因率领矮人攻打迷雾山脉的各处奥克据点，搜寻阿佐格"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Azog breaks the neck of Náin of the Iron Hills in single combat before the gate of Moria",
+        "de": "Azog bricht Náin aus den Eisenbergen im Zweikampf vor dem Tor von Moria das Genick",
+        "es": "Azog le rompe el cuello a Náin de las Colinas de Hierro en combate singular ante la puerta de Moria",
+        "fr": "Azog brise la nuque de Náin, des Monts de Fer, en combat singulier devant la porte de la Moria",
+        "it": "Azog spezza il collo a Náin dei Colli Ferrosi in duello davanti al cancello di Moria",
+        "ja": "アゾグがモリアの門前の一騎打ちで、くろがね連山のナインの首を折る",
+        "ko": "아조그가 모리아 성문 앞 일대일 대결에서 철산의 나인의 목을 부러뜨린다",
+        "pt": "Azog quebra o pescoço de Náin, das Colinas de Ferro, em combate singular diante do portão de Moria",
+        "ru": "Азог в поединке перед вратами Мории ломает шею Наину с Железных холмов",
+        "tr": "Azog, Moria'nın kapısı önündeki teke tek dövüşte Demir Tepelerli Náin'in boynunu kırar",
+        "zh": "阿佐格在墨瑞亚大门前与铁丘陵的纳因单打独斗，折断了他的脖子"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Náin's son Dáin Ironfoot catches the fleeing Azog on the threshold of Moria and takes his head",
+        "de": "Náins Sohn Dáin Eisenfuß holt den fliehenden Azog auf der Schwelle von Moria ein und schlägt ihm den Kopf ab",
+        "es": "Dáin Pie de Hierro, hijo de Náin, alcanza a Azog en el umbral de Moria cuando huye y le corta la cabeza",
+        "fr": "Dáin Pied d'Acier, fils de Náin, rattrape Azog en fuite au seuil de la Moria et lui tranche la tête",
+        "it": "Dáin Piediferro, figlio di Náin, raggiunge Azog in fuga sulla soglia di Moria e gli mozza la testa",
+        "ja": "ナインの息子くろがね足のダインが、逃げるアゾグにモリアの門口で追いつき、その首をはねる",
+        "ko": "나인의 아들 무쇠발 다인이 달아나는 아조그를 모리아 문턱에서 따라잡아 목을 벤다",
+        "pt": "Dáin Pé de Ferro, filho de Náin, alcança Azog em fuga na soleira de Moria e lhe corta a cabeça",
+        "ru": "Даин Железностоп, сын Наина, настигает бегущего Азога на пороге Мории и отрубает ему голову",
+        "tr": "Náin'in oğlu Dáin Demirayak, kaçan Azog'u Moria'nın eşiğinde yakalar ve kellesini alır",
+        "zh": "纳因之子戴因·铁足在墨瑞亚的门槛上追上逃跑的阿佐格，砍下他的头颅"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "The Dwarves set Azog's head on a stake and stuff the purse of coins into its mouth",
+        "de": "Die Zwerge stecken Azogs Kopf auf einen Pfahl und stopfen ihm den Beutel mit den Münzen in den Mund",
+        "es": "Los Enanos clavan la cabeza de Azog en una estaca y le meten en la boca la bolsa de monedas",
+        "fr": "Les Nains plantent la tête d'Azog sur un pieu et lui fourrent la bourse de pièces dans la bouche",
+        "it": "I Nani infilzano la testa di Azog su un palo e le ficcano in bocca la borsa di monete",
+        "ja": "ドワーフがアゾグの首を杭に刺し、その口に例の小銭の財布を押し込む",
+        "ko": "난쟁이들이 아조그의 머리를 말뚝에 꽂고 그 입에 동전 주머니를 쑤셔 넣는다",
+        "pt": "Os anões fincam a cabeça de Azog numa estaca e lhe enfiam na boca a bolsa de moedas",
+        "ru": "Гномы насаживают голову Азога на кол и запихивают ей в рот тот самый кошель с монетами",
+        "tr": "Cüceler Azog'un kellesini bir kazığa geçirir ve para kesesini ağzına tıkar",
+        "zh": "矮人把阿佐格的头颅插上木桩，又将那袋硬币塞进他嘴里"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Azog's son Bolg leads the Orcs of the North against the Lonely Mountain and is killed by Beorn",
+        "de": "Azogs Sohn Bolg führt die Orks des Nordens gegen den Einsamen Berg und wird von Beorn getötet",
+        "es": "Bolg, hijo de Azog, lanza a los Orcos del Norte contra la Montaña Solitaria y muere a manos de Beorn",
+        "fr": "Bolg, fils d'Azog, mène les Orques du Nord contre la Montagne Solitaire et est tué par Beorn",
+        "it": "Bolg, figlio di Azog, guida gli Orchi del Nord contro la Montagna Solitaria e viene ucciso da Beorn",
+        "ja": "アゾグの息子ボルグが北方のオークを率いてはなれ山に攻め寄せ、ビヨルンに討たれる",
+        "ko": "아조그의 아들 볼그가 북부의 오르크를 이끌고 외로운 산을 공격하다 베오른에게 죽는다",
+        "pt": "Bolg, filho de Azog, lidera os orcs do Norte contra a Montanha Solitária e é morto por Beorn",
+        "ru": "Болг, сын Азога, ведёт орков Севера к Одинокой горе, где его убивает Беорн",
+        "tr": "Azog'un oğlu Bolg, Kuzey'in orklarını Yalnız Dağ'ın üzerine sürer ve Beorn tarafından öldürülür",
+        "zh": "阿佐格之子博尔格率领北方的奥克进攻孤山，被贝奥恩击杀"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "azog",
+      "occasion": {
+        "en": "to the Dwarf Nár at the gate of Moria, after the murder of Thrór",
+        "de": "zu dem Zwerg Nár am Tor von Moria, nach dem Mord an Thrór",
+        "es": "al enano Nár a la puerta de Moria, tras el asesinato de Thrór",
+        "fr": "au Nain Nár, à la porte de la Moria, après le meurtre de Thrór",
+        "it": "al Nano Nár, al cancello di Moria, dopo l'assassinio di Thrór",
+        "ja": "スロール殺害の後、モリアの門でドワーフのナールに",
+        "ko": "스로르를 살해한 뒤 모리아 성문에서 난쟁이 나르에게",
+        "pt": "ao anão Nár, no portão de Moria, após o assassinato de Thrór",
+        "ru": "гному Нару у врат Мории, после убийства Трора",
+        "tr": "Thrór'un öldürülmesinin ardından, Moria'nın kapısında cüce Nár'a",
+        "zh": "杀害瑟罗尔之后，在墨瑞亚大门前对矮人纳尔说"
+      }
+    }
+  ]
+}

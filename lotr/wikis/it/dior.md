@@ -1,4 +1,4 @@
-![](dior/1.jpg)
+![Dior, Re del Doriath, con una corona di foglie e la spada sguainata](dior/1.jpg)
 
 <53>**Dior**, noto anche come **Dior Eluchíl**, era il figlio di Beren Erchamion della Casa di Bëor e della principessa Lúthien Tinúviel, figlia di Re Thingol e di Melian. Divenne in seguito il secondo (e ultimo) Re del Doriath in quanto unico erede di Thingol, e quindi anche Re Supremo dei Sindar. Dior era chiamato il Bello e fu il primo Mezzelfo nella storia della Terra di Mezzo, poiché suo padre era della stirpe degli Uomini e sua madre era una fanciulla elfica.
 

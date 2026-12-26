@@ -1,4 +1,4 @@
-![](gondor/12.jpg)
+![Gandalf chevauche Gripoil à travers les champs, vers Minas Tirith (film)](gondor/12.jpg)
 
 > *« Je ne laisserai pas la Cité Blanche tomber, ni notre peuple faillir. »*
 >> \- Aragorn, à Boromir mourant, dans La Communauté de l'Anneau (film)

@@ -1,4 +1,4 @@
-![](greyHavens/1.jpg)
+![Gri Limanlar'ın ak kuleleri açığında yelken açmış bir elf gemisi](greyHavens/1.jpg)
 
 > *"Ağlamayın demeyeceğim; çünkü gözyaşlarının hepsi kötü değildir."*
 >> \- Gandalf, rıhtımda Sam, Merry ve Pippin'e, Kralın Dönüşü'nde

@@ -1,0 +1,182 @@
+{
+  "sentence": {
+    "en": "Nellas, an Elf-maiden of Doriath, taught the boy Túrin the ways of the woods and entered the city of King Thingol only once, to speak in his defence.",
+    "de": "Nellas, eine Elbenmaid aus Doriath, lehrte den Knaben Túrin das Leben in den Wäldern und betrat König Thingols Stadt nur ein einziges Mal: um zu seiner Verteidigung zu sprechen.",
+    "es": "Nellas, una doncella elfa de Doriath, enseñó al niño Túrin los secretos de los bosques y solo entró una vez en la ciudad del rey Thingol: para hablar en su defensa.",
+    "fr": "C'est pour défendre Túrin que Nellas, jeune Elfe de Doriath, entra dans la cité du roi Thingol, l'unique fois de sa vie ; enfant, il avait appris d'elle les secrets des bois.",
+    "it": "Nellas, fanciulla elfica del Doriath, insegnò a Túrin bambino la vita dei boschi e una sola volta entrò nella città di re Thingol: per parlare in difesa di lui.",
+    "ja": "ドリアスのエルフの乙女ネルラスは、少年トゥーリンに森で生きる知恵を授け、ただ一度だけ、彼を弁護するためにシンゴル王の都へ足を踏み入れた。",
+    "ko": "도리아스의 요정 처녀 넬라스는 어린 투린에게 숲에서 살아가는 법을 가르쳤고, 그를 변호하기 위해 단 한 번 싱골 왕의 도성에 들어갔다.",
+    "pt": "Nellas, donzela élfica de Doriath, ensinou ao menino Túrin os segredos da floresta e só entrou na cidade do Rei Thingol uma única vez, para falar em defesa dele.",
+    "ru": "Неллас, эльфийская дева из Дориата, учила маленького Турина лесной премудрости и в город короля Тингола вошла лишь однажды — чтобы заступиться за бывшего ученика.",
+    "tr": "Doriathlı bir elf kızı olan Nellas, küçük Túrin'e ormanın yollarını öğretti; Kral Thingol'ün şehrine ise yalnızca bir kez, onu savunmak için girdi.",
+    "zh": "多瑞亚斯的精灵少女奈拉丝，曾教年幼的图林认识山林的种种奥秘；她一生只进过一次辛葛王的都城，为的是替图林辩白。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Elf-maiden",
+        "de": "Elbenmaid",
+        "es": "Doncella Elfa",
+        "fr": "Jeune Elfe",
+        "it": "Fanciulla elfica",
+        "ja": "エルフの乙女",
+        "ko": "요정 처녀",
+        "pt": "Donzela élfica",
+        "ru": "Эльфийская дева",
+        "tr": "Elf Kızı",
+        "zh": "精灵少女"
+      },
+      "wiki": "elves"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The woods of Doriath",
+        "de": "Die Wälder von Doriath",
+        "es": "Los bosques de Doriath",
+        "fr": "Les bois de Doriath",
+        "it": "I boschi del Doriath",
+        "ja": "ドリアスの森",
+        "ko": "도리아스의 숲",
+        "pt": "As florestas de Doriath",
+        "ru": "Леса Дориата",
+        "tr": "Doriath ormanları",
+        "zh": "多瑞亚斯的森林"
+      }
+    },
+    {
+      "label": "friend",
+      "wiki": "turinTurambar"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Her testimony for Túrin before Thingol",
+        "de": "Ihre Aussage für Túrin vor Thingol",
+        "es": "Su testimonio por Túrin ante Thingol",
+        "fr": "Son témoignage pour Túrin devant Thingol",
+        "it": "La difesa di Túrin davanti a Thingol",
+        "ja": "シンゴルの前でのトゥーリンのための証言",
+        "ko": "싱골 앞에서 투린을 위해 한 증언",
+        "pt": "Testemunho por Túrin diante de Thingol",
+        "ru": "Свидетельство за Турина перед Тинголом",
+        "tr": "Thingol önünde Túrin lehine tanıklığı",
+        "zh": "在辛葛面前为图林作证"
+      },
+      "wiki": "thingol"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Unknown",
+        "de": "Unbekannt",
+        "es": "Desconocido",
+        "fr": "Inconnu",
+        "it": "Ignoto",
+        "ja": "不明",
+        "ko": "알려지지 않음",
+        "pt": "Desconhecido",
+        "ru": "Неизвестна",
+        "tr": "Bilinmiyor",
+        "zh": "不详"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Nellas befriends the boy Túrin in Doriath with the blessing of Melian",
+        "de": "Mit Melians Segen schließt Nellas in Doriath Freundschaft mit dem Knaben Túrin",
+        "es": "Nellas traba amistad con el niño Túrin en Doriath con la bendición de Melian",
+        "fr": "Nellas se lie d'amitié avec le jeune Túrin en Doriath, avec la bénédiction de Melian",
+        "it": "Nellas stringe amicizia con il piccolo Túrin nel Doriath, con la benedizione di Melian",
+        "ja": "メリアンの祝福を受け、ネルラスがドリアスで少年トゥーリンと親しくなる",
+        "ko": "넬라스가 멜리안의 축복 속에 도리아스에서 어린 투린과 친구가 된다",
+        "pt": "Nellas faz amizade com o menino Túrin em Doriath, com a bênção de Melian",
+        "ru": "С благословения Мелиан Неллас становится подругой маленького Турина в Дориате",
+        "tr": "Nellas, Melian'ın rızasıyla Doriath'ta küçük Túrin'le arkadaş olur",
+        "zh": "经美丽安应允，奈拉丝在多瑞亚斯与年幼的图林结为朋友"
+      }
+    },
+    {
+      "text": {
+        "en": "Nellas teaches Túrin the lore of the wild and an older, richer form of Sindarin",
+        "de": "Nellas lehrt Túrin die Kunde der Wildnis und eine ältere, reichere Form des Sindarin",
+        "es": "Nellas enseña a Túrin los saberes del bosque y una forma más antigua y rica del sindarin",
+        "fr": "Nellas enseigne à Túrin les secrets de la nature et un sindarin plus ancien et plus riche",
+        "it": "Nellas insegna a Túrin i segreti della natura selvaggia e una forma più antica e ricca del Sindarin",
+        "ja": "ネルラスがトゥーリンに野山の知識と、より古く豊かなシンダール語を教える",
+        "ko": "넬라스가 투린에게 야생의 지식과 더 오래되고 풍요로운 형태의 신다린을 가르친다",
+        "pt": "Nellas ensina a Túrin os saberes do ermo e uma forma mais antiga e mais rica do sindarin",
+        "ru": "Неллас учит Турина понимать дикую природу и говорить на более древнем и богатом синдарине",
+        "tr": "Nellas, Túrin'e yabanın bilgisini ve Sindarin'in daha eski, daha zengin bir biçimini öğretir",
+        "zh": "奈拉丝向图林传授荒野的学问，并教他一种更古老、更丰富的辛达语"
+      }
+    },
+    {
+      "text": {
+        "en": "Túrin grows towards manhood and drifts away, but Nellas still watches over him in secret",
+        "de": "Túrin wächst zum Mann heran und entfernt sich von ihr, doch Nellas wacht heimlich weiter über ihn",
+        "es": "Túrin se hace hombre y se va alejando, pero Nellas sigue velando por él en secreto",
+        "fr": "Túrin approche de l'âge d'homme et s'éloigne, mais Nellas veille encore sur lui en secret",
+        "it": "Túrin si avvia all'età adulta e si allontana, ma Nellas continua a vegliare su di lui in segreto",
+        "ja": "大人に近づくトゥーリンは離れていくが、ネルラスはなおもひそかに彼を見守る",
+        "ko": "투린은 어른이 되어 가며 멀어지지만, 넬라스는 여전히 남몰래 그를 지켜본다",
+        "pt": "Túrin vai se tornando homem e se afasta, mas Nellas ainda vela por ele em segredo",
+        "ru": "Турин взрослеет и отдаляется от Неллас, но она по-прежнему тайно присматривает за ним",
+        "tr": "Túrin büyüyüp erkekliğe adım attıkça uzaklaşır, ama Nellas onu gizlice gözetmeyi sürdürür",
+        "zh": "图林渐渐长大，与奈拉丝日益疏远，她却仍在暗中守护着他"
+      }
+    },
+    {
+      "when": "FA 484",
+      "text": {
+        "en": "Sitting in a tree, Nellas sees Saeros attack Túrin first, before the chase in which Saeros dies",
+        "de": "Auf einem Baum sitzend, sieht Nellas, wie Saeros Túrin zuerst angreift, vor der Jagd, bei der Saeros stirbt",
+        "es": "Desde un árbol, Nellas ve que Saeros ataca primero a Túrin, antes de la persecución en la que Saeros muere",
+        "fr": "Assise dans un arbre, Nellas voit Saeros attaquer Túrin le premier, avant la poursuite où meurt Saeros",
+        "it": "Seduta su un albero, Nellas vede che è Saeros ad assalire Túrin, prima dell'inseguimento in cui Saeros muore",
+        "ja": "サイロスが追われて命を落とす前、先にトゥーリンを襲うところを、ネルラスが樹上から目撃する",
+        "ko": "나무에 앉아 있던 넬라스는 사에로스가 쫓기다 죽기 전에 먼저 투린을 습격한 것을 목격한다",
+        "pt": "Do alto de uma árvore, Nellas vê Saeros atacar Túrin primeiro, antes da perseguição em que Saeros morre",
+        "ru": "Сидя на дереве, Неллас видит, что Саэрос напал на Турина первым, ещё до погони, в которой Саэрос погибнет",
+        "tr": "Ağaçta oturan Nellas, Saeros'un ölümüyle biten kovalamacadan önce Túrin'e ilk onun saldırdığını görür",
+        "zh": "奈拉丝坐在树上，目睹赛罗斯先袭击图林，随后才有了那场令赛罗斯丧命的追逐"
+      }
+    },
+    {
+      "when": "FA 484",
+      "text": {
+        "en": "Beleg brings Nellas before King Thingol, and her testimony wins Túrin a pardon",
+        "de": "Beleg führt Nellas vor König Thingol, und ihre Aussage erwirkt Túrins Begnadigung",
+        "es": "Beleg lleva a Nellas ante el rey Thingol, y su testimonio le vale a Túrin el perdón",
+        "fr": "Beleg amène Nellas devant le roi Thingol, et son témoignage vaut à Túrin le pardon",
+        "it": "Beleg conduce Nellas davanti a re Thingol, e la sua testimonianza vale a Túrin il perdono",
+        "ja": "ベレグがネルラスをシンゴル王の前に連れてゆき、その証言によってトゥーリンは赦される",
+        "ko": "벨레그가 넬라스를 싱골 왕 앞에 데려오고, 그녀의 증언으로 투린은 사면을 받는다",
+        "pt": "Beleg leva Nellas à presença do Rei Thingol, e o testemunho dela garante o perdão a Túrin",
+        "ru": "Белег приводит Неллас к королю Тинголу, и благодаря её свидетельству Турин получает прощение",
+        "tr": "Beleg, Nellas'ı Kral Thingol'ün huzuruna getirir; Nellas'ın tanıklığı Túrin'in bağışlanmasını sağlar",
+        "zh": "贝烈格把奈拉丝带到辛葛王面前，她的证词为图林赢得赦免"
+      }
+    },
+    {
+      "when": "FA 484",
+      "text": {
+        "en": "Nellas weeps, for Túrin has already left Doriath, and she never sees him again",
+        "de": "Nellas weint, denn Túrin hat Doriath bereits verlassen, und sie sieht ihn nie wieder",
+        "es": "Nellas llora, pues Túrin ya ha abandonado Doriath, y nunca vuelve a verlo",
+        "fr": "Nellas pleure, car Túrin a déjà quitté Doriath, et elle ne le reverra jamais",
+        "it": "Nellas piange, perché Túrin ha già lasciato il Doriath, e non lo rivede mai più",
+        "ja": "トゥーリンがすでにドリアスを去ったと知ってネルラスは泣き、二度と彼に会うことはない",
+        "ko": "투린이 이미 도리아스를 떠났기에 넬라스는 눈물을 흘리고, 다시는 그를 만나지 못한다",
+        "pt": "Nellas chora, pois Túrin já deixou Doriath, e ela nunca mais o vê",
+        "ru": "Неллас плачет: Турин уже покинул Дориат, и больше им не суждено увидеться",
+        "tr": "Nellas gözyaşı döker, çünkü Túrin Doriath'tan çoktan ayrılmıştır; onu bir daha hiç görmez",
+        "zh": "奈拉丝潸然泪下，因为图林已离开多瑞亚斯，她从此再也没有见到他"
+      }
+    }
+  ]
+}

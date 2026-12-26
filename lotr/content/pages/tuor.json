@@ -1,0 +1,245 @@
+{
+  "sentence": {
+    "en": "Raised by Elves and enslaved by Easterlings, Tuor carried Ulmo's warning to hidden Gondolin, married the king's daughter and became the father of Eärendil.",
+    "de": "Von Elben aufgezogen, von Ostlingen versklavt, brachte Tuor Ulmos Warnung ins verborgene Gondolin, heiratete die Tochter des Königs und wurde der Vater Earendils.",
+    "es": "Criado por los Elfos y esclavizado por los Orientales, Tuor llevó la advertencia de Ulmo a la escondida Gondolin, se casó con la hija del rey y fue padre de Eärendil.",
+    "fr": "Élevé par les Elfes, asservi par les Orientaux, Tuor porta l'avertissement d'Ulmo à Gondolin la cachée, épousa la fille du roi et devint le père d'Eärendil.",
+    "it": "Cresciuto dagli Elfi e ridotto in schiavitù dagli Esterling, Tuor portò l’avvertimento di Ulmo alla nascosta Gondolin, sposò la figlia del re e divenne padre di Eärendil.",
+    "ja": "エルフに育てられ、東夷（とうい）の奴隷となったトゥオルは、ウルモの警告を隠れ都市ゴンドリンに伝え、王の娘を娶ってエアレンディルの父となった。",
+    "ko": "요정의 손에 자라고 동부인의 노예로 살았던 투오르는 울모의 경고를 은둔의 도시 곤돌린에 전하고, 왕의 딸과 결혼해 에아렌딜의 아버지가 되었다.",
+    "pt": "Criado por elfos e escravizado por orientais, Tuor levou o aviso de Ulmo à oculta Gondolin, casou-se com a filha do rei e foi pai de Eärendil.",
+    "ru": "Воспитанный эльфами и побывавший в рабстве у вастаков, Туор принёс в сокрытый Гондолин предостережение Улмо, женился на дочери короля и стал отцом Эарендиля.",
+    "tr": "Elflerin büyüttüğü, Doğuluların köle ettiği Tuor, Ulmo'nun uyarısını saklı Gondolin'e ulaştırmış, kralın kızıyla evlenmiş ve Eärendil'in babası olmuştur.",
+    "zh": "图奥由精灵养大，曾被东夷奴役；他将乌欧牟的警告带到隐匿的刚多林，娶了国王的女儿，并成为埃雅仁迪尔的父亲。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Man of the House of Hador",
+        "de": "Mensch aus dem Haus Hadors",
+        "es": "Hombre de la Casa de Hador",
+        "fr": "Homme de la Maison de Hador",
+        "it": "Uomo della Casa di Hador",
+        "ja": "ハドル家の人間",
+        "ko": "하도르 가문의 인간",
+        "pt": "Homem da Casa de Hador",
+        "ru": "Человек из Дома Хадора",
+        "tr": "İnsan, Hador Hanedanı",
+        "zh": "哈多家族的人类"
+      }
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Huor and Rían",
+        "de": "Huor und Rían",
+        "es": "Huor y Rían",
+        "fr": "Huor et Rían",
+        "it": "Huor e Rían",
+        "ja": "フオルとリーアン",
+        "ko": "후오르와 리안",
+        "pt": "Huor e Rían",
+        "ru": "Хуор и Риан",
+        "tr": "Huor ve Rían",
+        "zh": "胡奥和莉安"
+      }
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Idril, daughter of King Turgon",
+        "de": "Idril, Tochter König Turgons",
+        "es": "Idril, hija del rey Turgon",
+        "fr": "Idril, fille du roi Turgon",
+        "it": "Idril, figlia di re Turgon",
+        "ja": "イドリル（トゥアゴン王の娘）",
+        "ko": "투르곤 왕의 딸 이드릴",
+        "pt": "Idril, filha do Rei Turgon",
+        "ru": "Идриль, дочь короля Тургона",
+        "tr": "Idril, Kral Turgon'un kızı",
+        "zh": "伊缀尔，图尔巩王之女"
+      },
+      "wiki": "idril"
+    },
+    {
+      "label": "son",
+      "wiki": "earendil"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Counted among the Elves, songs say",
+        "de": "Laut Liedern zu den Elben gezählt",
+        "es": "Contado entre los Elfos, según se canta",
+        "fr": "Compté parmi les Elfes, selon les chants",
+        "it": "Annoverato tra gli Elfi, dicono i canti",
+        "ja": "エルフに列せられたと歌に伝わる",
+        "ko": "노래에 따르면 요정으로 받아들여짐",
+        "pt": "Contado entre os elfos, dizem as canções",
+        "ru": "Как поётся в песнях, причтён к эльфам",
+        "tr": "Şarkılara göre elflerden sayılır",
+        "zh": "歌谣相传，他得以归入精灵之列"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Rían bears Tuor in the wild after his father Huor falls in the Battle of Unnumbered Tears",
+        "de": "Tuors Vater Huor fällt in der Schlacht der Ungezählten Tränen; Rían bringt den Sohn in der Wildnis zur Welt",
+        "es": "Rían da a luz a Tuor en tierras salvajes tras caer su padre, Huor, en la Batalla de las Lágrimas Innumerables",
+        "fr": "Tuor naît de Rían en pleine nature, après la mort de son père Huor à la Bataille des Larmes Innombrables",
+        "it": "Caduto Huor nella Battaglia delle Innumerevoli Lacrime, Rían ne dà alla luce il figlio Tuor in terre selvagge",
+        "ja": "父フオルが涙尽きざる合戦で倒れたのち、リーアンが荒野でトゥオルを産む",
+        "ko": "한없는 눈물의 전투에서 아버지 후오르가 전사한 뒤, 리안이 황야에서 투오르를 낳는다",
+        "pt": "Rían dá à luz Tuor nos ermos, depois que Huor, o pai, tomba na Batalha das Lágrimas Incontáveis",
+        "ru": "Риан рожает Туора в глуши после гибели его отца Хуора в Битве Бессчётных Слёз",
+        "tr": "Huor'un Sayısız Gözyaşı Savaşı'nda düşmesinin ardından Rían, onun oğlu Tuor'u yabanda doğurur",
+        "zh": "胡奥在泪雨之战中阵亡后，莉安在荒野生下他们的儿子图奥"
+      }
+    },
+    {
+      "when": "FA 488",
+      "text": {
+        "en": "Easterlings capture the young Tuor, and their chief Lorgan makes him a slave",
+        "de": "Ostlinge nehmen den jungen Tuor gefangen, und ihr Anführer Lorgan macht ihn zum Sklaven",
+        "es": "Los Orientales capturan al joven Tuor, y su jefe, Lorgan, lo convierte en esclavo",
+        "fr": "Les Orientaux capturent le jeune Tuor, et leur chef Lorgan en fait son esclave",
+        "it": "Gli Esterling catturano il giovane Tuor, e il loro capo Lorgan lo fa schiavo",
+        "ja": "東夷が若きトゥオルを捕らえ、族長ロルガンが奴隷にする",
+        "ko": "동부인이 젊은 투오르를 사로잡고, 족장 로르간이 그를 노예로 삼는다",
+        "pt": "Orientais capturam o jovem Tuor, e o chefe deles, Lorgan, faz do rapaz um escravo",
+        "ru": "Вастаки захватывают юного Туора, и их вождь Лорган обращает его в рабство",
+        "tr": "Doğulular genç Tuor'u yakalar, reisleri Lorgan da onu köle yapar",
+        "zh": "东夷俘虏年少的图奥，其首领罗尔干将他充作奴隶"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Ulmo rises from the sea at Vinyamar and sends Tuor to warn King Turgon of Gondolin",
+        "de": "Ulmo steigt bei Vinyamar aus dem Meer und entsendet Tuor, König Turgon von Gondolin zu warnen",
+        "es": "Ulmo surge del mar en Vinyamar y envía a Tuor a prevenir a Turgon, rey de Gondolin",
+        "fr": "Ulmo surgit de la mer à Vinyamar et envoie Tuor avertir Turgon, roi de Gondolin",
+        "it": "Ulmo sorge dal mare a Vinyamar e manda Tuor ad avvertire Turgon, re di Gondolin",
+        "ja": "ウルモがヴィンヤマールの海から現れ、ゴンドリンのトゥアゴン王に警告を伝えるようトゥオルを遣わす",
+        "ko": "비냐마르의 바다에서 솟아오른 울모가 곤돌린의 투르곤 왕에게 경고하도록 투오르를 보낸다",
+        "pt": "Ulmo se ergue do mar em Vinyamar e envia Tuor para alertar o Rei Turgon de Gondolin",
+        "ru": "Улмо встаёт из моря у Виньямара и посылает Туора предостеречь Тургона, короля Гондолина",
+        "tr": "Ulmo, Vinyamar'da denizden yükselir ve Tuor'u Gondolin Kralı Turgon'u uyarmaya gönderir",
+        "zh": "乌欧牟在温雅玛从海中现身，派图奥去警告刚多林之王图尔巩"
+      }
+    },
+    {
+      "text": {
+        "en": "Turgon hears the warning from Tuor but refuses to abandon his hidden city",
+        "de": "Turgon hört Tuors Warnung, weigert sich aber, seine Verborgene Stadt aufzugeben",
+        "es": "Turgon escucha la advertencia de Tuor, pero se niega a abandonar su ciudad escondida",
+        "fr": "Turgon entend l'avertissement de Tuor, mais refuse d'abandonner sa cité cachée",
+        "it": "Turgon ascolta l’avvertimento di Tuor, ma rifiuta di abbandonare la sua città nascosta",
+        "ja": "トゥアゴンはトゥオルから警告を聞くが、隠れ都市を捨てることを拒む",
+        "ko": "투르곤이 투오르에게서 경고를 듣고도 은둔의 도시를 버리기를 거부한다",
+        "pt": "Turgon ouve o aviso de Tuor, mas se recusa a abandonar sua cidade oculta",
+        "ru": "Тургон выслушивает предостережение Туора, но отказывается покинуть свой сокрытый город",
+        "tr": "Turgon, Tuor'un getirdiği uyarıyı dinler ama saklı şehrini terk etmeyi reddeder",
+        "zh": "图尔巩听到图奥带来的警告，却不肯舍弃自己的隐匿之城"
+      }
+    },
+    {
+      "when": "FA 502",
+      "text": {
+        "en": "Tuor marries Turgon's daughter Idril, the second union of an Elf and a Man",
+        "de": "Tuor heiratet Turgons Tochter Idril; es ist der zweite Bund zwischen Elben und Menschen",
+        "es": "Tuor se casa con Idril, hija de Turgon, en la segunda unión entre Elfos y Hombres",
+        "fr": "Tuor épouse Idril, fille de Turgon : c'est la deuxième union d'une Elfe et d'un Homme",
+        "it": "Tuor sposa Idril, figlia di Turgon: è la seconda unione fra Elfi e Uomini",
+        "ja": "トゥオルがトゥアゴンの娘イドリルと結婚し、エルフと人間の二組目の夫婦となる",
+        "ko": "투오르가 투르곤의 딸 이드릴과 결혼하여 요정과 인간의 두 번째 결합을 이룬다",
+        "pt": "Tuor se casa com Idril, filha de Turgon, na segunda união entre elfos e homens",
+        "ru": "Туор берёт в жёны Идриль, дочь Тургона; это второй союз эльфа и человека",
+        "tr": "Tuor, Turgon'un kızı Idril'le evlenir; bu, bir elf ile bir insanın ikinci birleşmesidir",
+        "zh": "图奥与图尔巩之女伊缀尔成婚，这是精灵与人类的第二次联姻"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Tuor hurls the traitor Maeglin from the wall as Morgoth's army destroys Gondolin",
+        "de": "Tuor stürzt den Verräter Maeglin von der Mauer, während Morgoths Heer Gondolin zerstört",
+        "es": "Tuor arroja al traidor Maeglin desde la muralla mientras el ejército de Morgoth destruye Gondolin",
+        "fr": "Tuor précipite le traître Maeglin du haut du rempart tandis que l'armée de Morgoth détruit Gondolin",
+        "it": "Tuor scaglia il traditore Maeglin giù dalle mura mentre l’esercito di Morgoth distrugge Gondolin",
+        "ja": "モルゴスの軍勢がゴンドリンを滅ぼすなか、トゥオルが裏切り者マイグリンを城壁から投げ落とす",
+        "ko": "모르고스의 군대가 곤돌린을 무너뜨리는 가운데 투오르가 배신자 마에글린을 성벽에서 내던진다",
+        "pt": "Tuor lança o traidor Maeglin do alto da muralha enquanto o exército de Morgoth destrói Gondolin",
+        "ru": "Туор сбрасывает со стены предателя Маэглина, пока войско Моргота разрушает Гондолин",
+        "tr": "Morgoth'un ordusu Gondolin'i yok ederken Tuor, hain Maeglin'i surdan aşağı atar",
+        "zh": "魔苟斯的军队摧毁刚多林之际，图奥将叛徒迈格林抛下城墙"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Tuor and Idril lead the survivors through a secret tunnel out of the burning city",
+        "de": "Tuor und Idril führen die Überlebenden durch einen geheimen Gang aus der brennenden Stadt",
+        "es": "Tuor e Idril sacan a los supervivientes de la ciudad en llamas por un túnel secreto",
+        "fr": "Tuor et Idril conduisent les survivants hors de la cité en flammes par un tunnel secret",
+        "it": "Tuor e Idril guidano i superstiti fuori dalla città in fiamme attraverso una galleria segreta",
+        "ja": "トゥオルとイドリルが生存者を率い、秘密の地下道を通って炎上する都を脱出する",
+        "ko": "투오르와 이드릴이 비밀 굴을 통해 생존자들을 불타는 도시 밖으로 이끈다",
+        "pt": "Tuor e Idril conduzem os sobreviventes por um túnel secreto para fora da cidade em chamas",
+        "ru": "Туор и Идриль выводят уцелевших из горящего города тайным подземным ходом",
+        "tr": "Tuor ile Idril, sağ kalanları gizli bir tünelden geçirip yanan şehirden çıkarır",
+        "zh": "图奥和伊缀尔带领幸存者穿过秘密地道，逃出燃烧的城市"
+      }
+    },
+    {
+      "when": "FA 525",
+      "text": {
+        "en": "Tuor, growing old, sails into the West with Idril, and no certain news of them returns",
+        "de": "Der alternde Tuor segelt mit Idril in den Westen, und keine sichere Kunde von ihnen kehrt zurück",
+        "es": "Tuor, que envejece, zarpa hacia el Oeste con Idril, y nunca llegan noticias ciertas de ellos",
+        "fr": "Vieillissant, Tuor fait voile vers l'Ouest avec Idril, et nulle nouvelle certaine d'eux ne revient",
+        "it": "Sentendo avanzare la vecchiaia, Tuor salpa con Idril verso l’Ovest, e di loro non giunge più notizia certa",
+        "ja": "老いゆくトゥオルがイドリルと西方へ船出し、その後の確かな消息は伝わらない",
+        "ko": "늙어 가던 투오르가 이드릴과 서녘으로 배를 띄우고, 그 뒤 확실한 소식은 돌아오지 않는다",
+        "pt": "Já envelhecendo, Tuor navega para o Oeste com Idril, e deles não volta nenhuma notícia certa",
+        "ru": "Стареющий Туор уплывает с Идриль на Запад, и достоверных вестей о них больше не приходит",
+        "tr": "Yaşlanan Tuor, Idril'le Batı'ya yelken açar; onlardan bir daha kesin haber alınmaz",
+        "zh": "图奥年岁渐老，与伊缀尔扬帆驶入西方，此后再无确切音讯传回"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Huor",
+        "de": "Huor",
+        "es": "Huor",
+        "fr": "Huor",
+        "it": "Huor",
+        "ja": "フオル",
+        "ko": "후오르",
+        "pt": "Huor",
+        "ru": "Хуор",
+        "tr": "Huor",
+        "zh": "胡奥"
+      },
+      "occasion": {
+        "en": "to King Turgon, as they part in the Battle of Unnumbered Tears",
+        "de": "zu König Turgon, beim Abschied in der Schlacht der Ungezählten Tränen",
+        "es": "al rey Turgon, al separarse en la Batalla de las Lágrimas Innumerables",
+        "fr": "au roi Turgon, à l'heure des adieux, à la Bataille des Larmes Innombrables",
+        "it": "a re Turgon, al momento dell’addio nella Battaglia delle Innumerevoli Lacrime",
+        "ja": "トゥアゴン王に、涙尽きざる合戦での別れ際に",
+        "ko": "한없는 눈물의 전투에서 헤어지며, 투르곤 왕에게",
+        "pt": "ao Rei Turgon, ao se despedirem na Batalha das Lágrimas Incontáveis",
+        "ru": "королю Тургону, при расставании в Битве Бессчётных Слёз",
+        "tr": "Kral Turgon'a, Sayısız Gözyaşı Savaşı'nda vedalaşırken",
+        "zh": "泪雨之战中诀别之际，对图尔巩王"
+      }
+    }
+  ]
+}

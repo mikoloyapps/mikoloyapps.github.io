@@ -1,4 +1,4 @@
-![](glorfindel/1.jpg)
+![Glorfindel stellt sich an der Bruinenfurt den Schwarzen Reitern entgegen](glorfindel/1.jpg)
 
 > *„Glorfindel war groß und aufrecht; sein Haar war von leuchtendem Gold, sein Gesicht schön und jung und furchtlos und voller Freude; seine Augen waren hell und scharf und seine Stimme wie Musik; auf seiner Stirn thronte Weisheit, und in seiner Hand lag Stärke.“* 
 >> \- Die Gefährten

@@ -1,4 +1,4 @@
-![](varda/1.jpg)
+![Varda, incoronata, davanti a un cerchio di luce bianca](varda/1.jpg)
 
 > *"Più micidiale per lui è stato il nome di Elbereth."*
 >> \- Aragorn, agli Hobbit dopo l'attacco a Colle Vento, in La Compagnia dell'Anello
@@ -28,7 +28,7 @@
 
 ## **Nuove stelle per gli Elfi**
 
-![](cuivienen/1.jpg)
+![I primi Elfi sotto le stelle, sulla riva di Cuiviénen](cuivienen/1.jpg)
 
 #### I primi Elfi si destano sotto le stelle a Cuiviénen
 
@@ -76,7 +76,7 @@
 # Signora della montagna
 ---
 
-![](valinor/2.jpg)
+![Le vette di Valinor sopra le nubi](valinor/2.jpg)
 
 #### Le vette di Valinor sopra le nubi
 

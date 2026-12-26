@@ -1,4 +1,4 @@
-![](bree/1.jpg)
+![Die Hobbits kommen in einer dunklen Regennacht nach Bree (Film)](bree/1.jpg)
 
 > *„Aber aus Ost und West soll einer klug werden, wie wir in Bree sagen“*
 >> \- Gerstenmann Butterblume zu Frodo in der Gaststube des Tänzelnden Ponys, in „Die Gefährten“

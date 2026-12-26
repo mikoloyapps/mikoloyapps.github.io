@@ -1,4 +1,4 @@
-![](gondor/12.jpg)
+![In sella a Ombromanto, Gandalf attraversa i campi verso Minas Tirith (film)](gondor/12.jpg)
 
 > *"Non lascerò cadere la Città Bianca, né soccombere la nostra gente."*
 >> \- Aragorn a Boromir morente, in La Compagnia dell'Anello (film)

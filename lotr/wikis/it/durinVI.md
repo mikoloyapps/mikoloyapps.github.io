@@ -1,4 +1,4 @@
-![](durinVI/1.jpg)
+![Un Nano con un gran maglio davanti a guerrieri corazzati in una sala di pietra](durinVI/1.jpg)
 
 <53>**Durin VI** fu il sesto re dei Nani a portare il nome di Durin. Durante la sua vita governò il Popolo di Durin dalla città di Khazad-dûm.
 

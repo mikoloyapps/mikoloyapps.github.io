@@ -1,4 +1,4 @@
-![](orodreth/1.jpg)
+![Finrod, Angrod, Aegnor, Galadriel et Orodreth, de la Maison de Finarfin](orodreth/1.jpg)
 
 <53>**Orodreth** était un Elfe noldorin du Premier Âge qui fut le second souverain de la cité souterraine de Nargothrond, dans l'ouest du Beleriand. Il naquit d'un père noldorin, Finarfin, et d'une mère telerin, Eärwen, dans la cité de Tirion durant les Années des Arbres, et était le frère de Finrod Felagund, Angrod, Aegnor et Galadriel. Orodreth eut pour unique enfant une fille, Finduilas, d'une épouse dont le nom n'est pas précisé. Il fut par la suite tué à la Bataille de Tumhalad.
 

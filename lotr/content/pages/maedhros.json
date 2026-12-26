@@ -1,0 +1,213 @@
+{
+  "sentence": {
+    "en": "Eldest of Fëanor's seven sons, Maedhros lost his right hand on Thangorodrim, gave up his claim to the crown, and died with a Silmaril burning the hand he had left.",
+    "de": "Maedhros, der älteste der sieben Söhne Feanors, verlor am Thangorodrim die rechte Hand, verzichtete auf die Krone und starb, während ein Silmaril ihm die verbliebene Hand verbrannte.",
+    "es": "Maedhros, el mayor de los siete hijos de Fëanor, perdió la mano derecha en Thangorodrim, renunció a la corona y murió con un Silmaril abrasándole la mano que le quedaba.",
+    "fr": "Aîné des sept fils de Fëanor, Maedhros perdit la main droite au Thangorodrim, renonça à ses droits à la couronne et mourut, un Silmaril brûlant la main qui lui restait.",
+    "it": "Maggiore dei sette figli di Fëanor, Maedhros perse la mano destra sul Thangorodrim, rinunciò ai suoi diritti sulla corona e morì con un Silmaril che gli bruciava la mano rimasta.",
+    "ja": "フェアノールの七人の息子の長子マイズロスは、サンゴロドリムで右手を失い、王位への請求権を捨て、残された手をシルマリルに焼かれながら死んだ。",
+    "ko": "페아노르의 일곱 아들 중 맏이인 마에드로스는 상고로드림에서 오른손을 잃고 왕위에 대한 권리를 포기했으며, 남은 손마저 태우는 실마릴을 쥔 채 죽었다.",
+    "pt": "Mais velho dos sete filhos de Fëanor, Maedhros perdeu a mão direita em Thangorodrim, renunciou ao direito à coroa e morreu com uma Silmaril queimando a mão que lhe restava.",
+    "ru": "Маэдрос, старший из семи сыновей Феанора, лишился правой руки на Тангородриме, отказался от притязаний на корону и погиб с Сильмариллом, который жёг его единственную руку.",
+    "tr": "Fëanor'un yedi oğlunun en büyüğü Maedhros, sağ elini Thangorodrim'de yitirdi, taç üzerindeki hakkından vazgeçti ve kalan tek elini yakan bir Silmaril'le ölüme gitti.",
+    "zh": "迈兹洛斯是费艾诺七子中的长子，他在桑戈洛锥姆失去右手，又放弃了王位继承权，最终死去时，一颗精灵宝钻正灼烧着他仅存的那只手。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "feanor"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The fortress on the Hill of Himring",
+        "de": "Festung auf dem Berg von Himring",
+        "es": "La fortaleza de la Colina de Himring",
+        "fr": "Forteresse de la Colline de Himring",
+        "it": "La fortezza sul Colle di Himring",
+        "ja": "ヒムリングの丘の砦",
+        "ko": "힘링언덕의 요새",
+        "pt": "Fortaleza na Colina de Himring",
+        "ru": "Крепость на холме Химринг",
+        "tr": "Himring Tepesi'ndeki kale",
+        "zh": "希姆凛山上的要塞"
+      }
+    },
+    {
+      "label": "friend",
+      "text": {
+        "en": "Fingon, his cousin and rescuer",
+        "de": "Fingon, sein Vetter und Retter",
+        "es": "Fingon, su primo y salvador",
+        "fr": "Fingon, son cousin et sauveur",
+        "it": "Fingon, suo cugino e salvatore",
+        "ja": "従兄弟で救い手のフィンゴン",
+        "ko": "사촌이자 구원자인 핑곤",
+        "pt": "Fingon, seu primo e salvador",
+        "ru": "Фингон, его двоюродный брат и спаситель",
+        "tr": "Kuzeni ve kurtarıcısı Fingon",
+        "zh": "芬巩，他的堂弟与救命恩人"
+      },
+      "wiki": "fingon"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Maitimo, Russandol, Nelyafinwë",
+        "de": "Maitimo, Russandol, Nelyafinwe",
+        "es": "Maitimo, Russandol, Nelyafinwë",
+        "fr": "Maitimo, Russandol, Nelyafinwë",
+        "it": "Maitimo, Russandol, Nelyafinwë",
+        "ja": "マイティモ、ルッサンドル",
+        "ko": "마이티모, 룻산돌, 넬랴핀웨",
+        "pt": "Maitimo, Russandol, Nelyafinwë",
+        "ru": "Майтимо, Руссандол, Нельяфинвэ",
+        "tr": "Maitimo, Russandol, Nelyafinwë",
+        "zh": "迈提莫、茹珊多、奈利雅芬威"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Cast himself into a fiery chasm",
+        "de": "Stürzte sich in einen feurigen Abgrund",
+        "es": "Se arrojó a una sima de fuego",
+        "fr": "Se jeta dans un gouffre de feu",
+        "it": "Si gettò in una voragine di fuoco",
+        "ja": "火の燃える裂け目に身を投げた",
+        "ko": "불타는 구렁에 몸을 던짐",
+        "pt": "Atirou-se num abismo de fogo",
+        "ru": "Бросился в огненную пропасть",
+        "tr": "Kendini alevli bir uçuruma attı",
+        "zh": "纵身跃入烈火深渊"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Maedhros swears the Oath of Fëanor with his father and his six brothers",
+        "de": "Maedhros schwört mit seinem Vater und seinen sechs Brüdern Feanors Eid",
+        "es": "Maedhros pronuncia el Juramento de Fëanor con su padre y sus seis hermanos",
+        "fr": "Maedhros prête le Serment de Fëanor avec son père et ses six frères",
+        "it": "Maedhros pronuncia il Giuramento di Fëanor con il padre e i sei fratelli",
+        "ja": "マイズロスが父と六人の弟とともに、フェアノールの誓言を立てる",
+        "ko": "마에드로스가 아버지와 여섯 아우와 함께 페아노르의 맹세를 한다",
+        "pt": "Maedhros faz o Juramento de Fëanor com o pai e os seis irmãos",
+        "ru": "Маэдрос вместе с отцом и шестью братьями приносит Клятву Феанора",
+        "tr": "Maedhros, babası ve altı kardeşiyle birlikte Fëanor'un Yemini'ni eder",
+        "zh": "迈兹洛斯与父亲和六个弟弟一同立下费艾诺的誓言"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth captures Maedhros and hangs him by the right wrist from Thangorodrim",
+        "de": "Morgoth nimmt Maedhros gefangen und hängt ihn am rechten Handgelenk an den Thangorodrim",
+        "es": "Morgoth captura a Maedhros y lo cuelga de Thangorodrim por la muñeca derecha",
+        "fr": "Morgoth capture Maedhros et le suspend par le poignet droit au Thangorodrim",
+        "it": "Morgoth cattura Maedhros e lo appende per il polso destro al Thangorodrim",
+        "ja": "モルゴスがマイズロスを捕らえ、右の手首でサンゴロドリムに吊るす",
+        "ko": "모르고스가 마에드로스를 사로잡아 상고로드림에 오른 손목을 매단다",
+        "pt": "Morgoth captura Maedhros e o pendura pelo pulso direito em Thangorodrim",
+        "ru": "Моргот берёт Маэдроса в плен и подвешивает за запястье правой руки на скале Тангородрима",
+        "tr": "Morgoth, Maedhros'u tutsak eder ve sağ bileğinden Thangorodrim'e asar",
+        "zh": "魔苟斯俘虏迈兹洛斯，将他的右腕锁住，吊在桑戈洛锥姆的峭壁上"
+      }
+    },
+    {
+      "when": "FA 5",
+      "text": {
+        "en": "Fingon cuts off Maedhros's hand to free him, and the Eagle Thorondor carries them both away",
+        "de": "Fingon schlägt Maedhros die Hand ab, um ihn zu befreien, und der Adler Thorondor trägt beide davon",
+        "es": "Fingon le corta la mano a Maedhros para liberarlo, y el Águila Thorondor se los lleva a ambos",
+        "fr": "Fingon tranche la main de Maedhros pour le libérer, et l'Aigle Thorondor les emporte tous deux",
+        "it": "Fingon libera Maedhros tagliandogli la mano, e l'Aquila Thorondor li porta via entrambi",
+        "ja": "フィンゴンがマイズロスの手を切り落として救い出し、大鷲ソロンドールが二人を運び去る",
+        "ko": "핑곤이 마에드로스의 손을 잘라 구해 내고, 독수리 소론도르가 두 사람을 태우고 떠난다",
+        "pt": "Fingon corta a mão de Maedhros para libertá-lo, e a águia Thorondor leva os dois embora",
+        "ru": "Фингон отсекает Маэдросу кисть, чтобы освободить его, и орёл Торондор уносит обоих",
+        "tr": "Fingon, Maedhros'u kurtarmak için elini keser; Kartal Thorondor ikisini de alıp götürür",
+        "zh": "芬巩砍断迈兹洛斯的手，救他脱身，大鹰梭隆多载着两人飞离"
+      }
+    },
+    {
+      "text": {
+        "en": "Maedhros gives up his claim to the kingship of the Ñoldor in favour of Fingolfin",
+        "de": "Maedhros tritt seinen Anspruch auf die Königswürde der Noldor an Fingolfin ab",
+        "es": "Maedhros renuncia a su derecho al trono de los Noldor en favor de Fingolfin",
+        "fr": "Maedhros renonce à ses droits à la royauté des Noldor en faveur de Fingolfin",
+        "it": "Maedhros rinuncia ai suoi diritti sul trono dei Noldor in favore di Fingolfin",
+        "ja": "マイズロスがノルドールの王位への請求権を捨て、フィンゴルフィンに譲る",
+        "ko": "마에드로스가 놀도르의 왕위에 대한 권리를 핑골핀에게 양보한다",
+        "pt": "Maedhros renuncia ao direito à realeza dos Noldor em favor de Fingolfin",
+        "ru": "Маэдрос отказывается от притязаний на королевскую власть над нолдор в пользу Финголфина",
+        "tr": "Maedhros, Noldor'un krallığı üzerindeki hakkından Fingolfin lehine vazgeçer",
+        "zh": "迈兹洛斯放弃对诺多族王位的继承权，让位于芬国昐"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "The Union of Maedhros is broken in the Nírnaeth Arnoediad, and Orcs take Himring",
+        "de": "Maedhros' Bund zerbricht in der Nirnaeth Arnoediad, und Orks nehmen Himring ein",
+        "es": "La Unión de Maedhros queda deshecha en la Nirnaeth Arnoediad, y los Orcos toman Himring",
+        "fr": "L'Union de Maedhros est brisée à la Nírnaeth Arnoediad, et les Orques prennent Himring",
+        "it": "L'Unione di Maedhros si infrange nella Nírnaeth Arnoediad, e gli Orchi conquistano Himring",
+        "ja": "マイズロスの連合がニアナイス・アルノイディアドで破れ、オークがヒムリングを奪う",
+        "ko": "니르나에스 아르노에디아드에서 마에드로스의 연합이 무너지고 힘링이 오르크에게 함락된다",
+        "pt": "A União de Maedhros é destroçada na Nirnaeth Arnoediad, e orcs tomam Himring",
+        "ru": "Союз Маэдроса разбит в Нирнаэт Арноэдиад, и орки захватывают Химринг",
+        "tr": "Maedhros Birliği Nírnaeth Arnoediad'da dağılır, orklar Himring'i ele geçirir",
+        "zh": "迈兹洛斯联盟在尼尔耐斯·阿诺迪亚德中瓦解，奥克攻占希姆凛"
+      }
+    },
+    {
+      "when": "FA 506",
+      "text": {
+        "en": "Maedhros and his brothers attack Doriath for the Silmaril, and three of them die there",
+        "de": "Maedhros und seine Brüder greifen wegen des Silmaril Doriath an, und drei von ihnen fallen dort",
+        "es": "Maedhros y sus hermanos atacan Doriath por el Silmaril, y tres de ellos mueren allí",
+        "fr": "Maedhros et ses frères attaquent Doriath pour le Silmaril, et trois d'entre eux y périssent",
+        "it": "Maedhros e i fratelli attaccano il Doriath per il Silmaril, e tre di loro vi trovano la morte",
+        "ja": "マイズロスと弟たちがシルマリルを求めてドリアスを襲い、うち三人がその地で死ぬ",
+        "ko": "마에드로스와 형제들이 실마릴을 노리고 도리아스를 공격하고, 그중 셋이 그곳에서 죽는다",
+        "pt": "Maedhros e os irmãos atacam Doriath por causa da Silmaril, e três deles morrem ali",
+        "ru": "Маэдрос с братьями нападает на Дориат ради Сильмарилла, и трое из них там гибнут",
+        "tr": "Maedhros ile kardeşleri Silmaril için Doriath'a saldırır; kardeşlerden üçü orada ölür",
+        "zh": "迈兹洛斯兄弟为夺取精灵宝钻攻打多瑞亚斯，其中三人战死"
+      }
+    },
+    {
+      "when": "FA 538",
+      "text": {
+        "en": "Maedhros and his surviving brothers sack the Havens of Sirion and capture Elrond and Elros",
+        "de": "Maedhros und seine überlebenden Brüder plündern die Häfen des Sirion und nehmen Elrond und Elros gefangen",
+        "es": "Maedhros y los hermanos que le quedan saquean los Puertos del Sirion y capturan a Elrond y Elros",
+        "fr": "Maedhros et ses frères survivants saccagent les Havres du Sirion et capturent Elrond et Elros",
+        "it": "Maedhros e i fratelli superstiti saccheggiano i Porti del Sirion e catturano Elrond ed Elros",
+        "ja": "マイズロスと生き残った弟たちがシリオンの港を襲って略奪し、エルロンドとエルロスを捕らえる",
+        "ko": "마에드로스와 살아남은 형제들이 시리온 항구를 약탈하고 엘론드와 엘로스를 사로잡는다",
+        "pt": "Maedhros e os irmãos sobreviventes saqueiam os Portos do Sirion e capturam Elrond e Elros",
+        "ru": "Маэдрос и его уцелевшие братья разоряют Гавани Сириона и захватывают Элронда и Элроса",
+        "tr": "Maedhros ile sağ kalan kardeşleri Sirion Limanları'nı yağmalar, Elrond ile Elros'u tutsak alır",
+        "zh": "迈兹洛斯与尚存的兄弟洗劫西瑞安港，掳走埃尔隆德与埃尔洛斯"
+      }
+    },
+    {
+      "when": "FA 587",
+      "text": {
+        "en": "Maedhros and Maglor steal the last two Silmarils, and Maedhros leaps with his into a fiery chasm",
+        "de": "Maedhros und Maglor rauben die letzten beiden Silmaril; Maedhros springt mit seinem in einen Feuerschlund",
+        "es": "Maedhros y Maglor roban los dos últimos Silmarils, y Maedhros salta con el suyo a una sima de fuego",
+        "fr": "Maedhros et Maglor volent les deux derniers Silmarils ; Maedhros saute avec le sien dans un gouffre de feu",
+        "it": "Maedhros e Maglor rubano gli ultimi due Silmaril, e Maedhros si getta con il suo in una voragine di fuoco",
+        "ja": "マイズロスとマグロールが最後の二つのシルマリルを盗み、マイズロスはその一つを手に火の裂け目に身を投げる",
+        "ko": "마에드로스가 마글로르와 함께 마지막 두 실마릴을 훔친 뒤 제 몫을 안고 불타는 구렁에 뛰어든다",
+        "pt": "Maedhros e Maglor roubam as duas últimas Silmarils, e Maedhros salta com a sua num abismo de fogo",
+        "ru": "Маэдрос и Маглор похищают два последних Сильмарилла, и Маэдрос со своим бросается в огненную пропасть",
+        "tr": "Maedhros ile Maglor son iki Silmaril'i çalar; Maedhros kendininkiyle alevli bir uçuruma atlar",
+        "zh": "迈兹洛斯与玛格洛尔盗走最后两颗精灵宝钻，迈兹洛斯带着他那一颗跃入烈火深渊"
+      }
+    }
+  ]
+}

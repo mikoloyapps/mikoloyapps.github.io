@@ -1,4 +1,4 @@
-![](dainII/1.jpg)
+![Erebor tacıyla Dáin Demirayak (film)](dainII/1.jpg)
 
 > *"Düşünmeye harcayacağım zaman bana aittir."*
 >> \- Dáin, Sauron'un habercisine, Yüzük Kardeşliği

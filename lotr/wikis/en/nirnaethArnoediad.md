@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![An Elven host under the walls of Angband](nirnaethArnoediad/1.jpg)
 
 > *"Aurë entuluva! Day shall come again!"*
 >> \- Húrin, to the trolls of Gothmog's guard, in The Silmarillion

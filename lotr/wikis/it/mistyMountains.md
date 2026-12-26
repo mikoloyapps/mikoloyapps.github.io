@@ -1,4 +1,4 @@
-![](mistyMountains/1.jpg)
+![Un alto valico delle Montagne Nebbiose (film)](mistyMountains/1.jpg)
 
 > *"Lontano, oltre le fredde montagne nebbiose, / Fino a segrete profonde e caverne annose"*
 >> \- I Nani di Thorin, che cantano nella dimora di Bilbo, a Casa Baggins, ne Lo Hobbit

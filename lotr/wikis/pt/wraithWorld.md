@@ -1,4 +1,4 @@
-![](wraithWorld/0.jpg)
+![Um Espectro do Anel coroado, tal como se vê no mundo dos espectros](wraithWorld/0.jpg)
 
 <53>O **mundo dos espectros** era o reino invisível no qual espíritos amaldiçoados, como os Espectros do Anel, tinham forma.
 

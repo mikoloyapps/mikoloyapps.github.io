@@ -1,4 +1,4 @@
-![](wargs/1.jpg)
+![Un huargo merodea gruñendo entre los pinos, de noche (película)](wargs/1.jpg)
 
 <53>Los **Huargos** eran una raza de lobos que vivían en las Montañas Nubladas. Algunos fueron utilizados por los orcos de Isengard y Mordor en la Tercera Edad, y otros mantenían una alianza con los trasgos del norte. Aparecen por primera vez en El hobbit, donde atacan a Thorin y Compañía cuando estos viajan hacia el este desde las Montañas Nubladas.
 

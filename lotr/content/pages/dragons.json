@@ -1,0 +1,233 @@
+{
+  "sentence": {
+    "en": "Morgoth bred dragons to break the Elves, but they outlived him by thousands of years, burning towns, sleeping on stolen gold and ruining some victims with words alone.",
+    "de": "Morgoth züchtete Drachen, um die Elben zu brechen, doch sie überlebten ihn um Jahrtausende, verbrannten Städte, schliefen auf geraubtem Gold und richteten manche Opfer allein mit Worten zugrunde.",
+    "es": "Morgoth crio dragones para quebrantar a los Elfos, pero le sobrevivieron miles de años: quemaron ciudades, durmieron sobre oro robado y llevaron a algunos a la ruina solo con palabras.",
+    "fr": "Morgoth éleva des dragons pour briser les Elfes, mais ils lui survécurent des millénaires, brûlant des villes, dormant sur l'or volé et perdant certaines victimes par la seule parole.",
+    "it": "Morgoth creò i draghi per piegare gli Elfi, ma essi gli sopravvissero per millenni, bruciando città, dormendo sull'oro rubato e rovinando certe vittime con le sole parole.",
+    "ja": "モルゴスがエルフを打ち破るために生み出した竜は、主よりも数千年長く生き延び、町を焼き、奪った黄金の上で眠り、ときには言葉だけで相手を破滅させた。",
+    "ko": "모르고스가 요정을 무너뜨리려고 길러 낸 용은 그보다 수천 년을 더 살아남아 마을을 불태우고 빼앗은 황금 위에서 잠들었으며, 때로는 말만으로 희생자를 파멸시켰다.",
+    "pt": "Criados por Morgoth para esmagar os elfos, os dragões sobreviveram a ele por milhares de anos, queimando cidades, dormindo sobre ouro roubado e arruinando certas vítimas só com palavras.",
+    "ru": "Моргот вывел драконов, чтобы сломить эльфов, но они пережили его на тысячи лет: жгли города, спали на краденом золоте, а иных жертв губили одними словами.",
+    "tr": "Morgoth'un elfleri ezmek için yetiştirdiği ejderhalar, ondan sonra binlerce yıl daha yaşadı; kentler yaktı, çalıntı altınların üstünde uyudu, kimi kurbanlarını yalnızca sözle mahvetti.",
+    "zh": "魔苟斯育出龙来摧垮精灵，它们却比他多存续了数千年：焚毁城镇，酣睡在掠来的黄金上，有时单凭言语就能毁掉一个人。"
+  },
+  "facts": [
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Morgoth, in Angband",
+        "de": "Morgoth, in Angband",
+        "es": "Morgoth, en Angband",
+        "fr": "Morgoth, à Angband",
+        "it": "Morgoth, ad Angband",
+        "ja": "アングバンドのモルゴス",
+        "ko": "앙반드의 모르고스",
+        "pt": "Morgoth, em Angband",
+        "ru": "Моргот, в Ангбанде",
+        "tr": "Morgoth, Angband'da",
+        "zh": "魔苟斯，于安格班"
+      },
+      "wiki": "morgoth"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Fire, a paralysing gaze, cunning speech",
+        "de": "Feuer, lähmender Blick, listige Rede",
+        "es": "Fuego, mirada paralizante, habla astuta",
+        "fr": "Feu, regard paralysant, parole rusée",
+        "it": "Fuoco, occhi paralizzanti, lingua astuta",
+        "ja": "炎、身をすくませる眼光、狡猾な弁舌",
+        "ko": "불, 몸을 굳히는 눈빛, 교활한 말",
+        "pt": "Fogo, olhar paralisante, fala ardilosa",
+        "ru": "Огонь, цепенящий взгляд, коварные речи",
+        "tr": "Ateş, felç eden bakışlar, kurnaz sözler",
+        "zh": "烈火、令人动弹不得的凝视、狡诈的言辞"
+      }
+    },
+    {
+      "label": "firstSeen",
+      "when": "FA 260"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Withered Heath, by the Grey Mountains",
+        "de": "Dürre Heide beim Grauen Gebirge",
+        "es": "Brezal Marchito, en las Montañas Grises",
+        "fr": "Lande Desséchée (Montagnes Grises)",
+        "it": "Brughiera Arida (Montagne Grigie)",
+        "ja": "灰色山脈のほとり、ヒースの枯野",
+        "ko": "회색산맥 인근의 메마른황무지",
+        "pt": "Urze Seca, junto às Montanhas Cinzentas",
+        "ru": "Иссохшая пустошь у Серых гор",
+        "tr": "Gri Dağlar yakınındaki Kurumuş Fundalık",
+        "zh": "灰色山脉旁的凋萎荒原"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Nearly all died in the War of Wrath",
+        "de": "Im Krieg des Zorns fast alle umgekommen",
+        "es": "Casi extintos en la Guerra de la Cólera",
+        "fr": "Quasi anéantis à la Guerre de la Colère",
+        "it": "Quasi tutti morti nella Guerra d'Ira",
+        "ja": "怒りの戦いでほぼ全滅",
+        "ko": "분노의 전쟁에서 거의 전멸",
+        "pt": "Quase todos mortos na Guerra da Ira",
+        "ru": "Почти все погибли в Войне Гнева",
+        "tr": "Neredeyse hepsi Gazap Savaşı'nda öldü",
+        "zh": "几乎尽数死于愤怒之战"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 260",
+      "text": {
+        "en": "Glaurung, barely half grown, crawls out of Angband and is driven back by Fingon's archers",
+        "de": "Glaurung, kaum halb ausgewachsen, kriecht aus Angband und wird von Fingons Bogenschützen zurückgetrieben",
+        "es": "Glaurung, apenas a medio crecer, sale arrastrándose de Angband y los arqueros de Fingon lo hacen retroceder",
+        "fr": "Glaurung, à peine à mi-croissance, sort d'Angband en rampant ; les archers de Fingon le repoussent",
+        "it": "Glaurung, appena a metà della crescita, striscia fuori da Angband e gli arcieri di Fingon lo ricacciano",
+        "ja": "まだ半ばほどしか育たぬグラウルングがアングバンドから這い出し、フィンゴンの弓兵に追い返される",
+        "ko": "채 반도 자라지 않은 글라우룽이 앙반드에서 기어 나왔다가 핑곤의 궁수들에게 쫓겨 돌아간다",
+        "pt": "Glaurung, crescido só pela metade, sai rastejando de Angband e é repelido pelos arqueiros de Fingon",
+        "ru": "Глаурунг, едва выросший наполовину, выползает из Ангбанда, но лучники Фингона гонят его назад",
+        "tr": "Boyunun ancak yarısına varmış Glaurung, Angband'dan sürünerek çıkar; Fingon'un okçuları onu geri püskürtür",
+        "zh": "尚未长到一半的格劳龙爬出安格班，被芬巩的弓箭手击退"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Glaurung comes in full strength behind rivers of flame that end the siege of Angband",
+        "de": "In voller Kraft folgt Glaurung den Flammenströmen, mit denen die Belagerung von Angband endet",
+        "es": "Glaurung llega en la plenitud de su fuerza tras ríos de llamas que ponen fin al Sitio de Angband",
+        "fr": "Glaurung surgit dans toute sa force derrière des fleuves de flammes qui mettent fin au Siège d'Angband",
+        "it": "Glaurung arriva nel pieno delle forze dietro fiumi di fiamme che pongono fine all'Assedio di Angband",
+        "ja": "炎の川がアングバンドの包囲を破り、その後から全き力を得たグラウルングが現れる",
+        "ko": "앙반드 공성을 끝내는 불길의 강을 따라 글라우룽이 완전한 힘을 갖추고 나타난다",
+        "pt": "Glaurung surge em plena força atrás de rios de fogo que põem fim ao Cerco de Angband",
+        "ru": "Глаурунг является в полной силе вслед за реками пламени, которые кладут конец осаде Ангбанда",
+        "tr": "Glaurung, Angband Kuşatması'nı sona erdiren alev nehirlerinin ardından tam gücüyle çıkagelir",
+        "zh": "格劳龙以全盛之力随滚滚火河而来，安格班合围就此告终"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Glaurung leads the sack of Nargothrond and sends Túrin away with a lie",
+        "de": "Glaurung führt die Plünderung von Nargothrond an und schickt Túrin mit einer Lüge fort",
+        "es": "Glaurung encabeza el saqueo de Nargothrond y aleja a Túrin con una mentira",
+        "fr": "Glaurung mène le Sac de Nargothrond et éloigne Túrin par un mensonge",
+        "it": "Glaurung guida il Sacco di Nargothrond e allontana Túrin con una menzogna",
+        "ja": "グラウルングがナルゴスロンドの略奪を率い、偽りの言葉でトゥーリンを去らせる",
+        "ko": "글라우룽이 나르고스론드 약탈을 이끌고 거짓말로 투린을 떠나보낸다",
+        "pt": "Glaurung comanda o Saque de Nargothrond e afasta Túrin com uma mentira",
+        "ru": "Глаурунг возглавляет разорение Нарготронда и ложью отсылает Турина прочь",
+        "tr": "Glaurung, Nargothrond'un Yağmalanması'na önderlik eder ve Túrin'i bir yalanla uzaklaştırır",
+        "zh": "格劳龙率军洗劫纳国斯隆德，并用谎言将图林骗走"
+      }
+    },
+    {
+      "when": "FA 499",
+      "text": {
+        "en": "Túrin stabs Glaurung from below, and the dying dragon tells Nienor that her husband is her brother",
+        "de": "Túrin ersticht Glaurung von unten, und der sterbende Drache verrät Nienor, dass ihr Mann ihr Bruder ist",
+        "es": "Túrin atraviesa a Glaurung desde abajo, y el dragón moribundo revela a Niënor que su esposo es su hermano",
+        "fr": "Túrin frappe Glaurung par-dessous ; mourant, le dragon révèle à Niënor que son mari est son frère",
+        "it": "Túrin trafigge Glaurung dal basso, e il drago morente svela a Niënor che il marito è suo fratello",
+        "ja": "トゥーリンがグラウルングを下から刺し、瀕死の竜はニエノールに夫が実の兄だと告げる",
+        "ko": "투린이 밑에서 글라우룽을 찌르고, 죽어 가는 용은 니에노르에게 남편이 오빠임을 알린다",
+        "pt": "Túrin golpeia Glaurung por baixo, e o dragão moribundo conta a Niënor que o marido é irmão dela",
+        "ru": "Турин поражает Глаурунга снизу, и умирающий дракон открывает Ниэнор, что её муж — её брат",
+        "tr": "Túrin, Glaurung'u alttan deşer; can çekişen ejderha Niënor'a kocasının ağabeyi olduğunu söyler",
+        "zh": "图林从下方刺中格劳龙，垂死的恶龙告诉涅诺尔，她的丈夫就是她的哥哥"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil kills Ancalagon the Black, whose fall smashes the towers of Thangorodrim",
+        "de": "Earendil tötet Ancalagon den Schwarzen, dessen Sturz die Türme von Thangorodrim zerschmettert",
+        "es": "Eärendil mata a Ancalagon el Negro, que al caer destroza las torres de Thangorodrim",
+        "fr": "Eärendil tue Ancalagon le Noir, qui fracasse dans sa chute les tours du Thangorodrim",
+        "it": "Eärendil uccide Ancalagon il Nero, che cadendo schianta le torri di Thangorodrim",
+        "ja": "エアレンディルが黒竜アンカラゴンを討ち、その墜落がサンゴロドリムの塔を打ち砕く",
+        "ko": "에아렌딜이 흑룡 앙칼라곤을 죽이고, 추락한 용의 몸에 상고로드림의 탑들이 무너진다",
+        "pt": "Eärendil mata Ancalagon, o Negro, cuja queda despedaça as torres de Thangorodrim",
+        "ru": "Эарендиль убивает Анкалагона Чёрного, и тот, падая, сокрушает башни Тангородрима",
+        "tr": "Eärendil, Kara Ancalagon'u öldürür; düşen ejderha Thangorodrim'in kulelerini yerle bir eder",
+        "zh": "埃雅仁迪尔杀死黑龙安卡拉刚，巨龙坠落，砸毁了桑戈洛锥姆的群峰"
+      }
+    },
+    {
+      "when": "TA 2589",
+      "text": {
+        "en": "A cold-drake kills the Dwarf-king Dáin I and his son Frór on their own threshold",
+        "de": "Ein Kaltdrache tötet den Zwergenkönig Dáin I. und dessen Sohn Frór auf ihrer eigenen Schwelle",
+        "es": "Un dragón frío mata al rey enano Dáin I y a su hijo Frór en el umbral de su propia morada",
+        "fr": "Un dragon froid tue le roi nain Dáin I et son fils Frór sur le seuil même de leur demeure",
+        "it": "Un Drago Freddo uccide Dáin I, re dei Nani, e suo figlio Frór sulla soglia della loro dimora",
+        "ja": "冷血竜がドワーフ王ダイン一世とその息子フロールを、自らの館の戸口で殺す",
+        "ko": "냉룡이 난쟁이 왕 다인 1세와 아들 프로르를 그들의 궁전 문 앞에서 죽인다",
+        "pt": "Um dragão frio mata o rei anão Dáin I e seu filho Frór na soleira da própria morada",
+        "ru": "Холодный дракон убивает короля гномов Даина I и его сына Фрора на пороге их собственного дома",
+        "tr": "Bir soğuk ejderha, cüce kralı I. Dáin'i ve oğlu Frór'u kendi eşiklerinde öldürür",
+        "zh": "一条冷龙在矮人王戴因一世的家门口杀死了他和他的儿子弗罗尔"
+      }
+    },
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug takes the Lonely Mountain from the Dwarves and ruins the town of Dale",
+        "de": "Smaug entreißt den Zwergen den Einsamen Berg und zerstört die Stadt Thal",
+        "es": "Smaug arrebata la Montaña Solitaria a los Enanos y arrasa la ciudad de Valle",
+        "fr": "Smaug prend la Montagne Solitaire aux Nains et ruine la ville de Dale",
+        "it": "Smaug strappa ai Nani la Montagna Solitaria e devasta la città di Dale",
+        "ja": "スマウグがドワーフからはなれ山を奪い、谷間の国の町を廃墟にする",
+        "ko": "스마우그가 난쟁이들에게서 외로운 산을 빼앗고 도시 너른골을 폐허로 만든다",
+        "pt": "Smaug toma dos anões a Montanha Solitária e arrasa a cidade de Valle",
+        "ru": "Смауг отнимает у гномов Одинокую гору и разоряет город Дейл",
+        "tr": "Smaug, Yalnız Dağ'ı cücelerin elinden alır ve Dale kentini harabeye çevirir",
+        "zh": "斯毛格从矮人手中夺走孤山，并毁灭河谷城"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard shoots Smaug down over burning Lake-town after a thrush reveals his bare patch",
+        "de": "Eine Drossel verrät Bard Smaugs nackte Stelle, und er schießt ihn über der brennenden Seestadt ab",
+        "es": "Bardo abate a Smaug sobre la Ciudad del Lago en llamas tras revelarle un zorzal el hueco de la coraza",
+        "fr": "Bard, à qui une grive a révélé la faille de la cuirasse de Smaug, l'abat au-dessus de Lacville en feu",
+        "it": "Avvertito da un tordo del punto scoperto di Smaug, Bard lo abbatte sopra Pontelagolungo in fiamme",
+        "ja": "ツグミに守りのない一点を教えられたバルドが、燃える湖の町の上空でスマウグを射落とす",
+        "ko": "개똥지빠귀가 맨살 부위를 알려 주자 바르드가 불타는 호수마을 상공의 스마우그를 쏘아 떨어뜨린다",
+        "pt": "Bard abate Smaug sobre a Cidade do Lago em chamas, após um tordo revelar o ponto desprotegido do dragão",
+        "ru": "Бард сбивает Смауга стрелой над горящим Озёрным городом, узнав от дрозда, где дракон не защищён",
+        "tr": "Bir ardıç kuşu Smaug'un çıplak noktasını ele verince Bard onu yanan Göl Kasabası'nın üzerinde vurup düşürür",
+        "zh": "画眉鸟透露了斯毛格身上无鳞甲遮护的破绽，巴德在燃烧的长湖镇上空将其射落"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "smaug",
+      "occasion": {
+        "en": "to Bilbo, inside the Lonely Mountain",
+        "de": "zu Bilbo, im Innern des Einsamen Berges",
+        "es": "a Bilbo, en el interior de la Montaña Solitaria",
+        "fr": "à Bilbon, dans la Montagne Solitaire",
+        "it": "a Bilbo, dentro la Montagna Solitaria",
+        "ja": "はなれ山の中で、ビルボに",
+        "ko": "외로운 산 안에서 빌보에게",
+        "pt": "a Bilbo, no interior da Montanha Solitária",
+        "ru": "обращаясь к Бильбо, внутри Одинокой горы",
+        "tr": "Bilbo'ya, Yalnız Dağ'ın içinde",
+        "zh": "在孤山内部对比尔博说"
+      }
+    }
+  ]
+}

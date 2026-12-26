@@ -1,4 +1,4 @@
-![](sting/1.jpg#1354x1108)
+![Bilbo Bolsón sostiene la hoja resplandeciente de Dardo (película)](sting/1.jpg#1354x1108)
 
 > *"Voy a darte un nombre... y te llamaré Dardo."*
 >> \- Bilbo Bolsón, a su espada en el Bosque Negro, en El hobbit
@@ -12,7 +12,7 @@
 
 ## **De Gondolin a la cueva de los trolls**
 
-![](gondolin/1.jpg)
+![Las murallas blancas de Gondolin ante las Montañas Circundantes](gondolin/1.jpg)
 
 #### Los muros blancos de Gondolin
 

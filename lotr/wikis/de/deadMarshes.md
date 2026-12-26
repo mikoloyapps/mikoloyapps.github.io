@@ -1,4 +1,4 @@
-![](deadMarshes/1.jpg)
+![Gollum führt Frodo und Sam durch die Totensümpfe (Film)](deadMarshes/1.jpg)
 
 > *„Sie liegen in all den Tümpeln, bleiche Gesichter, tief, tief unter dem dunklen Wasser.“*
 >> \- Frodo zu Sam während der Durchquerung, in „Die zwei Türme“

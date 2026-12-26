@@ -1,4 +1,4 @@
-![](maeglin/1.jpg)
+![Eöl oğlu Maeglin, elinde kara ağızlı bir kılıçla](maeglin/1.jpg)
 
 <53>**Maeglin**, "Kara Elf" Eöl ile Fingolfin'in kızı Aredhel'in oğlu olan bir elfti. Orta Dünya'da, Güneş'in Birinci Çağı'nda yaşadı ve gizli elf krallığı Gondolin'in beylerinden biriydi. Gondolin'in yerini Karanlıklar Efendisi Morgoth'a bildirerek ettiği ihanetle kötü bir ün kazandı.
 

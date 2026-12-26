@@ -1,4 +1,4 @@
-![](bilboBaggins/1.jpg)
+![Contrat en main, Bilbon court dans Hobbitebourg rejoindre les Nains (film)](bilboBaggins/1.jpg)
 
 > *« Si nous étions plus nombreux à préférer la nourriture, la gaieté et les chansons à l'or entassé, le monde serait plus joyeux. »*
 >> \- Thorin, à (et à propos de) Bilbon

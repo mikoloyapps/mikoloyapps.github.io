@@ -1,4 +1,4 @@
-![](balin/1.jpg)
+![Balin, filho de Fundin (filme)](balin/1.jpg)
 
 > *"BALIN FILHO DE FUNDIN SENHOR DE MORIA"*
 >> \- Gandalf, lendo para a Sociedade as runas do túmulo, em A Sociedade do Anel

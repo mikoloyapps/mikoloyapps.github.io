@@ -1,4 +1,4 @@
-![](erestor/1.jpg)
+![Erestor toma a palavra em um conselho, à mesa, em Valfenda](erestor/1.jpg)
 
 > *"Esse é o caminho do desespero. Da loucura, eu diria, se a longa sabedoria de Elrond não me proibisse."*
 >> \- A Sociedade do Anel

@@ -1,4 +1,4 @@
-![](pippin/1.jpg)
+![Pippin und Merry Seite an Seite in ihren elbischen Mänteln (Film)](pippin/1.jpg)
 
 > *„Nein, mein Herz will noch nicht verzweifeln.“*
 >> \- Pippin, zu Beregond in Minas Tirith, in „Die Rückkehr des Königs“
@@ -50,7 +50,7 @@
 
 <53>Aus einem Fenster von Orthanc schleuderte Sarumans Diener Gríma eine schwere Kristallkugel herab. Pippin hob sie auf, und Gandalf nahm sie ihm rasch ab. Es war ein Palantír, einer der Sehenden Steine der alten Könige, und seit Pippin ihn berührt hatte, fand er keine Ruhe mehr. In jener Nacht im Lager zog er ihn behutsam von dem schlafenden Zauberer weg, legte einen gewöhnlichen Stein an seine Stelle und blickte hinein.
 
-![](pippin/5.jpg)
+![Saruman hält die Hand über den Palantír, in dem das Auge Saurons lodert (Film)](pippin/5.jpg)
 
 #### Der Palantír von Orthanc, der Stein, in den Pippin blickte (Film)
 

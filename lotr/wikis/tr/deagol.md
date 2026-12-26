@@ -1,4 +1,4 @@
-![](deagol/1.jpg)
+![Déagol, çamurlu elindeki Tek Yüzük'e bakakalır (film)](deagol/1.jpg)
 
 <53>**Déagol**, diğer adıyla **Nahald**, Ferah Çayırlar'da yaşayan bir Stoor hobbitiydi. Yüzük'ü bulana kadar Sméagol'un hem kuzeni hem de en iyi arkadaşıydı.
 

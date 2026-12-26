@@ -1,4 +1,4 @@
-![](samwiseGamgee/1.jpg)
+![Sam Gamegie, avec des fleurs, devant la porte jaune d'un trou de Hobbit (film)](samwiseGamgee/1.jpg)
 
 > *« Je sais que nous allons prendre une très longue route, vers les ténèbres ; mais je sais que je ne peux pas revenir en arrière. Ce n'est plus voir des Elfes que je veux, à présent, ni des dragons, ni des montagnes – je ne sais pas au juste ce que je veux : mais j'ai quelque chose à faire avant la fin, et cela se trouve devant moi, pas dans la Comté. »*
 >> \- La Communauté de l'Anneau
@@ -13,7 +13,7 @@
 
 ## **Jeunesse**
 
-![](samwiseGamgee/2.jpg)
+![Sam en cape elfique parmi des collines rocheuses, pendant la Quête (film)](samwiseGamgee/2.jpg)
 
 <53>Sam était le plus jeune fils de Hamfast et Bell Gamegie, et avait de nombreux frères et sœurs. Jardinier de son état, Sam semblait être un Hobbit simple, au parler sans détour. Cependant, son amour des Elfes, son don pour la poésie et sa conviction que le monde recélait de plus grandes merveilles que ne le soupçonnaient la plupart des Hobbits (tout cela nourri par son précepteur, Bilbon Sacquet) le distinguèrent dès le début. C'est Sam qui introduisit le premier (dans les romans de J.R.R. Tolkien) le thème des Elfes quittant la Terre du Milieu par la mer, une subtile préfiguration du dernier voyage de Bilbon et Frodon à travers la mer depuis les Havres Gris. Il vivait avec son père, Hamfast Gamegie, communément appelé « l'Ancien », au Chemin des Trous-du-Talus, dans la Comté, près de Cul-de-Sac. Il avait cinq frères et sœurs : Hamson, Halfred, Daisy, May et Marigold.
 

@@ -1,0 +1,258 @@
+{
+  "sentence": {
+    "en": "In the crossroads village of Bree, Men and Hobbits live side by side, and at its inn Frodo vanishes before a crowded room and gains Aragorn as his guide.",
+    "de": "In Bree, dem Dorf am Kreuzweg, leben Menschen und Hobbits Seite an Seite; in seinem Gasthaus verschwindet Frodo vor den Augen einer vollen Gaststube und gewinnt Aragorn als Führer.",
+    "es": "En Bree, aldea nacida en un cruce de caminos, conviven Hombres y hobbits; en su posada, Frodo desaparece ante una sala abarrotada y encuentra en Aragorn a su guía.",
+    "fr": "À Bree, village de carrefour, Hommes et Hobbits vivent côte à côte ; c'est dans son auberge que Frodon disparaît devant une salle comble et trouve en Aragorn son guide.",
+    "it": "A Brea, villaggio sorto a un crocevia, Uomini e Hobbit vivono fianco a fianco; nella sua locanda Frodo svanisce davanti a una sala gremita e trova in Aragorn la sua guida.",
+    "ja": "街道の交わるブリー村では人間とホビットが隣り合って暮らし、その宿屋でフロドは満座の客の前から姿を消し、アラゴルンという道案内を得る。",
+    "ko": "인간과 호빗이 이웃해 사는 갈림길 마을 브리, 이곳 여관에서 프로도는 사람들로 북적이는 방 한가운데서 사라지고 아라고른을 길잡이로 얻는다.",
+    "pt": "Em Bri, vila de encruzilhada, homens e hobbits vivem lado a lado, e é na estalagem de lá que Frodo some diante de um salão lotado e ganha Aragorn como guia.",
+    "ru": "В Бри, селении на перекрёстке дорог, люди и хоббиты живут бок о бок, а в здешнем трактире Фродо исчезает на глазах у толпы и обретает проводника — Арагорна.",
+    "tr": "Yolların kesiştiği Bree köyünde insanlarla hobbitler yan yana yaşar; Frodo da köyün hanında, kalabalığın gözü önünde kaybolur ve Aragorn'u kılavuz edinir.",
+    "zh": "在坐落于十字路口的布理村，人类与霍比特人比邻而居；弗罗多在村中客栈里当着满堂宾客凭空消失，也在那里得到阿拉贡做向导。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "On the East Road, east of the Shire",
+        "de": "An der Oststraße, östlich des Auenlands",
+        "es": "Camino del Este, al este de la Comarca",
+        "fr": "Route de l'Est, à l'est de la Comté",
+        "it": "Sulla Via Est, a est della Contea",
+        "ja": "東街道沿い、ホビット庄の東",
+        "ko": "샤이어 동쪽, 동부대로변",
+        "pt": "Na Estrada Leste, a leste do Condado",
+        "ru": "На Восточном тракте, к востоку от Шира",
+        "tr": "Doğu Yolu üzeri, Shire'ın doğusu",
+        "zh": "东大道上，夏尔以东"
+      },
+      "wiki": "theShire"
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Men and Hobbits, side by side",
+        "de": "Menschen und Hobbits, Seite an Seite",
+        "es": "Hombres y hobbits, en convivencia",
+        "fr": "Hommes et Hobbits, côte à côte",
+        "it": "Uomini e Hobbit, fianco a fianco",
+        "ja": "隣り合って暮らす人間とホビット",
+        "ko": "이웃해 사는 인간과 호빗",
+        "pt": "Homens e hobbits, lado a lado",
+        "ru": "Люди и хоббиты, бок о бок",
+        "tr": "İnsanlar ve hobbitler, yan yana",
+        "zh": "比邻而居的人类与霍比特人"
+      },
+      "wiki": "hobbits"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The Prancing Pony, its old inn",
+        "de": "Das alte Gasthaus Zum Tänzelnden Pony",
+        "es": "El Poney Pisador, su antigua posada",
+        "fr": "Le Poney Fringant, sa vieille auberge",
+        "it": "Il Puledro Impennato, antica locanda",
+        "ja": "古い宿屋、躍る小馬亭",
+        "ko": "유서 깊은 여관 달리는 조랑말",
+        "pt": "O Pônei Saltitante, sua velha estalagem",
+        "ru": "Старый трактир «Гарцующий пони»",
+        "tr": "Eski hanı Sıçrayan Midilli",
+        "zh": "古老的客栈“跃马客栈”"
+      }
+    },
+    {
+      "label": "founded",
+      "text": {
+        "en": "Before the kingdom of Arnor",
+        "de": "Vor dem Königreich Arnor",
+        "es": "Anterior al reino de Arnor",
+        "fr": "Avant le royaume d'Arnor",
+        "it": "Prima del regno di Arnor",
+        "ja": "アルノール王国の建国以前",
+        "ko": "아르노르 왕국 건국 이전",
+        "pt": "Antes do reino de Arnor",
+        "ru": "До возникновения королевства Арнор",
+        "tr": "Arnor Krallığı'ndan önce",
+        "zh": "早于阿尔诺王国"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Nobody, once Arnor was gone",
+        "de": "Niemand mehr nach dem Ende Arnors",
+        "es": "Nadie, desde la desaparición de Arnor",
+        "fr": "Personne, après la fin de l'Arnor",
+        "it": "Nessuno, dopo la fine di Arnor",
+        "ja": "アルノールの滅亡後はなし",
+        "ko": "아르노르 멸망 후 없음",
+        "pt": "Ninguém, após o fim de Arnor",
+        "ru": "Никто — с тех пор, как не стало Арнора",
+        "tr": "Arnor yıkıldıktan sonra hiç kimse",
+        "zh": "阿尔诺覆亡后无人统治"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Around TA 1300 Hobbits moving west settle beside the Men of Bree",
+        "de": "Um 1300 D. Z. lassen sich Hobbits auf ihrem Zug nach Westen bei den Menschen von Bree nieder",
+        "es": "Hacia 1300 T. E., unos hobbits que emigran al oeste se asientan junto a los Hombres de Bree",
+        "fr": "Vers 1300 du Troisième Âge, des Hobbits en route vers l'ouest s'installent auprès des Hommes de Bree",
+        "it": "Intorno al 1300 T.E. gruppi di Hobbit diretti a ovest si stabiliscono accanto agli Uomini di Brea",
+        "ja": "第三紀1300年頃、西へ移るホビットがブリー村の人間の隣に住みつく",
+        "ko": "제3시대 1300년경 서쪽으로 이동하던 호빗들이 브리 사람들 곁에 정착한다",
+        "pt": "Por volta de 1300 T.E., hobbits que migram para o oeste se estabelecem junto aos homens de Bri",
+        "ru": "Около 1300 г. Т. Э. хоббиты, идущие на запад, селятся рядом с людьми из Бри",
+        "tr": "Ü.Ç. 1300 dolaylarında batıya göçen hobbitler Bree İnsanlarının yanına yerleşir",
+        "zh": "第三纪元1300年前后，西迁的霍比特人来到布理，与布理人毗邻定居"
+      }
+    },
+    {
+      "when": "TA 1601",
+      "text": {
+        "en": "Marcho and Blanco set out from Bree and found the Shire across the Brandywine",
+        "de": "Marcho und Blanco ziehen von Bree aus und gründen jenseits des Brandywein das Auenland",
+        "es": "Marcho y Blanco parten de Bree y fundan la Comarca al otro lado del Brandivino",
+        "fr": "Marcho et Blanco partent de Bree et fondent la Comté au-delà du Brandevin",
+        "it": "Marcho e Blanco partono da Brea e fondano la Contea al di là del Brandivino",
+        "ja": "マルコとブランコがブリー村を発ち、ブランディワイン川の向こうにホビット庄を開く",
+        "ko": "마르초와 블랑코가 브리를 떠나 브랜디와인강 건너에 샤이어를 세운다",
+        "pt": "Marcho e Blanco partem de Bri e fundam o Condado do outro lado do Brandevin",
+        "ru": "Марчо и Бланко отправляются из Бри за Брендивайн и основывают Шир",
+        "tr": "Marcho ile Blanco Bree'den yola çıkar ve Brendibadesi'nin ötesinde Shire'ı kurar",
+        "zh": "马尔科与布兰科从布理出发，渡过白兰地河，建立夏尔"
+      }
+    },
+    {
+      "when": "TA 1974",
+      "text": {
+        "en": "The last northern king loses Fornost, and Bree carries on without a ruler",
+        "de": "Der letzte König des Nordens verliert Fornost, und Bree lebt ohne Herrscher weiter",
+        "es": "El último rey del Norte pierde Fornost, y Bree sigue adelante sin soberano",
+        "fr": "Le dernier roi du Nord perd Fornost, et Bree poursuit sa vie sans souverain",
+        "it": "L'ultimo re del Nord perde Fornost, e Brea tira avanti senza un sovrano",
+        "ja": "北方最後の王がフォルノストを失い、ブリー村は治める者のないまま存続する",
+        "ko": "북왕국의 마지막 왕이 포르노스트를 잃고, 브리는 통치자 없이 살아간다",
+        "pt": "O último rei do Norte perde Fornost, e Bri segue a vida sem governante",
+        "ru": "Последний северный король теряет Форност, и Бри живёт дальше без правителя",
+        "tr": "Kuzeyin son kralı Fornost'u kaybeder; Bree yoluna hükümdarsız devam eder",
+        "zh": "北方的末代国王失去佛诺斯特，布理从此没有统治者，日子却照旧过下去"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gandalf and Thorin meet by chance in Bree and talk about the dragon Smaug",
+        "de": "Gandalf und Thorin begegnen sich zufällig in Bree und sprechen über den Drachen Smaug",
+        "es": "Gandalf y Thorin se encuentran por casualidad en Bree y hablan del dragón Smaug",
+        "fr": "Gandalf et Thorin se rencontrent par hasard à Bree et parlent du dragon Smaug",
+        "it": "Gandalf e Thorin si incontrano per caso a Brea e parlano del drago Smaug",
+        "ja": "ガンダルフとトーリンがブリー村で偶然出会い、竜のスマウグについて語り合う",
+        "ko": "간달프와 소린이 브리에서 우연히 만나 용 스마우그에 대해 이야기한다",
+        "pt": "Gandalf e Thorin se encontram por acaso em Bri e conversam sobre o dragão Smaug",
+        "ru": "Гэндальф и Торин случайно встречаются в Бри и заводят разговор о драконе Смауге",
+        "tr": "Gandalf ile Thorin Bree'de tesadüfen karşılaşır ve ejderha Smaug hakkında konuşur",
+        "zh": "甘道夫与梭林在布理偶遇，谈起恶龙斯毛格"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Frodo vanishes with the Ring on his finger in the common room of the Prancing Pony",
+        "de": "In der Gaststube des Tänzelnden Ponys verschwindet Frodo mit dem Ring am Finger",
+        "es": "Frodo desaparece con el Anillo en el dedo en la sala común de El Poney Pisador",
+        "fr": "Frodon disparaît, l'Anneau au doigt, dans la salle commune du Poney Fringant",
+        "it": "Frodo svanisce con l'Anello al dito nella sala comune del Puledro Impennato",
+        "ja": "躍る小馬亭の酒場で、指輪が指にはまったフロドの姿が消える",
+        "ko": "손가락에 반지를 낀 프로도가 달리는 조랑말의 휴게실에서 사라진다",
+        "pt": "Com o Anel no dedo, Frodo desaparece no salão do Pônei Saltitante",
+        "ru": "Фродо с Кольцом на пальце исчезает посреди общего зала «Гарцующего пони»",
+        "tr": "Frodo, Sıçrayan Midilli'nin ortak salonunda parmağında Yüzük'le ortadan kaybolur",
+        "zh": "弗罗多在跃马客栈的大堂里手指套上魔戒，当众消失"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Strider guards the hobbits through the night and leads them out of Bree in the morning",
+        "de": "Streicher wacht die Nacht hindurch über die Hobbits und führt sie am Morgen aus Bree hinaus",
+        "es": "Trancos vela por los hobbits durante la noche y por la mañana los guía fuera de Bree",
+        "fr": "Grands-Pas veille sur les Hobbits toute la nuit et les conduit hors de Bree au matin",
+        "it": "Grampasso veglia sugli Hobbit per tutta la notte e al mattino li guida fuori da Brea",
+        "ja": "馳夫（はせお）が夜通しホビットたちを守り、朝になるとブリー村から連れ出す",
+        "ko": "성큼걸이가 밤새 호빗들을 지키고 아침에 그들을 이끌고 브리를 떠난다",
+        "pt": "Passolargo protege os hobbits durante a noite e, pela manhã, os conduz para fora de Bri",
+        "ru": "Бродяжник всю ночь охраняет хоббитов, а утром уводит их из Бри",
+        "tr": "Yolgezer gece boyunca hobbitleri korur, sabah da onları Bree'den çıkarır",
+        "zh": "大步佬彻夜守护霍比特人，次日早晨带他们离开布理"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Three Men and two Hobbits of Bree-land are killed in a fight with ruffians",
+        "de": "Drei Menschen und zwei Hobbits aus dem Breeland kommen im Kampf mit Strolchen um",
+        "es": "Tres hombres y dos hobbits de la Tierra de Bree mueren en una refriega con unos bandidos",
+        "fr": "Trois Hommes et deux Hobbits du Pays de Bree sont tués dans un combat contre des bandits",
+        "it": "Tre Uomini e due Hobbit della Terra di Brea restano uccisi in uno scontro con i Furfanti",
+        "ja": "ならず者との戦いで、ブリー郷の人間三人とホビット二人が命を落とす",
+        "ko": "브리 지방의 인간 셋과 호빗 둘이 불한당과 싸우다 목숨을 잃는다",
+        "pt": "Três homens e dois hobbits da Terra de Bri morrem numa luta contra rufiões",
+        "ru": "В схватке с громилами гибнут трое людей и двое хоббитов Брийского края",
+        "tr": "Bree Diyarı'ndan üç insan ve iki hobbit, haydutlarla çıkan çatışmada öldürülür",
+        "zh": "布理地区的三个人类和两个霍比特人在与恶棍的搏斗中丧生"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Butterbur learns from Sam that Strider, the Ranger he warned against, is now king",
+        "de": "Butterblume erfährt von Sam, dass Streicher, der Waldläufer, vor dem er einst warnte, nun König ist",
+        "es": "Mantecona se entera por Sam de que Trancos, el montaraz contra el que previno, es ahora el rey",
+        "fr": "Poiredebeurré apprend par Sam que Grands-Pas, le Rôdeur contre qui il mettait en garde, est maintenant roi",
+        "it": "Cactaceo apprende da Sam che Grampasso, il Ramingo da cui metteva in guardia, ora è re",
+        "ja": "かつて用心せよと忠告した野伏の馳夫が今は王だと、バタバーがサムから知らされる",
+        "ko": "머위는 자신이 조심하라던 순찰자 성큼걸이가 왕이 되었음을 샘에게서 듣는다",
+        "pt": "Carrapicho fica sabendo por Sam que Passolargo, o Guardião contra quem ele alertava, agora é rei",
+        "ru": "Баттербур узнаёт от Сэма, что Бродяжник, следопыт, от которого он предостерегал, теперь король",
+        "tr": "Kaymakpürüzü, hakkında uyarıda bulunduğu Kolcu Yolgezer'in artık kral olduğunu Sam'den öğrenir",
+        "zh": "黄油菊从山姆口中得知，自己当初告诫别人提防的游民大步佬，如今已是国王"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Barliman Butterbur",
+        "de": "Gerstenmann Butterblume",
+        "es": "Cebadilla Mantecona",
+        "fr": "Prosper Poiredebeurré",
+        "it": "Omorzo Cactaceo",
+        "ja": "バーリマン・バタバー",
+        "ko": "머위네 보리아재",
+        "pt": "Cevado Carrapicho",
+        "ru": "Барлиман Баттербур",
+        "tr": "Arpadam Kaymakpürüzü",
+        "zh": "麦曼·黄油菊"
+      },
+      "occasion": {
+        "en": "to Frodo in the common room of the Prancing Pony",
+        "de": "zu Frodo in der Gaststube des Tänzelnden Ponys",
+        "es": "a Frodo, en la sala común de El Poney Pisador",
+        "fr": "à Frodon, dans la salle commune du Poney Fringant",
+        "it": "a Frodo, nella sala comune del Puledro Impennato",
+        "ja": "躍る小馬亭の酒場で、フロドに",
+        "ko": "달리는 조랑말의 휴게실에서 프로도에게",
+        "pt": "a Frodo, no salão do Pônei Saltitante",
+        "ru": "Фродо, в общем зале «Гарцующего пони»",
+        "tr": "Frodo'ya, Sıçrayan Midilli'nin ortak salonunda",
+        "zh": "在跃马客栈的大堂里，对弗罗多"
+      }
+    }
+  ]
+}

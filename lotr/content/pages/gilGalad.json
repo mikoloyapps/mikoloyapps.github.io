@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "The last High King of the Ñoldor in Middle-earth, Gil-galad turned Annatar away when others welcomed him, and died in the fight that brought Sauron down.",
+    "de": "Gil-galad, der letzte Hochkönig der Noldor in Mittelerde, wies Annatar ab, als andere ihn willkommen hießen, und starb in dem Kampf, der Sauron zu Fall brachte.",
+    "es": "Último Rey Supremo de los Noldor en la Tierra Media, Gil-galad rechazó a Annatar cuando otros lo acogían y murió en el combate que derribó a Sauron.",
+    "fr": "Dernier Haut Roi des Noldor en Terre du Milieu, Gil-galad éconduisit Annatar quand d'autres lui ouvraient leurs portes, et périt dans le combat qui terrassa Sauron.",
+    "it": "Ultimo Re Supremo dei Noldor nella Terra di Mezzo, Gil-galad respinse Annatar quando altri lo accolsero, e morì nello scontro che abbatté Sauron.",
+    "ja": "中つ国（なかつくに）における最後のノルドールの上級王ギル＝ガラドは、他の者たちが歓迎したアンナタールを退け、サウロンを倒した戦いで命を落とした。",
+    "ko": "가운데땅 놀도르의 마지막 대왕 길갈라드는 남들이 반긴 안나타르를 돌려보냈고, 사우론을 쓰러뜨린 싸움에서 목숨을 잃었다.",
+    "pt": "Último Alto Rei dos Noldor na Terra-média, Gil-galad rechaçou Annatar quando outros o acolheram e morreu no combate que derrubou Sauron.",
+    "ru": "Гил-галад, последний Верховный король нолдор в Средиземье, не принял Аннатара, которого другие встретили радушно, и погиб в битве, где был повержен Саурон.",
+    "tr": "Noldor'un Orta Dünya'daki son Yüce Kralı Gil-galad, başkalarının buyur ettiği Annatar'ı geri çevirdi ve Sauron'u deviren dövüşte can verdi.",
+    "zh": "吉尔-加拉德是中洲最后一位诺多族至高王；旁人欢迎安纳塔时，他将其拒之门外，最终在击败索隆的那场战斗中捐躯。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Last High King of the Ñoldor",
+        "de": "Letzter Hochkönig der Noldor",
+        "es": "Último Rey Supremo de los Noldor",
+        "fr": "Dernier Haut Roi des Noldor",
+        "it": "Ultimo Re Supremo dei Noldor",
+        "ja": "ノルドール最後の上級王",
+        "ko": "놀도르의 마지막 대왕",
+        "pt": "Último Alto Rei dos Noldor",
+        "ru": "Последний Верховный король нолдор",
+        "tr": "Noldor'un Son Yüce Kralı",
+        "zh": "最后一位诺多族至高王"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Lindon",
+        "de": "Lindon",
+        "es": "Lindon",
+        "fr": "Lindon",
+        "it": "Lindon",
+        "ja": "リンドン",
+        "ko": "린돈",
+        "pt": "Lindon",
+        "ru": "Линдон",
+        "tr": "Lindon",
+        "zh": "林顿"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The Last Alliance with Elendil",
+        "de": "Letztes Bündnis mit Elendil",
+        "es": "La Última Alianza con Elendil",
+        "fr": "La Dernière Alliance avec Elendil",
+        "it": "L'Ultima Alleanza con Elendil",
+        "ja": "エレンディルとの最後の同盟",
+        "ko": "엘렌딜과 맺은 최후의 동맹",
+        "pt": "A Última Aliança com Elendil",
+        "ru": "Последний союз с Элендилом",
+        "tr": "Elendil'le kurduğu Son İttifak",
+        "zh": "与埃兰迪尔缔结最后联盟"
+      },
+      "wiki": "warOfTheLastAlliance"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Aeglos, a spear none could withstand",
+        "de": "Speer Aeglos, dem keiner standhielt",
+        "es": "Aeglos, lanza que nadie podía resistir",
+        "fr": "Aeglos, lance à qui nul ne résistait",
+        "it": "Aeglos, lancia cui nessuno resisteva",
+        "ja": "何者も抗しえぬ槍アイグロス",
+        "ko": "아에글로스, 누구도 못 막는 창",
+        "pt": "Aeglos, lança a que ninguém resistia",
+        "ru": "Аэглос, неотразимое копьё",
+        "tr": "Aeglos, önünde durulamayan mızrak",
+        "zh": "艾格洛斯，无人能挡的长矛"
+      }
+    },
+    {
+      "label": "killedBy",
+      "wiki": "sauron"
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Gil-galad becomes High King of the Ñoldor after Turgon dies in the Fall of Gondolin",
+        "de": "Gil-galad wird Hochkönig der Noldor, nachdem Turgon beim Fall von Gondolin umgekommen ist",
+        "es": "Gil-galad se convierte en Rey Supremo de los Noldor tras morir Turgon en la Caída de Gondolin",
+        "fr": "Gil-galad devient Haut Roi des Noldor après la mort de Turgon lors de la Chute de Gondolin",
+        "it": "Gil-galad diventa Re Supremo dei Noldor dopo la morte di Turgon nella Caduta di Gondolin",
+        "ja": "ゴンドリンの陥落でトゥアゴンが死に、ギル＝ガラドがノルドールの上級王となる",
+        "ko": "곤돌린의 몰락으로 투르곤이 죽자 길갈라드가 놀도르의 대왕이 된다",
+        "pt": "Gil-galad torna-se Alto Rei dos Noldor após a morte de Turgon na Queda de Gondolin",
+        "ru": "Гил-галад становится Верховным королём нолдор после гибели Тургона при Падении Гондолина",
+        "tr": "Turgon'un Gondolin'in Düşüşü'nde ölmesinin ardından Gil-galad, Noldor'un Yüce Kralı olur",
+        "zh": "图尔巩在刚多林的陷落中身亡，吉尔-加拉德继任诺多族至高王"
+      }
+    },
+    {
+      "when": "SA 1",
+      "text": {
+        "en": "Gil-galad stays in Middle-earth and founds his realm in Lindon",
+        "de": "Gil-galad bleibt in Mittelerde und gründet sein Reich in Lindon",
+        "es": "Gil-galad permanece en la Tierra Media y funda su reino en Lindon",
+        "fr": "Gil-galad demeure en Terre du Milieu et fonde son royaume au Lindon",
+        "it": "Gil-galad resta nella Terra di Mezzo e fonda il suo regno nel Lindon",
+        "ja": "ギル＝ガラドが中つ国にとどまり、リンドンに自らの王国を築く",
+        "ko": "길갈라드가 가운데땅에 남아 린돈에 왕국을 세운다",
+        "pt": "Gil-galad permanece na Terra-média e funda seu reino em Lindon",
+        "ru": "Гил-галад остаётся в Средиземье и основывает своё королевство в Линдоне",
+        "tr": "Gil-galad Orta Dünya'da kalır ve Lindon'da kendi krallığını kurar",
+        "zh": "吉尔-加拉德留在中洲，于林顿建立王国"
+      }
+    },
+    {
+      "when": "SA 1200",
+      "text": {
+        "en": "Gil-galad refuses to deal with Annatar, who is Sauron in disguise",
+        "de": "Gil-galad lehnt jeden Umgang mit Annatar ab, hinter dessen Maske sich Sauron verbirgt",
+        "es": "Gil-galad se niega a tratar con Annatar, que es Sauron disfrazado",
+        "fr": "Gil-galad refuse de traiter avec Annatar, qui n'est autre que Sauron déguisé",
+        "it": "Gil-galad rifiuta di trattare con Annatar, che è Sauron sotto mentite spoglie",
+        "ja": "ギル＝ガラドが、サウロンの仮の姿であるアンナタールとの関わりを拒む",
+        "ko": "길갈라드가 안나타르로 위장한 사우론과의 교섭을 거부한다",
+        "pt": "Gil-galad recusa-se a tratar com Annatar, que é Sauron disfarçado",
+        "ru": "Гил-галад отказывается иметь дело с Аннатаром, под личиной которого скрывается Саурон",
+        "tr": "Gil-galad, aslında kılık değiştirmiş Sauron olan Annatar'la anlaşmayı reddeder",
+        "zh": "吉尔-加拉德拒绝与安纳塔往来，此人正是索隆的伪装"
+      }
+    },
+    {
+      "when": "SA 1700",
+      "text": {
+        "en": "A great fleet from Númenor comes to Gil-galad's aid, and Sauron's army is defeated",
+        "de": "Eine große Flotte aus Númenor kommt Gil-galad zu Hilfe, und Saurons Heer wird geschlagen",
+        "es": "Una gran flota de Númenor acude en ayuda de Gil-galad, y el ejército de Sauron es derrotado",
+        "fr": "Une grande flotte de Númenor vient au secours de Gil-galad, et l'armée de Sauron est vaincue",
+        "it": "Una grande flotta da Númenor giunge in aiuto di Gil-galad e l'esercito di Sauron viene sconfitto",
+        "ja": "ヌーメノールの大艦隊がギル＝ガラドの救援に駆けつけ、サウロンの軍勢が敗れる",
+        "ko": "누메노르의 대함대가 길갈라드를 도우러 오고 사우론의 군대가 패한다",
+        "pt": "Uma grande frota de Númenor vem em socorro de Gil-galad, e o exército de Sauron é derrotado",
+        "ru": "На помощь Гил-галаду приходит огромный флот из Нуменора, и войско Саурона терпит поражение",
+        "tr": "Númenor'dan gelen büyük bir donanma Gil-galad'ın yardımına yetişir ve Sauron'un ordusu bozguna uğrar",
+        "zh": "努门诺尔派出庞大舰队驰援吉尔-加拉德，索隆大军败北"
+      }
+    },
+    {
+      "when": "SA 3430",
+      "text": {
+        "en": "Gil-galad and Elendil form the Last Alliance of Elves and Men against Sauron",
+        "de": "Gil-galad und Elendil schließen das Letzte Bündnis von Elben und Menschen gegen Sauron",
+        "es": "Gil-galad y Elendil forman la Última Alianza de Elfos y Hombres contra Sauron",
+        "fr": "Gil-galad et Elendil forment la Dernière Alliance des Elfes et des Hommes contre Sauron",
+        "it": "Gil-galad ed Elendil stringono l'Ultima Alleanza tra Elfi e Uomini contro Sauron",
+        "ja": "ギル＝ガラドとエレンディルが、サウロンに対抗してエルフと人間の最後の同盟を結ぶ",
+        "ko": "길갈라드와 엘렌딜이 사우론에 맞서 요정과 인간의 최후의 동맹을 맺는다",
+        "pt": "Gil-galad e Elendil formam a Última Aliança de Elfos e Homens contra Sauron",
+        "ru": "Гил-галад и Элендил заключают Последний союз эльфов и людей против Саурона",
+        "tr": "Gil-galad ile Elendil, Sauron'a karşı Elfler ve İnsanların Son İttifakı'nı kurar",
+        "zh": "吉尔-加拉德与埃兰迪尔缔结精灵与人类的最后联盟，共抗索隆"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "The army of the Last Alliance wins the Battle of Dagorlad and lays siege to Barad-dûr",
+        "de": "Das Heer des Letzten Bündnisses siegt in der Schlacht auf der Dagorlad und belagert Barad-dûr",
+        "es": "El Ejército de la Última Alianza vence en la Batalla de Dagorlad y pone sitio a Barad-dûr",
+        "fr": "L'Armée de la Dernière Alliance remporte la Bataille de Dagorlad et met le siège devant Barad-dûr",
+        "it": "L'Esercito dell'Ultima Alleanza vince la Battaglia di Dagorlad e cinge d'assedio Barad-dûr",
+        "ja": "最後の同盟の軍勢がダゴルラドの合戦に勝利し、バラド＝ドゥアを包囲する",
+        "ko": "최후의 동맹군이 다고를라드 전투에서 승리하고 바랏두르를 포위한다",
+        "pt": "O Exército da Última Aliança vence a Batalha de Dagorlad e sitia Barad-dûr",
+        "ru": "Армия Последнего союза побеждает в Битве на Дагорладе и осаждает Барад-дур",
+        "tr": "Son İttifak Ordusu, Dagorlad Savaşı'nı kazanır ve Barad-dûr'u kuşatır",
+        "zh": "最后联盟大军赢得达戈拉德之战，继而围攻巴拉督尔"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Gil-galad and Elendil overthrow Sauron in combat, and both kings die",
+        "de": "Gil-galad und Elendil bezwingen Sauron im Kampf, und beide Könige finden den Tod",
+        "es": "Gil-galad y Elendil derrotan a Sauron en combate, y ambos reyes mueren",
+        "fr": "Gil-galad et Elendil terrassent Sauron au combat, et les deux rois y trouvent la mort",
+        "it": "Gil-galad ed Elendil abbattono Sauron in combattimento, e i due re trovano la morte",
+        "ja": "ギル＝ガラドとエレンディルが戦いの末にサウロンを倒し、両王とも命を落とす",
+        "ko": "길갈라드와 엘렌딜이 사우론과 싸워 그를 쓰러뜨리고 두 왕 모두 목숨을 잃는다",
+        "pt": "Gil-galad e Elendil derrotam Sauron em combate, e os dois reis morrem",
+        "ru": "Гил-галад и Элендил повергают Саурона в бою, и оба короля погибают",
+        "tr": "Gil-galad ile Elendil, Sauron'u dövüşte alt eder ve iki kral da can verir",
+        "zh": "吉尔-加拉德与埃兰迪尔在交战中击倒索隆，两位君王双双阵亡"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "part of an old lay that Sam recites on the way to Weathertop",
+        "de": "aus einem alten Lied, das Sam auf dem Weg zur Wetterspitze vorträgt",
+        "es": "parte de una antigua balada que Sam recita camino de la Cima de los Vientos",
+        "fr": "extrait d'un ancien lai que Sam récite sur le chemin du Mont Venteux",
+        "it": "versi di un antico canto che Sam recita in cammino verso Colle Vento",
+        "ja": "風見が丘へ向かう道中でサムが暗唱する古い歌の一節",
+        "ko": "바람마루로 가는 길에 샘이 읊은 옛 노래의 한 대목",
+        "pt": "trecho de uma antiga balada que Sam recita a caminho do Topo do Vento",
+        "ru": "отрывок из старинной песни, которую Сэм читает по пути к Заверти",
+        "tr": "Sam'in Fırtınabaşı yolunda okuduğu eski bir ezgiden",
+        "zh": "山姆在前往风云顶途中吟诵的古老歌谣片段"
+      }
+    }
+  ]
+}

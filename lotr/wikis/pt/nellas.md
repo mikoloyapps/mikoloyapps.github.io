@@ -1,4 +1,4 @@
-![](nellas/1.jpg)
+![Nellas descansa entre as raízes de uma árvore nas florestas de Doriath](nellas/1.jpg)
 
 <53>**Nellas** foi uma donzela élfica de Doriath durante a Primeira Era.
 

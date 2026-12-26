@@ -1,4 +1,4 @@
-![](fangornForest/1.jpg)
+![Two cloaked figures by a rocky stream under the old trees of Fangorn](fangornForest/1.jpg)
 
 > *"It is old and full of memory."*
 >> \- Legolas, to Aragorn and Gimli under the eaves of the forest, in The Two Towers
@@ -99,7 +99,7 @@
 
 <53>The largest change concerns the decision for war. In the film the Entmoot chooses to stay out of it, and Pippin gets Treebeard to carry them past Isengard, where he finds a field of stumps and roars for his people. Tolkien's Ents know about the felling and reach their decision by themselves. The film gains a sudden turning point; the book shows slow creatures whom nothing can stop once their minds are made up.
 
-![](treebeard/1.jpg)
+![Treebeard in Isengard (film)](treebeard/1.jpg)
 
 #### Treebeard, the oldest of the Ents (film)
 

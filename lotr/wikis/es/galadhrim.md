@@ -1,4 +1,4 @@
-![](galadhrim/1.jpg)
+![Haldir y los arqueros Galadhrim en la muralla del Abismo de Helm (película)](galadhrim/1.jpg)
 
 <53>Los **Galadhrim** (S.: "Pueblo de los Árboles") eran el pueblo élfico de ascendencia mixta nandorin, avarin y sindarin que vivía en el bosque de Lothlórien, gobernado en un principio por los reyes Amdír y Amroth y más tarde por Galadriel y Celeborn.
 

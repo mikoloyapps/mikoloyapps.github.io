@@ -1,4 +1,4 @@
-![](azog/1.jpg)
+![Azog, l'Orque Pâle couturé de cicatrices, sous un ciel qui s'assombrit (film)](azog/1.jpg)
 
 > *« C'est moi qui l'ai écrit ! C'est moi qui l'ai tué ! C'est moi le maître ! »*
 >> \- Azog, au Nain Nár, à la porte de la Moria, dans Le Seigneur des Anneaux, Appendice A

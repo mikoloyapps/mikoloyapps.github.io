@@ -1,4 +1,4 @@
-![](treebeard/1.jpg)
+![Barbalbero a Isengard (film)](treebeard/1.jpg)
 
 > *"Nessuno ha a cuore i boschi come li ho a cuore io, nemmeno gli Elfi, al giorno d'oggi."*
 >> \- Barbalbero a Merry e Pipino nella Foresta di Fangorn, in Le due torri
@@ -71,7 +71,7 @@
 
 <53>Barbalbero è alto almeno quattro metri e venti, ha la testa allungata, quasi niente collo e sette dita per piede. Dal volto gli pende una barba grigia, fatta di ramoscelli alla radice e di muschio alle punte. Se il rivestimento verde e grigio del suo corpo sia un abito o una corteccia, gli Hobbit non sanno dirlo. Ciò che Pipino non dimentica mai sono gli occhi, castani con un bagliore verde, nei quali un'immensa riserva di ricordi giace sotto una superficie viva e attenta al presente.
 
-![](treebeard/7.jpg)
+![Barbalbero con uno Hobbit tra i rami (film)](treebeard/7.jpg)
 
 #### Gli occhi profondi e la barba muschiosa di Barbalbero
 

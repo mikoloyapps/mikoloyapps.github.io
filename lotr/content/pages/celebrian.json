@@ -1,0 +1,187 @@
+{
+  "sentence": {
+    "en": "Elrond could heal the wounds the Orcs gave his wife Celebrían, but not her memories: Galadriel's daughter left Middle-earth and sailed west a year later.",
+    "de": "Elrond konnte die Wunden heilen, die Orks seiner Frau Celebrían zugefügt hatten, nicht aber ihre Erinnerungen: Ein Jahr später verließ Galadriels Tochter Mittelerde und segelte nach Westen.",
+    "es": "Elrond pudo curar las heridas que los Orcos infligieron a su esposa Celebrían, pero no sus recuerdos: la hija de Galadriel dejó la Tierra Media un año después y zarpó hacia el Oeste.",
+    "fr": "Elrond put guérir les blessures infligées par les Orques à sa femme Celebrían, mais non ses souvenirs : un an plus tard, la fille de Galadriel quitta la Terre du Milieu et fit voile vers l'Ouest.",
+    "it": "Elrond seppe guarire le ferite inferte dagli Orchi alla moglie Celebrían, ma non i suoi ricordi: un anno dopo la figlia di Galadriel lasciò la Terra di Mezzo e salpò verso l'Ovest.",
+    "ja": "エルロンドは妻ケレブリアンがオークに負わされた傷を癒やせても、その記憶までは癒やせず、ガラドリエルの娘は一年後に中つ国を離れて西へ船出した。",
+    "ko": "엘론드는 오르크가 아내 켈레브리안에게 입힌 상처는 고쳤지만 기억은 치유하지 못했고, 갈라드리엘의 딸은 이듬해 가운데땅을 떠나 서녘으로 배를 타고 갔다.",
+    "pt": "Elrond pôde curar as feridas que os orcs fizeram em sua esposa Celebrían, mas não suas lembranças: um ano depois, a filha de Galadriel deixou a Terra-média e navegou para o Oeste.",
+    "ru": "Элронд сумел исцелить раны, которые орки нанесли его жене Келебриан, но не её память: год спустя дочь Галадриэли покинула Средиземье и уплыла на Запад.",
+    "tr": "Elrond, eşi Celebrían'ın orklardan aldığı yaraları iyileştirdi ama anılarına çare bulamadı: Galadriel'in kızı bir yıl sonra Orta Dünya'dan ayrılıp batıya yelken açtı.",
+    "zh": "埃尔隆德能治好奥克给妻子凯勒布莉安留下的创伤，却抹不去她的记忆：一年后，加拉德瑞尔的这个女儿离开中洲，扬帆西去。"
+  },
+  "facts": [
+    {
+      "label": "spouse",
+      "wiki": "elrond"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Celeborn and Galadriel",
+        "de": "Celeborn und Galadriel",
+        "es": "Celeborn y Galadriel",
+        "fr": "Celeborn et Galadriel",
+        "it": "Celeborn e Galadriel",
+        "ja": "ケレボルンとガラドリエル",
+        "ko": "켈레보른과 갈라드리엘",
+        "pt": "Celeborn e Galadriel",
+        "ru": "Келеборн и Галадриэль",
+        "tr": "Celeborn ve Galadriel",
+        "zh": "凯勒博恩与加拉德瑞尔"
+      },
+      "wiki": "galadriel"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Elladan, Elrohir and Arwen",
+        "de": "Elladan, Elrohir und Arwen",
+        "es": "Elladan, Elrohir y Arwen",
+        "fr": "Elladan, Elrohir et Arwen",
+        "it": "Elladan, Elrohir e Arwen",
+        "ja": "エルラダン、エルロヒア、アルウェン",
+        "ko": "엘라단, 엘로히르, 아르웬",
+        "pt": "Elladan, Elrohir e Arwen",
+        "ru": "Элладан, Элрохир и Арвен",
+        "tr": "Elladan, Elrohir ve Arwen",
+        "zh": "埃尔拉丹、埃洛希尔与阿尔玟"
+      },
+      "wiki": "arwen"
+    },
+    {
+      "label": "home",
+      "wiki": "rivendell"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Sailed into the West in TA 2510",
+        "de": "2510 D. Z. in den Westen gesegelt",
+        "es": "Zarpó hacia el Oeste en 2510 T. E.",
+        "fr": "Partie pour l'Ouest en T.A. 2510",
+        "it": "Salpata per l'Ovest nel 2510 T.E.",
+        "ja": "第三紀2510年に西方へ船出",
+        "ko": "제3시대 2510년 서녘으로 항해",
+        "pt": "Partiu para o Oeste em 2510 T.E.",
+        "ru": "Отплытие на Запад в 2510 г. Т. Э.",
+        "tr": "Ü.Ç. 2510'da Batı'ya yelken açtı",
+        "zh": "第三纪元2510年渡海西去"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Celebrían flees Eregion with her mother Galadriel for Lórinand, the later Lothlórien",
+        "de": "Celebrían flieht mit ihrer Mutter Galadriel aus Eregion nach Lórinand, dem späteren Lothlórien",
+        "es": "Celebrían huye de Eregion con su madre, Galadriel, a Lórinand, la futura Lothlórien",
+        "fr": "Celebrían fuit l'Eregion avec sa mère Galadriel et gagne Lórinand, la future Lothlórien",
+        "it": "Celebrían fugge dall'Eregion con la madre Galadriel verso il Lórinand, la futura Lothlórien",
+        "ja": "ケレブリアンが母ガラドリエルとエレギオンを逃れ、のちのロスロリアン、ローリナンドへ向かう",
+        "ko": "켈레브리안이 어머니 갈라드리엘과 에레기온을 떠나 훗날의 로스로리엔인 로리난드로 피신한다",
+        "pt": "Celebrían foge de Eregion com a mãe, Galadriel, para Lórinand, a futura Lothlórien",
+        "ru": "Келебриан с матерью, Галадриэлью, бежит из Эрегиона в Лоринанд, будущий Лотлориэн",
+        "tr": "Celebrían, annesi Galadriel'le Eregion'dan, sonradan Lothlórien adını alacak Lórinand'a kaçar",
+        "zh": "凯勒布莉安随母亲加拉德瑞尔逃离埃瑞吉安，前往罗瑞南德，即后来的洛丝罗瑞恩"
+      }
+    },
+    {
+      "text": {
+        "en": "Elrond meets Celebrían in Rivendell and loves her, but says nothing about it",
+        "de": "Elrond begegnet Celebrían in Bruchtal und liebt sie, schweigt aber darüber",
+        "es": "Elrond conoce a Celebrían en Rivendel y se enamora de ella, pero lo calla",
+        "fr": "Elrond rencontre Celebrían à Fondcombe et s'éprend d'elle, mais n'en dit rien",
+        "it": "Elrond incontra Celebrían a Gran Burrone e se ne innamora, ma non ne fa parola",
+        "ja": "エルロンドが裂け谷でケレブリアンに出会い、恋心を抱くが、胸に秘めて語らない",
+        "ko": "엘론드가 깊은골에서 켈레브리안을 만나 사랑하게 되지만 마음을 밝히지 않는다",
+        "pt": "Elrond conhece Celebrían em Valfenda e se apaixona por ela, mas nada diz",
+        "ru": "Элронд встречает Келебриан в Ривенделле и влюбляется в неё, но молчит о своих чувствах",
+        "tr": "Elrond, Ayrıkvadi'de Celebrían'la tanışır ve ona âşık olur, ama aşkından söz etmez",
+        "zh": "埃尔隆德在幽谷遇见凯勒布莉安，心生爱慕，却只字未提"
+      }
+    },
+    {
+      "when": "TA 109",
+      "text": {
+        "en": "Celebrían marries Elrond, long after their first meeting",
+        "de": "Celebrían heiratet Elrond, lange nach ihrer ersten Begegnung",
+        "es": "Celebrían se casa con Elrond, mucho después de su primer encuentro",
+        "fr": "Celebrían épouse Elrond, longtemps après leur première rencontre",
+        "it": "Celebrían sposa Elrond, molto tempo dopo il loro primo incontro",
+        "ja": "初めての出会いから長い時を経て、ケレブリアンがエルロンドと結婚する",
+        "ko": "켈레브리안이 첫 만남으로부터 오랜 세월이 흐른 뒤 엘론드와 결혼한다",
+        "pt": "Celebrían casa-se com Elrond, muito tempo depois do primeiro encontro",
+        "ru": "Келебриан выходит замуж за Элронда спустя много лет после их первой встречи",
+        "tr": "Celebrían, ilk karşılaşmalarından uzun zaman sonra Elrond'la evlenir",
+        "zh": "初遇多年之后，凯勒布莉安与埃尔隆德成婚"
+      }
+    },
+    {
+      "when": "TA 130",
+      "text": {
+        "en": "Celebrían gives birth to the twins Elladan and Elrohir",
+        "de": "Celebrían bringt die Zwillinge Elladan und Elrohir zur Welt",
+        "es": "Celebrían da a luz a los gemelos Elladan y Elrohir",
+        "fr": "Celebrían donne naissance aux jumeaux Elladan et Elrohir",
+        "it": "Celebrían dà alla luce i gemelli Elladan e Elrohir",
+        "ja": "ケレブリアンが双子のエルラダンとエルロヒアを産む",
+        "ko": "켈레브리안이 쌍둥이 엘라단과 엘로히르를 낳는다",
+        "pt": "Celebrían dá à luz os gêmeos Elladan e Elrohir",
+        "ru": "У Келебриан рождаются близнецы Элладан и Элрохир",
+        "tr": "Celebrían, ikizleri Elladan ve Elrohir'i dünyaya getirir",
+        "zh": "凯勒布莉安生下孪生子埃尔拉丹与埃洛希尔"
+      }
+    },
+    {
+      "when": "TA 241",
+      "text": {
+        "en": "Arwen is born, the only daughter of Celebrían and Elrond",
+        "de": "Arwen wird geboren, die einzige Tochter Celebríans und Elronds",
+        "es": "Nace Arwen, la única hija de Celebrían y Elrond",
+        "fr": "Arwen, la seule fille de Celebrían et d'Elrond, vient au monde",
+        "it": "Nasce Arwen, unica figlia femmina di Celebrían ed Elrond",
+        "ja": "ケレブリアンとエルロンドの一人娘アルウェンが生まれる",
+        "ko": "켈레브리안과 엘론드의 외동딸 아르웬이 태어난다",
+        "pt": "Nasce Arwen, a única filha de Celebrían e Elrond",
+        "ru": "Рождается Арвен, единственная дочь Келебриан и Элронда",
+        "tr": "Celebrían ile Elrond'un tek kızı Arwen doğar",
+        "zh": "凯勒布莉安与埃尔隆德的独女阿尔玟出生"
+      }
+    },
+    {
+      "when": "TA 2509",
+      "text": {
+        "en": "Orcs waylay Celebrían in the Redhorn Pass and torment her until her sons rescue her",
+        "de": "Orks überfallen Celebrían am Rothornpass und quälen sie, bis ihre Söhne sie befreien",
+        "es": "Unos orcos asaltan a Celebrían en el Paso del Cuerno Rojo y la atormentan hasta que sus hijos la rescatan",
+        "fr": "Des Orques surprennent Celebrían au Col de Rubicorne et la tourmentent jusqu'à ce que ses fils la délivrent",
+        "it": "Gli Orchi tendono un agguato a Celebrían al Passo di Cornorosso e la torturano finché i figli non la salvano",
+        "ja": "オークが赤角峠でケレブリアンを待ち伏せて襲い、息子たちが救い出すまで責めさいなむ",
+        "ko": "오르크가 붉은뿔고개에서 켈레브리안을 습격해 괴롭히고, 아들들이 그녀를 구출한다",
+        "pt": "Orcs emboscam Celebrían no Passo do Chifre Vermelho e a atormentam até que os filhos a resgatam",
+        "ru": "Орки подстерегают Келебриан на перевале Багровый Рог и истязают, пока её не спасают сыновья",
+        "tr": "Orklar Kızılboynuz Geçidi'nde Celebrían'ı pusuya düşürür ve oğulları onu kurtarana dek eziyet eder",
+        "zh": "奥克在红角隘口伏击凯勒布莉安，将她百般折磨，直到她的两个儿子把她救出"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Celebrían leaves Middle-earth and sails west, healed in body but not in spirit",
+        "de": "Celebrían verlässt Mittelerde und segelt nach Westen, am Leib geheilt, doch nicht im Geist",
+        "es": "Celebrían deja la Tierra Media y zarpa hacia el Oeste, sanada de cuerpo, pero no de espíritu",
+        "fr": "Celebrían quitte la Terre du Milieu et fait voile vers l'Ouest, guérie dans son corps mais non dans son âme",
+        "it": "Celebrían lascia la Terra di Mezzo e salpa verso l'Ovest, guarita nel corpo ma non nello spirito",
+        "ja": "体の傷は癒えても心は癒えぬまま、ケレブリアンが中つ国を去り、西へ船出する",
+        "ko": "몸은 나았으나 마음은 치유되지 못한 켈레브리안이 가운데땅을 떠나 서녘으로 항해한다",
+        "pt": "Celebrían deixa a Terra-média e navega para o Oeste, curada no corpo, mas não no espírito",
+        "ru": "Келебриан, исцелённая телом, но не душой, покидает Средиземье и уплывает на Запад",
+        "tr": "Bedeni iyileşen ama ruhu iyileşmeyen Celebrían, Orta Dünya'dan ayrılıp batıya yelken açar",
+        "zh": "凯勒布莉安身体痊愈，心伤难平，离开中洲，扬帆西去"
+      }
+    }
+  ]
+}

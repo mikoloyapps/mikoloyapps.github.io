@@ -1,0 +1,197 @@
+{
+  "sentence": {
+    "en": "Amroth, the last King of Lothlórien, gave up his realm for Nimrodel, then leapt from an Elven-ship into the sea when a storm carried him away without her.",
+    "de": "Amroth, der letzte König von Lothlórien, gab für Nimrodel sein Reich auf und sprang dann von einem Elbenschiff ins Meer, als ein Sturm ihn ohne sie davontrug.",
+    "es": "Amroth, último Rey de Lothlórien, renunció a su reino por Nimrodel y saltó al mar desde un barco élfico cuando una tormenta se lo llevó sin ella.",
+    "fr": "Amroth, dernier Roi de Lothlórien, renonça à son royaume pour Nimrodel, puis se jeta à la mer du haut d'un navire elfique quand une tempête l'emporta sans elle.",
+    "it": "Amroth, ultimo Re di Lothlórien, rinunciò al regno per Nimrodel, poi si gettò in mare da una nave elfica quando una tempesta lo portò via senza di lei.",
+    "ja": "ロスロリアンの最後の王アムロスは、ニムロデルのために国を捨てたが、嵐で彼女を残したまま流されると、エルフの船から大海に身を投げた。",
+    "ko": "로스로리엔의 마지막 왕 암로스는 님로델을 위해 왕국을 버렸고, 폭풍에 휩쓸린 요정 배가 그녀를 남겨 둔 채 떠내려가자 바다로 몸을 던졌다.",
+    "pt": "Amroth, o último Rei de Lothlórien, abriu mão do reino por Nimrodel e depois saltou de um navio élfico ao mar, quando uma tempestade o levou para longe sem ela.",
+    "ru": "Амрот, последний король Лотлориэна, отказался от королевства ради Нимродели и бросился в море с эльфийского корабля, когда буря унесла его прочь без неё.",
+    "tr": "Son Lothlórien Kralı Amroth, Nimrodel için diyarından vazgeçti; fırtına onu Nimrodel'siz alıp götürünce de bindiği elf gemisinden denize atladı.",
+    "zh": "洛丝罗瑞恩的末代国王阿姆洛斯为宁姆洛德尔放弃了王国；当风暴卷走精灵船，将他带离尚未赶到的爱人时，他纵身跃入了大海。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Last King of Lothlórien",
+        "de": "Letzter König von Lothlórien",
+        "es": "Último Rey de Lothlórien",
+        "fr": "Dernier Roi de Lothlórien",
+        "it": "Ultimo Re di Lothlórien",
+        "ja": "ロスロリアンの最後の王",
+        "ko": "로스로리엔의 마지막 왕",
+        "pt": "Último Rei de Lothlórien",
+        "ru": "Последний король Лотлориэна",
+        "tr": "Son Lothlórien Kralı",
+        "zh": "洛丝罗瑞恩末代国王"
+      },
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "His love for the Elf-maiden Nimrodel",
+        "de": "Seine Liebe zur Elbenmaid Nimrodel",
+        "es": "Su amor por la Doncella Elfa Nimrodel",
+        "fr": "Son amour pour la jeune Elfe Nimrodel",
+        "it": "L'amore per la fanciulla elfica Nimrodel",
+        "ja": "エルフの乙女ニムロデルへの愛",
+        "ko": "요정 처녀 님로델을 향한 사랑",
+        "pt": "Seu amor pela donzela élfica Nimrodel",
+        "ru": "Любовь к эльфийской деве Нимродели",
+        "tr": "Elf kızı Nimrodel'e duyduğu aşk",
+        "zh": "对精灵少女宁姆洛德尔的爱"
+      },
+      "wiki": "nimrodel"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Leapt into the sea and drowned",
+        "de": "Sprang ins Meer und ertrank",
+        "es": "Saltó al mar y se ahogó",
+        "fr": "Noyé après s'être jeté à la mer",
+        "it": "Gettatosi in mare e annegato",
+        "ja": "大海に身を投げて溺死",
+        "ko": "바다에 뛰어들어 익사",
+        "pt": "Saltou ao mar e se afogou",
+        "ru": "Бросился в море и утонул",
+        "tr": "Denize atlayıp boğuldu",
+        "zh": "跃入大海，溺水而亡"
+      }
+    },
+    {
+      "label": "father",
+      "text": {
+        "en": "Amdír, killed at Dagorlad",
+        "de": "Amdír, gefallen auf der Dagorlad",
+        "es": "Amdír, caído en Dagorlad",
+        "fr": "Amdír, tué à Dagorlad",
+        "it": "Amdír, ucciso a Dagorlad",
+        "ja": "ダゴルラドで戦死したアムディーア",
+        "ko": "다고를라드에서 전사한 암디르",
+        "pt": "Amdír, morto em Dagorlad",
+        "ru": "Амдир, павший на Дагорладе",
+        "tr": "Dagorlad'da öldürülen Amdír",
+        "zh": "阿姆迪尔，阵亡于达戈拉德"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "A high house on Cerin Amroth",
+        "de": "Ein hohes Haus auf Cerin Amroth",
+        "es": "Una casa elevada en Cerin Amroth",
+        "fr": "Une haute maison sur Cerin Amroth",
+        "it": "Un'alta casa su Cerin Amroth",
+        "ja": "ケリン・アムロスの高い館",
+        "ko": "케린 암로스의 높은 집",
+        "pt": "Uma casa elevada em Cerin Amroth",
+        "ru": "Высокий дом на Керин Амроте",
+        "tr": "Cerin Amroth'ta yüksek bir ev",
+        "zh": "凯林阿姆洛斯上的高屋"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "Amdír is killed in the Battle of Dagorlad, and his son Amroth becomes King of Lothlórien",
+        "de": "Amdír fällt in der Schlacht auf der Dagorlad, und sein Sohn Amroth wird König von Lothlórien",
+        "es": "Amdír muere en la Batalla de Dagorlad, y su hijo Amroth se convierte en Rey de Lothlórien",
+        "fr": "Amdír est tué à la Bataille de Dagorlad, et son fils Amroth devient Roi de Lothlórien",
+        "it": "Amdír cade nella Battaglia di Dagorlad e il figlio Amroth diventa Re di Lothlórien",
+        "ja": "ダゴルラドの合戦でアムディーアが討たれ、息子アムロスがロスロリアンの王となる",
+        "ko": "암디르가 다고를라드 전투에서 전사하고, 아들 암로스가 로스로리엔의 왕이 된다",
+        "pt": "Amdír é morto na Batalha de Dagorlad, e seu filho Amroth torna-se Rei de Lothlórien",
+        "ru": "Амдир гибнет в Битве на Дагорладе, и королём Лотлориэна становится его сын Амрот",
+        "tr": "Amdír Dagorlad Savaşı'nda öldürülür, oğlu Amroth Lothlórien Kralı olur",
+        "zh": "阿姆迪尔在达戈拉德之战中阵亡，其子阿姆洛斯继任洛丝罗瑞恩国王"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "Nimrodel flees south from Lórien in terror after a Balrog is awakened in Moria",
+        "de": "Nimrodel flieht voller Entsetzen aus Lórien nach Süden, nachdem in Moria ein Balrog geweckt worden ist",
+        "es": "Nimrodel huye aterrada de Lórien hacia el sur tras el despertar de un Balrog en Moria",
+        "fr": "Nimrodel, terrifiée, fuit la Lórien vers le sud après le réveil d'un Balrog dans la Moria",
+        "it": "Nimrodel fugge atterrita da Lórien verso sud dopo il risveglio di un Balrog a Moria",
+        "ja": "モリアでバルログが目覚めさせられ、ニムロデルは恐怖に駆られてロリアンから南へ逃れる",
+        "ko": "모리아에서 발로그가 깨어나자 님로델이 공포에 질려 로리엔에서 남쪽으로 달아난다",
+        "pt": "Nimrodel foge de Lórien para o sul, aterrorizada, depois que um Balrog é despertado em Moria",
+        "ru": "Нимродель в ужасе бежит из Лориэна на юг, после того как в Мории пробуждается балрог",
+        "tr": "Moria'da bir Balrog uyandırılınca Nimrodel dehşet içinde Lórien'den güneye kaçar",
+        "zh": "炎魔在墨瑞亚被惊醒，宁姆洛德尔惊恐地逃离罗瑞恩，向南而去"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "At the edge of Fangorn, Nimrodel promises to marry Amroth if he brings her to a land of peace",
+        "de": "Am Rand von Fangorn verspricht Nimrodel Amroth die Ehe, wenn er sie in ein Land des Friedens bringt",
+        "es": "En los lindes de Fangorn, Nimrodel promete casarse con Amroth si la lleva a una tierra en paz",
+        "fr": "À l'orée de Fangorn, Nimrodel promet d'épouser Amroth s'il la conduit dans un pays en paix",
+        "it": "Ai margini di Fangorn, Nimrodel promette ad Amroth di sposarlo se la condurrà in una terra di pace",
+        "ja": "ファンゴルンの森の端で、ニムロデルは平和な地へ連れていってくれるならアムロスと結婚すると約束する",
+        "ko": "팡고른 언저리에서 님로델이 평화로운 땅으로 데려가 주면 암로스와 혼인하겠다고 약속한다",
+        "pt": "Na orla de Fangorn, Nimrodel promete casar-se com Amroth se ele a levar a uma terra de paz",
+        "ru": "У края Фангорна Нимродель обещает Амроту стать его женой, если он приведёт её в мирный край",
+        "tr": "Nimrodel, Fangorn'un kıyısında, kendisini huzurlu bir ülkeye götürürse Amroth'la evleneceğine söz verir",
+        "zh": "在范贡森林边缘，宁姆洛德尔答应阿姆洛斯，只要他带她去一片和平的土地，就嫁给他"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "Amroth and Nimrodel leave Lothlórien for the sea but lose each other on the journey",
+        "de": "Amroth und Nimrodel brechen von Lothlórien zum Meer auf, verlieren einander aber unterwegs",
+        "es": "Amroth y Nimrodel dejan Lothlórien rumbo al mar, pero se pierden el uno al otro en el viaje",
+        "fr": "Amroth et Nimrodel quittent la Lothlórien pour gagner la mer, mais se trouvent séparés en chemin",
+        "it": "Amroth e Nimrodel lasciano Lothlórien diretti al mare, ma lungo il viaggio si perdono l'un l'altra",
+        "ja": "アムロスとニムロデルが大海を目指してロスロリアンを去るが、旅の途中で離ればなれになる",
+        "ko": "암로스와 님로델이 로스로리엔을 떠나 바다로 향하지만 도중에 서로를 잃어버린다",
+        "pt": "Amroth e Nimrodel deixam Lothlórien rumo ao mar, mas se perdem um do outro na viagem",
+        "ru": "Амрот и Нимродель покидают Лотлориэн и держат путь к морю, но в дороге теряют друг друга",
+        "tr": "Amroth ile Nimrodel denize ulaşmak için Lothlórien'den ayrılır, ama yolda birbirlerini kaybederler",
+        "zh": "阿姆洛斯与宁姆洛德尔离开洛丝罗瑞恩前往海边，却在途中失散"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "The last Elves at the haven in Belfalas hold their ship for weeks while Amroth waits for Nimrodel",
+        "de": "Die letzten Elben im Hafen von Belfalas halten ihr Schiff wochenlang zurück, da Amroth auf Nimrodel wartet",
+        "es": "Los últimos elfos del puerto de Belfalas retienen su barco semanas mientras Amroth espera a Nimrodel",
+        "fr": "Au havre du Belfalas, les derniers Elfes retiennent leur navire des semaines pour Amroth, qui attend Nimrodel",
+        "it": "Gli ultimi Elfi del porto nel Belfalas trattengono la nave per settimane mentre Amroth attende Nimrodel",
+        "ja": "ベルファラスの港に残る最後のエルフたちが、ニムロデルを待つアムロスのために何週間も船を留める",
+        "ko": "벨팔라스 항구의 마지막 요정들이 님로델을 기다리는 암로스를 위해 몇 주 동안 출항을 미룬다",
+        "pt": "Os últimos elfos do porto de Belfalas retêm seu navio por semanas enquanto Amroth espera Nimrodel",
+        "ru": "Последние эльфы гавани в Белфаласе неделями не отплывают, пока Амрот ждёт Нимродель",
+        "tr": "Belfalas'taki limanda kalan son elfler, Nimrodel'i bekleyen Amroth için gemilerini haftalarca bekletir",
+        "zh": "贝尔法拉斯海港最后的精灵推迟启航数周，陪阿姆洛斯等待宁姆洛德尔"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "A night storm tears the ship from its moorings, and at dawn Amroth throws himself into the sea",
+        "de": "Nachts reißt ein Sturm das Schiff aus der Vertäuung, und im Morgengrauen stürzt sich Amroth ins Meer",
+        "es": "Una tormenta nocturna arranca el barco de sus amarras, y al alba Amroth se arroja al mar",
+        "fr": "Une tempête nocturne arrache le navire à ses amarres, et à l'aube Amroth se jette à la mer",
+        "it": "Una tempesta notturna strappa la nave agli ormeggi, e all'alba Amroth si getta in mare",
+        "ja": "夜の嵐に船のもやい綱がちぎれ、夜明けにアムロスが大海へ身を投げる",
+        "ko": "한밤의 폭풍에 배가 정박지에서 떨어져 나가고, 동틀 녘 암로스가 바다에 몸을 던진다",
+        "pt": "Uma tempestade noturna arranca o navio das amarras, e ao amanhecer Amroth se lança ao mar",
+        "ru": "Ночная буря срывает корабль с причала, и на рассвете Амрот бросается в море",
+        "tr": "Gece çıkan fırtına gemiyi palamarlarından koparır; şafakta Amroth kendini denize atar",
+        "zh": "夜间的风暴扯断系船的缆绳，将船卷离港口，黎明时分阿姆洛斯纵身跳入大海"
+      }
+    }
+  ]
+}

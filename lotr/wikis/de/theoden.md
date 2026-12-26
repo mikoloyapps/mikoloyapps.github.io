@@ -1,4 +1,4 @@
-![](theoden/1.jpg)
+![König Théoden blickt über die Ebenen von Rohan (Film)](theoden/1.jpg)
 
 > *„Ein grimmiger Morgen und ein froher Tag und ein goldener Sonnenuntergang!“*
 >> \- Théoden zu Merry auf den Pelennor-Feldern, in „Die Rückkehr des Königs“

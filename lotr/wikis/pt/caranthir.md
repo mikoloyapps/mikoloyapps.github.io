@@ -1,4 +1,4 @@
-![](caranthir/1.jpg)
+![Caranthir, o Moreno, quarto filho de Fëanor, diante de abetos cobertos de neve](caranthir/1.jpg)
 
 <53>**Caranthir**, também conhecido como Caranthir, o Moreno, era o quarto filho de Fëanor e o mais severo e o mais propenso à ira dos sete irmãos.
 

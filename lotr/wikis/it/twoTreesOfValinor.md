@@ -1,4 +1,4 @@
-![](twoTreesOfValinor/1.jpg)
+![Telperion, l'Albero Bianco di Valinor, risplende di luce argentea](twoTreesOfValinor/1.jpg)
 
 > *"mentre l'Albero Bianco e l'Albero d'Oro erano entrambi in fiore!"*
 >> \- Gandalf a Pipino, durante la cavalcata verso Minas Tirith, in Le due torri

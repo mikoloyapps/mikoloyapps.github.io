@@ -1,4 +1,4 @@
-![](treebeard/7.jpg)
+![Sylvebarbe, un Hobbit dans ses branches (film)](treebeard/7.jpg)
 
 > *« Je ne suis tout à fait du côté de personne, car personne n'est tout à fait du mien »*
 >> \- Sylvebarbe, à Merry et Pippin dans Les Deux Tours
@@ -12,7 +12,7 @@
 
 ## **Le souhait de Yavanna**
 
-![](ents/2.jpg)
+![Yavanna parmi les arbres qu'elle a fait naître](ents/2.jpg)
 
 #### Yavanna parmi les arbres qu'elle a fait naître
 
@@ -61,7 +61,7 @@
 # Apparence et nature
 ---
 
-![](treebeard/1.jpg)
+![Sylvebarbe en Isengard (film)](treebeard/1.jpg)
 
 #### Sylvebarbe, avec son écorce et sa barbe moussue
 

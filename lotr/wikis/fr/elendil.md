@@ -1,4 +1,4 @@
-![](elendil/1.jpg)
+![L'un des Argonath, les rois de pierre géants qui dominent l'Anduin (film)](elendil/1.jpg)
 
 > *« De la Grande Mer en Terre du Milieu je suis venu. »*
 >> \- Elendil, en débarquant en Terre du Milieu, dans Le Retour du Roi

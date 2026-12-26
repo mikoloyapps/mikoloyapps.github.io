@@ -1,4 +1,4 @@
-![](fingon/1.jpg)
+![Fingon the Valiant with a bird of prey on his gloved hand](fingon/1.jpg)
 
 <53>**Fingon** the "Valiant" was a Ñoldorin Elf, the eldest son of Fingolfin, and older brother of Turgon, Aredhel, and Argon.
 

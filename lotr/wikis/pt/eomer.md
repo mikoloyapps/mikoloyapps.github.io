@@ -1,4 +1,4 @@
-![](eomer/1.jpg)
+![Éomer à frente de Cavaleiros de Rohan com elmos e estandarte verde (filme)](eomer/1.jpg)
 
 > *"Vocês fizeram juramentos. Cumpram agora todos eles, ao seu senhor e à sua terra!"*
 >> \- Éomer, aos Cavaleiros em Edoras, em O Retorno do Rei (filme)
@@ -38,7 +38,7 @@
 
 <53>No cerco noturno ao Forte da Trombeta, orcs e homens selvagens da Terra Parda investiram contra o portão com grandes troncos de árvore. Éomer e Aragorn saíram às escondidas por uma pequena porta lateral, com um punhado de espadachins, e os varreram da passagem elevada. Quando se viraram para voltar, orcs que se fingiam de mortos levantaram-se de um salto e derrubaram Éomer. Gimli, que os seguira sem ser notado, matou dois deles com o machado. O anão salvara o homem que, quatro dias antes, se oferecera para decapitá-lo.
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai escalam a Muralha do Abismo com escadas no ataque noturno (filme)](battleOfTheHornburg/1.jpg)
 
 #### O Forte da Trombeta sitiado sob a chuva (filme)
 

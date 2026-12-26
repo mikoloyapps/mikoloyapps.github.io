@@ -1,4 +1,4 @@
-![](samwiseGamgee/1.jpg)
+![Samwise Gamgi com flores diante da porta amarela de uma toca de hobbit (filme)](samwiseGamgee/1.jpg)
 
 > *"Sei que vamos percorrer uma estrada muito longa, para dentro da escuridão; mas sei que não posso voltar. O que eu quero agora não é ver elfos, nem dragões, nem montanhas — não sei bem o que quero: mas tenho algo a fazer antes do fim, e está lá adiante, não no Condado."*
 >> \- A Sociedade do Anel
@@ -13,7 +13,7 @@
 
 ## **Primeiros anos de vida**
 
-![](samwiseGamgee/2.jpg)
+![Sam com seu manto élfico entre colinas rochosas durante a Busca (filme)](samwiseGamgee/2.jpg)
 
 <53>Sam era o filho mais novo de Hamfast e Bell Gamgi, e tinha muitos irmãos e irmãs. Jardineiro de profissão, Sam parecia ser um hobbit simples, de fala singela. No entanto, seu amor pelos elfos, seu talento para a poesia e sua crença de que o mundo continha maravilhas maiores do que a maioria dos hobbits imaginava (tudo isso cultivado por seu professor, Bilbo Bolseiro) o distinguiram desde o início. Foi Sam quem primeiro introduziu (nos romances de J.R.R. Tolkien) o tema dos elfos que partem da Terra-média pelo mar, um prenúncio sutil da última viagem de Bilbo e Frodo, que cruzariam o mar a partir dos Portos Cinzentos. Ele morava com o pai, Hamfast Gamgi, mais conhecido como "o Feitor", na Rua do Bolsinho, no Condado, perto de Bolsão. Tinha cinco irmãos: Hamson, Halfred, Margarida, May e Marigold.
 

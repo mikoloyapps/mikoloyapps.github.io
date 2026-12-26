@@ -1,4 +1,4 @@
-![](aragorn/9.jpg)
+![Aragorn, Legolas and Gimli before an armed host at night](aragorn/9.jpg)
 
 > *"Renewed shall be blade that was broken, The crownless again shall be king."*
 >> \- Gandalf, in his letter to Frodo at Bree, in The Fellowship of the Ring
@@ -36,7 +36,7 @@
 
 ## **Reforged**
 
-![](rivendell/1.jpg)
+![The Fellowship sets out from Rivendell across the stone bridge (film)](rivendell/1.jpg)
 
 #### Rivendell, where Elven-smiths forged the sword anew (film)
 

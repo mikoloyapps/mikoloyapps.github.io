@@ -1,4 +1,4 @@
-![](faramir/1.jpg)
+![Faramir, Captain of Gondor and younger son of Denethor (film)](faramir/1.jpg)
 
 > *"I would not take this thing, if it lay by the highway."*
 >> \- Faramir, to Frodo in Ithilien, in The Two Towers

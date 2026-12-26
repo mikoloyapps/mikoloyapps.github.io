@@ -1,0 +1,170 @@
+{
+  "sentence": {
+    "en": "Salgant, lord of the House of the Harp in Gondolin, told quaint tales to the child Eärendil and joined Maeglin's plot against the King.",
+    "de": "Salgant, Herr des Hauses der Harfe in Gondolin, erzählte dem kleinen Earendil wunderliche Geschichten und schloss sich Maeglins Verschwörung gegen den König an.",
+    "es": "Salgant, señor de la Casa del Arpa en Gondolin, contaba historias curiosas al niño Eärendil y se sumó a la conjura de Maeglin contra el Rey.",
+    "fr": "Seigneur de la Maison de la Harpe à Gondolin, Salgant contait de curieuses histoires au petit Eärendil et trempa dans le complot de Maeglin contre le Roi.",
+    "it": "Salgant, signore della Casa dell'Arpa a Gondolin, raccontava storie bizzarre al piccolo Eärendil e si unì alla congiura di Maeglin contro il Re.",
+    "ja": "ゴンドリンの竪琴家の長サルガントは、幼いエアレンディルに風変わりな話を語って聞かせ、王に背くマイグリンの陰謀に加わった。",
+    "ko": "곤돌린 하프 가문의 영주 살간트는 어린 에아렌딜에게 별난 옛이야기를 들려주던 인물이자, 왕에게 맞선 마에글린의 음모에 가담한 인물이다.",
+    "pt": "Salgant, Senhor da Casa da Harpa em Gondolin, contava histórias curiosas ao menino Eärendil e aderiu à trama de Maeglin contra o Rei.",
+    "ru": "Салгант, владыка Дома Арфы в Гондолине, рассказывал маленькому Эарендилю причудливые сказки и примкнул к заговору Маэглина против короля.",
+    "tr": "Gondolin'de Arp Hanesi'nin beyi olan Salgant, küçük Eärendil'e tuhaf masallar anlatmış, Maeglin'in Kral'a karşı kurduğu komploya da katılmıştı.",
+    "zh": "刚多林竖琴家族的领主萨尔甘特，曾给年幼的埃雅仁迪尔讲述离奇有趣的故事，也曾加入迈格林反对国王的密谋。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of the House of the Harp",
+        "de": "Herr des Hauses der Harfe",
+        "es": "Señor de la Casa del Arpa",
+        "fr": "Seigneur de la Maison de la Harpe",
+        "it": "Signore della Casa dell'Arpa",
+        "ja": "竪琴家の長",
+        "ko": "하프 가문의 영주",
+        "pt": "Senhor da Casa da Harpa",
+        "ru": "Владыка Дома Арфы",
+        "tr": "Arp Hanesi'nin Beyi",
+        "zh": "竖琴家族领主"
+      }
+    },
+    {
+      "label": "home",
+      "wiki": "gondolin"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Joining Maeglin's conspiracy",
+        "de": "Beteiligung an Maeglins Verschwörung",
+        "es": "Sumarse a la conjura de Maeglin",
+        "fr": "Sa part au complot de Maeglin",
+        "it": "Adesione alla congiura di Maeglin",
+        "ja": "マイグリンの陰謀への加担",
+        "ko": "마에글린의 음모에 가담",
+        "pt": "Adesão à conspiração de Maeglin",
+        "ru": "Участие в заговоре Маэглина",
+        "tr": "Maeglin'in komplosuna katılması",
+        "zh": "参与迈格林的密谋"
+      },
+      "wiki": "maeglin"
+    },
+    {
+      "label": "serves",
+      "wiki": "turgon"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Unknown after the fall of Gondolin",
+        "de": "Seit dem Fall von Gondolin ungewiss",
+        "es": "Desconocido tras la caída de Gondolin",
+        "fr": "Inconnu après la Chute de Gondolin",
+        "it": "Ignoto dopo la Caduta di Gondolin",
+        "ja": "ゴンドリンの陥落後は消息不明",
+        "ko": "곤돌린의 몰락 이후 행방불명",
+        "pt": "Desconhecido após a Queda de Gondolin",
+        "ru": "После падения Гондолина неизвестна",
+        "tr": "Gondolin'in Düşüşü'nden sonrası meçhul",
+        "zh": "刚多林陷落后下落不明"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Salgant tells the child Eärendil quaint tales and plays with him in Gondolin",
+        "de": "Salgant erzählt dem Kind Earendil in Gondolin wunderliche Geschichten und spielt mit ihm",
+        "es": "Salgant cuenta historias curiosas al pequeño Eärendil y juega con él en Gondolin",
+        "fr": "Salgant raconte au petit Eärendil de curieuses histoires et joue avec lui à Gondolin",
+        "it": "A Gondolin Salgant racconta storie bizzarre al piccolo Eärendil e gioca con lui",
+        "ja": "サルガントがゴンドリンで幼いエアレンディルに風変わりな話を語り、遊び相手になる",
+        "ko": "살간트가 곤돌린에서 어린 에아렌딜에게 별난 옛이야기를 들려주며 함께 놀아 준다",
+        "pt": "Salgant conta histórias curiosas ao menino Eärendil e brinca com ele em Gondolin",
+        "ru": "Салгант рассказывает маленькому Эарендилю причудливые сказки и играет с ним в Гондолине",
+        "tr": "Salgant, Gondolin'de küçük Eärendil'e tuhaf masallar anlatır, onunla oyunlar oynar",
+        "zh": "在刚多林，萨尔甘特给年幼的埃雅仁迪尔讲离奇有趣的故事，陪他玩耍"
+      }
+    },
+    {
+      "text": {
+        "en": "Maeglin draws the frightened Salgant into his plot to seize the kingship of Gondolin",
+        "de": "Maeglin zieht den verängstigten Salgant in seine Verschwörung um den Thron von Gondolin hinein",
+        "es": "Maeglin arrastra al atemorizado Salgant a su conjura para hacerse con el trono de Gondolin",
+        "fr": "Maeglin entraîne Salgant, apeuré, dans son complot pour s'emparer du trône de Gondolin",
+        "it": "Maeglin attira l'impaurito Salgant nella congiura per impadronirsi del trono di Gondolin",
+        "ja": "マイグリンが、怯えるサルガントをゴンドリンの王位を奪う陰謀に引き入れる",
+        "ko": "마에글린이 겁에 질린 살간트를 곤돌린의 왕위를 빼앗으려는 음모에 끌어들인다",
+        "pt": "Maeglin atrai o amedrontado Salgant para sua trama de tomar o trono de Gondolin",
+        "ru": "Маэглин втягивает испуганного Салганта в заговор, чтобы захватить престол Гондолина",
+        "tr": "Maeglin, korkuya kapılan Salgant'ı Gondolin tahtını ele geçirme planına ortak eder",
+        "zh": "迈格林图谋夺取刚多林的王位，将心怀恐惧的萨尔甘特拉入密谋"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "To further Maeglin's plot, Salgant urges King Turgon to hold Gondolin at all costs",
+        "de": "Um Maeglins Plan zu fördern, drängt Salgant König Turgon, Gondolin um jeden Preis zu halten",
+        "es": "Para favorecer la conjura de Maeglin, Salgant insta al rey Turgon a defender Gondolin a toda costa",
+        "fr": "Pour servir le complot de Maeglin, Salgant presse le roi Turgon de tenir Gondolin à tout prix",
+        "it": "Per favorire la congiura di Maeglin, Salgant esorta Re Turgon a tenere Gondolin a ogni costo",
+        "ja": "サルガントがマイグリンの陰謀を進めるため、何としてもゴンドリンを守り抜くようトゥアゴン王に強く説く",
+        "ko": "살간트가 마에글린의 음모를 도우려 투르곤 왕에게 어떻게든 곤돌린을 지키자고 부추긴다",
+        "pt": "Para favorecer a trama de Maeglin, Salgant exorta o Rei Turgon a defender Gondolin a todo custo",
+        "ru": "Ради замысла Маэглина Салгант убеждает короля Тургона удерживать Гондолин любой ценой",
+        "tr": "Salgant, Maeglin'in planı uğruna Kral Turgon'u ne pahasına olursa olsun Gondolin'i savunmaya çağırır",
+        "zh": "为助迈格林的密谋得逞，萨尔甘特力劝图尔巩王不惜一切代价固守刚多林"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Ordered to defend the Great Market, Salgant sends his warriors to the Lesser Market, and they rebel",
+        "de": "Salgant soll den Großen Markt verteidigen, schickt seine Krieger aber zum Kleinen Markt, und sie meutern",
+        "es": "Con orden de defender el Gran Mercado, Salgant envía a sus guerreros al Mercado Menor, y estos se rebelan",
+        "fr": "Chargé de défendre le Grand Marché, Salgant envoie ses guerriers au Petit Marché, et ils se rebellent",
+        "it": "Salgant deve difendere il Grande Mercato, ma manda i suoi guerrieri al Mercato Minore, e questi si ribellano",
+        "ja": "大市場の防衛を命じられたサルガントが配下の戦士を小市場へ向かわせ、戦士たちが反旗を翻す",
+        "ko": "대시장을 지키라는 명을 받은 살간트가 병사들을 작은시장으로 보내자 그들이 반기를 든다",
+        "pt": "Incumbido de defender o Grande Mercado, Salgant manda seus guerreiros ao Mercado Menor, e eles se rebelam",
+        "ru": "Салганту велено защищать Великий рынок, но он шлёт воинов на Малый рынок, и те поднимают бунт",
+        "tr": "Büyük Pazar'ı savunması emredilen Salgant, savaşçılarını Küçük Pazar'a yollar; onlar da başkaldırır",
+        "zh": "萨尔甘特奉命防守大集市，却把手下战士派往小集市，战士们愤而抗命"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Salgant disappears during the fall of Gondolin, and no one learns his fate",
+        "de": "Salgant verschwindet beim Fall von Gondolin, und niemand erfährt, was aus ihm geworden ist",
+        "es": "Salgant desaparece durante la caída de Gondolin y nadie llega a conocer su destino",
+        "fr": "Salgant disparaît lors de la Chute de Gondolin, et nul n'apprend ce qu'il est devenu",
+        "it": "Salgant scompare durante la Caduta di Gondolin, e della sua sorte nessuno viene a sapere nulla",
+        "ja": "ゴンドリンの陥落のさなかにサルガントが姿を消し、その運命は誰にも知られずに終わる",
+        "ko": "살간트가 곤돌린의 몰락 중에 자취를 감추고, 아무도 그의 운명을 알지 못한다",
+        "pt": "Salgant desaparece durante a Queda de Gondolin, e ninguém fica sabendo que fim levou",
+        "ru": "Во время падения Гондолина Салгант исчезает, и никто не узнаёт о его судьбе",
+        "tr": "Salgant, Gondolin'in Düşüşü sırasında ortadan kaybolur ve akıbetini kimse öğrenemez",
+        "zh": "萨尔甘特在刚多林陷落时失踪，无人知晓他的结局"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Eärendil mourns when he hears that Salgant is not among the survivors",
+        "de": "Earendil trauert, als er hört, dass Salgant nicht unter den Überlebenden ist",
+        "es": "Eärendil llora al saber que Salgant no está entre los supervivientes",
+        "fr": "Eärendil s'afflige en apprenant que Salgant n'est pas parmi les survivants",
+        "it": "Eärendil piange quando apprende che Salgant non è tra i superstiti",
+        "ja": "生存者の中にサルガントがいないと聞き、エアレンディルが嘆き悲しむ",
+        "ko": "에아렌딜이 생존자 가운데 살간트가 없다는 말을 듣고 슬퍼한다",
+        "pt": "Eärendil chora ao saber que Salgant não está entre os sobreviventes",
+        "ru": "Эарендиль горюет, услышав, что Салганта нет среди уцелевших",
+        "tr": "Eärendil, Salgant'ın sağ kalanlar arasında olmadığını duyunca yas tutar",
+        "zh": "埃雅仁迪尔听说幸存者中没有萨尔甘特，为他哀伤"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](helmHammerhand/1.jpg)
+![Helm Mandimartello in armatura ed elmo cornuto, con guerrieri alle spalle](helmHammerhand/1.jpg)
 
 <53>**Helm Mandimartello** fu il nono Re di Rohan e l'ultimo della prima linea dei suoi Re. Il suo regno fu funestato dalla guerra con i Dunlandiani, che tentarono di usurpare il suo dominio su Rohan.
 

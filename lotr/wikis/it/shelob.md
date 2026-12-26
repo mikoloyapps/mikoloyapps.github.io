@@ -1,4 +1,4 @@
-![](shelob/1.jpg)
+![Shelob incombe alle spalle di Frodo tra le rocce di Cirith Ungol (film)](shelob/1.jpg)
 
 > *"non serviva altri che se stessa, bevendo il sangue degli Elfi e degli Uomini"*
 >> \- Il narratore, a proposito di Shelob, in Le due torri

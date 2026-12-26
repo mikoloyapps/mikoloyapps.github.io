@@ -1,4 +1,4 @@
-![](thror/1.jpg)
+![King Thrór on his throne in Erebor (film)](thror/1.jpg)
 
 <53>**Thrór** was King of Durin's Folk, the son of Dáin I and brother of Frór and Grór, known for ruling Erebor in the Lonely Mountain. He was the father of Thráin II, whose son was Thorin II Oakenshield.
 

@@ -1,4 +1,4 @@
-![](sting/1.jpg#1354x1108)
+![Bilbo Baggins, ışıldayan Sting'i elinde tutarken (film)](sting/1.jpg#1354x1108)
 
 > *"Sana bir ad vereceğim... ve sana Sting diyeceğim."*
 >> \- Bilbo Baggins, Kuyutorman'da kılıcına, Hobbit
@@ -12,7 +12,7 @@
 
 ## **Gondolin'den trollerin mağarasına**
 
-![](gondolin/1.jpg)
+![Çevreleyen Dağlar'ın önünde Gondolin'in ak surları](gondolin/1.jpg)
 
 #### Gondolin'in beyaz surları
 

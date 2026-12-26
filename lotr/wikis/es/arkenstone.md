@@ -1,4 +1,4 @@
-![](arkenstone/1.jpg)
+![La Piedra del Arca, engastada sobre el trono del rey Thrór en Erebor (película)](arkenstone/1.jpg)
 
 > *"brillaba como la plata al resplandor del fuego, como el agua al sol"*
 >> \- Thorin, murmurando medio en sueños en el túnel oscuro bajo la Montaña, en El hobbit
@@ -23,7 +23,7 @@
 
 ## **El Corazón de la Montaña**
 
-![](erebor/1.jpg)
+![La Puerta Principal de Erebor entre sus estatuas gigantescas (película)](erebor/1.jpg)
 
 #### La Gran Puerta de Erebor, el Reino bajo la Montaña (película)
 
@@ -77,7 +77,7 @@
 # La teoría del Silmaril
 ---
 
-![](silmarils/1.jpg)
+![Los tres Silmarils, resplandecientes con la luz de los Dos Árboles](silmarils/1.jpg)
 
 #### Los tres Silmarils, tal como los imaginó un artista
 

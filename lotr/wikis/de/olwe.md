@@ -1,4 +1,4 @@
-![](olwe/1.jpg)
+![Olwe, König der Teleri, mit Perlen gekrönt am Meer](olwe/1.jpg)
 
 <53>**Olwe** war ein Elb der Teleri von Aman. Als er und seine Verwandten Aman erreichten, entschieden sie sich, dort zu bleiben, sowohl auf Tol Eressea als auch in Alqualonde, getrennt von den übrigen Elben Amans. Olwe wurde Herr von Alqualonde und König der Teleri.
 

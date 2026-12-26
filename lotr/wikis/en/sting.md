@@ -1,4 +1,4 @@
-![](sting/1.jpg#1354x1108)
+![Bilbo Baggins holds the glowing blade of Sting (film)](sting/1.jpg#1354x1108)
 
 > *"I will give you a name... and I shall call you Sting."*
 >> \- Bilbo Baggins, to his sword in Mirkwood, in The Hobbit
@@ -12,7 +12,7 @@
 
 ## **From Gondolin to the trolls' cave**
 
-![](gondolin/1.jpg)
+![The white walls of Gondolin before the Encircling Mountains](gondolin/1.jpg)
 
 #### The white walls of Gondolin
 

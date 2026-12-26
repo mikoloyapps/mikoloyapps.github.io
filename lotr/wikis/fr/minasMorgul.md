@@ -1,4 +1,4 @@
-![](minasMorgul/1.jpg)
+![Des statues de pierre gardent le pont menant à la porte de Minas Morgul (film)](minasMorgul/1.jpg)
 
 > *« une lumière cadavérique, une lumière qui n'éclairait rien. »*
 >> \- Le narrateur, au moment où Frodon découvre la cité, dans Les Deux Tours

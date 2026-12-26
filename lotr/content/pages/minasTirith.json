@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Minas Tirith, capital of Gondor, climbs its hill in seven walled circles; for almost a thousand years its throne has stood empty, waiting for a king.",
+    "de": "Minas Tirith, die Hauptstadt Gondors, steigt in sieben ummauerten Ringen den Hügel hinan; seit fast tausend Jahren steht ihr Thron leer und wartet auf einen König.",
+    "es": "Minas Tirith, capital de Gondor, trepa por su colina en siete círculos amurallados; desde hace casi mil años, su trono vacío espera a un rey.",
+    "fr": "Capitale du Gondor, Minas Tirith étage sur sa colline sept enceintes circulaires ; depuis près de mille ans, son trône vide attend un roi.",
+    "it": "Minas Tirith, capitale di Gondor, sale lungo il suo colle in sette cerchie di mura; da quasi mille anni il suo trono è vuoto, in attesa di un re.",
+    "ja": "ゴンドールの都ミナス・ティリスは、七重の環状の城壁を連ねて丘にそびえ、千年近くも空のままの玉座が王の訪れを待っている。",
+    "ko": "곤도르의 수도 미나스 티리스는 일곱 겹의 성벽을 두르고 언덕을 따라 솟아 있으며, 천 년 가까이 비어 있는 왕좌가 왕을 기다리고 있다.",
+    "pt": "Minas Tirith, capital de Gondor, sobe a colina em sete círculos de muralhas; há quase mil anos seu trono está vazio, à espera de um rei.",
+    "ru": "Минас Тирит, столица Гондора, поднимается по склону холма семью кольцами стен; почти тысячу лет его трон пустует в ожидании короля.",
+    "tr": "Gondor'un başkenti Minas Tirith, surlarla çevrili yedi halka hâlinde tepesine tırmanır; tahtı neredeyse bin yıldır boştur ve bir kral bekler.",
+    "zh": "刚铎的都城米那斯提力斯依山而建，七道城墙环环而上；近千年来，城中王座空悬，等待着一位国王。"
+  },
+  "facts": [
+    {
+      "label": "realm",
+      "wiki": "gondor"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Eastern end of the White Mountains",
+        "de": "Östliches Ende des Weißen Gebirges",
+        "es": "Extremo oriental de las Montañas Blancas",
+        "fr": "Extrémité est des Montagnes Blanches",
+        "it": "Estremità est delle Montagne Bianche",
+        "ja": "白の山脈の東端",
+        "ko": "백색산맥 동쪽 끝",
+        "pt": "Extremo leste das Montanhas Brancas",
+        "ru": "Восточная оконечность Белых гор",
+        "tr": "Ak Dağlar'ın doğu ucu",
+        "zh": "白色山脉东端"
+      }
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Anárion, brother of Isildur",
+        "de": "Anárion, Isildurs Bruder",
+        "es": "Anárion, hermano de Isildur",
+        "fr": "Anárion, frère d'Isildur",
+        "it": "Anárion, fratello di Isildur",
+        "ja": "アナーリオン（イシルドゥアの弟）",
+        "ko": "이실두르의 동생 아나리온",
+        "pt": "Anárion, irmão de Isildur",
+        "ru": "Анарион, брат Исилдура",
+        "tr": "Anárion, Isildur'un kardeşi",
+        "zh": "阿纳瑞安，伊熙尔杜之弟"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Kings, then Stewards, then Aragorn",
+        "de": "Könige, dann Truchsesse, dann Aragorn",
+        "es": "Reyes, luego Senescales, luego Aragorn",
+        "fr": "Rois, puis Intendants, puis Aragorn",
+        "it": "Re, poi Sovrintendenti, infine Aragorn",
+        "ja": "王、次いで執政、のちにアラゴルン",
+        "ko": "역대 왕, 섭정, 그 뒤 아라고른",
+        "pt": "Reis, depois Regentes, depois Aragorn",
+        "ru": "Короли, затем наместники, затем Арагорн",
+        "tr": "Krallar, vekilharçlar, ardından Aragorn",
+        "zh": "先是国王，继而宰相，后为阿拉贡"
+      },
+      "wiki": "aragorn"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Minas Anor, Mundburg, the White City",
+        "de": "Minas Anor, Mundburg, die Weiße Stadt",
+        "es": "Minas Anor, Mundburg, la Ciudad Blanca",
+        "fr": "Minas Anor, Mundburg, la Cité Blanche",
+        "it": "Minas Anor, Mundburg, Città Bianca",
+        "ja": "ミナス・アノール、ムンドブルグ、白の都",
+        "ko": "미나스 아노르, 문드부르그, 백색도시",
+        "pt": "Minas Anor, Mundburg, a Cidade Branca",
+        "ru": "Минас Анор, Мундбург, Белый город",
+        "tr": "Minas Anor, Mundburg, Ak Şehir",
+        "zh": "米那斯阿诺尔、蒙德堡、白城"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3320",
+      "text": {
+        "en": "Survivors of Númenor found Gondor, and Minas Anor becomes the fortress of Anárion",
+        "de": "Überlebende aus Númenor gründen Gondor, und Minas Anor wird Anárions Festung",
+        "es": "Los supervivientes de Númenor fundan Gondor, y Minas Anor se convierte en la fortaleza de Anárion",
+        "fr": "Des survivants de Númenor fondent le Gondor, et Minas Anor devient la forteresse d'Anárion",
+        "it": "I superstiti di Númenor fondano Gondor, e Minas Anor diventa la fortezza di Anárion",
+        "ja": "ヌーメノールの生き残りがゴンドールを建国し、ミナス・アノールがアナーリオンの砦となる",
+        "ko": "누메노르의 생존자들이 곤도르를 세우고, 미나스 아노르는 아나리온의 요새가 된다",
+        "pt": "Sobreviventes de Númenor fundam Gondor, e Minas Anor se torna a fortaleza de Anárion",
+        "ru": "Уцелевшие нуменорцы основывают Гондор, и Минас Анор становится крепостью Анариона",
+        "tr": "Númenor'dan sağ kurtulanlar Gondor'u kurar ve Minas Anor, Anárion'un kalesi olur",
+        "zh": "努门诺尔的幸存者建立刚铎，米那斯阿诺尔成为阿纳瑞安的要塞"
+      }
+    },
+    {
+      "when": "TA 1640",
+      "text": {
+        "en": "King Tarondor moves the royal house from Osgiliath to Minas Anor for good",
+        "de": "König Tarondor verlegt den Königssitz endgültig von Osgiliath nach Minas Anor",
+        "es": "El rey Tarondor traslada definitivamente la casa real de Osgiliath a Minas Anor",
+        "fr": "Le roi Tarondor transfère définitivement la maison royale d'Osgiliath à Minas Anor",
+        "it": "Re Tarondor trasferisce definitivamente la casa reale da Osgiliath a Minas Anor",
+        "ja": "タロンドール王が王家をオスギリアスからミナス・アノールへ恒久的に移す",
+        "ko": "타론도르 왕이 왕실을 오스길리아스에서 미나스 아노르로 완전히 옮긴다",
+        "pt": "O Rei Tarondor transfere em definitivo a casa real de Osgiliath para Minas Anor",
+        "ru": "Король Тарондор окончательно переносит королевский двор из Осгилиата в Минас Анор",
+        "tr": "Kral Tarondor, hanedanın konutunu kalıcı olarak Osgiliath'tan Minas Anor'a taşır",
+        "zh": "塔隆多王将王室从欧斯吉利亚斯永久迁至米那斯阿诺尔"
+      }
+    },
+    {
+      "when": "TA 2002",
+      "text": {
+        "en": "The Ringwraiths capture Minas Ithil, and Minas Anor is renamed Minas Tirith",
+        "de": "Die Ringgeister erobern Minas Ithil, und Minas Anor erhält den Namen Minas Tirith",
+        "es": "Los Espectros del Anillo toman Minas Ithil, y Minas Anor pasa a llamarse Minas Tirith",
+        "fr": "Les Spectres de l'Anneau prennent Minas Ithil, et Minas Anor est rebaptisée Minas Tirith",
+        "it": "Gli Spettri dell'Anello conquistano Minas Ithil, e Minas Anor prende il nome di Minas Tirith",
+        "ja": "指輪の幽鬼がミナス・イシルを攻め落とし、ミナス・アノールはミナス・ティリスと改名される",
+        "ko": "반지악령들이 미나스 이실을 함락하고, 미나스 아노르는 미나스 티리스로 이름이 바뀐다",
+        "pt": "Os Espectros do Anel tomam Minas Ithil, e Minas Anor passa a se chamar Minas Tirith",
+        "ru": "Призраки Кольца захватывают Минас Итиль, и Минас Анор получает имя Минас Тирит",
+        "tr": "Yüzüktayfları Minas Ithil'i ele geçirir ve Minas Anor'un adı Minas Tirith olarak değiştirilir",
+        "zh": "戒灵攻占米那斯伊希尔，米那斯阿诺尔更名为米那斯提力斯"
+      }
+    },
+    {
+      "when": "TA 2050",
+      "text": {
+        "en": "King Eärnur rides to Minas Morgul and never returns, leaving the Stewards to rule",
+        "de": "König Earnur reitet nach Minas Morgul und kehrt nie zurück; fortan herrschen die Truchsesse",
+        "es": "El rey Eärnur cabalga a Minas Morgul y no regresa jamás; el gobierno queda en manos de los Senescales",
+        "fr": "Le roi Eärnur chevauche vers Minas Morgul et n'en revient jamais, laissant les Intendants gouverner",
+        "it": "Re Eärnur cavalca fino a Minas Morgul e non fa più ritorno: il governo passa ai Sovrintendenti",
+        "ja": "エアルヌア王がミナス・モルグルへ馬を進めたまま戻らず、以後は執政が国を治める",
+        "ko": "에아르누르 왕이 미나스 모르굴로 떠나 돌아오지 않고, 이후 섭정들이 나라를 다스린다",
+        "pt": "O Rei Eärnur cavalga até Minas Morgul e nunca mais volta, deixando o governo aos Regentes",
+        "ru": "Король Эарнур уезжает в Минас Моргул и не возвращается; править остаются наместники",
+        "tr": "Kral Eärnur, Minas Morgul'a at sürer ve bir daha dönmez; yönetim vekilharçlara kalır",
+        "zh": "埃雅努尔王策马前往米那斯魔古尔，一去不返，刚铎从此由宰相统治"
+      }
+    },
+    {
+      "when": "TA 2872",
+      "text": {
+        "en": "The White Tree dies and no seedling can be found, so the bare trunk is left standing",
+        "de": "Der Weiße Baum stirbt, und da sich kein Schössling findet, lässt man den kahlen Stamm stehen",
+        "es": "El Árbol Blanco muere y, al no hallarse ningún retoño, el tronco desnudo se deja en pie",
+        "fr": "L'Arbre Blanc meurt et, faute de trouver un rejeton, on laisse debout son tronc dénudé",
+        "it": "L'Albero Bianco muore e non si trova alcun virgulto: il tronco spoglio viene lasciato in piedi",
+        "ja": "白の木が枯れるが若木は見つからず、葉のない幹が立ったまま残される",
+        "ko": "백색성수가 죽지만 묘목을 찾을 수 없어, 앙상한 고목을 그대로 세워 둔다",
+        "pt": "A Árvore Branca morre e, como não se encontra nenhuma muda, o tronco nu é deixado de pé",
+        "ru": "Белое Древо умирает, а саженца найти не удаётся, и голый ствол оставляют стоять",
+        "tr": "Ak Ağaç ölür; yeni bir fidan bulunamayınca kuru gövdesi yerinde bırakılır",
+        "zh": "白树枯死，幼苗遍寻不得，光秃的树干便留在原处"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Witch-king breaks the Great Gate, but the horns of Rohan draw him away",
+        "de": "Der Hexenkönig zerbricht das Große Tor, doch die Hörner Rohans locken ihn fort",
+        "es": "El Rey Brujo rompe la Gran Puerta, pero los cuernos de Rohan lo obligan a alejarse",
+        "fr": "Le Roi-Sorcier brise la Grande Porte, mais l'appel des cors du Rohan l'en détourne",
+        "it": "Il Re Stregone infrange il Grande Cancello, ma i corni di Rohan lo richiamano altrove",
+        "ja": "魔王が大門を打ち破るが、ローハンの角笛の響きに注意を奪われ、その場を去る",
+        "ko": "마술사왕이 정문을 부수지만, 로한의 뿔나팔 소리에 발길을 돌린다",
+        "pt": "O Rei dos Bruxos arromba o Grande Portão, mas as cornetas de Rohan o atraem para longe",
+        "ru": "Король-чародей разбивает Великие врата, но, заслышав рога Рохана, уходит",
+        "tr": "Cadı Kral, Büyük Kapı'yı kırar ama Rohan'ın boruları onu oradan uzaklaştırır",
+        "zh": "巫王攻破大门，洛汗的号角声却将他引开"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn heals Faramir, Éowyn and Merry, and rumour of a king runs through the city",
+        "de": "Aragorn heilt Faramir, Éowyn und Merry, und in der Stadt verbreitet sich das Gerücht von einem König",
+        "es": "Aragorn cura a Faramir, Éowyn y Merry, y por la ciudad corre el rumor de que hay un rey",
+        "fr": "Aragorn guérit Faramir, Éowyn et Merry, et la rumeur d'un roi parcourt la cité",
+        "it": "Aragorn guarisce Faramir, Éowyn e Merry, e per la città corre voce di un re",
+        "ja": "アラゴルンがファラミア、エオウィン、メリーを癒やし、王が現れたとの噂が都を駆けめぐる",
+        "ko": "아라고른이 파라미르와 에오윈, 메리를 치유하고, 왕이 왔다는 소문이 온 도시에 퍼진다",
+        "pt": "Aragorn cura Faramir, Éowyn e Merry, e o rumor de um rei corre pela cidade",
+        "ru": "Арагорн исцеляет Фарамира, Эовин и Мерри, и по городу разносится слух о короле",
+        "tr": "Aragorn, Faramir'i, Éowyn'i ve Merry'yi iyileştirir; şehirde bir kralın geldiği söylentisi yayılır",
+        "zh": "阿拉贡治愈法拉米尔、伊奥温和梅里，国王到来的传言传遍全城"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn is crowned before the broken gate, and a young White Tree replaces the dead one",
+        "de": "Aragorn wird vor dem zerstörten Tor gekrönt, und ein junger Weißer Baum ersetzt den abgestorbenen",
+        "es": "Aragorn es coronado ante la puerta destruida, y un joven Árbol Blanco sustituye al muerto",
+        "fr": "Aragorn est couronné devant la porte brisée, et un jeune Arbre Blanc remplace l'arbre mort",
+        "it": "Aragorn è incoronato davanti al cancello infranto, e un giovane Albero Bianco sostituisce quello morto",
+        "ja": "アラゴルンが壊れた城門の前で戴冠し、枯れた白の木に代わって若木が植えられる",
+        "ko": "아라고른이 부서진 성문 앞에서 왕관을 쓰고, 어린 백색성수가 죽은 나무를 대신한다",
+        "pt": "Aragorn é coroado diante do portão destruído, e uma jovem Árvore Branca toma o lugar da morta",
+        "ru": "Арагорна коронуют перед разбитыми воротами, а место засохшего Белого Древа занимает молодое",
+        "tr": "Aragorn kırık kapının önünde taç giyer ve ölü ağacın yerini genç bir Ak Ağaç alır",
+        "zh": "阿拉贡在残破的城门前加冕，一株年幼的白树取代了枯死的旧树"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to the dying Boromir at Amon Hen",
+        "de": "zum sterbenden Boromir am Amon Hen",
+        "es": "a Boromir, moribundo, en Amon Hen",
+        "fr": "à Boromir mourant, à Amon Hen",
+        "it": "a Boromir morente, ad Amon Hen",
+        "ja": "瀕死のボロミアへ、アモン・ヘンにて",
+        "ko": "아몬 헨에서 죽어 가는 보로미르에게",
+        "pt": "a Boromir, agonizante em Amon Hen",
+        "ru": "умирающему Боромиру на Амон Хене",
+        "tr": "Amon Hen'de, ölmekte olan Boromir'e",
+        "zh": "在阿蒙汉，对垂死的波洛米尔说"
+      }
+    }
+  ]
+}

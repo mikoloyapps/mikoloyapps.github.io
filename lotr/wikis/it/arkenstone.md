@@ -1,4 +1,4 @@
-![](arkenstone/1.jpg)
+![L'Arkengemma incastonata sopra il trono di re Thrór a Erebor (film)](arkenstone/1.jpg)
 
 > *"splendeva come argento alla luce del fuoco, come acqua al sole"*
 >> \- Thorin, che mormora quasi in sogno nella galleria buia sotto la Montagna, in Lo Hobbit
@@ -23,7 +23,7 @@
 
 ## **Cuore della Montagna**
 
-![](erebor/1.jpg)
+![La Porta Principale di Erebor tra le sue statue gigantesche (film)](erebor/1.jpg)
 
 #### Il Grande Cancello di Erebor, il Regno sotto la Montagna (film)
 
@@ -77,7 +77,7 @@
 # Teoria del Silmaril
 ---
 
-![](silmarils/1.jpg)
+![I tre Silmaril, splendenti della luce dei Due Alberi](silmarils/1.jpg)
 
 #### I tre Silmaril, come li ha immaginati un artista
 

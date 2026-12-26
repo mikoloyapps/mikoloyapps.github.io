@@ -1,4 +1,4 @@
-![](mumakil/1.jpg)
+![Mûmakil mit Kriegstürmen rücken inmitten der Haradrim am Pelennor vor (Film)](mumakil/1.jpg)
 
 > *„Es gibt also Olifanten, und ich habe einen gesehen. Was für ein Leben!“*
 >> \- Samweis Gamdschie nach dem Überfall in Ithilien, in „Die zwei Türme“

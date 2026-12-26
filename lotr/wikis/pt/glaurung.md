@@ -1,4 +1,4 @@
-![](glaurung/1.jpg)
+![Glaurung cospe fogo nos anões na Batalha das Lágrimas Incontáveis](glaurung/1.jpg)
 
 > *"Salve, filho de Húrin. Feliz encontro!"*
 >> \- Glaurung, a Túrin, diante das portas de Nargothrond, em O Silmarillion
@@ -58,7 +58,7 @@
 
 ## **Morte no desfiladeiro**
 
-![](turinTurambar/5.jpg)
+![Túrin jaz desacordado ao lado de Glaurung moribundo, sob o olhar de Níniel](turinTurambar/5.jpg)
 
 #### Glaurung na garganta, com Túrin caído ao lado de sua espada
 

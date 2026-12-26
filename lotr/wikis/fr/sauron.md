@@ -1,4 +1,4 @@
-![](sauron/1.jpg)
+![Sauron surgit des flammes à grands pas, couronné, la masse à la main](sauron/1.jpg)
 
 > *« Alors la convoitise et l'orgueil de Sauron s'accrurent jusqu'à ne plus connaître de bornes, et il résolut de se rendre maître de toutes choses en Terre du Milieu, de détruire les Elfes et de provoquer, s'il le pouvait, la chute de Númenor. Il ne tolérait nulle liberté ni rivalité, et il se proclama Seigneur de la Terre. Il pouvait encore porter un masque et, s'il le souhaitait, tromper ainsi les yeux des Hommes, en leur paraissant sage et beau. Mais il préférait gouverner par la force et la peur, lorsqu'elles pouvaient suffire ; et ceux qui voyaient son ombre s'étendre sur le monde l'appelèrent le Seigneur Ténébreux et le nommèrent l'Ennemi ; et il rassembla de nouveau sous son autorité toutes les créatures mauvaises des jours de Morgoth qui demeuraient sur terre ou sous elle, et les Orques étaient à ses ordres et se multipliaient comme des mouches. »*
 >> \- Le Silmarillion
@@ -14,13 +14,13 @@
 
 ## **Années des Lampes**
 
-![](sauron/18.jpg)
+![Le heaume de Sauron, vu de près (film)](sauron/18.jpg)
 
 <53>Le nom originel de Sauron était **Mairon**. Il était le plus puissant des Maiar du Vala Aulë le Forgeron, et il apprit beaucoup de lui dans les arts de la forge et de l'artisanat, devenant un grand artisan, « puissant dans la science » du peuple d'Aulë. Il figurait parmi les plus puissants des Maiar.
 
 <53>À cette époque, Mairon était tel qu'Eru l'avait créé : bon et exempt de corruption. Sa plus grande vertu était son amour de l'ordre et de la perfection, et son aversion pour tout gaspillage. Toutefois, cela allait aussi s'avérer être la cause de sa chute, car Mairon vit en Melkor la volonté et le pouvoir qui l'aideraient à atteindre ses fins personnelles plus rapidement que s'il les poursuivait seul. Cependant, alors que Melkor voulait contrôler ou détruire la Terre du Milieu elle-même, le désir de Mairon était de dominer l'esprit et la volonté de ses créatures, pour ce qu'il percevait comme leur propre bien. Afin de mener à bien ses merveilleux desseins, Mairon chercha à accroître son pouvoir inné, et ce pouvoir devint avec le temps une fin en soi ; il fut ainsi pris au piège par Melkor, se joignit à ses partisans et devint bientôt son principal agent (tout en restant centré sur lui-même).
 
-![](sauron/0.jpg)
+![Sauron, le Seigneur Ténébreux, en heaume à pointes et armure noire (film)](sauron/0.jpg)
 
 <53>Après s'être allié à Morgoth, Mairon resta en apparence fidèle aux Valar, mais il renseignait secrètement Morgoth sur leurs affaires. Ce n'est que lorsque Morgoth eut établi ses forteresses en Terre du Milieu que Mairon quitta Valinor et déclara ouvertement son allégeance, devenant un ennemi reconnu des Valar.
 
@@ -196,7 +196,7 @@
 
 ---
 
-![](sauron/17.jpg)
+![L'Œil de Sauron, ceint de flammes au sommet de Barad-dûr (film)](sauron/17.jpg)
 
 <53>Le symbole de Sauron était l'Œil de Sauron, surtout après sa réapparition à Dol Guldur, dans la Forêt Noire. Dans Le Seigneur des Anneaux, il est également appelé le Grand Œil, l'Œil de Barad-dûr, l'Œil Rouge, l'Œil sans Paupière et l'Œil Mauvais. Il illustre clairement la nature apparemment omnivoyante et omnisciente du Seigneur Ténébreux, qui découle de sa vaine croyance en sa toute-puissance de roi-dieu.
 

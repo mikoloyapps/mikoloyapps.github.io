@@ -1,4 +1,4 @@
-![](silmarils/1.jpg)
+![As três Silmarils, brilhando com a luz das Duas Árvores](silmarils/1.jpg)
 
 > *"...se eu tiver de quebrá-las, quebrarei meu coração..."*
 >> \- Fëanor, aos Valar, em O Silmarillion
@@ -75,7 +75,7 @@
 
 <53>A Guerra da Ira quebrou o poder de Morgoth e fez submergir a maior parte de Beleriand, a terra onde tudo isso havia acontecido. Eönwë, que comandava o exército dos Valar, retirou da coroa as outras duas Silmarils. Maedhros e Maglor, os únicos irmãos ainda vivos, exigiram-nas, e Eönwë respondeu que os crimes dos dois haviam anulado seu direito. Maglor queria submeter-se a julgamento. Maedhros argumentou que o juramento os prenderia mesmo que os Valar dissessem não; assim, mataram os guardas à noite e levaram uma joia cada um.
 
-![](maglor/1.jpg)
+![Maglor toca harpa à beira-mar, lamentando a perda da Silmaril](maglor/1.jpg)
 
 #### Maglor com sua harpa à beira-mar
 

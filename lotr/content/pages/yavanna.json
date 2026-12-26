@@ -1,0 +1,226 @@
+{
+  "sentence": {
+    "en": "Yavanna sang the Two Trees of Valinor into life, and when they were killed, her song drew from them one last flower and one last fruit: the Moon and the Sun.",
+    "de": "Yavanna sang die Zwei Bäume von Valinor ins Leben, und als diese getötet wurden, entlockte ihnen ihr Gesang eine letzte Blüte und eine letzte Frucht: den Mond und die Sonne.",
+    "es": "Yavanna dio vida con su canto a los Dos Árboles de Valinor y, cuando los mataron, su canción les arrancó una última flor y un último fruto: la Luna y el Sol.",
+    "fr": "Yavanna donna vie par son chant aux Deux Arbres de Valinor et, lorsqu'ils furent tués, son chant en tira une dernière fleur et un dernier fruit : la Lune et le Soleil.",
+    "it": "Yavanna cantò e i Due Alberi di Valinor presero vita; quando furono uccisi, il suo canto ne trasse un ultimo fiore e un ultimo frutto: la Luna e il Sole.",
+    "ja": "ヤヴァンナの歌はヴァリノールの二つの木に命を与え、木々が枯らされた時には、最後の一輪の花と最後の一つの果実、すなわち月と太陽をそこから生み出した。",
+    "ko": "야반나는 노래로 발리노르의 두 나무에 생명을 주었고, 나무들이 죽임을 당하자 다시 노래로 마지막 꽃과 마지막 열매를 하나씩 얻어 냈으니, 그것이 달과 해다.",
+    "pt": "Yavanna deu vida com seu canto às Duas Árvores de Valinor; quando foram mortas, sua canção tirou delas uma última flor e um último fruto: a Lua e o Sol.",
+    "ru": "Песнь Йаванны пробудила к жизни Два Древа Валинора, а когда их погубили, исторгла из них последний цветок и последний плод — Луну и Солнце.",
+    "tr": "Yavanna, Valinor'un İki Ağacı'na şarkısıyla can vermiş, ağaçlar öldürüldüğünde de ezgisiyle onlardan son bir çiçek ve son bir meyve almıştır: Ay ve Güneş.",
+    "zh": "雅凡娜用歌声唤来了维林诺的双圣树；双圣树遇害后，她又以歌声从中唤出最后一朵花与最后一枚果实，那便是月亮和太阳。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "One of the Valar",
+        "de": "Eine der Valar",
+        "es": "Una de los Valar",
+        "fr": "Une des Valar",
+        "it": "Una dei Valar",
+        "ja": "ヴァラールの一員",
+        "ko": "발라",
+        "pt": "Vala",
+        "ru": "Одна из валар",
+        "tr": "Valar'dan biri",
+        "zh": "维拉"
+      }
+    },
+    {
+      "label": "made",
+      "wiki": "twoTreesOfValinor"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Aulë, the smith of the Valar",
+        "de": "Aule, der Schmied der Valar",
+        "es": "Aulë, el herrero de los Valar",
+        "fr": "Aulë, le forgeron des Valar",
+        "it": "Aulë, il fabbro dei Valar",
+        "ja": "ヴァラールの鍛冶アウレ",
+        "ko": "발라들의 대장장이 아울레",
+        "pt": "Aulë, o ferreiro dos Valar",
+        "ru": "Аулэ, кузнец валар",
+        "tr": "Aulë, Valar'ın demircisi",
+        "zh": "奥力，维拉中的工匠"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Her plea that gave the trees the Ents",
+        "de": "Fürsprache, die den Bäumen die Ents gab",
+        "es": "El ruego que dio los Ents a los árboles",
+        "fr": "Sa prière qui valut les Ents aux arbres",
+        "it": "La supplica che donò gli Ent agli alberi",
+        "ja": "木々にエントをもたらした嘆願",
+        "ko": "나무에게 엔트를 안겨 준 간청",
+        "pt": "O apelo que deu os Ents às árvores",
+        "ru": "Мольба, подарившая деревьям энтов",
+        "tr": "Ağaçlara entleri kazandıran yakarışı",
+        "zh": "为树木请命，使其得到恩特守护"
+      },
+      "wiki": "ents"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Kementári, Queen of the Earth",
+        "de": "Kementári, Königin der Erde",
+        "es": "Kementári, Reina de la Tierra",
+        "fr": "Kementári, Reine de la Terre",
+        "it": "Kementári, Regina della Terra",
+        "ja": "ケメンターリ、大地の女王",
+        "ko": "케멘타리, 대지의 여왕",
+        "pt": "Kementári, Rainha da Terra",
+        "ru": "Кементари, Королева Земли",
+        "tr": "Kementári, Yeryüzünün Kraliçesi",
+        "zh": "凯门塔瑞，大地之后"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Yavanna's first seeds sprout in the unbroken light of Aulë's two great Lamps",
+        "de": "Yavannas erste Samen keimen im ununterbrochenen Licht von Aules zwei großen Lampen",
+        "es": "Las primeras semillas de Yavanna brotan bajo la luz perpetua de las dos grandes Lámparas de Aulë",
+        "fr": "Les premières graines de Yavanna germent à la lumière continue des deux grandes Lampes d'Aulë",
+        "it": "I primi semi di Yavanna germogliano nella luce ininterrotta delle due grandi Lampade di Aulë",
+        "ja": "アウレの造った二つの大いなる灯火の絶えざる光のもと、ヤヴァンナの最初の種子が芽吹く",
+        "ko": "아울레가 만든 거대한 두 등불의 꺼지지 않는 빛 속에서 야반나의 첫 씨앗들이 싹튼다",
+        "pt": "As primeiras sementes de Yavanna brotam à luz contínua das duas grandes Lamparinas de Aulë",
+        "ru": "Первые семена Йаванны прорастают в немеркнущем свете двух великих Светильников Аулэ",
+        "tr": "Yavanna'nın ilk tohumları, Aulë'nin iki büyük Lambası'nın kesintisiz ışığında filizlenir",
+        "zh": "在奥力所造两盏巨灯的不灭光辉中，雅凡娜最初播下的种子破土发芽"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor throws down the Lamps and ends the Spring of Arda",
+        "de": "Melkor stürzt die Lampen um und beendet den Frühling Ardas",
+        "es": "Melkor derriba las Lámparas y pone fin a la Primavera de Arda",
+        "fr": "Melkor jette à bas les Lampes et met fin au Printemps d'Arda",
+        "it": "Melkor abbatte le Lampade e pone fine alla Primavera di Arda",
+        "ja": "メルコールが灯火を打ち倒し、アルダの春を終わらせる",
+        "ko": "멜코르가 등불을 무너뜨려 아르다의 봄을 끝낸다",
+        "pt": "Melkor derruba as Lamparinas e põe fim à Primavera de Arda",
+        "ru": "Мелькор низвергает Светильники, и Весне Арды приходит конец",
+        "tr": "Melkor Lambaları yere yıkar ve Arda'nın Baharı'nı sona erdirir",
+        "zh": "米尔寇推倒巨灯，阿尔达之春就此终结"
+      }
+    },
+    {
+      "text": {
+        "en": "Yavanna sings the Two Trees into life on the green mound of Ezellohar",
+        "de": "Yavanna singt auf dem grünen Hügel Ezellohar die Zwei Bäume ins Leben",
+        "es": "Yavanna da vida con su canto a los Dos Árboles en el verde montículo de Ezellohar",
+        "fr": "Yavanna fait naître par son chant les Deux Arbres sur le tertre vert d'Ezellohar",
+        "it": "Con il suo canto Yavanna dà vita ai Due Alberi sul verde poggio di Ezellohar",
+        "ja": "ヤヴァンナが緑の丘エゼルロハールで歌い、二つの木に命を与える",
+        "ko": "야반나가 푸른 언덕 에젤로하르에서 노래로 두 나무를 틔워 낸다",
+        "pt": "Na colina verde de Ezellohar, o canto de Yavanna dá vida às Duas Árvores",
+        "ru": "На зелёном холме Эзеллохар Йаванна песней пробуждает к жизни Два Древа",
+        "tr": "Yavanna, yeşil Ezellohar tepeciğinde İki Ağaç'a şarkısıyla can verir",
+        "zh": "雅凡娜在埃泽洛哈尔的青翠山丘上歌唱，双圣树应声而生"
+      }
+    },
+    {
+      "text": {
+        "en": "Yavanna pleads for her plants, and Manwë promises her the Shepherds of the Trees",
+        "de": "Yavanna bittet für ihre Pflanzen, und Manwe verspricht ihr die Hirten der Bäume",
+        "es": "Yavanna intercede por sus plantas, y Manwë le promete los Pastores de Árboles",
+        "fr": "Yavanna plaide pour ses plantes, et Manwë lui promet les Bergers des Arbres",
+        "it": "Yavanna perora la causa delle sue piante, e Manwë le promette i Pastori degli Alberi",
+        "ja": "ヤヴァンナが草木のために嘆願し、マンウェが木々の牧者を約束する",
+        "ko": "야반나가 자신의 식물들을 위해 간청하자, 만웨가 나무의 목자를 약속한다",
+        "pt": "Yavanna intercede por suas plantas, e Manwë lhe promete os Pastores das Árvores",
+        "ru": "Йаванна просит за свои растения, и Манвэ обещает ей пастырей деревьев",
+        "tr": "Yavanna bitkileri için yakarır, Manwë de ona ağaç çobanlarını vaat eder",
+        "zh": "雅凡娜为她的草木求情，曼威许诺赐下树木的牧人"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor and Ungoliant kill the Two Trees, and Fëanor refuses the Silmarils that could revive them",
+        "de": "Melkor und Ungolianth töten die Zwei Bäume, und Feanor verweigert die Silmaril, die sie neu beleben könnten",
+        "es": "Melkor y Ungoliant matan a los Dos Árboles, y Fëanor niega los Silmarils que podrían revivirlos",
+        "fr": "Melkor et Ungoliant tuent les Deux Arbres, et Fëanor refuse les Silmarils qui pourraient les ranimer",
+        "it": "Melkor e Ungoliant uccidono i Due Alberi, e Fëanor nega i Silmaril che potrebbero ridare loro vita",
+        "ja": "メルコールとウンゴリアントが二つの木を枯らし、フェアノールは木を蘇らせうるシルマリルの提供を拒む",
+        "ko": "멜코르와 웅골리안트가 두 나무를 죽이고, 페아노르는 나무를 되살릴 실마릴들을 내놓지 않는다",
+        "pt": "Melkor e Ungoliant matam as Duas Árvores, e Fëanor nega as Silmarils que poderiam reavivá-las",
+        "ru": "Мелькор и Унголиант губят Два Древа, а Феанор отказывается отдать Сильмариллы, способные их оживить",
+        "tr": "Melkor ile Ungoliant İki Ağaç'ı öldürür; Fëanor onları diriltebilecek Silmarilleri vermeyi reddeder",
+        "zh": "米尔寇与乌苟立安特害死双圣树，费艾诺拒绝交出能使其复生的精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Yavanna sings alone until the dying Trees bear a last silver flower and a last golden fruit",
+        "de": "Yavanna singt allein, bis die Bäume sterbend eine letzte silberne Blüte und eine letzte goldene Frucht tragen",
+        "es": "Yavanna canta sola hasta que los Árboles moribundos dan una última flor de plata y un último fruto de oro",
+        "fr": "Yavanna chante seule jusqu'à tirer des Arbres mourants une dernière fleur d'argent et un dernier fruit d'or",
+        "it": "Yavanna canta sola finché gli Alberi morenti non danno un ultimo fiore d'argento e un ultimo frutto d'oro",
+        "ja": "ヤヴァンナが独り歌い続け、枯れゆく二つの木がついに最後の銀の花と最後の金の果実をつける",
+        "ko": "야반나가 홀로 노래한 끝에, 죽어 가는 나무들이 마지막 은빛 꽃과 마지막 금빛 열매를 맺는다",
+        "pt": "Yavanna canta sozinha até as Árvores moribundas darem uma última flor de prata e um último fruto de ouro",
+        "ru": "Йаванна поёт одна, пока умирающие Древа не приносят последний серебряный цветок и последний золотой плод",
+        "tr": "Yavanna, ölmekte olan Ağaçlar son bir gümüş çiçek ve son bir altın meyve verene dek tek başına şarkı söyler",
+        "zh": "雅凡娜独自歌唱，直到垂死的双圣树结出最后一朵银花和最后一枚金果"
+      }
+    },
+    {
+      "text": {
+        "en": "Aulë builds vessels for the flower and the fruit, and they cross the sky as Moon and Sun",
+        "de": "Aule baut Gefäße für Blüte und Frucht, die nun als Mond und Sonne über den Himmel ziehen",
+        "es": "Aulë construye naves para la flor y el fruto, que cruzan el cielo como la Luna y el Sol",
+        "fr": "Aulë façonne des vaisseaux pour la fleur et le fruit, qui parcourent le ciel, devenus Lune et Soleil",
+        "it": "Aulë costruisce vascelli per il fiore e il frutto, che solcano il cielo come Luna e Sole",
+        "ja": "アウレが花と果実を収める器を造り、それらは月と太陽となって空を渡る",
+        "ko": "아울레가 꽃과 열매를 실을 배를 만들고, 둘은 달과 해가 되어 하늘을 가로지른다",
+        "pt": "Aulë constrói naves para a flor e o fruto, que cruzam o céu como a Lua e o Sol",
+        "ru": "Аулэ создаёт сосуды для цветка и плода, и те плывут по небу Луной и Солнцем",
+        "tr": "Aulë çiçek ile meyve için tekneler yapar; bunlar Ay ve Güneş olarak gökyüzünü aşar",
+        "zh": "奥力为花与果打造容器，它们化作月亮与太阳，横越天空"
+      }
+    },
+    {
+      "text": {
+        "en": "Yavanna begs Saruman to take Radagast along on the mission against Sauron",
+        "de": "Yavanna bittet Saruman inständig, Radagast auf die Mission gegen Sauron mitzunehmen",
+        "es": "Yavanna ruega a Saruman que lleve consigo a Radagast en la misión contra Sauron",
+        "fr": "Yavanna prie Saroumane d'emmener Radagast dans la mission contre Sauron",
+        "it": "Yavanna prega Saruman di portare con sé Radagast nella missione contro Sauron",
+        "ja": "ヤヴァンナがサルマンに、サウロンに対抗する使命の旅にラダガストを伴うよう懇願する",
+        "ko": "야반나가 사우론에 맞서는 임무에 라다가스트를 데려가 달라고 사루만에게 간청한다",
+        "pt": "Yavanna implora a Saruman que leve Radagast consigo na missão contra Sauron",
+        "ru": "Йаванна умоляет Сарумана взять с собой Радагаста, отправляясь на борьбу с Сауроном",
+        "tr": "Yavanna, Sauron'a karşı çıkılan görevde Radagast'ı da yanına alması için Saruman'a yalvarır",
+        "zh": "雅凡娜恳请萨茹曼带上拉达加斯特，同去执行对抗索隆的使命"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "yavanna",
+      "occasion": {
+        "en": "to Manwë in Valinor, after Aulë has told her about the Dwarves",
+        "de": "zu Manwe in Valinor, nachdem Aule ihr von den Zwergen erzählt hat",
+        "es": "a Manwë en Valinor, después de que Aulë le haya hablado de los Enanos",
+        "fr": "à Manwë, en Valinor, après qu'Aulë lui a parlé des Nains",
+        "it": "a Manwë, a Valinor, dopo che Aulë le ha parlato dei Nani",
+        "ja": "アウレからドワーフのことを聞いた後、ヴァリノールでマンウェに",
+        "ko": "발리노르에서 아울레에게 난쟁이 이야기를 들은 뒤, 만웨에게",
+        "pt": "a Manwë, em Valinor, depois de ouvir de Aulë sobre os anões",
+        "ru": "Манвэ в Валиноре, после того как Аулэ рассказал ей о гномах",
+        "tr": "Valinor'da Manwë'ye, Aulë'den cüceleri öğrendikten sonra",
+        "zh": "在维林诺对曼威，奥力将矮人之事告诉她之后"
+      }
+    }
+  ]
+}

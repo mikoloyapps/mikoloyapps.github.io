@@ -1,4 +1,4 @@
-![](pippin/1.jpg)
+![Pippin y Merry, codo con codo, con sus capas élficas (película)](pippin/1.jpg)
 
 > *"No, mi corazón no quiere desesperar todavía."*
 >> \- Pippin, a Beregond en Minas Tirith, en El retorno del Rey
@@ -50,7 +50,7 @@
 
 <53>Desde una ventana de Orthanc, Gríma, el sirviente de Saruman, arrojó una pesada esfera de cristal. Pippin la recogió, y Gandalf se apresuró a quitársela. Era un palantír, una de las piedras videntes de los antiguos reyes, y Pippin, que la había tocado, ya no pudo hallar sosiego. Aquella noche, en el campamento, se la quitó con cuidado al mago dormido, dejó en su lugar una piedra corriente y miró.
 
-![](pippin/5.jpg)
+![Saruman tiende la mano sobre el palantír, donde arde el Ojo de Sauron (película)](pippin/5.jpg)
 
 #### El palantír de Orthanc, la piedra en la que miró Pippin (película)
 

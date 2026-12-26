@@ -1,4 +1,4 @@
-![](nazgul/1.jpg)
+![Kukuletalı, pelerinli Nazgûller, dönen sislerin içinde kılıçlarını çekmiş](nazgul/1.jpg)
 
 > *"Dokuz tanesini ölümlü insanlara, gururlu ve yüce olanlara verdi ve böylece onları tuzağına düşürdü. Çok uzun zaman önce Tek'in egemenliği altına girdiler ve Yüzüktayfları oldular; onun büyük Gölge'sinin altındaki gölgeler, onun en korkunç hizmetkârları. Çok uzun zaman önce. Dokuzlar ortalıkta gezineli nice yıllar oldu. Yine de kim bilir? Gölge bir kez daha büyürken onlar da yeniden yürüyebilir."*
 >> \- Gandalf, Frodo'ya Nazgûlleri anlatırken
@@ -18,7 +18,7 @@
 
 <53>Dokuzlardan yalnızca ikisinin adı verilmiştir: Angmar'ın Cadı Kralı ve Doğulu Khamûl.
 
-![](nazgul/3.jpg)
+![Kukuletalı bir Yüzüktayfı, zırhlı eliyle kılıcını kaldırıyor (film)](nazgul/3.jpg)
 
 <53>Dokuzlar ilk olarak İkinci Çağ'ın 2251 yılı civarında görüldü ve kısa sürede Sauron'un başlıca hizmetkârları oldular. Büyük güçlerine ve Sauron'un iradesinin araçları olarak sahip oldukları konuma rağmen, İkinci Çağ'daki faaliyetleri hakkında pek bir şey bilinmemektedir. Sauron'un İ.Ç. 3441'de Son İttifak Savaşı'ndaki düşüşünden sonra geçici olarak dağıldılar. Tek Yüzük'ü yitiren Sauron gibi onlar da artık fiziksel biçimlerini koruyamasalar da, Yüzük var olduğu sürece hem Nazgûller hem de Sauron varlıklarını sürdürebildiler.
 

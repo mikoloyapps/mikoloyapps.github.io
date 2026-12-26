@@ -1,4 +1,4 @@
-![](pippin/5.jpg)
+![Saruman hält die Hand über den Palantír, in dem das Auge Saurons lodert (Film)](pippin/5.jpg)
 
 > *„Die Sehenden Steine lügen nicht ...“*
 >> \- Gandalf zu den Heerführern des Westens in der „Rückkehr des Königs“
@@ -49,7 +49,7 @@
 
 <53>Ein Stein kann ferne Orte zeigen und auch Szenen aus ferner Vergangenheit. Mauern und Berge halten ihn nicht auf, Dunkelheit hingegen schon, denn er bringt kein eigenes Licht mit. Die kleineren Steine müssen richtig herum stehen, und jede Seite blickt nur in eine Richtung, sodass ein Betrachter, der nach Osten sehen will, auf der Westseite sitzen muss. Ein starker Wille kann ein einzelnes Detail näher heranholen, doch die Anstrengung zehrt an den Kräften.
 
-![](saruman/1.jpg)
+![Saruman hält auf der Spitze des Orthanc den Palantír empor (Film)](saruman/1.jpg)
 
 #### Saruman mit dem Palantír von Orthanc (Film)
 
@@ -66,7 +66,7 @@
 
 <53>Am 5. März 3019 D. Z. schleuderte Schlangenzunge, Sarumans Diener, den Stein vom Turm. Er verfehlte sowohl Gandalf als auch Saruman, und Aragorn vermutete, der Werfer habe sich nicht entscheiden können, wen von beiden er mehr hasste. Pippin hob den Stein auf und konnte fortan an nichts anderes mehr denken. Im Lager unterhalb des Dol Baran tauschte er ihn, während Gandalf schlief, gegen einen gewöhnlichen Gesteinsbrocken aus, beugte sich über die Kugel und fand Sauron. Auf die Frage, wer er sei, antwortete er nur, er sei ein Hobbit.
 
-![](pippin/1.jpg)
+![Pippin und Merry Seite an Seite in ihren elbischen Mänteln (Film)](pippin/1.jpg)
 
 #### Merry und Pippin in Isengart, wo Pippin den Stein findet (Film)
 

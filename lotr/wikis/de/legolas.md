@@ -1,4 +1,4 @@
-![](legolas/1.jpg)
+![Legolas spannt im Kampf seinen Bogen (Film)](legolas/1.jpg)
 
 > *„Nein, die Zeit verweilt niemals, aber Veränderung und Wachstum sind nicht in allen Dingen und an allen Orten gleich. Für die Elben bewegt sich die Welt, und sie bewegt sich sowohl sehr schnell als auch sehr langsam.“*
 >> \- Legolas, im Gespräch mit Frodo in „Die Gefährten“

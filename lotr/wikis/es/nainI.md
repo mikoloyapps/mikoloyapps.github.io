@@ -1,4 +1,4 @@
-![](nainI/0.jpg)
+![Un rey enano alza el hacha al frente de su hueste](nainI/0.jpg)
 
 <53>**Náin I** era hijo de Durin VI y sucedió a su padre como rey de Khazad-dûm.
 

@@ -1,4 +1,4 @@
-![](dainII/1.jpg)
+![Dáin Pied d'Acier coiffé de la couronne d'Erebor (film)](dainII/1.jpg)
 
 > *« Le temps de ma réflexion n'appartient qu'à moi. »*
 >> \- Dáin, au messager de Sauron, dans La Communauté de l'Anneau

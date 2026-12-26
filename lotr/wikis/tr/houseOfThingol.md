@@ -1,4 +1,4 @@
-![](houseOfThingol/1.jpg)
+![Kral Thingol, kanatlı ay sancakları altında Doriath ordusuyla at sürüyor](houseOfThingol/1.jpg)
 
 <53>**Thingol Hanedanı**, Sindar Elflerinin soylu bir hanedanıydı. Thingol Hanedanı, A.Y. 1152'den B.Ç. 506'ya ve İkinci Akraba Kıyımı'na dek yaklaşık dört bin yıl boyunca Doriath krallığını yönetti.
 

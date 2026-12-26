@@ -1,4 +1,4 @@
-![](daeron/1.jpg)
+![Der Spielmann Daeron spielt Flöte, mit Farnen und Blumen bekränzt](daeron/1.jpg)
 
 <53>**Daeron** war ein Elb der Sindar aus Doriath und König Thingols Gelehrter und Spielmann. Aufgrund seiner Liebe zu Lúthien war er eifersüchtig auf Beren Erchamion und spielte eine Schlüsselrolle, als die Liebe der beiden an Thingol verraten wurde.
 

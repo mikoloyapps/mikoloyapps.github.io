@@ -1,4 +1,4 @@
-![](armyOfTheDead/1.jpg)
+![Aragorn stürmt in die Schlacht, hinter ihm das Heer der Toten (Film)](armyOfTheDead/1.jpg)
 
 > *„Die Toten brauchten keine andere Waffe mehr als die Furcht.“*
 >> \- Gimli zu Merry und Pippin in „Die Rückkehr des Königs“

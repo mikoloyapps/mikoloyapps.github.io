@@ -1,4 +1,4 @@
-![](gondor/12.jpg)
+![Gandalf cruza los campos hacia Minas Tirith a lomos de Sombragrís (película)](gondor/12.jpg)
 
 > *"No permitiré que caiga la Ciudad Blanca, ni que nuestro pueblo sucumba."*
 >> \- Aragorn, al moribundo Boromir, en La Comunidad del Anillo (película)

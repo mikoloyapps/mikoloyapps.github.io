@@ -1,4 +1,4 @@
-![](pippin/1.jpg)
+![Pippin and Merry side by side in their Elven-cloaks (film)](pippin/1.jpg)
 
 > *"No, my heart will not yet despair."*
 >> \- Pippin, to Beregond in Minas Tirith, in The Return of the King
@@ -50,7 +50,7 @@
 
 <53>From a window of Orthanc, Saruman's servant Gríma hurled down a heavy crystal globe. Pippin picked it up, and Gandalf quickly took it from him. It was a palantír, one of the seeing-stones of the old kings, and having touched it he could not rest. That night in camp he eased it away from the sleeping wizard, left an ordinary stone in its place, and looked.
 
-![](pippin/5.jpg)
+![Saruman reaches over the palantír as the Eye of Sauron burns in it (film)](pippin/5.jpg)
 
 #### The palantír of Orthanc, the stone Pippin looked into (film)
 

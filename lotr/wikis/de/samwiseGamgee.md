@@ -1,4 +1,4 @@
-![](samwiseGamgee/1.jpg)
+![Samweis Gamdschie mit Blumen vor der gelben Tür einer Hobbithöhle (Film)](samwiseGamgee/1.jpg)
 
 > *„Ich weiß, dass wir einen sehr langen Weg gehen werden, in die Dunkelheit; aber ich weiß, dass ich nicht umkehren kann. Es geht mir jetzt nicht darum, Elben zu sehen, oder Drachen, oder Berge – ich weiß nicht recht, was ich will: aber ich habe noch etwas zu tun, bevor es zu Ende ist, und es liegt vor mir, nicht im Auenland.“*
 >> \- Die Gefährten
@@ -13,7 +13,7 @@
 
 ## **Frühes Leben**
 
-![](samwiseGamgee/2.jpg)
+![Sam auf der Fahrt, in seinem Elbenmantel zwischen felsigen Hügeln (Film)](samwiseGamgee/2.jpg)
 
 <53>Sam war der jüngste Sohn von Hamfast und Bell Gamdschie und hatte viele Brüder und Schwestern. Der gelernte Gärtner schien ein einfacher Hobbit zu sein, der schlicht und geradeheraus sprach. Doch seine Liebe zu den Elben, seine dichterische Begabung und sein Glaube, dass die Welt größere Wunder barg, als den meisten Hobbits bewusst war (all dies gefördert durch seinen Lehrer Bilbo Beutlin), hoben ihn von Anfang an von den anderen ab. Es war Sam, der (in J.R.R. Tolkiens Romanen) als Erster das Thema der Elben einführte, die von Mittelerde fortsegeln – eine leise Vorausdeutung auf Bilbos und Frodos letzte Reise von den Grauen Anfurten über das Meer. Er lebte mit seinem Vater Hamfast Gamdschie, gemeinhin „der Ohm“ genannt, am Beutelhaldenweg im Auenland, nahe bei Beutelsend. Er hatte fünf Geschwister: Hamson, Halfred, Daisy, Maie und Ringelblume.
 

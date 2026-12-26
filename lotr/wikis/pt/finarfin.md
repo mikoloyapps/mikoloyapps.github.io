@@ -1,4 +1,4 @@
-![](finarfin/1.jpg)
+![Finarfin ajoelhado na neve ao lado de um montículo verde](finarfin/1.jpg)
 
 <53>**Finarfin** era um elfo noldorin de Valinor.
 

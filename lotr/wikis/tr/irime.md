@@ -1,4 +1,4 @@
-![](irime/1.jpg)
+![Noldor Valinor'dan ayrılırken bir veda](irime/1.jpg)
 
 <53>**Írimë**, Noldor'un Yüce Kralı Finwë ile Indis'in küçük kızı olan bir Noldorin Elfiydi; Fingolfin, Finarfin ve Findis'in kız kardeşi, Fëanor'un ise üvey kız kardeşiydi.
 

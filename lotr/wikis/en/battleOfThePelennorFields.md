@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![The Rohirrim charge the Orcs besieging Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"Arise, arise, Riders of Théoden! Fell deeds awake: fire and slaughter!"*
 >> \- Théoden, to the Rohirrim before their charge, in The Return of the King

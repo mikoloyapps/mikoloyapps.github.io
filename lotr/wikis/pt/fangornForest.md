@@ -1,4 +1,4 @@
-![](fangornForest/1.jpg)
+![Dois vultos de manto junto a um riacho rochoso sob as velhas árvores de Fangorn](fangornForest/1.jpg)
 
 > *"É antiga e cheia de lembranças."*
 >> \- Legolas, a Aragorn e Gimli, na orla da floresta, em As Duas Torres
@@ -99,7 +99,7 @@
 
 <53>A maior mudança diz respeito à decisão de ir à guerra. No filme, o Entebate resolve ficar de fora, e Pippin convence Barbárvore a levá-los por um caminho que passa por Isengard, onde o Ent encontra um campo de tocos e ruge chamando seu povo. Os Ents de Tolkien sabem da derrubada e chegam à decisão por conta própria. O filme ganha uma reviravolta repentina; o livro mostra criaturas lentas que nada consegue deter depois que se decidem.
 
-![](treebeard/1.jpg)
+![Barbárvore em Isengard (filme)](treebeard/1.jpg)
 
 #### Barbárvore, o mais velho dos Ents (filme)
 

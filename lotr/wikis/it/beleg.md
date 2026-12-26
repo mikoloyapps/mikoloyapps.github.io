@@ -1,4 +1,4 @@
-![](beleg/1.jpg)
+![Beleg Arcoforte tende l'arco nel bosco, con uno scoiattolo sul braccio](beleg/1.jpg)
 
 <53>**Beleg**, noto anche come **Beleg Cúthalion** o **Beleg Arcoforte** per la sua abilità con l'arco, era un Elfo Sindar che servì nell'esercito di Re Elu Thingol del Doriath come Capo dei Guardiani dei Confini e fu uno dei principali compagni di Túrin Turambar.
 

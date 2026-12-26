@@ -1,4 +1,4 @@
-![](ungoliant/1.jpg)
+![Ungoliant se alza sobre Morgoth, que sostiene en alto los brillantes Silmarils](ungoliant/1.jpg)
 
 > *"Te daré todo lo que tu codicia pueda pedir. Sí, con ambas manos."*
 >> \- Melkor, a Ungoliant en Avathar, en El Silmarillion

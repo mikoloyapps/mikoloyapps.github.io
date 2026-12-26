@@ -1,4 +1,4 @@
-![](helmsDeep/1.jpg)
+![Ein einzelner Reiter blickt über das Tal zur Hornburg (Film)](helmsDeep/1.jpg)
 
 > *„Hier ist guter Fels. Dieses Land hat starke Knochen.“*
 >> \- Gimli zu Legolas auf dem Klammwall, in „Die zwei Türme“

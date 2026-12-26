@@ -1,4 +1,4 @@
-![](dragons/6.jpg)
+![Smaug, Göl Kasabası'nı havadan ateşe veriyor (film)](dragons/6.jpg)
 
 > *"Dilediğim yerde öldürürüm ve kimse karşı koymaya cesaret edemez."*
 >> \- Smaug, Yalnız Dağ'ın içinde Bilbo'ya, Hobbit

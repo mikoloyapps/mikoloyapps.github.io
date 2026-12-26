@@ -1,4 +1,4 @@
-![](elves/1.jpg)
+![Valfenda, o refúgio élfico entre as cachoeiras de seu vale escondido](elves/1.jpg)
 
 <53>Os **elfos** foram os primeiros e mais velhos dos Filhos de Ilúvatar, considerados os mais belos e sábios entre as raças terrenas de Arda. Eles chamavam a si mesmos de **Quendi**, em referência ao fato de que, quando foram criados, eram os únicos seres vivos dotados de fala de que tinham conhecimento.
 

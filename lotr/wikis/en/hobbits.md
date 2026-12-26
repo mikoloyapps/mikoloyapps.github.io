@@ -1,4 +1,4 @@
-![](hobbits/1.jpg)
+![The four hobbits in Moria as Frodo's sword Sting glows blue (film)](hobbits/1.jpg)
 
 > *"Hobbits really are amazing creatures, as I have said before."*
 >> \- Gandalf, to Frodo at Bag End, in The Fellowship of the Ring
@@ -24,7 +24,7 @@
 
 ## **A country of their own**
 
-![](theShire/1.jpg)
+![The Hill at Hobbiton, with Bag End beneath the tree at the top (film set)](theShire/1.jpg)
 
 #### Green hills and round doors in Hobbiton
 

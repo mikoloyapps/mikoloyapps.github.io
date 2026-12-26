@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![야습 중 사다리로 협곡 성벽을 오르는 우루크하이 (영화)](battleOfTheHornburg/1.jpg)
 
 > *"그래도 새벽은 언제나 인간의 희망이오."*
 >> \- 아라고른이 전투 중 감링에게 한 말, 『두 개의 탑』

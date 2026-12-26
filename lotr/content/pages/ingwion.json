@@ -1,0 +1,141 @@
+{
+  "sentence": {
+    "en": "Ingwion, son of the High King of the Elves, left the light of Valinor for the War of Wrath and captured Eglarest in its first battle.",
+    "de": "Ingwion, der Sohn des Hochkönigs der Elben, verließ das Licht Valinors, um in den Krieg des Zorns zu ziehen, und nahm in dessen erster Schlacht Eglarest ein.",
+    "es": "Ingwion, hijo del Rey Supremo de los Elfos, dejó la luz de Valinor para acudir a la Guerra de la Cólera y tomó Eglarest en la primera batalla.",
+    "fr": "Fils du Haut Roi des Elfes, Ingwion quitta la lumière de Valinor pour la Guerre de la Colère et s'empara d'Eglarest dès la première bataille.",
+    "it": "Ingwion, figlio del Re Supremo degli Elfi, lasciò la luce di Valinor per la Guerra d'Ira e conquistò Eglarest nella prima battaglia del conflitto.",
+    "ja": "エルフの上級王の息子イングウィオンは、怒りの戦いに加わるべくヴァリノールの光をあとにし、その緒戦でエグラレストを攻め取った。",
+    "ko": "요정의 대왕의 아들 잉귀온은 발리노르의 빛을 뒤로하고 분노의 전쟁에 나서, 그 첫 번째 전투에서 에글라레스트를 점령했다.",
+    "pt": "Ingwion, filho do Alto Rei dos Elfos, deixou a luz de Valinor para lutar na Guerra da Ira e tomou Eglarest logo na primeira batalha.",
+    "ru": "Ингвион, сын Верховного короля эльфов, покинул светлый Валинор ради Войны Гнева и в первой же её битве взял Эгларест.",
+    "tr": "Elflerin Yüce Kralı'nın oğlu Ingwion, Gazap Savaşı için Valinor'un ışığını ardında bıraktı ve savaşın ilk muharebesinde Eglarest'i ele geçirdi.",
+    "zh": "英格威安是精灵至高王之子，他离开维林诺的光明，投身愤怒之战，并在首场战斗中攻占了埃格拉瑞斯特。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "ingwe"
+    },
+    {
+      "label": "people",
+      "wiki": "vanyar"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Capturing Eglarest in the War of Wrath",
+        "de": "Einnahme Eglarests im Krieg des Zorns",
+        "es": "Tomar Eglarest en la Guerra de la Cólera",
+        "fr": "Prise d'Eglarest (Guerre de la Colère)",
+        "it": "La presa di Eglarest nella Guerra d'Ira",
+        "ja": "怒りの戦いでのエグラレスト攻略",
+        "ko": "분노의 전쟁에서 에글라레스트 점령",
+        "pt": "Tomada de Eglarest na Guerra da Ira",
+        "ru": "Взятие Эглареста в Войне Гнева",
+        "tr": "Gazap Savaşı'nda Eglarest'i alması",
+        "zh": "在愤怒之战中攻占埃格拉瑞斯特"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "At the foot of Taniquetil in Valinor",
+        "de": "Valinor, am Fuß des Taniquetil",
+        "es": "Al pie del Taniquetil, en Valinor",
+        "fr": "Au pied du Taniquetil, en Valinor",
+        "it": "Ai piedi del Taniquetil, a Valinor",
+        "ja": "ヴァリノールのタニクウェティル山麓",
+        "ko": "발리노르의 타니퀘틸 기슭",
+        "pt": "Sopé de Taniquetil, em Valinor",
+        "ru": "Подножие Таникветиля в Валиноре",
+        "tr": "Valinor'da Taniquetil'in etekleri",
+        "zh": "维林诺的塔尼魁提尔山脚下"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "born",
+      "wiki": "cuivienen"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Ingwion is born in Cuiviénen, the son of Ingwë",
+        "de": "Ingwion wird als Sohn Ingwes in Cuiviénen geboren",
+        "es": "Ingwion, hijo de Ingwë, nace en Cuiviénen",
+        "fr": "Ingwion, fils d'Ingwë, naît à Cuiviénen",
+        "it": "Ingwion, figlio di Ingwë, nasce a Cuiviénen",
+        "ja": "イングウェの息子イングウィオンがクイヴィエーネンで生まれる",
+        "ko": "잉귀온이 쿠이비에넨에서 잉궤의 아들로 태어난다",
+        "pt": "Ingwion, filho de Ingwë, nasce em Cuiviénen",
+        "ru": "В Куивиэнене рождается Ингвион, сын Ингвэ",
+        "tr": "Ingwë'nin oğlu Ingwion, Cuiviénen'de doğar",
+        "zh": "英格威之子英格威安生于奎维耶能"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwion and his kindred come to Aman and dwell at first in Tirion",
+        "de": "Ingwion und sein Stamm gelangen nach Aman und wohnen zunächst in Tirion",
+        "es": "Ingwion y los suyos llegan a Aman y viven al principio en Tirion",
+        "fr": "Ingwion et les siens arrivent en Aman et s'établissent d'abord à Tirion",
+        "it": "Ingwion e la sua stirpe giungono in Aman e dimorano dapprima a Tirion",
+        "ja": "イングウィオンとその氏族がアマンに至り、初めはティリオンに住む",
+        "ko": "잉귀온과 그의 일족이 아만에 이르러 처음에는 티리온에 거주한다",
+        "pt": "Ingwion e sua gente chegam a Aman e moram a princípio em Tirion",
+        "ru": "Ингвион и его род приходят в Аман и поначалу живут в Тирионе",
+        "tr": "Ingwion ve soydaşları Aman'a gelir ve önceleri Tirion'da yaşar",
+        "zh": "英格威安与族人来到阿门洲，起初住在提力安"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwion's people leave Tirion for the foot of Taniquetil, out of love for the light of the Two Trees",
+        "de": "Aus Liebe zum Licht der Zwei Bäume zieht Ingwions Volk von Tirion an den Fuß des Taniquetil",
+        "es": "El pueblo de Ingwion deja Tirion por el pie del Taniquetil, por amor a la luz de los Dos Árboles",
+        "fr": "Par amour de la lumière des Deux Arbres, le peuple d'Ingwion quitte Tirion pour le pied du Taniquetil",
+        "it": "La gente di Ingwion si trasferisce da Tirion ai piedi del Taniquetil per amore della luce dei Due Alberi",
+        "ja": "イングウィオンの民が二つの木の光を慕い、ティリオンを去ってタニクウェティルの麓へ移る",
+        "ko": "두 나무의 빛을 사랑한 잉귀온의 백성이 티리온을 떠나 타니퀘틸 기슭으로 옮겨 간다",
+        "pt": "O povo de Ingwion troca Tirion pelo sopé de Taniquetil, por amor à luz das Duas Árvores",
+        "ru": "Из любви к свету Двух Древ народ Ингвиона покидает Тирион и селится у подножия Таникветиля",
+        "tr": "Ingwion'un halkı, İki Ağaç'ın ışığını sevdiği için Tirion'dan Taniquetil'in eteklerine göçer",
+        "zh": "英格威安的族人因热爱双圣树的光辉，离开提力安，迁居塔尼魁提尔山脚下"
+      }
+    },
+    {
+      "when": "FA 545",
+      "text": {
+        "en": "Ingwion goes to Middle-earth with the Host of Valinor for the War of Wrath",
+        "de": "Ingwion zieht mit dem Heer von Valinor nach Mittelerde in den Krieg des Zorns",
+        "es": "Ingwion marcha a la Tierra Media con el Ejército de Valinor para librar la Guerra de la Cólera",
+        "fr": "Ingwion gagne la Terre du Milieu avec l'Armée de Valinor pour livrer la Guerre de la Colère",
+        "it": "Ingwion parte per la Terra di Mezzo con l'Esercito di Valinor per combattere la Guerra d'Ira",
+        "ja": "イングウィオンが怒りの戦いのため、ヴァリノールの軍勢とともに中つ国へ赴く",
+        "ko": "잉귀온이 분노의 전쟁을 치르러 발리노르 군대와 함께 가운데땅으로 간다",
+        "pt": "Ingwion vai à Terra-média com o Exército de Valinor para a Guerra da Ira",
+        "ru": "Ингвион отправляется в Средиземье с воинством Валинора на Войну Гнева",
+        "tr": "Ingwion, Gazap Savaşı için Valinor Ordusu'yla birlikte Orta Dünya'ya gider",
+        "zh": "英格威安随维林诺大军前往中洲，参加愤怒之战"
+      }
+    },
+    {
+      "when": "FA 545",
+      "text": {
+        "en": "Ingwion captures Eglarest in the first battle of the War of Wrath",
+        "de": "Ingwion nimmt in der ersten Schlacht des Krieges des Zorns Eglarest ein",
+        "es": "Ingwion toma Eglarest en la primera batalla de la Guerra de la Cólera",
+        "fr": "Ingwion s'empare d'Eglarest lors de la première bataille de la Guerre de la Colère",
+        "it": "Ingwion conquista Eglarest nella prima battaglia della Guerra d'Ira",
+        "ja": "イングウィオンが怒りの戦いの緒戦でエグラレストを攻め取る",
+        "ko": "잉귀온이 분노의 전쟁 첫 번째 전투에서 에글라레스트를 점령한다",
+        "pt": "Ingwion toma Eglarest na primeira batalha da Guerra da Ira",
+        "ru": "Ингвион берёт Эгларест в первой битве Войны Гнева",
+        "tr": "Ingwion, Gazap Savaşı'nın ilk muharebesinde Eglarest'i ele geçirir",
+        "zh": "英格威安在愤怒之战的首场战斗中攻占埃格拉瑞斯特"
+      }
+    }
+  ]
+}

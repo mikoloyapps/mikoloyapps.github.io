@@ -1,4 +1,4 @@
-![](fellbeast/1.jpg)
+![Frodo diante de um Nazgûl em sua besta alada nas ruínas de Osgiliath (filme)](fellbeast/1.jpg)
 
 <53>O termo "**besta alada**" refere-se às criaturas voadoras que os Nazgûl passaram a montar depois de perderem seus cavalos no Vau do Bruinen, em O Senhor dos Anéis.
 

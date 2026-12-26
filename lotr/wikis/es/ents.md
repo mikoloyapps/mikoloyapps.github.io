@@ -1,4 +1,4 @@
-![](treebeard/7.jpg)
+![Bárbol con un hobbit entre las ramas (película)](treebeard/7.jpg)
 
 > *"No estoy enteramente del lado de nadie, porque nadie está enteramente de mi lado"*
 >> \- Bárbol, a Merry y Pippin en Las dos torres
@@ -12,7 +12,7 @@
 
 ## **El deseo de Yavanna**
 
-![](ents/2.jpg)
+![Yavanna entre los árboles que ella trajo al mundo](ents/2.jpg)
 
 #### Yavanna entre los árboles que trajo al mundo
 
@@ -61,7 +61,7 @@
 # Aspecto y naturaleza
 ---
 
-![](treebeard/1.jpg)
+![Bárbol en Isengard (película)](treebeard/1.jpg)
 
 #### Bárbol, con su corteza y su barba musgosa
 

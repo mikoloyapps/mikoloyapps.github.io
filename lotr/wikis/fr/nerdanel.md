@@ -1,4 +1,4 @@
-![](nerdanel/1.jpg)
+![Nerdanel et Fëanor s'embrassent à leurs noces devant les invités réunis](nerdanel/1.jpg)
 
 <53>**Nerdanel**, également connue sous le nom de **Nerdanel la Sage**, était la fille du forgeron noldorin Mahtan et l'épouse du tristement célèbre Fëanor, fils aîné du roi Finwë.
 

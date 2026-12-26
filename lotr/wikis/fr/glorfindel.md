@@ -1,4 +1,4 @@
-![](glorfindel/1.jpg)
+![Glorfindel affronte les Cavaliers Noirs au Gué de Bruinen](glorfindel/1.jpg)
 
 > *« Glorfindel était grand et droit ; ses cheveux étaient d'or brillant, son visage beau, jeune, intrépide et plein de joie ; ses yeux étaient vifs et clairs, et sa voix était comme une musique ; sur son front siégeait la sagesse, et dans sa main était la force. »* 
 >> \- La Communauté de l'Anneau

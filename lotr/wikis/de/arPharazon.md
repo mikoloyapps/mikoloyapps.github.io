@@ -1,4 +1,4 @@
-![](arPharazon/1.jpg)
+![Pharazôn über einem leuchtenden Palantír (Serie)](arPharazon/1.jpg)
 
 > *„Große Könige aber dulden keine Weigerung, sondern nehmen sich, was ihnen gebührt.“*
 >> \- Sauron zu Ar-Pharazôn in Númenor, im „Silmarillion“

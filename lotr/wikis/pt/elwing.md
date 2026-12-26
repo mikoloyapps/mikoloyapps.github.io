@@ -1,4 +1,4 @@
-![](elwing/1.jpg)
+![Elwing, a Branca, com aves brancas voando a seu lado entre as nuvens](elwing/1.jpg)
 
 <53>**Elwing**, também conhecida como **Elwing, a Branca**, era filha de Dior, o Belo, e de sua esposa Nimloth. Era a irmã mais nova dos gêmeos Eluréd e Elurín. Tornou-se esposa de Eärendil, o Marinheiro, e foi mãe de Elrond e Elros.
 

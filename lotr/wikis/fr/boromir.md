@@ -1,4 +1,4 @@
-![](boromir/1.jpg)
+![Boromir du Gondor dans sa cape de voyage aux fermoirs ailés (film)](boromir/1.jpg)
 
 > *« Adieu, Aragorn ! Allez à Minas Tirith et sauvez mon peuple ! J'ai échoué. »*
 >> \- Boromir, à Aragorn, près de Parth Galen, dans Les Deux Tours
@@ -12,7 +12,7 @@
 
 ## **L'héritier de l'Intendant**
 
-![](gondor/1.jpg)
+![Murs blancs et tours de Minas Tirith dominant les Champs du Pelennor (film)](gondor/1.jpg)
 
 #### Minas Tirith, la cité que Boromir était né pour défendre
 

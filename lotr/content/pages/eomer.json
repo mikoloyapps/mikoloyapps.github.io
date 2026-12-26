@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Éomer broke his king's law to lend three strangers two horses, and some two weeks later he was King of Rohan himself, hailed by the dying Théoden on the battlefield.",
+    "de": "Éomer brach das Gesetz seines Königs, um drei Fremden zwei Pferde zu leihen; rund zwei Wochen später war er selbst König von Rohan, vom sterbenden Théoden auf dem Schlachtfeld ausgerufen.",
+    "es": "Éomer quebrantó la ley de su rey para prestar dos caballos a tres extraños, y unas dos semanas después él mismo era Rey de Rohan, aclamado por un Théoden moribundo en el campo de batalla.",
+    "fr": "Éomer viola la loi de son roi pour prêter deux chevaux à trois étrangers ; quelque deux semaines plus tard, il était lui-même Roi du Rohan, salué par Théoden mourant sur le champ de bataille.",
+    "it": "Éomer infranse la legge del suo re per prestare due cavalli a tre stranieri, e circa due settimane dopo era lui stesso Re di Rohan, acclamato sul campo di battaglia da Théoden morente.",
+    "ja": "王の法を破って三人のよそ者に二頭の馬を貸したエオメルは、そのおよそ二週間後、戦場で瀕死のセオデンに王と称えられ、自らローハンの王となった。",
+    "ko": "에오메르는 왕의 법을 어기고 낯선 이 셋에게 말 두 필을 빌려주었고, 두 주쯤 뒤에는 전장에서 죽어 가는 세오덴에게 왕으로 불리며 그 자신이 로한의 왕이 되었다.",
+    "pt": "Éomer violou a lei de seu rei para emprestar dois cavalos a três estranhos e, cerca de duas semanas depois, ele próprio era Rei de Rohan, saudado no campo de batalha pelo moribundo Théoden.",
+    "ru": "Эомер нарушил закон своего короля, одолжив двух коней трём чужеземцам, а недели через две сам стал Королём Рохана: так его приветствовал на поле битвы умирающий Теоден.",
+    "tr": "Éomer, kralının yasasını çiğneyip üç yabancıya iki at ödünç verdi; iki hafta kadar sonra ise savaş meydanında, can çekişen Théoden'in selamladığı yeni Rohan Kralı'ydı.",
+    "zh": "伊奥梅尔违背国王的法令，借给三个陌生人两匹马；约莫两周后，垂死的希奥顿在战场上向他致意，尊他为王，他自己成了洛汗国王。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Eighteenth King of Rohan",
+        "de": "Achtzehnter König von Rohan",
+        "es": "Decimoctavo Rey de Rohan",
+        "fr": "Dix-huitième Roi du Rohan",
+        "it": "Diciottesimo Re di Rohan",
+        "ja": "第十八代ローハンの王",
+        "ko": "로한의 제18대 왕",
+        "pt": "Décimo oitavo Rei de Rohan",
+        "ru": "Восемнадцатый Король Рохана",
+        "tr": "On sekizinci Rohan Kralı",
+        "zh": "第十八代洛汗国王"
+      },
+      "wiki": "rohan"
+    },
+    {
+      "label": "sister",
+      "wiki": "eowyn"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Éomund and Théodwyn, Théoden's sister",
+        "de": "Éomund und Théodwyn, Théodens Schwester",
+        "es": "Éomund y Théodwyn, hermana de Théoden",
+        "fr": "Éomund et Théodwyn, sœur de Théoden",
+        "it": "Éomund e Théodwyn, sorella di Théoden",
+        "ja": "エオムンドとセオドウィン（セオデンの妹）",
+        "ko": "에오문드, 세오드윈(세오덴의 누이)",
+        "pt": "Éomund e Théodwyn, irmã de Théoden",
+        "ru": "Эомунд и Теодвин, сестра Теодена",
+        "tr": "Éomund ve Théodwyn (Théoden'in kardeşi)",
+        "zh": "伊奥蒙德与希奥德温（希奥顿之妹）"
+      }
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Lothíriel of Dol Amroth",
+        "de": "Lothíriel von Dol Amroth",
+        "es": "Lothíriel de Dol Amroth",
+        "fr": "Lothíriel de Dol Amroth",
+        "it": "Lothíriel di Dol Amroth",
+        "ja": "ドル・アムロスのロシーリエル",
+        "ko": "돌 암로스의 로시리엘",
+        "pt": "Lothíriel de Dol Amroth",
+        "ru": "Лотириэль из Дол Амрота",
+        "tr": "Dol Amrothlu Lothíriel",
+        "zh": "多阿姆洛斯的洛希瑞尔"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Karl Urban",
+        "de": "Karl Urban",
+        "es": "Karl Urban",
+        "fr": "Karl Urban",
+        "it": "Karl Urban",
+        "ja": "カール・アーバン",
+        "ko": "칼 어번",
+        "pt": "Karl Urban",
+        "ru": "Карл Урбан",
+        "tr": "Karl Urban",
+        "zh": "卡尔·厄本"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3002",
+      "text": {
+        "en": "Orcs kill Éomer's father Éomund, and King Théoden soon takes the boy into his own house",
+        "de": "Orks töten Éomers Vater Éomund, und bald nimmt König Théoden den Jungen in sein Haus auf",
+        "es": "Los orcos matan a Éomund, padre de Éomer, y el rey Théoden no tarda en acoger al niño en su casa",
+        "fr": "Des Orques tuent Éomund, le père d'Éomer, et le roi Théoden accueille bientôt l'enfant dans sa maison",
+        "it": "Gli Orchi uccidono Éomund, padre di Éomer, e presto re Théoden accoglie il ragazzo nella sua casa",
+        "ja": "エオメルの父エオムンドがオークに殺され、まもなくセオデン王が少年を自らの館に引き取る",
+        "ko": "오르크가 아버지 에오문드를 죽이고, 곧 세오덴 왕이 어린 에오메르를 자기 집안에 거둔다",
+        "pt": "Orcs matam Éomund, pai de Éomer, e logo o Rei Théoden acolhe o menino em sua própria casa",
+        "ru": "Орки убивают Эомунда, отца Эомера, и вскоре король Теоден берёт мальчика в свой дом",
+        "tr": "Orklar Éomer'in babası Éomund'u öldürür; Kral Théoden çok geçmeden çocuğu kendi evine alır",
+        "zh": "伊奥梅尔的父亲伊奥蒙德被奥克杀害，不久希奥顿王将这个男孩接到自己家中"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éomer rides out without leave and destroys a band of Orcs beside Fangorn Forest",
+        "de": "Éomer reitet ohne Erlaubnis aus und vernichtet am Fangorn-Wald eine Orkschar",
+        "es": "Éomer parte sin permiso y aniquila a una banda de orcos junto al Bosque de Fangorn",
+        "fr": "Éomer part sans autorisation et anéantit une troupe d'Orques en lisière de la Forêt de Fangorn",
+        "it": "Éomer parte senza permesso e annienta una banda di Orchi ai margini della Foresta di Fangorn",
+        "ja": "エオメルが許しを得ずに出陣し、ファンゴルンの森のほとりでオークの一隊を滅ぼす",
+        "ko": "에오메르가 허락 없이 출정해 팡고른숲 곁에서 오르크 무리를 섬멸한다",
+        "pt": "Éomer parte sem permissão e destrói um bando de orcs junto à Floresta de Fangorn",
+        "ru": "Эомер без дозволения выступает в поход и уничтожает отряд орков у Леса Фангорн",
+        "tr": "Éomer izinsiz yola çıkar ve Fangorn Ormanı'nın kıyısında bir ork birliğini yok eder",
+        "zh": "伊奥梅尔未经准许便率队出击，在范贡森林边歼灭一队奥克"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éomer lends horses to Aragorn, Legolas and Gimli instead of taking them to Edoras",
+        "de": "Éomer leiht Aragorn, Legolas und Gimli Pferde, statt die drei nach Edoras zu bringen",
+        "es": "En vez de llevar a Aragorn, Legolas y Gimli a Edoras, Éomer les presta caballos",
+        "fr": "Au lieu de conduire Aragorn, Legolas et Gimli à Edoras, Éomer leur prête des chevaux",
+        "it": "Invece di condurre Aragorn, Legolas e Gimli a Edoras, Éomer presta loro dei cavalli",
+        "ja": "エオメルがアラゴルン、レゴラス、ギムリをエドラスへ連行せず、馬を貸し与える",
+        "ko": "에오메르가 아라고른, 레골라스, 김리를 에도라스로 데려가지 않고 말을 빌려준다",
+        "pt": "Éomer empresta cavalos a Aragorn, Legolas e Gimli em vez de conduzir os três a Edoras",
+        "ru": "Эомер не везёт Арагорна, Леголаса и Гимли в Эдорас, а одалживает им коней",
+        "tr": "Éomer; Aragorn, Legolas ve Gimli'yi Edoras'a götürmek yerine onlara at ödünç verir",
+        "zh": "伊奥梅尔没有把阿拉贡、莱戈拉斯和吉姆利押往埃多拉斯，反而借马给他们"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden, roused by Gandalf, frees Éomer from prison and names him heir",
+        "de": "Von Gandalf aufgerüttelt, holt Théoden Éomer aus der Haft und ernennt ihn zum Erben",
+        "es": "Théoden, a quien Gandalf ha hecho reaccionar, saca a Éomer de prisión y lo nombra heredero",
+        "fr": "Théoden, tiré de sa torpeur par Gandalf, libère Éomer de prison et le désigne comme héritier",
+        "it": "Théoden, riscosso da Gandalf, libera Éomer dalla prigione e lo nomina erede",
+        "ja": "ガンダルフに奮い立たされたセオデンが、エオメルを牢から解き放ち、世継ぎに指名する",
+        "ko": "간달프 덕에 기운을 되찾은 세오덴이 에오메르를 감옥에서 풀어 주고 후계자로 삼는다",
+        "pt": "Théoden, despertado por Gandalf, liberta Éomer da prisão e o nomeia herdeiro",
+        "ru": "Теоден, которого пробудил Гэндальф, освобождает Эомера из темницы и объявляет наследником",
+        "tr": "Gandalf'ın kendine getirdiği Théoden, Éomer'i hapisten çıkarır ve varisi ilan eder",
+        "zh": "希奥顿被甘道夫唤醒，释放狱中的伊奥梅尔，并立他为继承人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gimli saves Éomer from Orcs before the gate of the Hornburg",
+        "de": "Gimli rettet Éomer am Tor der Hornburg vor den Orks",
+        "es": "Gimli salva a Éomer de los orcos ante la puerta de Cuernavilla",
+        "fr": "Gimli sauve Éomer des Orques devant la porte du Fort le Cor",
+        "it": "Gimli salva Éomer dagli Orchi davanti alla porta del Trombatorrione",
+        "ja": "角笛城の門の前で、ギムリがエオメルをオークから救う",
+        "ko": "김리가 나팔산성 성문 앞에서 오르크에게 공격받던 에오메르를 구한다",
+        "pt": "Gimli salva Éomer dos orcs diante do portão do Forte da Trombeta",
+        "ru": "Гимли спасает Эомера от орков перед воротами Хорнбурга",
+        "tr": "Gimli, Boruşehir'in kapısı önünde Éomer'i orkların elinden kurtarır",
+        "zh": "在号角堡大门前，吉姆利从奥克手中救下伊奥梅尔"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éomer becomes king on the Pelennor Fields and meets Aragorn in the midst of the battle",
+        "de": "Éomer wird auf den Pelennor-Feldern König und trifft mitten in der Schlacht auf Aragorn",
+        "es": "Éomer se convierte en rey en los Campos del Pelennor y se encuentra con Aragorn en plena batalla",
+        "fr": "Éomer devient roi sur les Champs du Pelennor et retrouve Aragorn au cœur de la bataille",
+        "it": "Éomer diventa re sui Campi del Pelennor e incontra Aragorn nel pieno della battaglia",
+        "ja": "エオメルがペレンノール野で王となり、戦いのさなかにアラゴルンと出会う",
+        "ko": "에오메르가 펠렌노르 평원에서 왕이 되고, 싸움의 한복판에서 아라고른과 만난다",
+        "pt": "Éomer torna-se rei nos Campos de Pelennor e encontra Aragorn em plena batalha",
+        "ru": "На Пеленнорских полях Эомер становится королём и в разгар битвы встречается с Арагорном",
+        "tr": "Éomer, Pelennor Çayırları'nda kral olur ve çarpışmanın ortasında Aragorn'la buluşur",
+        "zh": "伊奥梅尔在佩兰诺平野上成为国王，并在激战中与阿拉贡会合"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Éomer marries Lothíriel, the daughter of Prince Imrahil of Dol Amroth",
+        "de": "Éomer heiratet Lothíriel, die Tochter des Fürsten Imrahil von Dol Amroth",
+        "es": "Éomer se casa con Lothíriel, hija del Príncipe Imrahil de Dol Amroth",
+        "fr": "Éomer épouse Lothíriel, fille du Prince Imrahil de Dol Amroth",
+        "it": "Éomer sposa Lothíriel, figlia del Principe Imrahil di Dol Amroth",
+        "ja": "エオメルが、ドル・アムロスのイムラヒル大公の娘ロシーリエルを妻に迎える",
+        "ko": "에오메르가 돌 암로스의 임라힐 대공의 딸 로시리엘과 결혼한다",
+        "pt": "Éomer casa-se com Lothíriel, filha do Príncipe Imrahil de Dol Amroth",
+        "ru": "Эомер женится на Лотириэль, дочери Имрахиля, князя Дол Амрота",
+        "tr": "Éomer, Dol Amroth Prensi Imrahil'in kızı Lothíriel'le evlenir",
+        "zh": "伊奥梅尔迎娶多阿姆洛斯的伊姆拉希尔亲王之女洛希瑞尔"
+      }
+    },
+    {
+      "when": "FO 63",
+      "text": {
+        "en": "Éomer sees Merry and Pippin once more and dies in the autumn after sixty-five years as king",
+        "de": "Éomer sieht Merry und Pippin noch einmal und stirbt im Herbst nach fünfundsechzig Jahren als König",
+        "es": "Éomer ve una vez más a Merry y Pippin y muere en otoño, tras sesenta y cinco años de reinado",
+        "fr": "Éomer revoit Merry et Pippin une dernière fois et meurt à l'automne, après soixante-cinq ans de règne",
+        "it": "Éomer rivede Merry e Pipino un'ultima volta e muore in autunno, dopo sessantacinque anni di regno",
+        "ja": "エオメルがメリーとピピンにいま一度会い、六十五年の治世を経てその秋に世を去る",
+        "ko": "에오메르가 메리와 피핀을 다시 한번 만나고, 65년의 재위 끝에 그해 가을 세상을 떠난다",
+        "pt": "Éomer revê Merry e Pippin mais uma vez e morre no outono, após sessenta e cinco anos de reinado",
+        "ru": "Эомер ещё раз видится с Мерри и Пиппином и осенью умирает, процарствовав шестьдесят пять лет",
+        "tr": "Éomer, Merry ile Pippin'i bir kez daha görür ve altmış beş yıllık krallığın ardından sonbaharda ölür",
+        "zh": "伊奥梅尔与梅里和皮平再度相见，并于当年秋天逝世，在位六十五年"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "eomer",
+      "occasion": {
+        "en": "to the Riders at Edoras, as they set out for the war in Gondor",
+        "de": "zu den Reitern in Edoras, beim Aufbruch in den Krieg in Gondor",
+        "es": "a los Jinetes en Edoras, cuando parten hacia la guerra en Gondor",
+        "fr": "aux Cavaliers, à Edoras, au départ pour la guerre au Gondor",
+        "it": "ai Cavalieri a Edoras, alla partenza per la guerra a Gondor",
+        "ja": "ゴンドールの戦いへ出陣する際、エドラスで騎士たちに",
+        "ko": "곤도르의 전장으로 떠나며 에도라스에서 기사들에게",
+        "pt": "aos Cavaleiros, em Edoras, na partida para a guerra em Gondor",
+        "ru": "всадникам в Эдорасе, перед выступлением на войну в Гондор",
+        "tr": "Edoras'ta Süvarilere, Gondor'daki savaş için yola çıkarlarken",
+        "zh": "在埃多拉斯对即将出征刚铎的骠骑所说"
+      }
+    }
+  ]
+}

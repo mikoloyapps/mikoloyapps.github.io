@@ -1,4 +1,4 @@
-![](lothlorien/1.jpg)
+![Galadriel ante la Comunidad, entre los mallorns de Lothlórien](lothlorien/1.jpg)
 
 > *"No hay árboles como los árboles de esa tierra."*
 >> \- Legolas, a la Comunidad, en el camino desde Moria, en La Comunidad del Anillo
@@ -51,7 +51,7 @@
 
 ## **Galadriel y Celeborn**
 
-![](galadriel/1.jpg)
+![Galadriel bajo la luna creciente en Rivendel (película)](galadriel/1.jpg)
 
 #### Galadriel, Dama del Bosque de Oro (película)
 

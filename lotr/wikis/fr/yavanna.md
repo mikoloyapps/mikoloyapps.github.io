@@ -1,4 +1,4 @@
-![](ents/2.jpg)
+![Yavanna parmi les arbres qu'elle a fait naître](ents/2.jpg)
 
 > *« Si seulement les arbres pouvaient parler au nom de tout ce qui a des racines... »*
 >> \- Yavanna, à Manwë, en Valinor, dans Le Silmarillion

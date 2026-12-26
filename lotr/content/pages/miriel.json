@@ -1,0 +1,167 @@
+{
+  "sentence": {
+    "en": "Worn out by the birth of her son Fëanor, Míriel lay down in a garden in Valinor and let her spirit go, a death unheard of among the Elves of Aman.",
+    "de": "Erschöpft von der Geburt ihres Sohnes Feanor, legte sich Míriel in einem Garten in Valinor nieder und ließ ihren Geist ziehen – ein Tod, wie ihn die Elben von Aman nie gekannt hatten.",
+    "es": "Agotada tras dar a luz a su hijo Fëanor, Míriel se tendió en un jardín de Valinor y dejó partir su espíritu, una muerte inaudita entre los Elfos de Aman.",
+    "fr": "Épuisée par la naissance de son fils Fëanor, Míriel s'étendit dans un jardin de Valinor et laissa partir son esprit : une mort inouïe chez les Elfes d'Aman.",
+    "it": "Sfinita dalla nascita del figlio Fëanor, Míriel si distese in un giardino di Valinor e lasciò andare il proprio spirito: una morte mai udita tra gli Elfi di Aman.",
+    "ja": "息子フェアノールを産んで力を使い果たしたミーリエルは、ヴァリノールの庭園に身を横たえ、魂を手放した。アマンのエルフには前代未聞の死であった。",
+    "ko": "아들 페아노르를 낳고 기력이 다한 미리엘은 발리노르의 어느 정원에 누워 영혼을 떠나보냈으니, 아만의 요정들 사이에서는 들어 본 적 없는 죽음이었다.",
+    "pt": "Exausta após dar à luz Fëanor, Míriel deitou-se num jardim de Valinor e deixou o espírito partir, uma morte inaudita entre os elfos de Aman.",
+    "ru": "Рождение сына, Феанора, отняло у Мириэль все силы: она легла в саду Валинора и отпустила свой дух — неслыханная смерть среди эльфов Амана.",
+    "tr": "Oğlu Fëanor'u dünyaya getirirken tükenen Míriel, Valinor'da bir bahçeye uzanıp ruhunu serbest bıraktı; Aman elfleri arasında böyle bir ölüm o güne dek duyulmamıştı.",
+    "zh": "生下儿子费艾诺后，弥瑞尔心力耗尽，在维林诺的一座花园里躺下，任灵魂离去。这样的死亡，在阿门洲的精灵当中闻所未闻。"
+  },
+  "facts": [
+    {
+      "label": "spouse",
+      "wiki": "finwe"
+    },
+    {
+      "label": "son",
+      "wiki": "feanor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Therindë, the Broideress",
+        "de": "Therinde, die Stickerin",
+        "es": "Therindë, la Bordadora",
+        "fr": "Therindë, la Brodeuse",
+        "it": "Therindë, la Ricamatrice",
+        "ja": "セリンデ、刺繍する女",
+        "ko": "세린데, 수놓는 여인",
+        "pt": "Therindë, a Bordadeira",
+        "ru": "Териндэ, Вышивальщица",
+        "tr": "Therindë, Nakışçı",
+        "zh": "瑟琳迪，“刺绣者”"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Silver hair, weaving and needlework",
+        "de": "Silberhaar, Webkunst und Stickerei",
+        "es": "Cabello de plata, tejido y bordado",
+        "fr": "Cheveux d'argent, tissage et broderie",
+        "it": "Capelli d'argento, tessitura e ricamo",
+        "ja": "銀色の髪、機織りと針仕事",
+        "ko": "은빛 머리, 길쌈과 자수",
+        "pt": "Cabelos prateados, tecelagem e bordado",
+        "ru": "Серебряные волосы, ткачество и вышивка",
+        "tr": "Gümüş saçları, dokumaları ve nakışları",
+        "zh": "一头银发，精于编织与针线"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Returned to life to serve Vairë",
+        "de": "Rückkehr ins Leben im Dienst Vaires",
+        "es": "Devuelta a la vida para servir a Vairë",
+        "fr": "Rendue à la vie pour servir Vairë",
+        "it": "Tornata in vita per servire Vairë",
+        "ja": "生き返り、ヴァイレに仕える",
+        "ko": "되살아나 바이레를 섬김",
+        "pt": "Voltou à vida para servir a Vairë",
+        "ru": "Вернулась к жизни, чтобы служить Вайрэ",
+        "tr": "Vairë'ye hizmet için hayata döndü",
+        "zh": "重获生命，侍奉薇瑞"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Míriel the Broideress marries Finwë, King of the Ñoldor, and lives with him in Tirion",
+        "de": "Míriel die Stickerin heiratet Finwe, den König der Noldor, und lebt mit ihm in Tirion",
+        "es": "Míriel la Bordadora se casa con Finwë, Rey de los Noldor, y vive con él en Tirion",
+        "fr": "Míriel la Brodeuse épouse Finwë, roi des Noldor, et vit avec lui à Tirion",
+        "it": "Míriel la Ricamatrice sposa Finwë, re dei Noldor, e vive con lui a Tirion",
+        "ja": "刺繍する女ミーリエルがノルドールの王フィンウェと結婚し、ティリオンでともに暮らす",
+        "ko": "수놓는 여인 미리엘이 놀도르의 왕 핀웨와 결혼하여 티리온에서 함께 산다",
+        "pt": "Míriel, a Bordadeira, casa-se com Finwë, Rei dos Noldor, e vive com ele em Tirion",
+        "ru": "Мириэль Вышивальщица выходит замуж за Финвэ, короля нолдор, и живёт с ним в Тирионе",
+        "tr": "Nakışçı Míriel, Noldor Kralı Finwë'yle evlenir ve onunla Tirion'da yaşar",
+        "zh": "“刺绣者”弥瑞尔嫁给诺多族之王芬威，与他同住在提力安"
+      }
+    },
+    {
+      "when": "YT 1169",
+      "text": {
+        "en": "Míriel bears Fëanor, names him Spirit of Fire and no longer wishes to live",
+        "de": "Míriel bringt Feanor zur Welt, nennt ihn Feuergeist und will nicht länger leben",
+        "es": "Míriel da a luz a Fëanor, lo llama Espíritu de Fuego y pierde el deseo de vivir",
+        "fr": "Míriel met au monde Fëanor, le nomme Esprit de Feu et perd tout désir de vivre",
+        "it": "Míriel dà alla luce Fëanor, lo chiama Spirito di Fuoco e non desidera più vivere",
+        "ja": "ミーリエルがフェアノールを産んで「火の精」と名づけ、もはや生きることを望まなくなる",
+        "ko": "미리엘이 페아노르를 낳아 불의 영이라는 이름을 주고, 더는 살기를 바라지 않는다",
+        "pt": "Míriel dá à luz Fëanor, chama-o Espírito de Fogo e já não deseja viver",
+        "ru": "Мириэль рождает Феанора, нарекает его Духом огня и больше не желает жить",
+        "tr": "Míriel, Fëanor'u doğurur, ona Ateş Ruhu adını verir ve artık yaşamak istemez",
+        "zh": "弥瑞尔生下费艾诺，为他取名“火之魂”，自己却不愿再活下去"
+      }
+    },
+    {
+      "when": "YT 1170",
+      "text": {
+        "en": "Míriel lies down in the gardens, and her spirit departs to the Halls of Mandos",
+        "de": "Míriel legt sich in den Gärten nieder, und ihr Geist geht in die Hallen von Mandos ein",
+        "es": "Míriel se tiende en los jardines y su espíritu parte hacia las Estancias de Mandos",
+        "fr": "Míriel s'étend dans les jardins, et son esprit s'en va vers les Salles de Mandos",
+        "it": "Míriel si distende nei giardini, e il suo spirito parte per le Aule di Mandos",
+        "ja": "ミーリエルが庭園に身を横たえ、その魂はマンドスの館へ去る",
+        "ko": "미리엘이 정원에 몸을 누이고, 그 영혼은 만도스의 궁정으로 떠난다",
+        "pt": "Míriel deita-se nos jardins, e seu espírito parte para os Salões de Mandos",
+        "ru": "Мириэль ложится в садах, и дух её отлетает в чертоги Мандоса",
+        "tr": "Míriel bahçelerde uzanır, ruhu bedeninden ayrılıp Mandos'un Salonları'na gider",
+        "zh": "弥瑞尔在花园中躺下，灵魂离体，前往曼督斯的殿堂"
+      }
+    },
+    {
+      "text": {
+        "en": "Finwë takes a second wife, Indis of the Vanyar, while Míriel remains in Mandos",
+        "de": "Finwe nimmt Indis von den Vanyar zur zweiten Frau, während Míriel in Mandos bleibt",
+        "es": "Finwë toma una segunda esposa, Indis de los Vanyar, mientras Míriel permanece en Mandos",
+        "fr": "Finwë prend une seconde épouse, Indis des Vanyar, tandis que Míriel demeure en Mandos",
+        "it": "Finwë sposa in seconde nozze Indis dei Vanyar, mentre Míriel rimane a Mandos",
+        "ja": "ミーリエルがマンドスにとどまる間に、フィンウェはヴァンヤールのインディスを二人目の妻に迎える",
+        "ko": "미리엘이 만도스에 머무는 동안 핀웨가 바냐르 요정 인디스를 둘째 아내로 맞는다",
+        "pt": "Finwë toma por segunda esposa Indis, dos Vanyar, enquanto Míriel permanece em Mandos",
+        "ru": "Финвэ берёт вторую жену, Индис из ваньяр, а Мириэль остаётся в Мандосе",
+        "tr": "Finwë, Vanyar'dan Indis'le ikinci evliliğini yapar; Míriel ise Mandos'ta kalır",
+        "zh": "芬威续娶凡雅族的茵迪丝，弥瑞尔则留在曼督斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth kills Finwë, and his spirit too comes to the Halls of Mandos",
+        "de": "Morgoth tötet Finwe, und auch dessen Geist gelangt in die Hallen von Mandos",
+        "es": "Morgoth mata a Finwë, cuyo espíritu llega también a las Estancias de Mandos",
+        "fr": "Morgoth tue Finwë, dont l'esprit gagne à son tour les Salles de Mandos",
+        "it": "Morgoth uccide Finwë, e anche il suo spirito giunge alle Aule di Mandos",
+        "ja": "モルゴスがフィンウェを殺し、その魂もまたマンドスの館に至る",
+        "ko": "모르고스가 핀웨를 죽이고, 핀웨의 영혼도 만도스의 궁정에 이른다",
+        "pt": "Morgoth mata Finwë, cujo espírito também chega aos Salões de Mandos",
+        "ru": "Моргот убивает Финвэ, и его дух тоже приходит в чертоги Мандоса",
+        "tr": "Morgoth, Finwë'yi öldürür ve onun ruhu da Mandos'un Salonları'na gelir",
+        "zh": "魔苟斯杀害芬威，他的灵魂也来到曼督斯的殿堂"
+      }
+    },
+    {
+      "text": {
+        "en": "Míriel is allowed to live again and weaves the deeds of the House of Finwë for Vairë",
+        "de": "Míriel darf wieder leben und webt für Vaire die Taten des Hauses Finwes",
+        "es": "Míriel obtiene permiso para volver a la vida y teje para Vairë los hechos de la Casa de Finwë",
+        "fr": "Autorisée à revivre, Míriel tisse pour Vairë les hauts faits de la Maison de Finwë",
+        "it": "A Míriel è concesso di tornare in vita, e per Vairë tesse le gesta della Casa di Finwë",
+        "ja": "ミーリエルは再び生きることを許され、ヴァイレのもとでフィンウェ家の事績を織る",
+        "ko": "미리엘이 다시 살도록 허락받아 바이레를 위해 핀웨 가문의 행적을 천에 짜 넣는다",
+        "pt": "Míriel recebe permissão para voltar a viver e tece para Vairë os feitos da Casa de Finwë",
+        "ru": "Мириэль дозволено вернуться к жизни, и она ткёт для Вайрэ деяния Дома Финвэ",
+        "tr": "Míriel'in yeniden yaşamasına izin verilir; Vairë için Finwë Hanedanı'nın yaptıklarını dokur",
+        "zh": "弥瑞尔获准重生，为薇瑞织下芬威家族的种种事迹"
+      }
+    }
+  ]
+}

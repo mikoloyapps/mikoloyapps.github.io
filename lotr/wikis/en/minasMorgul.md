@@ -1,4 +1,4 @@
-![](minasMorgul/1.jpg)
+![Stone statues guard the bridge to the gate of Minas Morgul (film)](minasMorgul/1.jpg)
 
 > *"a corpse-light, a light that illuminated nothing."*
 >> \- The narrator, as Frodo first sees the city, in The Two Towers

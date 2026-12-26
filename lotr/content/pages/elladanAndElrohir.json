@@ -1,0 +1,188 @@
+{
+  "sentence": {
+    "en": "Elladan and Elrohir, Elrond's twin sons, rescued their mother from Orcs and hated them ever after; whether they chose the fate of Elves or of Men, no one knows.",
+    "de": "Elronds Zwillingssöhne Elladan und Elrohir befreiten ihre Mutter aus den Händen der Orks und hassten diese seitdem; ob sie das Schicksal der Elben oder der Menschen wählten, weiß niemand.",
+    "es": "Elladan y Elrohir, hijos gemelos de Elrond, rescataron a su madre de los orcos y los odiaron para siempre; nadie sabe si eligieron el destino de los Elfos o el de los Hombres.",
+    "fr": "Elladan et Elrohir, fils jumeaux d'Elrond, arrachèrent leur mère aux Orques, qu'ils haïrent dès lors à jamais ; nul ne sait s'ils choisirent le destin des Elfes ou celui des Hommes.",
+    "it": "Elladan e Elrohir, figli gemelli di Elrond, strapparono la madre agli Orchi e da allora li odiarono sempre; se abbiano scelto il destino degli Elfi o il Fato degli Uomini, nessuno lo sa.",
+    "ja": "エルロンドの双子の息子エルラダンとエルロヒアは、オークの手から母を救い出し、以来オークを憎み続けた。二人がエルフと人間のどちらの運命を選んだのかは、誰も知らない。",
+    "ko": "엘론드의 쌍둥이 아들 엘라단과 엘로히르는 오르크에게서 어머니를 구한 뒤 그들을 내내 증오했으며, 요정과 인간 중 어느 운명을 택했는지는 아무도 모른다.",
+    "pt": "Elladan e Elrohir, filhos gêmeos de Elrond, resgataram a mãe dos orcs e os odiaram para sempre; se escolheram o destino dos elfos ou o dos homens, ninguém sabe.",
+    "ru": "Элладан и Элрохир, сыновья-близнецы Элронда, вырвали мать из рук орков и с тех пор их ненавидели; какой удел избрали братья — эльфов или людей, — не знает никто.",
+    "tr": "Elrond'un ikiz oğulları Elladan ve Elrohir, annelerini orkların elinden kurtardı, o günden sonra da onlara hep kin güttü; elflerin kaderini mi, insanlarınkini mi seçtiklerini kimse bilmez.",
+    "zh": "埃尔隆德的孪生子埃尔拉丹与埃洛希尔从奥克手中救出母亲，从此对奥克恨之入骨；他们最终选择了精灵还是人类的命运，无人知晓。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Elrond and Celebrían",
+        "de": "Elrond und Celebrían",
+        "es": "Elrond y Celebrían",
+        "fr": "Elrond et Celebrían",
+        "it": "Elrond e Celebrían",
+        "ja": "エルロンドとケレブリアン",
+        "ko": "엘론드와 켈레브리안",
+        "pt": "Elrond e Celebrían",
+        "ru": "Элронд и Келебриан",
+        "tr": "Elrond ve Celebrían",
+        "zh": "埃尔隆德与凯勒布莉安"
+      },
+      "wiki": "elrond"
+    },
+    {
+      "label": "home",
+      "wiki": "rivendell"
+    },
+    {
+      "label": "sister",
+      "wiki": "arwen"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Riding with the Rangers against Orcs",
+        "de": "Ritte mit den Waldläufern gegen Orks",
+        "es": "Cabalgar con los Montaraces contra orcos",
+        "fr": "Chasse aux Orques avec les Rôdeurs",
+        "it": "Cavalcate coi Raminghi contro gli Orchi",
+        "ja": "野伏と馬を駆りオークと戦ったこと",
+        "ko": "순찰자들과 함께 오르크 토벌",
+        "pt": "Cavalgar com os Guardiões contra orcs",
+        "ru": "Походы на орков вместе со следопытами",
+        "tr": "Kolcularla orklara karşı at sürmeleri",
+        "zh": "与游民并肩驰骋，征讨奥克"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Unknown; they delayed their choice",
+        "de": "Unbekannt; sie schoben ihre Wahl auf",
+        "es": "Desconocido; aplazaron su elección",
+        "fr": "Inconnu ; ils différèrent leur choix",
+        "it": "Ignoto; rimandarono la scelta",
+        "ja": "不明（運命の選択を先に延ばした）",
+        "ko": "불명, 선택을 미룸",
+        "pt": "Desconhecido; adiaram a escolha",
+        "ru": "Неизвестна: они отложили выбор",
+        "tr": "Bilinmiyor; seçimlerini ertelediler",
+        "zh": "不明；二人推迟了抉择"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 130",
+      "text": {
+        "en": "Elladan and Elrohir are born to Elrond and Celebrían",
+        "de": "Elladan und Elrohir werden als Söhne von Elrond und Celebrían geboren",
+        "es": "Nacen Elladan y Elrohir, hijos de Elrond y Celebrían",
+        "fr": "Elladan et Elrohir naissent d'Elrond et de Celebrían",
+        "it": "Elladan e Elrohir nascono da Elrond e Celebrían",
+        "ja": "エルラダンとエルロヒアが、エルロンドとケレブリアンの間に生まれる",
+        "ko": "엘라단과 엘로히르가 엘론드와 켈레브리안의 아들로 태어난다",
+        "pt": "Nascem Elladan e Elrohir, filhos de Elrond e Celebrían",
+        "ru": "У Элронда и Келебриан рождаются Элладан и Элрохир",
+        "tr": "Elrond ile Celebrían'ın oğulları Elladan ve Elrohir doğar",
+        "zh": "埃尔拉丹与埃洛希尔出生，父母是埃尔隆德与凯勒布莉安"
+      }
+    },
+    {
+      "when": "TA 2509",
+      "text": {
+        "en": "The brothers rescue their mother Celebrían from the Orcs who hold her captive",
+        "de": "Die Brüder befreien ihre Mutter Celebrían aus der Gefangenschaft der Orks",
+        "es": "Los hermanos rescatan a su madre, Celebrían, de los orcos que la tienen cautiva",
+        "fr": "Les deux frères délivrent leur mère Celebrían des Orques qui la retiennent captive",
+        "it": "I fratelli liberano la madre Celebrían dagli Orchi che la tengono prigioniera",
+        "ja": "兄弟が、オークに捕らわれた母ケレブリアンを救い出す",
+        "ko": "형제가 오르크에게 붙잡힌 어머니 켈레브리안을 구해 낸다",
+        "pt": "Os irmãos resgatam a mãe, Celebrían, dos orcs que a mantêm cativa",
+        "ru": "Братья освобождают свою мать Келебриан из плена орков",
+        "tr": "İki kardeş, orkların tutsak ettiği anneleri Celebrían'ı kurtarır",
+        "zh": "兄弟二人从奥克手中救出被掳的母亲凯勒布莉安"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Celebrían, robbed of all joy in Middle-earth, departs for the Undying Lands",
+        "de": "Celebrían, der alle Freude an Mittelerde genommen ist, bricht zu den Unsterblichen Landen auf",
+        "es": "Celebrían, perdida toda alegría en la Tierra Media, parte hacia las Tierras Imperecederas",
+        "fr": "Celebrían, privée de toute joie en Terre du Milieu, part pour les Terres Immortelles",
+        "it": "Celebrían, privata di ogni gioia nella Terra di Mezzo, parte per le Terre Imperiture",
+        "ja": "中つ国での喜びをすべて失ったケレブリアンが、不死の国へ旅立つ",
+        "ko": "가운데땅에서 모든 기쁨을 잃은 켈레브리안이 불사의 땅으로 떠난다",
+        "pt": "Celebrían, privada de toda a alegria na Terra-média, parte para as Terras Imortais",
+        "ru": "Келебриан, утратив всякую радость жизни в Средиземье, уходит в Бессмертные земли",
+        "tr": "Orta Dünya'da yaşama sevincini tümüyle yitiren Celebrían, Ölümsüz Topraklar'a doğru yola çıkar",
+        "zh": "凯勒布莉安在中洲再无欢乐可言，启程前往不死之地"
+      }
+    },
+    {
+      "when": "TA 2933",
+      "text": {
+        "en": "Arathorn II, father of Aragorn, is slain while riding against Orcs with the twins",
+        "de": "Arathorn II., Aragorns Vater, fällt, als er mit den Zwillingen gegen die Orks reitet",
+        "es": "Arathorn II, padre de Aragorn, cae muerto mientras cabalga contra los orcos junto a los gemelos",
+        "fr": "Arathorn II, père d'Aragorn, est tué lors d'une chevauchée contre les Orques avec les jumeaux",
+        "it": "Arathorn II, padre di Aragorn, viene ucciso mentre cavalca contro gli Orchi con i gemelli",
+        "ja": "アラゴルンの父アラソルン二世が、双子とともにオーク討伐に馬を進めるさなか討たれる",
+        "ko": "아라고른의 아버지 아라소른 2세가 쌍둥이와 함께 오르크 토벌에 나섰다가 전사한다",
+        "pt": "Arathorn II, pai de Aragorn, é morto ao cavalgar contra os orcs com os gêmeos",
+        "ru": "Араторн II, отец Арагорна, выступает с близнецами против орков и погибает в этом походе",
+        "tr": "Aragorn'un babası II. Arathorn, ikizlerle birlikte orklara karşı at sürerken öldürülür",
+        "zh": "阿拉贡之父阿拉松二世与这对孪生兄弟一同骑马出击奥克时被杀"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Elladan and Elrohir go with Aragorn and the Grey Company to the Paths of the Dead",
+        "de": "Elladan und Elrohir ziehen mit Aragorn und der Grauen Schar zu den Pfaden der Toten",
+        "es": "Elladan y Elrohir acompañan a Aragorn y a la Compañía Gris a los Senderos de los Muertos",
+        "fr": "Elladan et Elrohir accompagnent Aragorn et la Compagnie Grise aux Chemins des Morts",
+        "it": "Elladan e Elrohir vanno con Aragorn e la Grigia Compagnia ai Sentieri dei Morti",
+        "ja": "エルラダンとエルロヒアが、アラゴルンや灰色の一行とともに死者の道へ向かう",
+        "ko": "엘라단과 엘로히르가 아라고른과 회색부대를 따라 사자의 길로 향한다",
+        "pt": "Elladan e Elrohir seguem com Aragorn e a Companhia Cinzenta para as Sendas dos Mortos",
+        "ru": "Элладан и Элрохир идут с Арагорном и Серой Дружиной на Тропу Мёртвых",
+        "tr": "Elladan ve Elrohir, Aragorn ve Gri Bölük'le birlikte Ölülerin Yolları'na gider",
+        "zh": "埃尔拉丹与埃洛希尔随阿拉贡和灰衣劲旅前往亡者之路"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The twins fight beside Aragorn at the Battle of the Black Gate",
+        "de": "Die Zwillinge kämpfen in der Schlacht am Schwarzen Tor an Aragorns Seite",
+        "es": "Los gemelos luchan junto a Aragorn en la Batalla de la Puerta Negra",
+        "fr": "Les jumeaux combattent aux côtés d'Aragorn à la Bataille de la Porte Noire",
+        "it": "I gemelli combattono al fianco di Aragorn nella Battaglia del Cancello Nero",
+        "ja": "双子が黒門の合戦でアラゴルンと並んで戦う",
+        "ko": "쌍둥이가 암흑의 성문 전투에서 아라고른 곁에서 싸운다",
+        "pt": "Os gêmeos lutam ao lado de Aragorn na Batalha do Portão Negro",
+        "ru": "Близнецы сражаются рядом с Арагорном в Битве у Чёрных врат",
+        "tr": "İkizler, Kara Kapı Savaşı'nda Aragorn'un yanında çarpışır",
+        "zh": "孪生兄弟在黑门之战中与阿拉贡并肩作战"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Elrond departs into the West, and his sons stay behind in Rivendell",
+        "de": "Elrond geht in den Westen, seine Söhne bleiben in Bruchtal zurück",
+        "es": "Elrond parte hacia el Oeste, y sus hijos se quedan en Rivendel",
+        "fr": "Elrond part pour l'Ouest, et ses fils demeurent à Fondcombe",
+        "it": "Elrond parte per l'Ovest, e i suoi figli restano a Gran Burrone",
+        "ja": "エルロンドが西方へ去り、息子たちは裂け谷に残る",
+        "ko": "엘론드는 서녘으로 떠나고, 두 아들은 깊은골에 남는다",
+        "pt": "Elrond parte para o Oeste, e seus filhos permanecem em Valfenda",
+        "ru": "Элронд уходит на Запад, а его сыновья остаются в Ривенделле",
+        "tr": "Elrond Batı'ya gider, oğulları ise Ayrıkvadi'de kalır",
+        "zh": "埃尔隆德离去，前往西方，两个儿子留在幽谷"
+      }
+    }
+  ]
+}

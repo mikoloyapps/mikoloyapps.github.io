@@ -1,0 +1,246 @@
+{
+  "sentence": {
+    "en": "Dáin Ironfoot beheaded Azog at thirty-two and refused to enter Moria; at two hundred and fifty-two he died axe in hand over the body of a fallen king.",
+    "de": "Dáin Eisenfuß enthauptete mit zweiunddreißig Azog und weigerte sich, Moria zu betreten; mit zweihundertzweiundfünfzig starb er, die Axt in der Hand, über dem Leichnam eines gefallenen Königs.",
+    "es": "Dáin Pie de Hierro decapitó a Azog a los treinta y dos años y se negó a entrar en Moria; a los doscientos cincuenta y dos murió hacha en mano sobre el cuerpo de un rey caído.",
+    "fr": "Dáin Pied d'Acier décapita Azog à trente-deux ans et refusa d'entrer dans la Moria ; à deux cent cinquante-deux ans, il mourut la hache à la main sur le corps d'un roi tombé.",
+    "it": "Dáin Piediferro decapitò Azog a trentadue anni e rifiutò di entrare a Moria; a duecentocinquantadue morì con l'ascia in pugno sul corpo di un re caduto.",
+    "ja": "くろがね足のダインは、三十二歳でアゾグの首をはねながらモリアに入ることを拒み、二百五十二歳で、倒れた王の亡骸の上に立ちはだかり、斧を手に果てた。",
+    "ko": "무쇠발 다인은 서른둘에 아조그의 목을 베고도 모리아에 들어가기를 거부했고, 이백쉰둘에 쓰러진 왕의 시신을 지키며 도끼를 손에 쥔 채 죽었다.",
+    "pt": "Dáin Pé de Ferro decapitou Azog aos trinta e dois anos e recusou-se a entrar em Moria; aos duzentos e cinquenta e dois, morreu de machado em punho sobre o corpo de um rei caído.",
+    "ru": "В тридцать два года Даин Железностоп обезглавил Азога и отказался войти в Морию; в двести пятьдесят два он погиб с топором в руках над телом павшего короля.",
+    "tr": "Dáin Demirayak otuz iki yaşında Azog'un başını kesti ve Moria'ya girmeyi reddetti; iki yüz elli iki yaşında, elinde baltası, savaşta düşen bir kralın naaşı başında can verdi.",
+    "zh": "戴因·铁足三十二岁时斩下阿佐格的首级，却拒绝踏入墨瑞亚；二百五十二岁时，他手握战斧，护着一位阵亡国王的遗体死去。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King under the Mountain",
+        "de": "König unter dem Berg",
+        "es": "Rey bajo la Montaña",
+        "fr": "Roi sous la Montagne",
+        "it": "Re sotto la Montagna",
+        "ja": "山の下の王",
+        "ko": "산아래의 왕",
+        "pt": "Rei sob a Montanha",
+        "ru": "Король под Горой",
+        "tr": "Dağın Altındaki Kral",
+        "zh": "山下之王"
+      },
+      "wiki": "erebor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Beheading Azog at the gate of Moria",
+        "de": "Azogs Enthauptung am Tor von Moria",
+        "es": "Decapitar a Azog a las puertas de Moria",
+        "fr": "Azog décapité à la porte de la Moria",
+        "it": "Aver decapitato Azog alla porta di Moria",
+        "ja": "モリアの門前でアゾグの首をはねたこと",
+        "ko": "모리아 문 앞에서 아조그를 참수",
+        "pt": "Decapitar Azog no portão de Moria",
+        "ru": "Обезглавил Азога у ворот Мории",
+        "tr": "Moria kapısında Azog'un başını kesmesi",
+        "zh": "在墨瑞亚大门前斩首阿佐格"
+      },
+      "wiki": "azog"
+    },
+    {
+      "label": "father",
+      "text": {
+        "en": "Náin of the Iron Hills, slain by Azog",
+        "de": "Náin aus den Eisenbergen, Azogs Opfer",
+        "es": "Náin de las Colinas de Hierro",
+        "fr": "Náin des Monts de Fer, tué par Azog",
+        "it": "Náin dei Colli Ferrosi, ucciso da Azog",
+        "ja": "アゾグに討たれたくろがね連山のナイン",
+        "ko": "아조그에게 살해된 철산의 나인",
+        "pt": "Náin (Colinas de Ferro), morto por Azog",
+        "ru": "Наин из Железных холмов, убитый Азогом",
+        "tr": "Azog'un öldürdüğü Demir Tepelerli Náin",
+        "zh": "铁丘陵的纳因，死于阿佐格之手"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Killed guarding King Brand's body",
+        "de": "Fiel im Kampf um König Brands Leichnam",
+        "es": "Muerto defendiendo el cuerpo de Brand",
+        "fr": "Tué en défendant le corps du roi Brand",
+        "it": "Caduto in difesa del corpo di re Brand",
+        "ja": "ブランド王の亡骸を守って討ち死に",
+        "ko": "브란드 왕의 시신을 지키다 전사",
+        "pt": "Morto ao defender o corpo do Rei Brand",
+        "ru": "Пал, защищая тело короля Бранда",
+        "tr": "Kral Brand'ın naaşını korurken öldü",
+        "zh": "为守护布兰德国王的遗体而战死"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Billy Connolly",
+        "de": "Billy Connolly",
+        "es": "Billy Connolly",
+        "fr": "Billy Connolly",
+        "it": "Billy Connolly",
+        "ja": "ビリー・コノリー",
+        "ko": "빌리 코널리",
+        "pt": "Billy Connolly",
+        "ru": "Билли Коннолли",
+        "tr": "Billy Connolly",
+        "zh": "比利·康诺利"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Dáin avenges his father Náin and beheads Azog on the threshold of Moria",
+        "de": "Dáin rächt seinen Vater Náin und enthauptet Azog auf der Schwelle von Moria",
+        "es": "Dáin venga a su padre Náin y decapita a Azog en el umbral de Moria",
+        "fr": "Dáin venge son père Náin et décapite Azog sur le seuil de la Moria",
+        "it": "Dáin vendica il padre Náin e decapita Azog sulla soglia di Moria",
+        "ja": "ダインが父ナインの仇を討ち、モリアの門口でアゾグの首をはねる",
+        "ko": "다인이 모리아의 문턱에서 아조그의 목을 베어 아버지 나인의 원수를 갚는다",
+        "pt": "Dáin vinga o pai, Náin, e decapita Azog na soleira de Moria",
+        "ru": "Даин мстит за своего отца Наина и обезглавливает Азога на пороге Мории",
+        "tr": "Dáin, babası Náin'in öcünü alır ve Moria'nın eşiğinde Azog'un başını keser",
+        "zh": "戴因为父亲纳因报仇，在墨瑞亚的门阶上斩下阿佐格的首级"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Dáin senses Durin's Bane beyond the gate and refuses to let his people enter Moria",
+        "de": "Dáin spürt Durins Fluch hinter dem Tor und verwehrt es seinem Volk, Moria zu betreten",
+        "es": "Dáin percibe al Daño de Durin tras la puerta y se niega a que su pueblo entre en Moria",
+        "fr": "Dáin sent le Fléau de Durin derrière la porte et refuse de laisser son peuple entrer dans la Moria",
+        "it": "Dáin avverte il Flagello di Durin oltre la porta e non permette al suo popolo di entrare a Moria",
+        "ja": "ダインが門の奥にドゥリンの禍の気配を感じ、一族がモリアに入るのを許さない",
+        "ko": "다인이 문 너머 두린의 재앙을 감지하고, 동족이 모리아에 들어가는 것을 막는다",
+        "pt": "Dáin pressente a Ruína de Durin além do portão e não deixa seu povo entrar em Moria",
+        "ru": "Даин чувствует за воротами Погибель Дурина и не позволяет своему народу войти в Морию",
+        "tr": "Dáin kapının ardındaki Durin'in Felaketi'ni sezer ve halkının Moria'ya girmesine izin vermez",
+        "zh": "戴因察觉到大门内都林的克星，不肯让族人进入墨瑞亚"
+      }
+    },
+    {
+      "when": "TA 2805",
+      "text": {
+        "en": "Dáin becomes lord of the Iron Hills on the death of his grandfather Grór",
+        "de": "Dáin wird nach dem Tod seines Großvaters Grór Herr der Eisenberge",
+        "es": "Dáin se convierte en señor de las Colinas de Hierro a la muerte de su abuelo Grór",
+        "fr": "À la mort de son grand-père Grór, Dáin devient seigneur des Monts de Fer",
+        "it": "Dáin diventa signore dei Colli Ferrosi alla morte del nonno Grór",
+        "ja": "祖父グロールの死により、ダインがくろがね連山の領主となる",
+        "ko": "할아버지 그로르가 죽자 다인이 철산의 영주가 된다",
+        "pt": "Dáin torna-se senhor das Colinas de Ferro com a morte do avô, Grór",
+        "ru": "После смерти своего деда Грора Даин становится правителем Железных холмов",
+        "tr": "Dáin, büyükbabası Grór'un ölümü üzerine Demir Tepeler'in beyi olur",
+        "zh": "祖父格罗尔去世，戴因继任铁丘陵领主"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Dáin marches to Erebor with more than five hundred Dwarves to help Thorin",
+        "de": "Dáin zieht mit mehr als fünfhundert Zwergen zum Erebor, um Thorin beizustehen",
+        "es": "Dáin marcha hacia Erebor con más de quinientos enanos para ayudar a Thorin",
+        "fr": "Dáin marche vers Erebor avec plus de cinq cents Nains pour secourir Thorin",
+        "it": "Dáin marcia su Erebor con più di cinquecento Nani per aiutare Thorin",
+        "ja": "ダインがトーリンを助けるため、五百人を超えるドワーフを率いてエレボールへ進軍する",
+        "ko": "다인이 소린을 도우러 난쟁이 500여 명을 이끌고 에레보르로 진군한다",
+        "pt": "Dáin marcha para Erebor com mais de quinhentos anões em auxílio de Thorin",
+        "ru": "Даин выступает к Эребору с отрядом более чем в пятьсот гномов, чтобы помочь Торину",
+        "tr": "Dáin, Thorin'e yardım etmek için beş yüzü aşkın cüceyle Erebor'a yürür",
+        "zh": "戴因率领五百多名矮人奔赴埃瑞博，援助梭林"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Dáin is crowned after Thorin's death and pays Bard the promised share of the treasure",
+        "de": "Nach Thorins Tod wird Dáin gekrönt und zahlt Bard den versprochenen Anteil am Schatz aus",
+        "es": "Dáin es coronado tras la muerte de Thorin y entrega a Bardo la parte prometida del tesoro",
+        "fr": "Couronné après la mort de Thorin, Dáin remet à Bard la part promise du trésor",
+        "it": "Dáin è incoronato dopo la morte di Thorin e versa a Bard la parte di tesoro promessa",
+        "ja": "トーリンの死後、ダインが王位に就き、約束どおりバルドに財宝の分け前を渡す",
+        "ko": "소린이 죽은 뒤 다인이 왕위에 올라, 바르드에게 약속된 보물의 몫을 치른다",
+        "pt": "Dáin é coroado após a morte de Thorin e entrega a Bard a parte prometida do tesouro",
+        "ru": "После гибели Торина Даин коронуется и выплачивает Барду обещанную долю сокровищ",
+        "tr": "Thorin'in ölümünden sonra Dáin taç giyer ve Bard'a hazineden söz verilen payı öder",
+        "zh": "梭林死后，戴因加冕为王，并将许诺的那份财宝付给巴德"
+      }
+    },
+    {
+      "when": "TA 2989",
+      "text": {
+        "en": "Dáin reluctantly lets Balin leave Erebor to resettle Moria",
+        "de": "Nur widerstrebend lässt Dáin zu, dass Balin den Erebor verlässt, um Moria neu zu besiedeln",
+        "es": "Dáin permite a regañadientes que Balin deje Erebor para volver a poblar Moria",
+        "fr": "Dáin laisse à contrecœur Balin quitter Erebor pour recoloniser la Moria",
+        "it": "A malincuore, Dáin lascia che Balin parta da Erebor per ripopolare Moria",
+        "ja": "ダインが、モリア再興を目指すバーリンのエレボール出立をしぶしぶ認める",
+        "ko": "다인이 모리아에 다시 정착하려고 에레보르를 떠나는 발린을 마지못해 보내 준다",
+        "pt": "A contragosto, Dáin permite que Balin deixe Erebor para recolonizar Moria",
+        "ru": "Даин скрепя сердце отпускает Балина из Эребора заново заселить Морию",
+        "tr": "Dáin, Balin'in Moria'ya yeniden yerleşmek üzere Erebor'dan ayrılmasına gönülsüzce izin verir",
+        "zh": "戴因勉强同意巴林离开埃瑞博，前去重建墨瑞亚"
+      }
+    },
+    {
+      "text": {
+        "en": "Dáin puts off Sauron's messenger, who wants Bilbo's ring, and sends Glóin to warn Bilbo",
+        "de": "Dáin hält Saurons Boten hin, der Bilbos Ring verlangt, und schickt Glóin, um Bilbo zu warnen",
+        "es": "Dáin da largas al mensajero de Sauron, que busca el anillo de Bilbo, y envía a Glóin a avisar al hobbit",
+        "fr": "Dáin fait attendre le messager de Sauron, qui veut l'anneau de Bilbon, et envoie Glóin prévenir le Hobbit",
+        "it": "Dáin prende tempo con il messaggero di Sauron, che vuole l'anello di Bilbo, e manda Glóin ad avvertire Bilbo",
+        "ja": "ダインがビルボの指輪を求めるサウロンの使者への返答を延ばし、グローインを遣わしてビルボに警告する",
+        "ko": "다인이 빌보의 반지를 노리는 사우론의 전령에게 답을 미루고, 글로인을 보내 빌보에게 경고한다",
+        "pt": "Dáin ganha tempo com o mensageiro de Sauron, que quer o anel de Bilbo, e envia Glóin para alertar o hobbit",
+        "ru": "Даин тянет с ответом посланцу Саурона, которому нужно Кольцо Бильбо, и шлёт Глоина предупредить хоббита",
+        "tr": "Dáin, Bilbo'nun yüzüğünü isteyen Sauron'un habercisini oyalar ve Bilbo'yu uyarması için Glóin'i yollar",
+        "zh": "索隆的使者索要比尔博的戒指，戴因拖延不答，并派格罗因去向比尔博示警"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Dáin falls at the gate of Erebor, defending the body of King Brand against the Easterlings",
+        "de": "Dáin fällt am Tor des Erebor, wo er den Leichnam König Brands gegen die Ostlinge verteidigt",
+        "es": "Dáin cae ante la puerta de Erebor defendiendo de los Orientales el cuerpo del rey Brand",
+        "fr": "Dáin tombe à la porte d'Erebor en défendant contre les Orientaux le corps du roi Brand",
+        "it": "Dáin cade alla porta di Erebor difendendo dagli Esterling il corpo di re Brand",
+        "ja": "ダインがエレボールの門前で、東夷からブランド王の亡骸を守って倒れる",
+        "ko": "다인이 에레보르 성문에서 동부인에 맞서 브란드 왕의 시신을 지키다 쓰러진다",
+        "pt": "Dáin tomba no portão de Erebor, defendendo dos orientais o corpo do Rei Brand",
+        "ru": "Даин гибнет у ворот Эребора, защищая от вастаков тело короля Бранда",
+        "tr": "Dáin, Erebor kapısında Kral Brand'ın naaşını Doğululara karşı savunurken ölür",
+        "zh": "戴因在埃瑞博大门前抵御东夷，为保护布兰德国王的遗体而战死"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "dainII",
+      "occasion": {
+        "en": "to the messenger of Sauron at the gate of Erebor, when pressed to answer",
+        "de": "zu Saurons Boten am Tor des Erebor, als dieser auf eine Antwort drängt",
+        "es": "al mensajero de Sauron a las puertas de Erebor, cuando le exige una respuesta",
+        "fr": "au messager de Sauron, à la porte d'Erebor, qui le presse de répondre",
+        "it": "al messaggero di Sauron alla porta di Erebor, incalzato perché risponda",
+        "ja": "エレボールの門で返答を迫られ、サウロンの使者に",
+        "ko": "에레보르 성문에서 대답을 재촉하는 사우론의 전령에게",
+        "pt": "ao mensageiro de Sauron no portão de Erebor, quando pressionado a responder",
+        "ru": "посланцу Саурона у ворот Эребора, когда тот требует ответа",
+        "tr": "Erebor kapısında, yanıt için sıkıştırıldığında Sauron'un habercisine",
+        "zh": "在埃瑞博大门前，被索隆的使者催逼答复时"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](celebrian/1.jpg)
+![Celebrían, Tochter Celeborns und Galadriels, in einem sonnenhellen Wald](celebrian/1.jpg)
 
 <53>**Celebrían** war eine adlige Elbin, die Tochter von Celeborn und Galadriel, die Ehefrau von Elrond und die Mutter von Elladan, Elrohir und Arwen.
 

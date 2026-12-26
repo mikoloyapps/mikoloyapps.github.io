@@ -1,4 +1,4 @@
-![](wraithWorld/0.jpg)
+![A crowned Ringwraith as seen in the wraith-world](wraithWorld/0.jpg)
 
 <53>The **wraith-world** was the unseen realm in which cursed spirits such as the Ringwraiths had form.
 

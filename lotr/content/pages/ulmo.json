@@ -1,0 +1,214 @@
+{
+  "sentence": {
+    "en": "Ulmo, Lord of Waters, kept speaking to Elves and Men through rivers and dreams when the other Valar had left Middle-earth to face Morgoth alone.",
+    "de": "Ulmo, der Herr der Wasser, sprach durch Flüsse und Träume weiter zu Elben und Menschen, als die übrigen Valar Mittelerde im Kampf gegen Morgoth sich selbst überlassen hatten.",
+    "es": "Ulmo, Señor de las Aguas, siguió hablando a Elfos y Hombres a través de ríos y sueños cuando los demás Valar habían dejado a la Tierra Media sola frente a Morgoth.",
+    "fr": "Ulmo, Seigneur des Eaux, continua de parler aux Elfes et aux Hommes par les rivières et les rêves, alors que les autres Valar avaient laissé la Terre du Milieu seule face à Morgoth.",
+    "it": "Ulmo, Signore delle Acque, continuò a parlare a Elfi e Uomini attraverso fiumi e sogni quando gli altri Valar avevano ormai lasciato la Terra di Mezzo sola di fronte a Morgoth.",
+    "ja": "他のヴァラールが中つ国（なかつくに）を離れ、孤立無援でモルゴスに立ち向かうに任せた後も、水の王ウルモは川や夢を通じてエルフと人間に語りかけ続けた。",
+    "ko": "다른 발라들이 가운데땅을 떠나 홀로 모르고스와 맞서도록 내버려둔 뒤에도, 물의 군주 울모는 강물과 꿈을 통해 요정과 인간에게 끊임없이 말을 걸었다.",
+    "pt": "Ulmo, Senhor das Águas, continuou a falar a elfos e homens por rios e sonhos quando os outros Valar já haviam deixado a Terra-média sozinha diante de Morgoth.",
+    "ru": "Улмо, Владыка вод, говорил с эльфами и людьми через реки и сны и тогда, когда прочие валар оставили Средиземье один на один с Морготом.",
+    "tr": "Öteki Valar, Orta Dünya'yı Morgoth'un karşısında yalnız bırakıp gittiğinde Suların Efendisi Ulmo, ırmaklar ve düşler aracılığıyla elflere ve insanlara seslenmeyi sürdürmüştür.",
+    "zh": "其他维拉离开中洲，任其独自面对魔苟斯，众水之主乌欧牟却始终借着河流与梦境，向精灵和人类传话。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Vala, second in might only to Manwë",
+        "de": "Vala, der mächtigste nach Manwe",
+        "es": "Vala, solo inferior en poder a Manwë",
+        "fr": "Vala, second en puissance après Manwë",
+        "it": "Vala, per potenza secondo solo a Manwë",
+        "ja": "マンウェに次ぐ力を持つヴァラ",
+        "ko": "만웨 다음으로 강한 발라",
+        "pt": "Vala, inferior em poder só a Manwë",
+        "ru": "Вала, по могуществу второй после Манвэ",
+        "tr": "Vala, kudrette Manwë'den sonra ikinci",
+        "zh": "维拉，力量仅次于曼威"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The Outer Ocean, where he lives alone",
+        "de": "Das Äußere Meer, wo er allein lebt",
+        "es": "El Océano Exterior, donde vive solo",
+        "fr": "L'Océan Extérieur, où il vit seul",
+        "it": "L'Oceano Esterno, dove vive da solo",
+        "ja": "独り住まう外なる大洋",
+        "ko": "홀로 지내는 바깥바다",
+        "pt": "O Oceano Exterior, onde vive só",
+        "ru": "Внешний океан, где он живёт один",
+        "tr": "Tek başına yaşadığı Dış Okyanus",
+        "zh": "外环海，独居于此"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Sending Tuor to warn Gondolin",
+        "de": "Die Warnung an Gondolin durch Tuor",
+        "es": "Enviar a Tuor a prevenir a Gondolin",
+        "fr": "L'envoi de Tuor pour avertir Gondolin",
+        "it": "Aver mandato Tuor ad avvertire Gondolin",
+        "ja": "トゥオルを遣わしたゴンドリンへの警告",
+        "ko": "투오르를 보내 곤돌린에 경고함",
+        "pt": "Enviar Tuor para alertar Gondolin",
+        "ru": "Послал Туора предостеречь Гондолин",
+        "tr": "Tuor'u Gondolin'i uyarmaya göndermesi",
+        "zh": "派图奥向刚多林示警"
+      },
+      "wiki": "tuor"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Speaks through water, dreams and horns",
+        "de": "Spricht durch Wasser, Träume und Hörner",
+        "es": "Habla por el agua, sueños y cuernos",
+        "fr": "Voix dans l'eau, les rêves et les cors",
+        "it": "Parla attraverso acque, sogni e corni",
+        "ja": "水と夢と角笛を通じて語る力",
+        "ko": "물과 꿈, 뿔나팔로 말을 전함",
+        "pt": "Fala pela água, por sonhos e trompas",
+        "ru": "Говорит голосом воды, снов и рогов",
+        "tr": "Suyla, düşlerle ve borularla seslenmek",
+        "zh": "借流水、梦境与号角传话"
+      }
+    },
+    {
+      "label": "friend",
+      "wiki": "manwe"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Ulmo tears an island from the seabed and carries the Vanyar and the Noldor west on it",
+        "de": "Ulmo reißt eine Insel vom Meeresgrund los und bringt auf ihr die Vanyar und die Noldor nach Westen",
+        "es": "Ulmo arranca una isla del fondo del mar y lleva en ella a los Vanyar y los Noldor hacia el oeste",
+        "fr": "Ulmo arrache une île au fond de la mer et y transporte les Vanyar et les Noldor vers l'ouest",
+        "it": "Ulmo strappa un'isola al fondo del mare e su di essa porta a ovest i Vanyar e i Noldor",
+        "ja": "ウルモが海底から島を引き抜き、ヴァンヤールとノルドールを乗せて西へ運ぶ",
+        "ko": "울모가 해저에서 섬을 뜯어내 바냐르와 놀도르를 태우고 서쪽으로 나른다",
+        "pt": "Ulmo arranca uma ilha do fundo do mar e nela leva os Vanyar e os Noldor para o oeste",
+        "ru": "Улмо отрывает остров от морского дна и перевозит на нём ваньяр и нолдор на запад",
+        "tr": "Ulmo deniz dibinden bir ada söküp Vanyar ile Noldor'u onun üzerinde batıya taşır",
+        "zh": "乌欧牟将一座岛屿从海床上拔起，载着凡雅族和诺多族西渡"
+      }
+    },
+    {
+      "when": "FA 50",
+      "text": {
+        "en": "Ulmo sends Turgon and Finrod dreams beside the Sirion that drive each to build a refuge",
+        "de": "Ulmo schickt Turgon und Finrod am Sirion Träume, die jeden von ihnen zum Bau einer Zuflucht treiben",
+        "es": "Ulmo envía a Turgon y Finrod, junto al Sirion, sueños que impulsan a cada uno a construir un refugio",
+        "fr": "Au bord du Sirion, Ulmo envoie à Turgon et à Finrod des rêves qui poussent chacun à bâtir un refuge",
+        "it": "Presso il Sirion Ulmo manda a Turgon e Finrod sogni che spingono ciascuno a costruirsi un rifugio",
+        "ja": "ウルモがシリオンのほとりでトゥアゴンとフィンロドに夢を送り、それぞれを隠れ処の建設へ駆り立てる",
+        "ko": "울모가 시리온강 가에서 투르곤과 핀로드에게 꿈을 보내, 저마다 은신처를 세우게 한다",
+        "pt": "Ulmo envia a Turgon e Finrod, junto ao Sirion, sonhos que levam cada um a construir um refúgio",
+        "ru": "У Сириона Улмо посылает Тургону и Финроду сны, побуждающие каждого построить убежище",
+        "tr": "Ulmo'nun Sirion kıyısında gönderdiği düşler, Turgon ile Finrod'u birer sığınak kurmaya yöneltir",
+        "zh": "乌欧牟在西瑞安河畔托梦给图尔巩和芬罗德，促使两人各自建起避难之所"
+      }
+    },
+    {
+      "text": {
+        "en": "Ulmo warns Turgon of treachery and has him leave armour at Vinyamar for a future messenger",
+        "de": "Ulmo warnt Turgon vor Verrat und lässt ihn in Vinyamar eine Rüstung für einen künftigen Boten hinterlegen",
+        "es": "Ulmo advierte a Turgon de una traición y le hace dejar en Vinyamar una armadura para un futuro mensajero",
+        "fr": "Ulmo met Turgon en garde contre la trahison et lui fait laisser une armure à Vinyamar pour un futur messager",
+        "it": "Ulmo avverte Turgon del tradimento e gli fa lasciare a Vinyamar un'armatura per un futuro messaggero",
+        "ja": "ウルモがトゥアゴンに裏切りを警告し、後に来る使者のためヴィンヤマールに武具を残させる",
+        "ko": "울모가 투르곤에게 배신을 경고하고, 훗날 올 전령을 위해 비냐마르에 갑옷을 남기게 한다",
+        "pt": "Ulmo alerta Turgon sobre uma traição e o faz deixar em Vinyamar uma armadura para um futuro mensageiro",
+        "ru": "Улмо предупреждает Тургона об измене и велит оставить в Виньямаре доспехи для будущего посланца",
+        "tr": "Ulmo Turgon'u ihanete karşı uyarır ve gelecekteki bir haberci için Vinyamar'da zırh bıraktırır",
+        "zh": "乌欧牟警告图尔巩提防背叛，并让他在温雅玛为将来的信使留下一副盔甲"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Ulmo rises from a storm before Tuor and sends him to tell Turgon to abandon Gondolin",
+        "de": "Ulmo erhebt sich vor Tuor aus dem Sturm und schickt ihn zu Turgon mit der Mahnung, Gondolin aufzugeben",
+        "es": "Ulmo surge de una tormenta ante Tuor y lo envía a decir a Turgon que abandone Gondolin",
+        "fr": "Ulmo surgit d'une tempête devant Tuor et l'envoie dire à Turgon d'abandonner Gondolin",
+        "it": "Ulmo sorge da una tempesta davanti a Tuor e lo manda a dire a Turgon di abbandonare Gondolin",
+        "ja": "ウルモが嵐の中からトゥオルの前に現れ、ゴンドリンを捨てよとの伝言を託してトゥアゴンのもとへ遣わす",
+        "ko": "울모가 폭풍 속에서 투오르 앞에 솟아올라, 곤돌린을 버리라는 말을 투르곤에게 전하게 한다",
+        "pt": "Ulmo surge de uma tempestade diante de Tuor e o envia para dizer a Turgon que abandone Gondolin",
+        "ru": "Улмо встаёт перед Туором из бури и посылает его к Тургону с наказом покинуть Гондолин",
+        "tr": "Ulmo fırtınadan yükselip Tuor'a görünür ve onunla Turgon'a Gondolin'i terk etmesi için haber yollar",
+        "zh": "乌欧牟自风暴中现身于图奥面前，派他去劝图尔巩舍弃刚多林"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Gondolin burns after Turgon has refused Ulmo's warning and Maeglin has betrayed the city",
+        "de": "Gondolin brennt, nachdem Turgon Ulmos Warnung verworfen und Maeglin die Stadt verraten hat",
+        "es": "Gondolin arde después de que Turgon desoiga la advertencia de Ulmo y Maeglin traicione la ciudad",
+        "fr": "Gondolin brûle, après que Turgon a repoussé l'avertissement d'Ulmo et que Maeglin a trahi la cité",
+        "it": "Gondolin brucia dopo che Turgon ha respinto l'avvertimento di Ulmo e Maeglin ha tradito la città",
+        "ja": "トゥアゴンがウルモの警告を退け、マイグリンが都を裏切った末に、ゴンドリンは炎上する",
+        "ko": "투르곤이 울모의 경고를 물리치고 마에글린이 도시를 배신한 끝에, 곤돌린이 불탄다",
+        "pt": "Gondolin arde depois que Turgon recusa o aviso de Ulmo e Maeglin trai a cidade",
+        "ru": "Гондолин горит: Тургон не внял предостережению Улмо, а Маэглин предал город",
+        "tr": "Turgon Ulmo'nun uyarısını reddetmiş, Maeglin kente ihanet etmiştir; Gondolin yanar",
+        "zh": "图尔巩拒听乌欧牟的警告，迈格林又出卖了城市，刚多林陷入火海"
+      }
+    },
+    {
+      "text": {
+        "en": "Ulmo lifts Elwing and her Silmaril from the waves and gives her the form of a great white bird",
+        "de": "Ulmo hebt Elwing mit ihrem Silmaril aus den Wellen und gibt ihr die Gestalt eines großen weißen Vogels",
+        "es": "Ulmo alza de las olas a Elwing con su Silmaril y le da la forma de una gran ave blanca",
+        "fr": "Ulmo soulève des flots Elwing et son Silmaril et donne à celle-ci la forme d'un grand oiseau blanc",
+        "it": "Ulmo solleva Elwing e il suo Silmaril dalle onde e le dà la forma di un grande uccello bianco",
+        "ja": "ウルモがエルウィングをシルマリルもろとも波間から救い上げ、大きな白い鳥の姿を与える",
+        "ko": "울모가 엘윙과 실마릴을 파도에서 건져 올리고, 엘윙에게 크고 흰 새의 모습을 준다",
+        "pt": "Ulmo ergue das ondas Elwing e sua Silmaril e dá a ela a forma de uma grande ave branca",
+        "ru": "Улмо поднимает из волн Эльвинг с её Сильмариллом и даёт ей облик большой белой птицы",
+        "tr": "Ulmo, Elwing'i Silmaril'iyle birlikte dalgalardan çıkarır ve ona büyük, beyaz bir kuş sureti verir",
+        "zh": "乌欧牟从波涛中托起埃尔汶和她的精灵宝钻，赐她白色大鸟之形"
+      }
+    },
+    {
+      "text": {
+        "en": "Ulmo speaks up for Eärendil in Valinor, and Manwë sends out the host that overthrows Morgoth",
+        "de": "Ulmo spricht in Valinor für Earendil, und Manwe entsendet das Heer, das Morgoth stürzt",
+        "es": "Ulmo intercede por Eärendil en Valinor, y Manwë envía al ejército que derrota a Morgoth",
+        "fr": "Ulmo plaide pour Eärendil en Valinor, et Manwë envoie l'armée qui renverse Morgoth",
+        "it": "Ulmo intercede per Eärendil a Valinor, e Manwë invia l'esercito che abbatte Morgoth",
+        "ja": "ヴァリノールでウルモがエアレンディルを弁護し、マンウェがモルゴスを打ち倒す軍勢を送り出す",
+        "ko": "울모가 발리노르에서 에아렌딜을 변호하고, 만웨가 모르고스를 무너뜨릴 군대를 보낸다",
+        "pt": "Ulmo intercede por Eärendil em Valinor, e Manwë envia o exército que derrota Morgoth",
+        "ru": "В Валиноре Улмо вступается за Эарендиля, и Манвэ высылает воинство, которое повергает Моргота",
+        "tr": "Ulmo Valinor'da Eärendil'in lehine konuşur, Manwë de Morgoth'u devirecek orduyu yola çıkarır",
+        "zh": "乌欧牟在维林诺为埃雅仁迪尔进言，曼威派出大军，推翻魔苟斯"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "ulmo",
+      "occasion": {
+        "en": "to Turgon, before he leaves Vinyamar for Gondolin",
+        "de": "zu Turgon, bevor dieser Vinyamar verlässt und nach Gondolin zieht",
+        "es": "a Turgon, antes de que deje Vinyamar para ir a Gondolin",
+        "fr": "à Turgon, avant son départ de Vinyamar pour Gondolin",
+        "it": "a Turgon, prima che lasci Vinyamar per Gondolin",
+        "ja": "ヴィンヤマールを去りゴンドリンへ向かう前のトゥアゴンに",
+        "ko": "비냐마르를 떠나 곤돌린으로 가려는 투르곤에게",
+        "pt": "a Turgon, antes que este troque Vinyamar por Gondolin",
+        "ru": "Тургону, перед его уходом из Виньямара в Гондолин",
+        "tr": "Turgon'a, Vinyamar'dan Gondolin'e gitmek üzere ayrılmadan önce",
+        "zh": "对图尔巩，在他离开温雅玛前往刚多林之前"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](helmHammerhand/1.jpg)
+![Helm Manomartillo con armadura y yelmo con cuernos, seguido de sus guerreros](helmHammerhand/1.jpg)
 
 <53>**Helm Manomartillo** fue el noveno rey de Rohan, y el último de la primera línea de sus reyes. Su reinado estuvo marcado por la guerra con los Dunlendinos, que intentaron usurparle el gobierno de Rohan.
 

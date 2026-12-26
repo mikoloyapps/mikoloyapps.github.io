@@ -1,4 +1,4 @@
-![](caranthir/1.jpg)
+![Fëanor'un dördüncü oğlu Kara Caranthir, karla kaplı köknarların önünde](caranthir/1.jpg)
 
 <53>**Caranthir**, diğer adıyla Kara Caranthir, Fëanor'un dördüncü oğluydu; yedi kardeşin en serti ve en çabuk öfkeleneniydi.
 

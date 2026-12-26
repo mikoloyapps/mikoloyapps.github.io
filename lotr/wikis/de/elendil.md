@@ -1,4 +1,4 @@
-![](elendil/1.jpg)
+![Einer der Argonath, der riesigen steinernen Könige über dem Anduin (Film)](elendil/1.jpg)
 
 > *„Aus dem Großen Meer bin ich nach Mittelerde gekommen.“*
 >> \- Elendil bei der Landung in Mittelerde, in „Die Rückkehr des Königs“

@@ -1,4 +1,4 @@
-![](denethor/1.jpg)
+![Denethor dei Laiquendi accovacciato su un ramo con la sua lancia](denethor/1.jpg)
 
 <53>**Denethor** era un Elfo nandorin, figlio di Lenwë. Visse durante gli Anni degli Alberi e fu il primo e ultimo Re dei Laiquendi di Ossiriand.
 

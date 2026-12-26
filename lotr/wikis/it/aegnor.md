@@ -1,4 +1,4 @@
-![](aegnor/1.jpg)
+![Aegnor, figlio di Finarfin, in manto grigio-azzurro davanti a un bosco scuro](aegnor/1.jpg)
 
 <53>**Aegnor** era un Elfo Noldorin, il terzo figlio di Finarfin, fratello maggiore di Galadriel, fratello minore di Finrod Felagund e Angrod e signore dei Noldor del Dorthonion nella Prima Era.
 

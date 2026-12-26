@@ -1,4 +1,4 @@
-![](rohan/1.jpg)
+![Riders of Rohan with tall spears advance through a mountain valley](rohan/1.jpg)
 
 > *"Where now the horse and the rider? Where is the horn that was blowing?"*
 >> \- Aragorn, to his companions before Edoras, in The Two Towers
@@ -82,7 +82,7 @@
 # The Rohirrim
 ---
 
-![](rohan/8.jpg)
+![Riders with long spears and green banners on the plains](rohan/8.jpg)
 
 #### Riders with long spears and green banners on the plains
 
@@ -106,7 +106,7 @@
 # In the Films
 ---
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai scale the Deeping Wall on ladders during the night assault (film)](battleOfTheHornburg/1.jpg)
 
 #### The Hornburg and the Deeping Wall in the rain (film)
 

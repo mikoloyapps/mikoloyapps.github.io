@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![Ein elbisches Heer unter den Mauern von Angband](nirnaethArnoediad/1.jpg)
 
 > *„Aure entuluva! Es wird wieder Tag werden!“*
 >> \- Húrin zu den Trollen von Gothmogs Leibwache, im „Silmarillion“

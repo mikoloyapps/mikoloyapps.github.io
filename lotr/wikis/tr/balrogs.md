@@ -1,4 +1,4 @@
-![](moria/4.jpg)
+![Durin'in Felaketi, Moria'nın Balrog'u, ateş ve duman içinde kükrüyor (dizi)](moria/4.jpg)
 
 > *"Ben Gizli Ateş'in hizmetkârıyım, Anor alevinin hâkimiyim."*
 >> \- Gandalf, Khazad-dûm Köprüsü'nde Balrog'a, Yüzük Kardeşliği'nde
@@ -85,7 +85,7 @@
 # Filmlerde
 ---
 
-![](durinsBane/1.jpg)
+![Kral III. Durin, Khazad-dûm'un derinliklerinde Balrog'un karşısında (dizi)](durinsBane/1.jpg)
 
 #### Boynuzlu Balrog alevlerin içinden yükseliyor (film)
 

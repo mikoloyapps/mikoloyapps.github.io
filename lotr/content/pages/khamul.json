@@ -1,0 +1,214 @@
+{
+  "sentence": {
+    "en": "Khamûl the Easterling stood second only to the Witch-king among the Nazgûl, and he is the only Ringwraith whose name Tolkien gave.",
+    "de": "Khamûl der Ostling stand unter den Nazgûl nur dem Hexenkönig nach, und er ist der einzige Ringgeist, dessen Namen Tolkien genannt hat.",
+    "es": "Khamûl el Oriental solo cedía en rango ante el Rey Brujo entre los Nazgûl, y es el único Espectro del Anillo al que Tolkien dio nombre.",
+    "fr": "Khamûl l'Oriental ne le cédait qu'au Roi-Sorcier parmi les Nazgûl, et il est le seul Spectre de l'Anneau dont Tolkien nous ait livré le nom.",
+    "it": "Khamûl l'Esterling era secondo solo al Re Stregone fra i Nazgûl, ed è l'unico Spettro dell'Anello di cui Tolkien abbia rivelato il nome.",
+    "ja": "東夷のカムールは、ナズグルの中で魔王に次ぐ地位にあり、トールキンが名を明かしたただ一人の指輪の幽鬼である。",
+    "ko": "동부인 카물은 나즈굴 가운데 마술사왕 다음가는 자였으며, 톨킨이 이름을 밝힌 유일한 반지악령이다.",
+    "pt": "Khamûl, o Oriental, só ficava abaixo do Rei dos Bruxos entre os Nazgûl, e é o único Espectro do Anel cujo nome Tolkien revelou.",
+    "ru": "Кхамул Вастак уступал среди назгулов одному лишь Королю-чародею, и он единственный из призраков Кольца, чьё имя назвал Толкин.",
+    "tr": "Nazgûller arasında yalnızca Cadı Kral'ın gerisinde duran Doğulu Khamûl, Tolkien'in adını verdiği tek Yüzüktayfı'dır.",
+    "zh": "东夷人可哈穆尔在那兹古尔中的地位仅次于巫王，也是唯一一个托尔金给出了名字的戒灵。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Easterling, once a mortal man",
+        "de": "Ostling, einst ein sterblicher Mensch",
+        "es": "Oriental, antaño un hombre mortal",
+        "fr": "Oriental, jadis Homme mortel",
+        "it": "Esterling, un tempo Uomo mortale",
+        "ja": "もとは定命の人間だった東夷",
+        "ko": "동부인, 본래 필멸의 인간",
+        "pt": "Oriental, outrora um homem mortal",
+        "ru": "Вастак, некогда смертный человек",
+        "tr": "Doğulu, bir zamanlar ölümlü bir insan",
+        "zh": "东夷人，原为凡人"
+      }
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Sauron's lieutenant in Dol Guldur",
+        "de": "Saurons Statthalter in Dol Guldur",
+        "es": "Lugarteniente de Sauron en Dol Guldur",
+        "fr": "Lieutenant de Sauron à Dol Guldur",
+        "it": "Luogotenente di Sauron a Dol Guldur",
+        "ja": "ドル・グルドゥアにおけるサウロンの副官",
+        "ko": "돌 굴두르를 맡은 사우론의 부관",
+        "pt": "Lugar-tenente de Sauron em Dol Guldur",
+        "ru": "Наместник Саурона в Дол Гулдуре",
+        "tr": "Sauron'un Dol Guldur'daki vekili",
+        "zh": "索隆在多古尔都的副手"
+      },
+      "wiki": "dolGuldur"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "The Shadow of the East",
+        "de": "Der Schatten des Ostens",
+        "es": "La Sombra del Este",
+        "fr": "L'Ombre de l'Est",
+        "it": "L'Ombra dell'Est",
+        "ja": "東方の影",
+        "ko": "동쪽의 그림자",
+        "pt": "A Sombra do Leste",
+        "ru": "Тень Востока",
+        "tr": "Doğu'nun Gölgesi",
+        "zh": "东方魔影"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Perished in the fire of Mount Doom",
+        "de": "Umgekommen im Feuer des Schicksalsbergs",
+        "es": "Murió en el fuego del Monte del Destino",
+        "fr": "Consumé par la Montagne du Destin",
+        "it": "Perito nel fuoco del Monte Fato",
+        "ja": "滅びの山の火の中で消滅",
+        "ko": "운명의 산 불길 속에서 소멸",
+        "pt": "Pereceu no fogo da Montanha da Perdição",
+        "ru": "Сгинул в огне Роковой горы",
+        "tr": "Hüküm Dağı'nın ateşinde yok oldu",
+        "zh": "在末日山的烈火中灭亡"
+      },
+      "wiki": "mountDoom"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Khamûl, a mortal Easterling, receives one of the nine Rings of Power from Sauron",
+        "de": "Khamûl, ein sterblicher Ostling, erhält von Sauron einen der neun Ringe der Macht",
+        "es": "Khamûl, un oriental mortal, recibe de Sauron uno de los nueve Anillos de Poder",
+        "fr": "Khamûl, un Oriental mortel, reçoit de Sauron l'un des neuf Anneaux de Pouvoir",
+        "it": "Khamûl, un Esterling mortale, riceve da Sauron uno dei nove Anelli del Potere",
+        "ja": "定命の東夷カムールが、サウロンから九つの力の指輪の一つを授かる",
+        "ko": "필멸의 동부인 카물이 사우론에게서 아홉 힘의 반지 중 하나를 받는다",
+        "pt": "Khamûl, um oriental mortal, recebe de Sauron um dos nove Anéis de Poder",
+        "ru": "Кхамул, смертный вастак, получает от Саурона одно из девяти Колец власти",
+        "tr": "Ölümlü bir Doğulu olan Khamûl, dokuz Güç Yüzüğü'nden birini Sauron'dan alır",
+        "zh": "东夷凡人可哈穆尔从索隆手中得到九枚力量之戒中的一枚"
+      }
+    },
+    {
+      "when": "SA 2251",
+      "text": {
+        "en": "Khamûl first appears as one of the Nazgûl, the nine servants of Sauron",
+        "de": "Khamûl tritt erstmals als einer der Nazgûl auf, der neun Diener Saurons",
+        "es": "Khamûl aparece por primera vez como uno de los Nazgûl, los nueve servidores de Sauron",
+        "fr": "Khamûl apparaît pour la première fois parmi les Nazgûl, les neuf serviteurs de Sauron",
+        "it": "Khamûl compare per la prima volta fra i Nazgûl, i nove servi di Sauron",
+        "ja": "カムールが、サウロンに仕える九人の僕ナズグルの一人として初めて姿を現す",
+        "ko": "카물이 사우론의 아홉 종, 나즈굴의 하나로 처음 모습을 드러낸다",
+        "pt": "Khamûl aparece pela primeira vez como um dos Nazgûl, os nove servos de Sauron",
+        "ru": "Кхамул впервые появляется как один из назгулов, девяти прислужников Саурона",
+        "tr": "Khamûl ilk kez Sauron'un dokuz hizmetkârından, yani Nazgûllerden biri olarak ortaya çıkar",
+        "zh": "可哈穆尔首次以那兹古尔的身份现身，位列索隆的九名仆从"
+      }
+    },
+    {
+      "when": "TA 2951",
+      "text": {
+        "en": "Sauron sends three Nazgûl to Dol Guldur, and Khamûl takes command of the fortress",
+        "de": "Sauron entsendet drei Nazgûl nach Dol Guldur, und Khamûl übernimmt den Befehl über die Festung",
+        "es": "Sauron envía a tres Nazgûl a Dol Guldur, y Khamûl toma el mando de la fortaleza",
+        "fr": "Sauron envoie trois Nazgûl à Dol Guldur, et Khamûl prend le commandement de la forteresse",
+        "it": "Sauron invia tre Nazgûl a Dol Guldur e Khamûl assume il comando della fortezza",
+        "ja": "サウロンが三人のナズグルをドル・グルドゥアに送り、カムールが砦の指揮を執る",
+        "ko": "사우론이 나즈굴 셋을 돌 굴두르로 보내고, 카물이 요새의 지휘를 맡는다",
+        "pt": "Sauron envia três Nazgûl a Dol Guldur, e Khamûl assume o comando da fortaleza",
+        "ru": "Саурон посылает в Дол Гулдур трёх назгулов, и Кхамул принимает начальство над крепостью",
+        "tr": "Sauron, Dol Guldur'a üç Nazgûl gönderir; kalenin komutasını Khamûl üstlenir",
+        "zh": "索隆派三个那兹古尔前往多古尔都，由可哈穆尔统领这座要塞"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Khamûl asks Farmer Maggot for \"Baggins\" shortly before Frodo comes to the farm",
+        "de": "Khamûl fragt Bauer Maggot nach „Beutlin“, kurz bevor Frodo auf den Hof kommt",
+        "es": "Khamûl pregunta al granjero Maggot por \"Bolsón\" poco antes de que Frodo llegue a la granja",
+        "fr": "Khamûl demande « Sacquet » au père Maggotte, peu avant l'arrivée de Frodon à la ferme",
+        "it": "Khamûl chiede di \"Baggins\" al Vecchio Maggot poco prima che Frodo giunga alla fattoria",
+        "ja": "フロドが農場に着く少し前、カムールがお百姓のマゴットに「バギンズ」のことを尋ねる",
+        "ko": "프로도가 농장에 오기 직전, 카물이 농부 매곳에게 \"골목쟁이네\"가 있는 곳을 묻는다",
+        "pt": "Khamûl pergunta por “Bolseiro” ao Fazendeiro Magote pouco antes de Frodo chegar à fazenda",
+        "ru": "Кхамул спрашивает у фермера Мэггота про «Бэггинса» незадолго до того, как на ферму приходит Фродо",
+        "tr": "Khamûl, Frodo çiftliğe varmadan kısa süre önce Çiftçi Maggot'a \"Baggins\"i sorar",
+        "zh": "弗罗多来到农场前不久，可哈穆尔向农夫马戈特打听“巴金斯”"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Khamûl pursues Frodo and the other hobbits to Bucklebury Ferry",
+        "de": "Khamûl verfolgt Frodo und die anderen Hobbits bis zur Bockenburger Fähre",
+        "es": "Khamûl persigue a Frodo y a los otros hobbits hasta la Balsadera de Gamoburgo",
+        "fr": "Khamûl poursuit Frodon et les autres Hobbits jusqu'au Bac de Châteaubouc",
+        "it": "Khamûl insegue Frodo e gli altri Hobbit fino al Traghetto di Buckburgo",
+        "ja": "カムールがフロドたちホビットをバックル村の渡しまで追う",
+        "ko": "카물이 프로도와 다른 호빗들을 노루말 나루터까지 뒤쫓는다",
+        "pt": "Khamûl persegue Frodo e os outros hobbits até a Balsa de Buqueburgo",
+        "ru": "Кхамул преследует Фродо и других хоббитов до Баклберрийского парома",
+        "tr": "Khamûl, Frodo ile diğer hobbitleri Erşehir Salı'na kadar kovalar",
+        "zh": "可哈穆尔追赶弗罗多和另外几个霍比特人，直至雄鹿镇渡口"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Khamûl becomes leader of the Nazgûl after the Witch-king is slain on the Pelennor Fields",
+        "de": "Khamûl wird Anführer der Nazgûl, nachdem der Hexenkönig auf den Pelennor-Feldern erschlagen wurde",
+        "es": "Khamûl pasa a ser el jefe de los Nazgûl tras la muerte del Rey Brujo en los Campos del Pelennor",
+        "fr": "Khamûl prend la tête des Nazgûl après la mort du Roi-Sorcier, tué aux Champs du Pelennor",
+        "it": "Khamûl diventa il capo dei Nazgûl dopo l'uccisione del Re Stregone sui Campi del Pelennor",
+        "ja": "魔王がペレンノール野で討たれたのち、カムールがナズグルの首領となる",
+        "ko": "마술사왕이 펠렌노르 평원에서 쓰러진 뒤 카물이 나즈굴의 우두머리가 된다",
+        "pt": "Khamûl passa a liderar os Nazgûl depois que o Rei dos Bruxos é morto nos Campos de Pelennor",
+        "ru": "Кхамул становится предводителем назгулов после гибели Короля-чародея на Пеленнорских полях",
+        "tr": "Cadı Kral Pelennor Çayırları'nda öldürülünce Nazgûllerin başına Khamûl geçer",
+        "zh": "巫王在佩兰诺平野上被杀后，可哈穆尔成为那兹古尔的首领"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Khamûl flies to Mount Doom at Sauron's command and falls in the fire of its eruption",
+        "de": "Auf Saurons Befehl fliegt Khamûl zum Schicksalsberg und stürzt ins Feuer des Ausbruchs",
+        "es": "Khamûl vuela al Monte del Destino por orden de Sauron y cae en el fuego de la erupción",
+        "fr": "Sur l'ordre de Sauron, Khamûl vole vers la Montagne du Destin et périt dans le feu de son éruption",
+        "it": "Per ordine di Sauron, Khamûl vola al Monte Fato e cade nel fuoco dell'eruzione",
+        "ja": "カムールがサウロンの命で滅びの山へ飛び、噴火の炎の中に墜ちる",
+        "ko": "카물이 사우론의 명령에 운명의 산으로 날아갔다가 분출하는 불길 속에 스러진다",
+        "pt": "Khamûl voa à Montanha da Perdição por ordem de Sauron e tomba no fogo da erupção",
+        "ru": "По приказу Саурона Кхамул летит к Роковой горе и гибнет в огне её извержения",
+        "tr": "Khamûl, Sauron'un buyruğuyla Hüküm Dağı'na uçar ve patlayan dağın ateşinde can verir",
+        "zh": "可哈穆尔奉索隆之命飞往末日山，坠入火山喷发的烈焰之中"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "khamul",
+      "occasion": {
+        "en": "to Farmer Maggot, during the hunt for the Ring",
+        "de": "zu Bauer Maggot, während der Jagd nach dem Ring",
+        "es": "al granjero Maggot, durante la Búsqueda del Anillo",
+        "fr": "au père Maggotte, pendant la Chasse à l'Anneau",
+        "it": "al Vecchio Maggot, durante la Caccia all'Anello",
+        "ja": "お百姓のマゴットに、指輪狩りのさなか",
+        "ko": "반지 추적 중 농부 매곳에게",
+        "pt": "ao Fazendeiro Magote, durante a caçada ao Anel",
+        "ru": "фермеру Мэгготу, во время охоты за Кольцом",
+        "tr": "Çiftçi Maggot'a, Yüzük Avı sırasında",
+        "zh": "对农夫马戈特，搜寻魔戒期间"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](fangornForest/1.jpg)
+![Deux silhouettes en cape au bord d'un torrent, sous les vieux arbres de Fangorn](fangornForest/1.jpg)
 
 > *« Elle est vieille et pleine de souvenirs. »*
 >> \- Legolas, à Aragorn et Gimli, à l'orée de la forêt, dans Les Deux Tours
@@ -99,7 +99,7 @@
 
 <53>Le plus grand changement concerne la décision d'entrer en guerre. Dans le film, la Chambre des Ents choisit de rester à l'écart du conflit, et Pippin obtient de Sylvebarbe qu'il les porte, Merry et lui, en passant près de l'Isengard, où l'Ent découvre un champ de souches et appelle les siens d'un rugissement. Les Ents de Tolkien sont au courant de l'abattage et prennent leur décision d'eux-mêmes. Le film y gagne un retournement soudain ; le livre montre des créatures lentes que rien ne peut plus arrêter une fois leur décision prise.
 
-![](treebeard/1.jpg)
+![Sylvebarbe en Isengard (film)](treebeard/1.jpg)
 
 #### Sylvebarbe, le plus ancien des Ents (film)
 

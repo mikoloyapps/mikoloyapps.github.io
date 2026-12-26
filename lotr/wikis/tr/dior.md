@@ -1,4 +1,4 @@
-![](dior/1.jpg)
+![Doriath Kralı Dior, yapraktan tacı ve kınından çekilmiş kılıcıyla](dior/1.jpg)
 
 <53>**Dior** ya da diğer adıyla **Dior Eluchíl**, Bëor Hanedanı'ndan Beren Erchamion ile Kral Thingol ve Melian'ın kızı Prenses Lúthien Tinúviel'in oğluydu. Daha sonra Thingol'ün tek vârisi olarak Doriath'ın ikinci (ve son) Kralı, böylece aynı zamanda Sindar'ın Yüce Kralı oldu. Güzel Dior diye anılırdı ve Orta Dünya tarihindeki ilk yarımelfti; çünkü babası insan ırkındandı, annesi ise bir elf kızıydı.
 

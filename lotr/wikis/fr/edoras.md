@@ -1,4 +1,4 @@
-![](edoras/1.jpg)
+![Edoras et le Château d'Or au pied des Montagnes Blanches](edoras/1.jpg)
 
 > *« Son éclat brille au loin sur tout le pays. »*
 >> \- Legolas, à Gandalf, Aragorn et Gimli, dans Les Deux Tours

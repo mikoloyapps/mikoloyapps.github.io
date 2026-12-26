@@ -1,4 +1,4 @@
-![](sonsOfFeanor/2.jpg)
+![Les sept Fils de Fëanor à cheval dans une plaine herbeuse](sonsOfFeanor/2.jpg)
 
 <53>Les sept **fils de Fëanor**, le grand roi noldorin, conduisirent leur peuple hors de Valinor pour régner sur des royaumes dans le nord-est du Beleriand :
 

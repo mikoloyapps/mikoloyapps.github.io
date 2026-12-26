@@ -1,4 +1,4 @@
-![](faramir/1.jpg)
+![Faramir, Capitão de Gondor e filho mais novo de Denethor (filme)](faramir/1.jpg)
 
 > *"Eu não pegaria essa coisa, nem que estivesse caída à beira da estrada."*
 >> \- Faramir, a Frodo, em Ithilien, em As Duas Torres

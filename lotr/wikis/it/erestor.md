@@ -1,4 +1,4 @@
-![](erestor/1.jpg)
+![Erestor prende la parola in consiglio, a un tavolo di Gran Burrone](erestor/1.jpg)
 
 > *"Quella è la via della disperazione. Della follia, direi, se la lunga saggezza di Elrond non me lo impedisse."*
 >> \- La Compagnia dell'Anello

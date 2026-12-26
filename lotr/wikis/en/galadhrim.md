@@ -1,4 +1,4 @@
-![](galadhrim/1.jpg)
+![Haldir and the Galadhrim archers on the wall at Helm's Deep (film)](galadhrim/1.jpg)
 
 <53>The **Galadhrim** (S.: "People of the Trees") were the Elven people of mixed Nandorin, Avarin, and Sindarin descent, who lived in the forest of Lothlórien that was ruled by Kings Amdír and Amroth originally and Galadriel and Celeborn later.
 

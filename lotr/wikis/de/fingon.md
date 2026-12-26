@@ -1,4 +1,4 @@
-![](fingon/1.jpg)
+![Fingon der Tapfere mit einem Greifvogel auf der behandschuhten Hand](fingon/1.jpg)
 
 <53>**Fingon** der „Tapfere“ war ein Elb aus dem Volk der Noldor, der älteste Sohn Fingolfins und der ältere Bruder von Turgon, Aredhel und Argon.
 

@@ -1,0 +1,121 @@
+{
+  "sentence": {
+    "en": "Amarië of the Vanyar stayed in Valinor when Finrod, who loved her, left for Middle-earth; he took no wife there, and came back to her only after his death.",
+    "de": "Amarie von den Vanyar blieb in Valinor, als Finrod, der sie liebte, nach Mittelerde zog; dort nahm er keine Frau, und erst nach seinem Tod kehrte er zu ihr zurück.",
+    "es": "Amarië de los Vanyar se quedó en Valinor cuando Finrod, que la amaba, partió a la Tierra Media; él no tomó esposa allí y solo volvió a ella después de morir.",
+    "fr": "Amarië, des Vanyar, resta en Valinor quand Finrod, qui l'aimait, partit pour la Terre du Milieu ; il n'y prit pas femme et ne lui revint qu'après sa mort.",
+    "it": "Amarië dei Vanyar rimase a Valinor quando Finrod, che l'amava, partì per la Terra di Mezzo; laggiù egli non prese moglie, e tornò da lei solo dopo la morte.",
+    "ja": "ヴァンヤールのアマリエは、彼女を愛するフィンロドが中つ国（なかつくに）へ去ったときヴァリノールに残り、フィンロドはかの地で妻をめとらず、死してのちにようやく彼女のもとへ帰った。",
+    "ko": "바냐르 요정 아마리에는 자신을 사랑한 핀로드가 가운데땅으로 떠날 때 발리노르에 남았고, 그는 그 땅에서 아내를 맞지 않은 채 지내다 죽은 뒤에야 그녀에게 돌아왔다.",
+    "pt": "Amarië, dos Vanyar, ficou em Valinor quando Finrod, que a amava, partiu para a Terra-média; lá ele não tomou esposa, e só voltou para ela depois de morrer.",
+    "ru": "Амариэ из ваньяр осталась в Валиноре, когда любивший её Финрод ушёл в Средиземье; там он так и не женился, а вернулся к ней лишь после смерти.",
+    "tr": "Vanyar'dan Amarië, onu seven Finrod Orta Dünya'ya giderken Valinor'da kaldı; Finrod gittiği yerde kimseyle evlenmedi, ona ancak ölümünden sonra döndü.",
+    "zh": "深爱凡雅族的阿玛瑞依的芬罗德远赴中洲，她却留在了维林诺；他在那里终身未娶，直到死后才回到她身边。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The love Finrod left behind",
+        "de": "Finrods zurückgelassene Liebe",
+        "es": "El amor que Finrod dejó atrás",
+        "fr": "L'amour que Finrod laissa derrière lui",
+        "it": "L'amata che Finrod lasciò partendo",
+        "ja": "フィンロドが残していった恋人",
+        "ko": "핀로드가 두고 떠난 연인",
+        "pt": "O amor que Finrod deixou para trás",
+        "ru": "Возлюбленная, с которой расстался Финрод",
+        "tr": "Finrod'un geride bıraktığı aşk",
+        "zh": "芬罗德留在故土的爱人"
+      },
+      "wiki": "finrod"
+    },
+    {
+      "label": "people",
+      "wiki": "vanyar"
+    },
+    {
+      "label": "home",
+      "wiki": "valinor"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Reunited with Finrod in Valinor",
+        "de": "Mit Finrod in Valinor wiedervereint",
+        "es": "Reunida con Finrod en Valinor",
+        "fr": "Réunie à Finrod en Valinor",
+        "it": "Ricongiunta con Finrod a Valinor",
+        "ja": "ヴァリノールでフィンロドと再会",
+        "ko": "발리노르에서 핀로드와 재회",
+        "pt": "Reencontro com Finrod em Valinor",
+        "ru": "Воссоединилась с Финродом в Валиноре",
+        "tr": "Valinor'da Finrod'a kavuştu",
+        "zh": "在维林诺与芬罗德重聚"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Amarië stays behind in Valinor when Finrod sets out for Middle-earth",
+        "de": "Amarie bleibt in Valinor zurück, als Finrod nach Mittelerde aufbricht",
+        "es": "Amarië se queda en Valinor cuando Finrod parte hacia la Tierra Media",
+        "fr": "Amarië reste en Valinor lorsque Finrod part pour la Terre du Milieu",
+        "it": "Amarië resta a Valinor quando Finrod parte per la Terra di Mezzo",
+        "ja": "フィンロドが中つ国へ旅立つとき、アマリエはヴァリノールに残る",
+        "ko": "핀로드가 가운데땅으로 떠날 때 아마리에는 발리노르에 남는다",
+        "pt": "Amarië permanece em Valinor quando Finrod parte para a Terra-média",
+        "ru": "Амариэ остаётся в Валиноре, когда Финрод отправляется в Средиземье",
+        "tr": "Finrod Orta Dünya'ya doğru yola çıkarken Amarië Valinor'da kalır",
+        "zh": "芬罗德启程前往中洲，阿玛瑞依留在维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Finrod, who still loves Amarië, remains unmarried in Middle-earth",
+        "de": "Finrod, der Amarie noch immer liebt, bleibt in Mittelerde unvermählt",
+        "es": "Finrod, que aún ama a Amarië, permanece soltero en la Tierra Media",
+        "fr": "Finrod, toujours épris d'Amarië, ne se marie pas en Terre du Milieu",
+        "it": "Finrod, ancora innamorato di Amarië, resta celibe nella Terra di Mezzo",
+        "ja": "今もアマリエを愛するフィンロドは、中つ国で独身を貫く",
+        "ko": "아마리에를 여전히 사랑하는 핀로드는 가운데땅에서 혼인하지 않고 지낸다",
+        "pt": "Finrod, que ainda ama Amarië, continua solteiro na Terra-média",
+        "ru": "Финрод, по-прежнему любящий Амариэ, не вступает в брак в Средиземье",
+        "tr": "Amarië'yi hâlâ seven Finrod, Orta Dünya'da kimseyle evlenmez",
+        "zh": "芬罗德依然爱着阿玛瑞依，在中洲始终未娶"
+      }
+    },
+    {
+      "when": "FA 465",
+      "text": {
+        "en": "Finrod dies in Sauron's dungeon while saving Beren from a werewolf",
+        "de": "Finrod stirbt in Saurons Verlies, als er Beren vor einem Werwolf rettet",
+        "es": "Finrod muere en la mazmorra de Sauron al salvar a Beren de un licántropo",
+        "fr": "Finrod meurt dans le cachot de Sauron en sauvant Beren d'un loup-garou",
+        "it": "Finrod muore nelle segrete di Sauron per salvare Beren da un Lupo Mannaro",
+        "ja": "フィンロドが、サウロンの地下牢でベレンを巨狼から救って命を落とす",
+        "ko": "핀로드가 사우론의 지하 감옥에서 늑대인간으로부터 베렌을 구하고 죽는다",
+        "pt": "Finrod morre na masmorra de Sauron ao salvar Beren de um lobisomem",
+        "ru": "Финрод погибает в темнице Саурона, спасая Берена от волколака",
+        "tr": "Finrod, Beren'i bir kurtadamdan kurtarırken Sauron'un zindanında ölür",
+        "zh": "芬罗德在索隆的地牢中从妖狼口下救出贝伦，自己伤重而死"
+      }
+    },
+    {
+      "text": {
+        "en": "Finrod is allowed to return to life and dwells with Amarië in Valinor",
+        "de": "Finrod darf ins Leben zurückkehren und wohnt mit Amarie in Valinor",
+        "es": "A Finrod se le permite volver a la vida, y mora con Amarië en Valinor",
+        "fr": "Finrod est autorisé à revenir à la vie et demeure auprès d'Amarië en Valinor",
+        "it": "A Finrod è concesso di tornare in vita, e dimora con Amarië a Valinor",
+        "ja": "フィンロドは生き返ることを許され、ヴァリノールでアマリエと暮らす",
+        "ko": "핀로드가 되살아나도록 허락받아 발리노르에서 아마리에와 함께 지낸다",
+        "pt": "Finrod recebe permissão para voltar à vida e passa a morar com Amarië em Valinor",
+        "ru": "Финроду дозволено вернуться к жизни, и он живёт с Амариэ в Валиноре",
+        "tr": "Finrod'un yaşama dönmesine izin verilir; Valinor'da Amarië ile birlikte yaşar",
+        "zh": "芬罗德获准重返人世，与阿玛瑞依同住在维林诺"
+      }
+    }
+  ]
+}

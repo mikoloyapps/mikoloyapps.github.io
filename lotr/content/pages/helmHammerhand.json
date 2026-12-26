@@ -1,0 +1,228 @@
+{
+  "sentence": {
+    "en": "Helm Hammerhand, ninth King of Rohan, killed a rival with one blow of his fist and died on his feet, frozen upright in the snow outside the Hornburg.",
+    "de": "Helm Hammerhand, der neunte König von Rohan, erschlug einen Rivalen mit einem einzigen Fausthieb und starb im Stehen, aufrecht erfroren im Schnee vor der Hornburg.",
+    "es": "Helm Manomartillo, noveno Rey de Rohan, mató a un rival de un solo puñetazo y murió de pie, congelado en la nieve ante los muros de Cuernavilla.",
+    "fr": "Helm Poing-de-Marteau, neuvième Roi du Rohan, tua un rival d'un seul coup de poing et mourut debout, figé par le gel dans la neige devant Fort le Cor.",
+    "it": "Helm Mandimartello, nono Re di Rohan, uccise un rivale con un solo pugno e morì in piedi, congelato nella neve fuori dal Trombatorrione.",
+    "ja": "ローハンの第九代の王、槌手王ヘルムは、拳の一撃で敵対者を殺し、最期は角笛城の外の雪の中で、立ったまま凍りついて果てた。",
+    "ko": "로한의 아홉 번째 왕 망치손 헬름은 주먹 한 방으로 맞수를 죽였고, 나팔산성 밖 눈밭에서 꼿꼿이 선 채로 얼어 죽었다.",
+    "pt": "Helm Mão de Martelo, nono Rei de Rohan, matou um rival com um só soco e morreu de pé, congelado na neve diante do Forte da Trombeta.",
+    "ru": "Хельм Молоторукий, девятый Король Рохана, убил соперника одним ударом кулака, а сам умер стоя, замёрзнув в снегу у стен Хорнбурга.",
+    "tr": "Dokuzuncu Rohan Kralı Miğfer Tokmakel, bir hasmını tek yumrukta öldürdü; kendisi de Boruşehir'in dışında, karların içinde ayakta donarak can verdi.",
+    "zh": "锤手海尔姆是洛汗第九代国王，他曾一拳击毙对手，最后在号角堡外的雪地里冻僵，至死屹立不倒。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Ninth King of Rohan",
+        "de": "Neunter König von Rohan",
+        "es": "Noveno Rey de Rohan",
+        "fr": "Neuvième Roi du Rohan",
+        "it": "Nono Re di Rohan",
+        "ja": "第九代ローハンの王",
+        "ko": "로한의 제9대 왕",
+        "pt": "Nono Rei de Rohan",
+        "ru": "Девятый Король Рохана",
+        "tr": "Dokuzuncu Rohan Kralı",
+        "zh": "第九代洛汗国王"
+      },
+      "wiki": "rohan"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Fighting with his bare fists",
+        "de": "Kampf mit bloßen Fäusten",
+        "es": "Luchar con las manos desnudas",
+        "fr": "Ses combats à mains nues",
+        "it": "I combattimenti a mani nude",
+        "ja": "素手での戦いぶり",
+        "ko": "맨주먹 싸움",
+        "pt": "Lutar com as próprias mãos",
+        "ru": "Бой голыми руками",
+        "tr": "Çıplak yumruklarıyla dövüşmesi",
+        "zh": "赤手空拳作战"
+      }
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "Frozen in the snow at the Hornburg",
+        "de": "Erfroren im Schnee bei der Hornburg",
+        "es": "Congelado en la nieve en Cuernavilla",
+        "fr": "Gelé dans la neige à Fort le Cor",
+        "it": "Congelato nella neve al Trombatorrione",
+        "ja": "角笛城の雪の中で凍死",
+        "ko": "나팔산성의 눈 속에서 동사",
+        "pt": "Congelado na neve no Forte da Trombeta",
+        "ru": "Замёрз в снегу у Хорнбурга",
+        "tr": "Boruşehir'de karda donarak",
+        "zh": "在号角堡的雪中冻死"
+      },
+      "wiki": "helmsDeep"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Haleth and Háma",
+        "de": "Haleth und Háma",
+        "es": "Haleth y Háma",
+        "fr": "Haleth et Háma",
+        "it": "Haleth e Háma",
+        "ja": "ハレス、ハマ",
+        "ko": "할레스와 하마",
+        "pt": "Haleth e Háma",
+        "ru": "Халет и Хама",
+        "tr": "Haleth ve Háma",
+        "zh": "哈烈斯和哈马"
+      }
+    },
+    {
+      "label": "heir",
+      "text": {
+        "en": "Fréaláf Hildeson, his nephew",
+        "de": "Fréaláf Hildes Sohn, sein Neffe",
+        "es": "Fréaláf Hildeson, su sobrino",
+        "fr": "Fréaláf Hildeson, son neveu",
+        "it": "Fréaláf figlio di Hild, suo nipote",
+        "ja": "ヒルドの息子フレアラフ（甥）",
+        "ko": "힐드의 아들 프레알라프(조카)",
+        "pt": "Fréaláf Hildeson, seu sobrinho",
+        "ru": "Фреалаф, сын Хильд, его племянник",
+        "tr": "Yeğeni Hild oğlu Fréaláf",
+        "zh": "外甥，希尔德之子弗雷亚拉夫"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2741",
+      "text": {
+        "en": "Helm becomes King of Rohan at the age of fifty, after the death of his father Gram",
+        "de": "Helm wird nach dem Tod seines Vaters Gram im Alter von fünfzig Jahren König von Rohan",
+        "es": "Helm se convierte en Rey de Rohan a los cincuenta años, tras la muerte de su padre, Gram",
+        "fr": "Helm devient Roi du Rohan à l'âge de cinquante ans, à la mort de son père Gram",
+        "it": "Helm diventa Re di Rohan a cinquant'anni, alla morte del padre Gram",
+        "ja": "ヘルムが父グラムの死後、50歳でローハンの王となる",
+        "ko": "아버지 그람이 죽은 뒤 헬름이 쉰 살의 나이로 로한의 왕이 된다",
+        "pt": "Helm torna-se Rei de Rohan aos cinquenta anos, após a morte do pai, Gram",
+        "ru": "После смерти своего отца Грама Хельм в пятьдесят лет становится Королём Рохана",
+        "tr": "Miğfer, babası Gram'ın ölümü üzerine elli yaşında Rohan Kralı olur",
+        "zh": "父亲格拉姆去世后，五十岁的海尔姆继任洛汗国王"
+      }
+    },
+    {
+      "when": "TA 2754",
+      "text": {
+        "en": "Helm kills the landowner Freca with a single blow of his fist in a quarrel over a marriage",
+        "de": "Im Streit um eine Heirat tötet Helm den Grundbesitzer Freca mit einem einzigen Faustschlag",
+        "es": "Helm mata de un solo puñetazo al terrateniente Freca en una disputa por un matrimonio",
+        "fr": "Helm tue d'un seul coup de poing le propriétaire terrien Freca, lors d'une querelle sur un mariage",
+        "it": "Helm uccide con un solo pugno il proprietario terriero Freca in una lite per un matrimonio",
+        "ja": "ヘルムが縁談をめぐる争いで、地主のフレカを拳の一撃で殺す",
+        "ko": "헬름이 혼사를 둘러싼 다툼 끝에 지주 프레카를 주먹 한 방으로 죽인다",
+        "pt": "Helm mata com um só soco o proprietário de terras Freca, numa briga por causa de um casamento",
+        "ru": "Хельм одним ударом кулака убивает землевладельца Фреку в ссоре из-за сватовства",
+        "tr": "Miğfer, bir evlilik meselesi yüzünden çıkan kavgada toprak sahibi Freca'yı tek yumrukta öldürür",
+        "zh": "海尔姆因一桩婚事与地主弗雷卡起了争执，一拳将其击毙"
+      }
+    },
+    {
+      "when": "TA 2754",
+      "text": {
+        "en": "Helm declares Freca's son Wulf and all his kin enemies of the King",
+        "de": "Helm erklärt Frecas Sohn Wulf und dessen ganze Sippe zu Feinden des Königs",
+        "es": "Helm declara enemigos del Rey a Wulf, hijo de Freca, y a toda su parentela",
+        "fr": "Helm proclame Wulf, fils de Freca, et tous les siens ennemis du Roi",
+        "it": "Helm dichiara Wulf, figlio di Freca, e tutti i suoi parenti nemici del Re",
+        "ja": "ヘルムが、フレカの息子ウルフとその一族すべてを王の敵と宣言する",
+        "ko": "헬름이 프레카의 아들 울프와 그 일족 모두를 왕의 적으로 선포한다",
+        "pt": "Helm declara inimigos do Rei Wulf, filho de Freca, e todos os seus parentes",
+        "ru": "Хельм объявляет Вульфа, сына Фреки, и всю его родню врагами Короля",
+        "tr": "Miğfer, Freca'nın oğlu Wulf'u ve bütün akrabalarını Kral'ın düşmanı ilan eder",
+        "zh": "海尔姆宣布弗雷卡之子伍尔夫及其所有亲族为国王之敌"
+      }
+    },
+    {
+      "when": "TA 2758",
+      "text": {
+        "en": "Wulf and his allies overrun Rohan and drive Helm back into the Hornburg",
+        "de": "Wulf und seine Verbündeten überrennen Rohan und drängen Helm in die Hornburg zurück",
+        "es": "Wulf y sus aliados invaden Rohan y obligan a Helm a replegarse a Cuernavilla",
+        "fr": "Wulf et ses alliés envahissent le Rohan et refoulent Helm dans Fort le Cor",
+        "it": "Wulf e i suoi alleati invadono Rohan e costringono Helm a ritirarsi nel Trombatorrione",
+        "ja": "ウルフとその同盟者がローハンを席巻し、ヘルムを角笛城に追い込む",
+        "ko": "울프와 동맹 세력이 로한을 휩쓸고 헬름을 나팔산성으로 몰아넣는다",
+        "pt": "Wulf e seus aliados invadem Rohan e obrigam Helm a recuar para o Forte da Trombeta",
+        "ru": "Вульф с союзниками захватывает Рохан и оттесняет Хельма в Хорнбург",
+        "tr": "Wulf ile müttefikleri Rohan'ı istila eder ve Miğfer'i Boruşehir'e çekilmek zorunda bırakır",
+        "zh": "伍尔夫及其盟友攻占洛汗，迫使海尔姆退守号角堡"
+      }
+    },
+    {
+      "when": "TA 2758",
+      "text": {
+        "en": "Helm's elder son Haleth falls last of all, defending the doors of the Golden Hall",
+        "de": "Helms älterer Sohn Haleth verteidigt die Tore der Goldenen Halle und fällt als Letzter von allen",
+        "es": "Haleth, hijo mayor de Helm, cae el último de todos defendiendo las puertas del Castillo de Oro",
+        "fr": "Haleth, fils aîné de Helm, tombe le dernier de tous en défendant les portes du Château d'Or",
+        "it": "Haleth, figlio maggiore di Helm, cade per ultimo difendendo le porte del Palazzo d'Oro",
+        "ja": "ヘルムの長男ハレスが黄金館の扉を守って戦い、最後の一人として討ち死にする",
+        "ko": "헬름의 맏아들 할레스가 황금궁전의 문을 지키다 맨 마지막으로 쓰러진다",
+        "pt": "Haleth, filho mais velho de Helm, é o último a tombar, defendendo as portas do Palácio Dourado",
+        "ru": "Халет, старший сын Хельма, гибнет последним, защищая двери Золотого чертога",
+        "tr": "Miğfer'in büyük oğlu Haleth, Altın Konak'ın kapılarını savunanların sonuncusu olarak can verir",
+        "zh": "海尔姆的长子哈烈斯保卫金殿大门，战至最后一人，倒在门前"
+      }
+    },
+    {
+      "text": {
+        "en": "Helm's younger son Háma leaves the Hornburg to find food and is lost in a blizzard",
+        "de": "Helms jüngerer Sohn Háma verlässt auf Nahrungssuche die Hornburg und bleibt im Schneesturm verschollen",
+        "es": "Háma, hijo menor de Helm, sale de Cuernavilla en busca de víveres y se pierde en una ventisca",
+        "fr": "Háma, fils cadet de Helm, quitte Fort le Cor en quête de vivres et disparaît dans une tempête de neige",
+        "it": "Háma, figlio minore di Helm, lascia il Trombatorrione in cerca di cibo e si perde in una tormenta",
+        "ja": "ヘルムの次男ハマが食糧を探しに角笛城を出て、吹雪の中で消息を絶つ",
+        "ko": "헬름의 작은아들 하마가 식량을 구하러 나팔산성을 나섰다가 눈보라 속에서 실종된다",
+        "pt": "Háma, filho mais novo de Helm, sai do Forte da Trombeta em busca de comida e se perde numa nevasca",
+        "ru": "Хама, младший сын Хельма, уходит из Хорнбурга на поиски еды и пропадает в метели",
+        "tr": "Miğfer'in küçük oğlu Háma, yiyecek bulmak için Boruşehir'den çıkar ve tipide kaybolur",
+        "zh": "海尔姆的幼子哈马离开号角堡寻找食物，在暴风雪中失踪"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "Helm goes out alone by night and is found in the morning, frozen dead but still standing",
+        "de": "Helm geht nachts allein hinaus und wird am Morgen gefunden, erfroren, aber noch immer aufrecht stehend",
+        "es": "Helm sale solo de noche y por la mañana lo hallan muerto, congelado pero aún en pie",
+        "fr": "Sorti seul dans la nuit, Helm est retrouvé au matin, mort gelé mais toujours debout",
+        "it": "Helm esce da solo di notte e al mattino viene trovato morto congelato, ma ancora in piedi",
+        "ja": "ヘルムが夜に一人で出て行き、翌朝、立ったまま凍死した姿で見つかる",
+        "ko": "밤에 홀로 나간 헬름이 아침에 꼿꼿이 선 채 얼어 죽은 모습으로 발견된다",
+        "pt": "Helm sai sozinho à noite e é encontrado pela manhã, morto e congelado, mas ainda de pé",
+        "ru": "Ночью Хельм выходит один, а утром его находят: он замёрз насмерть, но всё ещё стоит",
+        "tr": "Miğfer gece tek başına dışarı çıkar; sabah donarak ölmüş, ama hâlâ ayakta dikilir hâlde bulunur",
+        "zh": "海尔姆趁夜独自出堡，清晨被人发现时已经冻死，却依然挺立"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "Helm's nephew Fréaláf defeats the Dunlendings and becomes King of Rohan",
+        "de": "Helms Neffe Fréaláf besiegt die Dunländer und wird König von Rohan",
+        "es": "Fréaláf, sobrino de Helm, derrota a los Dunlendinos y se convierte en Rey de Rohan",
+        "fr": "Fréaláf, neveu de Helm, bat les Dunlendings et devient Roi du Rohan",
+        "it": "Fréaláf, nipote di Helm, sconfigge i Dunlandiani e diventa Re di Rohan",
+        "ja": "ヘルムの甥フレアラフが褐色人を破り、ローハンの王となる",
+        "ko": "헬름의 조카 프레알라프가 던랜드인을 물리치고 로한의 왕이 된다",
+        "pt": "Fréaláf, sobrinho de Helm, derrota os terrapardenses e torna-se Rei de Rohan",
+        "ru": "Фреалаф, племянник Хельма, побеждает дунландцев и становится Королём Рохана",
+        "tr": "Miğfer'in yeğeni Fréaláf, Dunlandlıları bozguna uğratır ve Rohan Kralı olur",
+        "zh": "海尔姆的外甥弗雷亚拉夫击败黑蛮地人，成为洛汗国王"
+      }
+    }
+  ]
+}

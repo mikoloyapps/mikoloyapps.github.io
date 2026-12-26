@@ -1,4 +1,4 @@
-![](azog/1.jpg)
+![Azog, the scarred Pale Orc, beneath a darkening sky (film)](azog/1.jpg)
 
 > *"I wrote it! I killed him! I am the master!"*
 >> \- Azog, to the Dwarf Nár at the gate of Moria, in The Lord of the Rings, Appendix A

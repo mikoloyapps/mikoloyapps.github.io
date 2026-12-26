@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "Finrod Felagund, King of Nargothrond, was the first of the Ñoldor to meet Men, and he died killing a werewolf with his bare hands to save one of them.",
+    "de": "Finrod Felagund, König von Nargothrond, begegnete als Erster der Noldor den Menschen, und er starb, als er mit bloßen Händen einen Werwolf tötete, um einen von ihnen zu retten.",
+    "es": "Finrod Felagund, Rey de Nargothrond, fue el primero de los Noldor que encontró a los Hombres, y murió al matar a un licántropo con sus propias manos para salvar a uno de ellos.",
+    "fr": "Premier des Noldor à rencontrer les Hommes, Finrod Felagund, Roi de Nargothrond, mourut en tuant un loup-garou à mains nues pour sauver l'un d'eux.",
+    "it": "Finrod Felagund, Re di Nargothrond, fu il primo dei Noldor a incontrare gli Uomini, e per salvare uno di loro morì uccidendo a mani nude un Lupo Mannaro.",
+    "ja": "ナルゴスロンドの王フィンロド・フェラグンドは、ノルドールの中で最初に人間と出会い、のちにその人間の一人を救うため、素手で巨狼を倒して命を落とした。",
+    "ko": "나르고스론드의 왕 핀로드 펠라군드는 놀도르 가운데 처음으로 인간을 만났고, 그 인간들 중 한 명을 구하려 맨손으로 늑대인간을 죽이고 목숨을 잃었다.",
+    "pt": "Finrod Felagund, Rei de Nargothrond, foi o primeiro dos Noldor a encontrar os homens e morreu ao matar um lobisomem com as próprias mãos para salvar um deles.",
+    "ru": "Финрод Фелагунд, король Нарготронда, первым из нолдор встретил людей и погиб, спасая одного из них: голыми руками он убил волколака.",
+    "tr": "Nargothrond Kralı Finrod Felagund, Noldor arasında insanlarla ilk karşılaşan kişiydi; içlerinden birini kurtarmak için bir kurtadamı çıplak elleriyle öldürürken can verdi.",
+    "zh": "纳国斯隆德国王芬罗德·费拉贡德是诺多族中最早遇见人类的一位,后来为救一个人类,他徒手杀死妖狼,自己也因此丧命。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Nargothrond",
+        "de": "König von Nargothrond",
+        "es": "Rey de Nargothrond",
+        "fr": "Roi de Nargothrond",
+        "it": "Re di Nargothrond",
+        "ja": "ナルゴスロンドの王",
+        "ko": "나르고스론드의 왕",
+        "pt": "Rei de Nargothrond",
+        "ru": "Король Нарготронда",
+        "tr": "Nargothrond Kralı",
+        "zh": "纳国斯隆德国王"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "finarfin"
+    },
+    {
+      "label": "sister",
+      "wiki": "galadriel"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Felagund, \"Hewer of Caves\"",
+        "de": "Felagund, „Höhlenhauer“",
+        "es": "Felagund, «Desbastador de Cavernas»",
+        "fr": "Felagund, « Tailleur de Cavernes »",
+        "it": "Felagund, \"Scavatore di Caverne\"",
+        "ja": "フェラグンド（「洞窟を掘る者」）",
+        "ko": "펠라군드, \"동굴을 파는 자\"",
+        "pt": "Felagund, “Escavador de Cavernas”",
+        "ru": "Фелагунд, «Высекающий пещеры»",
+        "tr": "Felagund, \"Mağaraları Oyan\"",
+        "zh": "费拉贡德,意为“洞穴开凿者”"
+      }
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Sauron's werewolf, while saving Beren",
+        "de": "Saurons Werwolf, bei Berens Rettung",
+        "es": "Licántropo de Sauron, por salvar a Beren",
+        "fr": "Loup-garou de Sauron, pour sauver Beren",
+        "it": "Lupo Mannaro di Sauron, salvando Beren",
+        "ja": "サウロンの巨狼（ベレンを救う戦いで）",
+        "ko": "사우론의 늑대인간, 베렌을 구하던 중",
+        "pt": "Lobisomem de Sauron, ao salvar Beren",
+        "ru": "Волколак Саурона, при спасении Берена",
+        "tr": "Sauron'un kurtadamı, Beren'i kurtarırken",
+        "zh": "索隆的妖狼(为救贝伦而死)"
+      },
+      "wiki": "sauron"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Finrod goes on to Middle-earth with Fingolfin's host when his father Finarfin turns back",
+        "de": "Finrod zieht mit Fingolfins Heer weiter nach Mittelerde, als sein Vater Finarfin umkehrt",
+        "es": "Finrod sigue hacia la Tierra Media con la hueste de Fingolfin cuando su padre, Finarfin, se vuelve atrás",
+        "fr": "Son père Finarfin rebrousse chemin, mais Finrod gagne la Terre du Milieu avec l'armée de Fingolfin",
+        "it": "Finrod prosegue verso la Terra di Mezzo con la schiera di Fingolfin quando il padre Finarfin torna indietro",
+        "ja": "父フィナルフィンが引き返す一方、フィンロドはフィンゴルフィンの軍勢とともに中つ国へ進む",
+        "ko": "아버지 피나르핀이 발길을 돌리자 핀로드는 핑골핀의 무리와 함께 가운데땅으로 계속 나아간다",
+        "pt": "Finrod segue para a Terra-média com a hoste de Fingolfin quando seu pai, Finarfin, decide voltar",
+        "ru": "Финрод идёт дальше в Средиземье с войском Финголфина, а его отец Финарфин поворачивает назад",
+        "tr": "Babası Finarfin geri dönünce Finrod, Fingolfin'in ordusuyla Orta Dünya'ya doğru yoluna devam eder",
+        "zh": "父亲菲纳芬折返,芬罗德则随芬国昐的大军继续前往中洲"
+      }
+    },
+    {
+      "text": {
+        "en": "With the help of Dwarves, Finrod builds Nargothrond in the caves beneath the Taur-en-Faroth",
+        "de": "Mit Hilfe der Zwerge erbaut Finrod Nargothrond in den Höhlen unter dem Taur-en-Faroth",
+        "es": "Con ayuda de los Enanos, Finrod construye Nargothrond en las cavernas bajo Taur-en-Faroth",
+        "fr": "Avec l'aide de Nains, Finrod bâtit Nargothrond dans les cavernes sous le Taur-en-Faroth",
+        "it": "Con l'aiuto dei Nani, Finrod costruisce Nargothrond nelle caverne sotto il Taur-en-Faroth",
+        "ja": "ドワーフの助けを得て、フィンロドがタウア＝エン＝ファロスの地下の洞窟にナルゴスロンドを築く",
+        "ko": "핀로드가 난쟁이들의 도움으로 타우르엔파로스 지하 동굴에 나르고스론드를 세운다",
+        "pt": "Com a ajuda dos anões, Finrod constrói Nargothrond nas cavernas sob Taur-en-Faroth",
+        "ru": "С помощью гномов Финрод строит Нарготронд в пещерах под Таур-эн-Фарот",
+        "tr": "Finrod, cücelerin yardımıyla Taur-en-Faroth'un altındaki mağaralarda Nargothrond'u kurar",
+        "zh": "芬罗德在矮人的帮助下,于陶尔-恩-法洛斯下方的洞穴中建成纳国斯隆德"
+      }
+    },
+    {
+      "when": "FA 310",
+      "text": {
+        "en": "Finrod is the first of the Ñoldor to come across Men and stays to learn their language",
+        "de": "Finrod trifft als Erster der Noldor auf Menschen und bleibt bei ihnen, um ihre Sprache zu lernen",
+        "es": "Finrod es el primero de los Noldor que encuentra a los Hombres, y se queda con ellos para aprender su lengua",
+        "fr": "Premier des Noldor à rencontrer des Hommes, Finrod reste parmi eux pour apprendre leur langue",
+        "it": "Finrod è il primo dei Noldor a imbattersi negli Uomini e resta con loro per impararne la lingua",
+        "ja": "フィンロドがノルドールの中で最初に人間と出会い、彼らのもとにとどまって言葉を学ぶ",
+        "ko": "핀로드가 놀도르 중 처음으로 인간과 마주치고, 그들 곁에 머물며 언어를 배운다",
+        "pt": "Finrod é o primeiro dos Noldor a deparar com os homens e fica entre eles para aprender sua língua",
+        "ru": "Финрод первым из нолдор встречает людей и остаётся с ними, чтобы выучить их язык",
+        "tr": "Noldor arasında insanlara ilk rastlayan Finrod olur; dillerini öğrenmek için yanlarında kalır",
+        "zh": "芬罗德成为诺多族中最早遇见人类的一位,并留下来学习他们的语言"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Barahir saves Finrod's life in the Dagor Bragollach and receives his ring in friendship",
+        "de": "Barahir rettet Finrod in der Dagor Bragollach das Leben und erhält als Freundschaftspfand dessen Ring",
+        "es": "Barahir salva la vida a Finrod en la Dagor Bragollach y recibe su anillo en prenda de amistad",
+        "fr": "Barahir sauve la vie de Finrod à la Dagor Bragollach et reçoit son anneau en gage d'amitié",
+        "it": "Barahir salva la vita a Finrod nella Dagor Bragollach e riceve il suo anello in pegno d'amicizia",
+        "ja": "バラヒアがダゴール・ブラゴルラハでフィンロドの命を救い、友情の証としてその指輪を贈られる",
+        "ko": "바라히르가 다고르 브라골라크에서 핀로드의 목숨을 구하고 우정의 징표로 그의 반지를 받는다",
+        "pt": "Barahir salva a vida de Finrod na Dagor Bragollach e recebe o anel dele em sinal de amizade",
+        "ru": "Барахир спасает Финроду жизнь в Дагор Браголлах и в знак дружбы получает его кольцо",
+        "tr": "Dagor Bragollach'ta Barahir'in canını kurtardığı Finrod, dostluk nişanesi olarak ona yüzüğünü verir",
+        "zh": "巴拉希尔在达戈·布拉戈拉赫中救了芬罗德一命,获赠他的戒指作为友谊信物"
+      }
+    },
+    {
+      "when": "FA 465",
+      "text": {
+        "en": "Finrod lays down his kingship to go with Beren on the Quest for the Silmaril",
+        "de": "Finrod legt die Königswürde nieder, um Beren auf der Suche nach dem Silmaril zu begleiten",
+        "es": "Finrod renuncia a la corona para acompañar a Beren en la Búsqueda del Silmaril",
+        "fr": "Finrod renonce à sa couronne pour accompagner Beren dans la Quête du Silmaril",
+        "it": "Finrod rinuncia alla corona per accompagnare Beren nella Cerca del Silmaril",
+        "ja": "フィンロドが王位を捨て、ベレンとともにシルマリル探索の旅に出る",
+        "ko": "핀로드가 왕위를 내려놓고 베렌과 함께 실마릴 원정에 나선다",
+        "pt": "Finrod renuncia à coroa para acompanhar Beren na Busca da Silmaril",
+        "ru": "Финрод слагает с себя корону, чтобы отправиться с Береном в Поход за Сильмариллом",
+        "tr": "Finrod, Silmaril Görevi'nde Beren'e eşlik etmek için krallığından vazgeçer",
+        "zh": "芬罗德放下王位,与贝伦一同踏上精灵宝钻远征"
+      }
+    },
+    {
+      "when": "FA 465",
+      "text": {
+        "en": "Sauron overcomes Finrod in a battle of songs and imprisons him with his companions",
+        "de": "Sauron bezwingt Finrod im Kampf der Gesänge und kerkert ihn mit seinen Gefährten ein",
+        "es": "Sauron vence a Finrod en un duelo de cantos y lo encierra con sus compañeros",
+        "fr": "Sauron vainc Finrod dans un duel de chants et l'emprisonne avec ses compagnons",
+        "it": "Sauron sconfigge Finrod in un duello di canti e lo imprigiona con i suoi compagni",
+        "ja": "サウロンが歌の戦いでフィンロドを打ち負かし、仲間もろとも幽閉する",
+        "ko": "사우론이 노래 대결에서 핀로드를 꺾고 그를 동료들과 함께 가둔다",
+        "pt": "Sauron vence Finrod num duelo de canções e o aprisiona com seus companheiros",
+        "ru": "Саурон одолевает Финрода в поединке песен и бросает его в темницу вместе со спутниками",
+        "tr": "Sauron, ezgilerle yapılan savaşta Finrod'u yener ve onu yoldaşlarıyla birlikte zindana atar",
+        "zh": "索隆在歌咒的较量中击败芬罗德,将他与同伴一并囚禁"
+      }
+    },
+    {
+      "when": "FA 465",
+      "text": {
+        "en": "Finrod bursts his chains and kills the wolf that comes for Beren, but dies of his wounds",
+        "de": "Finrod sprengt seine Ketten und tötet den Wolf, der Beren holen will, erliegt aber seinen Wunden",
+        "es": "Finrod rompe sus cadenas y mata al lobo que viene a por Beren, pero muere a causa de las heridas",
+        "fr": "Finrod brise ses chaînes et tue le loup venu pour Beren, mais succombe à ses blessures",
+        "it": "Finrod spezza le catene e uccide il lupo venuto per Beren, ma muore per le ferite",
+        "ja": "フィンロドが鎖を断ち切り、ベレンを襲う狼を倒すが、その傷がもとで命を落とす",
+        "ko": "핀로드가 사슬을 끊고 베렌을 노리던 늑대를 죽이지만, 자신도 상처를 입고 숨진다",
+        "pt": "Finrod rompe as correntes e mata o lobo que vem buscar Beren, mas morre dos ferimentos",
+        "ru": "Финрод разрывает цепи и убивает волка, пришедшего за Береном, но умирает от ран",
+        "tr": "Finrod zincirlerini kırıp Beren için gelen kurdu öldürür, ama aldığı yaralar yüzünden ölür",
+        "zh": "芬罗德挣断锁链,杀死前来吞噬贝伦的恶狼,自己也伤重而死"
+      }
+    },
+    {
+      "text": {
+        "en": "Finrod returns to life in Valinor and walks with his father Finarfin in Eldamar",
+        "de": "Finrod kehrt in Valinor ins Leben zurück und wandelt mit seinem Vater Finarfin in Eldamar",
+        "es": "Finrod vuelve a la vida en Valinor y pasea con su padre, Finarfin, por Eldamar",
+        "fr": "Finrod revient à la vie en Valinor et marche aux côtés de son père Finarfin en Eldamar",
+        "it": "Finrod torna in vita a Valinor e passeggia con il padre Finarfin in Eldamar",
+        "ja": "フィンロドがヴァリノールでよみがえり、父フィナルフィンとともにエルダマールを歩く",
+        "ko": "핀로드가 발리노르에서 되살아나 아버지 피나르핀과 함께 엘다마르를 거닌다",
+        "pt": "Finrod volta à vida em Valinor e caminha com o pai, Finarfin, em Eldamar",
+        "ru": "Финрод возвращается к жизни в Валиноре и гуляет со своим отцом Финарфином в Эльдамаре",
+        "tr": "Finrod, Valinor'da yeniden hayata döner ve babası Finarfin'le Eldamar'da yürür",
+        "zh": "芬罗德在维林诺重获生命,与父亲菲纳芬同行于埃尔达玛"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "after Lúthien's victory over Sauron at Tol-in-Gaurhoth",
+        "de": "nach Lúthiens Sieg über Sauron auf Tol-in-Gaurhoth",
+        "es": "tras la victoria de Lúthien sobre Sauron en Tol-in-Gaurhoth",
+        "fr": "après la victoire de Lúthien sur Sauron à Tol-in-Gaurhoth",
+        "it": "dopo la vittoria di Lúthien su Sauron a Tol-in-Gaurhoth",
+        "ja": "トル＝イン＝ガウアホスでルーシエンがサウロンに勝利した後",
+        "ko": "톨인가우르호스에서 루시엔이 사우론을 이긴 뒤",
+        "pt": "após a vitória de Lúthien sobre Sauron em Tol-in-Gaurhoth",
+        "ru": "после победы Лутиэн над Сауроном на Тол-ин-Гаурхоте",
+        "tr": "Lúthien'in Tol-in-Gaurhoth'ta Sauron'u yenmesinin ardından",
+        "zh": "露西恩在托尔-因-皋惑斯战胜索隆之后"
+      }
+    }
+  ]
+}

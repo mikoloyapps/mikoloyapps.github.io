@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![Das geschlossene Schwarze Tor Mordors zwischen seinen beiden Wachtürmen (Film)](battleOfTheBlackGate/1.jpg)
 
 > *„Wir müssen uns selbst zum Köder machen, auch wenn seine Kiefer sich um uns schließen sollten.“*
 >> \- Gandalf zu den Heerführern des Westens, in „Die Rückkehr des Königs“

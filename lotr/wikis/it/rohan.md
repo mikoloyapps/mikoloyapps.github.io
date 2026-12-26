@@ -1,4 +1,4 @@
-![](rohan/1.jpg)
+![Cavalieri di Rohan con lunghe lance avanzano in una valle tra i monti](rohan/1.jpg)
 
 > *"Dove sono ora il cavallo e il cavaliere? Dov'è il corno che squillava?"*
 >> \- Aragorn, ai suoi compagni davanti a Edoras, in Le due torri
@@ -82,7 +82,7 @@
 # Rohirrim
 ---
 
-![](rohan/8.jpg)
+![Cavalieri con lunghe lance e stendardi verdi nelle pianure](rohan/8.jpg)
 
 #### Cavalieri con lunghe lance e stendardi verdi nelle pianure
 
@@ -106,7 +106,7 @@
 # Nei film
 ---
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai salgono sulle Mura Fossato con le scale nell'assalto notturno (film)](battleOfTheHornburg/1.jpg)
 
 #### Il Trombatorrione e le Mura Fossato sotto la pioggia (film)
 

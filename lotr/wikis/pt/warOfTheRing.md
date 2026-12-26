@@ -1,4 +1,4 @@
-![](warOfTheRing/1.jpg)
+![O exército de Sauron diante das muralhas de Minas Tirith (filme)](warOfTheRing/1.jpg)
 
 > *"a grande batalha de nosso tempo, na qual muitas coisas hão de passar."*
 >> \- Théoden, falando no Templo da Colina, em O Retorno do Rei

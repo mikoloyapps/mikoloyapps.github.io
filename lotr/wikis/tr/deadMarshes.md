@@ -1,4 +1,4 @@
-![](deadMarshes/1.jpg)
+![Gollum, Frodo ile Sam'i Ölü Bataklıklar'dan geçirirken (film)](deadMarshes/1.jpg)
 
 > *"Bütün gölcüklerde yatıyorlar, solgun yüzler, karanlık suyun altında, derinlerde, ta derinlerde."*
 >> \- Frodo, geçiş sırasında Sam'e, İki Kule

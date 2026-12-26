@@ -1,4 +1,4 @@
-![](oneRing/1.jpg)
+![L'Anneau Unique au doigt cuirassé de Sauron, inscription embrasée (film)](oneRing/1.jpg)
 
 > *« Un Anneau pour les gouverner tous, Un Anneau pour les trouver »*
 >> \- Gandalf, traduisant l'inscription pour Frodon à Cul-de-Sac, dans La Communauté de l'Anneau
@@ -12,7 +12,7 @@
 
 ## **Le forgeage**
 
-![](mordor/4.jpg)
+![Barad-dûr et l'Œil de Sauron près de la Montagne du Destin en éruption (film)](mordor/4.jpg)
 
 #### La Montagne du Destin, où l'Anneau fut fait et défait, et la Tour Sombre (film)
 

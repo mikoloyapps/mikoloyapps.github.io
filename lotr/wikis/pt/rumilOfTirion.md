@@ -1,4 +1,4 @@
-![](rumilOfTirion/1.jpg)
+![Rúmil escreve com uma pena debaixo de uma árvore, sob as estrelas](rumilOfTirion/1.jpg)
 
 <53>**Rúmil** era um erudito mestre do saber dos Noldor que vivia na cidade de Tirion, em Valinor.
 

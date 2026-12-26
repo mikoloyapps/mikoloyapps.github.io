@@ -1,4 +1,4 @@
-![](shelob/1.jpg)
+![Shelob, Cirith Ungol kayalıklarında Frodo'nun arkasında beliriyor (film)](shelob/1.jpg)
 
 > *"kendinden başka kimseye hizmet etmez, elflerin ve insanların kanını içerdi"*
 >> \- Anlatıcı, Shelob'u betimlerken, İki Kule

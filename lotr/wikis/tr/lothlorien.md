@@ -1,4 +1,4 @@
-![](lothlorien/1.jpg)
+![Galadriel, Lothlórien'in mallornları arasında Kardeşlik'in karşısında](lothlorien/1.jpg)
 
 > *"O diyarın ağaçlarına benzer ağaç yoktur."*
 >> \- Legolas, Moria'dan sonra yolda Kardeşlik'e hitaben, Yüzük Kardeşliği
@@ -51,7 +51,7 @@
 
 ## **Galadriel ve Celeborn**
 
-![](galadriel/1.jpg)
+![Galadriel, Ayrıkvadi'de hilalin altında (film)](galadriel/1.jpg)
 
 #### Galadriel, Altın Orman'ın Hanımı (film)
 

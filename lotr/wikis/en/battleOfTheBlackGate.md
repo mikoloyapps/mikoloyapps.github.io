@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![The closed Black Gate of Mordor between its two watchtowers (film)](battleOfTheBlackGate/1.jpg)
 
 > *"We must make ourselves the bait, though his jaws should close on us."*
 >> \- Gandalf, to the captains of the West, in The Return of the King

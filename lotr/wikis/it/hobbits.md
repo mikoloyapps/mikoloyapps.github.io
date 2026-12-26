@@ -1,4 +1,4 @@
-![](hobbits/1.jpg)
+![I quattro Hobbit a Moria: Pungolo, la spada di Frodo, brilla di blu (film)](hobbits/1.jpg)
 
 > *"Gli Hobbit sono davvero creature sorprendenti, come ho già avuto modo di dire."*
 >> \- Gandalf, a Frodo a Casa Baggins, ne La Compagnia dell'Anello
@@ -24,7 +24,7 @@
 
 ## **Un paese tutto loro**
 
-![](theShire/1.jpg)
+![La Collina a Hobbiville, con Casa Baggins sotto l'albero in cima (set del film)](theShire/1.jpg)
 
 #### Colline verdi e porte rotonde a Hobbiville
 

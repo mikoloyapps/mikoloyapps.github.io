@@ -1,4 +1,4 @@
-![](grimaWormtongue/1.jpg)
+![Gríma Schlangenzunge, der verräterische Ratgeber König Théodens (Film)](grimaWormtongue/1.jpg)
 
 > *„Láthspell nenne ich Euch, Schlechte Nachricht; und schlechte Nachricht ist ein schlechter Gast, heißt es.“*
 >> \- Gríma zu Gandalf in der Halle von Meduseld, in „Die zwei Türme“

@@ -1,4 +1,4 @@
-![](ulmo/1.jpg)
+![Ulmo rises from the sea with his trident as a great wave breaks](ulmo/1.jpg)
 
 > *"Love not too well the work of thy hands …"*
 >> \- Ulmo, to Turgon, in The Silmarillion

@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "At the Battle of the Black Gate, fewer than six thousand soldiers challenge Mordor, not to win but to keep Sauron's eye off two Hobbits on Mount Doom.",
+    "de": "In der Schlacht am Schwarzen Tor fordern keine sechstausend Mann Mordor heraus, nicht um zu siegen, sondern um Saurons Auge von zwei Hobbits am Schicksalsberg abzulenken.",
+    "es": "En la Batalla de la Puerta Negra, menos de seis mil soldados desafían a Mordor, no para vencer, sino para apartar el Ojo de Sauron de dos hobbits en el Monte del Destino.",
+    "fr": "À la Bataille de la Porte Noire, moins de six mille soldats défient le Mordor, non pour vaincre, mais pour détourner l'Œil de Sauron de deux Hobbits sur la Montagne du Destin.",
+    "it": "Nella Battaglia del Cancello Nero meno di seimila soldati sfidano Mordor, non per vincere ma per distogliere l'Occhio di Sauron da due Hobbit sul Monte Fato.",
+    "ja": "黒門の合戦では、六千に満たない兵がモルドールに挑むが、その狙いは勝利ではなく、滅びの山にいる二人のホビットからサウロンの目をそらすことにあった。",
+    "ko": "암흑의 성문 전투에서 6천 명이 채 안 되는 병사들은 이기기 위해서가 아니라, 운명의 산에 있는 두 호빗에게서 사우론의 눈을 돌리기 위해 모르도르에 도전한다.",
+    "pt": "Na Batalha do Portão Negro, menos de seis mil soldados desafiam Mordor, não para vencer, mas para manter o Olho de Sauron longe de dois hobbits na Montanha da Perdição.",
+    "ru": "В Битве у Чёрных врат неполные шесть тысяч воинов бросают вызов Мордору — не ради победы, а чтобы отвлечь Око Саурона от двух хоббитов на Роковой горе.",
+    "tr": "Kara Kapı Savaşı'nda altı binden az asker Mordor'a meydan okur: kazanmak için değil, Sauron'un Gözü'nü Hüküm Dağı'ndaki iki hobbitten uzak tutmak için.",
+    "zh": "黑门之战中，不足六千名士兵向魔多发起挑战，不为取胜，只为引开索隆的魔眼，不让它看见末日山上的两个霍比特人。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "text": {
+        "en": "25 March TA 3019",
+        "de": "25. März 3019 D. Z.",
+        "es": "25 de marzo de 3019 T. E.",
+        "fr": "25 mars T.A. 3019",
+        "it": "25 marzo 3019 T.E.",
+        "ja": "第三紀3019年3月25日",
+        "ko": "제3시대 3019년 3월 25일",
+        "pt": "25 de março de 3019 T.E.",
+        "ru": "25 марта 3019 г. Т. Э.",
+        "tr": "25 Mart Ü.Ç. 3019",
+        "zh": "第三纪元3019年3月25日"
+      }
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Gondor and Rohan against Mordor",
+        "de": "Gondor und Rohan gegen Mordor",
+        "es": "Gondor y Rohan contra Mordor",
+        "fr": "Gondor et Rohan contre le Mordor",
+        "it": "Gondor e Rohan contro Mordor",
+        "ja": "ゴンドールとローハン対モルドール",
+        "ko": "곤도르와 로한 대 모르도르",
+        "pt": "Gondor e Rohan contra Mordor",
+        "ru": "Гондор и Рохан против Мордора",
+        "tr": "Mordor'a karşı Gondor ve Rohan",
+        "zh": "刚铎与洛汗对魔多"
+      }
+    },
+    {
+      "label": "size",
+      "text": {
+        "en": "Under 6,000 against ten times as many",
+        "de": "Unter 6000 gegen zehnfache Übermacht",
+        "es": "Menos de 6000 contra diez veces más",
+        "fr": "Moins de 6 000 contre dix fois plus",
+        "it": "Meno di 6000 contro dieci volte tanti",
+        "ja": "6000人未満、敵はその10倍",
+        "ko": "6천 명 미만 대 그 열 배의 적",
+        "pt": "Menos de 6 mil contra dez vezes mais",
+        "ru": "Менее 6000 против вдесятеро больших сил",
+        "tr": "6000'den az, karşısında on katı düşman",
+        "zh": "不足6000人，对阵十倍之敌"
+      }
+    },
+    {
+      "label": "leader",
+      "wiki": "aragorn"
+    },
+    {
+      "label": "victor",
+      "text": {
+        "en": "The West, once the Ring was destroyed",
+        "de": "Der Westen, nach Vernichtung des Rings",
+        "es": "El Oeste, una vez destruido el Anillo",
+        "fr": "L'Ouest, une fois l'Anneau détruit",
+        "it": "L'Ovest, una volta distrutto l'Anello",
+        "ja": "西方（指輪の消滅により）",
+        "ko": "서녘(반지가 파괴된 뒤)",
+        "pt": "O Oeste, após a destruição do Anel",
+        "ru": "Запад, после уничтожения Кольца",
+        "tr": "Batı (Yüzük yok edilince)",
+        "zh": "西方（魔戒销毁之后）"
+      },
+      "wiki": "oneRing"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn shows himself to Sauron in the palantír and lets him see the reforged sword of Elendil",
+        "de": "Aragorn zeigt sich Sauron im Palantír und lässt ihn Elendils neu geschmiedetes Schwert sehen",
+        "es": "Aragorn se muestra a Sauron en el palantír y le deja ver la espada de Elendil, forjada de nuevo",
+        "fr": "Aragorn se montre à Sauron dans le palantír et lui laisse voir l'épée reforgée d'Elendil",
+        "it": "Aragorn si mostra a Sauron nel palantír e gli fa vedere la spada di Elendil riforgiata",
+        "ja": "アラゴルンがパランティーアでサウロンに姿を現し、鍛え直されたエレンディルの剣を見せる",
+        "ko": "아라고른이 팔란티르로 사우론에게 모습을 드러내고, 다시 벼린 엘렌딜의 검을 보여 준다",
+        "pt": "Aragorn se revela a Sauron pela palantír e o deixa ver a espada reforjada de Elendil",
+        "ru": "Арагорн является Саурону в палантире и показывает ему перекованный меч Элендила",
+        "tr": "Aragorn, palantírde Sauron'a kendini ve Elendil'in yeniden dövülmüş kılıcını gösterir",
+        "zh": "阿拉贡通过帕蓝提尔向索隆现身，让他看见重铸的埃兰迪尔之剑"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf persuades the captains to march on Mordor as bait, so that Frodo gains time",
+        "de": "Gandalf überzeugt die Heerführer, als Köder gegen Mordor zu ziehen, damit Frodo Zeit gewinnt",
+        "es": "Gandalf convence a los capitanes de marchar sobre Mordor como cebo, para que Frodo gane tiempo",
+        "fr": "Gandalf convainc les capitaines de marcher sur le Mordor comme appât, pour faire gagner du temps à Frodon",
+        "it": "Gandalf convince i Capitani a marciare su Mordor come esca, per far guadagnare tempo a Frodo",
+        "ja": "ガンダルフが、フロドのために時を稼ごうと、囮としてモルドールへ進軍するよう大将たちを説き伏せる",
+        "ko": "간달프가 프로도에게 시간을 벌어 주려고 미끼가 되어 모르도르로 진군하자고 대장들을 설득한다",
+        "pt": "Gandalf convence os capitães a marchar sobre Mordor como isca, para que Frodo ganhe tempo",
+        "ru": "Гэндальф убеждает полководцев выступить на Мордор как приманка, чтобы выиграть время для Фродо",
+        "tr": "Gandalf, Frodo'ya zaman kazandırmak için komutanları yem olarak Mordor'a yürümeye ikna eder",
+        "zh": "甘道夫说服众将领以自身为饵，进军魔多，为弗罗多争取时间"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The host of the West leaves Minas Tirith, with Pippin as the only Hobbit in its ranks",
+        "de": "Das Heer des Westens verlässt Minas Tirith, mit Pippin als einzigem Hobbit in seinen Reihen",
+        "es": "El Ejército del Oeste sale de Minas Tirith, con Pippin como único hobbit en sus filas",
+        "fr": "L'Armée de l'Ouest quitte Minas Tirith, avec Pippin pour seul Hobbit dans ses rangs",
+        "it": "L'Esercito dell'Ovest lascia Minas Tirith, con Pipino unico Hobbit tra le sue file",
+        "ja": "西軍がミナス・ティリスを出発し、ピピンがただ一人のホビットとして隊列に加わる",
+        "ko": "서부군이 미나스 티리스를 떠나고, 피핀은 대열의 유일한 호빗으로 함께한다",
+        "pt": "O Exército do Oeste deixa Minas Tirith, com Pippin como único hobbit em suas fileiras",
+        "ru": "Воинство Запада покидает Минас Тирит; Пиппин — единственный хоббит в его рядах",
+        "tr": "Batı Ordusu Minas Tirith'ten ayrılır; saflarındaki tek hobbit Pippin'dir",
+        "zh": "西方大军从米那斯提力斯开拔，皮平是队伍中唯一的霍比特人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Mouth of Sauron displays Frodo's mithril coat, and Gandalf refuses his terms",
+        "de": "Saurons Mund zeigt Frodos Mithrilhemd vor, und Gandalf weist seine Bedingungen zurück",
+        "es": "La Boca de Sauron exhibe la cota de mithril de Frodo, y Gandalf rechaza sus condiciones",
+        "fr": "La Bouche de Sauron exhibe la cotte de mithril de Frodon, et Gandalf rejette ses conditions",
+        "it": "La Bocca di Sauron esibisce la cotta di mithril di Frodo e Gandalf respinge le sue condizioni",
+        "ja": "サウロンの口がフロドのミスリルの鎖かたびらを見せつけ、ガンダルフが敵の条件を拒む",
+        "ko": "사우론의 입이 프로도의 미스릴 갑옷을 내보이고, 간달프는 그의 조건을 거부한다",
+        "pt": "A Boca de Sauron exibe o colete de mithril de Frodo, e Gandalf recusa suas condições",
+        "ru": "Голос Саурона показывает мифриловую кольчугу Фродо, и Гэндальф отвергает его условия",
+        "tr": "Sauron'un Ağzı, Frodo'nun mithril zırhını gösterir; Gandalf öne sürdüğü şartları reddeder",
+        "zh": "索隆之口出示弗罗多的秘银锁子甲，甘道夫拒绝他开出的条件"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sauron's army surrounds the host on two hills, and Pippin kills a troll chief that falls on him",
+        "de": "Saurons Truppen umzingeln das Heer auf zwei Hügeln; Pippin tötet einen Trollhäuptling, der auf ihn stürzt",
+        "es": "El ejército de Sauron rodea al del Oeste en dos colinas, y Pippin mata a un jefe troll que le cae encima",
+        "fr": "Les forces de Sauron cernent l'Armée de l'Ouest sur deux collines ; Pippin tue un chef troll qui tombe sur lui",
+        "it": "L'armata di Sauron accerchia l'Esercito su due colli e Pipino uccide un capo dei Troll che gli cade addosso",
+        "ja": "サウロン軍が二つの丘の西軍を包囲し、ピピンはトロルの首領を討つが、その下敷きになる",
+        "ko": "사우론의 군대가 두 언덕 위의 서부군을 에워싸고, 피핀은 트롤 대장을 죽인 뒤 그 밑에 깔린다",
+        "pt": "O exército de Sauron cerca o do Oeste em duas colinas, e Pippin mata um chefe troll que cai sobre ele",
+        "ru": "Армия Саурона окружает воинство Запада на двух холмах; Пиппин убивает вождя троллей, и тот падает на него",
+        "tr": "Sauron'un ordusu Batı Ordusu'nu iki tepede kuşatır; Pippin öldürdüğü trol reisinin altında kalır",
+        "zh": "索隆的军队将西方大军围困在两座山丘上，皮平杀死一个食人妖头领，被它倒下的身躯压住"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gwaihir leads the Eagles against the Nazgûl, who turn and race back into Mordor",
+        "de": "Gwaihir führt die Adler gegen die Nazgûl, die kehrtmachen und nach Mordor zurückjagen",
+        "es": "Gwaihir guía a las Águilas contra los Nazgûl, que dan media vuelta y regresan a toda prisa a Mordor",
+        "fr": "Gwaihir mène les Aigles contre les Nazgûl, qui font demi-tour et regagnent le Mordor à toute allure",
+        "it": "Gwaihir guida le Aquile contro i Nazgûl, che invertono la rotta e si precipitano a Mordor",
+        "ja": "グワイヒア率いる大鷲がナズグルに立ち向かい、ナズグルは身を翻してモルドールへ飛び去る",
+        "ko": "과이히르가 독수리들을 이끌고 나즈굴에게 덤벼들자, 나즈굴은 방향을 돌려 모르도르로 급히 돌아간다",
+        "pt": "Gwaihir lidera as águias contra os Nazgûl, que dão meia-volta e voam às pressas para Mordor",
+        "ru": "Гваихир ведёт орлов на назгулов, но те поворачивают и мчатся обратно в Мордор",
+        "tr": "Gwaihir, Kartalların başında Nazgûllere saldırır; Nazgûller dönüp son hızla Mordor'a uçar",
+        "zh": "格怀希尔率领大鹰冲向那兹古尔，那兹古尔却掉头疾飞回魔多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum falls into the fire with the Ring, and the Black Gate and the Dark Tower collapse",
+        "de": "Gollum stürzt mit dem Ring ins Feuer, und das Schwarze Tor und der Dunkle Turm brechen zusammen",
+        "es": "Gollum cae al fuego con el Anillo, y la Puerta Negra y la Torre Oscura se derrumban",
+        "fr": "Gollum tombe dans le feu avec l'Anneau ; la Porte Noire et la Tour Sombre s'effondrent",
+        "it": "Gollum cade nel fuoco con l'Anello, e il Cancello Nero e la Torre Oscura crollano",
+        "ja": "ゴクリが指輪もろとも火の中に落ち、黒門と暗黒の塔が崩れ落ちる",
+        "ko": "골룸이 반지와 함께 불 속으로 떨어지고, 암흑의 성문과 암흑의 탑이 무너진다",
+        "pt": "Gollum cai no fogo com o Anel, e o Portão Negro e a Torre Escura desmoronam",
+        "ru": "Голлум падает в огонь вместе с Кольцом, и рушатся Чёрные врата и Тёмная башня",
+        "tr": "Gollum Yüzük'le birlikte ateşe düşer; Kara Kapı ile Karanlık Kule yıkılır",
+        "zh": "咕噜带着魔戒坠入烈火，黑门与邪黑塔随之崩塌"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gimli heaves the dead troll aside and finds Pippin alive beneath it",
+        "de": "Gimli wälzt den toten Troll beiseite und findet darunter Pippin, der noch lebt",
+        "es": "Gimli aparta a pulso el troll muerto y encuentra a Pippin vivo debajo",
+        "fr": "Gimli dégage à grand-peine le cadavre du Troll et découvre dessous Pippin, vivant",
+        "it": "Gimli sposta a fatica il Troll morto e sotto trova Pipino ancora vivo",
+        "ja": "ギムリが死んだトロルを押しのけ、その下で生きているピピンを見つける",
+        "ko": "김리가 죽은 트롤을 밀쳐 내고, 그 밑에서 살아 있는 피핀을 찾아낸다",
+        "pt": "Gimli empurra para o lado o troll morto e encontra Pippin vivo embaixo dele",
+        "ru": "Гимли сдвигает тушу мёртвого тролля и находит под ней живого Пиппина",
+        "tr": "Gimli ölü trolü kenara devirir ve altında Pippin'i sağ bulur",
+        "zh": "吉姆利奋力掀开死去的食人妖，发现压在下面的皮平还活着"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the captains of the West, the day after the battle of the Pelennor Fields",
+        "de": "zu den Heerführern des Westens am Tag nach der Schlacht auf den Pelennor-Feldern",
+        "es": "a los Capitanes del Oeste, al otro día de la Batalla de los Campos del Pelennor",
+        "fr": "aux Capitaines de l'Ouest, au lendemain de la Bataille des Champs du Pelennor",
+        "it": "ai Capitani dell'Ovest, il giorno dopo la Battaglia dei Campi del Pelennor",
+        "ja": "ペレンノール野の合戦の翌日、西軍の大将たちに",
+        "ko": "펠렌노르 평원의 전투 이튿날, 서부의 대장들에게",
+        "pt": "aos Capitães do Oeste, no dia seguinte à Batalha dos Campos de Pelennor",
+        "ru": "полководцам Запада, на следующий день после Битвы на Пеленнорских полях",
+        "tr": "Pelennor Çayırları Savaşı'nın ertesi günü Batı'nın Komutanları'na",
+        "zh": "佩兰诺平野之战次日，对西方将领说"
+      }
+    }
+  ]
+}

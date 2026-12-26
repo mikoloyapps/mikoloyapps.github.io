@@ -1,4 +1,4 @@
-![](gondolin/1.jpg)
+![Les murs blancs de Gondolin devant les Montagnes Encerclantes](gondolin/1.jpg)
 
 > *« N'aime pas d'un trop grand amour l'œuvre de tes mains... »*
 >> \- Ulmo à Turgon, avant que celui-ci ne quitte Nevrast, dans Le Silmarillion

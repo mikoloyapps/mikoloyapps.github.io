@@ -1,4 +1,4 @@
-![](minasMorgul/1.jpg)
+![Minas Morgul'un kapısına giden köprüyü taş heykeller bekliyor (film)](minasMorgul/1.jpg)
 
 > *"bir ceset ışığı, hiçbir şeyi aydınlatmayan bir ışık."*
 >> \- Anlatıcı, Frodo şehri ilk kez gördüğünde, İki Kule'de

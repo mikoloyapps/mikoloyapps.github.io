@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "Varda made the stars that the first Elves saw when they woke; in Middle-earth they call her Elbereth, and even the Witch-king is shaken by that name.",
+    "de": "Varda schuf die Sterne, die die ersten Elben bei ihrem Erwachen erblickten; in Mittelerde nennt man sie Elbereth, und selbst den Hexenkönig erschüttert dieser Name.",
+    "es": "Varda hizo las estrellas que los primeros Elfos vieron al despertar; en la Tierra Media la llaman Elbereth, y hasta el Rey Brujo se estremece ante ese nombre.",
+    "fr": "Varda fit les étoiles que les premiers Elfes virent à leur éveil ; en Terre du Milieu, ils la nomment Elbereth, et ce nom ébranle jusqu'au Roi-Sorcier.",
+    "it": "Varda creò le stelle che i primi Elfi videro al risveglio; nella Terra di Mezzo la chiamano Elbereth, e quel nome fa vacillare persino il Re Stregone.",
+    "ja": "最初のエルフが目覚めて目にした星々を創ったヴァルダは、中つ国（なかつくに）ではエルベレスと呼ばれ、その名には魔王さえもたじろぐ。",
+    "ko": "바르다는 최초의 요정들이 눈떴을 때 본 별들을 만들었고, 가운데땅에서는 엘베레스라 불리며, 그 이름 앞에서는 마술사왕조차 흔들린다.",
+    "pt": "Varda fez as estrelas que os primeiros elfos viram ao despertar; na Terra-média chamam-na Elbereth, nome que abala até o Rei dos Bruxos.",
+    "ru": "Варда создала звёзды, которые первые эльфы увидели при пробуждении; в Средиземье её зовут Элберет, и от этого имени содрогается даже Король-чародей.",
+    "tr": "İlk elflerin uyandıklarında gördüğü yıldızları Varda yaratmıştır; Orta Dünya'da ona Elbereth derler ve bu ad Cadı Kral'ı bile sarsar.",
+    "zh": "首批精灵醒来时所见的群星，正是瓦尔妲所造；中洲的精灵称她为埃尔贝瑞丝，就连巫王听到这个名字也会胆寒。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The stars that greeted the first Elves",
+        "de": "Sterne beim Erwachen der ersten Elben",
+        "es": "Las estrellas que recibieron a los Elfos",
+        "fr": "Les étoiles vues par les premiers Elfes",
+        "it": "Le stelle che accolsero i primi Elfi",
+        "ja": "最初のエルフを迎えた星々",
+        "ko": "최초의 요정들을 맞이한 별",
+        "pt": "Estrelas que saudaram os primeiros elfos",
+        "ru": "Звёзды, что встретили первых эльфов",
+        "tr": "İlk elfleri karşılayan yıldızlar",
+        "zh": "迎接首批精灵苏醒的群星"
+      }
+    },
+    {
+      "label": "race",
+      "text": {
+        "en": "One of the Valar, their greatest queen",
+        "de": "Eine der Valar, ihre größte Königin",
+        "es": "Una de los Valar, su reina más excelsa",
+        "fr": "Une des Valar, leur plus grande reine",
+        "it": "Vala, la più grande regina dei Valar",
+        "ja": "ヴァラールの一員、その最も偉大な女王",
+        "ko": "발라, 그중 가장 위대한 여왕",
+        "pt": "Vala, a maior rainha dos Valar",
+        "ru": "Одна из валар, величайшая их королева",
+        "tr": "Valar'dan biri, en büyük kraliçeleri",
+        "zh": "维拉，其中最伟大的女王"
+      }
+    },
+    {
+      "label": "spouse",
+      "wiki": "manwe"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Ilmarin on Taniquetil, in Valinor",
+        "de": "Ilmarin auf dem Taniquetil, in Valinor",
+        "es": "Ilmarin, en el Taniquetil, en Valinor",
+        "fr": "Ilmarin, sur le Taniquetil, en Valinor",
+        "it": "Ilmarin sul Taniquetil, a Valinor",
+        "ja": "タニクウェティル山上のイルマリン",
+        "ko": "발리노르 타니퀘틸산의 일마린",
+        "pt": "Ilmarin, no Taniquetil, em Valinor",
+        "ru": "Ильмарин на Таникветили, в Валиноре",
+        "tr": "Valinor'da, Taniquetil'deki Ilmarin",
+        "zh": "维林诺塔尼魁提尔山上的伊尔玛林"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Elbereth, Gilthoniel, Tintallë",
+        "de": "Elbereth, Gilthoniel, Tintalle",
+        "es": "Elbereth, Gilthoniel, Tintallë",
+        "fr": "Elbereth, Gilthoniel, Tintallë",
+        "it": "Elbereth, Gilthoniel, Tintallë",
+        "ja": "エルベレス、ギルソニエル、ティンタルレ",
+        "ko": "엘베레스, 길소니엘, 틴탈레",
+        "pt": "Elbereth, Gilthoniel, Tintallë",
+        "ru": "Элберет, Гилтониэль, Тинталлэ",
+        "tr": "Elbereth, Gilthoniel, Tintallë",
+        "zh": "埃尔贝瑞丝、吉尔松涅尔、廷塔蕾"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Varda sees what Melkor is before the world begins and turns him away, and he hates her for it",
+        "de": "Varda durchschaut Melkor noch vor Beginn der Welt und weist ihn ab, wofür er sie hasst",
+        "es": "Varda ve cómo es Melkor antes de que empiece el mundo y lo rechaza, y él la odia por ello",
+        "fr": "Varda perce Melkor à jour avant le commencement du monde et le repousse, ce qui lui vaut sa haine",
+        "it": "Prima che il mondo nasca, Varda capisce chi è Melkor e lo respinge, e lui la odia per questo",
+        "ja": "世界が始まる前、ヴァルダがメルコールの本性を見抜いて退け、そのために憎まれる",
+        "ko": "세상이 시작되기 전 바르다가 멜코르의 본성을 꿰뚫어 보고 물리치자, 멜코르가 그녀를 증오한다",
+        "pt": "Antes que o mundo comece, Varda enxerga o que Melkor é e o rejeita; por isso, ele passa a odiá-la",
+        "ru": "Ещё до начала мира Варда видит, каков Мелькор, и отвергает его, а он проникается к ней ненавистью",
+        "tr": "Varda dünya başlamadan önce Melkor'un iç yüzünü görüp onu geri çevirir; Melkor bu yüzden ondan nefret eder",
+        "zh": "世界诞生之前，瓦尔妲便看清米尔寇的本性，将他拒之门外，他因此怀恨在心"
+      }
+    },
+    {
+      "text": {
+        "en": "Varda fills the two great Lamps of the Valar with light, and Melkor throws them down",
+        "de": "Varda füllt die zwei großen Lampen der Valar mit Licht, und Melkor stürzt sie um",
+        "es": "Varda llena de luz las dos grandes Lámparas de los Valar, y Melkor las derriba",
+        "fr": "Varda emplit de lumière les deux grandes Lampes des Valar, et Melkor les jette à bas",
+        "it": "Varda colma di luce le due grandi Lampade dei Valar, e Melkor le abbatte",
+        "ja": "ヴァルダがヴァラールの二つの大いなる灯火に光を満たすが、メルコールがこれを打ち倒す",
+        "ko": "바르다가 발라의 거대한 두 등불을 빛으로 채우지만, 멜코르가 이를 무너뜨린다",
+        "pt": "Varda enche de luz as duas grandes Lamparinas dos Valar, e Melkor as derruba",
+        "ru": "Варда наполняет светом два великих Светильника валар, а Мелькор низвергает их",
+        "tr": "Varda, Valar'ın iki büyük Lambası'nı ışıkla doldurur, Melkor ise onları yere yıkar",
+        "zh": "瓦尔妲为维拉的两盏巨灯注满光明，米尔寇却将巨灯推倒"
+      }
+    },
+    {
+      "text": {
+        "en": "Varda makes new stars from Telperion's dew, and the first Elves wake beneath them",
+        "de": "Varda schafft aus Telperions Tau neue Sterne, und unter ihnen erwachen die ersten Elben",
+        "es": "Varda crea nuevas estrellas con el rocío de Telperion, y bajo ellas despiertan los primeros Elfos",
+        "fr": "De la rosée de Telperion, Varda tire de nouvelles étoiles, sous lesquelles s'éveillent les premiers Elfes",
+        "it": "Varda crea nuove stelle con la rugiada di Telperion, e sotto di esse si destano i primi Elfi",
+        "ja": "ヴァルダがテルペリオンの露から新たな星々を創り、その下で最初のエルフが目覚める",
+        "ko": "바르다가 텔페리온의 이슬로 새 별들을 만들고, 그 별빛 아래 최초의 요정들이 깨어난다",
+        "pt": "Varda faz novas estrelas com o orvalho de Telperion, e os primeiros elfos despertam sob elas",
+        "ru": "Варда творит новые звёзды из росы Тельпериона, и под ними пробуждаются первые эльфы",
+        "tr": "Varda, Telperion'un çiyinden yeni yıldızlar yapar ve ilk elfler bu yıldızların altında uyanır",
+        "zh": "瓦尔妲用泰尔佩瑞安的露水造出新的星辰，首批精灵在星光下醒来"
+      }
+    },
+    {
+      "text": {
+        "en": "Varda blesses Fëanor's Silmarils, and from then on they burn every evil hand that touches them",
+        "de": "Varda segnet Feanors Silmaril, die fortan jede böse Hand verbrennen, die sie berührt",
+        "es": "Varda consagra los Silmarils de Fëanor, que desde entonces queman toda mano malvada que los toca",
+        "fr": "Varda bénit les Silmarils de Fëanor, qui brûlent dès lors toute main maléfique qui les touche",
+        "it": "Varda consacra i Silmaril di Fëanor, che da allora bruciano ogni mano malvagia che li tocchi",
+        "ja": "ヴァルダがフェアノールのシルマリルを祝福し、以後シルマリルは触れる悪しき手をことごとく焼く",
+        "ko": "바르다가 페아노르의 실마릴들을 축성하고, 이후 보석에 닿는 악한 손은 모두 불타게 된다",
+        "pt": "Varda abençoa as Silmarils de Fëanor, que desde então queimam toda mão maligna que as toca",
+        "ru": "Варда освящает Сильмариллы Феанора, и с тех пор они обжигают всякую злую руку, что их коснётся",
+        "tr": "Varda, Fëanor'un Silmarillerini kutsar; Silmariller artık kendilerine dokunan her kötü eli yakar",
+        "zh": "瓦尔妲祝福费艾诺的精灵宝钻，从此凡邪恶之手触碰宝钻，必被灼伤"
+      }
+    },
+    {
+      "text": {
+        "en": "Varda sets the paths of the Moon and the Sun after the death of the Two Trees",
+        "de": "Varda bestimmt nach dem Tod der Zwei Bäume die Bahnen von Mond und Sonne",
+        "es": "Varda fija el curso de la Luna y el Sol tras la muerte de los Dos Árboles",
+        "fr": "Varda fixe la course de la Lune et du Soleil après la mort des Deux Arbres",
+        "it": "Varda stabilisce il corso della Luna e del Sole dopo la morte dei Due Alberi",
+        "ja": "二つの木の死後、ヴァルダが月と太陽の道筋を定める",
+        "ko": "두 나무가 죽은 뒤 바르다가 달과 해의 길을 정한다",
+        "pt": "Varda traça os caminhos da Lua e do Sol após a morte das Duas Árvores",
+        "ru": "После гибели Двух Древ Варда определяет пути Луны и Солнца",
+        "tr": "Varda, İki Ağaç'ın ölümünden sonra Ay ile Güneş'in yollarını belirler",
+        "zh": "双圣树死后，瓦尔妲定下月亮与太阳的轨道"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Frodo calls on Elbereth at Weathertop as he strikes at the Witch-king",
+        "de": "Frodo ruft auf der Wetterspitze Elbereth an, als er nach dem Hexenkönig sticht",
+        "es": "Frodo invoca a Elbereth en la Cima de los Vientos mientras lanza una estocada al Rey Brujo",
+        "fr": "Frodon invoque Elbereth au Mont Venteux en portant un coup au Roi-Sorcier",
+        "it": "A Colle Vento Frodo invoca Elbereth mentre vibra un colpo contro il Re Stregone",
+        "ja": "フロドが風見が丘でエルベレスの名を呼び、魔王に斬りかかる",
+        "ko": "프로도가 바람마루에서 엘베레스를 부르며 마술사왕에게 칼을 휘두른다",
+        "pt": "Frodo invoca Elbereth no Topo do Vento ao golpear o Rei dos Bruxos",
+        "ru": "На Заверти Фродо взывает к Элберет, пытаясь поразить Короля-чародея",
+        "tr": "Frodo, Fırtınabaşı'nda Cadı Kral'a saldırırken Elbereth'in adını haykırır",
+        "zh": "弗罗多在风云顶挥剑刺向巫王，口中呼唤埃尔贝瑞丝"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam cries out to Elbereth before Shelob, and the Phial of Galadriel blazes like a star",
+        "de": "Im Angesicht Kankras ruft Sam Elbereth an, und Galadriels Phiole lodert auf wie ein Stern",
+        "es": "Sam clama a Elbereth ante Ella-Laraña, y el Frasco de Galadriel resplandece como una estrella",
+        "fr": "Sam invoque Elbereth à grands cris face à Arachne, et la Fiole de Galadriel flamboie comme une étoile",
+        "it": "Sam invoca Elbereth davanti a Shelob, e la Fiala di Galadriel sfolgora come una stella",
+        "ja": "シェロブを前にサムがエルベレスの名を叫ぶと、ガラドリエルの玻璃瓶が星のように燃え輝く",
+        "ko": "쉴로브 앞에서 샘이 엘베레스를 외쳐 부르자, 갈라드리엘의 유리병이 별처럼 타오른다",
+        "pt": "Sam clama por Elbereth diante de Laracna, e o Frasco de Galadriel resplandece como uma estrela",
+        "ru": "Перед Шелоб Сэм взывает к Элберет, и Фиал Галадриэли вспыхивает, словно звезда",
+        "tr": "Sam, Shelob'un karşısında Elbereth'e haykırır ve Galadriel'in Şişesi bir yıldız gibi parlar",
+        "zh": "山姆面对希洛布，高呼埃尔贝瑞丝之名，加拉德瑞尔的水晶瓶如星辰般大放光芒"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Elves sing to Elbereth in the woods of the Shire as Frodo sets out for the Sea",
+        "de": "Elben singen in den Wäldern des Auenlands für Elbereth, als Frodo zum Meer aufbricht",
+        "es": "Unos elfos cantan a Elbereth en los bosques de la Comarca cuando Frodo parte hacia el Mar",
+        "fr": "Des Elfes chantent Elbereth dans les bois de la Comté tandis que Frodon se met en route vers la Mer",
+        "it": "Gli Elfi cantano a Elbereth nei boschi della Contea quando Frodo si mette in viaggio verso il Mare",
+        "ja": "フロドが大海を目指して旅立つ頃、ホビット庄の森でエルフがエルベレスに歌を捧げる",
+        "ko": "프로도가 바다를 향해 떠날 때, 샤이어의 숲에서 요정들이 엘베레스에게 노래를 바친다",
+        "pt": "Elfos cantam a Elbereth nas matas do Condado quando Frodo parte rumo ao Mar",
+        "ru": "В лесах Шира эльфы поют гимн Элберет, когда Фродо отправляется в путь к Морю",
+        "tr": "Frodo Deniz'e doğru yola çıkarken elfler Shire ormanlarında Elbereth'e ezgiler söyler",
+        "zh": "弗罗多启程前往大海，精灵在夏尔的林间向埃尔贝瑞丝歌唱"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to the hobbits after the attack at Weathertop",
+        "de": "zu den Hobbits nach dem Angriff auf der Wetterspitze",
+        "es": "a los hobbits, tras el ataque en la Cima de los Vientos",
+        "fr": "aux Hobbits, après l'attaque au Mont Venteux",
+        "it": "agli Hobbit, dopo l'attacco a Colle Vento",
+        "ja": "風見が丘での襲撃の後、ホビットたちに",
+        "ko": "바람마루에서 습격을 받은 뒤, 호빗들에게",
+        "pt": "aos hobbits, depois do ataque no Topo do Vento",
+        "ru": "хоббитам после нападения на Заверти",
+        "tr": "Fırtınabaşı'ndaki saldırıdan sonra hobbitlere",
+        "zh": "风云顶遇袭之后，对霍比特人"
+      }
+    }
+  ]
+}

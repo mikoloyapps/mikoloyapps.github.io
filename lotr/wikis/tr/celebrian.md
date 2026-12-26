@@ -1,4 +1,4 @@
-![](celebrian/1.jpg)
+![Celeborn ile Galadriel'in kızı Celebrían, güneşli bir ormanda](celebrian/1.jpg)
 
 <53>**Celebrían**, Celeborn ile Galadriel'in kızı, Elrond'un eşi ve Elladan, Elrohir ile Arwen'in annesi olan soylu bir elf hanımıydı.
 

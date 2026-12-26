@@ -1,0 +1,147 @@
+{
+  "sentence": {
+    "en": "Eluréd and Elurín, the young twin sons of Dior, were left in the forest to die; Maedhros, who had helped to destroy their home, searched for them in vain.",
+    "de": "Eluréd und Elurín, Diors kleine Zwillingssöhne, wurden im Wald dem Tod überlassen; Maedhros, der ihre Heimat mit zerstört hatte, suchte vergeblich nach ihnen.",
+    "es": "Eluréd y Elurín, los pequeños gemelos de Dior, fueron abandonados en el bosque para que murieran; Maedhros, que había ayudado a destruir su hogar, los buscó en vano.",
+    "fr": "Eluréd et Elurín, les jeunes fils jumeaux de Dior, furent abandonnés à la mort dans la forêt ; Maedhros, qui avait contribué à détruire leur foyer, les chercha en vain.",
+    "it": "Eluréd e Elurín, i piccoli gemelli di Dior, furono abbandonati a morire nella foresta; Maedhros, che aveva contribuito a distruggere la loro casa, li cercò invano.",
+    "ja": "ディオルの幼い双子の息子エルレードとエルリーンは、森に置き去りにされ、死ぬにまかされた。二人の故郷を滅ぼすのに手を貸したマイズロスが行方を捜したが、ついに見つからなかった。",
+    "ko": "디오르의 어린 쌍둥이 아들 엘루레드와 엘루린은 숲에 버려져 죽을 처지에 놓였고, 그들의 터전을 무너뜨리는 데 가담했던 마에드로스가 찾아 나섰으나 허사였다.",
+    "pt": "Eluréd e Elurín, os pequenos filhos gêmeos de Dior, foram abandonados na floresta para morrer; Maedhros, que ajudara a destruir o lar deles, procurou-os em vão.",
+    "ru": "Элуреда и Элурина, малолетних сыновей-близнецов Диора, бросили умирать в лесу; Маэдрос, один из тех, кто разорил их дом, искал братьев, но тщетно.",
+    "tr": "Dior'un küçük ikiz oğulları Eluréd ve Elurín, ölsünler diye ormana bırakıldı; yurtlarının yıkımında payı olan Maedhros onları boş yere aradı.",
+    "zh": "迪奥年幼的孪生子埃路瑞德与埃路林被弃于森林等死；迈兹洛斯曾参与毁灭他们的家园，后来四处寻找二人，却徒劳无功。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Dior and Nimloth",
+        "de": "Dior und Nimloth",
+        "es": "Dior y Nimloth",
+        "fr": "Dior et Nimloth",
+        "it": "Dior e Nimloth",
+        "ja": "ディオルとニムロス",
+        "ko": "디오르와 님로스",
+        "pt": "Dior e Nimloth",
+        "ru": "Диор и Нимлот",
+        "tr": "Dior ve Nimloth",
+        "zh": "迪奥与宁洛丝"
+      },
+      "wiki": "dior"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Left in the forest and never found",
+        "de": "Im Wald ausgesetzt und nie gefunden",
+        "es": "Abandonados en el bosque; jamás hallados",
+        "fr": "Abandonnés en forêt, jamais retrouvés",
+        "it": "Abbandonati nel bosco e mai ritrovati",
+        "ja": "森に置き去りにされ行方知れず",
+        "ko": "숲에 버려진 뒤 끝내 찾지 못함",
+        "pt": "Abandonados na floresta, nunca achados",
+        "ru": "Брошены в лесу и не найдены",
+        "tr": "Ormana terk edildi, hiç bulunamadı",
+        "zh": "被弃于森林，始终下落不明"
+      }
+    },
+    {
+      "label": "sister",
+      "wiki": "elwing"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Menegroth in Doriath",
+        "de": "Menegroth in Doriath",
+        "es": "Menegroth, en Doriath",
+        "fr": "Menegroth, au Doriath",
+        "it": "Menegroth, nel Doriath",
+        "ja": "ドリアスのメネグロス",
+        "ko": "도리아스의 메네그로스",
+        "pt": "Menegroth, em Doriath",
+        "ru": "Менегрот в Дориате",
+        "tr": "Doriath'taki Menegroth",
+        "zh": "多瑞亚斯的明霓国斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Nimloth bears Dior twin sons, who are named after their great-grandfather Elu Thingol",
+        "de": "Nimloth schenkt Dior Zwillingssöhne, die nach ihrem Urgroßvater Elu Thingol benannt werden",
+        "es": "Nimloth da a Dior dos hijos gemelos, que reciben sus nombres por su bisabuelo Elu Thingol",
+        "fr": "Nimloth donne à Dior des fils jumeaux, nommés d'après leur arrière-grand-père Elu Thingol",
+        "it": "Nimloth dà a Dior due gemelli, che prendono il nome dal bisnonno Elu Thingol",
+        "ja": "ニムロスがディオルの双子の息子を産み、二人は曾祖父エル・シンゴルにちなんで名づけられる",
+        "ko": "님로스가 디오르의 쌍둥이 아들을 낳고, 아이들은 증조부 엘루 싱골의 이름을 물려받는다",
+        "pt": "Nimloth dá a Dior filhos gêmeos, que recebem nomes em honra do bisavô, Elu Thingol",
+        "ru": "Нимлот рожает Диору сыновей-близнецов, которых называют в честь их прадеда Элу Тингола",
+        "tr": "Nimloth, Dior'a ikiz oğullar doğurur; adları büyük dedeleri Elu Thingol'den gelir",
+        "zh": "宁洛丝为迪奥生下一对孪生子，二人的名字取自迪奥的外祖父埃路·辛葛"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior comes to Menegroth with his family and renews the Kingdom of Doriath",
+        "de": "Dior kommt mit seiner Familie nach Menegroth und erneuert das Königreich Doriath",
+        "es": "Dior llega a Menegroth con su familia y restaura el Reino de Doriath",
+        "fr": "Dior vient à Menegroth avec les siens et relève le Royaume de Doriath",
+        "it": "Dior giunge a Menegroth con la famiglia e fa risorgere il Regno del Doriath",
+        "ja": "ディオルが家族とともにメネグロスに来て、ドリアス王国を再興する",
+        "ko": "디오르가 가족과 함께 메네그로스로 와서 도리아스 왕국을 재건한다",
+        "pt": "Dior chega a Menegroth com a família e restaura o Reino de Doriath",
+        "ru": "Диор с семьёй приходит в Менегрот и возрождает королевство Дориат",
+        "tr": "Dior, ailesiyle birlikte Menegroth'a gelir ve Doriath Krallığı'nı yeniden canlandırır",
+        "zh": "迪奥携家人来到明霓国斯，复兴多瑞亚斯王国"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior does not give up the Silmaril, and the Sons of Fëanor attack Doriath",
+        "de": "Dior gibt den Silmaril nicht heraus, und die Söhne Feanors greifen Doriath an",
+        "es": "Dior no entrega el Silmaril, y los Hijos de Fëanor atacan Doriath",
+        "fr": "Dior ne cède pas le Silmaril, et les Fils de Fëanor attaquent le Doriath",
+        "it": "Dior non cede il Silmaril, e i Figli di Fëanor attaccano il Doriath",
+        "ja": "ディオルがシルマリルを渡さず、フェアノールの息子たちがドリアスを襲う",
+        "ko": "디오르가 실마릴을 내놓지 않자 페아노르의 아들들이 도리아스를 공격한다",
+        "pt": "Dior não entrega a Silmaril, e os Filhos de Fëanor atacam Doriath",
+        "ru": "Диор не отдаёт Сильмарилл, и сыновья Феанора нападают на Дориат",
+        "tr": "Dior Silmaril'i vermez, Fëanor'un Oğulları da Doriath'a saldırır",
+        "zh": "迪奥不肯交出精灵宝钻，费艾诺众子进攻多瑞亚斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Servants of Celegorm seize the twins and abandon them in the forest to die",
+        "de": "Diener Celegorms ergreifen die Zwillinge und setzen sie im Wald aus, damit sie dort umkommen",
+        "es": "Los sirvientes de Celegorm se apoderan de los gemelos y los abandonan en el bosque para que mueran",
+        "fr": "Des serviteurs de Celegorm s'emparent des jumeaux et les abandonnent dans la forêt pour qu'ils y meurent",
+        "it": "I servi di Celegorm catturano i gemelli e li abbandonano a morire nella foresta",
+        "ja": "ケレゴルムの召使いたちが双子を捕らえ、森に置き去りにして死ぬにまかせる",
+        "ko": "켈레고름의 부하들이 쌍둥이를 붙잡아 숲속에 버려 죽게 한다",
+        "pt": "Servos de Celegorm capturam os gêmeos e os abandonam na floresta para morrer",
+        "ru": "Слуги Келегорма хватают близнецов и бросают их в лесу на верную смерть",
+        "tr": "Celegorm'un hizmetkârları ikizleri yakalayıp ormanda ölüme terk eder",
+        "zh": "凯勒巩的仆从抓走孪生兄弟，将他们丢在森林里等死"
+      }
+    },
+    {
+      "text": {
+        "en": "Maedhros regrets the deed and searches the forest for Eluréd and Elurín in vain",
+        "de": "Maedhros bereut die Tat und sucht im Wald vergeblich nach Eluréd und Elurín",
+        "es": "Maedhros se arrepiente de lo ocurrido y busca en vano a Eluréd y Elurín por el bosque",
+        "fr": "Maedhros se repent de cet acte et cherche en vain Eluréd et Elurín dans la forêt",
+        "it": "Maedhros si pente del misfatto e cerca invano Eluréd e Elurín nella foresta",
+        "ja": "マイズロスがこの所業を悔い、エルレードとエルリーンを森に捜すが見つからない",
+        "ko": "마에드로스가 이 일을 뉘우치고 숲에서 엘루레드와 엘루린을 찾지만 허사로 끝난다",
+        "pt": "Maedhros se arrepende do ato e procura Eluréd e Elurín pela floresta, em vão",
+        "ru": "Маэдрос раскаивается в содеянном и тщетно ищет в лесу Элуреда и Элурина",
+        "tr": "Maedhros yapılandan pişmanlık duyar ve ormanda Eluréd ile Elurín'i boş yere arar",
+        "zh": "迈兹洛斯为这桩恶行懊悔，在森林中寻找埃路瑞德与埃路林，却一无所获"
+      }
+    }
+  ]
+}

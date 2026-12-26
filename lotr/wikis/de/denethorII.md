@@ -1,4 +1,4 @@
-![](denethorII/1.jpg)
+![Denethor auf dem schwarzen Stuhl des Truchsesses unter dem leeren Thron (Film)](denethorII/1.jpg)
 
 > *„Mein Boromir! Jetzt brauchen wir dich.“*
 >> \- Denethor zu Gandalf und Pippin, in „Die Rückkehr des Königs“
@@ -14,7 +14,7 @@
 
 <53>Denethor wurde im Jahr 2930 des Dritten Zeitalters als Sohn Ecthelions II. geboren, des fünfundzwanzigsten Regierenden Truchsesses. Seine Familie herrschte über Gondor, seit König Earnur fast neun Jahrhunderte zuvor nach Minas Morgul geritten und verschwunden war. Die Truchsesse besaßen die Macht von Königen, doch sie saßen auf einem schlichten schwarzen Stuhl unterhalb eines leeren Throns. Denethor wuchs zu einem hochgewachsenen, tapferen und gelehrten Mann heran, dessen Haltung königlicher war als alles, was Gondor seit Generationen gesehen hatte.
 
-![](gondor/12.jpg)
+![Gandalf reitet auf Schattenfell über die Felder nach Minas Tirith (Film)](gondor/12.jpg)
 
 #### Minas Tirith, die Stadt der Truchsesse
 
@@ -101,7 +101,7 @@
 # Namen
 ---
 
-![](denethor/1.jpg)
+![Denethor von den Laiquendi kauert mit seinem Speer auf einem Ast](denethor/1.jpg)
 
 #### Der erste Denethor, Anführer der Grünelben
 

@@ -1,0 +1,208 @@
+{
+  "sentence": {
+    "en": "The Sindar, or Grey-elves, set out for Aman but stayed in Beleriand, many of them to search for their lost king; their language became the daily speech of Elves across Middle-earth.",
+    "de": "Die Sindar oder Grauelben brachen nach Aman auf, blieben aber in Beleriand, viele, um ihren verschollenen König zu suchen; ihre Sprache wurde zur Alltagssprache der Elben in ganz Mittelerde.",
+    "es": "Los Sindar, o Elfos Grises, partieron hacia Aman, pero se quedaron en Beleriand, muchos para buscar a su rey perdido; su lengua llegó a ser el habla diaria de los Elfos en toda la Tierra Media.",
+    "fr": "Partis pour Aman, les Sindar, ou Elfes Gris, restèrent en Beleriand, beaucoup pour chercher leur roi perdu ; leur langue devint le parler quotidien des Elfes de toute la Terre du Milieu.",
+    "it": "I Sindar, o Elfi Grigi, partirono per Aman ma restarono nel Beleriand, molti per cercare il loro re perduto; la loro lingua divenne quella quotidiana degli Elfi in tutta la Terra di Mezzo.",
+    "ja": "シンダール、すなわち灰色エルフは、アマンを目指して旅立ったが、多くは消えた王を捜すためにベレリアンドに残り、その言語は中つ国（なかつくに）全土でエルフの日常語となった。",
+    "ko": "신다르, 곧 회색요정은 아만으로 향하다 벨레리안드에 남았고 그중 다수는 사라진 왕을 찾으려는 이들이었으며, 그들의 언어는 가운데땅 전역에서 요정의 일상어가 되었다.",
+    "pt": "Os Sindar, ou elfos cinzentos, partiram rumo a Aman, mas ficaram em Beleriand, muitos à procura de seu rei perdido; sua língua tornou-se a fala diária dos elfos em toda a Terra-média.",
+    "ru": "Синдар, или серые эльфы, шли в Аман, но остались в Белерианде, многие — чтобы искать пропавшего короля; их язык стал повседневной речью эльфов по всему Средиземью.",
+    "tr": "Aman için yola çıkan Sindar, yani Gri Elfler, birçoğu kayıp krallarını aramak üzere Beleriand'da kaldı; dilleri Orta Dünya'nın dört bir yanındaki elflerin gündelik dili oldu.",
+    "zh": "辛达族又称灰精灵，他们启程前往阿门洲，却留在了贝烈瑞安德，其中许多人是为了寻找失踪的王；他们的语言后来成为中洲各地精灵的日常用语。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Teleri who stayed in Beleriand",
+        "de": "In Beleriand gebliebene Teleri",
+        "es": "Teleri que se quedaron en Beleriand",
+        "fr": "Teleri restés en Beleriand",
+        "it": "Teleri rimasti nel Beleriand",
+        "ja": "ベレリアンドに残ったテレリ",
+        "ko": "벨레리안드에 남은 텔레리",
+        "pt": "Teleri que ficaram em Beleriand",
+        "ru": "Телери, оставшиеся в Белерианде",
+        "tr": "Beleriand'da kalan Teleri",
+        "zh": "留在贝烈瑞安德的泰勒瑞族"
+      },
+      "wiki": "teleri"
+    },
+    {
+      "label": "ruler",
+      "wiki": "thingol"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Doriath, the Falas and Mithrim",
+        "de": "Doriath, die Falas und Mithrim",
+        "es": "Doriath, las Falas y Mithrim",
+        "fr": "Doriath, Falas et Mithrim",
+        "it": "Doriath, Falas e Mithrim",
+        "ja": "ドリアス、ファラス、ミスリム",
+        "ko": "도리아스, 팔라스, 미스림",
+        "pt": "Doriath, as Falas e Mithrim",
+        "ru": "Дориат, Фалас и Митрим",
+        "tr": "Doriath, Falas ve Mithrim",
+        "zh": "多瑞亚斯、法拉斯与米斯林"
+      }
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Sindarin",
+        "de": "Sindarin",
+        "es": "Sindarin",
+        "fr": "Sindarin",
+        "it": "Sindarin",
+        "ja": "シンダール語",
+        "ko": "신다린",
+        "pt": "Sindarin",
+        "ru": "Синдарин",
+        "tr": "Sindarin",
+        "zh": "辛达语"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Their music and the runes called Cirth",
+        "de": "Ihre Musik und die Cirth genannten Runen",
+        "es": "Su música y las runas llamadas Cirth",
+        "fr": "Leur musique et les runes nommées Cirth",
+        "it": "La musica e le rune chiamate Cirth",
+        "ja": "音楽と、キアスと呼ばれるルーン文字",
+        "ko": "음악과 룬 문자 키르스",
+        "pt": "Sua música e as runas chamadas Cirth",
+        "ru": "Музыка и руны, называемые кирт",
+        "tr": "Müzikleri ve Cirth adlı rünleri",
+        "zh": "音乐与名为奇尔斯的如尼文"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Elwë, a king of the Teleri, meets Melian the Maia in Nan Elmoth and stands spellbound for long years",
+        "de": "Elwe, ein König der Teleri, trifft in Nan Elmoth Melian die Maia und steht lange Jahre wie gebannt",
+        "es": "Elwë, rey de los Teleri, encuentra a Melian la Maia en Nan Elmoth y queda hechizado durante largos años",
+        "fr": "Elwë, un roi des Teleri, rencontre Melian la Maia à Nan Elmoth et demeure envoûté de longues années",
+        "it": "Elwë, un re dei Teleri, incontra Melian la Maia a Nan Elmoth e resta ammaliato per lunghi anni",
+        "ja": "テレリの王の一人エルウェがナン・エルモスでマイアのメリアンに出会い、魅せられたまま長年立ち尽くす",
+        "ko": "텔레리의 왕 엘웨가 난 엘모스에서 마이아 멜리안을 만나 마법에 홀린 채 긴 세월을 서서 보낸다",
+        "pt": "Elwë, um rei dos Teleri, encontra Melian, a Maia, em Nan Elmoth e fica enfeitiçado por longos anos",
+        "ru": "Эльвэ, один из королей телери, встречает в Нан Эльмоте майа Мелиан и на долгие годы застывает в чарах",
+        "tr": "Teleri krallarından Elwë, Nan Elmoth'ta Maia Melian'la karşılaşır ve uzun yıllar büyülenmiş halde kalakalır",
+        "zh": "泰勒瑞族的一位王埃尔威在南埃尔莫斯遇见迈雅美丽安，如中魔咒，伫立漫长岁月"
+      }
+    },
+    {
+      "text": {
+        "en": "Elwë's brother Olwë leads many of the Teleri to Aman, while others stay to search for Elwë",
+        "de": "Elwes Bruder Olwe führt viele der Teleri nach Aman, andere bleiben zurück, um nach Elwe zu suchen",
+        "es": "Olwë, hermano de Elwë, guía a muchos de los Teleri hasta Aman, mientras otros se quedan para buscar a Elwë",
+        "fr": "Olwë, frère d'Elwë, mène nombre de Teleri à Aman, tandis que d'autres restent pour chercher Elwë",
+        "it": "Olwë, fratello di Elwë, guida molti dei Teleri ad Aman, mentre altri restano a cercare Elwë",
+        "ja": "エルウェの弟オルウェがテレリの多くをアマンへ導き、ほかの者はエルウェを捜すために残る",
+        "ko": "엘웨의 아우 올웨가 많은 텔레리를 아만으로 이끌고, 다른 이들은 엘웨를 찾으려 남는다",
+        "pt": "Olwë, irmão de Elwë, conduz muitos dos Teleri a Aman, enquanto outros ficam à procura de Elwë",
+        "ru": "Ольвэ, брат Эльвэ, уводит многих телери в Аман, а другие остаются искать Эльвэ",
+        "tr": "Elwë'nin kardeşi Olwë, Teleri'nin birçoğunu Aman'a götürür, ötekiler Elwë'yi aramak için kalır",
+        "zh": "埃尔威的弟弟欧尔威率领许多泰勒瑞族前往阿门洲，其他人则留下寻找埃尔威"
+      }
+    },
+    {
+      "text": {
+        "en": "Elwë, later called Thingol, wakes and sets up the kingdom of Eglador in the midst of Beleriand",
+        "de": "Elwe, später Thingol genannt, erwacht und gründet mitten in Beleriand das Königreich Eglador",
+        "es": "Elwë, más tarde llamado Thingol, despierta y funda el reino de Eglador en el corazón de Beleriand",
+        "fr": "Elwë, plus tard nommé Thingol, s'éveille et fonde le royaume d'Eglador au cœur du Beleriand",
+        "it": "Elwë, poi chiamato Thingol, si ridesta e fonda il regno di Eglador nel cuore del Beleriand",
+        "ja": "のちにシンゴルと呼ばれるエルウェが目覚め、ベレリアンドの中央にエグラドール王国を築く",
+        "ko": "훗날 싱골이라 불리는 엘웨가 깨어나 벨레리안드 한가운데에 에글라도르 왕국을 세운다",
+        "pt": "Elwë, mais tarde chamado Thingol, desperta e funda o reino de Eglador no coração de Beleriand",
+        "ru": "Эльвэ, позже названный Тинголом, пробуждается и основывает в сердце Белерианда королевство Эгладор",
+        "tr": "Sonradan Thingol diye anılan Elwë uyanır ve Beleriand'ın ortasında Eglador krallığını kurar",
+        "zh": "后来被称为辛葛的埃尔威苏醒，在贝烈瑞安德中部建立埃格拉多王国"
+      }
+    },
+    {
+      "text": {
+        "en": "Dwarves of Nogrod and Belegost help the Sindar build the city of Menegroth",
+        "de": "Zwerge von Nogrod und Belegost helfen den Sindar beim Bau der Stadt Menegroth",
+        "es": "Los Enanos de Nogrod y Belegost ayudan a los Sindar a construir la ciudad de Menegroth",
+        "fr": "Des Nains de Nogrod et de Belegost aident les Sindar à bâtir la cité de Menegroth",
+        "it": "I Nani di Nogrod e Belegost aiutano i Sindar a costruire la città di Menegroth",
+        "ja": "ノグロドとベレグオストのドワーフが、シンダールによる都メネグロスの建設を助ける",
+        "ko": "노그로드와 벨레고스트의 난쟁이들이 신다르를 도와 도시 메네그로스를 건설한다",
+        "pt": "Anões de Nogrod e Belegost ajudam os Sindar a construir a cidade de Menegroth",
+        "ru": "Гномы Ногрода и Белегоста помогают синдар построить город Менегрот",
+        "tr": "Nogrod ve Belegost Cüceleri, Menegroth şehrini kurmaları için Sindar'a yardım eder",
+        "zh": "诺格罗德与贝烈戈斯特的矮人协助辛达族建造明霓国斯城"
+      }
+    },
+    {
+      "text": {
+        "en": "Most Sindar withdraw into Doriath behind the Girdle of Melian to escape Morgoth's power",
+        "de": "Die meisten Sindar ziehen sich vor Morgoths Macht nach Doriath hinter den Gürtel Melians zurück",
+        "es": "La mayoría de los Sindar se retira a Doriath, tras la Cintura de Melian, para escapar del poder de Morgoth",
+        "fr": "Fuyant le pouvoir de Morgoth, la plupart des Sindar se retirent en Doriath, derrière la Ceinture de Melian",
+        "it": "Quasi tutti i Sindar si ritirano nel Doriath, dietro la Cintura di Melian, per sfuggire al potere di Morgoth",
+        "ja": "モルゴスの力を逃れ、シンダールの大半がメリアンの魔法帯に守られたドリアスへ退く",
+        "ko": "신다르 대부분이 모르고스의 힘을 피해 멜리안의 장막이 둘러싼 도리아스로 물러난다",
+        "pt": "A maioria dos Sindar se recolhe a Doriath, atrás do Cinturão de Melian, para escapar ao poder de Morgoth",
+        "ru": "Большинство синдар уходит в Дориат, за Завесу Мелиан, спасаясь от власти Моргота",
+        "tr": "Sindar'ın çoğu, Morgoth'un gücünden kaçmak için Melian'ın Kuşağı'nın ardına, Doriath'a çekilir",
+        "zh": "为躲避魔苟斯的势力，大多数辛达族退入美丽安环带守护的多瑞亚斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Thingol bans the language of the Ñoldor in his realm, and they too take up Sindarin in daily life",
+        "de": "Thingol verbietet in seinem Reich die Sprache der Noldor, und auch diese sprechen im Alltag nun Sindarin",
+        "es": "Thingol prohíbe la lengua de los Noldor en su reino, y también ellos adoptan el sindarin en la vida diaria",
+        "fr": "Thingol bannit de son royaume la langue des Noldor, qui adoptent à leur tour le sindarin au quotidien",
+        "it": "Thingol vieta nel suo regno la lingua dei Noldor, e anch'essi adottano il Sindarin nella vita quotidiana",
+        "ja": "シンゴルが領内でノルドールの言語を禁じ、ノルドールも日常ではシンダール語を使うようになる",
+        "ko": "싱골이 자기 왕국에서 놀도르의 언어를 금하자, 놀도르도 일상에서 신다린을 쓰게 된다",
+        "pt": "Thingol proíbe a língua dos Noldor em seu reino, e também eles adotam o sindarin no dia a dia",
+        "ru": "Тингол запрещает в своих владениях язык нолдор, и те тоже переходят в повседневной речи на синдарин",
+        "tr": "Thingol, diyarında Noldor'un dilini yasaklar, onlar da gündelik hayatta Sindarin konuşmaya başlar",
+        "zh": "辛葛在自己的国度禁用诺多族的语言，诺多族也开始在日常生活中使用辛达语"
+      }
+    },
+    {
+      "text": {
+        "en": "Sindar refugees flee to the Isle of Balar or into Eriador after Doriath and the Falas fall",
+        "de": "Nach dem Fall von Doriath und den Falas fliehen Sindar auf die Insel Balar oder nach Eriador",
+        "es": "Tras la caída de Doriath y las Falas, refugiados Sindar huyen a la Isla de Balar o a Eriador",
+        "fr": "Après la chute du Doriath et des Falas, des Sindar se réfugient sur l'Île de Balar ou en Eriador",
+        "it": "Caduti il Doriath e le Falas, profughi Sindar fuggono sull'Isola di Balar o nell'Eriador",
+        "ja": "ドリアスとファラスの陥落後、シンダールの難民がバラール島やエリアドールへ逃れる",
+        "ko": "도리아스와 팔라스가 함락된 뒤 신다르 난민이 발라르섬이나 에리아도르로 달아난다",
+        "pt": "Refugiados Sindar fogem para a Ilha de Balar ou para Eriador após a queda de Doriath e das Falas",
+        "ru": "После падения Дориата и Фаласа беженцы-синдар уходят на остров Балар или в Эриадор",
+        "tr": "Doriath ile Falas düşünce Sindar mültecileri Balar Adası'na ya da Eriador'a kaçar",
+        "zh": "多瑞亚斯与法拉斯陷落后，辛达族难民逃往巴拉尔岛或进入埃利阿多"
+      }
+    },
+    {
+      "text": {
+        "en": "Many Sindar sail over the Great Sea at the end of the First Age, while others stay in Middle-earth",
+        "de": "Am Ende des Ersten Zeitalters segeln viele Sindar über das Große Meer, andere bleiben in Mittelerde",
+        "es": "Muchos Sindar cruzan el Gran Mar al final de la Primera Edad, mientras otros se quedan en la Tierra Media",
+        "fr": "À la fin du Premier Âge, bien des Sindar traversent la Grande Mer ; d'autres restent en Terre du Milieu",
+        "it": "Alla fine della Prima Era molti Sindar varcano il Grande Mare, mentre altri restano nella Terra di Mezzo",
+        "ja": "第一紀の終わりに多くのシンダールが船で大海を渡り、ほかの者は中つ国に残る",
+        "ko": "제1시대 말에 많은 신다르가 배를 타고 대해를 건너고, 다른 이들은 가운데땅에 남는다",
+        "pt": "Muitos Sindar cruzam o Grande Mar no fim da Primeira Era, enquanto outros ficam na Terra-média",
+        "ru": "В конце Первой Эпохи многие синдар уплывают за Великое море, а другие остаются в Средиземье",
+        "tr": "Birinci Çağ'ın sonunda Sindar'ın birçoğu Büyük Deniz'e yelken açar, ötekiler Orta Dünya'da kalır",
+        "zh": "第一纪元末，许多辛达族渡过大海离去，其他人则留在中洲"
+      }
+    }
+  ]
+}

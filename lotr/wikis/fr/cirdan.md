@@ -1,4 +1,4 @@
-![](cirdan/1.jpg)
+![Círdan le Charpentier de Navires dans un gréement, le doigt pointé vers la Mer](cirdan/1.jpg)
 
 <53>**Círdan**, également connu sous les noms de Nowë et de Círdan le Charpentier de Navires, était l'un des plus hauts et des plus nobles des Sindar, Seigneur des Falathrim durant le Premier Âge, et Maître des Havres Gris durant les Second, Troisième et Quatrième Âges. Il était l'un des Elfes les plus sages et les plus clairvoyants et, dès le Second Âge, le plus vieil Elfe connu en Terre du Milieu, ce qu'il demeura tout au long de cet âge et jusque dans le Quatrième Âge. Il reçut également de Gil-galad Narya, l'un des Trois Anneaux, et le garda jusqu'à ce qu'il le remette à Gandalf. Il fut l'un des derniers Elfes à quitter la Terre du Milieu, faisant voile vers l'Ouest à une date inconnue après la mort du Roi Elessar, survenue en 120 du Quatrième Âge.
 

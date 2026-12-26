@@ -1,4 +1,4 @@
-![](boromir/1.jpg)
+![Gondorlu Boromir, kanat biçimli tokaları olan yol pelerini içinde (film)](boromir/1.jpg)
 
 > *"Elveda Aragorn! Minas Tirith'e git ve halkımı kurtar! Ben başaramadım."*
 >> \- Boromir, Parth Galen yakınlarında Aragorn'a, İki Kule
@@ -12,7 +12,7 @@
 
 ## **Vekilharç'ın Varisi**
 
-![](gondor/1.jpg)
+![Pelennor Çayırları'na bakan Minas Tirith'in ak surları ve kuleleri (film)](gondor/1.jpg)
 
 #### Minas Tirith, Boromir'in savunmak için doğduğu şehir
 

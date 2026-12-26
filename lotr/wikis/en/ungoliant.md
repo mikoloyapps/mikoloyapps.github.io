@@ -1,4 +1,4 @@
-![](ungoliant/1.jpg)
+![Ungoliant towers over Morgoth, who holds the shining Silmarils aloft](ungoliant/1.jpg)
 
 > *"I will give thee whatsoever thy lust may demand. Yea, with both hands."*
 >> \- Melkor, to Ungoliant in Avathar, in The Silmarillion

@@ -1,4 +1,4 @@
-![](gandalf/1.jpg)
+![Gandalf el Gris con su sombrero puntiagudo y su vara de madera](gandalf/1.jpg)
 
 <53>**Gandalf el Gris**, más tarde conocido como **Gandalf el Blanco**, y originalmente llamado **Olórin**, fue un Istar (mago) enviado a la Tierra Media en la Tercera Edad para combatir la amenaza de Sauron. Se unió a Thorin II Escudo de Roble y su compañía para recuperar la Montaña Solitaria de manos de Smaug, ayudó a formar la Comunidad del Anillo para destruir el Anillo Único y encabezó a los Pueblos Libres en la campaña final de la Guerra del Anillo.
 
@@ -69,7 +69,7 @@
 
 ## *Al frente de la compañía*
 
-![](gandalf/0.jpg)
+![Gandalf el Gris mira bajo el ala ancha de su sombrero (película)](gandalf/0.jpg)
 
 <53>Convencido de que debía participar un hobbit, Gandalf se acordó de Bilbo Bolsón. Al principio solo encontró a Holman Manoverde, ya que Bilbo se había marchado con motivo del año nuevo élfico, algo que convenció a Gandalf de que Bilbo era la persona adecuada para el trabajo. Visitó a Bilbo más tarde, llevando consigo a los parientes de Thorin. Al final, Gandalf convenció al reacio Bolsón para que se convirtiera en el saqueador de Thorin. Gandalf acompañó luego a Thorin y Compañía a Rivendel. Durante el viaje, su intervención fue decisiva para salvar la vida de los viajeros en varias calamidades. Los salvó de un trío de trolls de piedra, y más tarde obtuvo del tesoro de los trolls la legendaria espada Glamdring, que llevó desde entonces.
 
@@ -235,7 +235,7 @@
 
 <53>Sin embargo, el propio Sauron fue víctima de la trampa de Gandalf. Sin que nadie lo supiera, Frodo y Sam habían logrado escalar el Monte del Destino, y en el mismo momento en que comenzaba la Batalla de la Puerta Negra, Frodo se encontraba ante las Grietas del Destino. Pero el poder y la atracción del Anillo terminaron por vencer su voluntad, y se puso el Anillo en el dedo, reclamándolo como suyo. Inmediatamente, los Nazgûl fueron convocados por su señor, quien, aterrorizado, se dio cuenta de su error: sus enemigos pretendían destruir su Anillo.
 
-![](gandalf/22.jpg)
+![Un águila viene a buscar a Frodo y Sam en las laderas del Monte del Destino](gandalf/22.jpg)
 
 #### Gandalf con Gwaihir rescata a Frodo y Sam
 
@@ -286,7 +286,7 @@
 
 ---
 
-![](gandalf/25.jpg)
+![Gandalf el Gris fumando su pipa de caña larga (película)](gandalf/25.jpg)
 
 <53>En El Señor de los Anillos se describe a menudo a Gandalf como pronto a la ira e igualmente pronto a la risa. Su profunda sabiduría y compasión se derivaban claramente de la paciencia que aprendió en Valinor, del mismo modo que su desvelo por todas las criaturas de buena voluntad debió de surgir de su profunda piedad por los débiles. Tanto su paciencia como su piedad se revelaron una y otra vez, y se extendieron incluso a los sirvientes de sus enemigos.
 

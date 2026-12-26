@@ -1,4 +1,4 @@
-![](trolls/1.jpg)
+![Un Troll accanto a un Balrog con un'ascia nera](trolls/1.jpg)
 
 > *"Hanno un Troll di Caverna."*
 >> \- Boromir, alla Compagnia nella Tomba di Balin, in La Compagnia dell'Anello (film)

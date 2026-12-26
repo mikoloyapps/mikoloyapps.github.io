@@ -1,4 +1,4 @@
-![](cirdan/1.jpg)
+![Círdan the Shipwright in a ship's rigging, pointing over the Sea](cirdan/1.jpg)
 
 <53>**Círdan**, also known as Nowë and Círdan the Shipwright, was one of the highest and most noble of the Sindar, Lord of the Falathrim during the First Age, and Master of the Grey Havens through the Second, Third, and Fourth Ages. He was one of the wisest and most foresighted of the Elves, and by the Second Age the oldest known elf in Middle-earth, to remain so throughout that age and into the Fourth Age as well. He was also gifted Narya, one of the Three Rings, by Gil-galad, and kept it until he surrendered it to Gandalf. He was one of the last Elves to leave Middle-earth, sailing West at an unknown length of time after the death of King Elessar in FO 120.
 

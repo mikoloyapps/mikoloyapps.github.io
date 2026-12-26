@@ -1,4 +1,4 @@
-![](valinor/1.jpg)
+![A white Elven ship before a haven with golden domes](valinor/1.jpg)
 
 > *"White shores, and beyond, a far green country under a swift sunrise."*
 >> \- Gandalf, to Pippin in Minas Tirith, in The Return of the King (film)
@@ -10,7 +10,7 @@
 # Geography
 ---
 
-![](valinor/2.jpg)
+![The heights of Valinor above the clouds](valinor/2.jpg)
 
 #### The heights of Valinor above the clouds
 

@@ -1,4 +1,4 @@
-![](warOfWrath/1.jpg)
+![Draghi alati piombano sull'esercito dei Valar](warOfWrath/1.jpg)
 
 > *"gli Elfi credettero che il male fosse finito per sempre, ma non era così"*
 >> \- Elrond, al Consiglio di Gran Burrone, in La Compagnia dell'Anello
@@ -12,7 +12,7 @@
 
 ## **Una supplica al di là del Mare**
 
-![](elwing/1.jpg)
+![Elwing la Bianca con uccelli bianchi in volo tra le nuvole accanto a lei](elwing/1.jpg)
 
 #### Elwing tra i bianchi uccelli del Mare
 

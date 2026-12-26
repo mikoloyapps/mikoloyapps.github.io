@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Les Rohirrim chargent les Orques qui assiègent Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *« L'Ombre qui les a produits peut seulement imiter, elle ne peut fabriquer : pas de choses vraiment nouvelles, qui lui soient propres. »*
 >> \- Frodon, à Sam dans la Tour de Cirith Ungol, dans Le Retour du Roi
@@ -36,7 +36,7 @@
 
 ## **Les soldats de Sauron**
 
-![](battleOfAzanulbizar/1.jpg)
+![Hache levée, un Nain défie les Orques devant une grande porte naine](battleOfAzanulbizar/1.jpg)
 
 #### Nains et Orques s'affrontent devant les portes de la Moria
 
@@ -48,7 +48,7 @@
 
 ## **La Guerre de l'Anneau**
 
-![](battleOfTheHornburg/1.jpg)
+![Assaut de nuit : des Uruk-hai escaladent le Mur du Gouffre à l'échelle (film)](battleOfTheHornburg/1.jpg)
 
 #### Les Uruk-hai à l'assaut de la muraille au Gouffre de Helm (film)
 

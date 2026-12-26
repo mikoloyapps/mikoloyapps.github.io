@@ -1,0 +1,221 @@
+{
+  "sentence": {
+    "en": "The Elves built the Grey Havens so that they could stay in Middle-earth and still leave when they chose; for over six thousand years white ships sailed from the quay.",
+    "de": "Die Elben bauten die Grauen Anfurten, um in Mittelerde bleiben und doch jederzeit fortgehen zu können; über sechstausend Jahre lang legten weiße Schiffe vom Kai ab.",
+    "es": "Los Elfos construyeron los Puertos Grises para poder quedarse en la Tierra Media y partir cuando quisieran; durante más de seis mil años zarparon barcos blancos de su muelle.",
+    "fr": "Les Elfes bâtirent les Havres Gris pour rester en Terre du Milieu et pouvoir la quitter à leur heure ; pendant plus de six mille ans, des navires blancs appareillèrent de leur quai.",
+    "it": "Gli Elfi costruirono i Porti Grigi per poter restare nella Terra di Mezzo e lasciarla quando avessero voluto; per oltre seimila anni dalla banchina salparono navi bianche.",
+    "ja": "中つ国（なかつくに）にとどまりながら、望むときに去れるようにと、エルフは灰色港を築いた。六千年を超える歳月、白い船がその岸壁から旅立っていった。",
+    "ko": "요정들이 가운데땅에 머물면서도 원할 때 떠날 수 있도록 세운 회색항구, 그 부두에서는 육천 년이 넘도록 하얀 배들이 바다로 나아갔다.",
+    "pt": "Os elfos construíram os Portos Cinzentos para poder ficar na Terra-média e ainda assim partir quando quisessem; por mais de seis mil anos, navios brancos zarparam do cais.",
+    "ru": "Эльфы построили Серые Гавани, чтобы жить в Средиземье, но уплыть, когда пожелают; более шести тысяч лет от причала отходили белые корабли.",
+    "tr": "Elfler Gri Limanlar'ı hem Orta Dünya'da kalabilmek hem de diledikleri zaman gidebilmek için kurdu; altı bin yılı aşkın süre boyunca rıhtımından ak gemiler denize açıldı.",
+    "zh": "精灵兴建灰港，好让自己既能留在中洲，又能在愿意时离去；六千多年间，一艘艘白船从这里的码头扬帆启航。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "At the inner end of the Gulf of Lune",
+        "de": "Am inneren Ende des Golfs von Luhn",
+        "es": "Al fondo del Golfo de Lune",
+        "fr": "Au fond du Golfe de Lune",
+        "it": "In fondo al Golfo di Lhûn",
+        "ja": "ルーン湾の最奥",
+        "ko": "룬만 가장 안쪽",
+        "pt": "No fundo do Golfo de Lûn",
+        "ru": "В глубине залива Лун",
+        "tr": "Lune Körfezi'nin iç ucu",
+        "zh": "舒恩湾最内端"
+      }
+    },
+    {
+      "label": "ruler",
+      "wiki": "cirdan"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "White ships to the Undying Lands",
+        "de": "Weiße Schiffe in die Unsterblichen Lande",
+        "es": "Barcos a las Tierras Imperecederas",
+        "fr": "Navires pour les Terres Immortelles",
+        "it": "Navi bianche per le Terre Imperiture",
+        "ja": "不死の国へ向かう白い船",
+        "ko": "불사의 땅으로 가는 하얀 배",
+        "pt": "Navios brancos para as Terras Imortais",
+        "ru": "Белые корабли в Бессмертные земли",
+        "tr": "Ölümsüz Topraklar'a giden ak gemiler",
+        "zh": "驶往不死之地的白船"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "founded",
+      "when": "SA 1"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Mithlond",
+        "de": "Mithlond",
+        "es": "Mithlond",
+        "fr": "Mithlond",
+        "it": "Mithlond",
+        "ja": "ミスロンド",
+        "ko": "미슬론드",
+        "pt": "Mithlond",
+        "ru": "Митлонд",
+        "tr": "Mithlond",
+        "zh": "米斯泷德"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 1",
+      "text": {
+        "en": "Elves who survived the ruin of Beleriand found the Havens on the coast of Lindon",
+        "de": "Elben, die den Untergang Beleriands überlebt haben, gründen die Anfurten an der Küste von Lindon",
+        "es": "Los elfos que sobreviven a la ruina de Beleriand fundan los Puertos en la costa de Lindon",
+        "fr": "Des Elfes rescapés de la ruine du Beleriand fondent les Havres sur la côte du Lindon",
+        "it": "Gli Elfi scampati alla rovina del Beleriand fondano i Porti sulla costa del Lindon",
+        "ja": "ベレリアンドの滅亡を生き延びたエルフが、リンドンの海岸に灰色港を築く",
+        "ko": "벨레리안드의 파멸에서 살아남은 요정들이 린돈 해안에 항구를 세운다",
+        "pt": "Elfos sobreviventes da ruína de Beleriand fundam os Portos na costa de Lindon",
+        "ru": "Эльфы, пережившие гибель Белерианда, основывают Гавани на побережье Линдона",
+        "tr": "Beleriand'ın yıkımından sağ kurtulan elfler Lindon kıyısında Limanlar'ı kurar",
+        "zh": "贝烈瑞安德覆灭后，幸存的精灵在林顿海岸建立灰港"
+      }
+    },
+    {
+      "when": "SA 600",
+      "text": {
+        "en": "Vëantur of Númenor sails into the Havens, the first of his people to return to Middle-earth",
+        "de": "Veantur aus Númenor läuft in die Anfurten ein und kehrt als Erster seines Volkes nach Mittelerde zurück",
+        "es": "Vëantur de Númenor llega por mar a los Puertos: es el primero de su pueblo que vuelve a la Tierra Media",
+        "fr": "Vëantur de Númenor entre aux Havres, premier de son peuple à revenir en Terre du Milieu",
+        "it": "Vëantur di Númenor approda ai Porti, primo del suo popolo a tornare nella Terra di Mezzo",
+        "ja": "ヌーメノールのヴェアントゥアが灰色港に入り、同胞で初めて中つ国に戻る",
+        "ko": "누메노르의 베안투르가 동족 가운데 처음으로 가운데땅에 돌아와 항구에 입항한다",
+        "pt": "Vëantur de Númenor, o primeiro de seu povo a voltar à Terra-média, entra com seu navio nos Portos",
+        "ru": "Веантур из Нуменора приплывает в Гавани — первым из своего народа, кто вернулся в Средиземье",
+        "tr": "Númenorlu Vëantur gemisiyle Limanlar'a girer ve halkından Orta Dünya'ya dönen ilk kişi olur",
+        "zh": "努门诺尔的维安图尔驶入灰港，成为族人中重返中洲的第一人"
+      }
+    },
+    {
+      "when": "SA 1700",
+      "text": {
+        "en": "The navy of King Tar-Minastir lands and helps Gil-galad drive Sauron out of the West",
+        "de": "Die Flotte König Tar-Minastirs landet und hilft Gil-galad, Sauron aus dem Westen zu vertreiben",
+        "es": "La flota del rey Tar-Minastir desembarca y ayuda a Gil-galad a expulsar a Sauron del Oeste",
+        "fr": "La flotte du roi Tar-Minastir débarque et aide Gil-galad à chasser Sauron de l'Ouest",
+        "it": "La flotta di re Tar-Minastir sbarca e aiuta Gil-galad a scacciare Sauron dall'Ovest",
+        "ja": "タル＝ミナスティア王の海軍が上陸し、ギル＝ガラドを助けてサウロンを西方から駆逐する",
+        "ko": "타르미나스티르 왕의 해군이 상륙해 길갈라드를 도와 사우론을 서녘에서 몰아낸다",
+        "pt": "A frota do Rei Tar-Minastir desembarca e ajuda Gil-galad a expulsar Sauron do Oeste",
+        "ru": "Флот короля Тар-Минастира высаживает войско и помогает Гил-галаду изгнать Саурона с Запада",
+        "tr": "Kral Tar-Minastir'in donanması karaya çıkar ve Gil-galad'ın Sauron'u Batı'dan sürmesine yardım eder",
+        "zh": "塔尔-米那斯提尔王的海军登陆，协助吉尔-加拉德将索隆逐出西方"
+      }
+    },
+    {
+      "text": {
+        "en": "Círdan gives Narya, the Ring of Fire, to Gandalf as the wizard comes ashore",
+        "de": "Círdan übergibt Gandalf Narya, den Ring des Feuers, als der Zauberer an Land geht",
+        "es": "Círdan entrega Narya, el Anillo del Fuego, a Gandalf cuando el mago desembarca",
+        "fr": "Círdan remet Narya, l'Anneau du Feu, à Gandalf lorsque le magicien débarque",
+        "it": "Círdan dona Narya, l'Anello del Fuoco, a Gandalf quando lo Stregone scende a terra",
+        "ja": "岸に降り立った魔法使いガンダルフに、キーアダンが火の指輪ナルヤを渡す",
+        "ko": "키르단이 뭍에 오르는 마법사 간달프에게 불의 반지 나랴를 건넨다",
+        "pt": "Círdan entrega Narya, o Anel do Fogo, a Gandalf quando o mago desembarca",
+        "ru": "Кирдан отдаёт Нарью, Кольцо Огня, Гэндальфу, едва волшебник сходит на берег",
+        "tr": "Círdan, karaya ayak basan büyücü Gandalf'a Ateş Yüzüğü Narya'yı verir",
+        "zh": "巫师甘道夫登岸时，奇尔丹将火之戒纳雅交给他"
+      }
+    },
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "Prince Eärnur of Gondor fills the Havens with his fleet and marches against the Witch-king",
+        "de": "Prinz Earnur von Gondor füllt die Anfurten mit seiner Flotte und zieht gegen den Hexenkönig",
+        "es": "El príncipe Eärnur de Gondor llena los Puertos con su flota y marcha contra el Rey Brujo",
+        "fr": "Le prince Eärnur de Gondor emplit les Havres de sa flotte et marche contre le Roi-Sorcier",
+        "it": "Il principe Eärnur di Gondor riempie i Porti con la sua flotta e marcia contro il Re Stregone",
+        "ja": "ゴンドールの王子エアルヌアが艦隊で灰色港を埋め尽くし、魔王に向けて進軍する",
+        "ko": "곤도르의 왕자 에아르누르가 함대로 항구를 가득 메우고 마술사왕을 치러 진군한다",
+        "pt": "O Príncipe Eärnur de Gondor enche os Portos com sua frota e marcha contra o Rei dos Bruxos",
+        "ru": "Принц Эарнур из Гондора заполняет Гавани своими кораблями и выступает против Короля-чародея",
+        "tr": "Gondor Prensi Eärnur, donanmasıyla Limanlar'ı doldurur ve Cadı Kral'ın üzerine yürür",
+        "zh": "刚铎王子埃雅努尔的舰队泊满灰港，他随即率军征讨巫王"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Celebrían, the wife of Elrond, sails into the West after her torment by Orcs",
+        "de": "Celebrían, Elronds Gemahlin, segelt in den Westen, nachdem Orks sie gequält haben",
+        "es": "Celebrían, esposa de Elrond, se embarca hacia el Oeste tras el tormento sufrido a manos de los orcos",
+        "fr": "Celebrían, l'épouse d'Elrond, prend la mer vers l'Ouest après avoir été tourmentée par les Orques",
+        "it": "Celebrían, moglie di Elrond, salpa per l'Ovest dopo i tormenti patiti per mano degli Orchi",
+        "ja": "エルロンドの妻ケレブリアンが、オークに責めさいなまれた末、西方へ船出する",
+        "ko": "엘론드의 아내 켈레브리안이 오르크에게 고통을 당한 뒤 배를 타고 서녘으로 떠난다",
+        "pt": "Celebrían, esposa de Elrond, parte para o Oeste pelo mar depois do tormento sofrido nas mãos dos orcs",
+        "ru": "Келебриан, жена Элронда, уплывает на Запад после мучений в плену у орков",
+        "tr": "Elrond'un eşi Celebrían, orkların elinde çektiği işkencenin ardından Batı'ya yelken açar",
+        "zh": "埃尔隆德之妻凯勒布莉安遭奥克折磨后，扬帆前往西方"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Frodo boards the White Ship with Bilbo, Gandalf, Elrond and Galadriel",
+        "de": "Frodo geht mit Bilbo, Gandalf, Elrond und Galadriel an Bord des Weißen Schiffes",
+        "es": "Frodo sube al Barco Blanco con Bilbo, Gandalf, Elrond y Galadriel",
+        "fr": "Frodon s'embarque sur le Navire Blanc avec Bilbon, Gandalf, Elrond et Galadriel",
+        "it": "Frodo sale sulla Nave Bianca con Bilbo, Gandalf, Elrond e Galadriel",
+        "ja": "フロドがビルボ、ガンダルフ、エルロンド、ガラドリエルとともに白い船に乗る",
+        "ko": "프로도가 빌보, 간달프, 엘론드, 갈라드리엘과 함께 하얀 배에 오른다",
+        "pt": "Frodo embarca no Navio Branco com Bilbo, Gandalf, Elrond e Galadriel",
+        "ru": "Фродо всходит на Белый корабль вместе с Бильбо, Гэндальфом, Элрондом и Галадриэлью",
+        "tr": "Frodo; Bilbo, Gandalf, Elrond ve Galadriel'le birlikte Ak Gemi'ye biner",
+        "zh": "弗罗多与比尔博、甘道夫、埃尔隆德和加拉德瑞尔一同登上白船"
+      }
+    },
+    {
+      "when": "FO 61",
+      "text": {
+        "en": "Sam rides west after Rosie's death and, as his family believes, crosses the Sea",
+        "de": "Sam reitet nach Rosies Tod gen Westen und fährt, wie seine Familie glaubt, über das Meer",
+        "es": "Tras la muerte de Rosita, Sam cabalga hacia el oeste y, según cree su familia, cruza el Mar",
+        "fr": "Après la mort de Rosie, Sam part vers l'ouest à cheval et, croit sa famille, traverse la Mer",
+        "it": "Dopo la morte di Rosie, Sam cavalca verso ovest e, a quanto crede la sua famiglia, attraversa il Mare",
+        "ja": "ロージーの死後、サムが西へ馬を進め、家族の信じるところでは大海を渡る",
+        "ko": "로지를 떠나보낸 샘이 말을 타고 서쪽으로 향하고, 가족들은 그가 바다를 건넜다고 믿는다",
+        "pt": "Após a morte de Rosinha, Sam cavalga para o oeste e, como crê sua família, atravessa o Mar",
+        "ru": "После смерти Рози Сэм уезжает на запад и, как верят в его семье, уплывает за Море",
+        "tr": "Sam, Rosie'nin ölümünden sonra atıyla batıya gider ve ailesinin inancına göre Deniz'i aşar",
+        "zh": "罗西去世后，山姆骑马西行；他的家人相信，他渡过了大海"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Sam, Merry and Pippin on the quay, just before Frodo goes aboard",
+        "de": "zu Sam, Merry und Pippin am Kai, kurz bevor Frodo an Bord geht",
+        "es": "a Sam, Merry y Pippin en el muelle, justo antes de que Frodo suba a bordo",
+        "fr": "à Sam, Merry et Pippin, sur le quai, juste avant l'embarquement de Frodon",
+        "it": "a Sam, Merry e Pipino sulla banchina, poco prima che Frodo si imbarchi",
+        "ja": "フロドが乗船する直前、岸壁でサム、メリー、ピピンに",
+        "ko": "프로도가 배에 오르기 직전, 부두에서 샘과 메리와 피핀에게",
+        "pt": "a Sam, Merry e Pippin no cais, pouco antes de Frodo embarcar",
+        "ru": "Сэму, Мерри и Пиппину на причале, перед тем как Фродо взойдёт на корабль",
+        "tr": "Sam, Merry ve Pippin'e, rıhtımda, Frodo gemiye binmeden hemen önce",
+        "zh": "弗罗多即将登船时，在码头上对山姆、梅里和皮平"
+      }
+    }
+  ]
+}

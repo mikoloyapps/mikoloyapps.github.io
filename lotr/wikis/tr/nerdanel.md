@@ -1,4 +1,4 @@
-![](nerdanel/1.jpg)
+![Nerdanel ile Fëanor, düğünlerinde toplanan konukların önünde öpüşürken](nerdanel/1.jpg)
 
 <53>**Nerdanel**, diğer adıyla **Bilge Nerdanel**, Noldorin demirci Mahtan'ın kızı ve Kral Finwë'nin en büyük oğlu olan kötü şöhretli Fëanor'un eşiydi.
 

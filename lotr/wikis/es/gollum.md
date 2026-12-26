@@ -1,4 +1,4 @@
-![](gollum/1.jpg)
+![Gollum, con una sonrisa ladina y torcida, en su oscura cueva (película)](gollum/1.jpg)
 
 > *"¡Mi tesoro!"*
 >> \- Gollum refiriéndose al Anillo

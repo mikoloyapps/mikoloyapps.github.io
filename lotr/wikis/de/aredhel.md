@@ -1,4 +1,4 @@
-![](aredhel/1.jpg)
+![Aredhel ergreift die Hand des Dunkelelben Eol im Wald von Nan Elmoth](aredhel/1.jpg)
 
 <53>**Aredhel**, auch bekannt als Aredhel Ar-Feiniel, die „Weiße Herrin der Noldor“, war die einzige Tochter und das dritte Kind Fingolfins, des Hochfürsten der Noldor, und seiner Gemahlin Anaire. Aredhel war die Schwester von Fingon, Turgon und Argon und die Mutter von Maeglin.
 

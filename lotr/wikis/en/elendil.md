@@ -1,4 +1,4 @@
-![](elendil/1.jpg)
+![One of the Argonath, the giant stone kings above the Anduin (film)](elendil/1.jpg)
 
 > *"Out of the Great Sea to Middle-earth I am come."*
 >> \- Elendil, on landing in Middle-earth, in The Return of the King

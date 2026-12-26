@@ -1,4 +1,4 @@
-![](sting/1.jpg#1354x1108)
+![Bilbo Baggins impugna la lama luminosa di Pungolo (film)](sting/1.jpg#1354x1108)
 
 > *"Ti darò un nome... e ti chiamerò Pungolo."*
 >> \- Bilbo Baggins, alla sua spada a Bosco Atro, in Lo Hobbit
@@ -12,7 +12,7 @@
 
 ## **Da Gondolin alla caverna dei Troll**
 
-![](gondolin/1.jpg)
+![Le bianche mura di Gondolin davanti ai Monti Cerchianti](gondolin/1.jpg)
 
 #### Le bianche mura di Gondolin
 

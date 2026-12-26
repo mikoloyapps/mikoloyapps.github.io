@@ -1,4 +1,4 @@
-![](galadriel/1.jpg)
+![Galadriel beneath a crescent moon in Rivendell (film)](galadriel/1.jpg)
 
 > *"This is Nenya, the Ring of Adamant, and I am its keeper."* 
 >> \- Galadriel to Frodo Baggins

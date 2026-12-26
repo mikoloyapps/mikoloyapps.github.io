@@ -1,4 +1,4 @@
-![](oneRing/1.jpg)
+![Sauron'un zırhlı parmağında, yazısı parıldayan Tek Yüzük (film)](oneRing/1.jpg)
 
 > *"Hepsine hükmedecek Tek Yüzük, hepsini o bulacak"*
 >> \- Gandalf, Çıkın Çıkmazı'nda yazıtı Frodo için çevirirken, Yüzük Kardeşliği'nde
@@ -12,7 +12,7 @@
 
 ## **Dövülüşü**
 
-![](mordor/4.jpg)
+![Püsküren Hüküm Dağı'nın yanında, Sauron'un Gözü'yle Barad-dûr (film)](mordor/4.jpg)
 
 #### Hüküm Dağı ve Karanlık Kule: Yüzük'ün yapıldığı ve yok edildiği yer (film)
 

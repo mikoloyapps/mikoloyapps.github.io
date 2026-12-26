@@ -1,0 +1,174 @@
+{
+  "sentence": {
+    "en": "Gildor Inglorion is the Ñoldor Elf whose singing company drives a Nazgûl away from Frodo in the Shire, and who that same night names the hobbit Elf-friend.",
+    "de": "Gildor Inglorion ist der Noldor-Elb, dessen singende Schar im Auenland einen Nazgûl von Frodo vertreibt und der den Hobbit noch in derselben Nacht Elbenfreund nennt.",
+    "es": "Gildor Inglorion es el elfo Noldor cuya compañía ahuyenta con sus cantos a un Nazgûl que acecha a Frodo en la Comarca, y quien esa misma noche nombra al hobbit Amigo de los Elfos.",
+    "fr": "Gildor Inglorion est l'Elfe noldor dont la troupe chantante éloigne un Nazgûl de Frodon dans la Comté et qui, la nuit même, nomme le Hobbit Ami des Elfes.",
+    "it": "Gildor Inglorion è l'Elfo Noldor la cui compagnia, cantando, allontana un Nazgûl da Frodo nella Contea, e che quella stessa notte nomina lo Hobbit Amico degli Elfi.",
+    "ja": "歌いながら行く一行を連れてホビット庄に現れ、フロドに迫るナズグルを退散させ、その夜このホビットをエルフの友と呼んだのが、ノルドールのエルフ、ギルドール・イングロリオンである。",
+    "ko": "놀도르 요정 길도르 잉글로리온은 노래하는 일행과 함께 샤이어에서 프로도를 노리던 나즈굴을 물러가게 하고, 바로 그날 밤 이 호빗을 요정의 친구라 부른다.",
+    "pt": "Gildor Inglorion é o elfo Noldor cuja comitiva, cantando, afasta de Frodo um Nazgûl no Condado e que, na mesma noite, dá ao hobbit o nome de Amigo dos Elfos.",
+    "ru": "Гилдор Инглорион — эльф из нолдор, чей поющий отряд спугнул назгула, подобравшегося к Фродо в Шире; той же ночью он нарёк хоббита Другом эльфов.",
+    "tr": "Noldor elfi Gildor Inglorion'un şarkılar söyleyen kafilesi, Shire'da bir Nazgûl'ü Frodo'dan uzaklaştırır; Gildor aynı gece hobbite Elf Dostu adını verir.",
+    "zh": "诺多族精灵吉尔多·英格罗瑞安与同伴一路歌唱，在夏尔惊走了逼近弗罗多的那兹古尔；当晚，他便称这个霍比特人为精灵之友。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "house",
+      "wiki": "houseOfFinrod"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Sheltering Frodo in the Woody End",
+        "de": "Obdach für Frodo im Waldende",
+        "es": "Dar refugio a Frodo en el Bosque Cerrado",
+        "fr": "L'abri offert à Frodon au Bout des Bois",
+        "it": "Aver ospitato Frodo a Terminalbosco",
+        "ja": "末つ森でフロドをかくまったこと",
+        "ko": "끝숲에서 프로도를 보호한 일",
+        "pt": "Abrigar Frodo na Ponta do Bosque",
+        "ru": "Приютил Фродо в Лесном Углу",
+        "tr": "Frodo'yu Orman Ucu'nda ağırlaması",
+        "zh": "在林尾地庇护弗罗多"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Rode to the Grey Havens with Frodo",
+        "de": "Ritt mit Frodo zu den Grauen Anfurten",
+        "es": "Cabalgó con Frodo a los Puertos Grises",
+        "fr": "Chevauchée aux Havres Gris avec Frodon",
+        "it": "Cavalcò con Frodo fino ai Porti Grigi",
+        "ja": "フロドとともに灰色港へ騎行",
+        "ko": "프로도와 함께 회색항구로 떠남",
+        "pt": "Cavalgou com Frodo aos Portos Cinzentos",
+        "ru": "Уехал с Фродо в Серые Гавани",
+        "tr": "Frodo'yla Gri Limanlar'a at sürdü",
+        "zh": "与弗罗多一同骑行前往灰港"
+      },
+      "wiki": "greyHavens"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gildor's company comes singing through the Shire, and a Nazgûl hunting Frodo flees",
+        "de": "Gildors Schar zieht singend durchs Auenland, und ein Nazgûl, der Frodo jagt, ergreift die Flucht",
+        "es": "La compañía de Gildor cruza cantando la Comarca, y un Nazgûl que persigue a Frodo huye",
+        "fr": "La compagnie de Gildor traverse la Comté en chantant, et un Nazgûl à la poursuite de Frodon s'enfuit",
+        "it": "La compagnia di Gildor attraversa la Contea cantando, e un Nazgûl a caccia di Frodo fugge",
+        "ja": "ギルドールの一行が歌いながらホビット庄を通りかかり、フロドを追うナズグルが逃げ去る",
+        "ko": "길도르 일행이 노래하며 샤이어를 지나자 프로도를 쫓던 나즈굴이 달아난다",
+        "pt": "A comitiva de Gildor atravessa o Condado cantando, e um Nazgûl que caça Frodo foge",
+        "ru": "Отряд Гилдора с песнями идёт по Ширу, и назгул, преследующий Фродо, обращается в бегство",
+        "tr": "Gildor'un kafilesi şarkılar söyleyerek Shire'dan geçer ve Frodo'nun peşindeki bir Nazgûl kaçar",
+        "zh": "吉尔多一行唱着歌穿过夏尔，正在追猎弗罗多的一个那兹古尔闻声遁走"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gildor invites Frodo, Sam and Pippin to spend the night with the Elves near Woodhall",
+        "de": "Gildor lädt Frodo, Sam und Pippin ein, die Nacht bei den Elben nahe Waldhof zu verbringen",
+        "es": "Gildor invita a Frodo, Sam y Pippin a pasar la noche con los Elfos cerca de Casa del Bosque",
+        "fr": "Gildor invite Frodon, Sam et Pippin à passer la nuit avec les Elfes près de Castelbois",
+        "it": "Gildor invita Frodo, Sam e Pipino a passare la notte con gli Elfi vicino a Boscasilo",
+        "ja": "ギルドールがフロド、サム、ピピンを招き、森館村の近くでエルフと一夜を過ごさせる",
+        "ko": "길도르가 프로도, 샘, 피핀을 숲골 근처에서 요정들과 하룻밤 묵도록 초대한다",
+        "pt": "Gildor convida Frodo, Sam e Pippin a passar a noite com os elfos perto da Vila do Bosque",
+        "ru": "Гилдор приглашает Фродо, Сэма и Пиппина провести ночь с эльфами близ Вудхолла",
+        "tr": "Gildor; Frodo, Sam ve Pippin'i geceyi Ormankonak yakınlarında elflerle geçirmeye davet eder",
+        "zh": "吉尔多邀请弗罗多、山姆和皮平在林厅附近与精灵共度一夜"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gildor names Frodo Elf-friend and advises him to leave quickly with friends he can trust",
+        "de": "Gildor nennt Frodo Elbenfreund und rät ihm, rasch mit verlässlichen Freunden aufzubrechen",
+        "es": "Gildor nombra a Frodo Amigo de los Elfos y le aconseja partir pronto con amigos de confianza",
+        "fr": "Gildor nomme Frodon Ami des Elfes et lui conseille de partir vite, avec des amis de confiance",
+        "it": "Gildor nomina Frodo Amico degli Elfi e gli consiglia di partire presto con amici fidati",
+        "ja": "ギルドールがフロドをエルフの友と呼び、信頼できる友と急いで発つよう助言する",
+        "ko": "길도르가 프로도를 요정의 친구라 부르고, 믿을 만한 친구들과 서둘러 떠나라고 조언한다",
+        "pt": "Gildor nomeia Frodo Amigo dos Elfos e o aconselha a partir logo, com amigos de confiança",
+        "ru": "Гилдор нарекает Фродо Другом эльфов и советует поспешить в путь с надёжными друзьями",
+        "tr": "Gildor, Frodo'ya Elf Dostu adını verir ve güvenebileceği dostlarla bir an önce yola çıkmasını öğütler",
+        "zh": "吉尔多称弗罗多为精灵之友，劝他带上信得过的朋友尽快动身"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gildor sends out word of Frodo's peril, which reaches Tom Bombadil, Aragorn and Rivendell",
+        "de": "Gildor lässt Kunde von Frodos Gefahr verbreiten, die Tom Bombadil, Aragorn und Bruchtal erreicht",
+        "es": "Gildor da aviso del peligro que corre Frodo, y la noticia llega a Tom Bombadil, Aragorn y Rivendel",
+        "fr": "Gildor fait savoir que Frodon est en péril ; la nouvelle parvient à Tom Bombadil, à Aragorn et à Fondcombe",
+        "it": "Gildor fa sapere che Frodo è in pericolo, e la notizia giunge a Tom Bombadil, ad Aragorn e a Gran Burrone",
+        "ja": "ギルドールがフロドの危難を知らせ、その報がトム・ボンバディル、アラゴルン、裂け谷に届く",
+        "ko": "길도르가 프로도의 위험을 알리고, 소식은 톰 봄바딜과 아라고른, 깊은골에 전해진다",
+        "pt": "Gildor espalha a notícia do perigo que Frodo corre, e ela chega a Tom Bombadil, Aragorn e Valfenda",
+        "ru": "Гилдор рассылает весть об опасности, грозящей Фродо; она доходит до Тома Бомбадила, Арагорна и Ривенделла",
+        "tr": "Gildor, Frodo'nun tehlikede olduğunu duyurur; haber Tom Bombadil'e, Aragorn'a ve Ayrıkvadi'ye ulaşır",
+        "zh": "吉尔多送出弗罗多身陷险境的消息，汤姆·邦巴迪尔、阿拉贡和幽谷先后获悉"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Gildor meets Frodo again in the Woody End and rides with him to the Grey Havens",
+        "de": "Gildor begegnet Frodo im Waldende wieder und reitet mit ihm zu den Grauen Anfurten",
+        "es": "Gildor vuelve a encontrarse con Frodo en el Bosque Cerrado y cabalga con él a los Puertos Grises",
+        "fr": "Gildor retrouve Frodon au Bout des Bois et chevauche avec lui jusqu'aux Havres Gris",
+        "it": "Gildor ritrova Frodo a Terminalbosco e cavalca con lui fino ai Porti Grigi",
+        "ja": "ギルドールが末つ森でフロドと再会し、ともに灰色港へ馬を進める",
+        "ko": "길도르가 끝숲에서 프로도와 재회해 회색항구까지 함께 말을 타고 간다",
+        "pt": "Gildor reencontra Frodo na Ponta do Bosque e cavalga com ele até os Portos Cinzentos",
+        "ru": "Гилдор вновь встречает Фродо в Лесном Углу и едет с ним в Серые Гавани",
+        "tr": "Gildor, Orman Ucu'nda Frodo'yla yeniden karşılaşır ve onunla birlikte Gri Limanlar'a at sürer",
+        "zh": "吉尔多在林尾地与弗罗多重逢，同他一道骑行前往灰港"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gildor",
+      "occasion": {
+        "en": "to Frodo, at night in the Woody End",
+        "de": "zu Frodo, nachts im Waldende",
+        "es": "a Frodo, de noche en el Bosque Cerrado",
+        "fr": "à Frodon, de nuit, au Bout des Bois",
+        "it": "a Frodo, di notte a Terminalbosco",
+        "ja": "夜の末つ森で、フロドに",
+        "ko": "밤에 끝숲에서 프로도에게",
+        "pt": "a Frodo, à noite, na Ponta do Bosque",
+        "ru": "Фродо, ночью в Лесном Углу",
+        "tr": "gece vakti Orman Ucu'nda Frodo'ya",
+        "zh": "夜晚在林尾地，对弗罗多"
+      }
+    },
+    {
+      "occasion": {
+        "en": "during their long talk at night in the Woody End",
+        "de": "während ihres langen nächtlichen Gesprächs im Waldende",
+        "es": "durante su larga conversación nocturna en el Bosque Cerrado",
+        "fr": "au cours de leur longue conversation nocturne au Bout des Bois",
+        "it": "durante il loro lungo colloquio notturno a Terminalbosco",
+        "ja": "夜の末つ森での長い語らいの中で",
+        "ko": "밤에 끝숲에서 긴 이야기를 나누며",
+        "pt": "durante a longa conversa dos dois, à noite, na Ponta do Bosque",
+        "ru": "во время их долгой ночной беседы в Лесном Углу",
+        "tr": "gece Orman Ucu'ndaki uzun sohbetleri sırasında",
+        "zh": "夜晚在林尾地与弗罗多长谈时"
+      }
+    }
+  ]
+}

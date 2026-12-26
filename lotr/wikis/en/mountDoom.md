@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![A winged Nazgûl flies between Barad-dûr and the burning Mount Doom](mordor/1.jpg)
 
 > *"I will not do this deed. The Ring is mine!"*
 >> \- Frodo, to Sam at the Cracks of Doom, in The Return of the King
@@ -12,7 +12,7 @@
 
 ## **The forge of the Ring**
 
-![](oneRing/1.jpg)
+![The One Ring on Sauron's armoured finger, its inscription aglow (film)](oneRing/1.jpg)
 
 #### The One Ring and its fiery letters (film)
 
@@ -56,7 +56,7 @@
 
 <53>Inside, at the edge of the fire, Frodo claimed the Ring and put it on. Sauron had never imagined that anyone would want to destroy it. Now he saw his mistake, forgot his armies at the Black Gate and sent the Nazgûl, his Ringwraiths, racing for the mountain. Gollum was faster: he bit the Ring from Frodo's hand together with the finger, danced for joy, and stepped over the brink.
 
-![](gandalf/22.jpg)
+![An Eagle comes for Frodo and Sam on the slopes of Mount Doom](gandalf/22.jpg)
 
 #### An Eagle comes for Frodo and Sam amid the lava
 

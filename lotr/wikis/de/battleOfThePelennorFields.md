@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Die Rohirrim stürmen gegen die Orks an, die Minas Tirith belagern](battleOfThePelennorFields/1.jpg)
 
 > *„Auf, auf, ihr Reiter Théodens! Grimme Taten erwachen: Feuer und Gemetzel!“*
 >> \- Théoden zu den Rohirrim vor ihrem Angriff, in „Die Rückkehr des Königs“

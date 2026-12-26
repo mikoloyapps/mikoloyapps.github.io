@@ -1,4 +1,4 @@
-![](dainII/1.jpg)
+![Dáin Pé de Ferro com a coroa de Erebor (filme)](dainII/1.jpg)
 
 > *"O tempo dos meus pensamentos é meu, e eu o gasto como quiser."*
 >> \- Dáin, ao mensageiro de Sauron, em A Sociedade do Anel

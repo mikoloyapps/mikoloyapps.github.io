@@ -1,4 +1,4 @@
-![](evenstar/1.jpg)
+![Solgun bir ışıkla yıkanan Arwen, boynunda Akşamyıldızı kolyesiyle (film)](evenstar/1.jpg)
 
 > *"şimdi bunu Elftaşı ile Akşamyıldızı'nın anısına tak"*
 >> \- Arwen, Kralın Dönüşü'nde Frodo'ya

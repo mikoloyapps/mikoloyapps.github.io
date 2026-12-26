@@ -1,4 +1,4 @@
-![](lakeTown/1.jpg)
+![I tetti di legno, le torri e i canali ghiacciati di Pontelagolungo (film)](lakeTown/1.jpg)
 
 > *"Ma tutto finirà in tristezza, e il Lago brillerà e brucerà."*
 >> \- Bard, mentre recita l'antica profezia a Pontelagolungo, in Lo Hobbit: La desolazione di Smaug (film)

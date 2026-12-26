@@ -1,4 +1,4 @@
-![](argonath/1.jpg)
+![Die drei Boote der Gemeinschaft nähern sich auf dem Anduin den Argonath (Film)](argonath/1.jpg)
 
 > *„Seht die Argonath, die Säulen der Könige!“*
 >> \- Aragorn zur Gemeinschaft auf dem Anduin, in „Die Gefährten“

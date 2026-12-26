@@ -1,4 +1,4 @@
-![](faramir/1.jpg)
+![Faramir, Gondor Komutanı ve Denethor'un küçük oğlu (film)](faramir/1.jpg)
 
 > *"Yol kenarında dursa bile almazdım bu şeyi."*
 >> \- Faramir, Ithilien'de Frodo'ya, İki Kule

@@ -1,0 +1,177 @@
+{
+  "sentence": {
+    "en": "The Nandor turned back at the Misty Mountains on the Elves' long road to Valinor, and from them came the Silvan Elves of Mirkwood and Lothlórien.",
+    "de": "Auf dem langen Weg der Elben nach Valinor kehrten die Nandor am Nebelgebirge um; von ihnen stammen die Waldelben des Düsterwalds und Lothlóriens ab.",
+    "es": "Los Nandor se volvieron atrás ante las Montañas Nubladas en el largo viaje de los Elfos a Valinor, y de ellos descienden los Elfos Silvanos del Bosque Negro y Lothlórien.",
+    "fr": "Sur la longue route des Elfes vers Valinor, les Nandor renoncèrent devant les Monts Brumeux ; d'eux sont issus les Elfes Sylvains de la Forêt Noire et de la Lothlórien.",
+    "it": "Nel lungo cammino degli Elfi verso Valinor, i Nandor tornarono indietro alle Montagne Nebbiose: da loro discesero gli Elfi Silvani di Bosco Atro e di Lothlórien.",
+    "ja": "ヴァリノールを目指すエルフの長い旅の途上、ナンドールは霧ふり山脈で引き返した。闇の森とロスロリアンのシルヴァン・エルフは、その流れを汲む者たちである。",
+    "ko": "난도르는 발리노르로 향하는 요정들의 머나먼 여정에서 안개산맥을 앞에 두고 발길을 돌렸으며, 어둠숲과 로스로리엔의 숲요정이 이들에게서 나왔다.",
+    "pt": "Na longa jornada dos elfos rumo a Valinor, os Nandor recuaram diante das Montanhas Sombrias, e deles descendem os elfos silvestres da Floresta das Trevas e de Lothlórien.",
+    "ru": "На долгом пути эльфов в Валинор нандор повернули назад у Мглистых гор, и от них произошли лесные эльфы Лихолесья и Лотлориэна.",
+    "tr": "Nandor, elflerin Valinor'a uzanan uzun yolculuğunda Dumanlı Dağlar'dan geri döndü; Kuyutorman ile Lothlórien'in Silvan Elfleri onların soyundan geldi.",
+    "zh": "在精灵前往维林诺的漫漫长路上，南多族行至迷雾山脉便折返了；黑森林与洛丝罗瑞恩的西尔凡精灵，正是他们的后裔。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Teleri who left the Great Journey",
+        "de": "Teleri, die die Große Wanderung aufgaben",
+        "es": "Teleri que abandonaron el Gran Viaje",
+        "fr": "Teleri ayant quitté le Grand Voyage",
+        "it": "Teleri che lasciarono il Grande Viaggio",
+        "ja": "大いなる旅を離れたテレリ",
+        "ko": "대장정에서 이탈한 텔레리",
+        "pt": "Teleri que deixaram a Grande Viagem",
+        "ru": "Телери, оставившие Великое странствие",
+        "tr": "Büyük Yolculuk'tan ayrılan Teleri",
+        "zh": "放弃伟大旅程的泰勒瑞族"
+      },
+      "wiki": "teleri"
+    },
+    {
+      "label": "leader",
+      "text": {
+        "en": "Lenwë, later his son Denethor",
+        "de": "Lenwe, später sein Sohn Denethor",
+        "es": "Lenwë; más tarde, su hijo Denethor",
+        "fr": "Lenwë, puis son fils Denethor",
+        "it": "Lenwë, poi il figlio Denethor",
+        "ja": "レンウェ、のちに息子デネソール",
+        "ko": "렌웨, 이후 아들 데네소르",
+        "pt": "Lenwë; mais tarde, seu filho Denethor",
+        "ru": "Ленвэ, позднее его сын Денетор",
+        "tr": "Lenwë, sonra oğlu Denethor",
+        "zh": "兰威，后为其子德内梭尔"
+      },
+      "wiki": "denethor"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Vales of Anduin, some in Ossiriand",
+        "de": "Täler des Anduin, teils Ossiriand",
+        "es": "Valles del Anduin; algunos, en Ossiriand",
+        "fr": "Vallées de l'Anduin, parfois Ossiriand",
+        "it": "Valli dell'Anduin, alcuni in Ossiriand",
+        "ja": "アンドゥインの谷間、一部はオッシリアンド",
+        "ko": "안두인골짜기, 일부는 옷시리안드",
+        "pt": "Vales do Anduin; alguns, em Ossiriand",
+        "ru": "Долины Андуина, частью — Оссирианд",
+        "tr": "Anduin Vadileri, kısmen de Ossiriand",
+        "zh": "安都因河谷，部分在欧西瑞安德"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Green-Elves, for those in Ossiriand",
+        "de": "Grünelben (die Nandor in Ossiriand)",
+        "es": "Elfos Verdes, los de Ossiriand",
+        "fr": "Elfes Verts, pour ceux d'Ossiriand",
+        "it": "Elfi Verdi, per quelli in Ossiriand",
+        "ja": "緑のエルフ（オッシリアンドの者）",
+        "ko": "초록요정(옷시리안드의 무리)",
+        "pt": "Elfos verdes (os de Ossiriand)",
+        "ru": "Зелёные эльфы (в Оссирианде)",
+        "tr": "Yeşil Elfler (Ossiriand'dakiler)",
+        "zh": "绿精灵（指欧西瑞安德的南多族）"
+      },
+      "wiki": "laiquendi"
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Nandorin, later displaced by Sindarin",
+        "de": "Nandorin, später vom Sindarin verdrängt",
+        "es": "Nandorin, desplazado por el sindarin",
+        "fr": "Nandorin, évincé ensuite par le sindarin",
+        "it": "Nandorin, poi soppiantato dal Sindarin",
+        "ja": "ナンドール語（のちシンダール語に交替）",
+        "ko": "난도린, 훗날 신다린에 밀려남",
+        "pt": "Nandorin, depois trocado pelo sindarin",
+        "ru": "Нандорин, позже вытесненный синдарином",
+        "tr": "Nandorin; yerini sonra Sindarin aldı",
+        "zh": "南多语，后被辛达语取代"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Lenwë leads a group of the Teleri away from the Great Journey, south along the Anduin",
+        "de": "Lenwe führt eine Schar der Teleri fort von der Großen Wanderung, den Anduin entlang nach Süden",
+        "es": "Lenwë aparta del Gran Viaje a un grupo de los Teleri y lo guía hacia el sur siguiendo el Anduin",
+        "fr": "Lenwë détourne un groupe de Teleri du Grand Voyage et le mène au sud, le long de l'Anduin",
+        "it": "Lenwë distoglie un gruppo di Teleri dal Grande Viaggio e lo guida a sud lungo l'Anduin",
+        "ja": "レンウェがテレリの一団を率いて大いなる旅を離れ、アンドゥイン沿いに南へ向かう",
+        "ko": "렌웨가 텔레리 한 무리를 이끌고 대장정에서 벗어나 안두인강을 따라 남쪽으로 간다",
+        "pt": "Lenwë afasta um grupo dos Teleri da Grande Viagem e o conduz para o sul, ao longo do Anduin",
+        "ru": "Ленвэ уводит часть телери с пути Великого странствия на юг, вдоль Андуина",
+        "tr": "Lenwë, Teleri'den bir grubu Büyük Yolculuk'tan ayırıp Anduin boyunca güneye götürür",
+        "zh": "兰威率领一批泰勒瑞族脱离伟大旅程，沿安都因河南下"
+      }
+    },
+    {
+      "text": {
+        "en": "Denethor, son of Lenwë, leads part of the Nandor over the Blue Mountains into Ossiriand",
+        "de": "Lenwes Sohn Denethor führt einen Teil der Nandor über die Blauen Berge nach Ossiriand",
+        "es": "Denethor, hijo de Lenwë, conduce a parte de los Nandor a Ossiriand a través de las Montañas Azules",
+        "fr": "Denethor, fils de Lenwë, conduit une partie des Nandor en Ossiriand par-delà les Montagnes Bleues",
+        "it": "Denethor, figlio di Lenwë, conduce parte dei Nandor oltre i Monti Azzurri, in Ossiriand",
+        "ja": "レンウェの息子デネソールがナンドールの一部を率い、青の山脈を越えてオッシリアンドに入る",
+        "ko": "렌웨의 아들 데네소르가 난도르 일부를 이끌고 청색산맥을 넘어 옷시리안드로 들어간다",
+        "pt": "Denethor, filho de Lenwë, conduz parte dos Nandor a Ossiriand, através das Montanhas Azuis",
+        "ru": "Денетор, сын Ленвэ, ведёт часть нандор через Синие горы в Оссирианд",
+        "tr": "Lenwë'nin oğlu Denethor, Nandor'un bir bölümünü Mavi Dağlar'ın ötesine, Ossiriand'a götürür",
+        "zh": "兰威之子德内梭尔率领部分南多族翻越蓝色山脉，进入欧西瑞安德"
+      }
+    },
+    {
+      "text": {
+        "en": "The Sindar welcome the Nandor of Ossiriand as kin and come to call them Green-Elves",
+        "de": "Die Sindar nehmen die Nandor von Ossiriand als Verwandte auf und nennen sie mit der Zeit Grünelben",
+        "es": "Los Sindar acogen como parientes a los Nandor de Ossiriand y acaban llamándolos Elfos Verdes",
+        "fr": "Les Sindar accueillent en parents les Nandor d'Ossiriand et en viennent à les appeler Elfes Verts",
+        "it": "I Sindar accolgono come parenti i Nandor in Ossiriand e finiscono per chiamarli Elfi Verdi",
+        "ja": "シンダールがオッシリアンドのナンドールを同族として迎え、やがて緑のエルフと呼ぶようになる",
+        "ko": "신다르가 옷시리안드의 난도르를 동족으로 반기고, 훗날 이들을 초록요정이라 부른다",
+        "pt": "Os Sindar acolhem os Nandor de Ossiriand como parentes e passam a chamá-los de elfos verdes",
+        "ru": "Синдар принимают нандор Оссирианда как родичей и со временем начинают звать их зелёными эльфами",
+        "tr": "Sindar, Ossiriand'daki Nandor'u akraba sayıp bağrına basar ve zamanla onlara Yeşil Elfler der",
+        "zh": "辛达族将欧西瑞安德的南多族当作亲族相迎，后来称他们为绿精灵"
+      }
+    },
+    {
+      "text": {
+        "en": "Denethor falls in battle on the hill of Amon Ereb, and the Green-Elves take no king after him",
+        "de": "Denethor fällt im Kampf auf dem Hügel Amon Ereb, und die Grünelben nehmen sich nach ihm keinen König mehr",
+        "es": "Denethor cae en combate en la colina de Amon Ereb, y los Elfos Verdes no vuelven a tener rey",
+        "fr": "Denethor tombe au combat sur la colline d'Amon Ereb, et les Elfes Verts ne se donnent plus de roi",
+        "it": "Denethor cade in battaglia sul colle di Amon Ereb, e dopo di lui gli Elfi Verdi non hanno più re",
+        "ja": "デネソールがアモン・エレブの丘で討ち死にし、緑のエルフは以後、王を戴かない",
+        "ko": "데네소르가 아몬 에레브 언덕에서 전사하고, 초록요정은 그 뒤로 왕을 세우지 않는다",
+        "pt": "Denethor tomba em combate na colina de Amon Ereb, e os elfos verdes não têm mais rei depois dele",
+        "ru": "Денетор гибнет в битве на холме Амон Эреб, и зелёные эльфы больше не избирают себе короля",
+        "tr": "Denethor, Amon Ereb tepesindeki savaşta ölür; Yeşil Elfler ondan sonra kendilerine kral seçmez",
+        "zh": "德内梭尔在阿蒙埃瑞布山上战死，绿精灵此后不再立王"
+      }
+    },
+    {
+      "text": {
+        "en": "Sindarin Elves become lords of the Silvan folk, and the Nandorin tongue slowly dies out",
+        "de": "Sindar-Elben werden Herren der Waldelben, und das Nandorin stirbt langsam aus",
+        "es": "Elfos Sindar pasan a ser señores del pueblo silvano, y la lengua nandorin se extingue poco a poco",
+        "fr": "Des Elfes sindarins deviennent seigneurs du peuple sylvain, et la langue nandorine s'éteint peu à peu",
+        "it": "Elfi Sindar diventano signori delle genti silvane, e la lingua nandorin lentamente si estingue",
+        "ja": "シンダールのエルフがシルヴァンの民の領主となり、ナンドール語はしだいに廃れていく",
+        "ko": "신다르 요정이 숲요정의 군주가 되고, 난도린은 서서히 사라져 간다",
+        "pt": "Elfos sindarin tornam-se senhores do povo silvestre, e a língua nandorin aos poucos se extingue",
+        "ru": "Эльфы-синдар становятся владыками лесного народа, и нандорин постепенно вымирает",
+        "tr": "Sindar Elfleri, Silvan halkının efendileri olur; Nandorin dili ise ağır ağır yok olup gider",
+        "zh": "辛达精灵成为西尔凡精灵的领主，南多语渐渐消亡"
+      }
+    }
+  ]
+}

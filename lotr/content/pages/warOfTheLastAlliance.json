@@ -1,0 +1,235 @@
+{
+  "sentence": {
+    "en": "The War of the Last Alliance cost Sauron his body and the kings Gil-galad and Elendil their lives, but the One Ring came through it unharmed.",
+    "de": "Der Krieg des Letzten Bündnisses kostete Sauron seinen Körper und die Könige Gil-galad und Elendil das Leben, doch der Eine Ring überstand ihn unversehrt.",
+    "es": "La Guerra de la Última Alianza le costó el cuerpo a Sauron y la vida a los reyes Gil-galad y Elendil, pero el Anillo Único salió de ella intacto.",
+    "fr": "La Guerre de la Dernière Alliance coûta son corps à Sauron et la vie aux rois Gil-galad et Elendil, mais l'Anneau Unique en sortit intact.",
+    "it": "La Guerra dell'Ultima Alleanza costò a Sauron il corpo e ai re Gil-galad ed Elendil la vita, ma l'Unico Anello ne uscì intatto.",
+    "ja": "最後の同盟の戦いで、サウロンは肉体を、ギル＝ガラドとエレンディルの両王は命を失った。だが、一つの指輪は無傷のまま残った。",
+    "ko": "최후의 동맹 전쟁으로 사우론은 육신을, 길갈라드와 엘렌딜 두 왕은 목숨을 잃었지만 절대반지는 흠집 하나 없이 남았다.",
+    "pt": "A Guerra da Última Aliança custou a Sauron o corpo e aos reis Gil-galad e Elendil a vida, mas o Um Anel saiu dela intacto.",
+    "ru": "Война Последнего союза лишила Саурона тела, а королей Гил-галада и Элендила — жизни, но Кольцо Всевластья осталось невредимым.",
+    "tr": "Son İttifak Savaşı Sauron'un bedenine, kral Gil-galad ile Elendil'in de canına mal oldu; Tek Yüzük ise bu savaştan zarar görmeden çıktı.",
+    "zh": "最后联盟之战令索隆失去肉身，也夺去了吉尔-加拉德与埃兰迪尔两位君王的性命，至尊戒却安然无损。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "when": "SA 3429-3441"
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Elves, Men and Dwarves against Sauron",
+        "de": "Elben, Menschen und Zwerge gegen Sauron",
+        "es": "Elfos, Hombres y Enanos contra Sauron",
+        "fr": "Elfes, Hommes et Nains contre Sauron",
+        "it": "Elfi, Uomini e Nani contro Sauron",
+        "ja": "エルフ・人間・ドワーフ対サウロン",
+        "ko": "요정·인간·난쟁이 대 사우론",
+        "pt": "Elfos, homens e anões contra Sauron",
+        "ru": "Эльфы, люди и гномы против Саурона",
+        "tr": "Sauron'a karşı elf, insan ve cüceler",
+        "zh": "精灵、人类和矮人对抗索隆"
+      },
+      "wiki": "sauron"
+    },
+    {
+      "label": "victor",
+      "text": {
+        "en": "The Alliance of Elves and Men",
+        "de": "Das Bündnis der Elben und Menschen",
+        "es": "La Alianza de Elfos y Hombres",
+        "fr": "L'Alliance des Elfes et des Hommes",
+        "it": "L'Alleanza di Elfi e Uomini",
+        "ja": "エルフと人間の同盟",
+        "ko": "요정과 인간의 동맹",
+        "pt": "Aliança de elfos e homens",
+        "ru": "Союз эльфов и людей",
+        "tr": "Elf ve İnsan İttifakı",
+        "zh": "精灵与人类的联盟"
+      }
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Gil-galad, Elendil and Anárion",
+        "de": "Gil-galad, Elendil und Anárion",
+        "es": "Gil-galad, Elendil y Anárion",
+        "fr": "Gil-galad, Elendil et Anárion",
+        "it": "Gil-galad, Elendil e Anárion",
+        "ja": "ギル＝ガラド、エレンディル、アナーリオン",
+        "ko": "길갈라드, 엘렌딜, 아나리온",
+        "pt": "Gil-galad, Elendil e Anárion",
+        "ru": "Гил-галад, Элендил и Анарион",
+        "tr": "Gil-galad, Elendil ve Anárion",
+        "zh": "吉尔-加拉德、埃兰迪尔、阿纳瑞安"
+      }
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Gondor, Dagorlad and Mordor",
+        "de": "Gondor, Dagorlad und Mordor",
+        "es": "Gondor, Dagorlad y Mordor",
+        "fr": "Gondor, Dagorlad et Mordor",
+        "it": "Gondor, Dagorlad e Mordor",
+        "ja": "ゴンドール、ダゴルラド、モルドール",
+        "ko": "곤도르, 다고를라드, 모르도르",
+        "pt": "Gondor, Dagorlad e Mordor",
+        "ru": "Гондор, Дагорлад и Мордор",
+        "tr": "Gondor, Dagorlad ve Mordor",
+        "zh": "刚铎、达戈拉德和魔多"
+      },
+      "wiki": "mordor"
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3429",
+      "text": {
+        "en": "Sauron takes Minas Ithil and burns the White Tree, but Isildur escapes with a seedling",
+        "de": "Sauron nimmt Minas Ithil ein und verbrennt den Weißen Baum, doch Isildur entkommt mit einem Schössling",
+        "es": "Sauron toma Minas Ithil y quema el Árbol Blanco, pero Isildur escapa con un retoño",
+        "fr": "Sauron prend Minas Ithil et brûle l'Arbre Blanc, mais Isildur s'échappe avec un jeune plant",
+        "it": "Sauron prende Minas Ithil e brucia l'Albero Bianco, ma Isildur fugge con un virgulto",
+        "ja": "サウロンがミナス・イシルを奪って白の木を焼くが、イシルドゥアは苗木を携えて逃れる",
+        "ko": "사우론이 미나스 이실을 빼앗고 백색성수를 불태우지만, 이실두르는 묘목을 품고 탈출한다",
+        "pt": "Sauron toma Minas Ithil e queima a Árvore Branca, mas Isildur escapa com uma muda",
+        "ru": "Саурон захватывает Минас Итиль и сжигает Белое Древо, но Исилдур спасается, унося с собой саженец",
+        "tr": "Sauron Minas Ithil'i alır ve Ak Ağaç'ı yakar, ama Isildur bir fidanla kaçmayı başarır",
+        "zh": "索隆攻占米那斯伊希尔，焚毁白树，伊熙尔杜则带着一株树苗逃脱"
+      }
+    },
+    {
+      "when": "SA 3430",
+      "text": {
+        "en": "Elendil and Gil-galad form a league so that Sauron cannot destroy them one by one",
+        "de": "Elendil und Gil-galad schließen einen Bund, damit Sauron sie nicht nacheinander vernichten kann",
+        "es": "Elendil y Gil-galad forman una liga para que Sauron no pueda destruirlos uno a uno",
+        "fr": "Elendil et Gil-galad forment une ligue pour que Sauron ne puisse les détruire l'un après l'autre",
+        "it": "Elendil e Gil-galad stringono una lega perché Sauron non possa distruggerli uno alla volta",
+        "ja": "サウロンに各個に滅ぼされるのを防ぐため、エレンディルとギル＝ガラドが同盟を結ぶ",
+        "ko": "엘렌딜과 길갈라드가 사우론에게 하나씩 무너지지 않으려고 동맹을 맺는다",
+        "pt": "Elendil e Gil-galad formam uma liga para que Sauron não possa destruí-los um a um",
+        "ru": "Элендил и Гил-галад заключают союз, чтобы Саурон не уничтожил их поодиночке",
+        "tr": "Elendil ile Gil-galad, Sauron kendilerini teker teker yok edemesin diye bir ittifak kurar",
+        "zh": "埃兰迪尔与吉尔-加拉德结成联盟，以免被索隆各个击破"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "The Alliance defeats Sauron's army on Dagorlad, the bare plain north of the Black Gate",
+        "de": "Das Bündnis schlägt Saurons Heer auf der Dagorlad, der kahlen Ebene nördlich des Schwarzen Tores",
+        "es": "La Alianza derrota al ejército de Sauron en Dagorlad, la llanura yerma al norte de la Puerta Negra",
+        "fr": "L'Alliance vainc l'armée de Sauron sur Dagorlad, la plaine nue au nord de la Porte Noire",
+        "it": "L'Alleanza sconfigge l'esercito di Sauron a Dagorlad, la piana brulla a nord del Cancello Nero",
+        "ja": "同盟軍が黒門の北に広がる荒涼たる平原ダゴルラドで、サウロンの軍を破る",
+        "ko": "동맹군이 암흑의 성문 북쪽 황량한 평원 다고를라드에서 사우론의 군대를 무찌른다",
+        "pt": "A Aliança derrota o exército de Sauron em Dagorlad, a planície nua ao norte do Portão Negro",
+        "ru": "Союз разбивает войско Саурона на Дагорладе, голой равнине к северу от Чёрных врат",
+        "tr": "İttifak, Kara Kapı'nın kuzeyindeki çıplak ova Dagorlad'da Sauron'un ordusunu yener",
+        "zh": "联盟在黑门以北的荒芜平原达戈拉德击败索隆的大军"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "Elves and Men surround Barad-dûr and begin a siege that lasts seven years",
+        "de": "Elben und Menschen schließen Barad-dûr ein und beginnen eine Belagerung, die sieben Jahre dauert",
+        "es": "Elfos y Hombres rodean Barad-dûr e inician un asedio que dura siete años",
+        "fr": "Elfes et Hommes encerclent Barad-dûr et entament un siège qui dure sept ans",
+        "it": "Elfi e Uomini circondano Barad-dûr e iniziano un assedio che dura sette anni",
+        "ja": "エルフと人間がバラド＝ドゥアを取り囲み、七年に及ぶ攻囲を始める",
+        "ko": "요정과 인간이 바랏두르를 에워싸고 7년에 걸친 공성전을 시작한다",
+        "pt": "Elfos e homens cercam Barad-dûr e dão início a um sítio que dura sete anos",
+        "ru": "Эльфы и люди окружают Барад-дур и начинают осаду, которая продлится семь лет",
+        "tr": "Elfler ve insanlar Barad-dûr'u sarar ve yedi yıl sürecek bir kuşatma başlatır",
+        "zh": "精灵与人类包围巴拉督尔，开始了长达七年的围攻"
+      }
+    },
+    {
+      "when": "SA 3440",
+      "text": {
+        "en": "A stone hurled from the Dark Tower kills Anárion, the brother of Isildur",
+        "de": "Ein vom Dunklen Turm geschleuderter Stein tötet Anárion, den Bruder Isildurs",
+        "es": "Una piedra lanzada desde la Torre Oscura mata a Anárion, hermano de Isildur",
+        "fr": "Une pierre lancée de la Tour Sombre tue Anárion, le frère d'Isildur",
+        "it": "Un masso scagliato dalla Torre Oscura uccide Anárion, fratello di Isildur",
+        "ja": "暗黒の塔から投げ放たれた石が、イシルドゥアの弟アナーリオンの命を奪う",
+        "ko": "암흑의 탑에서 날아온 돌에 이실두르의 동생 아나리온이 목숨을 잃는다",
+        "pt": "Uma pedra lançada da Torre Escura mata Anárion, irmão de Isildur",
+        "ru": "Камень, брошенный из Тёмной башни, убивает Анариона, брата Исилдура",
+        "tr": "Karanlık Kule'den fırlatılan bir taş, Isildur'un kardeşi Anárion'u öldürür",
+        "zh": "邪黑塔中掷出的一块石头击杀了伊熙尔杜的弟弟阿纳瑞安"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Gil-galad and Elendil throw Sauron down on the slopes of Mount Doom and lose their lives",
+        "de": "Gil-galad und Elendil werfen Sauron an den Hängen des Schicksalsbergs nieder und verlieren ihr Leben",
+        "es": "Gil-galad y Elendil derriban a Sauron en las laderas del Monte del Destino y pierden la vida",
+        "fr": "Gil-galad et Elendil terrassent Sauron sur les pentes de la Montagne du Destin et y perdent la vie",
+        "it": "Gil-galad ed Elendil abbattono Sauron sulle pendici del Monte Fato e perdono la vita",
+        "ja": "ギル＝ガラドとエレンディルが滅びの山の山腹でサウロンを倒し、みずからも命を落とす",
+        "ko": "길갈라드와 엘렌딜이 운명의 산 비탈에서 사우론을 쓰러뜨리고 목숨을 잃는다",
+        "pt": "Gil-galad e Elendil derrubam Sauron nas encostas da Montanha da Perdição e perdem a vida",
+        "ru": "Гил-галад и Элендил повергают Саурона на склонах Роковой горы и гибнут сами",
+        "tr": "Gil-galad ile Elendil, Hüküm Dağı'nın yamaçlarında Sauron'u yere serer ve canlarını verir",
+        "zh": "吉尔-加拉德与埃兰迪尔在末日山的山坡上打倒索隆，双双战死"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Isildur cuts the Ring from Sauron's hand and refuses to destroy it in the fire of Mount Doom",
+        "de": "Isildur schneidet den Ring von Saurons Hand und weigert sich, ihn im Feuer des Schicksalsbergs zu vernichten",
+        "es": "Isildur corta el Anillo de la mano de Sauron y se niega a destruirlo en el fuego del Monte del Destino",
+        "fr": "Isildur tranche l'Anneau de la main de Sauron et refuse de le détruire dans le feu de la Montagne du Destin",
+        "it": "Isildur recide l'Anello dalla mano di Sauron e rifiuta di distruggerlo nel fuoco del Monte Fato",
+        "ja": "イシルドゥアがサウロンの手から指輪を切り取るが、滅びの山の火で滅ぼすことを拒む",
+        "ko": "이실두르가 사우론의 손에서 반지를 잘라 내고도 운명의 산 불길에 없애기를 거부한다",
+        "pt": "Isildur corta o Anel da mão de Sauron e se recusa a destruí-lo no fogo da Montanha da Perdição",
+        "ru": "Исилдур срезает Кольцо с руки Саурона и отказывается уничтожить его в огне Роковой горы",
+        "tr": "Isildur Yüzük'ü Sauron'un elinden kesip alır ve onu Hüküm Dağı'nın ateşinde yok etmeyi reddeder",
+        "zh": "伊熙尔杜从索隆手上砍下魔戒，却不肯将它投入末日山的烈火中销毁"
+      }
+    },
+    {
+      "when": "TA 2",
+      "text": {
+        "en": "Orcs shoot Isildur in the Anduin after the Ring slides from his finger",
+        "de": "Orks erschießen Isildur im Anduin, nachdem ihm der Ring vom Finger geglitten ist",
+        "es": "Unos orcos matan a flechazos a Isildur en el Anduin después de que el Anillo se le deslice del dedo",
+        "fr": "Des Orques abattent Isildur de leurs flèches dans l'Anduin après que l'Anneau a glissé de son doigt",
+        "it": "Gli Orchi trafiggono Isildur di frecce nell'Anduin dopo che l'Anello gli è scivolato dal dito",
+        "ja": "指輪が指から抜け落ち、イシルドゥアはアンドゥインの流れの中でオークに射殺される",
+        "ko": "반지가 손가락에서 빠져나간 뒤 이실두르가 안두인강에서 오르크의 화살에 맞는다",
+        "pt": "Orcs matam Isildur a flechadas no Anduin depois que o Anel escorrega de seu dedo",
+        "ru": "Орки убивают Исилдура стрелами в водах Андуина, после того как Кольцо соскальзывает с его пальца",
+        "tr": "Yüzük parmağından kayınca orklar Isildur'u Anduin'de oklarla vurur",
+        "zh": "魔戒从伊熙尔杜的手指上滑脱，奥克随即在安都因河中将他射杀"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "elrond",
+      "occasion": {
+        "en": "to his Council in Rivendell",
+        "de": "zu seinem Rat in Bruchtal",
+        "es": "a su Concilio en Rivendel",
+        "fr": "à son Conseil, à Fondcombe",
+        "it": "al suo Consiglio, a Gran Burrone",
+        "ja": "裂け谷で、みずから開いた会議の一同に",
+        "ko": "깊은골에서 자신이 연 회의의 참석자들에게",
+        "pt": "ao seu Conselho, em Valfenda",
+        "ru": "участникам своего Совета в Ривенделле",
+        "tr": "Ayrıkvadi'de topladığı Divan'a",
+        "zh": "在幽谷，对他召集的会议众人"
+      }
+    }
+  ]
+}

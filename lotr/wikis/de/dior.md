@@ -1,4 +1,4 @@
-![](dior/1.jpg)
+![Dior, König von Doriath, mit Blätterkrone und gezogenem Schwert](dior/1.jpg)
 
 <53>**Dior**, auch bekannt als **Dior Eluchíl**, war der Sohn von Beren Erchamion aus dem Haus Beors und der Prinzessin Lúthien Tinúviel, der Tochter von König Thingol und Melian. Als Thingols einziger Erbe wurde er später der zweite (und letzte) König von Doriath und somit auch der Hochkönig der Sindar. Dior wurde der Schöne genannt und war der erste Halbelb in der Geschichte Mittelerdes, denn sein Vater war vom Geschlecht der Menschen, und seine Mutter war eine Elbenmaid.
 

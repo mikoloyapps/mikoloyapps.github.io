@@ -1,4 +1,4 @@
-![](sting/1.jpg#1354x1108)
+![Bilbon Sacquet tient la lame luisante de Dard (film)](sting/1.jpg#1354x1108)
 
 > *« Je vais te donner un nom... et je t'appellerai Dard. »*
 >> \- Bilbon Sacquet, à son épée, dans la Forêt Noire, dans Le Hobbit
@@ -12,7 +12,7 @@
 
 ## **De Gondolin à la caverne des Trolls**
 
-![](gondolin/1.jpg)
+![Les murs blancs de Gondolin devant les Montagnes Encerclantes](gondolin/1.jpg)
 
 #### Les blanches murailles de Gondolin
 

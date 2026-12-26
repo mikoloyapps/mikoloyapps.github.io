@@ -1,4 +1,4 @@
-![](galadhrim/1.jpg)
+![Haldir ve Galadhrim okçuları Miğfer Dibi'nde, surların üzerinde (film)](galadhrim/1.jpg)
 
 <53>**Galadhrim** (S.: "Ağaçların Halkı"), önceleri Kral Amdír ve Kral Amroth, sonraları ise Galadriel ve Celeborn tarafından yönetilen Lothlórien ormanında yaşayan, Nandorin, Avarin ve Sindarin soylarının karışımından gelen elf halkıydı.
 

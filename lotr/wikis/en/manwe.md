@@ -1,4 +1,4 @@
-![](valinor/2.jpg)
+![The heights of Valinor above the clouds](valinor/2.jpg)
 
 > *"Dear-bought those songs shall be accounted, and yet shall be well-bought."*
 >> \- Manwë, on hearing Fëanor's answer to his herald, in The Silmarillion

@@ -1,4 +1,4 @@
-![](tomBombadil/7.jpg)
+![Goldbeere zieht Tom Bombadil am Bart ins Wasser](tomBombadil/7.jpg)
 
 > *„Lacht und seid fröhlich! Ich bin Goldbeere, Tochter des Flusses.“*
 >> \- Goldbeere zu Frodo in „Die Gefährten“

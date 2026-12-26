@@ -1,0 +1,214 @@
+{
+  "sentence": {
+    "en": "Haldir guarded the northern border of Lothlórien and led the Fellowship in blindfolded, among them the first Dwarf to enter since the time of Durin.",
+    "de": "Haldir bewachte die Nordgrenze Lothlóriens und geleitete die Gemeinschaft, der man die Augen verbunden hatte, ins Land, darunter den ersten Zwerg seit Durins Tagen.",
+    "es": "Haldir guardaba la frontera norte de Lothlórien y condujo a la Comunidad con los ojos vendados; con ella iba el primer enano que entraba allí desde los tiempos de Durin.",
+    "fr": "Gardien de la frontière nord de la Lothlórien, Haldir y fit entrer, les yeux bandés, la Communauté et, avec elle, le premier Nain admis depuis l'époque de Durin.",
+    "it": "Haldir sorvegliava il confine settentrionale di Lothlórien e vi condusse bendata la Compagnia, con il primo Nano a entrarvi dai tempi di Durin.",
+    "ja": "ロスロリアンの北の国境を守るハルディアは、旅の仲間を目隠しのまま国の中へ導いた。その一人は、ドゥリンの時代以来初めてこの地に入るドワーフだった。",
+    "ko": "할디르는 로스로리엔의 북쪽 경계를 지키며 원정대의 눈을 가려 안으로 인도했는데, 그중에는 두린의 시대 이후 처음으로 들어온 난쟁이도 있었다.",
+    "pt": "Haldir guardava a fronteira norte de Lothlórien e conduziu para dentro dela, de olhos vendados, a Sociedade, com o primeiro anão a entrar ali desde o tempo de Durin.",
+    "ru": "Халдир стерёг северную границу Лотлориэна и провёл туда Братство с повязками на глазах; среди путников был и первый гном, вступивший в этот край со времён Дурина.",
+    "tr": "Lothlórien'in kuzey sınırını koruyan Haldir, Kardeşlik'i gözleri bağlı hâlde içeri götürdü; aralarında Durin'in zamanından beri oraya giren ilk cüce de vardı.",
+    "zh": "哈尔迪尔守卫洛丝罗瑞恩的北部边界，曾领着蒙上双眼的魔戒同盟入境，其中的吉姆利是自都林时代以来首个踏入此地的矮人。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Marchwarden of Lórien's northern border",
+        "de": "Grenzwächter an Lóriens Nordgrenze",
+        "es": "Guardián de la Frontera norte de Lórien",
+        "fr": "Gardien des Marches du nord de Lórien",
+        "it": "Guardiano dei Confini nord di Lórien",
+        "ja": "ロリアンの北の国境の守り手",
+        "ko": "로리엔 북쪽 경계의 국경 수호자",
+        "pt": "Guardião da Fronteira norte de Lórien",
+        "ru": "Страж северной границы Лориэна",
+        "tr": "Lórien Sınır Muhafızı, kuzey sınırı",
+        "zh": "罗瑞恩北界的边境守卫"
+      },
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "people",
+      "text": {
+        "en": "Probably a Silvan Elf",
+        "de": "Vermutlich ein Waldelb",
+        "es": "Probablemente, elfo silvano",
+        "fr": "Probablement un Elfe sylvain",
+        "it": "Probabilmente un Elfo Silvano",
+        "ja": "おそらくシルヴァン・エルフ",
+        "ko": "숲요정으로 추정",
+        "pt": "Provavelmente um elfo silvestre",
+        "ru": "Вероятно, лесной эльф",
+        "tr": "Muhtemelen Silvan Elfi",
+        "zh": "可能是西尔凡精灵"
+      },
+      "wiki": "silvanElves"
+    },
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Rúmil and Orophin",
+        "de": "Rúmil und Orophin",
+        "es": "Rúmil y Orophin",
+        "fr": "Rúmil et Orophin",
+        "it": "Rúmil e Orophin",
+        "ja": "ルーミル、オロフィン",
+        "ko": "루밀과 오로핀",
+        "pt": "Rúmil e Orophin",
+        "ru": "Румил и Орофин",
+        "tr": "Rúmil ve Orophin",
+        "zh": "儒米尔和欧洛芬"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Dies at Helm's Deep, in the film only",
+        "de": "Tod in Helms Klamm, nur im Film",
+        "es": "Cae en el Abismo de Helm (solo en cine)",
+        "fr": "Mort au Gouffre de Helm (film seulement)",
+        "it": "Muore al Fosso di Helm, solo nel film",
+        "ja": "ヘルム峡谷で戦死（映画のみ）",
+        "ko": "헬름협곡에서 전사(영화 한정)",
+        "pt": "Morre no Abismo de Helm, só no filme",
+        "ru": "Погиб в Хельмовой Пади (лишь в фильме)",
+        "tr": "Yalnızca filmde, Miğfer Dibi'nde ölür",
+        "zh": "战死于海尔姆深谷（仅限电影）"
+      },
+      "wiki": "battleOfTheHornburg"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Craig Parker",
+        "de": "Craig Parker",
+        "es": "Craig Parker",
+        "fr": "Craig Parker",
+        "it": "Craig Parker",
+        "ja": "クレイグ・パーカー",
+        "ko": "크레이그 파커",
+        "pt": "Craig Parker",
+        "ru": "Крэйг Паркер",
+        "tr": "Craig Parker",
+        "zh": "克雷格·帕克"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Haldir and his fellow guards meet the Fellowship near the Nimrodel, in the eaves of Lórien",
+        "de": "Am Waldrand von Lórien, nahe dem Fluss Nimrodel, treffen Haldir und seine Mitwächter auf die Gemeinschaft",
+        "es": "Haldir y sus compañeros de guardia encuentran a la Comunidad cerca del Nimrodel, en los lindes de Lórien",
+        "fr": "Haldir et ses compagnons de garde rencontrent la Communauté près de la Nimrodel, à l'orée de la Lórien",
+        "it": "Haldir e le altre guardie incontrano la Compagnia presso il Nimrodel, al limitare dei boschi di Lórien",
+        "ja": "ハルディアと仲間の見張りたちが、ロリアンの森の外れ、ニムロデルの近くで旅の仲間に出会う",
+        "ko": "할디르와 동료 파수꾼들이 로리엔 숲 언저리의 님로델 근처에서 원정대와 마주친다",
+        "pt": "Haldir e seus companheiros de guarda encontram a Sociedade perto do Nimrodel, na orla de Lórien",
+        "ru": "Халдир и другие стражи встречают Братство близ Нимродели, на опушке Лориэна",
+        "tr": "Haldir ile muhafız arkadaşları, Lórien ormanının kıyısında, Nimrodel yakınında Kardeşlik'le karşılaşır",
+        "zh": "哈尔迪尔与同伴守卫在罗瑞恩森林边缘、宁姆洛德尔附近遇见魔戒同盟"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Haldir agrees to let Gimli the Dwarf enter Lórien, but only if he goes blindfolded",
+        "de": "Haldir willigt ein, den Zwerg Gimli nach Lórien zu lassen, aber nur mit verbundenen Augen",
+        "es": "Haldir accede a que el enano Gimli entre en Lórien, pero solo con los ojos vendados",
+        "fr": "Haldir accepte de laisser entrer Gimli le Nain en Lórien, mais seulement les yeux bandés",
+        "it": "Haldir accetta di far entrare a Lórien il Nano Gimli, ma solo se bendato",
+        "ja": "ハルディアが、目隠しをすることを条件に、ドワーフのギムリがロリアンに入るのを認める",
+        "ko": "할디르가 눈을 가린다는 조건으로 난쟁이 김리의 로리엔 출입을 허락한다",
+        "pt": "Haldir aceita que o anão Gimli entre em Lórien, mas só de olhos vendados",
+        "ru": "Халдир соглашается пропустить гнома Гимли в Лориэн, но только с завязанными глазами",
+        "tr": "Haldir, cüce Gimli'nin Lórien'e girmesine ancak gözlerinin bağlanması şartıyla razı olur",
+        "zh": "哈尔迪尔同意让矮人吉姆利进入罗瑞恩，条件是他必须蒙眼而行"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "At night Haldir sees a strange creature at the foot of his tree, which Frodo guesses to be Gollum",
+        "de": "Nachts sieht Haldir am Fuß seines Baumes ein seltsames Geschöpf, in dem Frodo Gollum vermutet",
+        "es": "De noche, Haldir ve al pie de su árbol una extraña criatura; Frodo sospecha que es Gollum",
+        "fr": "La nuit, Haldir aperçoit au pied de son arbre une étrange créature, en qui Frodon devine Gollum",
+        "it": "Di notte Haldir vede ai piedi del suo albero una strana creatura, che Frodo intuisce essere Gollum",
+        "ja": "夜、ハルディアが自分のいる木の根元に怪しい生きものを見かけ、フロドはゴクリだろうと察する",
+        "ko": "밤에 할디르가 자기 나무 밑에서 기이한 생명체를 보고, 프로도는 그것이 골룸이라고 짐작한다",
+        "pt": "À noite, Haldir vê ao pé de sua árvore uma estranha criatura, que Frodo supõe ser Gollum",
+        "ru": "Ночью Халдир замечает у подножия своего дерева странное существо; Фродо догадывается, что это Голлум",
+        "tr": "Haldir gece ağacının dibinde tuhaf bir yaratık görür; Frodo bunun Gollum olduğunu tahmin eder",
+        "zh": "夜里，哈尔迪尔看见树下有个古怪的生物，弗罗多猜那是咕噜"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gimli objects, so Aragorn has the whole Fellowship go blindfolded as Haldir leads them on",
+        "de": "Gimli protestiert, und so lässt Aragorn die ganze Gemeinschaft Haldir mit verbundenen Augen folgen",
+        "es": "Gimli protesta, y Aragorn decide que toda la Comunidad siga a Haldir con los ojos vendados",
+        "fr": "Gimli proteste : Aragorn décide que toute la Communauté suivra Haldir les yeux bandés",
+        "it": "Gimli protesta, e Aragorn decide che tutta la Compagnia prosegua bendata sotto la guida di Haldir",
+        "ja": "ギムリが反発したため、アラゴルンが旅の仲間全員に目隠しをさせ、ハルディアが一行を先へ導く",
+        "ko": "김리가 반발하자 아라고른이 원정대 모두 눈을 가리게 하고, 할디르가 일행을 이끌고 나아간다",
+        "pt": "Gimli protesta, e Aragorn faz toda a Sociedade seguir Haldir de olhos vendados",
+        "ru": "Гимли возмущён, и по решению Арагорна Халдир ведёт дальше с завязанными глазами всё Братство",
+        "tr": "Gimli karşı çıkınca Aragorn bütün Kardeşlik'in gözlerini bağlatır; Haldir onları böyle götürür",
+        "zh": "吉姆利不肯独自蒙眼，阿拉贡便让魔戒同盟全体蒙上双眼，由哈尔迪尔领路前行"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Haldir apologizes to Gimli and welcomes him as the first Dwarf in Lórien since the time of Durin",
+        "de": "Haldir entschuldigt sich bei Gimli und heißt ihn als ersten Zwerg in Lórien seit Durins Tagen willkommen",
+        "es": "Haldir se disculpa con Gimli y lo recibe como el primer enano en Lórien desde los tiempos de Durin",
+        "fr": "Haldir s'excuse auprès de Gimli et salue en lui le premier Nain venu en Lórien depuis l'époque de Durin",
+        "it": "Haldir si scusa con Gimli e lo accoglie come primo Nano a Lórien dai tempi di Durin",
+        "ja": "ハルディアがギムリに詫び、ドゥリンの時代以来初めてロリアンに入ったドワーフとして歓迎する",
+        "ko": "할디르가 김리에게 사과하고, 두린의 시대 이후 로리엔에 온 첫 난쟁이로 그를 환영한다",
+        "pt": "Haldir pede desculpas a Gimli e o saúda como o primeiro anão em Lórien desde o tempo de Durin",
+        "ru": "Халдир просит у Гимли прощения и приветствует его как первого гнома в Лориэне со времён Дурина",
+        "tr": "Haldir, Gimli'den özür diler ve onu Durin'in zamanından beri Lórien'e gelen ilk cüce olarak karşılar",
+        "zh": "哈尔迪尔向吉姆利致歉，欢迎他成为自都林时代以来首个进入罗瑞恩的矮人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Haldir brings the Fellowship to Caras Galadhon and goes back to guard the northern borders",
+        "de": "Haldir bringt die Gemeinschaft nach Caras Galadhon und kehrt zur Wacht an die Nordgrenze zurück",
+        "es": "Haldir lleva a la Comunidad a Caras Galadhon y vuelve a guardar las fronteras del norte",
+        "fr": "Haldir conduit la Communauté à Caras Galadhon, puis repart garder les frontières du nord",
+        "it": "Haldir accompagna la Compagnia a Caras Galadhon e torna a sorvegliare i confini settentrionali",
+        "ja": "ハルディアが旅の仲間をカラス・ガラゾンに送り届け、北の国境の守りに戻る",
+        "ko": "할디르가 원정대를 카라스 갈라돈까지 데려다주고 북쪽 경계를 지키러 돌아간다",
+        "pt": "Haldir leva a Sociedade a Caras Galadhon e volta a guardar as fronteiras do norte",
+        "ru": "Халдир приводит Братство в Карас Галадон и возвращается охранять северные границы",
+        "tr": "Haldir, Kardeşlik'i Caras Galadhon'a getirir ve kuzey sınırlarını korumaya döner",
+        "zh": "哈尔迪尔把魔戒同盟带到卡拉斯加拉松，随后返回北部边界继续守卫"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Haldir returns to guide the departing Fellowship to the boats on the Silverlode",
+        "de": "Haldir kehrt wieder und geleitet die scheidende Gemeinschaft zu den Booten am Silberlauf",
+        "es": "Haldir regresa para guiar a la Comunidad, que ya parte, hasta las barcas del Cauce de Plata",
+        "fr": "Haldir revient guider la Communauté, sur le départ, jusqu'aux barques du Cours d'Argent",
+        "it": "Haldir ritorna per guidare la Compagnia in partenza fino alle barche sull'Argentaroggia",
+        "ja": "ハルディアが再び戻り、出発する旅の仲間を銀筋川の舟まで案内する",
+        "ko": "할디르가 다시 돌아와, 길을 떠나는 원정대를 은물길강의 배까지 안내한다",
+        "pt": "Haldir retorna para guiar a Sociedade, de partida, até os barcos no Veio de Prata",
+        "ru": "Халдир возвращается, чтобы проводить уходящее Братство к лодкам на Серебрянке",
+        "tr": "Haldir, ayrılan Kardeşlik'e Gümüşdamarı'ndaki teknelere kadar kılavuzluk etmek üzere geri döner",
+        "zh": "哈尔迪尔归来，为即将离去的魔戒同盟引路，前往银脉河上的登船处"
+      }
+    }
+  ]
+}

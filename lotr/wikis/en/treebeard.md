@@ -1,4 +1,4 @@
-![](treebeard/1.jpg)
+![Treebeard in Isengard (film)](treebeard/1.jpg)
 
 > *"Nobody cares for the woods as I care for them, not even Elves nowadays."*
 >> \- Treebeard, to Merry and Pippin in Fangorn Forest, in The Two Towers
@@ -71,7 +71,7 @@
 
 <53>Treebeard is at least fourteen feet tall, with a long head, almost no neck and seven toes on each foot. A grey beard hangs from his face, twiggy at the roots and mossy at the tips. Whether the green and grey covering of his body is clothing or bark, the hobbits cannot tell. What Pippin never forgets are the eyes, brown with a green gleam, in which an immense store of memory lies beneath a surface alive to the present moment.
 
-![](treebeard/7.jpg)
+![Treebeard with a hobbit among his branches (film)](treebeard/7.jpg)
 
 #### Treebeard's deep eyes and mossy beard
 

@@ -1,4 +1,4 @@
-![](battleOfAzanulbizar/1.jpg)
+![Un enano, hacha en alto, desafía a los orcos ante una gran puerta enana](battleOfAzanulbizar/1.jpg)
 
 > *"Si esto es una victoria, nuestras manos son demasiado pequeñas para sostenerla."*
 >> \- Los Enanos, a Thráin tras la batalla, en El retorno del Rey, Apéndice A

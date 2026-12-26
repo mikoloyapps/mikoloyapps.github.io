@@ -1,4 +1,4 @@
-![](gondor/12.jpg)
+![Gandalf cavalga Scadufax pelos campos rumo a Minas Tirith (filme)](gondor/12.jpg)
 
 > *"Não deixarei a Cidade Branca cair, nem nosso povo fracassar."*
 >> \- Aragorn, a Boromir, que está morrendo, em A Sociedade do Anel (filme)

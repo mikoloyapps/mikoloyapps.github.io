@@ -1,4 +1,4 @@
-![](tuor/1.jpg)
+![Ulmo steigt vor Tuor am Strand von Vinyamar aus dem stürmischen Meer](tuor/1.jpg)
 
 > *„aus dir und aus mir soll ein neuer Stern aufgehen“*
 >> \- Huor, Tuors Vater, zu König Turgon von Gondolin, im „Silmarillion“

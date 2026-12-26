@@ -1,4 +1,4 @@
-![](rumilOfTirion/1.jpg)
+![Rúmil writes with a quill beneath a tree under the stars](rumilOfTirion/1.jpg)
 
 <53>**Rúmil** was a knowledgeable loremaster of the Ñoldor living in the city of Tirion, in Valinor.
 

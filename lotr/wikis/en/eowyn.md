@@ -1,4 +1,4 @@
-![](eowyn/1.jpg)
+![Éowyn smiling, with a golden flower circlet in her hair (film)](eowyn/1.jpg)
 
 > *"But no living man am I! You look upon a woman."*
 >> \- Éowyn, to the Witch-king on the Pelennor Fields, in The Return of the King

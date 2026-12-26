@@ -1,0 +1,171 @@
+{
+  "sentence": {
+    "en": "Elrond's brother Elros chose the fate of Men: he became the first King of Númenor, ruled for 410 years and founded the line that led to Aragorn.",
+    "de": "Elronds Bruder Elros wählte das Schicksal der Menschen: Er wurde der erste König von Númenor, herrschte 410 Jahre und begründete das Geschlecht, aus dem Aragorn hervorging.",
+    "es": "Elros, hermano de Elrond, eligió el destino de los Hombres: fue el primer Rey de Númenor, gobernó durante 410 años y fundó el linaje que llegaría hasta Aragorn.",
+    "fr": "Elros, frère d'Elrond, choisit le destin des Hommes : il devint le premier Roi de Númenor, régna 410 ans et fonda la lignée qui mena à Aragorn.",
+    "it": "Elros, fratello di Elrond, scelse il Fato degli Uomini: divenne il primo Re di Númenor, regnò per 410 anni e fondò la stirpe da cui sarebbe disceso Aragorn.",
+    "ja": "エルロンドの兄弟エルロスは人間の運命を選び、ヌーメノールの初代の王となった。410年にわたって国を治め、のちのアラゴルンへと連なる王統を開いた。",
+    "ko": "엘론드의 형제 엘로스는 인간의 운명을 택해 누메노르의 초대 왕이 되었고, 410년 동안 다스리며 아라고른까지 이어지는 왕가를 열었다.",
+    "pt": "Irmão de Elrond, Elros escolheu o destino dos homens: tornou-se o primeiro Rei de Númenor, reinou por 410 anos e fundou a linhagem que levaria a Aragorn.",
+    "ru": "Элрос, брат Элронда, избрал удел людей: он стал первым Королём Нуменора, правил 410 лет и положил начало роду, из которого вышел Арагорн.",
+    "tr": "Elrond'un kardeşi Elros insanların kaderini seçti: İlk Númenor Kralı oldu, 410 yıl hüküm sürdü ve Aragorn'a uzanan soyu kurdu.",
+    "zh": "埃尔隆德的兄弟埃尔洛斯选择了人类的命运：他成为努门诺尔的首位国王，在位410年，开创的王族血脉一直传到阿拉贡。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "First King of Númenor",
+        "de": "Erster König von Númenor",
+        "es": "Primer Rey de Númenor",
+        "fr": "Premier Roi de Númenor",
+        "it": "Primo Re di Númenor",
+        "ja": "ヌーメノールの初代の王",
+        "ko": "누메노르의 초대 왕",
+        "pt": "Primeiro Rei de Númenor",
+        "ru": "Первый Король Нуменора",
+        "tr": "İlk Númenor Kralı",
+        "zh": "努门诺尔首位国王"
+      },
+      "wiki": "numenor"
+    },
+    {
+      "label": "brother",
+      "wiki": "elrond"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Eärendil and Elwing",
+        "de": "Earendil und Elwing",
+        "es": "Eärendil y Elwing",
+        "fr": "Eärendil et Elwing",
+        "it": "Eärendil e Elwing",
+        "ja": "エアレンディルとエルウィング",
+        "ko": "에아렌딜과 엘윙",
+        "pt": "Eärendil e Elwing",
+        "ru": "Эарендиль и Эльвинг",
+        "tr": "Eärendil ve Elwing",
+        "zh": "埃雅仁迪尔与埃尔汶"
+      },
+      "wiki": "earendil"
+    },
+    {
+      "label": "reigned",
+      "when": "SA 32-442"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Chose to be a Man and died aged 500",
+        "de": "Wählte das Menschsein, starb mit 500",
+        "es": "Eligió ser Hombre y murió a los 500 años",
+        "fr": "Devenu Homme par choix, mort à 500 ans",
+        "it": "Scelse di essere Uomo e morì a 500 anni",
+        "ja": "人間となることを選び500歳で死去",
+        "ko": "인간의 길을 택해 500세에 사망",
+        "pt": "Escolheu ser homem; morreu aos 500 anos",
+        "ru": "Избрал удел людей и умер в 500 лет",
+        "tr": "İnsan olmayı seçti, 500 yaşında öldü",
+        "zh": "选择成为人类，500岁时辞世"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 532",
+      "text": {
+        "en": "Elros is born in the havens of Arvernien, a son of Eärendil and Elwing",
+        "de": "Elros wird an den Anfurten von Arvernien als Sohn von Earendil und Elwing geboren",
+        "es": "Elros, hijo de Eärendil y Elwing, nace en los puertos de Arvernien",
+        "fr": "Elros, fils d'Eärendil et d'Elwing, naît aux havres d'Arvernien",
+        "it": "Elros, figlio di Eärendil e Elwing, nasce nei Porti di Arvernien",
+        "ja": "エルロスが、エアレンディルとエルウィングの子としてアルヴェルニエンの港に生まれる",
+        "ko": "엘로스가 아르베르니엔의 항구에서 에아렌딜과 엘윙의 아들로 태어난다",
+        "pt": "Elros, filho de Eärendil e Elwing, nasce nos Portos de Arvernien",
+        "ru": "В Гаванях Арверниэна рождается Элрос, сын Эарендиля и Эльвинг",
+        "tr": "Eärendil ile Elwing'in oğlu Elros, Arvernien limanlarında doğar",
+        "zh": "埃雅仁迪尔与埃尔汶之子埃尔洛斯在阿维尼恩的海港出生"
+      }
+    },
+    {
+      "when": "FA 538",
+      "text": {
+        "en": "The Sons of Fëanor attack the havens, and Maglor and Maedhros take Elros and Elrond captive",
+        "de": "Die Söhne Feanors greifen die Anfurten an; Maglor und Maedhros nehmen Elros und Elrond gefangen",
+        "es": "Los Hijos de Fëanor atacan los puertos, y Maglor y Maedhros se llevan cautivos a Elros y Elrond",
+        "fr": "Les Fils de Fëanor attaquent les havres ; Maglor et Maedhros font prisonniers Elros et Elrond",
+        "it": "I Figli di Fëanor attaccano i Porti, e Maglor e Maedhros fanno prigionieri Elros e Elrond",
+        "ja": "フェアノールの息子たちが港を襲い、マグロールとマイズロスがエルロスとエルロンドを捕らえる",
+        "ko": "페아노르의 아들들이 항구를 습격하고, 마글로르와 마에드로스가 엘로스와 엘론드를 사로잡는다",
+        "pt": "Os Filhos de Fëanor atacam os Portos, e Maglor e Maedhros levam Elros e Elrond como cativos",
+        "ru": "Сыновья Феанора нападают на Гавани, а Маглор и Маэдрос берут в плен Элроса и Элронда",
+        "tr": "Fëanor'un Oğulları limanlara saldırır; Maglor ve Maedhros, Elros ile Elrond'u tutsak alır",
+        "zh": "费艾诺众子袭击海港，玛格洛尔与迈兹洛斯俘走埃尔洛斯与埃尔隆德"
+      }
+    },
+    {
+      "text": {
+        "en": "Maglor takes pity on Elros and Elrond and raises them with love",
+        "de": "Maglor erbarmt sich der Brüder Elros und Elrond und zieht sie liebevoll auf",
+        "es": "Maglor se apiada de Elros y Elrond y los cría con amor",
+        "fr": "Maglor prend Elros et Elrond en pitié et les élève avec amour",
+        "it": "Maglor prova pietà per Elros e Elrond e li cresce con amore",
+        "ja": "マグロールがエルロスとエルロンドを哀れみ、愛情をこめて育てる",
+        "ko": "마글로르가 엘로스와 엘론드를 가엾게 여겨 사랑으로 기른다",
+        "pt": "Maglor se compadece de Elros e Elrond e os cria com amor",
+        "ru": "Маглор проникается жалостью к Элросу и Элронду и с любовью растит их",
+        "tr": "Maglor, Elros ile Elrond'a acır ve onları sevgiyle büyütür",
+        "zh": "玛格洛尔怜悯埃尔洛斯与埃尔隆德，满怀慈爱地将他们抚养长大"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar let the brothers choose their kindred, and Elros chooses to belong to Men",
+        "de": "Die Valar stellen den Brüdern frei, zu welchem Volk sie gehören, und Elros wählt die Menschen",
+        "es": "Los Valar permiten a los hermanos elegir su linaje, y Elros decide pertenecer a los Hombres",
+        "fr": "Les Valar laissent les deux frères choisir leur peuple, et Elros choisit d'appartenir aux Hommes",
+        "it": "I Valar lasciano che i fratelli scelgano la propria stirpe, e Elros sceglie di appartenere agli Uomini",
+        "ja": "ヴァラールが兄弟に属する種族を選ばせ、エルロスは人間となることを選ぶ",
+        "ko": "발라들이 형제에게 어느 종족에 속할지 고르게 하고, 엘로스는 인간을 택한다",
+        "pt": "Os Valar deixam que os irmãos escolham sua gente, e Elros escolhe pertencer aos homens",
+        "ru": "Валар позволяют братьям выбрать, к какому народу принадлежать, и Элрос выбирает людей",
+        "tr": "Valar, kardeşlere hangi soydan olacaklarını seçme hakkı tanır; Elros insanlardan olmayı seçer",
+        "zh": "维拉让兄弟二人自行选择归属的种族，埃尔洛斯选择归于人类"
+      }
+    },
+    {
+      "when": "SA 32",
+      "text": {
+        "en": "Elros takes the throne of Númenor in Armenelos at the age of 90, as Tar-Minyatur",
+        "de": "Elros besteigt mit 90 Jahren in Armenelos als Tar-Minyatur den Thron von Númenor",
+        "es": "Elros asciende al trono de Númenor en Armenelos a los 90 años, con el nombre de Tar-Minyatur",
+        "fr": "Elros monte sur le trône de Númenor à Armenelos, à l'âge de 90 ans, sous le nom de Tar-Minyatur",
+        "it": "A 90 anni Elros sale al trono di Númenor ad Armenelos con il nome di Tar-Minyatur",
+        "ja": "エルロスが90歳でアルメネロスでヌーメノールの王座に就き、タル＝ミンヤトゥアを名乗る",
+        "ko": "엘로스가 90세에 아르메넬로스에서 타르미냐투르라는 이름으로 누메노르의 왕위에 오른다",
+        "pt": "Elros assume o trono de Númenor em Armenelos, aos 90 anos, com o nome de Tar-Minyatur",
+        "ru": "В возрасте 90 лет Элрос восходит в Арменелосе на престол Нуменора под именем Тар-Миньятур",
+        "tr": "Elros, 90 yaşında Armenelos'ta Tar-Minyatur adıyla Númenor tahtına çıkar",
+        "zh": "90岁的埃尔洛斯在阿美尼洛斯登上努门诺尔王位，王号塔尔-明雅图尔"
+      }
+    },
+    {
+      "when": "SA 442",
+      "text": {
+        "en": "Elros dies after ruling Númenor for 410 years",
+        "de": "Elros stirbt nach 410 Jahren Herrschaft über Númenor",
+        "es": "Elros muere tras gobernar Númenor durante 410 años",
+        "fr": "Elros meurt après avoir régné 410 ans sur Númenor",
+        "it": "Elros muore dopo aver regnato su Númenor per 410 anni",
+        "ja": "エルロスが、410年にわたるヌーメノールの統治の末に世を去る",
+        "ko": "엘로스가 410년 동안 누메노르를 다스린 끝에 세상을 떠난다",
+        "pt": "Elros morre depois de governar Númenor por 410 anos",
+        "ru": "Элрос умирает после 410 лет правления Нуменором",
+        "tr": "Elros, Númenor'da 410 yıl hüküm sürdükten sonra ölür",
+        "zh": "埃尔洛斯统治努门诺尔410年后辞世"
+      }
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "sentence": {
+    "en": "Elendil led nine ships out of the drowning of Númenor, founded Arnor and Gondor with his sons, and died bringing Sauron down on the slopes of Mount Doom.",
+    "de": "Elendil führte neun Schiffe aus dem Untergang von Númenor, gründete mit seinen Söhnen Arnor und Gondor und fiel, als er Sauron an den Hängen des Schicksalsbergs niederwarf.",
+    "es": "Elendil salvó nueve naves del hundimiento de Númenor, fundó Arnor y Gondor con sus hijos y murió al derribar a Sauron en las laderas del Monte del Destino.",
+    "fr": "Elendil sauva neuf navires de l'engloutissement de Númenor, fonda l'Arnor et le Gondor avec ses fils, et mourut en terrassant Sauron sur les pentes de la Montagne du Destin.",
+    "it": "Elendil guidò nove navi in salvo dall'inabissamento di Númenor, fondò Arnor e Gondor con i figli e morì abbattendo Sauron sulle pendici del Monte Fato.",
+    "ja": "エレンディルは九隻の船を率いて海に沈むヌーメノールを逃れ、息子たちとともにアルノールとゴンドールを建国し、滅びの山の斜面でサウロンを倒して自らも命を落とした。",
+    "ko": "엘렌딜은 배 아홉 척을 이끌고 가라앉는 누메노르를 탈출해 두 아들과 함께 아르노르와 곤도르를 세웠으며, 운명의 산 비탈에서 사우론을 쓰러뜨리고 목숨을 잃었다.",
+    "pt": "Elendil conduziu nove navios para longe de Númenor, tragada pelo mar, fundou Arnor e Gondor com os filhos e morreu ao derrubar Sauron nas encostas da Montanha da Perdição.",
+    "ru": "Элендил увёл девять кораблей из тонущего Нуменора, вместе с сыновьями основал Арнор и Гондор и погиб, повергнув Саурона на склонах Роковой горы.",
+    "tr": "Elendil, sulara gömülen Númenor'dan dokuz gemiyi çıkardı, oğullarıyla birlikte Arnor ve Gondor'u kurdu ve Hüküm Dağı'nın yamaçlarında Sauron'u devirirken can verdi.",
+    "zh": "埃兰迪尔率九艘船逃出沉没的努门诺尔，与两个儿子共建阿尔诺和刚铎，最终在末日山的山坡上击倒索隆，自己也力战身亡。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "First High King of Arnor and Gondor",
+        "de": "Erster Hochkönig von Arnor und Gondor",
+        "es": "Primer Rey Supremo de Arnor y Gondor",
+        "fr": "Premier Haut Roi d'Arnor et du Gondor",
+        "it": "Primo Re Supremo di Arnor e Gondor",
+        "ja": "アルノールとゴンドールの初代上級王",
+        "ko": "아르노르와 곤도르의 초대 대왕",
+        "pt": "Primeiro Alto Rei de Arnor e Gondor",
+        "ru": "Первый Верховный король Арнора и Гондора",
+        "tr": "Arnor ve Gondor'un ilk Yüce Kralı",
+        "zh": "阿尔诺与刚铎的首任至高王"
+      }
+    },
+    {
+      "label": "father",
+      "text": {
+        "en": "Amandil, Lord of Andúnië in Númenor",
+        "de": "Amandil, Fürst von Andúnie in Númenor",
+        "es": "Amandil, Señor de Andúnië en Númenor",
+        "fr": "Amandil, Seigneur d'Andúnië à Númenor",
+        "it": "Amandil, Signore di Andúnië a Númenor",
+        "ja": "アマンディル、アンドゥーニエの領主",
+        "ko": "누메노르 안두니에의 영주 아만딜",
+        "pt": "Amandil, Senhor de Andúnië, em Númenor",
+        "ru": "Амандил, Владыка Андуниэ в Нуменоре",
+        "tr": "Númenor'da Andúnië Efendisi Amandil",
+        "zh": "努门诺尔的安督尼依亲王阿门迪尔"
+      }
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Isildur and Anárion",
+        "de": "Isildur und Anárion",
+        "es": "Isildur y Anárion",
+        "fr": "Isildur et Anárion",
+        "it": "Isildur e Anárion",
+        "ja": "イシルドゥアとアナーリオン",
+        "ko": "이실두르와 아나리온",
+        "pt": "Isildur e Anárion",
+        "ru": "Исилдур и Анарион",
+        "tr": "Isildur ve Anárion",
+        "zh": "伊熙尔杜和阿纳瑞安"
+      },
+      "wiki": "isildur"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Narsil, later reforged as Andúril",
+        "de": "Narsil, später erneuert als Andúril",
+        "es": "Narsil, más tarde reforjada como Andúril",
+        "fr": "Narsil, plus tard reforgée en Andúril",
+        "it": "Narsil, poi riforgiata come Andúril",
+        "ja": "ナルシル（のちアンドゥリルに再鍛造）",
+        "ko": "나르실(훗날 안두릴로 재련)",
+        "pt": "Narsil, depois reforjada como Andúril",
+        "ru": "Нарсил, позже перекованный в Андуриль",
+        "tr": "Narsil (yeniden dövülünce Andúril)",
+        "zh": "纳熙尔，后重铸为安督利尔"
+      },
+      "wiki": "anduril"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Fell while overthrowing Sauron",
+        "de": "Gefallen beim Sieg über Sauron",
+        "es": "Cayó al derrotar a Sauron",
+        "fr": "Tombé en terrassant Sauron",
+        "it": "Cadde nell'abbattere Sauron",
+        "ja": "サウロンを倒すも自らは討ち死に",
+        "ko": "사우론을 쓰러뜨리고 전사",
+        "pt": "Morreu ao derrubar Sauron",
+        "ru": "Пал, повергнув Саурона",
+        "tr": "Sauron'u devirirken can verdi",
+        "zh": "击倒索隆时阵亡"
+      },
+      "wiki": "sauron"
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Númenor sinks beneath the sea, and a storm flings Elendil's nine ships towards Middle-earth",
+        "de": "Númenor versinkt im Meer, und ein Sturm schleudert Elendils neun Schiffe auf Mittelerde zu",
+        "es": "Númenor se hunde en el mar, y una tempestad arroja las nueve naves de Elendil hacia la Tierra Media",
+        "fr": "Númenor s'abîme dans la mer, et une tempête jette les neuf navires d'Elendil vers la Terre du Milieu",
+        "it": "Númenor sprofonda nel mare, e una tempesta scaglia le nove navi di Elendil verso la Terra di Mezzo",
+        "ja": "ヌーメノールが海に沈み、嵐がエレンディルの九隻の船を中つ国へと吹き流す",
+        "ko": "누메노르가 바다 밑으로 가라앉고, 폭풍이 엘렌딜의 배 아홉 척을 가운데땅으로 날려 보낸다",
+        "pt": "Númenor afunda no mar, e uma tempestade arremessa os nove navios de Elendil rumo à Terra-média",
+        "ru": "Нуменор уходит под воду, и буря несёт девять кораблей Элендила к берегам Средиземья",
+        "tr": "Númenor denize gömülür, fırtına Elendil'in dokuz gemisini Orta Dünya'ya doğru savurur",
+        "zh": "努门诺尔沉入大海，风暴将埃兰迪尔的九艘船抛向中洲"
+      }
+    },
+    {
+      "when": "SA 3320",
+      "text": {
+        "en": "Elendil founds Arnor in the north, and his sons Isildur and Anárion establish Gondor in the south",
+        "de": "Elendil gründet Arnor im Norden, seine Söhne Isildur und Anárion errichten Gondor im Süden",
+        "es": "Elendil funda Arnor en el norte, y sus hijos Isildur y Anárion establecen Gondor en el sur",
+        "fr": "Elendil fonde l'Arnor au nord, et ses fils Isildur et Anárion établissent le Gondor au sud",
+        "it": "Elendil fonda Arnor a nord, e i suoi figli Isildur e Anárion danno vita a Gondor a sud",
+        "ja": "エレンディルは北方にアルノールを建て、息子イシルドゥアとアナーリオンは南方にゴンドールを興す",
+        "ko": "엘렌딜이 북쪽에 아르노르를, 두 아들 이실두르와 아나리온이 남쪽에 곤도르를 세운다",
+        "pt": "Elendil funda Arnor no norte, e seus filhos Isildur e Anárion estabelecem Gondor no sul",
+        "ru": "Элендил основывает Арнор на севере, а его сыновья Исилдур и Анарион — Гондор на юге",
+        "tr": "Elendil kuzeyde Arnor'u, oğulları Isildur ile Anárion da güneyde Gondor'u kurar",
+        "zh": "埃兰迪尔在北方建立阿尔诺，其子伊熙尔杜和阿纳瑞安在南方建立刚铎"
+      }
+    },
+    {
+      "when": "SA 3429",
+      "text": {
+        "en": "Sauron seizes Minas Ithil, and Isildur sails north to his father Elendil",
+        "de": "Sauron erobert Minas Ithil, und Isildur segelt nach Norden zu seinem Vater Elendil",
+        "es": "Sauron toma Minas Ithil, e Isildur navega al norte en busca de su padre, Elendil",
+        "fr": "Sauron s'empare de Minas Ithil, et Isildur fait voile vers le nord pour rejoindre son père Elendil",
+        "it": "Sauron conquista Minas Ithil, e Isildur fa vela verso nord per raggiungere il padre Elendil",
+        "ja": "サウロンがミナス・イシルを奪い、イシルドゥアは父エレンディルのもとへと北に船出する",
+        "ko": "사우론이 미나스 이실을 점령하자 이실두르가 배를 타고 북쪽의 아버지 엘렌딜에게 간다",
+        "pt": "Sauron toma Minas Ithil, e Isildur navega para o norte ao encontro do pai, Elendil",
+        "ru": "Саурон захватывает Минас Итиль, и Исилдур отплывает на север, к своему отцу Элендилу",
+        "tr": "Sauron Minas Ithil'i ele geçirir, Isildur deniz yoluyla kuzeye, babası Elendil'in yanına gider",
+        "zh": "索隆攻占米那斯伊希尔，伊熙尔杜乘船北上，投奔父亲埃兰迪尔"
+      }
+    },
+    {
+      "when": "SA 3430",
+      "text": {
+        "en": "Elendil and Gil-galad join forces against Sauron in the Last Alliance",
+        "de": "Elendil und Gil-galad schließen sich im Letzten Bündnis gegen Sauron zusammen",
+        "es": "Elendil y Gil-galad unen sus fuerzas contra Sauron en la Última Alianza",
+        "fr": "Elendil et Gil-galad s'unissent contre Sauron dans la Dernière Alliance",
+        "it": "Elendil e Gil-galad uniscono le forze contro Sauron nell'Ultima Alleanza",
+        "ja": "エレンディルとギル＝ガラドは最後の同盟を結び、力を合わせてサウロンに立ち向かう",
+        "ko": "엘렌딜과 길갈라드가 최후의 동맹을 맺고 사우론에 맞서 힘을 합친다",
+        "pt": "Elendil e Gil-galad unem forças contra Sauron na Última Aliança",
+        "ru": "Элендил и Гил-галад объединяют силы против Саурона в Последнем союзе",
+        "tr": "Elendil ile Gil-galad, Sauron'a karşı Son İttifak'ta güçlerini birleştirir",
+        "zh": "埃兰迪尔与吉尔-加拉德结成最后联盟，合力对抗索隆"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "Elendil and Gil-galad win the battle of Dagorlad and lay siege to Barad-dûr",
+        "de": "Elendil und Gil-galad siegen in der Schlacht auf der Dagorlad und belagern Barad-dûr",
+        "es": "Elendil y Gil-galad vencen en la Batalla de Dagorlad y ponen sitio a Barad-dûr",
+        "fr": "Elendil et Gil-galad remportent la Bataille de Dagorlad et mettent le siège devant Barad-dûr",
+        "it": "Elendil e Gil-galad vincono la Battaglia di Dagorlad e cingono d'assedio Barad-dûr",
+        "ja": "エレンディルとギル＝ガラドはダゴルラドの合戦に勝利し、バラド＝ドゥアを包囲する",
+        "ko": "엘렌딜과 길갈라드가 다고를라드 전투에서 승리하고 바랏두르를 포위한다",
+        "pt": "Elendil e Gil-galad vencem a Batalha de Dagorlad e sitiam Barad-dûr",
+        "ru": "Элендил и Гил-галад побеждают в Битве на Дагорладе и осаждают Барад-дур",
+        "tr": "Elendil ile Gil-galad, Dagorlad Savaşı'nı kazanır ve Barad-dûr'u kuşatır",
+        "zh": "埃兰迪尔与吉尔-加拉德赢得达戈拉德之战，进而围攻巴拉督尔"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Elendil and Gil-galad throw Sauron down on Mount Doom, and both lose their lives",
+        "de": "Elendil und Gil-galad werfen Sauron am Schicksalsberg nieder und verlieren beide ihr Leben",
+        "es": "Elendil y Gil-galad derriban a Sauron en el Monte del Destino, y ambos pierden la vida",
+        "fr": "Elendil et Gil-galad terrassent Sauron sur la Montagne du Destin et y perdent tous deux la vie",
+        "it": "Elendil e Gil-galad abbattono Sauron sul Monte Fato, ed entrambi perdono la vita",
+        "ja": "エレンディルとギル＝ガラドは滅びの山でサウロンを打ち倒すが、ともに命を落とす",
+        "ko": "엘렌딜과 길갈라드가 운명의 산에서 사우론을 쓰러뜨리고 둘 다 목숨을 잃는다",
+        "pt": "Elendil e Gil-galad derrubam Sauron na Montanha da Perdição, e ambos perdem a vida",
+        "ru": "Элендил и Гил-галад повергают Саурона на Роковой горе, но оба гибнут",
+        "tr": "Elendil ile Gil-galad, Hüküm Dağı'nda Sauron'u yere serer, ama ikisi de canından olur",
+        "zh": "埃兰迪尔与吉尔-加拉德在末日山击倒索隆，双双殒命"
+      }
+    },
+    {
+      "text": {
+        "en": "Isildur buries Elendil in secret on a wooded hill in the middle of Gondor",
+        "de": "Isildur bestattet Elendil heimlich auf einem bewaldeten Hügel in der Mitte Gondors",
+        "es": "Isildur entierra en secreto a Elendil en una colina boscosa del centro de Gondor",
+        "fr": "Isildur ensevelit Elendil en secret sur une colline boisée au cœur du Gondor",
+        "it": "Isildur seppellisce Elendil in segreto su un colle boscoso nel cuore di Gondor",
+        "ja": "イシルドゥアはゴンドールの中央にある木々に覆われた丘に、エレンディルをひそかに葬る",
+        "ko": "이실두르가 곤도르 한가운데 숲이 우거진 언덕에 엘렌딜을 몰래 묻는다",
+        "pt": "Isildur sepulta Elendil em segredo numa colina arborizada no centro de Gondor",
+        "ru": "Исилдур тайно хоронит Элендила на лесистом холме в самом сердце Гондора",
+        "tr": "Isildur, Elendil'i Gondor'un ortasındaki ağaçlıklı bir tepeye gizlice gömer",
+        "zh": "伊熙尔杜将埃兰迪尔秘密安葬在刚铎中部一座林木覆盖的山丘上"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Cirion, Steward of Gondor, and Eorl the Young swear lasting friendship at Elendil's grave",
+        "de": "Cirion, Truchsess von Gondor, und Eorl der Junge schwören an Elendils Grab immerwährende Freundschaft",
+        "es": "Cirion, Senescal de Gondor, y Eorl el Joven se juran amistad perpetua ante la tumba de Elendil",
+        "fr": "Cirion, Intendant du Gondor, et Eorl le Jeune se jurent une amitié durable sur la tombe d'Elendil",
+        "it": "Cirion, Sovrintendente di Gondor, ed Eorl il Giovane si giurano amicizia duratura sulla tomba di Elendil",
+        "ja": "ゴンドールの執政キリオンと青年王エオルが、エレンディルの墓前で永遠の友情を誓う",
+        "ko": "곤도르의 섭정 키리온과 청년왕 에오를이 엘렌딜의 무덤에서 영원한 우정을 맹세한다",
+        "pt": "Cirion, Regente de Gondor, e Eorl, o Jovem, juram amizade duradoura junto ao túmulo de Elendil",
+        "ru": "Кирион, Наместник Гондора, и Эорл Юный клянутся в вечной дружбе у могилы Элендила",
+        "tr": "Gondor Vekilharcı Cirion ile Genç Eorl, Elendil'in mezarı başında ebedî dostluk yemini eder",
+        "zh": "刚铎宰相奇瑞安与年少的埃奥尔在埃兰迪尔墓前立誓，永结盟好"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "elendil",
+      "occasion": {
+        "en": "on stepping ashore after the Downfall of Númenor",
+        "de": "als er nach dem Untergang von Númenor an Land geht",
+        "es": "al pisar tierra tras la Caída de Númenor",
+        "fr": "en posant le pied à terre après la Chute de Númenor",
+        "it": "mettendo piede a terra dopo la Caduta di Númenor",
+        "ja": "ヌーメノールの没落ののち、岸に降り立って",
+        "ko": "누메노르의 몰락 후 뭍에 오르며",
+        "pt": "ao pisar em terra firme após a Queda de Númenor",
+        "ru": "ступив на берег после Низвержения Нуменора",
+        "tr": "Númenor'un Çöküşü'nden sonra karaya ayak basarken",
+        "zh": "努门诺尔的沦亡之后，踏上海岸之时"
+      }
+    }
+  ]
+}

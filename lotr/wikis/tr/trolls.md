@@ -1,4 +1,4 @@
-![](trolls/1.jpg)
+![Bir trol, kara baltalı bir Balrog'un yanında](trolls/1.jpg)
 
 > *"Bir mağara trolleri var."*
 >> \- Boromir'den Kardeşlik'e, Balin'in Mezarı'nda, Yüzük Kardeşliği (film)

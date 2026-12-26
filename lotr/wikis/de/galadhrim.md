@@ -1,4 +1,4 @@
-![](galadhrim/1.jpg)
+![Haldir und die Bogenschützen der Galadhrim auf dem Wall von Helms Klamm (Film)](galadhrim/1.jpg)
 
 <53>Die **Galadhrim** (S.: „Volk der Bäume“) waren ein Elbenvolk von gemischter nandorischer, avarischer und sindarischer Abstammung, das im Wald von Lothlórien lebte, der ursprünglich von den Königen Amdír und Amroth und später von Galadriel und Celeborn regiert wurde.
 

@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![Uma hoste élfica sob as muralhas de Angband](nirnaethArnoediad/1.jpg)
 
 > *"Aurë entuluva! O dia há de voltar!"*
 >> \- Húrin, aos trolls da guarda de Gothmog, em O Silmarillion

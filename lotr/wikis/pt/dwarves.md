@@ -1,4 +1,4 @@
-![](dwarves/1.jpg)
+![Thorin Escudo de Carvalho e os anões de sua comitiva (filme)](dwarves/1.jpg)
 
 > *"Para além das montanhas nebulosas, frias, Rumo a masmorras fundas e cavernas antigas"*
 >> \- A comitiva de Thorin, cantando na casa de Bilbo em Bolsão, em O Hobbit
@@ -58,7 +58,7 @@
 
 <53>Em 1980 T.E., os mineiros de Khazad-dûm, seguindo o mithril a profundidades cada vez maiores, despertaram um Balrog, um demônio de fogo e sombra que estava escondido ali desde a queda de Morgoth. Ele matou o Rei Durin VI, depois o filho dele, e o povo fugiu. Thráin I fundou um novo reino em Erebor, a Montanha Solitária. Sua riqueza ganhou fama sob seu descendente Thrór, até que o dragão Smaug veio buscá-la em 2770 T.E.
 
-![](battleOfAzanulbizar/1.jpg)
+![Anão de machado erguido desafia os orcs diante de um grande portão de seu povo](battleOfAzanulbizar/1.jpg)
 
 #### A Batalha de Azanulbizar diante dos portões de Moria
 

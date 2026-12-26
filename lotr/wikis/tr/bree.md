@@ -1,4 +1,4 @@
-![](bree/1.jpg)
+![Hobbitler karanlık, yağmurlu bir gecede Bree'ye giriyor (film)](bree/1.jpg)
 
 > *"Ama Doğu'yla Batı'ya akıl sır ermez, Bree'de dediğimiz gibi"*
 >> \- Arpadam Kaymakpürüzü, Sıçrayan Midilli'nin ortak salonunda Frodo'ya, Yüzük Kardeşliği

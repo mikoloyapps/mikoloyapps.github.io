@@ -1,4 +1,4 @@
-![](caranthir/1.jpg)
+![Caranthir the Dark, fourth son of Fëanor, before snow-covered firs](caranthir/1.jpg)
 
 <53>**Caranthir**, also known as Caranthir the Dark, was the fourth son of Fëanor and the harshest and the quickest to anger of the seven brothers.
 

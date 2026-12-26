@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Un Nazgûl alato vola tra Barad-dûr e Monte Fato in fiamme](mordor/1.jpg)
 
 > *"Non compirò quest'atto. L'Anello è mio!"*
 >> \- Frodo, a Sam presso la Voragine del Fato, in Il ritorno del re
@@ -12,7 +12,7 @@
 
 ## **Fucina dell'Anello**
 
-![](oneRing/1.jpg)
+![L'Unico Anello al dito corazzato di Sauron, con l'iscrizione che riluce (film)](oneRing/1.jpg)
 
 #### Unico Anello con le sue lettere di fuoco (film)
 
@@ -56,7 +56,7 @@
 
 <53>All'interno, sull'orlo del fuoco, Frodo rivendicò l'Anello per sé e se lo infilò. Sauron non aveva mai immaginato che qualcuno potesse volerlo distruggere. Ora vide il proprio errore, dimenticò i suoi eserciti al Cancello Nero e lanciò a gran velocità verso la montagna i Nazgûl, i suoi Spettri dell'Anello. Gollum fu più rapido: con un morso strappò l'Anello dalla mano di Frodo insieme al dito, danzò di gioia e mise un piede oltre l'orlo.
 
-![](gandalf/22.jpg)
+![Un'Aquila giunge a salvare Frodo e Sam sulle pendici del Monte Fato](gandalf/22.jpg)
 
 #### Un'Aquila viene a prendere Frodo e Sam in mezzo alla lava
 

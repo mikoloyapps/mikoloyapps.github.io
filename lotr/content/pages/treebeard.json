@@ -1,0 +1,215 @@
+{
+  "sentence": {
+    "en": "Treebeard the Ent has tended Fangorn Forest so long that they share a name; once two hobbits rouse him, he ruins Saruman in less than a week.",
+    "de": "Der Ent Baumbart hütet den Fangorn-Wald schon so lange, dass beide denselben Namen tragen; doch kaum haben zwei Hobbits ihn aufgerüttelt, richtet er Saruman in weniger als einer Woche zugrunde.",
+    "es": "El Ent Bárbol lleva tanto tiempo cuidando del Bosque de Fangorn que ambos comparten nombre; cuando dos hobbits lo sacan de su calma, arruina a Saruman en menos de una semana.",
+    "fr": "L'Ent Sylvebarbe veille sur la Forêt de Fangorn depuis si longtemps qu'ils portent le même nom ; mais que deux Hobbits l'éveillent, et il ruine Saroumane en moins d'une semaine.",
+    "it": "L'Ent Barbalbero si prende cura della Foresta di Fangorn da così tanto tempo che ne condivide il nome; quando due Hobbit lo scuotono, manda in rovina Saruman in meno di una settimana.",
+    "ja": "エントの木の鬚（きのひげ）は、ファンゴルンの森と名を分かち合うほど長く森を守り育ててきたが、二人のホビットに奮い立たされるや、一週間足らずでサルマンを破滅させる。",
+    "ko": "엔트 나무수염은 팡고른숲을 너무도 오래 돌보아 숲과 이름까지 같아졌으며, 두 호빗이 그를 일깨우자 일주일도 안 되어 사루만을 파멸시킨다.",
+    "pt": "O Ent Barbárvore cuida da Floresta de Fangorn há tanto tempo que os dois têm o mesmo nome; despertado por dois hobbits, ele arruína Saruman em menos de uma semana.",
+    "ru": "Энт Древобород хранит Лес Фангорн так давно, что у них одно имя на двоих; но стоит двум хоббитам его растормошить, и он меньше чем за неделю сокрушает Сарумана.",
+    "tr": "Ent Ağaçsakal, Fangorn Ormanı'na öyle uzun zamandır bakar ki ikisi aynı adı taşır; iki hobbit onu harekete geçirince de Saruman'ı bir haftadan kısa sürede yıkıma uğratır.",
+    "zh": "恩特树须守护范贡森林的岁月如此漫长，连名字都与森林相同；两个霍比特人一旦将他唤起，他不到一周就让萨茹曼一败涂地。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Ent, oldest of the tree-herders",
+        "de": "Ent, ältester der Baumhirten",
+        "es": "Ent, el pastor de árboles más antiguo",
+        "fr": "Ent, doyen des bergers d'arbres",
+        "it": "Ent, il più antico dei pastori di alberi",
+        "ja": "エント、木の牧者の最長老",
+        "ko": "엔트, 가장 오래된 나무 목자",
+        "pt": "Ent, o mais velho pastor de árvores",
+        "ru": "Энт, старейший из пастырей деревьев",
+        "tr": "Ent, ağaç çobanlarının en yaşlısı",
+        "zh": "恩特，最古老的牧树者"
+      },
+      "wiki": "ents"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Wellinghall in Fangorn Forest",
+        "de": "Quellhall im Fangorn-Wald",
+        "es": "Sala del Manantial, Bosque de Fangorn",
+        "fr": "Salle de la Source, Forêt de Fangorn",
+        "it": "Sala Sorgiva, nella Foresta di Fangorn",
+        "ja": "ファンゴルンの森の湧水の館",
+        "ko": "팡고른숲의 샘솟는집",
+        "pt": "Gruta da Nascente, Floresta de Fangorn",
+        "ru": "Веллингхолл в Лесу Фангорн",
+        "tr": "Fangorn Ormanı'ndaki Pınarkonak",
+        "zh": "范贡森林的涌泉厅"
+      },
+      "wiki": "fangornForest"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Leading the Ents against Isengard",
+        "de": "Anführer der Ents gegen Isengart",
+        "es": "Guiar a los Ents contra Isengard",
+        "fr": "Avoir mené les Ents contre l'Isengard",
+        "it": "Aver guidato gli Ent contro Isengard",
+        "ja": "エントを率いたアイゼンガルド攻め",
+        "ko": "엔트를 이끈 아이센가드 공격",
+        "pt": "Liderar os Ents contra Isengard",
+        "ru": "Возглавил поход энтов на Изенгард",
+        "tr": "Entlere Isengard'a karşı önderlik etmesi",
+        "zh": "率领恩特进攻艾森加德"
+      },
+      "wiki": "isengard"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Fangorn, his name in Sindarin",
+        "de": "Fangorn, sein Name auf Sindarin",
+        "es": "Fangorn, su nombre en sindarin",
+        "fr": "Fangorn, son nom en sindarin",
+        "it": "Fangorn, il suo nome in Sindarin",
+        "ja": "ファンゴルン（シンダール語名）",
+        "ko": "팡고른(신다린 이름)",
+        "pt": "Fangorn, seu nome em sindarin",
+        "ru": "Фангорн, его имя на синдарине",
+        "tr": "Fangorn, Sindarin dilindeki adı",
+        "zh": "范贡，他的辛达语名字"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "John Rhys-Davies (voice)",
+        "de": "John Rhys-Davies (Stimme)",
+        "es": "John Rhys-Davies (voz)",
+        "fr": "John Rhys-Davies (voix)",
+        "it": "John Rhys-Davies (voce)",
+        "ja": "ジョン・リス＝デイヴィス（声）",
+        "ko": "존 리스데이비스(목소리)",
+        "pt": "John Rhys-Davies (voz)",
+        "ru": "Джон Рис-Дэвис (голос)",
+        "tr": "John Rhys-Davies (ses)",
+        "zh": "约翰·瑞斯-戴维斯（配音）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Treebeard crosses the Anduin to see his love Fimbrethil and finds the Entwives' gardens burnt and empty",
+        "de": "Baumbart sucht jenseits des Anduin seine Liebste Fimbrethil; die Gärten der Entfrauen sind verbrannt und leer",
+        "es": "Bárbol cruza el Anduin a ver a su amada Fimbrethil y halla quemados y vacíos los jardines de las Ents-mujeres",
+        "fr": "Sylvebarbe passe l'Anduin pour revoir sa chère Fimbrethil : les jardins des Ents-femmes sont brûlés et vides",
+        "it": "Barbalbero varca l'Anduin per rivedere l'amata Fimbrethil e trova arsi e deserti i giardini delle Entesse",
+        "ja": "木の鬚が愛するフィンブレシルに会おうとアンドゥインを渡るが、エント女の庭は焼かれ、誰もいない",
+        "ko": "나무수염이 연인 핌브레실을 만나러 안두인을 건너지만, 엔트부인들의 정원은 불타고 텅 비어 있다",
+        "pt": "Barbárvore cruza o Anduin para ver sua amada Fimbrethil e acha os jardins das Entesposas queimados e vazios",
+        "ru": "Древобород переходит Андуин, чтобы увидеть любимую Фимбретиль, но сады жён энтов сожжены и пусты",
+        "tr": "Ağaçsakal, sevdiği Fimbrethil'i görmek için Anduin'i geçer; enthanımların bahçelerini yanmış ve boş bulur",
+        "zh": "树须渡过安都因河去见爱侣芬布瑞希尔，却发现恩特婆的园圃已遭焚毁，空无一人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry and Pippin flee from Orcs into Fangorn and meet Treebeard, who has never heard of hobbits",
+        "de": "Merry und Pippin fliehen vor Orks in den Fangorn und treffen Baumbart, der noch nie von Hobbits gehört hat",
+        "es": "Merry y Pippin huyen de los orcos, entran en Fangorn y conocen a Bárbol, que nunca ha oído hablar de hobbits",
+        "fr": "Fuyant les Orques, Merry et Pippin croisent à Fangorn Sylvebarbe, qui n'a jamais entendu parler de Hobbits",
+        "it": "In fuga dagli Orchi, Merry e Pipino incontrano a Fangorn Barbalbero, che non ha mai sentito parlare di Hobbit",
+        "ja": "オークからファンゴルンへ逃げこんだメリーとピピンが、ホビットなど聞いたこともない木の鬚に出会う",
+        "ko": "오르크에게서 달아나 팡고른에 든 메리와 피핀이 호빗을 들어 본 적 없는 나무수염을 만난다",
+        "pt": "Fugindo dos orcs, Merry e Pippin entram em Fangorn e conhecem Barbárvore, que nunca ouviu falar de hobbits",
+        "ru": "Мерри и Пиппин, спасаясь от орков, встречают в Фангорне Древоборода, в жизни не слыхавшего о хоббитах",
+        "tr": "Merry ile Pippin orklardan Fangorn'a kaçar ve hobbitleri hiç duymamış olan Ağaçsakal'la karşılaşır",
+        "zh": "梅里和皮平为躲避奥克逃入范贡森林，遇见从未听说过霍比特人的树须"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Entmoot debates into its third day, then Treebeard leads the Ents to war on Saruman",
+        "de": "Das Entthing berät bis in den dritten Tag, dann führt Baumbart die Ents in den Krieg gegen Saruman",
+        "es": "La Cámara de los Ents delibera hasta el tercer día; luego Bárbol guía a los Ents a la guerra contra Saruman",
+        "fr": "La Chambre des Ents siège jusqu'au troisième jour, puis Sylvebarbe mène les Ents en guerre contre Saroumane",
+        "it": "L'Entaconsulta dura fino al terzo giorno, poi Barbalbero guida gli Ent in guerra contro Saruman",
+        "ja": "エントの寄合は三日目まで続き、その後、木の鬚がエントを率いてサルマンとの戦に向かう",
+        "ko": "엔트뭇의 논의가 사흘째까지 이어진 끝에, 나무수염이 엔트들을 이끌고 사루만과의 전쟁에 나선다",
+        "pt": "O Entebate entra pelo terceiro dia, e então Barbárvore conduz os Ents à guerra contra Saruman",
+        "ru": "Споры на Энтмуте продолжаются и на третий день, а затем Древобород ведёт энтов войной на Сарумана",
+        "tr": "Ent Meclisi üçüncü güne dek tartışır, ardından Ağaçsakal entleri Saruman'a karşı savaşa götürür",
+        "zh": "恩特大会一直议到第三天，随后树须率领恩特向萨茹曼开战"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Ents tear down the walls of Isengard and let the dammed river flood it by night",
+        "de": "Die Ents reißen die Mauern von Isengart nieder und fluten es nachts mit dem aufgestauten Fluss",
+        "es": "Los Ents derriban los muros de Isengard y sueltan de noche el río represado para que lo inunde",
+        "fr": "Les Ents abattent les murs de l'Isengard et, de nuit, l'inondent en lâchant la rivière endiguée",
+        "it": "Gli Ent abbattono le mura di Isengard e nella notte la allagano con le acque del fiume sbarrato",
+        "ja": "エントがアイゼンガルドの城壁を打ち崩し、せき止めた川の水を夜のうちに流しこんで水没させる",
+        "ko": "엔트들이 아이센가드의 성벽을 허물고, 막아 둔 강물을 밤중에 터뜨려 그곳을 물에 잠기게 한다",
+        "pt": "Os Ents derrubam as muralhas de Isengard e, à noite, soltam sobre ela as águas represadas do rio",
+        "ru": "Энты рушат стены Изенгарда и ночью затапливают его водами запруженной реки",
+        "tr": "Entler Isengard'ın surlarını yıkar, gece de set çektikleri nehri salıp her yeri sular altında bırakır",
+        "zh": "恩特拆毁艾森加德的围墙，并在夜里放出截住的河水将它淹没"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Treebeard lets Saruman leave Orthanc because he hates to see any living thing caged",
+        "de": "Baumbart lässt Saruman aus Orthanc abziehen, weil er kein Lebewesen eingesperrt sehen mag",
+        "es": "Bárbol deja que Saruman salga de Orthanc porque detesta ver enjaulado a cualquier ser vivo",
+        "fr": "Sylvebarbe laisse Saroumane quitter Orthanc, car il a horreur de voir un être vivant en cage",
+        "it": "Barbalbero lascia andare Saruman da Orthanc perché detesta vedere in gabbia qualsiasi essere vivente",
+        "ja": "生き物が閉じこめられるのを嫌う木の鬚が、サルマンをオルサンクから立ち去らせる",
+        "ko": "살아 있는 것이 갇힌 모습을 못 견디는 나무수염이 사루만을 오르상크에서 떠나게 해 준다",
+        "pt": "Barbárvore deixa Saruman sair de Orthanc porque detesta ver qualquer ser vivo enjaulado",
+        "ru": "Древобород выпускает Сарумана из Ортханка: ему невыносимо видеть живое существо в неволе",
+        "tr": "Hiçbir canlıyı kafeste görmeye dayanamayan Ağaçsakal, Saruman'ın Orthanc'tan gitmesine izin verir",
+        "zh": "树须不忍见任何活物遭到囚禁，放萨茹曼离开欧尔桑克"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "At their farewell, Galadriel tells Treebeard that they will not meet again in Middle-earth",
+        "de": "Beim Abschied sagt Galadriel zu Baumbart, dass sie sich in Mittelerde nicht wiedersehen werden",
+        "es": "Al despedirse, Galadriel dice a Bárbol que no volverán a encontrarse en la Tierra Media",
+        "fr": "En lui faisant ses adieux, Galadriel dit à Sylvebarbe qu'ils ne se reverront plus en Terre du Milieu",
+        "it": "Al momento dell'addio Galadriel dice a Barbalbero che non si rivedranno più nella Terra di Mezzo",
+        "ja": "別れに際し、ガラドリエルが木の鬚に、中つ国（なかつくに）で再び会うことはないと告げる",
+        "ko": "작별하는 자리에서 갈라드리엘이 나무수염에게 가운데땅에서는 다시 만나지 못하리라고 말한다",
+        "pt": "Na despedida, Galadriel diz a Barbárvore que os dois não voltarão a se encontrar na Terra-média",
+        "ru": "На прощание Галадриэль говорит Древобороду, что в Средиземье они больше не встретятся",
+        "tr": "Galadriel vedalaşırken Ağaçsakal'a Orta Dünya'da bir daha görüşmeyeceklerini söyler",
+        "zh": "临别之际，加拉德瑞尔告诉树须，他们不会在中洲重逢"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "treebeard",
+      "occasion": {
+        "en": "to Merry and Pippin in Fangorn Forest",
+        "de": "zu Merry und Pippin im Fangorn-Wald",
+        "es": "a Merry y Pippin en el Bosque de Fangorn",
+        "fr": "à Merry et Pippin, dans la Forêt de Fangorn",
+        "it": "a Merry e Pipino nella Foresta di Fangorn",
+        "ja": "メリーとピピンに、ファンゴルンの森で",
+        "ko": "팡고른숲에서 메리와 피핀에게",
+        "pt": "a Merry e Pippin, na Floresta de Fangorn",
+        "ru": "Мерри и Пиппину в Лесу Фангорн",
+        "tr": "Merry ile Pippin'e, Fangorn Ormanı'nda",
+        "zh": "对梅里和皮平，于范贡森林"
+      }
+    }
+  ]
+}

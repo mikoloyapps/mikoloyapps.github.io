@@ -1,4 +1,4 @@
-![](bilboBaggins/1.jpg)
+![Bilbo corre per Hobbiville con il contratto per unirsi ai Nani (film)](bilboBaggins/1.jpg)
 
 > *"Se un maggior numero di noi stimasse cibo, allegria e canzoni al di sopra dell'oro accumulato, questo sarebbe un mondo più lieto."*
 >> \- Thorin, a (e a proposito di) Bilbo

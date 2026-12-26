@@ -1,4 +1,4 @@
-![](smaug/1.jpg)
+![Smaug montre les crocs dans les salles d'Erebor (film)](smaug/1.jpg)
 
 > *« Je tue où bon me semble et nul n'ose résister. »*
 >> \- Smaug à Bilbon, dans la salle du trésor, dans Le Hobbit

@@ -1,4 +1,4 @@
-![](nerdanel/1.jpg)
+![Nerdanel und Feanor küssen sich bei ihrer Hochzeit vor den versammelten Gästen](nerdanel/1.jpg)
 
 <53>**Nerdanel**, auch bekannt als **Nerdanel die Weise**, war die Tochter des Noldor-Schmieds Mahtan und die Frau des berüchtigten Feanor, des ältesten Sohnes von König Finwe.
 

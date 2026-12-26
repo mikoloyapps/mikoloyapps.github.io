@@ -1,4 +1,4 @@
-![](mistyMountains/1.jpg)
+![Un haut col des Monts Brumeux (film)](mistyMountains/1.jpg)
 
 > *« Loin au-delà des montagnes froides et embrumées / Vers des cachots profonds et d'antiques cavernes »*
 >> \- Les Nains de Thorin, chantant chez Bilbon, à Cul-de-Sac, dans Le Hobbit

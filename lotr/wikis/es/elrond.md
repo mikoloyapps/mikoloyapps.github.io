@@ -1,4 +1,4 @@
-![](elrond/1.jpg)
+![Elrond examina en Rivendel una espada del tesoro de los trolls (película)](elrond/1.jpg)
 
 > *"El rostro de Elrond no tenía edad; no era ni viejo ni joven, aunque en él estaba escrita la memoria de muchas cosas, tanto alegres como tristes. Su cabello era oscuro como las sombras del crepúsculo, y sobre él llevaba una diadema de plata; sus ojos eran grises como un atardecer despejado, y en ellos había una luz como la luz de las estrellas. Parecía venerable como un rey coronado de muchos inviernos, y sin embargo vigoroso como un guerrero probado en la plenitud de sus fuerzas. Era el Señor de Rivendel, poderoso tanto entre los Elfos como entre los Hombres."*
 >> \- La Comunidad del Anillo

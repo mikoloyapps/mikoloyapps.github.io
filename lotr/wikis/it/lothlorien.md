@@ -1,4 +1,4 @@
-![](lothlorien/1.jpg)
+![Galadriel davanti alla Compagnia tra i mallorn di Lothlórien](lothlorien/1.jpg)
 
 > *"Non vi sono alberi come gli alberi di quella terra."*
 >> \- Legolas, alla Compagnia sulla via che scende da Moria, in La Compagnia dell'Anello
@@ -51,7 +51,7 @@
 
 ## **Galadriel e Celeborn**
 
-![](galadriel/1.jpg)
+![Galadriel sotto una falce di luna a Gran Burrone (film)](galadriel/1.jpg)
 
 #### Galadriel, Dama del Bosco d'Oro (film)
 

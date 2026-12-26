@@ -1,4 +1,4 @@
-![](glamdring/1.jpg)
+![Gandalf esamina Glamdring, coperta di ragnatele, nella caverna dei Troll (film)](glamdring/1.jpg)
 
 > *"Questa, Gandalf, era Glamdring, Battinemici, che un tempo il re di Gondolin portava al fianco."*
 >> \- Elrond, a Gandalf a Gran Burrone, in Lo Hobbit

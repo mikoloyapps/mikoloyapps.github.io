@@ -1,4 +1,4 @@
-![](pippin/1.jpg)
+![Pippin e Merry lado a lado, com suas capas élficas (filme)](pippin/1.jpg)
 
 > *"Não, meu coração ainda não vai se desesperar."*
 >> \- Pippin, a Beregond em Minas Tirith, em O Retorno do Rei
@@ -50,7 +50,7 @@
 
 <53>De uma janela de Orthanc, Gríma, o servo de Saruman, atirou um pesado globo de cristal. Pippin o apanhou, e Gandalf logo o tirou de suas mãos. Era uma palantír, uma das pedras videntes dos antigos reis, e, depois de tê-la tocado, Pippin não conseguiu mais sossegar. Naquela noite, no acampamento, ele a retirou com cuidado de junto do mago adormecido, deixou uma pedra comum no lugar e olhou.
 
-![](pippin/5.jpg)
+![Saruman estende a mão sobre a palantír, onde arde o Olho de Sauron (filme)](pippin/5.jpg)
 
 #### A palantír de Orthanc, a pedra para a qual Pippin olhou (filme)
 

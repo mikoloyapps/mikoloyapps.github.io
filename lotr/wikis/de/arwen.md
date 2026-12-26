@@ -1,4 +1,4 @@
-![](arwen/1.jpg)
+![Arwen und Aragorn küssen sich nachts in Bruchtal (Film)](arwen/1.jpg)
 
 >*„Denn ich bin die Tochter Elronds. Ich werde jetzt nicht mit ihm gehen, wenn er zu den Anfurten aufbricht: denn meine Wahl ist die Lúthiens, und wie sie habe auch ich gewählt, das Süße ebenso wie das Bittere.“*
 >> \- Die Rückkehr des Königs
@@ -58,7 +58,7 @@
 
 <53>Arwen war das jüngste Kind von Elrond und Celebrían; ihre älteren Brüder waren die Zwillinge Elladan und Elrohir. Väterlicherseits war sie die Enkelin Earendils des Seefahrers (des zweiten der Halbelben) und die Urenkelin Tuors von Gondolin und stammte somit in direkter Linie vom alten Haus Hadors ab. Über ihre Urgroßmutter Idril war Arwen auch eine Nachfahrin Turgons, des Hochkönigs der Noldor. Mütterlicherseits war sie die Enkelin der Herrin Galadriel und die Urenkelin Finarfins. Éomer von Rohan sagte, die Herrin Arwen sei schöner als die Herrin Galadriel von Lórien, aber Gimli, Glóins Sohn, war anderer Meinung. Über beide Elternteile stammte Arwen in direkter Linie vom alten elbischen Haus Finwes ab. Darüber hinaus war Arwen eine Nachfahrin von Beren und Lúthien Tinúviel, deren Geschichte der ihren ähnelte. Tatsächlich galt Arwen als das wiedergekehrte Ebenbild ihrer Ahnin Lúthien, der Schönsten aller Elben, die Nachtigall (Tinúviel) genannt wurde.
 
-![](arwen/5.jpg)
+![Arwen auf dem Ritt durch den Wald (Film)](arwen/5.jpg)
 
 <53>Arwen war eine sehr entfernte Verwandte ihres Mannes Aragorn. Aragorns Vorfahr Elros Tar-Minyatur, der erste König von Númenor, war der Bruder ihres Vaters Elrond und hatte sich dafür entschieden, als Mensch zu leben statt als einer der Eldar. Das bedeutet, dass auch Aragorn sehr entfernte elbische Vorfahren hat. Elros starb im Jahr 442 des Zweiten Zeitalters, etwa 3240 Jahre vor Arwens Geburt.
 

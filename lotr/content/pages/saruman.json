@@ -1,0 +1,279 @@
+{
+  "sentence": {
+    "en": "First of the Wizards sent against Sauron, Saruman came to want the One Ring for himself; he ended as a petty boss in the Shire, killed on the doorstep of Bag End.",
+    "de": "Saruman, der Erste der gegen Sauron entsandten Zauberer, begehrte schließlich den Einen Ring für sich; er endete als kleiner Bandenchef im Auenland, getötet auf der Schwelle von Beutelsend.",
+    "es": "Primero de los Magos enviados contra Sauron, Saruman llegó a codiciar para sí el Anillo Único; terminó como un cacique de poca monta en la Comarca, asesinado en el umbral de Bolsón Cerrado.",
+    "fr": "Premier des magiciens envoyés contre Sauron, Saroumane en vint à convoiter l'Anneau Unique pour lui-même ; devenu petit tyran de la Comté, il finit égorgé sur le seuil de Cul-de-Sac.",
+    "it": "Primo degli Stregoni inviati contro Sauron, Saruman finì per volere l'Unico Anello per sé; si ridusse a un piccolo despota nella Contea e fu ucciso sulla soglia di Casa Baggins.",
+    "ja": "サウロンに対抗すべく遣わされた魔法使いの筆頭サルマンは、やがて一つの指輪を我が物にしようと望み、ついにはホビット庄のけちな親玉に成り下がって、袋小路屋敷の戸口で殺された。",
+    "ko": "사우론에 맞서 파견된 마법사들의 우두머리 사루만은 절대반지를 제 것으로 탐하게 되었고, 끝내 샤이어의 시시한 두목으로 전락해 골목쟁이집 문간에서 살해당했다.",
+    "pt": "Primeiro dos magos enviados contra Sauron, Saruman passou a cobiçar o Um Anel para si; acabou como um reles chefete no Condado, morto na soleira de Bolsão.",
+    "ru": "Первый из волшебников, посланных против Саурона, Саруман сам возжелал Кольца Всевластья, а кончил мелким главарём в Шире, убитым на пороге Бэг-Энда.",
+    "tr": "Sauron'a karşı gönderilen büyücülerin ilki olan Saruman, zamanla Tek Yüzük'ü kendine istedi; sonunda Shire'da küçük çaplı bir zorbaya dönüştü ve Çıkın Çıkmazı'nın eşiğinde öldürüldü.",
+    "zh": "萨茹曼是奉派对抗索隆的巫师之首，后来却想将至尊戒据为己有；他最终沦为夏尔的一个小头目，被杀死在袋底洞的门阶上。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Maia of Aulë, sent as a Wizard",
+        "de": "Maia Aules, als Zauberer entsandt",
+        "es": "Maia de Aulë, enviado como Mago",
+        "fr": "Maia d'Aulë, envoyé comme magicien",
+        "it": "Maia di Aulë, inviato come Stregone",
+        "ja": "アウレのマイアで、遣わされた魔法使い",
+        "ko": "아울레의 마이아, 마법사로 파견됨",
+        "pt": "Maia de Aulë, enviado como mago",
+        "ru": "Майа Аулэ, посланный как волшебник",
+        "tr": "Aulë'nin büyücü olarak yollanan Maia'sı",
+        "zh": "奥力的迈雅，奉派而来的巫师"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Tower of Orthanc in Isengard",
+        "de": "Turm von Orthanc in Isengart",
+        "es": "Torre de Orthanc, en Isengard",
+        "fr": "Tour d'Orthanc, en Isengard",
+        "it": "Torre di Orthanc, a Isengard",
+        "ja": "アイゼンガルドのオルサンクの塔",
+        "ko": "아이센가드의 오르상크탑",
+        "pt": "Torre de Orthanc, em Isengard",
+        "ru": "Башня Ортханк в Изенгарде",
+        "tr": "Isengard'daki Orthanc Kulesi",
+        "zh": "艾森加德的欧尔桑克塔"
+      },
+      "wiki": "isengard"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "A voice that bends almost any will",
+        "de": "Stimme, die fast jeden Willen beugt",
+        "es": "Una voz que doblega casi toda voluntad",
+        "fr": "Voix à laquelle presque nul ne résiste",
+        "it": "Voce che piega quasi ogni volontà",
+        "ja": "ほとんどの者の意志を曲げる声",
+        "ko": "거의 모든 이의 뜻을 꺾는 목소리",
+        "pt": "Voz que dobra quase qualquer vontade",
+        "ru": "Голос, подчиняющий почти любую волю",
+        "tr": "Neredeyse her iradeyi büken bir ses",
+        "zh": "几乎能左右任何意志的嗓音"
+      }
+    },
+    {
+      "label": "killedBy",
+      "wiki": "grimaWormtongue"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Christopher Lee",
+        "de": "Christopher Lee",
+        "es": "Christopher Lee",
+        "fr": "Christopher Lee",
+        "it": "Christopher Lee",
+        "ja": "クリストファー・リー",
+        "ko": "크리스토퍼 리",
+        "pt": "Christopher Lee",
+        "ru": "Кристофер Ли",
+        "tr": "Christopher Lee",
+        "zh": "克里斯托弗·李"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Saruman lands at the Grey Havens as the appointed leader of the five Wizards",
+        "de": "Saruman geht als eingesetztes Oberhaupt der fünf Zauberer an den Grauen Anfurten an Land",
+        "es": "Saruman desembarca en los Puertos Grises como jefe designado de los cinco Magos",
+        "fr": "Saroumane, chef désigné des cinq magiciens, débarque aux Havres Gris",
+        "it": "Saruman sbarca ai Porti Grigi come capo designato dei cinque Stregoni",
+        "ja": "サルマンが五人の魔法使いの長に任じられ、灰色港に上陸する",
+        "ko": "사루만이 다섯 마법사의 지명된 우두머리로서 회색항구에 상륙한다",
+        "pt": "Saruman desembarca nos Portos Cinzentos como líder designado dos cinco magos",
+        "ru": "Саруман высаживается в Серых Гаванях как назначенный глава пяти волшебников",
+        "tr": "Saruman, beş büyücünün atanmış önderi olarak Gri Limanlar'da karaya çıkar",
+        "zh": "萨茹曼在灰港登岸，他是受命统领五位巫师的首领"
+      }
+    },
+    {
+      "when": "TA 2463",
+      "text": {
+        "en": "Saruman becomes head of the White Council, though Galadriel wanted Gandalf",
+        "de": "Saruman wird Oberhaupt des Weißen Rates, obwohl Galadriel sich Gandalf gewünscht hat",
+        "es": "Saruman pasa a presidir el Concilio Blanco, aunque Galadriel prefería a Gandalf",
+        "fr": "Saroumane prend la tête du Conseil Blanc, alors que Galadriel souhaitait voir Gandalf à cette place",
+        "it": "Saruman diventa capo del Bianco Consiglio, benché Galadriel volesse Gandalf",
+        "ja": "ガラドリエルはガンダルフを推すが、サルマンが白の会議の長となる",
+        "ko": "갈라드리엘은 간달프를 원했으나 사루만이 백색회의의 의장이 된다",
+        "pt": "Saruman torna-se chefe do Conselho Branco, embora Galadriel preferisse Gandalf",
+        "ru": "Саруман становится главой Белого Совета, хотя Галадриэль желала видеть на этом месте Гэндальфа",
+        "tr": "Galadriel'in gönlü Gandalf'tan yana olsa da Ak Divan'ın başına Saruman geçer",
+        "zh": "萨茹曼成为白道会之首，尽管加拉德瑞尔属意的是甘道夫"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "Saruman settles in Isengard with the permission of Beren, Steward of Gondor",
+        "de": "Saruman lässt sich mit Erlaubnis Berens, des Truchsessen von Gondor, in Isengart nieder",
+        "es": "Saruman se instala en Isengard con permiso de Beren, Senescal de Gondor",
+        "fr": "Saroumane s'installe en Isengard avec l'autorisation de Beren, Intendant du Gondor",
+        "it": "Saruman si stabilisce a Isengard con il permesso di Beren, Sovrintendente di Gondor",
+        "ja": "サルマンがゴンドールの執政ベレンの許しを得て、アイゼンガルドに住みつく",
+        "ko": "사루만이 곤도르의 섭정 베렌의 허락을 받아 아이센가드에 자리 잡는다",
+        "pt": "Saruman instala-se em Isengard com a permissão de Beren, Regente de Gondor",
+        "ru": "Саруман поселяется в Изенгарде с разрешения Берена, Наместника Гондора",
+        "tr": "Saruman, Gondor Vekilharcı Beren'in izniyle Isengard'a yerleşir",
+        "zh": "经刚铎宰相贝伦准许，萨茹曼入主艾森加德"
+      }
+    },
+    {
+      "when": "TA 2851",
+      "text": {
+        "en": "Saruman talks the White Council out of attacking Sauron in Dol Guldur",
+        "de": "Saruman redet dem Weißen Rat einen Angriff auf Sauron in Dol Guldur aus",
+        "es": "Saruman disuade al Concilio Blanco de atacar a Sauron en Dol Guldur",
+        "fr": "Saroumane dissuade le Conseil Blanc d'attaquer Sauron à Dol Guldur",
+        "it": "Saruman dissuade il Bianco Consiglio dall'attaccare Sauron a Dol Guldur",
+        "ja": "サルマンが白の会議を説き伏せ、ドル・グルドゥアのサウロンへの攻撃を思いとどまらせる",
+        "ko": "사루만이 돌 굴두르의 사우론을 공격하지 말자고 백색회의를 설득한다",
+        "pt": "Saruman dissuade o Conselho Branco de atacar Sauron em Dol Guldur",
+        "ru": "Саруман отговаривает Белый Совет от нападения на Саурона в Дол Гулдуре",
+        "tr": "Saruman, Ak Divan'ı Dol Guldur'daki Sauron'a saldırmaktan vazgeçirir",
+        "zh": "萨茹曼劝阻白道会，使其放弃进攻多古尔都的索隆"
+      }
+    },
+    {
+      "text": {
+        "en": "Saruman looks into the palantír of Orthanc and is ensnared by Sauron",
+        "de": "Saruman blickt in den Palantír von Orthanc und gerät in Saurons Fänge",
+        "es": "Saruman mira en el palantír de Orthanc y cae en las redes de Sauron",
+        "fr": "Saroumane regarde dans le palantír d'Orthanc et tombe dans les rets de Sauron",
+        "it": "Saruman scruta nel palantír di Orthanc e cade nella rete di Sauron",
+        "ja": "サルマンがオルサンクのパランティーアをのぞき、サウロンに絡め取られる",
+        "ko": "사루만이 오르상크의 팔란티르를 들여다보다 사우론의 덫에 걸려든다",
+        "pt": "Saruman olha na palantír de Orthanc e é enredado por Sauron",
+        "ru": "Саруман заглядывает в палантир Ортханка и попадает в сети Саурона",
+        "tr": "Saruman, Orthanc'ın palantírine bakar ve Sauron'un tuzağına düşer",
+        "zh": "萨茹曼窥看欧尔桑克的帕蓝提尔，落入索隆的罗网"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Saruman holds Gandalf captive in Orthanc for refusing to join him",
+        "de": "Saruman hält Gandalf im Orthanc gefangen, weil dieser sich ihm nicht anschließen will",
+        "es": "Saruman encierra a Gandalf en Orthanc por haberse negado a unirse a él",
+        "fr": "Saroumane retient Gandalf prisonnier à Orthanc, car celui-ci refuse de se joindre à lui",
+        "it": "Saruman tiene Gandalf prigioniero a Orthanc perché rifiuta di unirsi a lui",
+        "ja": "サルマンが、仲間になることを拒んだガンダルフをオルサンクに幽閉する",
+        "ko": "사루만이 자신과 손잡기를 거부한 간달프를 오르상크에 가둔다",
+        "pt": "Gandalf recusa-se a se aliar a Saruman, que o mantém prisioneiro em Orthanc",
+        "ru": "Саруман держит Гэндальфа в плену в Ортханке за отказ примкнуть к нему",
+        "tr": "Saruman, kendisine katılmayı reddeden Gandalf'ı Orthanc'ta tutsak eder",
+        "zh": "甘道夫拒绝与萨茹曼联手，被他囚禁在欧尔桑克"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf breaks Saruman's staff after the Ents have laid Isengard in ruins",
+        "de": "Gandalf zerbricht Sarumans Stab, nachdem die Ents Isengart in Trümmer gelegt haben",
+        "es": "Gandalf quiebra la vara de Saruman después de que los Ents hayan dejado Isengard en ruinas",
+        "fr": "Gandalf brise le bâton de Saroumane après que les Ents ont dévasté l'Isengard",
+        "it": "Gandalf spezza il bastone di Saruman dopo che gli Ent hanno ridotto Isengard in rovina",
+        "ja": "エントがアイゼンガルドを廃墟に変えた後、ガンダルフがサルマンの杖を折る",
+        "ko": "엔트들이 아이센가드를 폐허로 만든 뒤, 간달프가 사루만의 지팡이를 부러뜨린다",
+        "pt": "Gandalf quebra o cajado de Saruman depois que os Ents deixam Isengard em ruínas",
+        "ru": "Гэндальф ломает посох Сарумана после того, как энты превратили Изенгард в руины",
+        "tr": "Entler Isengard'ı yerle bir ettikten sonra Gandalf, Saruman'ın asasını kırar",
+        "zh": "恩特将艾森加德夷为废墟之后，甘道夫折断萨茹曼的法杖"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gríma Wormtongue cuts Saruman's throat on the doorstep of Bag End",
+        "de": "Gríma Schlangenzunge schneidet Saruman auf der Schwelle von Beutelsend die Kehle durch",
+        "es": "Gríma Lengua de Serpiente degüella a Saruman en el umbral de Bolsón Cerrado",
+        "fr": "Gríma Langue de Serpent tranche la gorge de Saroumane sur le seuil de Cul-de-Sac",
+        "it": "Gríma Vermilinguo taglia la gola a Saruman sulla soglia di Casa Baggins",
+        "ja": "蛇の舌グリマが袋小路屋敷の戸口でサルマンの喉をかき切る",
+        "ko": "뱀혓바닥 그리마가 골목쟁이집 문간에서 사루만의 목을 벤다",
+        "pt": "Gríma Língua de Cobra corta a garganta de Saruman na soleira de Bolsão",
+        "ru": "Грима Гнилоуст перерезает Саруману горло на пороге Бэг-Энда",
+        "tr": "Gríma Solucandil, Çıkın Çıkmazı'nın eşiğinde Saruman'ın boğazını keser",
+        "zh": "格里马·佞舌在袋底洞的门阶上割断萨茹曼的喉咙"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to Merry and Pippin, amid the ruins of Isengard",
+        "de": "zu Merry und Pippin, inmitten der Trümmer von Isengart",
+        "es": "a Merry y Pippin, entre las ruinas de Isengard",
+        "fr": "à Merry et Pippin, parmi les ruines de l'Isengard",
+        "it": "a Merry e Pipino, tra le rovine di Isengard",
+        "ja": "アイゼンガルドの廃墟で、メリーとピピンに",
+        "ko": "폐허가 된 아이센가드에서 메리와 피핀에게",
+        "pt": "a Merry e Pippin, em meio às ruínas de Isengard",
+        "ru": "обращаясь к Мерри и Пиппину среди руин Изенгарда",
+        "tr": "Merry ile Pippin'e, Isengard'ın yıkıntıları arasında",
+        "zh": "在艾森加德的废墟中，对梅里和皮平"
+      }
+    },
+    {
+      "speaker": "saruman",
+      "occasion": {
+        "en": "to Gandalf in Isengard, before taking him captive",
+        "de": "zu Gandalf in Isengart, bevor er ihn gefangen nimmt",
+        "es": "a Gandalf en Isengard, antes de hacerlo prisionero",
+        "fr": "à Gandalf, en Isengard, avant de le faire prisonnier",
+        "it": "a Gandalf, a Isengard, prima di farlo prigioniero",
+        "ja": "アイゼンガルドで、捕らえる前のガンダルフに",
+        "ko": "아이센가드에서, 간달프를 붙잡아 가두기 전 그에게",
+        "pt": "a Gandalf, em Isengard, antes de aprisioná-lo",
+        "ru": "обращаясь к Гэндальфу в Изенгарде, перед тем как взять его в плен",
+        "tr": "Gandalf'a, Isengard'da, onu tutsak etmeden önce",
+        "zh": "在艾森加德，囚禁甘道夫之前对他"
+      }
+    },
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Saruman at Orthanc, just before breaking his staff",
+        "de": "zu Saruman am Orthanc, kurz bevor er dessen Stab zerbricht",
+        "es": "a Saruman en Orthanc, justo antes de quebrarle la vara",
+        "fr": "à Saroumane, à Orthanc, juste avant de briser son bâton",
+        "it": "a Saruman, a Orthanc, un attimo prima di spezzargli il bastone",
+        "ja": "オルサンクでサルマンに、その杖を折る直前",
+        "ko": "오르상크에서, 사루만의 지팡이를 부러뜨리기 직전 그에게",
+        "pt": "a Saruman, em Orthanc, pouco antes de lhe quebrar o cajado",
+        "ru": "обращаясь к Саруману у Ортханка, за миг до того, как сломать его посох",
+        "tr": "Saruman'a, Orthanc'ta, asasını kırmadan hemen önce",
+        "zh": "在欧尔桑克，即将折断萨茹曼的法杖时对他"
+      }
+    },
+    {
+      "occasion": {
+        "en": "in Tolkien's essay on the Istari",
+        "de": "in Tolkiens Essay über die Istari",
+        "es": "en el ensayo de Tolkien sobre los Istari",
+        "fr": "dans l'essai de Tolkien sur les Istari",
+        "it": "nel saggio di Tolkien sugli Istari",
+        "ja": "イスタリについてのトールキンの小論で",
+        "ko": "톨킨이 이스타리에 관해 쓴 글에서",
+        "pt": "no ensaio de Tolkien sobre os Istari",
+        "ru": "в эссе Толкина об истари",
+        "tr": "Tolkien'in Istari üzerine denemesinde",
+        "zh": "见于托尔金论述伊斯塔尔的文章"
+      }
+    }
+  ]
+}

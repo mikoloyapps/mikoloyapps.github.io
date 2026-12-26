@@ -1,4 +1,4 @@
-![](beren/1.jpg)
+![Beren ile Lúthien, Menegroth'ta Kral Thingol'ün huzurunda](beren/1.jpg)
 
 > *"Yerine getirildi. Şu anda bile elimde bir Silmaril var."*
 >> \- Beren, Menegroth'ta Kral Thingol'a, Silmarillion

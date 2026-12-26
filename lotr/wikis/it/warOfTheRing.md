@@ -1,4 +1,4 @@
-![](warOfTheRing/1.jpg)
+![L'esercito di Sauron davanti alle mura di Minas Tirith (film)](warOfTheRing/1.jpg)
 
 > *"la grande battaglia del nostro tempo, nella quale molte cose scompariranno."*
 >> \- Parole di Théoden a Dunclivo, in Il ritorno del re

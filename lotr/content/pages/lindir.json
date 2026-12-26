@@ -1,0 +1,88 @@
+{
+  "sentence": {
+    "en": "Lindir is the Elf of Rivendell who hears Bilbo's Song of Eärendil and cannot say which lines are the Hobbit's and which are Aragorn's, since mortals all seem alike to him.",
+    "de": "Lindir ist der Elb aus Bruchtal, der Bilbos Lied von Earendil hört und nicht sagen kann, welche Verse vom Hobbit und welche von Aragorn stammen, denn Sterbliche wirken auf ihn alle gleich.",
+    "es": "Lindir es el elfo de Rivendel que oye la Canción de Eärendil de Bilbo y no sabe decir qué versos son del hobbit y cuáles de Aragorn, pues todos los mortales le parecen iguales.",
+    "fr": "Elfe de Fondcombe, Lindir écoute le Chant d'Eärendil de Bilbon sans pouvoir dire quels vers sont du Hobbit et lesquels d'Aragorn, car tous les mortels lui semblent pareils.",
+    "it": "Lindir è l'Elfo di Gran Burrone che ascolta il Canto di Eärendil di Bilbo e non sa dire quali versi siano dello Hobbit e quali di Aragorn: per lui i mortali si somigliano tutti.",
+    "ja": "裂け谷のエルフ、リンディアは、ビルボの『エアレンディルの歌』を聞いても、定命の者はみな似たり寄ったりに思えるため、どの行がホビットの作でどの行がアラゴルンの作か言い当てられない。",
+    "ko": "깊은골의 요정 린디르는 필멸자가 다 비슷해 보이는 탓에, 빌보가 부른 에아렌딜의 노래를 듣고도 어느 구절이 호빗의 것이고 어느 구절이 아라고른의 것인지 가려내지 못한다.",
+    "pt": "Lindir é o elfo de Valfenda que ouve a Canção de Eärendil de Bilbo e não sabe dizer quais versos são do hobbit e quais são de Aragorn, pois os mortais lhe parecem todos iguais.",
+    "ru": "Линдир — эльф из Ривенделла, который слушает «Песнь об Эарендиле» Бильбо и не может отличить строки хоббита от строк Арагорна: все смертные для него на одно лицо.",
+    "tr": "Ayrıkvadili elf Lindir, Bilbo'nun Eärendil Şarkısı'nı dinler ama hangi dizelerin hobbite, hangilerinin Aragorn'a ait olduğunu çıkaramaz; çünkü ona göre bütün ölümlüler birbirine benzer.",
+    "zh": "幽谷的精灵林迪尔听了比尔博的《埃雅仁迪尔之歌》，却说不出哪些诗句出自这个霍比特人，哪些出自阿拉贡，因为凡人在他看来全都差不多。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Elf, of unknown kindred",
+        "de": "Elb unbekannten Stammes",
+        "es": "Elfo, de linaje desconocido",
+        "fr": "Elfe, de lignée inconnue",
+        "it": "Elfo, di stirpe ignota",
+        "ja": "エルフ（どの一族かは不明）",
+        "ko": "요정, 갈래는 알 수 없음",
+        "pt": "Elfo, de linhagem desconhecida",
+        "ru": "Эльф неизвестного рода",
+        "tr": "Elf, hangi soydan olduğu bilinmiyor",
+        "zh": "精灵，所属族系不详"
+      },
+      "wiki": "elves"
+    },
+    {
+      "label": "home",
+      "wiki": "rivendell"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Likening mortals to sheep",
+        "de": "Vergleich der Sterblichen mit Schafen",
+        "es": "Comparar a los mortales con ovejas",
+        "fr": "Avoir comparé les mortels à des moutons",
+        "it": "Aver paragonato i mortali alle pecore",
+        "ja": "定命の者を羊にたとえたこと",
+        "ko": "필멸자를 양에 빗댄 말",
+        "pt": "Comparar os mortais a ovelhas",
+        "ru": "Сравнил смертных с овцами",
+        "tr": "Ölümlüleri koyunlara benzetmesi",
+        "zh": "把凡人比作绵羊"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Bret McKenzie",
+        "de": "Bret McKenzie",
+        "es": "Bret McKenzie",
+        "fr": "Bret McKenzie",
+        "it": "Bret McKenzie",
+        "ja": "ブレット・マッケンジー",
+        "ko": "브렛 매켄지",
+        "pt": "Bret McKenzie",
+        "ru": "Брет Маккензи",
+        "tr": "Bret McKenzie",
+        "zh": "布雷特·麦肯齐"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "lindir",
+      "occasion": {
+        "en": "to Bilbo in the Hall of Fire at Rivendell, after the Song of Eärendil",
+        "de": "zu Bilbo in der Halle des Feuers in Bruchtal, nach dem Lied von Earendil",
+        "es": "a Bilbo en la Sala del Fuego de Rivendel, tras la Canción de Eärendil",
+        "fr": "à Bilbon, dans la Salle du Feu à Fondcombe, après le Chant d'Eärendil",
+        "it": "a Bilbo nel Salone del Fuoco di Gran Burrone, dopo il Canto di Eärendil",
+        "ja": "ビルボに、裂け谷の火の間で、『エアレンディルの歌』のあとに",
+        "ko": "깊은골 불의 방에서 에아렌딜의 노래가 끝난 뒤 빌보에게",
+        "pt": "a Bilbo, no Salão do Fogo, em Valfenda, após a Canção de Eärendil",
+        "ru": "Бильбо, в Каминном зале Ривенделла, после «Песни об Эарендиле»",
+        "tr": "Bilbo'ya, Ayrıkvadi'deki Ateş Salonu'nda, Eärendil Şarkısı'ndan sonra",
+        "zh": "对比尔博，在幽谷的火焰厅，《埃雅仁迪尔之歌》唱罢"
+      }
+    }
+  ]
+}

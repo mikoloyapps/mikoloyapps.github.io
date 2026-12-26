@@ -1,4 +1,4 @@
-![](durinIV/1.jpg)
+![Durin IV ergue um pedaço reluzente de minério de mithril (série)](durinIV/1.jpg)
 
 <53>**Durin IV** foi um Rei do Povo de Durin e de Khazad-dûm na Segunda Era.
 

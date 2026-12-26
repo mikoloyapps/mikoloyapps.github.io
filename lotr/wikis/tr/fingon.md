@@ -1,4 +1,4 @@
-![](fingon/1.jpg)
+![Yiğit Fingon, eldivenli elinde yırtıcı bir kuşla](fingon/1.jpg)
 
 <53>"Yiğit" **Fingon** Noldorin bir elfti; Fingolfin'in en büyük oğlu, Turgon, Aredhel ve Argon'un ağabeyiydi.
 

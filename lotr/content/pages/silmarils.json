@@ -1,0 +1,226 @@
+{
+  "sentence": {
+    "en": "Fëanor locked the light of the Two Trees into three jewels, the Silmarils, and Elves killed Elves for them until sky, earth and sea each held one.",
+    "de": "In drei Juwelen, den Silmaril, schloss Feanor das Licht der Zwei Bäume ein, und Elben töteten Elben um ihretwillen, bis Himmel, Erde und Meer je einen von ihnen bargen.",
+    "es": "Fëanor encerró la luz de los Dos Árboles en tres joyas, los Silmarils, y por ellas los elfos mataron a elfos hasta que el cielo, la tierra y el mar tuvieron cada uno la suya.",
+    "fr": "Fëanor enferma la lumière des Deux Arbres dans trois joyaux, les Silmarils ; pour eux, des Elfes tuèrent des Elfes, jusqu'à ce que le ciel, la terre et la mer en aient chacun un.",
+    "it": "Fëanor racchiuse la luce dei Due Alberi in tre gioielli, i Silmaril, e per essi gli Elfi uccisero altri Elfi, finché cielo, terra e mare non ne ebbero uno ciascuno.",
+    "ja": "フェアノールは二つの木の光を三つの宝玉シルマリルに封じ込め、エルフはそれをめぐって同胞を殺し合い、ついに宝玉は空と大地と海に一つずつ収まった。",
+    "ko": "페아노르가 두 나무의 빛을 세 보석 실마릴들에 가두자, 이를 두고 요정이 요정을 죽이는 싸움이 이어졌고 마침내 하늘과 땅과 바다가 하나씩 품게 되었다.",
+    "pt": "Fëanor encerrou a luz das Duas Árvores em três joias, as Silmarils, e elfos mataram elfos por elas até que céu, terra e mar guardassem uma cada um.",
+    "ru": "Феанор заключил свет Двух Древ в три драгоценных камня, Сильмариллы, и эльфы убивали за них эльфов, пока небу, земле и морю не досталось по одному.",
+    "tr": "Fëanor, İki Ağaç'ın ışığını üç mücevhere, Silmarillere hapsetti; göğe, toprağa ve denize birer tane düşene dek elfler onlar uğruna elf kanı döktü.",
+    "zh": "费艾诺将双圣树的光芒封入三颗宝石，是为精灵宝钻；精灵为它们自相残杀，直到天空、大地与海洋各得其一。"
+  },
+  "facts": [
+    {
+      "label": "madeBy",
+      "wiki": "feanor"
+    },
+    {
+      "label": "made",
+      "text": {
+        "en": "In Valinor, before the Sun and Moon",
+        "de": "In Valinor, vor Sonne und Mond",
+        "es": "En Valinor, antes del Sol y la Luna",
+        "fr": "Valinor, avant le Soleil et la Lune",
+        "it": "A Valinor, prima del Sole e della Luna",
+        "ja": "太陽と月の誕生以前、ヴァリノールにて",
+        "ko": "해와 달 이전, 발리노르",
+        "pt": "Em Valinor, antes do Sol e da Lua",
+        "ru": "Валинор, до появления Солнца и Луны",
+        "tr": "Güneş ve Ay'dan önce, Valinor",
+        "zh": "日月诞生之前的维林诺"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Burn evil hands and mortal flesh",
+        "de": "Verbrennen böse und sterbliche Hände",
+        "es": "Queman manos malvadas y carne mortal",
+        "fr": "Brûlent mains impures et chair mortelle",
+        "it": "Bruciano mani malvagie e carni mortali",
+        "ja": "悪しき者の手と定命の者の肉体を焼く",
+        "ko": "악한 손과 필멸의 살을 태움",
+        "pt": "Queimam mãos malignas e carne mortal",
+        "ru": "Жгут злые руки и смертную плоть",
+        "tr": "Kötü elleri ve ölümlü teni yakma",
+        "zh": "灼伤邪恶之手与凡人血肉"
+      }
+    },
+    {
+      "label": "bearers",
+      "text": {
+        "en": "Morgoth, Beren and Eärendil",
+        "de": "Morgoth, Beren und Earendil",
+        "es": "Morgoth, Beren y Eärendil",
+        "fr": "Morgoth, Beren et Eärendil",
+        "it": "Morgoth, Beren ed Eärendil",
+        "ja": "モルゴス、ベレン、エアレンディル",
+        "ko": "모르고스, 베렌, 에아렌딜",
+        "pt": "Morgoth, Beren e Eärendil",
+        "ru": "Моргот, Берен и Эарендиль",
+        "tr": "Morgoth, Beren ve Eärendil",
+        "zh": "魔苟斯、贝伦与埃雅仁迪尔"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "One each in the sky, earth and sea",
+        "de": "Je einer in Himmel, Erde und Meer",
+        "es": "Cielo, tierra y mar: uno en cada lugar",
+        "fr": "Un au ciel, un en terre, un en mer",
+        "it": "Uno ciascuno a cielo, terra e mare",
+        "ja": "空と大地と海に一つずつ",
+        "ko": "하늘, 땅, 바다에 하나씩",
+        "pt": "Uma no céu, uma na terra e uma no mar",
+        "ru": "По одному в небе, в земле и в море",
+        "tr": "Biri gökte, biri toprakta, biri denizde",
+        "zh": "天空、大地、海洋各得一颗"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Fëanor captures the blended light of the Two Trees in three jewels",
+        "de": "Feanor fängt das vermischte Licht der Zwei Bäume in drei Juwelen ein",
+        "es": "Fëanor captura en tres joyas la luz entremezclada de los Dos Árboles",
+        "fr": "Fëanor capture dans trois joyaux la lumière mêlée des Deux Arbres",
+        "it": "Fëanor imprigiona in tre gioielli la luce commista dei Due Alberi",
+        "ja": "フェアノールが二つの木の混じり合う光を三つの宝玉に封じ込める",
+        "ko": "페아노르가 두 나무의 어우러진 빛을 세 보석에 담아낸다",
+        "pt": "Fëanor captura em três joias a luz mesclada das Duas Árvores",
+        "ru": "Феанор заключает слитый воедино свет Двух Древ в три драгоценных камня",
+        "tr": "Fëanor, İki Ağaç'ın birbirine karışan ışığını üç mücevhere hapseder",
+        "zh": "费艾诺将双圣树交融的光芒封存在三颗宝石之中"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor, later called Morgoth, kills Finwë at Formenos and steals the Silmarils",
+        "de": "Melkor, später Morgoth genannt, tötet Finwe in Formenos und raubt die Silmaril",
+        "es": "Melkor, más tarde llamado Morgoth, mata a Finwë en Formenos y roba los Silmarils",
+        "fr": "Melkor, plus tard nommé Morgoth, tue Finwë à Formenos et vole les Silmarils",
+        "it": "Melkor, poi chiamato Morgoth, uccide Finwë a Formenos e ruba i Silmaril",
+        "ja": "のちにモルゴスと呼ばれるメルコールが、フォルメノスでフィンウェを殺し、シルマリルを奪う",
+        "ko": "훗날 모르고스라 불리는 멜코르가 포르메노스에서 핀웨를 죽이고 실마릴들을 훔친다",
+        "pt": "Melkor, mais tarde chamado Morgoth, mata Finwë em Formenos e rouba as Silmarils",
+        "ru": "Мелькор, позже прозванный Морготом, убивает Финвэ в Форменосе и похищает Сильмариллы",
+        "tr": "Sonradan Morgoth diye anılacak Melkor, Formenos'ta Finwë'yi öldürür ve Silmarilleri çalar",
+        "zh": "米尔寇，即后来的魔苟斯，在佛米诺斯杀害芬威，盗走精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor and his seven sons swear to pursue anyone who keeps a Silmaril from them",
+        "de": "Feanor und seine sieben Söhne schwören, jeden zu verfolgen, der ihnen einen Silmaril vorenthält",
+        "es": "Fëanor y sus siete hijos juran perseguir a todo aquel que les niegue un Silmaril",
+        "fr": "Fëanor et ses sept fils jurent de poursuivre quiconque leur refuserait un Silmaril",
+        "it": "Fëanor e i suoi sette figli giurano di dare la caccia a chiunque neghi loro un Silmaril",
+        "ja": "フェアノールと七人の息子が、シルマリルを渡さぬ者は誰であれ追い続けると誓う",
+        "ko": "페아노르와 일곱 아들이 실마릴을 내주지 않는 자는 누구든 끝까지 쫓겠다고 맹세한다",
+        "pt": "Fëanor e seus sete filhos juram perseguir quem quer que os prive de uma Silmaril",
+        "ru": "Феанор и семеро его сыновей клянутся преследовать всякого, кто удержит у себя их Сильмарилл",
+        "tr": "Fëanor ile yedi oğlu, kendilerinden bir Silmaril esirgeyen herkesin peşine düşmeye ant içer",
+        "zh": "费艾诺与七个儿子立下誓言：谁敢扣留精灵宝钻，他们必追讨到底"
+      }
+    },
+    {
+      "text": {
+        "en": "Beren cuts a Silmaril from Morgoth's iron crown after Lúthien sings him to sleep",
+        "de": "Lúthien singt Morgoth in Schlaf, und Beren schneidet einen Silmaril aus dessen Eiserner Krone",
+        "es": "Lúthien duerme a Morgoth con su canto, y Beren le arranca un Silmaril de la corona de hierro",
+        "fr": "Lúthien endort Morgoth par son chant, et Beren détache un Silmaril de sa Couronne de Fer",
+        "it": "Lúthien addormenta Morgoth col suo canto e Beren stacca un Silmaril dalla Corona Ferrea",
+        "ja": "ルーシエンが歌でモルゴスを眠らせ、ベレンが鉄の冠からシルマリルを一つ切り取る",
+        "ko": "루시엔이 노래로 모르고스를 잠재우자 베렌이 그의 강철왕관에서 실마릴 하나를 잘라 낸다",
+        "pt": "Depois que Lúthien adormece Morgoth com seu canto, Beren corta uma Silmaril da Coroa de Ferro dele",
+        "ru": "Берен вырезает Сильмарилл из железной короны Моргота, которого Лутиэн усыпила песней",
+        "tr": "Lúthien şarkısıyla Morgoth'u uyutunca Beren onun demir tacından bir Silmaril kesip çıkarır",
+        "zh": "露西恩以歌声令魔苟斯沉睡，贝伦从他的铁王冠上撬下一颗精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "The sons of Fëanor attack Doriath and Dior dies, but Elwing escapes with the Silmaril",
+        "de": "Die Söhne Feanors überfallen Doriath, und Dior fällt, doch Elwing entkommt mit dem Silmaril",
+        "es": "Los hijos de Fëanor atacan Doriath y Dior muere, pero Elwing escapa con el Silmaril",
+        "fr": "Les fils de Fëanor attaquent le Doriath et Dior périt, mais Elwing s'enfuit avec le Silmaril",
+        "it": "I figli di Fëanor attaccano il Doriath e Dior muore, ma Elwing fugge con il Silmaril",
+        "ja": "フェアノールの息子たちがドリアスを襲い、ディオルは死ぬが、エルウィングはシルマリルを持って逃れる",
+        "ko": "페아노르의 아들들이 도리아스를 공격해 디오르가 죽지만, 엘윙은 실마릴을 지니고 탈출한다",
+        "pt": "Os filhos de Fëanor atacam Doriath e Dior morre, mas Elwing escapa com a Silmaril",
+        "ru": "Сыновья Феанора нападают на Дориат, Диор гибнет, но Эльвинг спасается с Сильмариллом",
+        "tr": "Fëanor'un Oğulları Doriath'a saldırır, Dior ölür ama Elwing Silmaril'le birlikte kaçar",
+        "zh": "费艾诺众子进攻多瑞亚斯，迪奥身亡，埃尔汶带着精灵宝钻逃脱"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil reaches Valinor with the Silmaril on his forehead and wins the help of the Valar",
+        "de": "Earendil erreicht Valinor mit dem Silmaril auf der Stirn und gewinnt die Hilfe der Valar",
+        "es": "Eärendil llega a Valinor con el Silmaril en la frente y obtiene la ayuda de los Valar",
+        "fr": "Eärendil atteint Valinor, le Silmaril au front, et obtient l'aide des Valar",
+        "it": "Eärendil giunge a Valinor con il Silmaril sulla fronte e ottiene l'aiuto dei Valar",
+        "ja": "エアレンディルが額にシルマリルを着けてヴァリノールに至り、ヴァラールの助力を得る",
+        "ko": "에아렌딜이 이마에 실마릴을 달고 발리노르에 이르러 발라들의 도움을 얻어 낸다",
+        "pt": "Eärendil chega a Valinor com a Silmaril na fronte e obtém a ajuda dos Valar",
+        "ru": "Эарендиль с Сильмариллом на челе достигает Валинора и добивается помощи валар",
+        "tr": "Eärendil alnında Silmaril'le Valinor'a varır ve Valar'ın yardımını kazanır",
+        "zh": "埃雅仁迪尔额佩精灵宝钻抵达维林诺，赢得维拉的援助"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar raise Eärendil's ship into the heavens, and his Silmaril shines as a star",
+        "de": "Die Valar heben Earendils Schiff an den Himmel, und sein Silmaril leuchtet als Stern",
+        "es": "Los Valar elevan a los cielos el barco de Eärendil, y su Silmaril brilla como una estrella",
+        "fr": "Les Valar élèvent le navire d'Eärendil dans les cieux, où son Silmaril brille comme une étoile",
+        "it": "I Valar innalzano nei cieli la nave di Eärendil, e il suo Silmaril risplende come una stella",
+        "ja": "ヴァラールがエアレンディルの船を天に上げ、そのシルマリルが星となって輝く",
+        "ko": "발라들이 에아렌딜의 배를 하늘로 올리고, 그의 실마릴은 별이 되어 빛난다",
+        "pt": "Os Valar elevam o navio de Eärendil aos céus, e sua Silmaril brilha como uma estrela",
+        "ru": "Валар возносят корабль Эарендиля на небеса, и его Сильмарилл сияет звездой",
+        "tr": "Valar, Eärendil'in gemisini göklere yükseltir, Silmaril'i de bir yıldız olup parlar",
+        "zh": "维拉将埃雅仁迪尔的船升上苍穹，他的精灵宝钻化作闪耀的星辰"
+      }
+    },
+    {
+      "text": {
+        "en": "Maedhros leaps into a chasm of fire with one Silmaril, and Maglor throws the other into the sea",
+        "de": "Maedhros stürzt sich mit einem Silmaril in einen feurigen Abgrund, und Maglor wirft den anderen ins Meer",
+        "es": "Maedhros se arroja a una sima de fuego con un Silmaril, y Maglor lanza el otro al mar",
+        "fr": "Maedhros se jette avec un Silmaril dans un gouffre de feu, et Maglor lance l'autre dans la mer",
+        "it": "Maedhros si getta con un Silmaril in una voragine di fuoco, e Maglor scaglia l'altro in mare",
+        "ja": "マイズロスはシルマリルの一つとともに火の裂け目に身を投げ、マグロールはもう一つを海に投じる",
+        "ko": "마에드로스는 실마릴 하나와 함께 불의 구렁에 뛰어들고, 마글로르는 다른 하나를 바다에 던진다",
+        "pt": "Maedhros salta num abismo de fogo com uma Silmaril, e Maglor lança a outra ao mar",
+        "ru": "Маэдрос бросается с одним Сильмариллом в огненную пропасть, а Маглор швыряет другой в море",
+        "tr": "Maedhros bir Silmaril'le ateş dolu bir yarığa atlar, Maglor ise ötekini denize fırlatır",
+        "zh": "迈兹洛斯带着一颗精灵宝钻跃入烈火深渊，玛格洛尔将另一颗抛入大海"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "feanor",
+      "occasion": {
+        "en": "to the Valar, when Yavanna needs the jewels to revive the Two Trees",
+        "de": "zu den Valar, als Yavanna zur Rettung der Zwei Bäume die Juwelen braucht",
+        "es": "a los Valar, cuando Yavanna necesita las joyas para revivir los Dos Árboles",
+        "fr": "aux Valar, quand Yavanna a besoin des joyaux pour ranimer les Deux Arbres",
+        "it": "ai Valar, quando a Yavanna servono i gioielli per ridare vita ai Due Alberi",
+        "ja": "二つの木の蘇生にヤヴァンナが宝玉を必要としたとき、ヴァラールに",
+        "ko": "두 나무를 되살리려는 야반나에게 보석이 필요할 때, 발라들에게",
+        "pt": "aos Valar, quando Yavanna precisa das joias para reviver as Duas Árvores",
+        "ru": "обращаясь к валар, когда Йаванне нужны камни, чтобы оживить Два Древа",
+        "tr": "Valar'a, Yavanna İki Ağaç'ı diriltmek için mücevherlere ihtiyaç duyduğunda",
+        "zh": "对维拉说，当时雅凡娜需要这些宝石来救活双圣树"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](maeglin/1.jpg)
+![Maeglin, fils d'Eöl, tenant une épée à lame sombre](maeglin/1.jpg)
 
 <53>**Maeglin** était un Elfe, le fils d'Eöl, l'« Elfe Sombre », et d'Aredhel, fille de Fingolfin. Il vécut durant le Premier Âge du Soleil en Terre du Milieu, et fut un seigneur du royaume elfique caché de Gondolin. Il devint tristement célèbre pour avoir livré l'emplacement de Gondolin au Seigneur Ténébreux Morgoth.
 

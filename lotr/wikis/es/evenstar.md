@@ -1,4 +1,4 @@
-![](evenstar/1.jpg)
+![Arwen con el colgante de la Estrella de la Tarde, bajo una luz pálida (película)](evenstar/1.jpg)
 
 > *"lleva ahora esto en memoria de Piedra de Elfo y de Estrella de la Tarde"*
 >> \- Arwen, a Frodo en El retorno del Rey

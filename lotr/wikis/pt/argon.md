@@ -1,4 +1,4 @@
-![](argon/1.jpg)
+![Argon de armadura prateada e manto forrado de pele em uma floresta nevada](argon/1.jpg)
 
 <53>**Argon** foi o quarto filho e o caçula de Fingolfin, o Alto Rei dos Noldor em Beleriand. Ele foi um dos poderosos Príncipes dos Noldor em Tirion, em Valinor. Além disso, Argon cresceu em Valinor até que, mais tarde, os Noldor partiram para o exílio na Terra-média, para onde ele viajou com o pai, Fingolfin, e os irmãos.
 

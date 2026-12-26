@@ -1,4 +1,4 @@
-![](evenstar/1.jpg)
+![Arwen con al collo la Stella del Vespro, immersa in una luce pallida (film)](evenstar/1.jpg)
 
 > *"porta ora questo in memoria di Gemma Elfica e di Stella del Vespro"*
 >> \- Arwen a Frodo, ne Il ritorno del re

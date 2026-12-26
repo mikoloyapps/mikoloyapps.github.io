@@ -1,4 +1,4 @@
-![](lakeTown/1.jpg)
+![Os telhados de madeira, as torres e os canais gelados da Cidade do Lago (filme)](lakeTown/1.jpg)
 
 > *"Mas tudo fracassará em tristeza, e o Lago brilhará e arderá."*
 >> \- Bard, recitando a antiga profecia na Cidade do Lago, em O Hobbit: A Desolação de Smaug (filme)

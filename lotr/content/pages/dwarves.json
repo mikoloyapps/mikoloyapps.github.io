@@ -1,0 +1,254 @@
+{
+  "sentence": {
+    "en": "Aulë made the Dwarves in secret before any Elf or Man had woken: a stubborn people of smiths and miners whom even the Rings of Power could not enslave.",
+    "de": "Aule schuf die Zwerge im Geheimen, noch ehe ein Elb oder Mensch erwacht war: ein störrisches Volk von Schmieden und Bergleuten, das nicht einmal die Ringe der Macht zu knechten vermochten.",
+    "es": "Aulë creó a los Enanos en secreto, antes de que despertara ningún Elfo ni Hombre: un pueblo terco de herreros y mineros al que ni los Anillos de Poder lograron esclavizar.",
+    "fr": "Aulë créa les Nains en secret, avant l'éveil des Elfes et des Hommes : un peuple obstiné de forgerons et de mineurs que même les Anneaux de Pouvoir ne purent asservir.",
+    "it": "Aulë creò i Nani in segreto, prima del risveglio di Elfi e Uomini: un popolo testardo di fabbri e minatori che nemmeno gli Anelli del Potere riuscirono a rendere schiavo.",
+    "ja": "ドワーフは、エルフも人間もまだ目覚めぬうちにアウレがひそかに造った、鍛冶と採掘に長けた頑固な民で、力の指輪をもってしても隷属させることはできなかった。",
+    "ko": "요정과 인간이 깨어나기도 전에 아울레가 몰래 만든 난쟁이는 대장장이와 광부로 이루어진 고집 센 종족으로, 힘의 반지조차 그들을 노예로 삼지 못했다.",
+    "pt": "Aulë fez os anões em segredo, antes que qualquer elfo ou homem despertasse: um povo teimoso de ferreiros e mineiros que nem os Anéis de Poder conseguiram escravizar.",
+    "ru": "Аулэ втайне создал гномов прежде, чем пробудился хоть один эльф или человек, — упрямый народ кузнецов и рудокопов, который не смогли поработить даже Кольца власти.",
+    "tr": "Aulë cüceleri, daha hiçbir elf ya da insan uyanmadan gizlice yarattı: Güç Yüzükleri'nin bile köle edemediği, demirci ve madencilerden oluşan inatçı bir halk.",
+    "zh": "精灵和人类都还不曾苏醒，奥力便已悄悄造出了矮人：这个倔强的民族以锻造和采矿为业，连力量之戒也无法奴役他们。"
+  },
+  "facts": [
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Aulë, the smith among the Valar",
+        "de": "Aule, der Schmied unter den Valar",
+        "es": "Aulë, el herrero de los Valar",
+        "fr": "Aulë, le forgeron des Valar",
+        "it": "Aulë, il fabbro dei Valar",
+        "ja": "アウレ（ヴァラールの鍛冶）",
+        "ko": "발라들의 대장장이 아울레",
+        "pt": "Aulë, o ferreiro dos Valar",
+        "ru": "Аулэ, кузнец среди валар",
+        "tr": "Valar'ın demircisi Aulë",
+        "zh": "奥力，维拉中的工匠"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Khazad-dûm, Erebor, the Blue Mountains",
+        "de": "Khazad-dûm, Erebor, Blaue Berge",
+        "es": "Khazad-dûm, Erebor, Montañas Azules",
+        "fr": "Khazad-dûm, Erebor, Montagnes Bleues",
+        "it": "Khazad-dûm, Erebor, Monti Azzurri",
+        "ja": "カザド＝ドゥム、エレボール、青の山脈",
+        "ko": "크하잣둠, 에레보르, 청색산맥",
+        "pt": "Khazad-dûm, Erebor, Montanhas Azuis",
+        "ru": "Кхазад-дум, Эребор, Синие горы",
+        "tr": "Khazad-dûm, Erebor, Mavi Dağlar",
+        "zh": "卡扎督姆、埃瑞博、蓝色山脉"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Stonework, mithril and long grudges",
+        "de": "Steinmetzkunst, Mithril, langer Groll",
+        "es": "Cantería, mithril y largos rencores",
+        "fr": "Maçonnerie, mithril, longues rancunes",
+        "it": "Opere in pietra, mithril, lunghi rancori",
+        "ja": "石工の技、ミスリル、根深い恨み",
+        "ko": "석공술, 미스릴, 오랜 원한",
+        "pt": "Cantaria, mithril e longos rancores",
+        "ru": "Работа по камню, мифрил и долгие обиды",
+        "tr": "Taş işçiliği, mithril ve dinmeyen kin",
+        "zh": "石工技艺、秘银和经久不消的积怨"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Khazâd, Naugrim, Gonnhirrim",
+        "de": "Khazâd, Naugrim, Gonnhirrim",
+        "es": "Khazâd, Naugrim, Gonnhirrim",
+        "fr": "Khazâd, Naugrim, Gonnhirrim",
+        "it": "Khazâd, Naugrim, Gonnhirrim",
+        "ja": "カザド、ナウグリム、ゴンヒアリム",
+        "ko": "크하자드, 나우그림, 곤히림",
+        "pt": "Khazâd, Naugrim, Gonnhirrim",
+        "ru": "Кхазад, наугрим, гоннхиррим",
+        "tr": "Khazâd, Naugrim, Gonnhirrim",
+        "zh": "卡扎德、瑙格人、贡希尔人"
+      }
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Khuzdul, kept secret from outsiders",
+        "de": "Khuzdul, vor Fremden geheim gehalten",
+        "es": "Khuzdul, oculto a los extraños",
+        "fr": "Khuzdul, tenu secret aux étrangers",
+        "it": "Khuzdul, celato agli estranei",
+        "ja": "クズドゥル（よそ者には秘密）",
+        "ko": "크후즈둘(외부인에게는 비밀)",
+        "pt": "Khuzdul, segredo para os forasteiros",
+        "ru": "Кхуздул, хранимый в тайне от чужаков",
+        "tr": "Yabancılardan gizlenen Khuzdul",
+        "zh": "库兹都语，对外族秘而不宣"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Aulë makes the Seven Fathers in secret, and Ilúvatar gives them lives of their own",
+        "de": "Aule erschafft heimlich die Sieben Väter, und Ilúvatar schenkt ihnen eigenes Leben",
+        "es": "Aulë crea en secreto a los Siete Padres, e Ilúvatar les concede vida propia",
+        "fr": "Aulë crée les Sept Pères en secret, et Ilúvatar leur accorde une vie propre",
+        "it": "Aulë crea in segreto i Sette Padri, e Ilúvatar dona loro una vita propria",
+        "ja": "アウレがひそかに七人の父祖を造り、イルーヴァタールが彼らに独自の命を授ける",
+        "ko": "아울레가 일곱 조상을 몰래 만들고, 일루바타르가 그들에게 독자적인 생명을 준다",
+        "pt": "Aulë faz os Sete Pais em segredo, e Ilúvatar lhes concede vida própria",
+        "ru": "Аулэ втайне создаёт Семерых Праотцев, и Илуватар дарует им собственную жизнь",
+        "tr": "Aulë Yedi Baba'yı gizlice yaratır, Ilúvatar da onlara kendilerine ait birer yaşam bağışlar",
+        "zh": "奥力秘密造出矮人七祖，伊露维塔赐予他们自己的生命"
+      }
+    },
+    {
+      "text": {
+        "en": "Durin sees a crown of seven stars above his reflection in a lake and founds Khazad-dûm",
+        "de": "Durin sieht in einem See eine Krone aus sieben Sternen über seinem Spiegelbild und gründet Khazad-dûm",
+        "es": "Durin ve una corona de siete estrellas sobre su reflejo en un lago y funda Khazad-dûm",
+        "fr": "Durin voit dans un lac une couronne de sept étoiles au-dessus de son reflet et fonde Khazad-dûm",
+        "it": "Durin vede una corona di sette stelle sopra il proprio riflesso in un lago e fonda Khazad-dûm",
+        "ja": "ドゥリンが湖に映る自分の頭上に七つの星の冠を見て、カザド＝ドゥムを築く",
+        "ko": "두린이 호수에 비친 제 모습 위로 일곱 별의 왕관을 보고 크하잣둠을 세운다",
+        "pt": "Durin vê num lago uma coroa de sete estrelas sobre seu reflexo e funda Khazad-dûm",
+        "ru": "Дурин видит в озере венец из семи звёзд над своим отражением и основывает Кхазад-дум",
+        "tr": "Durin, bir göldeki yansımasının başı üstünde yedi yıldızdan bir taç görür ve Khazad-dûm'u kurar",
+        "zh": "都林在湖中看见自己的倒影上方有七星之冠，于是建立卡扎督姆"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Azaghâl of Belegost wounds the dragon Glaurung at the Battle of Unnumbered Tears",
+        "de": "Azaghâl von Belegost verwundet in der Schlacht der Ungezählten Tränen den Drachen Glaurung",
+        "es": "Azaghâl de Belegost hiere al dragón Glaurung en la Batalla de las Lágrimas Innumerables",
+        "fr": "Azaghâl de Belegost blesse le dragon Glaurung à la Bataille des Larmes Innombrables",
+        "it": "Azaghâl di Belegost ferisce il drago Glaurung nella Battaglia delle Innumerevoli Lacrime",
+        "ja": "ベレグオストのアザガールが、涙尽きざる合戦で竜グラウルングに傷を負わせる",
+        "ko": "한없는 눈물의 전투에서 벨레고스트의 아자그할이 용 글라우룽에게 상처를 입힌다",
+        "pt": "Azaghâl de Belegost fere o dragão Glaurung na Batalha das Lágrimas Incontáveis",
+        "ru": "Азагхал из Белегоста ранит дракона Глаурунга в Битве Бессчётных Слёз",
+        "tr": "Belegostlu Azaghâl, Sayısız Gözyaşı Savaşı'nda ejderha Glaurung'u yaralar",
+        "zh": "泪雨之战中，贝烈戈斯特的阿扎格哈尔刺伤恶龙格劳龙"
+      }
+    },
+    {
+      "text": {
+        "en": "Smiths of Nogrod kill the Elven king Thingol over the Nauglamír and its Silmaril",
+        "de": "Schmiede aus Nogrod erschlagen den Elbenkönig Thingol wegen des Nauglamír und seines Silmaril",
+        "es": "Unos herreros de Nogrod matan al rey elfo Thingol por el Nauglamír y su Silmaril",
+        "fr": "Des forgerons de Nogrod tuent le roi elfique Thingol pour le Nauglamír et son Silmaril",
+        "it": "Alcuni fabbri di Nogrod uccidono il re elfico Thingol per la Nauglamír e il suo Silmaril",
+        "ja": "ノグロドの鍛冶たちが、ナウグラミーアとそのシルマリルをめぐってエルフの王シンゴルを殺す",
+        "ko": "노그로드의 대장장이들이 나우글라미르와 거기 박힌 실마릴 때문에 요정 왕 싱골을 죽인다",
+        "pt": "Ferreiros de Nogrod matam o rei élfico Thingol pela posse do Nauglamír e de sua Silmaril",
+        "ru": "Кузнецы Ногрода убивают эльфийского короля Тингола из-за Наугламира и его Сильмарилла",
+        "tr": "Nogrodlu demirciler, Nauglamír ve üstündeki Silmaril uğruna elf kralı Thingol'ü öldürür",
+        "zh": "诺格罗德的工匠为夺取瑙格拉弥尔和镶在其上的精灵宝钻，杀害精灵王辛葛"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "The miners of Khazad-dûm wake a Balrog, which kills King Durin VI",
+        "de": "Die Bergleute von Khazad-dûm wecken einen Balrog, der König Durin VI. tötet",
+        "es": "Los mineros de Khazad-dûm despiertan a un Balrog, que mata al rey Durin VI",
+        "fr": "Les mineurs de Khazad-dûm réveillent un Balrog, qui tue le roi Durin VI",
+        "it": "I minatori di Khazad-dûm risvegliano un Balrog, che uccide re Durin VI",
+        "ja": "カザド＝ドゥムの坑夫たちがバルログを目覚めさせ、ドゥリン六世が殺される",
+        "ko": "크하잣둠의 광부들이 깨운 발로그가 국왕 두린 6세를 죽인다",
+        "pt": "Os mineiros de Khazad-dûm despertam um Balrog, que mata o rei Durin VI",
+        "ru": "Рудокопы Кхазад-дума пробуждают балрога, и тот убивает короля Дурина VI",
+        "tr": "Khazad-dûm'un madencileri bir Balrog'u uyandırır, Balrog da Kral VI. Durin'i öldürür",
+        "zh": "卡扎督姆的矿工惊醒一只炎魔，国王都林六世死于其手"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "The Dwarves defeat the Orcs at Azanulbizar but have to burn their many dead",
+        "de": "Die Zwerge besiegen die Orks bei Azanulbizar, müssen aber ihre vielen Toten verbrennen",
+        "es": "Los Enanos derrotan a los Orcos en Azanulbizar, pero deben quemar a sus numerosos muertos",
+        "fr": "Les Nains battent les Orques à Azanulbizar, mais doivent brûler leurs nombreux morts",
+        "it": "I Nani sconfiggono gli Orchi ad Azanulbizar, ma devono bruciare i loro numerosi morti",
+        "ja": "ドワーフがアザヌルビザールでオークを破るが、おびただしい死者を火葬にせざるをえない",
+        "ko": "난쟁이들이 아자눌비자르에서 오르크를 무찌르지만 수많은 전사자를 불태워야 한다",
+        "pt": "Os anões derrotam os orcs em Azanulbizar, mas têm de queimar seus muitos mortos",
+        "ru": "Гномы побеждают орков при Азанулбизаре, но павших так много, что их приходится сжигать",
+        "tr": "Cüceler Azanulbizar'da orkları yener ama çok sayıdaki ölülerini yakmak zorunda kalır",
+        "zh": "矮人在阿扎努比扎击败奥克，却因死者众多，只得将他们火化"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin Oakenshield wins back Erebor with twelve companions and Bilbo, but dies of his wounds",
+        "de": "Thorin Eichenschild gewinnt mit zwölf Gefährten und Bilbo Erebor zurück, erliegt aber seinen Wunden",
+        "es": "Thorin Escudo de Roble recupera Erebor con doce compañeros y Bilbo, pero muere a causa de sus heridas",
+        "fr": "Thorin Écu-de-Chêne reconquiert Erebor avec douze compagnons et Bilbon, mais meurt de ses blessures",
+        "it": "Thorin Scudodiquercia riconquista Erebor con dodici compagni e Bilbo, ma muore per le ferite",
+        "ja": "トーリン・オーケンシールドが十二人の仲間とビルボとともにエレボールを奪還するが、傷がもとで命を落とす",
+        "ko": "참나무방패 소린이 열두 동료, 빌보와 함께 에레보르를 되찾지만 부상으로 숨진다",
+        "pt": "Thorin Escudo de Carvalho reconquista Erebor com doze companheiros e Bilbo, mas morre dos ferimentos",
+        "ru": "Торин Дубощит с двенадцатью спутниками и Бильбо отвоёвывает Эребор, но умирает от ран",
+        "tr": "Thorin Meşekalkan, on iki yoldaşı ve Bilbo'yla Erebor'u geri alır ama aldığı yaralardan ölür",
+        "zh": "梭林·橡木盾与十二个同伴及比尔博一起夺回埃瑞博，自己却伤重而死"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "King Dáin Ironfoot dies at the gate of Erebor, standing over the body of King Brand of Dale",
+        "de": "König Dáin Eisenfuß fällt am Tor von Erebor, über dem Leichnam König Brands von Thal stehend",
+        "es": "El rey Dáin Pie de Hierro muere ante la puerta de Erebor, en pie junto al cuerpo del rey Brand de Valle",
+        "fr": "Le roi Dáin Pied d'Acier meurt à la porte d'Erebor, debout au-dessus du corps du roi Brand de Dale",
+        "it": "Re Dáin Piediferro muore alla porta di Erebor, ritto sul corpo di re Brand di Dale",
+        "ja": "くろがね足のダイン王が、谷間の国のブランド王の亡骸を守ってエレボールの門前で討ち死にする",
+        "ko": "무쇠발 다인 왕이 에레보르 정문에서 너른골 왕 브란드의 시신을 지키고 서서 싸우다 죽는다",
+        "pt": "O rei Dáin Pé de Ferro morre no portão de Erebor, de pé sobre o corpo do rei Brand de Valle",
+        "ru": "Король Даин Железностоп гибнет у ворот Эребора, стоя над телом Бранда, короля Дейла",
+        "tr": "Kral Dáin Demirayak, Dale Kralı Brand'in naaşının başından ayrılmadan Erebor'un kapısında can verir",
+        "zh": "国王戴因·铁足在埃瑞博大门前守护河谷城之王布兰德的遗体，力战而死"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Thorin's company",
+        "de": "Thorins Gemeinschaft",
+        "es": "La compañía de Thorin",
+        "fr": "La compagnie de Thorin",
+        "it": "La compagnia di Thorin",
+        "ja": "トーリンの一行",
+        "ko": "소린 일행",
+        "pt": "A companhia de Thorin",
+        "ru": "Отряд Торина",
+        "tr": "Thorin'in grubu",
+        "zh": "梭林一行"
+      },
+      "occasion": {
+        "en": "sung in Bilbo's house at Bag End, the evening before the quest begins",
+        "de": "gesungen in Bilbos Haus in Beutelsend, am Abend vor Beginn der Fahrt",
+        "es": "cantado en casa de Bilbo, en Bolsón Cerrado, la noche previa a la misión",
+        "fr": "chanté chez Bilbon, à Cul-de-Sac, la veille au soir du départ de la quête",
+        "it": "cantando da Bilbo, a Casa Baggins, la sera prima dell'inizio della Cerca",
+        "ja": "遠征に発つ前の晩、ビルボの住まい袋小路屋敷での歌",
+        "ko": "원정을 떠나기 전날 저녁, 빌보의 집 골목쟁이집에서 부른 노래",
+        "pt": "cantando na casa de Bilbo, em Bolsão, na noite anterior ao início da busca",
+        "ru": "песня в доме Бильбо, в Бэг-Энде, вечером накануне похода",
+        "tr": "yola çıkmadan önceki akşam Bilbo'nun Çıkın Çıkmazı'ndaki evinde şarkı söylerken",
+        "zh": "远征启程前夜，在袋底洞比尔博家中所唱"
+      }
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "sentence": {
+    "en": "The House of Finwë, first royal house of the Ñoldor, springs from one king and his two wives, and through Elros its blood passes to the Kings of Númenor.",
+    "de": "Das Haus Finwes, das erste Königshaus der Noldor, geht auf einen König und seine zwei Frauen zurück, und durch Elros gelangt sein Blut bis zu den Königen von Númenor.",
+    "es": "La Casa de Finwë, primera casa real de los Noldor, nace de un solo rey y sus dos esposas, y a través de Elros su sangre llega a los Reyes de Númenor.",
+    "fr": "Première maison royale des Noldor, la Maison de Finwë est issue d'un roi et de ses deux épouses ; par Elros, son sang passe aux Rois de Númenor.",
+    "it": "La Casa di Finwë, prima casa reale dei Noldor, discende da un solo re e dalle sue due mogli, e attraverso Elros il suo sangue giunge fino ai Re di Númenor.",
+    "ja": "ノルドール最初の王家フィンウェ家は、一人の王と二人の妃に始まり、その血はエルロスを経てヌーメノールの王たちへと受け継がれる。",
+    "ko": "놀도르의 첫 왕가인 핀웨 가문은 한 명의 왕과 두 아내에게서 비롯되었으며, 그 피는 엘로스를 통해 누메노르의 왕들에게 이어진다.",
+    "pt": "A Casa de Finwë, primeira casa real dos Noldor, nasce de um rei e de suas duas esposas e, por meio de Elros, transmite seu sangue aos Reis de Númenor.",
+    "ru": "Дом Финвэ, первый королевский род нолдор, ведёт начало от одного короля и двух его жён, а через Элроса его кровь переходит к королям Нуменора.",
+    "tr": "Noldor'un ilk kraliyet hanedanı olan Finwë Hanedanı, bir kral ile iki eşinden doğar; kanı Elros aracılığıyla Númenor Kralları'na geçer.",
+    "zh": "芬威家族是诺多族的第一个王室家族，源自一位国王和他的两任妻子，其血脉又经由埃尔洛斯传给了努门诺尔的历代国王。"
+  },
+  "facts": [
+    {
+      "label": "founder",
+      "text": {
+        "en": "Finwë, who led the Ñoldor to Aman",
+        "de": "Finwe, der die Noldor nach Aman führte",
+        "es": "Finwë, que guio a los Noldor hasta Aman",
+        "fr": "Finwë, qui mena les Noldor en Aman",
+        "it": "Finwë, che guidò i Noldor ad Aman",
+        "ja": "ノルドールをアマンへ導いたフィンウェ",
+        "ko": "놀도르를 아만으로 이끈 핀웨",
+        "pt": "Finwë, que guiou os Noldor até Aman",
+        "ru": "Финвэ, приведший нолдор в Аман",
+        "tr": "Noldor'u Aman'a götüren Finwë",
+        "zh": "芬威，率诺多族前往阿门洲"
+      },
+      "wiki": "finwe"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Fëanor, Fingolfin and Finarfin",
+        "de": "Feanor, Fingolfin und Finarfin",
+        "es": "Fëanor, Fingolfin y Finarfin",
+        "fr": "Fëanor, Fingolfin et Finarfin",
+        "it": "Fëanor, Fingolfin e Finarfin",
+        "ja": "フェアノールとその異母弟二人",
+        "ko": "페아노르, 핑골핀, 피나르핀",
+        "pt": "Fëanor, Fingolfin e Finarfin",
+        "ru": "Феанор, Финголфин и Финарфин",
+        "tr": "Fëanor, Fingolfin ve Finarfin",
+        "zh": "费艾诺、芬国昐与菲纳芬"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Aman, later also Middle-earth",
+        "de": "Aman, später auch Mittelerde",
+        "es": "Aman y, más tarde, la Tierra Media",
+        "fr": "Aman, puis aussi la Terre du Milieu",
+        "it": "Aman, poi anche la Terra di Mezzo",
+        "ja": "アマン、後に中つ国にも",
+        "ko": "아만, 훗날 가운데땅에도 거주",
+        "pt": "Aman, mais tarde também a Terra-média",
+        "ru": "Аман, позднее и Средиземье",
+        "tr": "Aman, sonradan Orta Dünya da",
+        "zh": "阿门洲，后来也在中洲"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The High Kings of the Ñoldor",
+        "de": "Die Hochkönige der Noldor",
+        "es": "Los Reyes Supremos de los Noldor",
+        "fr": "Les Hauts Rois des Noldor",
+        "it": "I Re Supremi dei Noldor",
+        "ja": "ノルドールの歴代上級王",
+        "ko": "놀도르의 대왕들",
+        "pt": "Os Altos Reis dos Noldor",
+        "ru": "Верховные короли нолдор",
+        "tr": "Noldor'un Yüce Kralları",
+        "zh": "历代诺多族至高王"
+      },
+      "wiki": "noldor"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Finwë marries Míriel in Aman, and she bears him his eldest son, Fëanor",
+        "de": "Finwe heiratet in Aman Míriel, und sie schenkt ihm seinen ältesten Sohn, Feanor",
+        "es": "Finwë se casa en Aman con Míriel, que le da a su primogénito, Fëanor",
+        "fr": "Finwë épouse Míriel en Aman, et elle lui donne son fils aîné, Fëanor",
+        "it": "Finwë sposa Míriel ad Aman e da lei ha il primogenito, Fëanor",
+        "ja": "フィンウェがアマンでミーリエルを娶り、二人の間に長子フェアノールが生まれる",
+        "ko": "핀웨가 아만에서 미리엘과 결혼하고, 미리엘은 맏아들 페아노르를 낳는다",
+        "pt": "Finwë casa-se com Míriel em Aman, e ela lhe dá o filho mais velho, Fëanor",
+        "ru": "Финвэ женится в Амане на Мириэли, и она рожает ему старшего сына, Феанора",
+        "tr": "Finwë, Aman'da Míriel'le evlenir; Míriel ona en büyük oğlu Fëanor'u doğurur",
+        "zh": "芬威在阿门洲娶弥瑞尔为妻，她为他生下长子费艾诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Finwë takes Indis as his second wife, and she becomes the mother of Fingolfin and Finarfin",
+        "de": "Finwe nimmt Indis zur zweiten Frau, und sie wird die Mutter von Fingolfin und Finarfin",
+        "es": "Finwë toma por segunda esposa a Indis, que será la madre de Fingolfin y Finarfin",
+        "fr": "Finwë prend Indis pour seconde épouse, et elle devient la mère de Fingolfin et de Finarfin",
+        "it": "Finwë sposa in seconde nozze Indis, che diventa madre di Fingolfin e Finarfin",
+        "ja": "フィンウェがインディスを二人目の妻に迎え、インディスはフィンゴルフィンとフィナルフィンの母となる",
+        "ko": "핀웨가 인디스를 두 번째 아내로 맞고, 인디스는 핑골핀과 피나르핀의 어머니가 된다",
+        "pt": "Finwë toma Indis como segunda esposa, e ela se torna mãe de Fingolfin e Finarfin",
+        "ru": "Финвэ берёт в жёны Индис, свою вторую супругу, и она становится матерью Финголфина и Финарфина",
+        "tr": "Finwë ikinci eş olarak Indis'i alır; Indis, Fingolfin ile Finarfin'in annesi olur",
+        "zh": "芬威续娶茵迪丝为第二任妻子，她后来生下芬国昐与菲纳芬"
+      }
+    },
+    {
+      "when": "FA 7",
+      "text": {
+        "en": "Fingolfin becomes High King of the Ñoldor after Fingon's rescue of Maedhros",
+        "de": "Fingolfin wird Hochkönig der Noldor, nachdem Fingon Maedhros gerettet hat",
+        "es": "Fingolfin se convierte en Rey Supremo de los Noldor después de que Fingon rescate a Maedhros",
+        "fr": "Fingolfin devient Haut Roi des Noldor après le sauvetage de Maedhros par Fingon",
+        "it": "Fingolfin diventa Re Supremo dei Noldor dopo che Fingon ha salvato Maedhros",
+        "ja": "フィンゴンによるマイズロス救出の後、フィンゴルフィンがノルドールの上級王となる",
+        "ko": "핑곤이 마에드로스를 구출한 뒤 핑골핀이 놀도르의 대왕이 된다",
+        "pt": "Fingolfin torna-se Alto Rei dos Noldor depois que Fingon resgata Maedhros",
+        "ru": "Финголфин становится Верховным королём нолдор после того, как Фингон спасает Маэдроса",
+        "tr": "Fingon'un Maedhros'u kurtarmasının ardından Fingolfin, Noldor'un Yüce Kralı olur",
+        "zh": "芬巩救出迈兹洛斯之后，芬国昐成为诺多族至高王"
+      }
+    },
+    {
+      "when": "FA 456",
+      "text": {
+        "en": "Fingolfin falls in single combat with Morgoth, and his son Fingon takes the kingship",
+        "de": "Fingolfin fällt im Zweikampf mit Morgoth, und sein Sohn Fingon übernimmt die Königswürde",
+        "es": "Fingolfin cae en combate singular con Morgoth y su hijo Fingon asume la realeza",
+        "fr": "Fingolfin tombe en combat singulier contre Morgoth, et son fils Fingon reçoit la royauté",
+        "it": "Fingolfin cade in duello con Morgoth e la corona passa al figlio Fingon",
+        "ja": "フィンゴルフィンがモルゴスとの一騎討ちに斃れ、息子フィンゴンが王位を継ぐ",
+        "ko": "핑골핀이 모르고스와 일대일로 싸우다 쓰러지고, 아들 핑곤이 왕위를 잇는다",
+        "pt": "Fingolfin tomba em combate singular com Morgoth, e seu filho Fingon assume a realeza",
+        "ru": "Финголфин гибнет в поединке с Морготом, и власть переходит к его сыну Фингону",
+        "tr": "Fingolfin, Morgoth'la teke tek dövüşte can verir; krallığı oğlu Fingon devralır",
+        "zh": "芬国昐在与魔苟斯的单独决斗中阵亡，其子芬巩继承王位"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Fingon dies in the Nírnaeth Arnoediad, and the High Kingship goes to Turgon of Gondolin",
+        "de": "Fingon fällt in der Nirnaeth Arnoediad, und die Hochkönigswürde geht an Turgon von Gondolin",
+        "es": "Fingon muere en la Nirnaeth Arnoediad y Turgon de Gondolin pasa a ser Rey Supremo",
+        "fr": "Fingon meurt à la Nírnaeth Arnoediad, et le titre de Haut Roi revient à Turgon de Gondolin",
+        "it": "Fingon muore nella Nírnaeth Arnoediad e il titolo di Re Supremo va a Turgon di Gondolin",
+        "ja": "フィンゴンがニアナイス・アルノイディアドで討ち死にし、上級王位はゴンドリンのトゥアゴンに移る",
+        "ko": "핑곤이 니르나에스 아르노에디아드에서 전사하고, 대왕의 자리는 곤돌린의 투르곤에게 넘어간다",
+        "pt": "Fingon morre na Nirnaeth Arnoediad, e o título de Alto Rei passa a Turgon de Gondolin",
+        "ru": "Фингон гибнет в Нирнаэт Арноэдиад, и Верховным королём становится Тургон из Гондолина",
+        "tr": "Fingon, Nírnaeth Arnoediad'da ölür; Yüce Krallık Gondolinli Turgon'a geçer",
+        "zh": "芬巩在尼尔耐斯·阿诺迪亚德中阵亡，至高王之位传给刚多林的图尔巩"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Turgon dies in the fall of Gondolin, and his nephew Gil-galad becomes High King of the Ñoldor",
+        "de": "Turgon stirbt beim Fall von Gondolin, und sein Neffe Gil-galad wird Hochkönig der Noldor",
+        "es": "Turgon muere en la Caída de Gondolin y su sobrino Gil-galad pasa a ser Rey Supremo de los Noldor",
+        "fr": "Turgon meurt dans la chute de Gondolin, et son neveu Gil-galad devient Haut Roi des Noldor",
+        "it": "Turgon muore nella Caduta di Gondolin e suo nipote Gil-galad diventa Re Supremo dei Noldor",
+        "ja": "ゴンドリンの陥落でトゥアゴンが死に、甥のギル＝ガラドがノルドールの上級王となる",
+        "ko": "곤돌린의 몰락으로 투르곤이 죽고, 조카 길갈라드가 놀도르의 대왕이 된다",
+        "pt": "Turgon morre na Queda de Gondolin, e seu sobrinho Gil-galad torna-se Alto Rei dos Noldor",
+        "ru": "Тургон гибнет при падении Гондолина, и Верховным королём нолдор становится его племянник Гил-галад",
+        "tr": "Turgon, Gondolin'in Düşüşü'nde ölür; yeğeni Gil-galad, Noldor'un Yüce Kralı olur",
+        "zh": "图尔巩在刚多林的陷落中身亡，他的侄子吉尔-加拉德成为诺多族至高王"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil, Turgon's grandson, weds Elwing at the Mouths of Sirion and has two sons, Elros and Elrond",
+        "de": "Earendil, Turgons Enkel, heiratet an den Mündungen des Sirion Elwing und hat zwei Söhne, Elros und Elrond",
+        "es": "Eärendil, nieto de Turgon, se casa con Elwing en las Bocas del Sirion y tiene dos hijos, Elros y Elrond",
+        "fr": "Eärendil, petit-fils de Turgon, épouse Elwing aux Bouches du Sirion et a deux fils, Elros et Elrond",
+        "it": "Eärendil, che ha Turgon per nonno, sposa Elwing alle Bocche del Sirion e ha due figli, Elros ed Elrond",
+        "ja": "トゥアゴンの孫エアレンディルがシリオンの河口でエルウィングと結婚し、エルロスとエルロンドの二子をもうける",
+        "ko": "투르곤의 외손자 에아렌딜이 시리온강 하구에서 엘윙과 결혼하여 두 아들 엘로스와 엘론드를 얻는다",
+        "pt": "Eärendil, neto de Turgon, casa-se com Elwing nas Fozes do Sirion e tem dois filhos, Elros e Elrond",
+        "ru": "В устьях Сириона внук Тургона Эарендиль женится на Эльвинг, и у них два сына: Элрос и Элронд",
+        "tr": "Turgon'un torunu Eärendil, Sirion Ağızları'nda Elwing'le evlenir; Elros ve Elrond adlı iki oğlu olur",
+        "zh": "图尔巩的外孙埃雅仁迪尔在西瑞安河口与埃尔汶成婚，育有二子埃尔洛斯与埃尔隆德"
+      }
+    },
+    {
+      "when": "SA 32",
+      "text": {
+        "en": "Elros, who has chosen to be counted among Men, becomes the first King of Númenor",
+        "de": "Elros, der sich dafür entschieden hat, zu den Menschen zu zählen, wird der erste König von Númenor",
+        "es": "Elros, que ha elegido contarse entre los Hombres, se convierte en el primer Rey de Númenor",
+        "fr": "Elros, qui a choisi d'être compté parmi les Hommes, devient le premier Roi de Númenor",
+        "it": "Elros, che ha scelto di essere annoverato tra gli Uomini, diventa il primo Re di Númenor",
+        "ja": "人間に数えられることを選んだエルロスが、ヌーメノールの初代の王となる",
+        "ko": "인간의 일원이 되기를 택한 엘로스가 누메노르의 초대 왕이 된다",
+        "pt": "Elros, que escolheu ser contado entre os homens, torna-se o primeiro Rei de Númenor",
+        "ru": "Элрос, избравший судьбу людей, становится первым королём Нуменора",
+        "tr": "İnsanlardan sayılmayı seçen Elros, ilk Númenor Kralı olur",
+        "zh": "选择归属人类的埃尔洛斯成为努门诺尔首位国王"
+      }
+    }
+  ]
+}

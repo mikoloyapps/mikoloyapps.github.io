@@ -1,4 +1,4 @@
-![](earnur/1.jpg)
+![Glorfindel und Earnur gegen den Hexenkönig in der Schlacht von Fornost](earnur/1.jpg)
 
 <53>**Earnur** war der dreiunddreißigste und bis zur Thronbesteigung von Aragorn II. Elessar letzte König von Gondor. Er bestieg den Thron nach dem Tod seines Vaters Earnil II. im Jahr 2043 D. Z., und nach seinem Verschwinden regierten die Truchsesse von Gondor viele Generationen lang in seinem Namen.
 

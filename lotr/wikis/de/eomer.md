@@ -1,4 +1,4 @@
-![](eomer/1.jpg)
+![Éomer vor behelmten Reitern von Rohan und ihrem grünen Banner (Film)](eomer/1.jpg)
 
 > *„Eide habt ihr geschworen, nun erfüllt sie alle, für Herrn und Land!“*
 >> \- Éomer zu den Reitern in Edoras, in „Die Rückkehr des Königs“ (Film)
@@ -38,7 +38,7 @@
 
 <53>Bei der nächtlichen Belagerung der Hornburg rannten Orks und wilde Menschen aus Dunland mit mächtigen Baumstämmen gegen das Tor an. Éomer und Aragorn schlüpften mit einer Handvoll Schwertkämpfer durch eine kleine Seitenpforte hinaus und fegten die Angreifer vom Dammweg. Als sie umkehrten, sprangen Orks auf, die sich tot gestellt hatten, und rissen Éomer zu Boden. Gimli, der unbemerkt gefolgt war, erschlug zwei von ihnen mit seiner Axt. Der Zwerg hatte den Mann gerettet, der sich vier Tage zuvor erboten hatte, ihn zu enthaupten.
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai erklimmen beim nächtlichen Angriff den Klammwall auf Leitern (Film)](battleOfTheHornburg/1.jpg)
 
 #### Die Hornburg, im Regen belagert (Film)
 

@@ -1,0 +1,221 @@
+{
+  "sentence": {
+    "en": "Sauron poured much of his own power into the One Ring, a plain gold band, and so forged the one thing that could bring him down.",
+    "de": "Sauron ließ viel von seiner eigenen Macht in den Einen Ring fließen, einen schlichten Goldreif, und schmiedete so das Einzige, was ihn zu Fall bringen konnte.",
+    "es": "Sauron vertió gran parte de su propio poder en el Anillo Único, una sencilla banda de oro, y forjó así la única cosa que podía causar su caída.",
+    "fr": "En forgeant l'Anneau Unique, simple anneau d'or, Sauron y versa une grande part de son pouvoir : il créa ainsi la seule chose qui pût causer sa perte.",
+    "it": "Nell'Unico Anello, una semplice fascia d'oro, Sauron riversò gran parte del proprio potere: forgiò così la sola cosa che potesse causare la sua rovina.",
+    "ja": "サウロンは飾り気のない金の輪、一つの指輪に己の力の多くを注ぎ込み、それによって、自らを滅ぼしうる唯一のものを鍛え上げてしまった。",
+    "ko": "사우론은 수수한 금반지인 절대반지에 자신의 힘을 상당 부분 쏟아부었고, 그리하여 자신을 무너뜨릴 수 있는 단 하나의 물건을 스스로 만들어 냈다.",
+    "pt": "Sauron verteu grande parte de seu próprio poder no Um Anel, um simples aro de ouro, e assim forjou a única coisa capaz de derrubá-lo.",
+    "ru": "Саурон вложил в Кольцо Всевластья, гладкий золотой ободок, немалую часть собственной силы — и тем самым выковал единственное, что могло его погубить.",
+    "tr": "Sauron, gücünün büyük bir kısmını sade bir altın halka olan Tek Yüzük'e akıttı; böylece kendisini yıkabilecek tek şeyi de dövmüş oldu.",
+    "zh": "至尊戒看似一枚朴素的金戒指，索隆却将自身的大量力量注入其中，也就此铸成了唯一能令他覆灭的东西。"
+  },
+  "facts": [
+    {
+      "label": "madeBy",
+      "wiki": "sauron"
+    },
+    {
+      "label": "made",
+      "text": {
+        "en": "About SA 1600, inside Mount Doom",
+        "de": "Um 1600 Z. Z., im Schicksalsberg",
+        "es": "Hacia 1600 S. E., Monte del Destino",
+        "fr": "Vers 1600 SA, dans la Montagne du Destin",
+        "it": "1600 S.E. circa, dentro il Monte Fato",
+        "ja": "第二紀1600年頃、滅びの山の内部",
+        "ko": "제2시대 1600년경, 운명의 산 속",
+        "pt": "C. 1600 S.E., na Montanha da Perdição",
+        "ru": "Около 1600 г. В. Э., в Роковой горе",
+        "tr": "İ.Ç. 1600 civarı, Hüküm Dağı'nın içi",
+        "zh": "约第二纪元1600年，末日山内"
+      },
+      "wiki": "mountDoom"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Command over the other Rings of Power",
+        "de": "Gewalt über die anderen Ringe der Macht",
+        "es": "Dominio sobre los demás Anillos de Poder",
+        "fr": "Domination des autres Anneaux de Pouvoir",
+        "it": "Dominio sugli altri Anelli del Potere",
+        "ja": "他の力の指輪を支配する力",
+        "ko": "다른 힘의 반지에 대한 지배력",
+        "pt": "Domínio sobre os outros Anéis de Poder",
+        "ru": "Власть над другими Кольцами власти",
+        "tr": "Öteki Güç Yüzükleri üzerinde hâkimiyet",
+        "zh": "统御其他力量之戒"
+      }
+    },
+    {
+      "label": "bearers",
+      "text": {
+        "en": "Isildur, Gollum and Frodo, among others",
+        "de": "Isildur, Gollum, Frodo und andere",
+        "es": "Isildur, Gollum y Frodo, entre otros",
+        "fr": "Isildur, Gollum et Frodon, entre autres",
+        "it": "Isildur, Gollum e Frodo, tra gli altri",
+        "ja": "イシルドゥア、ゴクリ、フロドほか",
+        "ko": "이실두르, 골룸, 프로도 등",
+        "pt": "Isildur, Gollum e Frodo, entre outros",
+        "ru": "Исилдур, Голлум, Фродо и другие",
+        "tr": "Isildur, Gollum, Frodo ve başkaları",
+        "zh": "伊熙尔杜、咕噜、弗罗多等"
+      }
+    },
+    {
+      "label": "destroyed",
+      "when": "TA 3019"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Sauron secretly forges the One Ring in the flames inside Mount Doom",
+        "de": "Sauron schmiedet im Feuer des Schicksalsbergs heimlich den Einen Ring",
+        "es": "Sauron forja en secreto el Anillo Único en las llamas del interior del Monte del Destino",
+        "fr": "Sauron forge en secret l'Anneau Unique dans les flammes de la Montagne du Destin",
+        "it": "Sauron forgia in segreto l'Unico Anello tra le fiamme nel cuore del Monte Fato",
+        "ja": "サウロンが滅びの山の内なる炎で、ひそかに一つの指輪を鍛える",
+        "ko": "사우론이 운명의 산 속 불길에서 몰래 절대반지를 벼린다",
+        "pt": "Sauron forja em segredo o Um Anel nas chamas do interior da Montanha da Perdição",
+        "ru": "Саурон тайно выковывает Кольцо Всевластья в огненных недрах Роковой горы",
+        "tr": "Sauron, Hüküm Dağı'nın içindeki alevlerde Tek Yüzük'ü gizlice döver",
+        "zh": "索隆在末日山内的烈焰中秘密铸成至尊戒"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Isildur cuts the Ring from Sauron's finger and refuses to destroy it",
+        "de": "Isildur schneidet Sauron den Ring vom Finger und weigert sich, ihn zu vernichten",
+        "es": "Isildur arrebata el Anillo a Sauron cortándole el dedo y se niega a destruirlo",
+        "fr": "Isildur tranche le doigt de Sauron, s'empare de l'Anneau et refuse de le détruire",
+        "it": "Isildur taglia l'Anello dal dito di Sauron e si rifiuta di distruggerlo",
+        "ja": "イシルドゥアがサウロンの指から指輪を切り取り、破壊を拒む",
+        "ko": "이실두르가 사우론의 손가락에서 반지를 잘라 내지만 파괴하기를 거부한다",
+        "pt": "Isildur corta o Anel do dedo de Sauron e se recusa a destruí-lo",
+        "ru": "Исилдур срезает Кольцо с пальца Саурона и отказывается его уничтожить",
+        "tr": "Isildur, Yüzük'ü Sauron'un parmağından keserek alır ve yok etmeyi reddeder",
+        "zh": "伊熙尔杜从索隆手指上斩下魔戒，却不肯将它销毁"
+      }
+    },
+    {
+      "when": "TA 2",
+      "text": {
+        "en": "Orcs kill Isildur near the Gladden Fields, and the Ring is lost in the Anduin",
+        "de": "Orks töten Isildur bei den Schwertelfeldern, und der Ring geht im Anduin verloren",
+        "es": "Unos orcos matan a Isildur cerca de los Campos Gladios, y el Anillo se pierde en el Anduin",
+        "fr": "Des Orques tuent Isildur près des Champs d'Iris, et l'Anneau se perd dans l'Anduin",
+        "it": "Gli Orchi uccidono Isildur presso i Campi Iridati e l'Anello si perde nell'Anduin",
+        "ja": "あやめ野の近くでイシルドゥアがオークに殺され、指輪はアンドゥインに失われる",
+        "ko": "이실두르가 창포벌판 근처에서 오르크에게 죽고, 반지는 안두인강 속으로 사라진다",
+        "pt": "Orcs matam Isildur perto dos Campos de Lis, e o Anel se perde no Anduin",
+        "ru": "Орки убивают Исилдура близ Ирисной низины, и Кольцо пропадает в водах Андуина",
+        "tr": "Orklar Isildur'u Ferah Çayırlar yakınında öldürür, Yüzük Anduin'de kaybolur",
+        "zh": "奥克在金鸢尾沼地附近杀死伊熙尔杜，魔戒失落于安都因河中"
+      }
+    },
+    {
+      "when": "TA 2463",
+      "text": {
+        "en": "Déagol finds the Ring in the river, and his friend Sméagol strangles him for it",
+        "de": "Déagol findet den Ring im Fluss und wird seinetwegen von seinem Freund Sméagol erwürgt",
+        "es": "Déagol encuentra el Anillo en el río, y su amigo Sméagol lo estrangula para quedárselo",
+        "fr": "Déagol trouve l'Anneau dans le fleuve, et son ami Sméagol l'étrangle pour s'en emparer",
+        "it": "Déagol trova l'Anello nel fiume e l'amico Sméagol lo strangola per impossessarsene",
+        "ja": "デアゴルが川で指輪を見つけ、友のスメアゴルが指輪欲しさに彼を絞め殺す",
+        "ko": "데아골이 강에서 반지를 발견하자 친구 스메아골이 반지를 빼앗으려 그를 목 졸라 죽인다",
+        "pt": "Déagol encontra o Anel no rio, e seu amigo Sméagol o estrangula para ficar com o achado",
+        "ru": "Деагол находит в реке Кольцо, и его друг Смеагол, позарившись на находку, душит его насмерть",
+        "tr": "Déagol Yüzük'ü nehirde bulur; arkadaşı Sméagol, Yüzük uğruna onu gırtlağını sıkarak öldürür",
+        "zh": "狄戈在河里发现魔戒，他的朋友斯密戈为夺戒将他掐死"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo picks up the Ring in a dark tunnel and spares Gollum out of pity",
+        "de": "Bilbo hebt in einem finsteren Stollen den Ring auf und verschont Gollum aus Mitleid",
+        "es": "Bilbo recoge el Anillo en un túnel oscuro y, por compasión, perdona la vida a Gollum",
+        "fr": "Bilbon ramasse l'Anneau dans un tunnel obscur et, par pitié, épargne Gollum",
+        "it": "Bilbo raccoglie l'Anello in una galleria buia e, mosso a pietà, risparmia Gollum",
+        "ja": "ビルボが暗いトンネルで指輪を拾い、哀れみからゴクリの命を助ける",
+        "ko": "빌보가 어두운 굴에서 반지를 줍고, 골룸을 불쌍히 여겨 살려 준다",
+        "pt": "Bilbo apanha o Anel num túnel escuro e, por pena, poupa a vida de Gollum",
+        "ru": "Бильбо подбирает Кольцо в тёмном туннеле и из жалости щадит Голлума",
+        "tr": "Bilbo karanlık bir tünelde Yüzük'ü yerden alır ve acıdığı için Gollum'un canını bağışlar",
+        "zh": "比尔博在漆黑的隧道里拾到魔戒，又出于怜悯饶了咕噜一命"
+      }
+    },
+    {
+      "when": "TA 3001",
+      "text": {
+        "en": "Bilbo leaves the Shire and gives up the Ring to his heir Frodo",
+        "de": "Bilbo verlässt das Auenland und überlässt den Ring seinem Erben Frodo",
+        "es": "Bilbo abandona la Comarca y cede el Anillo a su heredero, Frodo",
+        "fr": "Bilbon quitte la Comté et cède l'Anneau à Frodon, son héritier",
+        "it": "Bilbo lascia la Contea e cede l'Anello al suo erede Frodo",
+        "ja": "ビルボがホビット庄を去り、指輪を跡継ぎのフロドに譲る",
+        "ko": "빌보가 상속자 프로도에게 반지를 넘기고 샤이어를 떠난다",
+        "pt": "Bilbo deixa o Condado e entrega o Anel a seu herdeiro, Frodo",
+        "ru": "Бильбо покидает Шир и расстаётся с Кольцом, оставив его своему наследнику Фродо",
+        "tr": "Bilbo, Yüzük'ü vârisi Frodo'ya bırakarak Shire'dan ayrılır",
+        "zh": "比尔博离开夏尔，将魔戒留给继承人弗罗多"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gandalf throws Frodo's ring into the hearth, and the hidden letters appear",
+        "de": "Gandalf wirft Frodos Ring ins Kaminfeuer, und die verborgenen Schriftzeichen treten hervor",
+        "es": "Gandalf arroja al fuego del hogar el anillo de Frodo, y aparecen las letras ocultas",
+        "fr": "Gandalf jette l'anneau de Frodon dans l'âtre, et les lettres cachées apparaissent",
+        "it": "Gandalf getta l'anello di Frodo nel focolare e compaiono le lettere nascoste",
+        "ja": "ガンダルフがフロドの指輪を暖炉の火に投じると、隠された文字が現れる",
+        "ko": "간달프가 프로도의 반지를 벽난로에 던져 넣자 숨겨진 글자가 나타난다",
+        "pt": "Gandalf joga o anel de Frodo na lareira, e as letras ocultas aparecem",
+        "ru": "Гэндальф бросает кольцо Фродо в камин, и на нём проступают скрытые письмена",
+        "tr": "Gandalf, Frodo'nun yüzüğünü ocağa atar ve gizli harfler ortaya çıkar",
+        "zh": "甘道夫把弗罗多的戒指扔进炉火，隐藏的文字随之显现"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum bites the Ring from Frodo's hand and falls with it into the fire of Mount Doom",
+        "de": "Gollum beißt Frodo den Ring von der Hand und stürzt mit ihm ins Feuer des Schicksalsbergs",
+        "es": "Gollum arranca de un mordisco el Anillo de la mano de Frodo y cae con él al fuego del Monte del Destino",
+        "fr": "Gollum tranche de ses dents le doigt de Frodon et tombe avec l'Anneau dans le feu de la Montagne du Destin",
+        "it": "Gollum strappa con un morso l'Anello dalla mano di Frodo e precipita con esso nel fuoco del Monte Fato",
+        "ja": "ゴクリがフロドの手から指輪を食いちぎり、もろとも滅びの山の火に落ちる",
+        "ko": "골룸이 프로도의 손에서 반지를 물어뜯어 내고 반지와 함께 운명의 산 불 속으로 떨어진다",
+        "pt": "Gollum arranca o Anel da mão de Frodo com uma mordida e cai com ele no fogo da Montanha da Perdição",
+        "ru": "Голлум откусывает Фродо палец с Кольцом и вместе с добычей падает в огонь Роковой горы",
+        "tr": "Gollum, Yüzük'ü Frodo'nun elinden ısırarak koparır ve onunla birlikte Hüküm Dağı'nın ateşine düşer",
+        "zh": "咕噜从弗罗多手上咬下魔戒，连同魔戒一起坠入末日山的烈火"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Frodo at Bag End, translating the inscription",
+        "de": "zu Frodo in Beutelsend, beim Übersetzen der Inschrift",
+        "es": "a Frodo en Bolsón Cerrado, al traducir la inscripción",
+        "fr": "à Frodon, à Cul-de-Sac, en traduisant l'inscription",
+        "it": "a Frodo, a Casa Baggins, traducendo l'iscrizione",
+        "ja": "袋小路屋敷でフロドに、銘文を訳して聞かせながら",
+        "ko": "골목쟁이집에서 반지의 글귀를 옮기며 프로도에게",
+        "pt": "a Frodo, em Bolsão, ao traduzir a inscrição",
+        "ru": "обращаясь к Фродо в Бэг-Энде и переводя надпись",
+        "tr": "Frodo'ya, Çıkın Çıkmazı'nda, yüzükteki yazıyı çevirirken",
+        "zh": "在袋底洞译出戒指铭文时，对弗罗多"
+      }
+    }
+  ]
+}

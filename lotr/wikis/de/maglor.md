@@ -1,4 +1,4 @@
-![](maglor/1.jpg)
+![Maglor spielt am Meer die Harfe und beklagt den Verlust des Silmaril](maglor/1.jpg)
 
 <53>**Maglor** war der zweite Sohn von Feanor und Nerdanel. Er war der größte Dichter und Sänger der Noldor, und es hieß, er habe mehr vom sanfteren Wesen seiner Mutter geerbt.
 

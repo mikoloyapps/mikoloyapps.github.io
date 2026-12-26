@@ -1,4 +1,4 @@
-![](wargs/1.jpg)
+![Gece vakti çamların arasında hırlayarak dolaşan bir Warg (film)](wargs/1.jpg)
 
 <53>**Warglar**, Dumanlı Dağlar'da yaşayan bir kurt türüydü. Bazıları Üçüncü Çağ'da Isengard ve Mordor orkları tarafından kullanılmış, bazıları ise kuzeyli goblinlerle ittifak kurmuştu. İlk olarak Hobbit'te görünür ve Dumanlı Dağlar'dan doğuya doğru yol alan Thorin ve Ortakları'na saldırırlar.
 

@@ -1,4 +1,4 @@
-![](warOfTheLastAlliance/1.jpg)
+![Les rangs elfiques tiennent bon face à la charge des Orques de Sauron (film)](warOfTheLastAlliance/1.jpg)
 
 > *« J'ai assisté au dernier combat sur les pentes de l'Orodruin, où mourut Gil-galad »*
 >> \- Elrond, devant son Conseil à Fondcombe, dans La Communauté de l'Anneau
@@ -12,7 +12,7 @@
 
 ## **Sauron frappe le premier**
 
-![](minasMorgul/1.jpg)
+![Des statues de pierre gardent le pont menant à la porte de Minas Morgul (film)](minasMorgul/1.jpg)
 
 #### Minas Ithil en des temps ultérieurs, devenue Minas Morgul (film)
 

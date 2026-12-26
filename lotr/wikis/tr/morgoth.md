@@ -1,4 +1,4 @@
-![](morgoth/1.jpg)
+![Kara zırhlar içindeki Morgoth'un tacında üç Silmaril parlıyor](morgoth/1.jpg)
 
 > *"Yaşama da ölüme de lanet okuyarak umutsuzluk içinde ölecekler."*
 >> \- Morgoth, Húrin'in Çocukları'nda Húrin'e

@@ -1,4 +1,4 @@
-![](downfallOfNumenor/1.jpg)
+![La grande vague déferle sur Númenor (série)](downfallOfNumenor/1.jpg)
 
 > *« la grande vague sombre montant par-dessus les terres vertes et au-dessus des collines »*
 >> \- Faramir, à Éowyn, sur les murs de Minas Tirith, dans Le Retour du Roi
@@ -48,7 +48,7 @@
 
 ## **La vague**
 
-![](valinor/2.jpg)
+![Les hauteurs de Valinor au-dessus des nuages](valinor/2.jpg)
 
 #### Les hauteurs des Terres Immortelles au-dessus des nuages
 

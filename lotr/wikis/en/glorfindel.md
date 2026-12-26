@@ -1,4 +1,4 @@
-![](glorfindel/1.jpg)
+![Glorfindel confronts the Black Riders at the Ford of Bruinen](glorfindel/1.jpg)
 
 > *"Glorfindel was tall and straight; his hair was of shining gold, his face fair and young and fearless and full of joy; his eyes were bright and keen, and his voice like music; on his brow sat wisdom, and in his hand was strength."* 
 >> \- The Fellowship of the Ring

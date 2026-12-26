@@ -1,4 +1,4 @@
-![](battleOfFiveArmies/1.jpg)
+![Azog, Erebor'a yürüyen ork ordusunu coşturuyor (film)](battleOfFiveArmies/1.jpg)
 
 > *"Kartallar geliyor!"*
 >> \- Bilbo Baggins, Kuzgun Tepesi'ndeki savunuculara seslenirken, Hobbit

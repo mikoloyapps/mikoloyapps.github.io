@@ -1,4 +1,4 @@
-![](deagol/1.jpg)
+![Déagol contemple l'Anneau Unique dans sa main boueuse (film)](deagol/1.jpg)
 
 <53>**Déagol**, également connu sous le nom de **Nahald**, était un Hobbit de la lignée des Forts, originaire des Champs d'Iris. Il fut le cousin et le meilleur ami de Sméagol jusqu'à sa découverte de l'Anneau.
 

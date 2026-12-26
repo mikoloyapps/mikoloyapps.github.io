@@ -1,4 +1,4 @@
-![](mithril/1.jpg)
+![Elrond examines a piece of mithril as Prince Durin looks on (series)](mithril/1.jpg)
 
 > *"Mithril! All folk desired it."*
 >> \- Gandalf, to the Fellowship in Moria, in The Fellowship of the Ring

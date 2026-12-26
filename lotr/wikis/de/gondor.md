@@ -1,4 +1,4 @@
-![](gondor/1.jpg)
+![Die weißen Mauern und Türme von Minas Tirith über den Pelennor-Feldern (Film)](gondor/1.jpg)
 
 <53>**Gondor** war das bedeutendste Königreich der Menschen in Mittelerde, begrenzt von Rohan im Norden, Harad im Süden, dem Kap Andrast und dem Meer im Westen und Mordor im Osten. Seine erste Hauptstadt war Osgiliath, doch im Jahr 1640 des Dritten Zeitalters wurde die Hauptstadt nach Minas Anor verlegt. Diese Stadt, später in Minas Tirith umbenannt, blieb für den Rest des Dritten Zeitalters und bis in das Vierte Zeitalter hinein die Hauptstadt von Gondor; weitere wichtige Festungen waren Pelargir, Dol Amroth in Belfalas und Minas Ithil.
 
@@ -159,7 +159,7 @@
 
 ---
 
-![](gondor/12.jpg)
+![Gandalf reitet auf Schattenfell über die Felder nach Minas Tirith (Film)](gondor/12.jpg)
 
 #### Minas Tirith
 

@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Un Nazgûl ailé vole entre Barad-dûr et la Montagne du Destin en feu](mordor/1.jpg)
 
 <53>Le **Mordor** était une plaine noire et volcanique située au sud-est de la Terre du Milieu, à l'est du Gondor, de l'Ithilien et du grand fleuve Anduin. Sauron choisit d'y établir son royaume en raison des chaînes de montagnes qui l'entouraient sur trois côtés et en faisaient une forteresse naturelle contre ses ennemis.
 
@@ -8,13 +8,13 @@
 
 <53>Le Mordor était protégé sur trois côtés par de vastes chaînes de montagnes, disposées à peu près en rectangle : les Montagnes de Cendre (« Ered Lithui ») au nord, et l'Ephel Dúath (« Montagnes de l'Ombre ») à l'ouest et au sud. Dans l'angle nord-ouest du Mordor, la profonde vallée d'Udûn constituait l'une des rares entrées praticables pour de grandes armées. L'entrée était gardée par la Porte Noire du Mordor. Devant la Porte Noire s'étendait le Dagorlad, ou Plaine de la Bataille. La forteresse principale de Sauron, Barad-dûr, se dressait à l'extrémité d'un contrefort des Ered Lithui. Au sud-ouest de Barad-dûr se trouvaient le plateau aride de Gorgoroth et la Montagne du Destin ; à l'est s'étendait la plaine de Lithlad. La géographie du Mordor se prêtait parfaitement à la défense contre des ennemis attaquant sur tous les fronts, car des montagnes presque infranchissables le protégeaient sur trois côtés, tandis que les terres accidentées et déchiquetées de Gorgoroth et de Núrn auraient considérablement entravé toute armée parvenue à percer.
 
-![](mordor/2.jpg)
+![Carte de la Terre du Milieu où le Mordor est mis en évidence en rouge](mordor/2.jpg)
 
 <53>Le relief aride et dévasté du Mordor se serait également révélé extrêmement hostile à toute armée bivouaquant dans les plaines, la contraignant à se retirer en quelques jours (à moins de disposer de réserves suffisantes pour des mois). Les seuls autres passages permettant à des armées de pénétrer au Mordor depuis l'ouest, par-dessus l'Ephel Dúath, étaient le Col de Morgul et le Col de Cirith Ungol. Isildur avait initialement construit la cité de Minas Ithil pour garder l'extrémité occidentale des deux cols contre toute menace venant du Mordor, mais au Troisième Âge, la population de la cité déclina et celle-ci fut conquise par les Nazgûl. Elle devint la demeure des Spectres de l'Anneau et fut rebaptisée Minas Morgul ; elle fut dès lors une grande place forte du mal, perpétuellement en guerre contre le Gondor à l'ouest, jusqu'à la fin de la Guerre de l'Anneau. Même après avoir échappé à la vigilance de Morgul, quiconque voulait entrer au Mordor devait encore franchir l'antre d'Arachne et la Tour de Cirith Ungol — un exploit que seuls Frodon Sacquet et Samsagace Gamegie (guidés par Gollum) accomplirent jamais, non sans tomber dans l'embuscade d'Arachne, la grande et terrifiante araignée, ni sans que Frodon soit emmené prisonnier à la Tour de Cirith Ungol.
 
 <53>La partie sud du Mordor, appelée Núrn, était légèrement plus fertile et suffisamment arrosée pour abriter une mer intérieure, la Mer de Núrnen. Núrn devait cette relative fertilité aux cendres soufflées par la Montagne du Destin, qui enrichissaient son sol en nutriments et y permettaient ainsi la culture sèche.
 
-![](mordor/3.jpg)
+![Carte du Mordor avec le Plateau de Gorgoroth, le Núrn et la Mer de Núrnen](mordor/3.jpg)
 
 <53>À l'ouest du Mordor se trouvait l'étroite terre d'Ithilien, avec la cité d'Osgiliath et le grand fleuve Anduin, tandis que Rhûn s'étendait directement à l'est, et Khand au sud-est.
 
@@ -48,7 +48,7 @@
 
 ---
 
-![](mordor/4.jpg)
+![Barad-dûr et l'Œil de Sauron près de la Montagne du Destin en éruption (film)](mordor/4.jpg)
 
 #### La Montagne du Destin et la Tour Sombre
 

@@ -1,4 +1,4 @@
-![](galadhrim/1.jpg)
+![Haldir e os arqueiros Galadhrim na muralha do Abismo de Helm (filme)](galadhrim/1.jpg)
 
 <53>Os **Galadhrim** (S.: "Povo das Árvores") eram o povo élfico de origem mista, com ascendência nandorin, avarin e sindarin, que vivia na floresta de Lothlórien, governada originalmente pelos Reis Amdír e Amroth e, mais tarde, por Galadriel e Celeborn.
 

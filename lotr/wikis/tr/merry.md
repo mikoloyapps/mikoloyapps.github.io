@@ -1,4 +1,4 @@
-![](merry/1.jpg)
+![Merry, başında Rohan miğferi, üstünde elf pelerini ve yaprak broşuyla (film)](merry/1.jpg)
 
 > *"Sizden bu şekilde ayrılmak istemiyorum, Théoden Kral."*
 >> \- Merry, Dunharrow'da Kral Théoden'e, Kralın Dönüşü
@@ -82,7 +82,7 @@
 
 <53>Merry, Fredegar'ın kız kardeşi Estella Bolger'la evlendi ve Shire Takvimi'nin 1432 yılında, savaştan on üç yıl sonra, Erdiyarı Efendisi oldu. Kendini ilme de verdi. Pipo otunun tarihini, yani bir zamanlar Théoden'e anlatmaya başladığı konunun ta kendisini ele alan Shire Otbilimi'ni yazdı; takvimleri ve eski Shire sözcükleriyle Rohan dili arasındaki akrabalığı inceledi. Her yıl 2 Kasım'da, gün batarken Erdiyarı'nda onun borusu çalınır, ardından şenlik ateşleri yakılır, ziyafetler verilirdi.
 
-![](gondor/1.jpg)
+![Pelennor Çayırları'na bakan Minas Tirith'in ak surları ve kuleleri (film)](gondor/1.jpg)
 
 #### Minas Tirith, Merry ile Pippin'in son istirahatgâhı
 

@@ -1,4 +1,4 @@
-![](boromir/1.jpg)
+![Boromir of Gondor in his travelling cloak with winged clasps (film)](boromir/1.jpg)
 
 > *"Farewell, Aragorn! Go to Minas Tirith and save my people! I have failed."*
 >> \- Boromir, to Aragorn near Parth Galen, in The Two Towers
@@ -12,7 +12,7 @@
 
 ## **Heir of the Steward**
 
-![](gondor/1.jpg)
+![The white walls and towers of Minas Tirith above the Pelennor Fields (film)](gondor/1.jpg)
 
 #### Minas Tirith, the city Boromir was born to defend
 

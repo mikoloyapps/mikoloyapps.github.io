@@ -1,4 +1,4 @@
-![](trolls/1.jpg)
+![Ein Troll neben einem Balrog mit schwarzer Axt](trolls/1.jpg)
 
 > *„Sie haben einen Höhlentroll.“*
 >> \- Boromir zur Gemeinschaft in Balins Grab, in „Die Gefährten“ (Film)

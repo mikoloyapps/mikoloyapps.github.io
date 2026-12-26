@@ -1,0 +1,220 @@
+{
+  "sentence": {
+    "en": "Thranduil, the Elvenking of Mirkwood and father of Legolas, locked Thorin in his dungeon and later laid the sword Orcrist on the Dwarf's tomb.",
+    "de": "Thranduil, der Elbenkönig des Düsterwalds und Vater von Legolas, sperrte Thorin in seinen Kerker und legte dem Zwerg später das Schwert Orcrist aufs Grab.",
+    "es": "Thranduil, el Rey Elfo del Bosque Negro y padre de Legolas, encerró a Thorin en sus mazmorras y más tarde depositó la espada Orcrist sobre la tumba del enano.",
+    "fr": "Thranduil, Roi des Elfes de la Forêt Noire et père de Legolas, enferma Thorin dans ses cachots et déposa plus tard l'épée Orcrist sur la tombe du Nain.",
+    "it": "Thranduil, Re degli Elfi di Bosco Atro e padre di Legolas, rinchiuse Thorin nelle sue segrete e più tardi depose la spada Orcrist sulla tomba del Nano.",
+    "ja": "闇の森のエルフ王にしてレゴラスの父スランドゥイルは、トーリンを地下牢に閉じ込めたが、のちにこのドワーフの墓に剣オルクリストを供えた。",
+    "ko": "어둠숲의 요정왕이자 레골라스의 아버지인 스란두일은 소린을 지하 감옥에 가두었으나, 훗날 그 난쟁이의 무덤 위에 검 오르크리스트를 놓아 주었다.",
+    "pt": "Thranduil, o Rei Élfico da Floresta das Trevas e pai de Legolas, trancou Thorin em sua masmorra e mais tarde depôs a espada Orcrist sobre o túmulo do anão.",
+    "ru": "Трандуил, Король эльфов Лихолесья и отец Леголаса, запер Торина в своей темнице, а позже возложил на гробницу гнома меч Оркрист.",
+    "tr": "Kuyutorman'ın Elf Kralı ve Legolas'ın babası Thranduil, Thorin'i zindanına kapattı; sonraları ise Orcrist adlı kılıcı bu cücenin mezarına bıraktı.",
+    "zh": "瑟兰杜伊是黑森林的精灵王、莱戈拉斯之父，他曾把梭林关进地牢，后来又将宝剑奥克锐斯特放在这位矮人的墓上。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of the Woodland Realm",
+        "de": "König des Waldlandreiches",
+        "es": "Rey del Reino del Bosque",
+        "fr": "Roi du Royaume Sylvestre",
+        "it": "Re del Reame Boscoso",
+        "ja": "森の王国の王",
+        "ko": "숲속왕국의 왕",
+        "pt": "Rei do Reino da Floresta",
+        "ru": "Король Лесного королевства",
+        "tr": "Orman Diyarı'nın Kralı",
+        "zh": "林地王国国王"
+      },
+      "wiki": "mirkwood"
+    },
+    {
+      "label": "son",
+      "wiki": "legolas"
+    },
+    {
+      "label": "father",
+      "wiki": "oropher"
+    },
+    {
+      "label": "people",
+      "text": {
+        "en": "Sindar, ruling over Silvan Elves",
+        "de": "Sindar, Herrscher über Waldelben",
+        "es": "Sindar, señor de Elfos Silvanos",
+        "fr": "Sindar, régnant sur des Elfes Sylvains",
+        "it": "Sindar, sovrani degli Elfi Silvani",
+        "ja": "シンダール（シルヴァン・エルフを統治）",
+        "ko": "숲요정을 다스리는 신다르",
+        "pt": "Sindar; reina sobre elfos silvestres",
+        "ru": "Синдар; правит лесными эльфами",
+        "tr": "Silvan Elflerini yöneten Sindar",
+        "zh": "辛达族，统治西尔凡精灵"
+      },
+      "wiki": "sindar"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Lee Pace",
+        "de": "Lee Pace",
+        "es": "Lee Pace",
+        "fr": "Lee Pace",
+        "it": "Lee Pace",
+        "ja": "リー・ペイス",
+        "ko": "리 페이스",
+        "pt": "Lee Pace",
+        "ru": "Ли Пейс",
+        "tr": "Lee Pace",
+        "zh": "李·佩斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "Thranduil marches to war against Sauron beside his father Oropher, who is slain",
+        "de": "Thranduil zieht mit seinem Vater Oropher in den Krieg gegen Sauron, in dem Oropher fällt",
+        "es": "Thranduil marcha a la guerra contra Sauron junto a su padre Oropher, que cae en combate",
+        "fr": "Thranduil part en guerre contre Sauron aux côtés de son père Oropher, qui y trouve la mort",
+        "it": "Thranduil marcia in guerra contro Sauron al fianco del padre Oropher, che viene ucciso",
+        "ja": "スランドゥイルが父オロフェアとともにサウロンとの戦いに出陣し、オロフェアは討ち死にする",
+        "ko": "스란두일이 아버지 오로페르와 함께 사우론과의 전쟁에 나서고, 오로페르는 전사한다",
+        "pt": "Thranduil marcha para a guerra contra Sauron ao lado do pai, Oropher, que é morto",
+        "ru": "Трандуил выступает на войну с Сауроном вместе со своим отцом Орофером, и тот погибает",
+        "tr": "Thranduil, babası Oropher'in yanında Sauron'a karşı savaşa gider; Oropher öldürülür",
+        "zh": "瑟兰杜伊随父亲欧洛斐尔出征，讨伐索隆，欧洛斐尔阵亡"
+      }
+    },
+    {
+      "text": {
+        "en": "Thranduil leads the surviving third of his father's army home to Greenwood and becomes king",
+        "de": "Thranduil führt das überlebende Drittel vom Heer seines Vaters heim in den Grünwald und wird König",
+        "es": "Thranduil lleva de vuelta al Bosque Verde al tercio superviviente del ejército de su padre y es coronado rey",
+        "fr": "Thranduil ramène à Vert-Bois le tiers survivant de l'armée de son père et devient roi",
+        "it": "Thranduil riconduce a Boscoverde il terzo superstite dell'esercito del padre e diventa re",
+        "ja": "スランドゥイルが父の軍の生き残り三分の一を率いて緑森に帰り、王となる",
+        "ko": "스란두일이 살아남은 아버지 군대의 3분의 1을 이끌고 초록숲으로 돌아와 왕이 된다",
+        "pt": "Thranduil leva de volta à Floresta Verde o terço sobrevivente do exército do pai e se torna rei",
+        "ru": "Трандуил приводит домой, в Зеленолесье, уцелевшую треть отцовского войска и становится королём",
+        "tr": "Thranduil, babasının ordusundan sağ kalan üçte biri Yeşilorman'a geri götürür ve kral olur",
+        "zh": "瑟兰杜伊率领父亲军队中幸存的三分之一返回绿林，继位为王"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron's shadow darkens the forest, and Thranduil's people retreat to the north",
+        "de": "Saurons Schatten verdüstert den Wald, und Thranduils Volk zieht sich nach Norden zurück",
+        "es": "La sombra de Sauron oscurece el bosque, y el pueblo de Thranduil se retira al norte",
+        "fr": "L'ombre de Sauron obscurcit la forêt, et le peuple de Thranduil se retire vers le nord",
+        "it": "L'ombra di Sauron oscura la foresta e il popolo di Thranduil si ritira a nord",
+        "ja": "サウロンの影が森を暗く覆い、スランドゥイルの民は北へ退く",
+        "ko": "사우론의 그림자가 숲을 어둡게 뒤덮자 스란두일의 백성이 북쪽으로 물러난다",
+        "pt": "A sombra de Sauron escurece a floresta, e o povo de Thranduil recua para o norte",
+        "ru": "Тень Саурона омрачает лес, и народ Трандуила отступает на север",
+        "tr": "Sauron'un gölgesi ormanı karartır, Thranduil'in halkı kuzeye çekilir",
+        "zh": "索隆的魔影笼罩森林，瑟兰杜伊的子民退往北方"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thranduil imprisons Thorin and his company in the dungeons of his halls",
+        "de": "Thranduil wirft Thorin und seine Gefährten in die Kerker seiner Hallen",
+        "es": "Thranduil encierra a Thorin y su compañía en las mazmorras de sus estancias",
+        "fr": "Thranduil emprisonne Thorin et sa compagnie dans les cachots de son palais",
+        "it": "Thranduil imprigiona Thorin e la sua compagnia nelle segrete del suo palazzo",
+        "ja": "スランドゥイルがトーリンとその一行を館の地下牢に閉じ込める",
+        "ko": "스란두일이 소린과 원정대를 자기 궁전의 지하 감옥에 가둔다",
+        "pt": "Thranduil aprisiona Thorin e sua comitiva nas masmorras de seu palácio",
+        "ru": "Трандуил заточает Торина и его отряд в темницы своих чертогов",
+        "tr": "Thranduil, Thorin'i ve grubunu sarayının zindanlarına kapatır",
+        "zh": "瑟兰杜伊将梭林一行囚禁在自己殿堂的地牢中"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thranduil leads the Elves in the Battle of Five Armies, and they are the first to charge",
+        "de": "Thranduil führt die Elben in der Schlacht der Fünf Heere, und sie greifen als Erste an",
+        "es": "Thranduil guía a los Elfos en la Batalla de los Cinco Ejércitos, y son los primeros en cargar",
+        "fr": "Thranduil mène les Elfes à la Bataille des Cinq Armées, où ils sont les premiers à charger",
+        "it": "Thranduil guida gli Elfi nella Battaglia delle Cinque Armate, e sono loro i primi a caricare",
+        "ja": "スランドゥイルが五軍の合戦でエルフを率い、エルフは真っ先に突撃する",
+        "ko": "스란두일이 다섯 군대 전투에서 요정들을 이끌고, 요정들이 가장 먼저 돌격한다",
+        "pt": "Thranduil lidera os elfos na Batalha dos Cinco Exércitos, e eles são os primeiros a atacar",
+        "ru": "Трандуил ведёт эльфов в Битву пяти воинств, и они первыми бросаются в атаку",
+        "tr": "Thranduil, Beş Ordunun Savaşı'nda elflere komuta eder; ilk hücuma geçen onlar olur",
+        "zh": "瑟兰杜伊率领精灵参加五军之战，精灵最先发起冲锋"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thranduil lays the sword Orcrist upon Thorin's tomb",
+        "de": "Thranduil legt das Schwert Orcrist auf Thorins Grab",
+        "es": "Thranduil deposita la espada Orcrist sobre la tumba de Thorin",
+        "fr": "Thranduil dépose l'épée Orcrist sur la tombe de Thorin",
+        "it": "Thranduil depone la spada Orcrist sulla tomba di Thorin",
+        "ja": "スランドゥイルがトーリンの墓の上に剣オルクリストを置く",
+        "ko": "스란두일이 소린의 무덤 위에 검 오르크리스트를 올려놓는다",
+        "pt": "Thranduil depõe a espada Orcrist sobre o túmulo de Thorin",
+        "ru": "Трандуил возлагает меч Оркрист на гробницу Торина",
+        "tr": "Thranduil, Orcrist adlı kılıcı Thorin'in mezarının üzerine bırakır",
+        "zh": "瑟兰杜伊将宝剑奥克锐斯特放在梭林的墓上"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Thranduil sends his son Legolas to Rivendell with news of Gollum's escape",
+        "de": "Thranduil schickt seinen Sohn Legolas mit der Nachricht von Gollums Flucht nach Bruchtal",
+        "es": "Thranduil envía a su hijo Legolas a Rivendel con la noticia de la fuga de Gollum",
+        "fr": "Thranduil envoie son fils Legolas à Fondcombe porter la nouvelle de l'évasion de Gollum",
+        "it": "Thranduil manda il figlio Legolas a Gran Burrone con la notizia della fuga di Gollum",
+        "ja": "スランドゥイルが息子レゴラスを裂け谷へ遣わし、ゴクリの逃亡を知らせる",
+        "ko": "스란두일이 골룸의 탈출 소식을 전하려 아들 레골라스를 깊은골로 보낸다",
+        "pt": "Thranduil envia o filho Legolas a Valfenda com a notícia da fuga de Gollum",
+        "ru": "Трандуил посылает своего сына Леголаса в Ривенделл с вестью о побеге Голлума",
+        "tr": "Thranduil, Gollum'un kaçtığı haberini iletmesi için oğlu Legolas'ı Ayrıkvadi'ye gönderir",
+        "zh": "瑟兰杜伊派儿子莱戈拉斯前往幽谷，通报咕噜逃脱的消息"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Thranduil repels the army of Dol Guldur and, with Celeborn, renames Mirkwood Eryn Lasgalen",
+        "de": "Thranduil schlägt das Heer von Dol Guldur zurück und benennt mit Celeborn den Düsterwald in Eryn Lasgalen um",
+        "es": "Thranduil rechaza al ejército de Dol Guldur y, con Celeborn, da al Bosque Negro el nombre de Eryn Lasgalen",
+        "fr": "Thranduil repousse l'armée de Dol Guldur et, avec Celeborn, renomme la Forêt Noire Eryn Lasgalen",
+        "it": "Thranduil respinge l'esercito di Dol Guldur e con Celeborn ribattezza Bosco Atro Eryn Lasgalen",
+        "ja": "スランドゥイルがドル・グルドゥアの軍を退け、ケレボルンとともに闇の森をエリン・ラスガレンと改名する",
+        "ko": "스란두일이 돌 굴두르 군대를 물리치고 켈레보른과 함께 어둠숲을 에륀 라스갈렌으로 고쳐 부른다",
+        "pt": "Thranduil repele o exército de Dol Guldur e, com Celeborn, dá à Floresta das Trevas o nome de Eryn Lasgalen",
+        "ru": "Трандуил отражает войско Дол Гулдура и вместе с Келеборном переименовывает Лихолесье в Эрин Ласгален",
+        "tr": "Thranduil, Dol Guldur ordusunu püskürtür; Celeborn'la birlikte Kuyutorman'a Eryn Lasgalen adını verir",
+        "zh": "瑟兰杜伊击退多古尔都的军队，并与凯勒博恩一起将黑森林更名为埃林拉斯嘉兰"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "at the questioning of a captive in the king's halls in Mirkwood",
+        "de": "beim Verhör eines Gefangenen in den Hallen des Königs im Düsterwald",
+        "es": "en el interrogatorio de un cautivo en las estancias del rey, en el Bosque Negro",
+        "fr": "à l'interrogatoire d'un captif, au palais du roi, dans la Forêt Noire",
+        "it": "all'interrogatorio di un prigioniero nel palazzo del re a Bosco Atro",
+        "ja": "闇の森の王の館で捕虜を尋問する場にて",
+        "ko": "어둠숲 왕의 궁전에서 포로를 심문하며",
+        "pt": "no interrogatório de um prisioneiro no palácio do rei, na Floresta das Trevas",
+        "ru": "на допросе пленника в королевских чертогах в Лихолесье",
+        "tr": "bir tutsağın sorgusunda, kralın Kuyutorman'daki sarayında",
+        "zh": "在黑森林的国王殿堂中审问俘虏时"
+      }
+    }
+  ]
+}

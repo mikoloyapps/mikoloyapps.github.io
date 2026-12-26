@@ -1,4 +1,4 @@
-![](galadriel/1.jpg)
+![Galadriel sous un croissant de lune à Fondcombe (film)](galadriel/1.jpg)
 
 > *« Ceci est Nenya, l'Anneau de Diamant, et j'en suis la gardienne. »*
 >> \- Galadriel à Frodon Sacquet

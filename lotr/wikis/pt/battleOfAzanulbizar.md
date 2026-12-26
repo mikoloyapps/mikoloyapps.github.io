@@ -1,4 +1,4 @@
-![](battleOfAzanulbizar/1.jpg)
+![Anão de machado erguido desafia os orcs diante de um grande portão de seu povo](battleOfAzanulbizar/1.jpg)
 
 > *"Se isto é vitória, então nossas mãos são pequenas demais para segurá-la."*
 >> \- Os anões, a Thráin, depois da batalha, em O Retorno do Rei, Apêndice A

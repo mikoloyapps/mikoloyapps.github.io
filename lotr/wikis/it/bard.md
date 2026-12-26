@@ -1,4 +1,4 @@
-![](bard/1.jpg)
+![Bard in piedi tra le file di arcieri elfici, fra le rovine di Dale (film)](bard/1.jpg)
 
 > *"Freccia! Freccia Nera! Ti ho serbata per ultima."*
 >> \- Bard, rivolto alla sua ultima freccia in Lo Hobbit

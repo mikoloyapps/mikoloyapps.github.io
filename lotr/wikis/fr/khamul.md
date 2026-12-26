@@ -1,4 +1,4 @@
-![](khamul/1.jpg)
+![Khamûl à cheval, l'épée tirée, devant un fort éclairé de torches, sous la lune](khamul/1.jpg)
 
 > *« Comté... Sacquet... »*
 >> \- Khamûl, au père Maggotte (film)

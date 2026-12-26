@@ -1,4 +1,4 @@
-![](gandalf/22.jpg)
+![Un águila viene a buscar a Frodo y Sam en las laderas del Monte del Destino](gandalf/22.jpg)
 
 > *"¡Llegan las Águilas! ¡Llegan las Águilas!"*
 >> \- Los soldados del Oeste, ante la Puerta Negra, en El retorno del Rey

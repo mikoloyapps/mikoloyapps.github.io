@@ -1,4 +1,4 @@
-![](frodoBaggins/1.jpg)
+![El Anillo Único cae en el dedo de Frodo en El Poney Pisador (película)](frodoBaggins/1.jpg)
 
 > *"Llevaré el Anillo, aunque no conozco el camino."*
 >> \- Frodo, en el Concilio de Elrond

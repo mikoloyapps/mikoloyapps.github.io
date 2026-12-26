@@ -1,4 +1,4 @@
-![](deadMarshes/1.jpg)
+![Gollum guía a Frodo y Sam por la Ciénaga de los Muertos (película)](deadMarshes/1.jpg)
 
 > *"Yacen en todas las charcas, rostros pálidos, en lo más profundo de las aguas tenebrosas."*
 >> \- Frodo, a Sam durante la travesía, en Las dos torres

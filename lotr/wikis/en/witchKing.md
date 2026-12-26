@@ -1,4 +1,4 @@
-![](witchKing/1.jpg)
+![The Witch-king raises his flaming sword astride his fellbeast (film)](witchKing/1.jpg)
 
 > *"Upon it sat a shape, black-mantled, huge and threatening. A crown of steel he bore, but between rim and robe naught was there to see, save only a deadly gleam of eyes: the Lord of the Nazgûl... now he was come again, bringing ruin, turning hope to despair, and victory to death. A great black mace he wielded."*
 >> \- The Return of the King
@@ -46,7 +46,7 @@
 
 <53>Now, the only resistance against his forces was the Kingdom of Arthedain. The Witch-king's armies invaded Arthedain and came close to destroying it, but King Araphor with the help of the Elves of Lindon and Rivendell managed to defend the capital, Fornost Erain, and drive back the invaders.
 
-![](witchKing/6.jpg)
+![The Witch-king amid flames, his hands resting on a glowing sword](witchKing/6.jpg)
 
 <53>An uneasy peace descended, but the deathless Lord of the Nazgûl could wage his war over hundreds of years. After the last surviving Dúnadan of Cardolan died in TA 1636, he sent evil spirits, the Barrow-wights, to the Barrow-downs in order to prevent the rebirth of that kingdom. Ultimately, in TA 1974 the Witch-king claimed victory in the north, when his forces captured Fornost Erain. With its fall, the final bastion of the old North Kingdom collapsed, and though Arvedui Last-King attempted to escape via the far north, he drowned in the Icebay of Forochel and the last vestiges of the kingdom of Arnor were extinguished.
 

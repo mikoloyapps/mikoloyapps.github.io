@@ -1,4 +1,4 @@
-![](mordor/4.jpg)
+![Barad-dûr with the Eye of Sauron beside the erupting Mount Doom (film)](mordor/4.jpg)
 
 > *"Barad-dûr, Fortress of Sauron. All hope left him."*
 >> \- The narrator, on Frodo's vision from Amon Hen, in The Fellowship of the Ring
@@ -73,7 +73,7 @@
 
 <53>High in the fortress was the Window of the Eye, which faced the door in Mount Doom. In the book the Eye is Sauron's badge, worn by his orcs, and also his searching will. Frodo feels it on Amon Hen, when he puts on the Ring and something in the tower wakes and reaches for him. Sauron himself has a body. Gollum, who had met him, remembers that the Black Hand has only four fingers, so the wound Isildur gave him was never made good.
 
-![](pippin/5.jpg)
+![Saruman reaches over the palantír as the Eye of Sauron burns in it (film)](pippin/5.jpg)
 
 #### The palantír, through which Sauron spoke from his tower (film)
 

@@ -1,4 +1,4 @@
-![](durinIV/1.jpg)
+![Durin IV. hält ein schimmerndes Stück Mithrilerz in die Höhe (Serie)](durinIV/1.jpg)
 
 <53>**Durin IV.** war ein König von Durins Volk und von Khazad-dûm im Zweiten Zeitalter.
 

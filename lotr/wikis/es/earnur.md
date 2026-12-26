@@ -1,4 +1,4 @@
-![](earnur/1.jpg)
+![Glorfindel y Eärnur se enfrentan al Rey Brujo en la Batalla de Fornost](earnur/1.jpg)
 
 <53>**Eärnur** fue el trigésimo tercer y último Rey de Gondor hasta la subida al trono de Aragorn II Elessar. Ocupó el trono a la muerte de su padre, Eärnil II, en el año 2043 de la Tercera Edad, y después de su desaparición los Senescales de Gondor gobernaron en su nombre durante muchas generaciones.
 

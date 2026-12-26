@@ -1,4 +1,4 @@
-![](mordor/4.jpg)
+![Barad-dûr et l'Œil de Sauron près de la Montagne du Destin en éruption (film)](mordor/4.jpg)
 
 > *« Barad-dûr, la Forteresse de Sauron. Tout espoir l'abandonna. »*
 >> \- Le narrateur, à propos de la vision de Frodon sur Amon Hen, dans La Communauté de l'Anneau
@@ -73,7 +73,7 @@
 
 <53>Tout en haut de la forteresse se trouvait la Fenêtre de l'Œil, tournée vers la porte de la Montagne du Destin. Dans le livre, l'Œil est l'emblème de Sauron, porté par ses Orques, mais aussi sa volonté qui fouille le monde. Frodon la sent sur Amon Hen, lorsqu'il met l'Anneau et que quelque chose, dans la tour, s'éveille et cherche à l'atteindre. Sauron lui-même a un corps. Gollum, qui l'a rencontré, se souvient que la Main Noire n'a que quatre doigts : la blessure infligée par Isildur n'a donc jamais été réparée.
 
-![](pippin/5.jpg)
+![Saroumane tend la main au-dessus du palantír où brûle l'Œil de Sauron (film)](pippin/5.jpg)
 
 #### Le palantír, par lequel Sauron parlait depuis sa tour (film)
 

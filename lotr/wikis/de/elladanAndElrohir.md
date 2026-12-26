@@ -1,4 +1,4 @@
-![](elladanAndElrohir/1.jpg)
+![Die Zwillingsbrüder Elladan und Elrohir unter dem nächtlichen Sternenhimmel](elladanAndElrohir/1.jpg)
 
 <53>**Elladan** und **Elrohir** waren die Zwillingssöhne Elronds des Halbelben und Celebríans von Bruchtal. Sie waren bekannt für ihre enge Freundschaft und Zusammenarbeit mit den Dúnedain des Nordens, den Waldläufern des Nordens und den Menschen im Allgemeinen sowie für ihre Taten während des Ringkrieges.
 

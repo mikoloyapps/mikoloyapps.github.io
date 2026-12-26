@@ -1,4 +1,4 @@
-![](bard/1.jpg)
+![Bard zwischen Reihen elbischer Bogenschützen im zerstörten Thal (Film)](bard/1.jpg)
 
 > *„Pfeil! Schwarzer Pfeil! Dich habe ich bis zuletzt aufgehoben.“*
 >> \- Bard zu seinem letzten Pfeil im „Hobbit“

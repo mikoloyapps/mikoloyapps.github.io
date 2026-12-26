@@ -1,4 +1,4 @@
-![](houseOfThingol/1.jpg)
+![King Thingol rides with the host of Doriath beneath his winged moon banners](houseOfThingol/1.jpg)
 
 <53>The **House of Thingol** was a noble house of Sindar Elves. The House of Thingol ruled over the realm of Doriath for nearly four millennia, from YT 1152 until FA 506 and the Second Kinslaying.
 

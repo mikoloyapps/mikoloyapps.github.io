@@ -1,4 +1,4 @@
-![](warOfWrath/1.jpg)
+![Winged dragons come down upon the host of the Valar](warOfWrath/1.jpg)
 
 > *"the Elves deemed that evil was ended for ever, and it was not so"*
 >> \- Elrond, to the Council in Rivendell, in The Fellowship of the Ring
@@ -12,7 +12,7 @@
 
 ## **A plea across the Sea**
 
-![](elwing/1.jpg)
+![Elwing the White with white birds flying in the clouds beside her](elwing/1.jpg)
 
 #### Elwing among the white birds of the Sea
 

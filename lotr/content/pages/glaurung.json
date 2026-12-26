@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "Glaurung, the first fire-breathing dragon, ruined the warrior Túrin with a few well-chosen lies and destroyed Túrin's sister by telling her the truth.",
+    "de": "Glaurung, der erste feuerspeiende Drache, stürzte den Krieger Túrin mit ein paar wohlgewählten Lügen ins Unglück und vernichtete Túrins Schwester, indem er ihr die Wahrheit sagte.",
+    "es": "Glaurung, el primer dragón que escupió fuego, arruinó la vida del guerrero Túrin con unas pocas mentiras bien escogidas y destruyó a la hermana de este diciéndole la verdad.",
+    "fr": "Glaurung, premier dragon cracheur de feu, causa la perte du guerrier Túrin avec quelques mensonges bien choisis, et celle de sa sœur en lui disant la vérité.",
+    "it": "Glaurung, il primo drago sputafuoco, rovinò il guerriero Túrin con poche menzogne ben scelte e ne distrusse la sorella dicendole la verità.",
+    "ja": "火を吐く最初の竜グラウルングは、巧みに選んだわずかな嘘で戦士トゥーリンを破滅させ、その妹には真実を告げることで破滅をもたらした。",
+    "ko": "불을 뿜은 최초의 용 글라우룽은 교묘히 고른 거짓말 몇 마디로 용사 투린을 파멸시켰고, 그의 누이동생은 진실을 들려주어 파멸시켰다.",
+    "pt": "Glaurung, o primeiro dragão a cuspir fogo, arruinou o guerreiro Túrin com algumas mentiras bem escolhidas e destruiu a irmã dele contando-lhe a verdade.",
+    "ru": "Глаурунг, первый огнедышащий дракон, сломал жизнь воину Турину несколькими точно рассчитанными лживыми словами, а его сестру погубил, сказав ей правду.",
+    "tr": "Ateş püskürten ilk ejderha Glaurung, savaşçı Túrin'i özenle seçilmiş birkaç yalanla mahvetti, Túrin'in kız kardeşini ise gerçeği söyleyerek yok etti.",
+    "zh": "格劳龙是第一条会喷火的龙，他用几句精心挑选的谎言毁了战士图林，又用真相断送了图林的妹妹。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Dragon, the first to breathe fire",
+        "de": "Drache, der erste, der Feuer spie",
+        "es": "Dragón, el primero en escupir fuego",
+        "fr": "Dragon, le premier à cracher le feu",
+        "it": "Drago, il primo a sputare fuoco",
+        "ja": "竜（火を吐いた最初の竜）",
+        "ko": "불을 뿜은 최초의 용",
+        "pt": "Dragão, o primeiro a cuspir fogo",
+        "ru": "Дракон, первый из огнедышащих",
+        "tr": "Ejderha, ateş püskürtenlerin ilki",
+        "zh": "龙，第一条喷火龙"
+      },
+      "wiki": "dragons"
+    },
+    {
+      "label": "master",
+      "wiki": "morgoth"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "A gaze that binds and empties minds",
+        "de": "Blick, der bannt und den Geist leert",
+        "es": "Mirada que paraliza y vacía la mente",
+        "fr": "Regard qui enchaîne et vide les esprits",
+        "it": "Sguardo che incatena e svuota le menti",
+        "ja": "人を縛り、心を空にする眼差し",
+        "ko": "정신을 옭아매고 비우는 눈빛",
+        "pt": "Olhar que paralisa e esvazia a mente",
+        "ru": "Взгляд сковывает и опустошает разум",
+        "tr": "Esir alan, zihinleri boşaltan bakışlar",
+        "zh": "目光能定住人，也能抹空心智"
+      }
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Túrin, with the sword Gurthang",
+        "de": "Túrin, mit dem Schwert Gurthang",
+        "es": "Túrin, con la espada Gurthang",
+        "fr": "Túrin, armé de l'épée Gurthang",
+        "it": "Túrin, con la spada Gurthang",
+        "ja": "トゥーリン（剣はグアサング）",
+        "ko": "투린(검 구르상으로)",
+        "pt": "Túrin, com a espada Gurthang",
+        "ru": "Турин (меч Гуртанг)",
+        "tr": "Túrin, Gurthang adlı kılıcıyla",
+        "zh": "图林，以古尔桑剑"
+      },
+      "wiki": "turinTurambar"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Father of Dragons, the Great Worm",
+        "de": "Vater der Drachen, der Große Wurm",
+        "es": "Padre de los Dragones, el Gran Gusano",
+        "fr": "Père des Dragons, le Grand Serpent",
+        "it": "Padre dei Draghi, il Grande Verme",
+        "ja": "竜の祖、大長虫",
+        "ko": "용들의 아버지, 거대한 뱀",
+        "pt": "Pai dos Dragões, Grande Serpente",
+        "ru": "Отец драконов, Великий Червь",
+        "tr": "Ejderhaların Babası, Büyük Solucan",
+        "zh": "恶龙之祖、巨虫"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 260",
+      "text": {
+        "en": "Glaurung leaves Angband half grown, and Fingon's archers drive him back",
+        "de": "Glaurung verlässt halb ausgewachsen Angband, und Fingons Bogenschützen treiben ihn zurück",
+        "es": "Glaurung sale de Angband a medio crecer, y los arqueros de Fingon lo hacen retroceder",
+        "fr": "Glaurung sort d'Angband à demi adulte, et les archers de Fingon le repoussent",
+        "it": "Glaurung esce da Angband cresciuto solo a metà, e gli arcieri di Fingon lo ricacciano indietro",
+        "ja": "グラウルングが半ばしか育たぬうちにアングバンドを出て、フィンゴンの弓兵に追い返される",
+        "ko": "글라우룽이 반쯤 자란 몸으로 앙반드에서 나왔다가 핑곤의 궁수들에게 쫓겨 돌아간다",
+        "pt": "Glaurung sai de Angband ainda a meio do crescimento, e os arqueiros de Fingon o obrigam a recuar",
+        "ru": "Выросший лишь наполовину Глаурунг покидает Ангбанд, и лучники Фингона обращают его вспять",
+        "tr": "Glaurung henüz yarı büyümüşken Angband'dan çıkar, Fingon'un okçuları onu geri püskürtür",
+        "zh": "格劳龙尚未长成便离开安格班，被芬巩的弓箭手击退"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Fully grown, Glaurung comes out with Balrogs and Orcs and helps to break the Elves' siege of Angband",
+        "de": "Ausgewachsen zieht Glaurung mit Balrogs und Orks aus und hilft, die elbische Belagerung von Angband zu brechen",
+        "es": "Ya adulto, Glaurung sale con Balrogs y Orcos y ayuda a romper el sitio de los Elfos en torno a Angband",
+        "fr": "Adulte, Glaurung surgit avec Balrogs et Orques et aide à rompre le Siège d'Angband tenu par les Elfes",
+        "it": "Ormai adulto, Glaurung esce con Balrog e Orchi e aiuta a spezzare l'Assedio di Angband posto dagli Elfi",
+        "ja": "成長しきったグラウルングがバルログやオークとともに出撃し、エルフによるアングバンドの包囲を破る一助となる",
+        "ko": "다 자란 글라우룽이 발로그, 오르크와 함께 나와 요정들의 앙반드 공성을 무너뜨리는 데 한몫한다",
+        "pt": "Já adulto, Glaurung surge com Balrogs e orcs e ajuda a romper o cerco dos elfos a Angband",
+        "ru": "Взрослый Глаурунг выступает с балрогами и орками и помогает прорвать эльфийскую осаду Ангбанда",
+        "tr": "Tam boyuna ulaşan Glaurung, Balroglar ve orklarla çıkar, elflerin Angband Kuşatması'nı kırmaya yardım eder",
+        "zh": "格劳龙完全长成，与炎魔和奥克一同出击，协力打破精灵的安格班合围"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "The dying Dwarf-lord Azaghâl stabs Glaurung in the belly, and the dragon flees the battlefield",
+        "de": "Der sterbende Zwergenherrscher Azaghâl sticht Glaurung in den Bauch, und der Drache flieht vom Schlachtfeld",
+        "es": "Azaghâl, señor enano, hiere a Glaurung en el vientre antes de morir, y el dragón huye del campo de batalla",
+        "fr": "À l'agonie, le seigneur nain Azaghâl poignarde Glaurung au ventre, et le dragon fuit le champ de bataille",
+        "it": "Morente, il Principe dei Nani Azaghâl trafigge Glaurung al ventre, e il drago fugge dalla battaglia",
+        "ja": "瀕死のドワーフの君アザガールがグラウルングの腹を刺し、竜は戦場から逃げ去る",
+        "ko": "죽어 가는 난쟁이 군주 아자그할이 글라우룽의 배를 찌르자 용이 전장에서 달아난다",
+        "pt": "Moribundo, o senhor anão Azaghâl apunhala o ventre de Glaurung, e o dragão foge do campo de batalha",
+        "ru": "Умирающий владыка гномов Азагхал вонзает клинок в брюхо Глаурунга, и дракон бежит с поля битвы",
+        "tr": "Can çekişen cüce beyi Azaghâl, Glaurung'u karnından bıçaklar ve ejderha savaş meydanından kaçar",
+        "zh": "矮人领主阿扎格哈尔临死前一刀刺中格劳龙的腹部，恶龙逃离战场"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Glaurung sacks Nargothrond, holds Túrin with his gaze and sends him north with a lie",
+        "de": "Glaurung plündert Nargothrond, bannt Túrin mit seinem Blick und schickt ihn mit einer Lüge nach Norden",
+        "es": "Glaurung saquea Nargothrond, paraliza a Túrin con la mirada y lo envía al norte con una mentira",
+        "fr": "Glaurung met Nargothrond à sac, fige Túrin de son regard et l'envoie vers le nord par un mensonge",
+        "it": "Glaurung saccheggia Nargothrond, incatena Túrin con lo sguardo e lo manda a nord con una menzogna",
+        "ja": "グラウルングがナルゴスロンドを略奪し、トゥーリンを眼差しで縛り、嘘で北へ向かわせる",
+        "ko": "글라우룽이 나르고스론드를 약탈하고 투린을 눈빛으로 옭아맨 뒤 거짓말로 속여 북쪽으로 보낸다",
+        "pt": "Glaurung saqueia Nargothrond, prende Túrin com o olhar e o manda para o norte com uma mentira",
+        "ru": "Глаурунг разоряет Нарготронд, сковывает Турина взглядом и ложью отправляет его на север",
+        "tr": "Glaurung, Nargothrond'u yağmalar, Túrin'i bakışlarıyla esir alır ve bir yalanla kuzeye yollar",
+        "zh": "格劳龙洗劫纳国斯隆德，用目光定住图林，再以谎言骗他北上"
+      }
+    },
+    {
+      "text": {
+        "en": "Glaurung meets Túrin's sister Niënor on a hill and wipes out her memory",
+        "de": "Auf einem Hügel begegnet Glaurung Túrins Schwester Nienor und löscht ihr Gedächtnis aus",
+        "es": "Glaurung se encuentra en una colina con Niënor, la hermana de Túrin, y le borra la memoria",
+        "fr": "Glaurung rencontre Niënor, la sœur de Túrin, sur une colline et efface toute sa mémoire",
+        "it": "Su un colle Glaurung incontra Niënor, sorella di Túrin, e le cancella la memoria",
+        "ja": "グラウルングが丘の上でトゥーリンの妹ニエノールに出会い、その記憶を消し去る",
+        "ko": "글라우룽이 언덕에서 투린의 누이동생 니에노르와 마주쳐 그녀의 기억을 지워 버린다",
+        "pt": "Glaurung encontra Niënor, irmã de Túrin, numa colina e lhe apaga a memória",
+        "ru": "Глаурунг встречает на холме Ниэнор, сестру Турина, и стирает ей память",
+        "tr": "Glaurung bir tepede Túrin'in kız kardeşi Niënor'la karşılaşır ve onun belleğini siler",
+        "zh": "格劳龙在一座山丘上遇见图林的妹妹涅诺尔，抹去了她的记忆"
+      }
+    },
+    {
+      "when": "FA 499",
+      "text": {
+        "en": "Túrin hides beneath the edge of a gorge and drives his sword into Glaurung's belly",
+        "de": "Túrin verbirgt sich unter dem Rand einer Schlucht und stößt Glaurung sein Schwert in den Bauch",
+        "es": "Túrin se oculta bajo el borde de una garganta y hunde la espada en el vientre de Glaurung",
+        "fr": "Túrin, caché sous le bord d'une gorge, plonge son épée dans le ventre de Glaurung",
+        "it": "Túrin si nasconde sotto l'orlo di una gola e affonda la spada nel ventre di Glaurung",
+        "ja": "トゥーリンが峡谷の縁の下に身を潜め、グラウルングの腹に剣を突き立てる",
+        "ko": "투린이 협곡 가장자리 아래에 숨어 있다가 글라우룽의 배에 검을 찔러 넣는다",
+        "pt": "Túrin se esconde sob a beira de um desfiladeiro e crava a espada no ventre de Glaurung",
+        "ru": "Турин, укрывшись под краем ущелья, вонзает меч в брюхо Глаурунга",
+        "tr": "Túrin bir boğazın kenarının hemen altına gizlenir ve kılıcını Glaurung'un karnına saplar",
+        "zh": "图林藏身于峡谷边缘之下，将剑刺入格劳龙的腹部"
+      }
+    },
+    {
+      "when": "FA 499",
+      "text": {
+        "en": "The dying Glaurung tells Niënor that her husband Túrin is her brother",
+        "de": "Der sterbende Glaurung verrät Nienor, dass ihr Gemahl Túrin ihr Bruder ist",
+        "es": "Glaurung, moribundo, revela a Niënor que Túrin, su marido, es su hermano",
+        "fr": "Glaurung, mourant, révèle à Niënor que Túrin, son mari, est son frère",
+        "it": "Glaurung, morente, rivela a Niënor che Túrin, suo marito, è suo fratello",
+        "ja": "瀕死のグラウルングがニエノールに、夫トゥーリンは実の兄だと告げる",
+        "ko": "죽어 가는 글라우룽이 니에노르에게 남편 투린이 그녀의 오빠라고 알려 준다",
+        "pt": "À beira da morte, Glaurung revela a Niënor que Túrin, seu marido, é irmão dela",
+        "ru": "Умирающий Глаурунг открывает Ниэнор, что её муж Турин — её брат",
+        "tr": "Ölmekte olan Glaurung, Niënor'a kocası Túrin'in aslında ağabeyi olduğunu söyler",
+        "zh": "垂死的格劳龙告诉涅诺尔，她的丈夫图林就是她的哥哥"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "glaurung",
+      "occasion": {
+        "en": "to Túrin before the doors of Nargothrond",
+        "de": "zu Túrin vor den Toren von Nargothrond",
+        "es": "a Túrin, ante las puertas de Nargothrond",
+        "fr": "à Túrin, devant les portes de Nargothrond",
+        "it": "a Túrin, davanti alle porte di Nargothrond",
+        "ja": "ナルゴスロンドの扉の前で、トゥーリンに",
+        "ko": "나르고스론드의 문 앞에서 투린에게",
+        "pt": "a Túrin, diante das portas de Nargothrond",
+        "ru": "Турину перед дверями Нарготронда",
+        "tr": "Nargothrond'un kapıları önünde Túrin'e",
+        "zh": "在纳国斯隆德的大门前对图林说"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](durinsBane/1.jpg)
+![El rey Durin III hace frente al Balrog en lo más hondo de Khazad-dûm (serie)](durinsBane/1.jpg)
 
 > *"El fuego oscuro no te servirá de nada, llama de Udûn."*
 >> \- Gandalf, al Balrog en el Puente de Khazad-dûm, en La Comunidad del Anillo

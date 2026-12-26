@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Isengard, the ring of stone around the black tower of Orthanc, was built to guard a border and fell because Saruman never thought to guard it against trees.",
+    "de": "Isengart, der Steinring um den schwarzen Turm von Orthanc, wurde zum Schutz einer Grenze erbaut und fiel, weil Saruman nie daran dachte, es gegen Bäume zu schützen.",
+    "es": "Isengard, el círculo de piedra que rodea la negra torre de Orthanc, se construyó para defender una frontera y cayó porque a Saruman nunca se le ocurrió defenderla de los árboles.",
+    "fr": "Cercle de pierre autour de la tour noire d'Orthanc, l'Isengard fut bâti pour garder une frontière et tomba parce que Saroumane ne songea jamais à le garder des arbres.",
+    "it": "Isengard, l'anello di pietra attorno alla nera Torre di Orthanc, fu costruita per sorvegliare un confine e cadde perché Saruman non pensò mai a difenderla dagli alberi.",
+    "ja": "黒い塔オルサンクを石の環で囲むアイゼンガルドは、国境の守りとして築かれながら、木々に対する備えなどサルマンが思いつきもしなかったために陥落した。",
+    "ko": "검은 오르상크탑을 둘러싼 돌의 고리 아이센가드는 국경을 지키려고 세워졌으나, 사루만이 나무를 막을 생각은 한 번도 하지 못한 탓에 무너졌다.",
+    "pt": "Isengard, o círculo de pedra em torno da torre negra de Orthanc, foi construída para guardar uma fronteira e caiu porque Saruman nunca pensou em protegê-la das árvores.",
+    "ru": "Изенгард, каменное кольцо вокруг чёрной башни Ортханк, возвели, чтобы охранять границу, а пал он потому, что Саруману и в голову не пришло охранять его от деревьев.",
+    "tr": "Kara Orthanc Kulesi'ni çevreleyen taş halka Isengard, bir sınırı korumak için kuruldu; Saruman onu ağaçlara karşı korumayı hiç aklına getirmediği için de düştü.",
+    "zh": "艾森加德是环绕黑塔欧尔桑克的一圈石墙，当初为守卫边境而建，最终却陷落了，只因萨茹曼从未想过还要提防树木。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Southern end of the Misty Mountains",
+        "de": "Südende des Nebelgebirges",
+        "es": "Extremo sur de las Montañas Nubladas",
+        "fr": "Extrémité sud des Monts Brumeux",
+        "it": "Estremità sud delle Montagne Nebbiose",
+        "ja": "霧ふり山脈の南端",
+        "ko": "안개산맥 남쪽 끝",
+        "pt": "Extremo sul das Montanhas Sombrias",
+        "ru": "Южная оконечность Мглистых гор",
+        "tr": "Dumanlı Dağlar'ın güney ucu",
+        "zh": "迷雾山脉南端"
+      }
+    },
+    {
+      "label": "ruler",
+      "wiki": "saruman"
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Gondor, late in the Second Age",
+        "de": "Gondor, spät im Zweiten Zeitalter",
+        "es": "Gondor, a finales de la Segunda Edad",
+        "fr": "Le Gondor, à la fin du Second Âge",
+        "it": "Gondor, nella tarda Seconda Era",
+        "ja": "ゴンドール（第二紀末期）",
+        "ko": "제2시대 말의 곤도르",
+        "pt": "Gondor, no fim da Segunda Era",
+        "ru": "Гондор, конец Второй Эпохи",
+        "tr": "Gondor, İkinci Çağ'ın sonları",
+        "zh": "刚铎，第二纪元末期"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "fell",
+      "text": {
+        "en": "To Treebeard's Ents, March TA 3019",
+        "de": "März 3019 D. Z., durch Baumbarts Ents",
+        "es": "Los Ents de Bárbol, marzo de 3019 T. E.",
+        "fr": "Ents de Sylvebarbe, mars T.A. 3019",
+        "it": "Ent di Barbalbero, marzo 3019 T.E.",
+        "ja": "第三紀3019年3月（木の鬚とエント）",
+        "ko": "제3시대 3019년 3월, 엔트에게",
+        "pt": "Ents de Barbárvore, março de 3019 T.E.",
+        "ru": "Март 3019 г. Т. Э., энты Древоборода",
+        "tr": "Mart Ü.Ç. 3019, Ağaçsakal'ın Entleri",
+        "zh": "第三纪元3019年3月，败于树须的恩特"
+      },
+      "wiki": "ents"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Angrenost, iron fortress in Elvish",
+        "de": "Angrenost, elbisch „Eisenfestung“",
+        "es": "Angrenost, fortaleza de hierro en élfico",
+        "fr": "Angrenost, forteresse de fer en elfique",
+        "it": "Angrenost, in elfico fortezza di ferro",
+        "ja": "アングレノスト（エルフ語で鉄の砦）",
+        "ko": "앙그레노스트, 요정어로 무쇠 요새",
+        "pt": "Angrenost, fortaleza de ferro em élfico",
+        "ru": "Ангреност (эльф. «железная крепость»)",
+        "tr": "Angrenost, Elfçede demir kale",
+        "zh": "安格瑞诺斯特，精灵语意为“铁堡”"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The exiles of Númenor build Isengard to hold Gondor's north-western frontier",
+        "de": "Die Verbannten aus Númenor erbauen Isengart, um Gondors Nordwestgrenze zu sichern",
+        "es": "Los Exiliados de Númenor construyen Isengard para defender la frontera noroccidental de Gondor",
+        "fr": "Les Exilés de Númenor bâtissent l'Isengard pour tenir la frontière nord-ouest du Gondor",
+        "it": "Gli Esuli di Númenor costruiscono Isengard a difesa della frontiera nord-occidentale di Gondor",
+        "ja": "ヌーメノールの流謫の民が、ゴンドール北西の国境を守るためアイゼンガルドを築く",
+        "ko": "누메노르의 망명자들이 곤도르 북서쪽 변경을 지키기 위해 아이센가드를 세운다",
+        "pt": "Os exilados de Númenor constroem Isengard para defender a fronteira noroeste de Gondor",
+        "ru": "Изгнанники из Нуменора строят Изенгард для защиты северо-западных рубежей Гондора",
+        "tr": "Númenor'un sürgünleri, Gondor'un kuzeybatı sınırını tutmak için Isengard'ı kurar",
+        "zh": "努门诺尔流亡者兴建艾森加德，镇守刚铎的西北边境"
+      }
+    },
+    {
+      "when": "TA 2710",
+      "text": {
+        "en": "The Dunlendings take over the ring of Isengard, but the tower of Orthanc stays locked",
+        "de": "Die Dunländer nehmen den Ring von Isengart in Besitz, doch der Turm von Orthanc bleibt verschlossen",
+        "es": "Los Dunlendinos se apoderan del círculo de Isengard, pero la torre de Orthanc permanece cerrada",
+        "fr": "Les Dunlendings s'emparent du cercle de l'Isengard, mais la tour d'Orthanc reste verrouillée",
+        "it": "I Dunlandiani si impadroniscono della cerchia di Isengard, ma la Torre di Orthanc resta chiusa",
+        "ja": "褐色人がアイゼンガルドの環状の砦を占拠するが、オルサンクの塔は固く閉ざされたまま残る",
+        "ko": "던랜드인이 아이센가드의 원형 성벽을 차지하지만 오르상크탑은 굳게 잠겨 있다",
+        "pt": "Os terrapardenses ocupam o círculo de Isengard, mas a torre de Orthanc permanece trancada",
+        "ru": "Дунландцы захватывают кольцо Изенгарда, но башня Ортханк остаётся запертой",
+        "tr": "Dunlandlılar Isengard halkasını ele geçirir ama Orthanc Kulesi kilitli kalır",
+        "zh": "黑蛮地人占据艾森加德的环场，但欧尔桑克塔始终紧锁"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "Beren, the Steward of Gondor, gives Saruman the keys of Orthanc",
+        "de": "Beren, der Truchsess von Gondor, übergibt Saruman die Schlüssel von Orthanc",
+        "es": "Beren, Senescal de Gondor, entrega a Saruman las llaves de Orthanc",
+        "fr": "Beren, Intendant du Gondor, remet à Saroumane les clefs d'Orthanc",
+        "it": "Beren, Sovrintendente di Gondor, consegna a Saruman le Chiavi di Orthanc",
+        "ja": "ゴンドールの執政ベレンが、サルマンにオルサンクの鍵を渡す",
+        "ko": "곤도르의 섭정 베렌이 사루만에게 오르상크의 열쇠를 건넨다",
+        "pt": "Beren, Regente de Gondor, entrega a Saruman as chaves de Orthanc",
+        "ru": "Берен, Наместник Гондора, вручает Саруману ключи от Ортханка",
+        "tr": "Gondor Vekilharcı Beren, Orthanc'ın anahtarlarını Saruman'a verir",
+        "zh": "刚铎宰相贝伦将欧尔桑克的钥匙交给萨茹曼"
+      }
+    },
+    {
+      "when": "TA 2953",
+      "text": {
+        "en": "Saruman claims Isengard as his own and begins to fortify it",
+        "de": "Saruman beansprucht Isengart für sich und beginnt, es zu befestigen",
+        "es": "Saruman reclama Isengard como propia y empieza a fortificarla",
+        "fr": "Saroumane s'approprie l'Isengard et commence à le fortifier",
+        "it": "Saruman rivendica Isengard come sua e comincia a fortificarla",
+        "ja": "サルマンがアイゼンガルドを我がものと宣言し、砦の強化に着手する",
+        "ko": "사루만이 아이센가드를 자기 소유로 선언하고 요새화하기 시작한다",
+        "pt": "Saruman toma Isengard para si e começa a fortificá-la",
+        "ru": "Саруман объявляет Изенгард своим владением и начинает его укреплять",
+        "tr": "Saruman Isengard'ı kendi mülkü ilan eder ve tahkim etmeye başlar",
+        "zh": "萨茹曼将艾森加德据为己有，并开始修筑防御工事"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The eagle Gwaihir carries Gandalf away from his prison on top of Orthanc",
+        "de": "Der Adler Gwaihir trägt Gandalf aus seinem Gefängnis auf der Spitze des Orthanc fort",
+        "es": "El águila Gwaihir se lleva a Gandalf de su prisión en lo alto de Orthanc",
+        "fr": "L'aigle Gwaihir emporte Gandalf loin de sa prison, au sommet d'Orthanc",
+        "it": "L'aquila Gwaihir porta via Gandalf dalla sua prigione in cima a Orthanc",
+        "ja": "大鷲のグワイヒアが、オルサンクの頂に囚われていたガンダルフを運び去る",
+        "ko": "독수리 과이히르가 오르상크 꼭대기에 갇힌 간달프를 태우고 빠져나온다",
+        "pt": "A águia Gwaihir leva Gandalf para longe de sua prisão no topo de Orthanc",
+        "ru": "Орёл Гваихир уносит Гэндальфа из заточения на вершине Ортханка",
+        "tr": "Kartal Gwaihir, Gandalf'ı tutsak edildiği Orthanc'ın tepesinden alıp götürür",
+        "zh": "甘道夫被囚于欧尔桑克塔顶，大鹰格怀希尔载他脱身"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Treebeard and the Ents tear down the walls of Isengard and drown its forges",
+        "de": "Baumbart und die Ents reißen die Mauern von Isengart nieder und setzen die Schmieden unter Wasser",
+        "es": "Bárbol y los Ents derriban los muros de Isengard e inundan sus forjas",
+        "fr": "Sylvebarbe et les Ents abattent les murs de l'Isengard et noient ses forges",
+        "it": "Barbalbero e gli Ent abbattono le mura di Isengard e ne sommergono le fucine",
+        "ja": "木の鬚（きのひげ）とエントがアイゼンガルドの城壁を打ち壊し、鍛冶場を水に沈める",
+        "ko": "나무수염과 엔트들이 아이센가드의 성벽을 허물고 대장간을 물에 잠기게 한다",
+        "pt": "Barbárvore e os Ents derrubam as muralhas de Isengard e inundam suas forjas",
+        "ru": "Древобород и энты рушат стены Изенгарда и затапливают его кузницы",
+        "tr": "Ağaçsakal ile Entler Isengard'ın duvarlarını yıkar, demirhanelerini sulara gömer",
+        "zh": "树须和恩特拆毁艾森加德的石墙，引水淹没锻造工坊"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf breaks Saruman's staff, and Wormtongue hurls the palantír from a window",
+        "de": "Gandalf zerbricht Sarumans Stab, und Schlangenzunge schleudert den Palantír aus einem Fenster",
+        "es": "Gandalf quiebra la vara de Saruman, y Lengua de Serpiente arroja el palantír por una ventana",
+        "fr": "Gandalf brise le bâton de Saroumane, et Langue de Serpent jette le palantír par une fenêtre",
+        "it": "Gandalf spezza il bastone di Saruman, e Vermilinguo scaglia il palantír da una finestra",
+        "ja": "ガンダルフがサルマンの杖を折り、蛇の舌が窓からパランティーアを投げ落とす",
+        "ko": "간달프가 사루만의 지팡이를 부러뜨리고, 뱀혓바닥이 창밖으로 팔란티르를 내던진다",
+        "pt": "Gandalf quebra o cajado de Saruman, e Língua de Cobra atira a palantír de uma janela",
+        "ru": "Гэндальф ломает посох Сарумана, а Гнилоуст швыряет из окна палантир",
+        "tr": "Gandalf Saruman'ın asasını kırar, Solucandil de palantíri bir pencereden fırlatır",
+        "zh": "甘道夫折断萨茹曼的手杖，佞舌从窗口掷下帕蓝提尔"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn grants the valley to the Ents, who have turned the ruins into the Treegarth of Orthanc",
+        "de": "Aragorn überlässt das Tal den Ents, die aus den Ruinen den Baumgarten von Orthanc gemacht haben",
+        "es": "Aragorn cede el valle a los Ents, que han convertido las ruinas en la Arboleda de Orthanc",
+        "fr": "Aragorn cède la vallée aux Ents, qui ont fait des ruines le Clos des Arbres d'Orthanc",
+        "it": "Aragorn concede la valle agli Ent, che hanno trasformato le rovine nel Giardino Alberato di Orthanc",
+        "ja": "アラゴルンが、廃墟をオルサンクの樹園に変えたエントに谷を与える",
+        "ko": "아라고른이 폐허를 오르상크의 나무정원으로 가꾼 엔트들에게 골짜기를 내준다",
+        "pt": "Aragorn concede o vale aos Ents, que transformaram as ruínas no Jardim das Árvores de Orthanc",
+        "ru": "Арагорн дарует долину энтам, превратившим развалины в Древосад Ортханка",
+        "tr": "Aragorn vadiyi, yıkıntıları Orthanc Ağaç Bahçesi'ne dönüştürmüş olan Entlere bağışlar",
+        "zh": "阿拉贡将山谷赐予恩特，他们已把废墟变成欧尔桑克树园"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "ents",
+      "occasion": {
+        "en": "on the march from Fangorn Forest, after their council of three days",
+        "de": "auf dem Marsch vom Fangorn-Wald, nach ihrer dreitägigen Beratung",
+        "es": "en la marcha desde el Bosque de Fangorn, tras su asamblea de tres días",
+        "fr": "en marche depuis la Forêt de Fangorn, après leurs trois jours de conseil",
+        "it": "in marcia dalla Foresta di Fangorn, dopo la loro assemblea di tre giorni",
+        "ja": "三日にわたる会議を終え、ファンゴルンの森から進軍する途上で",
+        "ko": "사흘간의 회의를 마치고 팡고른숲에서 행군하며",
+        "pt": "em marcha desde a Floresta de Fangorn, depois de três dias de conselho",
+        "ru": "на марше из Леса Фангорн, после трёхдневного совета",
+        "tr": "üç günlük meclisin ardından, Fangorn Ormanı'ndan başlayan yürüyüşte",
+        "zh": "开了三天会议之后，从范贡森林出发的行军途中"
+      }
+    }
+  ]
+}

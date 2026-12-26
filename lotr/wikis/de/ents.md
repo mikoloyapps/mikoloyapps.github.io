@@ -1,4 +1,4 @@
-![](treebeard/7.jpg)
+![Baumbart mit einem Hobbit in seinen Zweigen (Film)](treebeard/7.jpg)
 
 > *„Ich bin nicht ganz und gar auf irgendjemandes Seite, weil niemand ganz und gar auf meiner Seite ist“*
 >> \- Baumbart, zu Merry und Pippin in „Die zwei Türme“
@@ -12,7 +12,7 @@
 
 ## **Yavannas Wunsch**
 
-![](ents/2.jpg)
+![Yavanna zwischen den Bäumen, die sie in die Welt gebracht hat](ents/2.jpg)
 
 #### Yavanna unter den Bäumen, die sie in die Welt gebracht hat
 
@@ -61,7 +61,7 @@
 # Aussehen und Wesen
 ---
 
-![](treebeard/1.jpg)
+![Baumbart in Isengart (Film)](treebeard/1.jpg)
 
 #### Baumbart mit seiner Rinde und seinem moosigen Bart
 

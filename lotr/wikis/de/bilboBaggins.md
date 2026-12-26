@@ -1,4 +1,4 @@
-![](bilboBaggins/1.jpg)
+![Bilbo läuft mit dem Vertrag durch Hobbingen, den Zwergen hinterher (Film)](bilboBaggins/1.jpg)
 
 > *„Wenn mehr von uns Essen, Fröhlichkeit und Gesang höher schätzen würden als gehortetes Gold, wäre es eine fröhlichere Welt.“*
 >> \- Thorin, zu (und über) Bilbo

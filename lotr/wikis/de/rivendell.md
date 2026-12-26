@@ -1,4 +1,4 @@
-![](rivendell/1.jpg)
+![Die Gemeinschaft verlässt Bruchtal über die steinerne Brücke (Film)](rivendell/1.jpg)
 
 > *„Allein dort zu sein, war ein Heilmittel gegen Müdigkeit, Furcht und Traurigkeit.“*
 >> \- Der Erzähler über Elronds Haus in „Die Gefährten“

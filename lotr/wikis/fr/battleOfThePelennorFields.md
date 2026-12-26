@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Les Rohirrim chargent les Orques qui assiègent Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *« Debout, debout, Cavaliers de Théoden ! De terribles exploits s'éveillent : feu et carnage ! »*
 >> \- Théoden, aux Rohirrim avant leur charge, dans Le Retour du Roi

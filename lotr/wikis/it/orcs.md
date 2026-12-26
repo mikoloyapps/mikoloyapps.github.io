@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![I Rohirrim caricano gli Orchi che assediano Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"L'Ombra che li ha generati può soltanto schernire, non può creare: non cose davvero nuove e sue."*
 >> \- Frodo, a Sam nella Torre di Cirith Ungol, in Il ritorno del re
@@ -36,7 +36,7 @@
 
 ## **Soldati di Sauron**
 
-![](battleOfAzanulbizar/1.jpg)
+![Un Nano con l'ascia levata sfida gli Orchi davanti a un grande cancello nanico](battleOfAzanulbizar/1.jpg)
 
 #### Nani e Orchi si scontrano davanti ai cancelli di Moria
 
@@ -48,7 +48,7 @@
 
 ## **Guerra dell'Anello**
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai salgono sulle Mura Fossato con le scale nell'assalto notturno (film)](battleOfTheHornburg/1.jpg)
 
 #### Gli Uruk-hai assaltano le mura al Fosso di Helm (film)
 

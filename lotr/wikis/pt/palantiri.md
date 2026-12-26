@@ -1,4 +1,4 @@
-![](pippin/5.jpg)
+![Saruman estende a mão sobre a palantír, onde arde o Olho de Sauron (filme)](pippin/5.jpg)
 
 > *"As Pedras Videntes não mentem..."*
 >> \- Gandalf, aos Capitães do Oeste em O Retorno do Rei
@@ -49,7 +49,7 @@
 
 <53>Uma Pedra pode mostrar lugares distantes e também cenas do passado remoto. Paredes e montanhas não a impedem, mas a escuridão, sim, pois ela não traz luz própria. As Pedras menores precisam estar com o lado certo para cima, e cada face olha em uma única direção, de modo que quem quiser ver o leste tem de se sentar a oeste. Uma vontade forte consegue aproximar um único detalhe, embora o esforço seja extenuante.
 
-![](saruman/1.jpg)
+![Saruman ergue a palantír no alto de Orthanc (filme)](saruman/1.jpg)
 
 #### Saruman com a palantír de Orthanc (filme)
 
@@ -66,7 +66,7 @@
 
 <53>Em 5 de março de 3019 T.E., Língua de Cobra, o servo de Saruman, arremessou a Pedra do alto da torre. Ela não acertou nem Gandalf nem Saruman, e Aragorn suspeitou que o autor do arremesso não conseguira decidir qual dos dois odiava mais. Pippin a apanhou e, a partir daí, não conseguiu pensar em mais nada. No acampamento ao pé de Dol Baran, trocou-a por uma pedra comum enquanto Gandalf dormia, debruçou-se sobre ela e encontrou Sauron. Quando este lhe perguntou quem era, respondeu apenas que era um hobbit.
 
-![](pippin/1.jpg)
+![Pippin e Merry lado a lado, com suas capas élficas (filme)](pippin/1.jpg)
 
 #### Merry e Pippin em Isengard, onde Pippin encontra a Pedra (filme)
 

@@ -1,4 +1,4 @@
-![](mithril/1.jpg)
+![Elrond examina un trozo de mithril ante la mirada del príncipe Durin (serie)](mithril/1.jpg)
 
 > *"¡Mithril! Todas las gentes lo deseaban."*
 >> \- Gandalf, a la Comunidad en Moria, en La Comunidad del Anillo

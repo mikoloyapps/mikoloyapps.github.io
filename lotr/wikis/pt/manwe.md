@@ -1,4 +1,4 @@
-![](valinor/2.jpg)
+![As alturas de Valinor acima das nuvens](valinor/2.jpg)
 
 > *"Essas canções serão tidas como compradas a alto preço, e ainda assim terão sido bem compradas."*
 >> \- Manwë, ao ouvir a resposta de Fëanor a seu arauto, em O Silmarillion

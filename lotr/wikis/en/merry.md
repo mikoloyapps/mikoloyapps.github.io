@@ -1,4 +1,4 @@
-![](merry/1.jpg)
+![Merry in the helmet of Rohan, wearing his Elven cloak and leaf brooch (film)](merry/1.jpg)
 
 > *"I do not want to be parted from you like this, Théoden King."*
 >> \- Merry, to King Théoden at Dunharrow, in The Return of the King
@@ -82,7 +82,7 @@
 
 <53>Merry married Estella Bolger, Fredegar's sister, and became Master of Buckland in the year 1432 of the Shire calendar, thirteen years after the war. He also turned scholar. He wrote Herblore of the Shire, which tells of the history of pipe-weed, the very subject he had once begun to explain to Théoden, and studied calendars and the kinship between old Shire words and the speech of Rohan. Every year on November 2 his horn was blown at sunset in Buckland, and bonfires and feasts followed.
 
-![](gondor/1.jpg)
+![The white walls and towers of Minas Tirith above the Pelennor Fields (film)](gondor/1.jpg)
 
 #### Minas Tirith, where Merry and Pippin found their last resting place
 

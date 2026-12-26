@@ -1,4 +1,4 @@
-![](gondor/1.jpg)
+![Muralhas e torres brancas de Minas Tirith acima dos Campos de Pelennor (filme)](gondor/1.jpg)
 
 <53>**Gondor** foi o mais importante reino dos homens na Terra-média, limitado por Rohan ao norte, por Harad ao sul, pelo cabo de Andrast e pelo Mar a oeste, e por Mordor a leste. Sua primeira capital foi Osgiliath, substituída por Minas Anor em 1640 da Terceira Era (T.E.). Essa cidade, mais tarde rebatizada de Minas Tirith, continuou sendo a capital de Gondor pelo resto da Terceira Era e também na Quarta Era; outras fortalezas importantes eram Pelargir, Dol Amroth, em Belfalas, e Minas Ithil.
 
@@ -159,7 +159,7 @@
 
 ---
 
-![](gondor/12.jpg)
+![Gandalf cavalga Scadufax pelos campos rumo a Minas Tirith (filme)](gondor/12.jpg)
 
 #### Minas Tirith
 

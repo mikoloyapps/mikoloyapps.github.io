@@ -1,4 +1,4 @@
-![](silvanElves/1.jpg)
+![Um elfo silvestre agachado, à espreita, na vegetação rasteira da floresta](silvanElves/1.jpg)
 
 <53>Os **elfos silvestres**, ou **Tawarwaith** em sindarin (também chamados **elfos da floresta**, **elfos das matas** ou **elfos do leste**), eram um subgrupo dos Nandor, em última instância de ascendência telerin. Como Úmanyar, eles, assim como os Sindar, iniciaram a Grande Viagem, mas não a completaram. Na Terceira Era, a maioria dos elfos silvestres restantes vivia em Lothlórien ou no Reino da Floresta.
 
@@ -14,7 +14,7 @@
 
 <53>Os elfos silvestres eram de origem nandorin, descendentes dos seguidores de Lenwë, que ficaram fascinados pela paisagem a leste das Montanhas Sombrias e tiveram medo de tentar atravessá-las. Assim, abandonaram a Grande Viagem e preferiram permanecer nas vastas florestas, onde se tornaram um povo disperso.
 
-![](silvanElves/2.jpg)
+![Um elfo da floresta com o rosto pintado de verde e um cajado retorcido](silvanElves/2.jpg)
 
 <53>Pouco se sabe sobre as andanças dos Nandor, exceto que se espalharam pelos Vales do Anduin ao longo de muitos séculos. Alguns seguiram o Grande Rio para o sul e acabaram se estabelecendo nas Fozes do Anduin, ou então voltaram para o norte e entraram em Eriador, onde, com o tempo, Denethor reuniu todos os que pôde e cruzou as Montanhas Azuis, chegando a Beleriand. Estes ficaram mais tarde conhecidos como os elfos verdes de Ossiriand e foram acolhidos por Thingol como parentes há muito perdidos.
 

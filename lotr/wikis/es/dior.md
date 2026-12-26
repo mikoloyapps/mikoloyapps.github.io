@@ -1,4 +1,4 @@
-![](dior/1.jpg)
+![Dior, Rey de Doriath, con una corona de hojas y la espada desenvainada](dior/1.jpg)
 
 <53>**Dior**, también conocido como **Dior Eluchíl**, fue el hijo de Beren Erchamion, de la Casa de Bëor, y de la princesa Lúthien Tinúviel, hija del rey Thingol y Melian. Más tarde se convirtió en el segundo (y último) Rey de Doriath como único heredero de Thingol, y con ello también en el Rey Supremo de los Sindar. Dior fue llamado el Hermoso y fue el primer medio elfo de la historia de la Tierra Media, pues su padre era de la raza de los Hombres y su madre era una doncella elfa.
 

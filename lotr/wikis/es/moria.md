@@ -1,4 +1,4 @@
-![](moria/1.jpg)
+![Guardias enanos conducen a Elrond a la bulliciosa ciudad de Khazad-dûm (serie)](moria/1.jpg)
 
 > *"excavaron con demasiada codicia, demasiado abajo, y perturbaron aquello de que huían"*
 >> \- Gandalf, a la Comunidad en las salas de Moria, en La Comunidad del Anillo
@@ -34,7 +34,7 @@
 
 ## **El Daño de Durin**
 
-![](moria/4.jpg)
+![El Daño de Durin, el Balrog de Moria, ruge entre fuego y humo (serie)](moria/4.jpg)
 
 #### El Balrog despierta en las minas más profundas
 

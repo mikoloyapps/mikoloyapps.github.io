@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![La Puerta Negra de Mordor, cerrada entre sus dos atalayas (película)](battleOfTheBlackGate/1.jpg)
 
 > *"Nosotros mismos hemos de ser el cebo, aunque sus fauces se cierren sobre nosotros."*
 >> \- Gandalf, a los Capitanes del Oeste, en El retorno del Rey

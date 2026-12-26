@@ -1,4 +1,4 @@
-![](celebrimbor/1.jpg)
+![Celebrimbor in armatura contempla una luce splendente nella mano alzata](celebrimbor/1.jpg)
 
 <53>**Celebrimbor** era un principe Noldorin vissuto nella Terra di Mezzo, l'ultimo della stirpe della Casa di Fëanor. Fu un sovrano dell'Eregion nella Seconda Era, nonché un mastro fabbro. Viene ricordato principalmente per aver creato i Tre Anelli del Potere, Nenya, Vilya e Narya, ma realizzò anche (in una delle versioni) la seconda Gemma Elfica per Galadriel, la quale in seguito la donò ad Aragorn.
 

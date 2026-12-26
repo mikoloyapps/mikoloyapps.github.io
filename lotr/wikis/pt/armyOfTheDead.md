@@ -1,4 +1,4 @@
-![](armyOfTheDead/1.jpg)
+![Aragorn avança para a batalha com o Exército dos Mortos atrás de si (filme)](armyOfTheDead/1.jpg)
 
 > *"Os Mortos já não precisavam de nenhuma arma além do medo."*
 >> \- Gimli, a Merry e Pippin, em O Retorno do Rei

@@ -1,0 +1,185 @@
+{
+  "sentence": {
+    "en": "The House of Fëanor swore to win back the stolen Silmarils; the oath made killers of his seven sons and left one grandson, Celebrimbor, to lead what remained.",
+    "de": "Das Haus Feanors schwor, die geraubten Silmaril zurückzugewinnen; der Eid machte Feanors sieben Söhne zu Mördern, und nur ein Enkel, Celebrimbor, blieb, um den Rest zu führen.",
+    "es": "La Casa de Fëanor juró recobrar los Silmarils robados; el juramento hizo asesinos a sus siete hijos y dejó a un solo nieto, Celebrimbor, al frente de lo que quedaba.",
+    "fr": "La Maison de Fëanor jura de reprendre les Silmarils volés ; ce serment fit des sept fils des meurtriers et ne laissa qu'un petit-fils, Celebrimbor, pour mener ceux qui restaient.",
+    "it": "La Casa di Fëanor giurò di riconquistare i Silmaril rubati: il giuramento rese assassini i suoi sette figli e lasciò un solo nipote, Celebrimbor, a guidare ciò che ne restava.",
+    "ja": "フェアノール家は、奪われたシルマリルを取り戻すと誓った。その誓言は七人の息子を人殺しに変え、残った者たちを率いるのは孫のケレブリンボールただ一人となった。",
+    "ko": "페아노르 가문은 빼앗긴 실마릴들을 되찾겠다고 맹세했으나, 그 맹세는 페아노르의 일곱 아들을 살육자로 만들었고 남은 이들을 이끌 사람은 손자 켈레브림보르뿐이었다.",
+    "pt": "A Casa de Fëanor jurou reaver as Silmarils roubadas; o juramento fez de seus sete filhos assassinos e deixou um só neto, Celebrimbor, para liderar o que restava.",
+    "ru": "Дом Феанора поклялся вернуть похищенные Сильмариллы: клятва превратила семерых сыновей Феанора в убийц, а во главе уцелевших остался единственный внук, Келебримбор.",
+    "tr": "Fëanor Hanedanı çalınan Silmarilleri geri almaya ant içti; bu yemin Fëanor'un yedi oğlunu katile çevirdi ve geriye, kalanlara önderlik edecek tek bir torun bıraktı: Celebrimbor.",
+    "zh": "费艾诺家族立誓夺回被盗的精灵宝钻；这誓言使他的七个儿子沦为杀戮者，最后只剩孙子凯勒布林博统领余部。"
+  },
+  "facts": [
+    {
+      "label": "founder",
+      "wiki": "feanor"
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The oath to win back the Silmarils",
+        "de": "Eid, die Silmaril zurückzugewinnen",
+        "es": "Jurar que recobraría los Silmarils",
+        "fr": "Le serment de reprendre les Silmarils",
+        "it": "Il giuramento di riprendere i Silmaril",
+        "ja": "シルマリル奪還の誓言",
+        "ko": "실마릴들을 되찾겠다는 맹세",
+        "pt": "O juramento de reaver as Silmarils",
+        "ru": "Клятва вернуть Сильмариллы",
+        "tr": "Silmarilleri geri alma yemini",
+        "zh": "夺回精灵宝钻的誓言"
+      },
+      "wiki": "silmarils"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "The Dispossessed",
+        "de": "Die Enteigneten",
+        "es": "Los Desposeídos",
+        "fr": "Les Dépossédés",
+        "it": "I Diseredati",
+        "ja": "奪われたる者たち",
+        "ko": "빼앗긴 자들",
+        "pt": "Os Despossuídos",
+        "ru": "Обездоленные",
+        "tr": "Mülksüzler",
+        "zh": "被剥夺者"
+      }
+    },
+    {
+      "label": "fell",
+      "when": "SA 1697"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Fëanor marries Nerdanel, and they have seven sons",
+        "de": "Feanor heiratet Nerdanel, und sie bekommen sieben Söhne",
+        "es": "Fëanor se casa con Nerdanel, y tienen siete hijos",
+        "fr": "Fëanor épouse Nerdanel, qui lui donne sept fils",
+        "it": "Fëanor sposa Nerdanel, e dalla loro unione nascono sette figli",
+        "ja": "フェアノールがネアダネルと結婚し、二人の間に七人の息子が生まれる",
+        "ko": "페아노르가 네르다넬과 결혼하여 일곱 아들을 둔다",
+        "pt": "Fëanor casa-se com Nerdanel, e os dois têm sete filhos",
+        "ru": "Феанор женится на Нерданели, и у них рождается семеро сыновей",
+        "tr": "Fëanor, Nerdanel'le evlenir ve yedi oğulları olur",
+        "zh": "费艾诺娶诺丹妮尔为妻，两人育有七子"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth kills Finwë and steals the Silmarils, and Fëanor claims the kingship",
+        "de": "Morgoth tötet Finwe und raubt die Silmaril, und Feanor beansprucht die Königswürde",
+        "es": "Morgoth mata a Finwë y roba los Silmarils, y Fëanor reclama la corona",
+        "fr": "Morgoth tue Finwë et vole les Silmarils ; Fëanor revendique la royauté",
+        "it": "Morgoth uccide Finwë e ruba i Silmaril, e Fëanor rivendica la corona",
+        "ja": "モルゴスがフィンウェを殺してシルマリルを奪い、フェアノールが王位を主張する",
+        "ko": "모르고스가 핀웨를 죽이고 실마릴들을 훔쳐 가자 페아노르가 왕권을 주장한다",
+        "pt": "Morgoth mata Finwë e rouba as Silmarils, e Fëanor reivindica a realeza",
+        "ru": "Моргот убивает Финвэ и похищает Сильмариллы, а Феанор заявляет права на престол",
+        "tr": "Morgoth, Finwë'yi öldürüp Silmarilleri çalar; Fëanor krallıkta hak iddia eder",
+        "zh": "魔苟斯杀害芬威，盗走精灵宝钻，费艾诺宣称继承王位"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor and his seven sons swear a dreadful oath to recover the Silmarils",
+        "de": "Feanor und seine sieben Söhne schwören einen furchtbaren Eid, die Silmaril zurückzuholen",
+        "es": "Fëanor y sus siete hijos pronuncian un terrible juramento para recuperar los Silmarils",
+        "fr": "Fëanor et ses sept fils prêtent un terrible serment : reprendre les Silmarils",
+        "it": "Fëanor e i suoi sette figli pronunciano un terribile giuramento: recuperare i Silmaril",
+        "ja": "フェアノールと七人の息子が、シルマリルを取り戻すという恐ろしい誓言を立てる",
+        "ko": "페아노르와 일곱 아들이 실마릴들을 되찾겠다는 무시무시한 맹세를 한다",
+        "pt": "Fëanor e seus sete filhos fazem um juramento terrível de recuperar as Silmarils",
+        "ru": "Феанор и семеро его сыновей дают страшную клятву вернуть Сильмариллы",
+        "tr": "Fëanor ile yedi oğlu, Silmarilleri geri almak için korkunç bir yemin eder",
+        "zh": "费艾诺与七个儿子立下可怕的誓言，定要夺回精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor dies of his wounds soon after landing in Middle-earth",
+        "de": "Feanor erliegt kurz nach der Landung in Mittelerde seinen Wunden",
+        "es": "Fëanor muere a causa de sus heridas poco después de desembarcar en la Tierra Media",
+        "fr": "Fëanor meurt de ses blessures peu après avoir débarqué en Terre du Milieu",
+        "it": "Fëanor muore per le ferite poco dopo lo sbarco nella Terra di Mezzo",
+        "ja": "フェアノールが中つ国に上陸してまもなく、傷がもとで命を落とす",
+        "ko": "페아노르가 가운데땅에 상륙한 지 얼마 안 되어 부상으로 숨을 거둔다",
+        "pt": "Fëanor morre dos ferimentos pouco depois de desembarcar na Terra-média",
+        "ru": "Вскоре после высадки в Средиземье Феанор умирает от ран",
+        "tr": "Fëanor, Orta Dünya'ya ayak basmasından kısa süre sonra yaralarına yenik düşer",
+        "zh": "费艾诺登陆中洲后不久便伤重而死"
+      }
+    },
+    {
+      "text": {
+        "en": "Fingon rescues Maedhros from Thangorodrim, and Maedhros gives up the kingship to Fingolfin",
+        "de": "Fingon rettet Maedhros vom Thangorodrim, und Maedhros tritt die Königswürde an Fingolfin ab",
+        "es": "Fingon rescata a Maedhros de Thangorodrim, y Maedhros cede la corona a Fingolfin",
+        "fr": "Fingon délivre Maedhros du Thangorodrim, et Maedhros cède la royauté à Fingolfin",
+        "it": "Fingon salva Maedhros dal Thangorodrim, e Maedhros cede la corona a Fingolfin",
+        "ja": "フィンゴンがマイズロスをサンゴロドリムから救い出し、マイズロスは王位をフィンゴルフィンに譲る",
+        "ko": "핑곤이 상고로드림에서 마에드로스를 구출하고, 마에드로스는 핑골핀에게 왕위를 넘긴다",
+        "pt": "Fingon resgata Maedhros das Thangorodrim, e Maedhros cede a realeza a Fingolfin",
+        "ru": "Фингон спасает Маэдроса с Тангородрима, и Маэдрос уступает корону Финголфину",
+        "tr": "Fingon, Maedhros'u Thangorodrim'den kurtarır; Maedhros krallığı Fingolfin'e bırakır",
+        "zh": "芬巩从桑戈洛锥姆救出迈兹洛斯，迈兹洛斯将王位让给芬国昐"
+      }
+    },
+    {
+      "text": {
+        "en": "The sons of Fëanor attack Doriath for a Silmaril, and three of them die there",
+        "de": "Die Söhne Feanors greifen wegen eines Silmaril Doriath an, und drei von ihnen fallen dort",
+        "es": "Los Hijos de Fëanor atacan Doriath por un Silmaril, y tres de ellos mueren allí",
+        "fr": "Les fils de Fëanor attaquent Doriath pour un Silmaril, et trois d'entre eux y périssent",
+        "it": "I figli di Fëanor attaccano il Doriath per un Silmaril, e tre di loro vi trovano la morte",
+        "ja": "フェアノールの息子たちがシルマリルを求めてドリアスを襲い、うち三人がその地で命を落とす",
+        "ko": "페아노르의 아들들이 실마릴 하나를 노리고 도리아스를 공격하다 그중 셋이 목숨을 잃는다",
+        "pt": "Os filhos de Fëanor atacam Doriath por causa de uma Silmaril, e três deles morrem ali",
+        "ru": "Сыновья Феанора нападают на Дориат ради Сильмарилла, и трое из них там гибнут",
+        "tr": "Fëanor'un Oğulları bir Silmaril için Doriath'a saldırır; üçü orada ölür",
+        "zh": "费艾诺众子为一颗精灵宝钻进攻多瑞亚斯，其中三人战死于此"
+      }
+    },
+    {
+      "text": {
+        "en": "Maedhros and Maglor seize the last two Silmarils, but the jewels burn their hands",
+        "de": "Maedhros und Maglor bringen die letzten beiden Silmaril an sich, doch die Juwelen verbrennen ihnen die Hände",
+        "es": "Maedhros y Maglor se apoderan de los dos últimos Silmarils, pero las joyas les queman las manos",
+        "fr": "Maedhros et Maglor s'emparent des deux derniers Silmarils, mais les joyaux leur brûlent les mains",
+        "it": "Maedhros e Maglor si impadroniscono degli ultimi due Silmaril, ma i gioielli bruciano loro le mani",
+        "ja": "マイズロスとマグロールが最後の二つのシルマリルを奪うが、宝玉は二人の手を焼く",
+        "ko": "마에드로스와 마글로르가 마지막 남은 두 실마릴을 빼앗지만, 보석이 그들의 손을 태운다",
+        "pt": "Maedhros e Maglor se apoderam das duas últimas Silmarils, mas as joias lhes queimam as mãos",
+        "ru": "Маэдрос и Маглор захватывают два последних Сильмарилла, но камни обжигают им руки",
+        "tr": "Maedhros ile Maglor son iki Silmaril'i ele geçirir, ama mücevherler ellerini yakar",
+        "zh": "迈兹洛斯和玛格洛尔夺得最后两颗精灵宝钻，双手却被宝钻灼伤"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Sauron lays Eregion waste and kills its lord Celebrimbor, grandson of Fëanor",
+        "de": "Sauron verwüstet Eregion und tötet dessen Herrn Celebrimbor, den Enkel Feanors",
+        "es": "Sauron arrasa Eregion y mata a su señor, Celebrimbor, nieto de Fëanor",
+        "fr": "Sauron ravage l'Eregion et tue son seigneur Celebrimbor, petit-fils de Fëanor",
+        "it": "Sauron devasta l'Eregion e ne uccide il signore, Celebrimbor, nipote di Fëanor",
+        "ja": "サウロンがエレギオンを荒廃させ、その領主でフェアノールの孫のケレブリンボールを殺す",
+        "ko": "사우론이 에레기온을 폐허로 만들고 그곳의 영주인 페아노르의 손자 켈레브림보르를 죽인다",
+        "pt": "Sauron devasta Eregion e mata seu senhor, Celebrimbor, neto de Fëanor",
+        "ru": "Саурон опустошает Эрегион и убивает его владыку Келебримбора, внука Феанора",
+        "tr": "Sauron, Eregion'u yakıp yıkar ve Fëanor'un torunu olan Eregion beyi Celebrimbor'u öldürür",
+        "zh": "索隆将埃瑞吉安夷为废墟，杀害其领主、费艾诺之孙凯勒布林博"
+      }
+    }
+  ]
+}

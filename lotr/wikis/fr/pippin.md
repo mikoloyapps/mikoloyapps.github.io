@@ -1,4 +1,4 @@
-![](pippin/1.jpg)
+![Pippin et Merry côte à côte dans leurs capes elfiques (film)](pippin/1.jpg)
 
 > *« Non, mon cœur ne veut pas encore désespérer. »*
 >> \- Pippin, à Beregond, à Minas Tirith, dans Le Retour du Roi
@@ -50,7 +50,7 @@
 
 <53>D'une fenêtre d'Orthanc, Gríma, le serviteur de Saroumane, jeta un lourd globe de cristal. Pippin le ramassa, et Gandalf s'empressa de le lui prendre. C'était un palantír, l'une des pierres de vision des anciens rois, et depuis qu'il l'avait touché, Pippin ne trouvait plus le repos. Cette nuit-là, au camp, il le déroba doucement au magicien endormi, laissa une pierre ordinaire à la place, et regarda.
 
-![](pippin/5.jpg)
+![Saroumane tend la main au-dessus du palantír où brûle l'Œil de Sauron (film)](pippin/5.jpg)
 
 #### Le palantír d'Orthanc, la pierre où Pippin plongea son regard (film)
 

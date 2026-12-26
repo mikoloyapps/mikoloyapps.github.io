@@ -1,4 +1,4 @@
-![](nienna/1.jpg)
+![Merhametin ve yasın Vala'sı Nienna, gözyaşları içinde](nienna/1.jpg)
 
 <53>**Nienna** bir Ainu, Aratar'dan biri ve Arda'ya yayılan merhamet ile kederden sorumlu bir Vala'ydı. Mandos ve Irmo'nun kız kardeşiydi ve eşi yoktu. Ainur'un Müziği'ndeki payı derin bir hüzündü; keder, dünyaya daha başlangıcında bu hüzünden girdi. Nienna'nın Salonları onun hükmü altındaydı; bu salonlar Valinor'un batı ucundaydı ve denize bakardı.
 

@@ -1,4 +1,4 @@
-![](silvanElves/1.jpg)
+![Un Elfe Sylvain aux aguets, accroupi dans le sous-bois](silvanElves/1.jpg)
 
 <53>Les **Elfes Sylvains**, ou **Tawarwaith** en sindarin (également appelés **Elfes des Bois**, **Elfes Sylvestres** ou **Elfes de l'Est**), étaient une branche des Nandor, et donc de lointaine ascendance telerine. En tant qu'Úmanyar, ils entreprirent le Grand Voyage, comme les Sindar, mais ne l'achevèrent pas. Au Troisième Âge, la plupart des Elfes Sylvains qui restaient vivaient soit en Lothlórien, soit dans le Royaume Sylvestre.
 
@@ -14,7 +14,7 @@
 
 <53>Les Elfes Sylvains étaient d'origine nandorine : ils descendaient de ceux qui avaient suivi Lenwë et qui, fascinés par les paysages à l'est des Monts Brumeux, n'osèrent pas tenter de franchir ces montagnes. Ils abandonnèrent ainsi le Grand Voyage, choisissant de rester dans les vastes forêts, où ils devinrent un peuple dispersé.
 
-![](silvanElves/2.jpg)
+![Un Elfe des Bois au visage peint en vert, avec un bâton tordu](silvanElves/2.jpg)
 
 <53>On sait peu de choses des pérégrinations des Nandor, sinon qu'ils se répandirent dans les Vallées de l'Anduin au cours de nombreux siècles. Certains suivirent le Grand Fleuve vers le sud et finirent par s'établir aux Bouches de l'Anduin, ou bien remontèrent vers le nord jusqu'en Eriador, où Denethor finit par en rassembler autant qu'il put et franchit les Montagnes Bleues pour gagner le Beleriand. Ceux-ci furent plus tard connus sous le nom d'Elfes Verts d'Ossiriand, et Thingol les accueillit comme des parents perdus depuis longtemps.
 

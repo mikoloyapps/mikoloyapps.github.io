@@ -1,4 +1,4 @@
-![](smaug/1.jpg)
+![Smaug enseña los dientes en los salones de Erebor (película)](smaug/1.jpg)
 
 > *"Yo mato donde quiero y nadie se atreve a resistir."*
 >> \- Smaug, a Bilbo en la sala del tesoro, en El hobbit

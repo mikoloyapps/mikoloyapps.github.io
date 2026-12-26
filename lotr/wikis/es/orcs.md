@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Los Rohirrim cargan contra los orcos que asedian Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"La Sombra que los engendró solo puede remedar, no crear: no cosas nuevas y verdaderas que sean suyas."*
 >> \- Frodo, a Sam en la Torre de Cirith Ungol, en El retorno del Rey
@@ -36,7 +36,7 @@
 
 ## **Los soldados de Sauron**
 
-![](battleOfAzanulbizar/1.jpg)
+![Un enano, hacha en alto, desafía a los orcos ante una gran puerta enana](battleOfAzanulbizar/1.jpg)
 
 #### Enanos y orcos chocan ante las puertas de Moria
 
@@ -48,7 +48,7 @@
 
 ## **La Guerra del Anillo**
 
-![](battleOfTheHornburg/1.jpg)
+![Los Uruk-hai suben con escalas al Muro del Bajo en el asalto nocturno (película)](battleOfTheHornburg/1.jpg)
 
 #### Los Uruk-hai asaltan el muro en el Abismo de Helm (película)
 

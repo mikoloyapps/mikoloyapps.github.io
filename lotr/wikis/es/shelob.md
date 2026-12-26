@@ -1,4 +1,4 @@
-![](shelob/1.jpg)
+![Ella-Laraña se alza detrás de Frodo en las rocas de Cirith Ungol (película)](shelob/1.jpg)
 
 > *"a nadie servía sino a sí misma, bebiendo la sangre de los Elfos y de los Hombres"*
 >> \- El narrador, al describir a Ella-Laraña, en Las dos torres

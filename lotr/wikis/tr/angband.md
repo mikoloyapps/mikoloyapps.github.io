@@ -1,4 +1,4 @@
-![](angband/1.jpg)
+![Thangorodrim'in alevli doruklarının altında Morgoth'un kalesi Angband](angband/1.jpg)
 
 > *"elfler kötülüğün ilelebet sona erdiğini sandılar, oysa öyle değildi"*
 >> \- Elrond, Ayrıkvadi'de topladığı Divan'a Thangorodrim'in yıkılışını anlatırken, Yüzük Kardeşliği'nde
@@ -73,7 +73,7 @@
 
 ## **Tutsaklar**
 
-![](turinTurambar/2.jpg)
+![Morgoth'un tutsağı Húrin, Thangorodrim'deki taş koltukta](turinTurambar/2.jpg)
 
 #### Húrin, Thangorodrim'in yükseklerindeki taş koltuğunda
 

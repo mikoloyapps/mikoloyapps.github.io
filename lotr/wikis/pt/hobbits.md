@@ -1,4 +1,4 @@
-![](hobbits/1.jpg)
+![Os quatro hobbits em Moria e o brilho azul de Ferroada, espada de Frodo (filme)](hobbits/1.jpg)
 
 > *"Os hobbits são mesmo criaturas surpreendentes, como eu já disse antes."*
 >> \- Gandalf, a Frodo em Bolsão, em A Sociedade do Anel
@@ -24,7 +24,7 @@
 
 ## **Uma terra só deles**
 
-![](theShire/1.jpg)
+![A Colina na Vila dos Hobbits, e Bolsão sob a árvore no topo (cenário do filme)](theShire/1.jpg)
 
 #### Colinas verdes e portas redondas na Vila dos Hobbits
 

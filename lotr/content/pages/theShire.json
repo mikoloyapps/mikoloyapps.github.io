@@ -1,0 +1,221 @@
+{
+  "sentence": {
+    "en": "The Shire is the green country of the Hobbits, guarded for centuries by Rangers it had forgotten; when that guard failed, four of its own came home from war to free it.",
+    "de": "Das Auenland ist das grüne Land der Hobbits, jahrhundertelang von Waldläufern behütet, die es vergessen hatte; als der Schutz versagte, kamen vier der Seinen aus dem Krieg heim und befreiten es.",
+    "es": "La Comarca es el verde país de los hobbits, guardado durante siglos por montaraces a los que había olvidado; cuando esa guardia falló, cuatro de los suyos volvieron de la guerra para liberarla.",
+    "fr": "Vert pays des Hobbits, la Comté fut gardée des siècles par des Rôdeurs qu'elle avait oubliés ; quand cette garde céda, quatre de ses enfants revinrent de la guerre pour la libérer.",
+    "it": "La Contea è la verde terra degli Hobbit, protetta per secoli da Raminghi di cui non serbava memoria; venuta meno quella guardia, quattro dei suoi figli tornarono dalla guerra e la liberarono.",
+    "ja": "ホビット庄はホビットの暮らす緑の国で、住民が忘れ去っていた野伏に何世紀も守られてきたが、その守りが破れたとき、戦から帰った四人のホビットが故郷を解放した。",
+    "ko": "호빗들의 푸른 고장 샤이어는 스스로 잊어버린 순찰자들의 보호를 수백 년간 받아 왔고, 그 보호가 무너지자 전쟁에서 돌아온 네 호빗이 고향을 해방했다.",
+    "pt": "O Condado é a terra verde dos hobbits, protegida durante séculos por Guardiões que ela esquecera; quando essa guarda falhou, quatro de seus filhos voltaram da guerra para libertá-la.",
+    "ru": "Шир — зелёный край хоббитов, который веками берегли забытые им следопыты; когда эта стража не устояла, четверо его уроженцев вернулись с войны и освободили его.",
+    "tr": "Hobbitlerin yeşil ülkesi Shire'ı yüzyıllar boyunca, çoktan unuttuğu Kolcular korudu; bu koruma çökünce onu savaştan dönen dört evladı özgürlüğe kavuşturdu.",
+    "zh": "夏尔是霍比特人的青翠家园，数百年来受游民守护，却早已将他们遗忘；当这道守护失效，四个从战争中归来的夏尔子弟让家园重获自由。"
+  },
+  "facts": [
+    {
+      "label": "inhabitants",
+      "wiki": "hobbits"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Eriador, north-west of Middle-earth",
+        "de": "Eriador, im Nordwesten von Mittelerde",
+        "es": "Eriador, noroeste de la Tierra Media",
+        "fr": "Eriador, au N.-O. de la Terre du Milieu",
+        "it": "Eriador, nord-ovest della Terra di Mezzo",
+        "ja": "中つ国北西部のエリアドール",
+        "ko": "가운데땅 북서부 에리아도르",
+        "pt": "Eriador, noroeste da Terra-média",
+        "ru": "Эриадор, северо-запад Средиземья",
+        "tr": "Eriador, Orta Dünya'nın kuzeybatısı",
+        "zh": "埃利阿多，中洲西北部"
+      }
+    },
+    {
+      "label": "founded",
+      "when": "TA 1601"
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Marcho and Blanco, brothers from Bree",
+        "de": "Marcho und Blanco, Brüder aus Bree",
+        "es": "Marcho y Blanco, hermanos de Bree",
+        "fr": "Marcho et Blanco, deux frères de Bree",
+        "it": "Marcho e Blanco, fratelli di Brea",
+        "ja": "ブリー村出身の兄弟マルコとブランコ",
+        "ko": "브리 출신 형제 마르초와 블랑코",
+        "pt": "Marcho e Blanco, irmãos vindos de Bri",
+        "ru": "Марчо и Бланко, братья из Бри",
+        "tr": "Breeli kardeşler Marcho ve Blanco",
+        "zh": "马尔科与布兰科，来自布理的兄弟"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "A Thain and an elected Mayor",
+        "de": "Thain und gewählter Bürgermeister",
+        "es": "Un Thain y un Alcalde electo",
+        "fr": "Un Thain et un Maire élu",
+        "it": "Un Conte e un Sindaco elettivo",
+        "ja": "セインと、選挙で選ばれる庄長",
+        "ko": "사인과 선출직 시장",
+        "pt": "Um Thain e um Prefeito eleito",
+        "ru": "Тан и выборный Мэр",
+        "tr": "Thain ve seçilmiş Belediye Başkanı",
+        "zh": "长官与选举产生的市长"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 1601",
+      "text": {
+        "en": "Marcho and Blanco lead a company of Hobbits from Bree across the Baranduin into empty land",
+        "de": "Marcho und Blanco führen eine Schar Hobbits von Bree über den Baranduin in unbewohntes Land",
+        "es": "Marcho y Blanco parten de Bree con un grupo de hobbits y cruzan el Baranduin hacia tierras deshabitadas",
+        "fr": "Partis de Bree, Marcho et Blanco mènent une troupe de Hobbits par-delà le Baranduin, en terre déserte",
+        "it": "Marcho e Blanco guidano un gruppo di Hobbit da Brea oltre il Baranduin, in terre disabitate",
+        "ja": "マルコとブランコがホビットの一団を率い、ブリー村からバランドゥインを渡って無人の地に入る",
+        "ko": "마르초와 블랑코가 호빗 무리를 이끌고 브리를 떠나 바란두인강을 건너 빈 땅에 들어간다",
+        "pt": "Marcho e Blanco conduzem um grupo de hobbits de Bri para terras desabitadas além do Baranduin",
+        "ru": "Марчо и Бланко ведут отряд хоббитов из Бри за Барандуин, в безлюдные земли",
+        "tr": "Marcho ile Blanco, bir grup hobbiti Bree'den Baranduin'in ötesindeki boş topraklara götürür",
+        "zh": "马尔科与布兰科率领一批霍比特人从布理出发，渡过巴兰都因河，进入无人居住的土地"
+      }
+    },
+    {
+      "when": "TA 1979",
+      "text": {
+        "en": "The leading Hobbits choose Bucca of the Marish as Thain until a king returns",
+        "de": "Die führenden Hobbits wählen Bucca vom Bruch zum Thain, bis ein König zurückkehrt",
+        "es": "Los hobbits más notables eligen Thain a Bucca de Marjala hasta que regrese un rey",
+        "fr": "Les chefs des Hobbits choisissent Bucca du Maresque comme Thain, en attendant le retour d'un roi",
+        "it": "Gli Hobbit più autorevoli scelgono Bucca delle Paludi come Conte, in attesa che torni un re",
+        "ja": "ホビットの主だった者たちが、王の帰還までのセインとして沢地のブッカを選ぶ",
+        "ko": "호빗 유지들이 왕이 돌아올 때까지 다스릴 사인으로 구렛들의 부카를 선출한다",
+        "pt": "Os hobbits mais importantes escolhem Bucca do Pântano como Thain até que um rei retorne",
+        "ru": "Предводители хоббитов избирают Букку из Мариша Таном — до возвращения короля",
+        "tr": "Hobbitlerin ileri gelenleri, bir kral dönene dek Bataklıklı Bucca'yı Thain seçer",
+        "zh": "霍比特人的首领们推选泽地的布卡出任长官，以待国王归来"
+      }
+    },
+    {
+      "when": "TA 2747",
+      "text": {
+        "en": "Bandobras Took routs the invading Orcs at Greenfields in the Northfarthing",
+        "de": "Bandobras Tuk schlägt die eingefallenen Orks bei Grünfeld im Nordviertel in die Flucht",
+        "es": "Bandobras Tuk pone en fuga a los orcos invasores en Campos Verdes, en la Cuaderna del Norte",
+        "fr": "Bandobras Touque met en déroute les envahisseurs orques aux Champs Verts, dans le Quartier Nord",
+        "it": "Bandobras Tuc sbaraglia gli Orchi invasori ai Campi Verdi, nel Decumano Nord",
+        "ja": "バンドブラス・トゥックが北四が一の庄の緑野で、侵入したオークを打ち破る",
+        "ko": "툭네 반도브라스가 북둘레의 초록벌판에서 침입한 오르크를 격퇴한다",
+        "pt": "Bandobras Tûk desbarata os orcs invasores em Campos Verdes, na Quarta Norte",
+        "ru": "Бандобрас Тук разбивает вторгшихся орков на Зелёных полях в Северном уделе",
+        "tr": "Bandobras Took, Kuzeydirhem'deki Yeşil Çayırlar'da istilacı orkları bozguna uğratır",
+        "zh": "班多布拉斯·图克在北区的绿野击溃入侵的奥克"
+      }
+    },
+    {
+      "when": "TA 2758-2759",
+      "text": {
+        "en": "Gandalf comes to help the Hobbits in the Long Winter and grows fond of them for their courage",
+        "de": "Gandalf kommt den Hobbits im Langen Winter zu Hilfe und gewinnt sie wegen ihres Mutes lieb",
+        "es": "Gandalf acude en ayuda de los hobbits durante el Largo Invierno y les toma cariño por su valor",
+        "fr": "Gandalf vient secourir les Hobbits durant le Long Hiver, et leur courage les lui rend chers",
+        "it": "Gandalf soccorre gli Hobbit nel Lungo Inverno e si affeziona a loro per il coraggio che dimostrano",
+        "ja": "ガンダルフが長い冬に苦しむホビットを助けに訪れ、その勇気に触れて彼らを好きになる",
+        "ko": "긴 겨울에 간달프가 호빗들을 도우러 왔다가 그들의 용기에 반해 깊은 애정을 품게 된다",
+        "pt": "Gandalf vem ajudar os hobbits no Inverno Longo e se afeiçoa a eles por sua coragem",
+        "ru": "Гэндальф приходит на помощь хоббитам в Долгую зиму и проникается к ним любовью за их мужество",
+        "tr": "Gandalf, Uzun Kış'ta hobbitlerin yardımına gelir ve cesaretlerini görünce onlara gönülden ısınır",
+        "zh": "甘道夫在漫长冬季前来援助霍比特人，并因他们的勇气而喜爱上这个种族"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Nazgûl drive the Rangers from Sarn Ford and search the Shire for Baggins",
+        "de": "Die Nazgûl vertreiben die Waldläufer von der Sarnfurt und suchen im Auenland nach Beutlin",
+        "es": "Los Nazgûl expulsan a los Montaraces del Vado de Sarn y recorren la Comarca en busca de Bolsón",
+        "fr": "Les Nazgûl chassent les Rôdeurs du Gué de Sarn et fouillent la Comté à la recherche de Sacquet",
+        "it": "I Nazgûl scacciano i Raminghi da Sarnoguado e setacciano la Contea in cerca di Baggins",
+        "ja": "ナズグルがサルンの浅瀬から野伏を追い払い、バギンズを捜してホビット庄を探り回る",
+        "ko": "나즈굴이 사른여울에서 순찰자들을 몰아내고 골목쟁이네를 찾아 샤이어를 뒤진다",
+        "pt": "Os Nazgûl expulsam os Guardiões do Vau Sarn e vasculham o Condado à procura de Bolseiro",
+        "ru": "Назгулы прогоняют следопытов от Сарнского брода и рыщут по Ширу в поисках Бэггинса",
+        "tr": "Nazgûller, Kolcuları Sarn Geçidi'nden sürer ve Shire'da Baggins'i arar",
+        "zh": "那兹古尔将游民逐出萨恩渡口，在夏尔四处搜寻巴金斯"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry and Pippin lead the Hobbits to victory over Saruman's ruffians at Bywater",
+        "de": "Merry und Pippin führen die Hobbits bei Wasserau zum Sieg über Sarumans Strolche",
+        "es": "Merry y Pippin llevan a los hobbits a la victoria sobre los bandidos de Saruman en Delagua",
+        "fr": "À Lézeau, Merry et Pippin mènent les Hobbits à la victoire sur les bandits de Saroumane",
+        "it": "Merry e Pipino guidano gli Hobbit alla vittoria sui Furfanti di Saruman a Lungacque",
+        "ja": "メリーとピピンがホビットを率い、水の辺村でサルマンのならず者を打ち破る",
+        "ko": "메리와 피핀이 호빗들을 이끌고 강변마을에서 사루만의 불한당들을 무찌른다",
+        "pt": "Merry e Pippin levam os hobbits à vitória sobre os rufiões de Saruman em Beirágua",
+        "ru": "Мерри и Пиппин приводят хоббитов к победе над громилами Сарумана при Байуотере",
+        "tr": "Merry ile Pippin, Subaşı'nda Saruman'ın haydutlarına karşı hobbitleri zafere taşır",
+        "zh": "梅里和皮平率领霍比特人在傍水镇战胜萨茹曼手下的恶棍"
+      }
+    },
+    {
+      "when": "TA 3020",
+      "text": {
+        "en": "Galadriel's earth, spread by Sam across the Shire, brings a year of unmatched harvests",
+        "de": "Galadriels Erde, von Sam im ganzen Auenland verteilt, beschert ein Jahr beispielloser Ernten",
+        "es": "La tierra de Galadriel, que Sam esparce por la Comarca, trae un año de cosechas sin igual",
+        "fr": "La terre de Galadriel, répandue par Sam dans toute la Comté, donne une année de récoltes sans pareilles",
+        "it": "La terra di Galadriel, sparsa da Sam per tutta la Contea, porta un anno di raccolti senza pari",
+        "ja": "サムがホビット庄中にまいたガラドリエルの土が、比類ない豊作の年をもたらす",
+        "ko": "샘이 샤이어 곳곳에 뿌린 갈라드리엘의 흙 덕분에 유례없는 풍년이 든다",
+        "pt": "A terra de Galadriel, espalhada por Sam pelo Condado, traz um ano de colheitas sem igual",
+        "ru": "Земля Галадриэли, которую Сэм рассыпал по всему Ширу, приносит год небывалых урожаев",
+        "tr": "Sam, Galadriel'in toprağını Shire'ın her yanına serper; ardından eşi görülmemiş bir hasat yılı gelir",
+        "zh": "山姆把加拉德瑞尔所赠的泥土撒遍夏尔，迎来空前的丰收年"
+      }
+    },
+    {
+      "when": "FO 31",
+      "text": {
+        "en": "Aragorn gives the Hobbits the Westmarch, the hill country beyond their old western border",
+        "de": "Aragorn schenkt den Hobbits die Westmark, das Hügelland jenseits ihrer alten Westgrenze",
+        "es": "Aragorn concede a los hobbits la Frontera del Oeste, las colinas más allá de su antiguo límite occidental",
+        "fr": "Aragorn donne aux Hobbits la Marche de l'Ouest, pays de collines par-delà leur ancienne limite occidentale",
+        "it": "Aragorn dona agli Hobbit i Confini Occidentali, la regione collinare oltre la vecchia frontiera a ovest",
+        "ja": "アラゴルンが、古い西の境の先に広がる丘陵地、西境をホビットに与える",
+        "ko": "아라고른이 옛 서쪽 경계 너머의 구릉지대 서끝말을 호빗들에게 준다",
+        "pt": "Aragorn concede aos hobbits o Marco Ocidental, a região de colinas além de sua antiga fronteira oeste",
+        "ru": "Арагорн дарует хоббитам Западные пределы — холмистый край за их прежней западной границей",
+        "tr": "Aragorn, hobbitlere eski batı sınırlarının ötesindeki tepelik bölgeyi, Batısınır'ı verir",
+        "zh": "阿拉贡将西界赐给霍比特人，那是夏尔旧日西部边界之外的丘陵地带"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "frodoBaggins",
+      "occasion": {
+        "en": "to Gandalf at Bag End, after learning what his ring really is",
+        "de": "zu Gandalf in Beutelsend, nachdem er erfahren hat, was sein Ring wirklich ist",
+        "es": "a Gandalf en Bolsón Cerrado, tras saber qué es en realidad su anillo",
+        "fr": "à Gandalf, à Cul-de-Sac, après avoir appris ce qu'est vraiment son anneau",
+        "it": "a Gandalf, a Casa Baggins, dopo aver scoperto che cos'è davvero il suo anello",
+        "ja": "袋小路屋敷でガンダルフに、自分の指輪の正体を知った後で",
+        "ko": "자기 반지의 정체를 알고 난 뒤 골목쟁이집에서 간달프에게",
+        "pt": "a Gandalf, em Bolsão, depois de descobrir o que é de fato o seu anel",
+        "ru": "Гэндальфу в Бэг-Энде, узнав, что за кольцо у него на самом деле",
+        "tr": "Gandalf'a, Çıkın Çıkmazı'nda, yüzüğünün aslında ne olduğunu öğrenince",
+        "zh": "在袋底洞得知自己戒指的真相后，对甘道夫"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai escalam a Muralha do Abismo com escadas no ataque noturno (filme)](battleOfTheHornburg/1.jpg)
 
 > *"Mesmo assim, a aurora é sempre a esperança dos homens."*
 >> \- Aragorn, a Gamling, durante a batalha, em As Duas Torres

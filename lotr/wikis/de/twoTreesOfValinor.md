@@ -1,4 +1,4 @@
-![](twoTreesOfValinor/1.jpg)
+![Telperion, der Weiße Baum von Valinor, erstrahlt in silbernem Licht](twoTreesOfValinor/1.jpg)
 
 > *„als sowohl der Weiße Baum wie auch der Goldene in Blüte standen!“*
 >> \- Gandalf zu Pippin auf dem Ritt nach Minas Tirith, in den „Zwei Türmen“

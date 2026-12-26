@@ -1,4 +1,4 @@
-![](salgant/0.jpg)
+![Salgant, Herr des Hauses der Harfe in Gondolin, mit seiner Harfe](salgant/0.jpg)
 
 <53>**Salgant** war ein Elb aus Gondolin.
 

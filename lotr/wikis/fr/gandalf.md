@@ -1,4 +1,4 @@
-![](gandalf/1.jpg)
+![Gandalf le Gris, avec son chapeau pointu et son bâton de bois](gandalf/1.jpg)
 
 <53>**Gandalf le Gris**, plus tard connu sous le nom de **Gandalf le Blanc**, et originellement nommé **Olórin**, était un Istar (Magicien), envoyé en Terre du Milieu au Troisième Âge pour combattre la menace de Sauron. Il se joignit à Thorin II Écu-de-Chêne et à sa compagnie pour reprendre la Montagne Solitaire à Smaug, aida à former la Communauté de l'Anneau pour détruire l'Anneau Unique, et mena les Peuples Libres lors de l'ultime campagne de la Guerre de l'Anneau.
 
@@ -69,7 +69,7 @@
 
 ## *À la tête de la compagnie*
 
-![](gandalf/0.jpg)
+![Le regard de Gandalf le Gris sous son chapeau à larges bords (film)](gandalf/0.jpg)
 
 <53>Sentant qu'un Hobbit devait prendre part à l'affaire, Gandalf se souvint de Bilbon Sacquet. Il ne trouva d'abord que Holman Mainverte, car Bilbon était parti à l'occasion du nouvel an elfique, ce qui persuada Gandalf que Bilbon était l'homme de la situation. Il rendit visite à Bilbon plus tard, amenant avec lui les parents de Thorin. Finalement, Gandalf convainquit le Sacquet réticent de devenir le cambrioleur de Thorin. Gandalf accompagna ensuite Thorin et Compagnie jusqu'à Fondcombe. Au cours du voyage, son aide fut décisive pour tirer les voyageurs de plusieurs périls mortels. Il les sauva d'un trio de Trolls de pierre, et trouva ensuite dans le trésor de ces Trolls l'épée légendaire Glamdring, qu'il porta dès lors.
 
@@ -235,7 +235,7 @@
 
 <53>Pourtant, Sauron fut lui-même victime du piège de Gandalf. À l'insu de tous, Frodon et Sam avaient réussi à gravir la Montagne du Destin et, alors même que la Bataille de la Porte Noire commençait, Frodon se tenait au bord des Crevasses du Destin. Mais le pouvoir et l'attrait de l'Anneau eurent finalement raison de sa volonté, et il glissa l'Anneau à son doigt, le revendiquant comme sien. Les Nazgûl furent aussitôt appelés par leur seigneur, qui comprenait, terrifié, son erreur : ses ennemis avaient l'intention de détruire son Anneau.
 
-![](gandalf/22.jpg)
+![Un Aigle vient chercher Frodon et Sam sur les pentes de la Montagne du Destin](gandalf/22.jpg)
 
 #### Gandalf sauve Frodon et Sam avec Gwaihir
 
@@ -286,7 +286,7 @@
 
 ---
 
-![](gandalf/25.jpg)
+![Gandalf le Gris fumant sa pipe à long tuyau (film)](gandalf/25.jpg)
 
 <53>Gandalf est souvent décrit dans Le Seigneur des Anneaux comme prompt à la colère, et tout aussi prompt à rire. Sa profonde sagesse et sa compassion découlaient clairement de la patience qu'il avait apprise à Valinor, tout comme sa sollicitude pour toutes les créatures de bonne volonté devait provenir de sa grande pitié pour les faibles. Sa patience et sa pitié se révélèrent à maintes reprises, s'étendant même aux serviteurs de ses ennemis.
 

@@ -1,4 +1,4 @@
-![](avari/1.jpg)
+![Un Elfo Avarin con arco e faretra, accovacciato in una foresta oscura](avari/1.jpg)
 
 <53>Gli **Avari** erano un ramo della razza elfica nella Terra di Mezzo: il gruppo dei Moriquendi ("Elfi dell'Oscurità") che non intrapresero mai il viaggio verso Aman, e i loro discendenti. Erano anche conosciuti come **Avamanyar** (in Quenya "Coloro che non vollero andare ad Aman"), in contrapposizione agli Amanyar, "Quelli di Aman", e agli Úmanyar, "Non di Aman".
 

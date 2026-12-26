@@ -1,4 +1,4 @@
-![](helmsDeep/1.jpg)
+![Um cavaleiro solitário fita o Forte da Trombeta do outro lado do vale (filme)](helmsDeep/1.jpg)
 
 > *"A rocha aqui é boa. Esta terra tem ossos duros."*
 >> \- Gimli, a Legolas, na Muralha do Abismo, em As Duas Torres

@@ -1,4 +1,4 @@
-![](deadMarshes/1.jpg)
+![Gollum leads Frodo and Sam through the Dead Marshes (film)](deadMarshes/1.jpg)
 
 > *"They lie in all the pools, pale faces, deep deep under the dark water."*
 >> \- Frodo, to Sam during the crossing, in The Two Towers

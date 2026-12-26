@@ -1,4 +1,4 @@
-![](bard/1.jpg)
+![Bard stands between ranks of Elven archers in ruined Dale (film)](bard/1.jpg)
 
 > *"Arrow! Black arrow! I have saved you to the last."*
 >> \- Bard, speaking to his last arrow in The Hobbit

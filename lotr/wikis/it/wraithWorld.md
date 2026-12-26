@@ -1,4 +1,4 @@
-![](wraithWorld/0.jpg)
+![Uno Spettro dell'Anello incoronato, come appare nel mondo degli Spettri](wraithWorld/0.jpg)
 
 <53>Il **mondo degli Spettri** era il regno invisibile in cui gli spiriti maledetti come gli Spettri dell'Anello avevano forma.
 

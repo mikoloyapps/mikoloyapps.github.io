@@ -1,4 +1,4 @@
-![](theShire/1.jpg)
+![Hobbitköy'deki Tepe, en üstteki ağacın altında Çıkın Çıkmazı (film seti)](theShire/1.jpg)
 
 > *"Elimden gelseydi, Shire'ı kurtarmak isterdim"*
 >> \- Frodo, Çıkın Çıkmazı'nda Gandalf'a, Yüzük Kardeşliği

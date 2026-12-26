@@ -1,4 +1,4 @@
-![](oneRing/1.jpg)
+![La inscripción del Anillo Único reluce en el dedo acorazado de Sauron (película)](oneRing/1.jpg)
 
 > *"Un Anillo para gobernarlos a todos. Un Anillo para encontrarlos"*
 >> \- Gandalf, al traducirle la inscripción a Frodo en Bolsón Cerrado, en La Comunidad del Anillo
@@ -12,7 +12,7 @@
 
 ## **La forja**
 
-![](mordor/4.jpg)
+![Barad-dûr y el Ojo de Sauron junto al Monte del Destino en erupción (película)](mordor/4.jpg)
 
 #### El Monte del Destino y la Torre Oscura, donde el Anillo fue hecho y deshecho (película)
 

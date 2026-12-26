@@ -1,0 +1,232 @@
+{
+  "sentence": {
+    "en": "Elrond, the Half-elven Lord of Rivendell, saw Isildur keep the One Ring, and an age later he held the council that sent it to the fire.",
+    "de": "Elrond, der Halbelb und Herr von Bruchtal, sah mit an, wie Isildur den Einen Ring behielt; ein Zeitalter später hielt er den Rat ab, der den Ring ins Feuer schickte.",
+    "es": "Elrond, el Medio Elfo Señor de Rivendel, vio a Isildur quedarse con el Anillo Único, y una edad más tarde celebró el concilio que lo envió al fuego.",
+    "fr": "Elrond le Semi-elfe, Seigneur de Fondcombe, vit Isildur garder l'Anneau Unique ; un âge plus tard, il tint le conseil qui le voua au feu.",
+    "it": "Elrond Mezzelfo, Signore di Gran Burrone, vide Isildur tenere per sé l'Unico Anello e, un'era più tardi, presiedette il consiglio che lo destinò al fuoco.",
+    "ja": "裂け谷の主、半エルフのエルロンドは、イシルドゥアが一つの指輪を手放さぬさまを目にした。そして一つの時代を経たのち、指輪を火の中へと送り出す会議を開いた。",
+    "ko": "깊은골의 영주인 반요정 엘론드는 이실두르가 절대반지를 차지하는 것을 지켜보았고, 한 시대가 흐른 뒤 반지를 불 속으로 보내기로 한 회의를 열었다.",
+    "pt": "Elrond, o meio-elfo Senhor de Valfenda, viu Isildur ficar com o Um Anel e, uma era depois, reuniu o conselho que o enviou ao fogo.",
+    "ru": "Полуэльф Элронд, Владыка Ривенделла, видел, как Исилдур оставил себе Кольцо Всевластья, а эпоху спустя провёл совет, на котором Кольцо решили предать огню.",
+    "tr": "Ayrıkvadi Efendisi Yarımelf Elrond, Isildur'un Tek Yüzük'ü alıkoyduğuna tanık oldu; bir çağ sonra da Yüzük'ü ateşe gönderen divanı topladı.",
+    "zh": "幽谷领主、半精灵埃尔隆德曾目睹伊熙尔杜留下至尊戒；一个纪元之后，他主持会议，决定将它送往烈火之中。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Half-elven, counted among the Elves",
+        "de": "Halbelb, zu den Elben gezählt",
+        "es": "Medio Elfo, contado entre los Elfos",
+        "fr": "Semi-elfe, compté parmi les Elfes",
+        "it": "Mezzelfo, annoverato tra gli Elfi",
+        "ja": "半エルフ（エルフに数えられる）",
+        "ko": "반요정, 요정에 속함",
+        "pt": "Meio-elfo, contado entre os elfos",
+        "ru": "Полуэльф, причисленный к эльфам",
+        "tr": "Yarımelf, elflerden sayılır",
+        "zh": "半精灵，归于精灵一族"
+      }
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Eärendil and Elwing",
+        "de": "Earendil und Elwing",
+        "es": "Eärendil y Elwing",
+        "fr": "Eärendil et Elwing",
+        "it": "Eärendil e Elwing",
+        "ja": "エアレンディルとエルウィング",
+        "ko": "에아렌딜과 엘윙",
+        "pt": "Eärendil e Elwing",
+        "ru": "Эарендиль и Эльвинг",
+        "tr": "Eärendil ve Elwing",
+        "zh": "埃雅仁迪尔与埃尔汶"
+      },
+      "wiki": "earendil"
+    },
+    {
+      "label": "spouse",
+      "wiki": "celebrian"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Elladan, Elrohir and Arwen",
+        "de": "Elladan, Elrohir und Arwen",
+        "es": "Elladan, Elrohir y Arwen",
+        "fr": "Elladan, Elrohir et Arwen",
+        "it": "Elladan, Elrohir e Arwen",
+        "ja": "エルラダン、エルロヒア、アルウェン",
+        "ko": "엘라단, 엘로히르, 아르웬",
+        "pt": "Elladan, Elrohir e Arwen",
+        "ru": "Элладан, Элрохир и Арвен",
+        "tr": "Elladan, Elrohir ve Arwen",
+        "zh": "埃尔拉丹、埃洛希尔与阿尔玟"
+      },
+      "wiki": "arwen"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Hugo Weaving",
+        "de": "Hugo Weaving",
+        "es": "Hugo Weaving",
+        "fr": "Hugo Weaving",
+        "it": "Hugo Weaving",
+        "ja": "ヒューゴ・ウィーヴィング",
+        "ko": "휴고 위빙",
+        "pt": "Hugo Weaving",
+        "ru": "Хьюго Уивинг",
+        "tr": "Hugo Weaving",
+        "zh": "雨果·维文"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Maglor takes the young twins Elrond and Elros captive and comes to love them",
+        "de": "Maglor nimmt die jungen Zwillinge Elrond und Elros gefangen und gewinnt sie lieb",
+        "es": "Maglor toma cautivos a los pequeños gemelos Elrond y Elros, y acaba por quererlos",
+        "fr": "Maglor fait prisonniers les jeunes jumeaux Elrond et Elros, et en vient à les aimer",
+        "it": "Maglor fa prigionieri i piccoli gemelli Elrond e Elros e finisce per amarli",
+        "ja": "マグロールが幼い双子エルロンドとエルロスを捕らえ、やがて二人を愛するようになる",
+        "ko": "마글로르가 어린 쌍둥이 엘론드와 엘로스를 사로잡고, 이내 그들을 사랑하게 된다",
+        "pt": "Maglor captura os pequenos gêmeos Elrond e Elros e acaba por amá-los",
+        "ru": "Маглор берёт в плен юных близнецов Элронда и Элроса и проникается к ним любовью",
+        "tr": "Maglor, küçük ikizler Elrond ve Elros'u tutsak alır ve zamanla onlara sevgiyle bağlanır",
+        "zh": "玛格洛尔俘走年幼的孪生兄弟埃尔隆德与埃尔洛斯，渐渐对他们生出爱意"
+      }
+    },
+    {
+      "text": {
+        "en": "Elrond chooses to be counted among the Elves, while his brother Elros chooses the fate of Men",
+        "de": "Elrond entscheidet sich, zu den Elben zu zählen, sein Bruder Elros wählt das Schicksal der Menschen",
+        "es": "Elrond elige ser contado entre los Elfos, mientras que su hermano Elros elige el destino de los Hombres",
+        "fr": "Elrond choisit d'être compté parmi les Elfes, tandis que son frère Elros choisit le destin des Hommes",
+        "it": "Elrond sceglie di essere annoverato tra gli Elfi, mentre il fratello Elros sceglie il Fato degli Uomini",
+        "ja": "エルロンドがエルフの一員となることを選び、兄弟のエルロスは人間の運命を選ぶ",
+        "ko": "엘론드는 요정에 속하기를 택하고, 형제 엘로스는 인간의 운명을 택한다",
+        "pt": "Elrond escolhe ser contado entre os elfos, enquanto seu irmão Elros escolhe o destino dos homens",
+        "ru": "Элронд выбирает участь эльфов, а его брат Элрос — удел людей",
+        "tr": "Elrond elflerden sayılmayı, kardeşi Elros ise insanların kaderini seçer",
+        "zh": "埃尔隆德选择归于精灵，弟弟埃尔洛斯则选择了人类的命运"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Elrond founds Rivendell as a refuge and stronghold in the war against Sauron",
+        "de": "Elrond gründet Bruchtal als Zuflucht und Bollwerk im Krieg gegen Sauron",
+        "es": "Elrond funda Rivendel como refugio y fortaleza en la guerra contra Sauron",
+        "fr": "Elrond établit Fondcombe, refuge et place forte dans la guerre contre Sauron",
+        "it": "Elrond fonda Gran Burrone come rifugio e roccaforte nella guerra contro Sauron",
+        "ja": "エルロンドが、サウロンとの戦いにおける避難所にして砦となる裂け谷を築く",
+        "ko": "엘론드가 사우론과의 전쟁 중에 피난처이자 요새로 깊은골을 세운다",
+        "pt": "Elrond funda Valfenda como refúgio e fortaleza na guerra contra Sauron",
+        "ru": "Элронд основывает Ривенделл — убежище и оплот в войне с Сауроном",
+        "tr": "Elrond, Sauron'a karşı savaşta bir sığınak ve kale olarak Ayrıkvadi'yi kurar",
+        "zh": "埃尔隆德建立幽谷，作为对抗索隆之战中的避难所与要塞"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Elrond urges Isildur to throw the One Ring into Mount Doom, but Isildur refuses",
+        "de": "Elrond drängt Isildur, den Einen Ring in den Schicksalsberg zu werfen, doch Isildur weigert sich",
+        "es": "Elrond insta a Isildur a arrojar el Anillo Único al Monte del Destino, pero Isildur se niega",
+        "fr": "Elrond presse Isildur de jeter l'Anneau Unique dans la Montagne du Destin, mais Isildur refuse",
+        "it": "Elrond esorta Isildur a gettare l'Unico Anello nel Monte Fato, ma Isildur rifiuta",
+        "ja": "エルロンドが一つの指輪を滅びの山に投じるよう迫るが、イシルドゥアは拒む",
+        "ko": "엘론드가 절대반지를 운명의 산에 던지라고 촉구하지만 이실두르는 거부한다",
+        "pt": "Elrond insta Isildur a lançar o Um Anel na Montanha da Perdição, mas Isildur se recusa",
+        "ru": "Элронд убеждает Исилдура бросить Кольцо Всевластья в жерло Роковой горы, но тот отказывается",
+        "tr": "Elrond, Tek Yüzük'ü Hüküm Dağı'na atması için Isildur'a ısrar eder, ama Isildur reddeder",
+        "zh": "埃尔隆德力劝伊熙尔杜将至尊戒投入末日山，伊熙尔杜不肯"
+      }
+    },
+    {
+      "when": "TA 109",
+      "text": {
+        "en": "Elrond weds Celebrían, the daughter of Celeborn and Galadriel",
+        "de": "Elrond vermählt sich mit Celebrían, der Tochter von Celeborn und Galadriel",
+        "es": "Elrond se casa con Celebrían, hija de Celeborn y Galadriel",
+        "fr": "Elrond épouse Celebrían, fille de Celeborn et de Galadriel",
+        "it": "Elrond sposa Celebrían, figlia di Celeborn e Galadriel",
+        "ja": "エルロンドが、ケレボルンとガラドリエルの娘ケレブリアンを妻に迎える",
+        "ko": "엘론드가 켈레보른과 갈라드리엘의 딸 켈레브리안과 결혼한다",
+        "pt": "Elrond se casa com Celebrían, filha de Celeborn e Galadriel",
+        "ru": "Элронд берёт в жёны Келебриан, дочь Келеборна и Галадриэли",
+        "tr": "Elrond, Celeborn ile Galadriel'in kızı Celebrían'la evlenir",
+        "zh": "埃尔隆德迎娶凯勒博恩与加拉德瑞尔之女凯勒布莉安"
+      }
+    },
+    {
+      "when": "TA 2933",
+      "text": {
+        "en": "Elrond takes in the fatherless Aragorn and names him Estel, which means hope",
+        "de": "Elrond nimmt den vaterlosen Aragorn auf und nennt ihn Estel, das heißt Hoffnung",
+        "es": "Elrond acoge a Aragorn, huérfano de padre, y le da el nombre de Estel, que significa esperanza",
+        "fr": "Elrond recueille Aragorn, orphelin de père, et le nomme Estel, c'est-à-dire « espoir »",
+        "it": "Elrond accoglie Aragorn, orfano di padre, e gli dà il nome di Estel, che significa speranza",
+        "ja": "エルロンドが父を亡くしたアラゴルンを引き取り、「望み」を意味するエステルの名を与える",
+        "ko": "엘론드가 아버지를 여읜 아라고른을 거두어 ‘희망’을 뜻하는 에스텔이라 이름 짓는다",
+        "pt": "Elrond acolhe Aragorn, órfão de pai, e lhe dá o nome de Estel, que significa esperança",
+        "ru": "Элронд берёт к себе оставшегося без отца Арагорна и нарекает его Эстелем, что значит «надежда»",
+        "tr": "Elrond, babasız kalan Aragorn'u yanına alır ve ona umut anlamına gelen Estel adını verir",
+        "zh": "埃尔隆德收养丧父的阿拉贡，为他取名埃斯泰尔，意为“希望”"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Elrond holds the Council in Rivendell that resolves to destroy the One Ring",
+        "de": "Elrond hält in Bruchtal den Rat ab, der die Vernichtung des Einen Rings beschließt",
+        "es": "Elrond celebra en Rivendel el Concilio que decide destruir el Anillo Único",
+        "fr": "Elrond tient à Fondcombe le Conseil qui décide de détruire l'Anneau Unique",
+        "it": "Elrond tiene a Gran Burrone il Consiglio che decide di distruggere l'Unico Anello",
+        "ja": "エルロンドが裂け谷で会議を開き、一つの指輪を葬り去ることが決まる",
+        "ko": "엘론드가 깊은골에서 회의를 열고, 회의는 절대반지를 파괴하기로 결의한다",
+        "pt": "Elrond reúne em Valfenda o Conselho que decide destruir o Um Anel",
+        "ru": "Элронд проводит в Ривенделле Совет, на котором решено уничтожить Кольцо Всевластья",
+        "tr": "Elrond, Tek Yüzük'ün yok edilmesine karar veren Divan'ı Ayrıkvadi'de toplar",
+        "zh": "埃尔隆德在幽谷主持会议，会上决定销毁至尊戒"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Elrond leaves Middle-earth and sails over the sea with the other Ring-bearers",
+        "de": "Elrond verlässt Mittelerde und fährt mit den anderen Ringträgern übers Meer",
+        "es": "Elrond deja la Tierra Media y se hace a la mar con los demás Portadores del Anillo",
+        "fr": "Elrond quitte la Terre du Milieu et prend la mer avec les autres Porteurs d'Anneaux",
+        "it": "Elrond lascia la Terra di Mezzo e salpa oltre il Mare con gli altri Portatori degli Anelli",
+        "ja": "エルロンドが中つ国を去り、ほかの指輪所持者たちとともに大海を渡る",
+        "ko": "엘론드가 다른 반지의 사자들과 함께 가운데땅을 떠나 바다를 건넌다",
+        "pt": "Elrond deixa a Terra-média e navega pelo Mar com os outros Portadores dos Anéis",
+        "ru": "Элронд покидает Средиземье и уплывает за Море вместе с другими хранителями Колец",
+        "tr": "Elrond, öteki Yüzük Taşıyıcıları ile birlikte Orta Dünya'dan ayrılıp denizin ötesine yelken açar",
+        "zh": "埃尔隆德离开中洲，与其他持戒人一同渡海远去"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "as Frodo looks along the high table at the feast after his recovery",
+        "de": "als Frodo beim Festmahl nach seiner Genesung die hohe Tafel entlangblickt",
+        "es": "mientras Frodo recorre con la vista la mesa alta en el banquete, ya recuperado",
+        "fr": "quand Frodon parcourt des yeux la table d'honneur, au festin après sa guérison",
+        "it": "mentre Frodo osserva la tavola d'onore al banchetto dopo la sua guarigione",
+        "ja": "快復後の宴で、フロドが上座の食卓を見渡す場面",
+        "ko": "회복 후 열린 연회에서 프로도가 상석을 둘러볼 때",
+        "pt": "quando Frodo corre os olhos pela mesa de honra no banquete após se recuperar",
+        "ru": "когда Фродо оглядывает главный стол на пиру после своего выздоровления",
+        "tr": "Frodo iyileştikten sonraki şölende yüksek masaya göz gezdirirken",
+        "zh": "弗罗多康复后的宴会上，弗罗多沿主桌望去时"
+      }
+    }
+  ]
+}

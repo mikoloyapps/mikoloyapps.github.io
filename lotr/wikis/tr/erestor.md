@@ -1,4 +1,4 @@
-![](erestor/1.jpg)
+![Erestor, Ayrıkvadi'deki divanda masa başında konuşurken](erestor/1.jpg)
 
 > *"Bu, umutsuzluğun yoludur. Elrond'un uzun yıllara dayanan bilgeliği beni alıkoymasaydı, ahmaklığın yolu derdim."*
 >> \- Yüzük Kardeşliği

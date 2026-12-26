@@ -1,4 +1,4 @@
-![](celeborn/1.jpg)
+![Celeborn, Herr von Lothlórien, im blauen Licht von Caras Galadhon (Film)](celeborn/1.jpg)
 
 <53>**Celeborn** war der Herr von Lothlórien und der Gemahl von Galadriel, der Herrin des Goldenen Waldes. Es hieß, er sei am Ende des Dritten Zeitalters einer der weisesten Elben in Mittelerde gewesen.
 
@@ -55,7 +55,7 @@
 
 <53>Celebrían, die Tochter Celeborns und Galadriels, heiratete Elrond im Jahr 109 D. Z. Elrond und Celebrían hatten drei Kinder: die Zwillingssöhne Elladan und Elrohir, geboren 130 D. Z., und eine Tochter, Arwen, geboren 241 D. Z.
 
-![](celeborn/0.jpg)
+![Celeborn an den Grauen Anfurten, beim Schiff in die Unsterblichen Lande (Film)](celeborn/0.jpg)
 
 <53>Um 1050 D. Z. erbaute der Nekromant, der in Wirklichkeit Sauron war, die Festung Dol Guldur, die Lothlórien gegenüber auf der anderen Seite des Anduin lag. Celeborn und Galadriel sollen nach Lothlórien zurückgekehrt sein, um dem Nekromanten nachzuforschen und für die Sicherheit Lothlóriens zu sorgen. Aber nach einer Weile zogen sie wieder fort, möglicherweise nach Bruchtal. Lothlórien blieb unter der Herrschaft von König Amroth.
 

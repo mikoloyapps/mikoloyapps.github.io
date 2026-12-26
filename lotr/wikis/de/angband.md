@@ -1,4 +1,4 @@
-![](angband/1.jpg)
+![Angband, Morgoths Festung, unter den feurigen Gipfeln von Thangorodrim](angband/1.jpg)
 
 > *„die Elben glaubten, das Böse sei für immer vernichtet, und dem war nicht so“*
 >> \- Elrond vor seinem Rat in Bruchtal über den Fall von Thangorodrim, in „Die Gefährten“
@@ -73,7 +73,7 @@
 
 ## **Die Gefangenen**
 
-![](turinTurambar/2.jpg)
+![Húrin als Morgoths Gefangener im steinernen Stuhl auf Thangorodrim](turinTurambar/2.jpg)
 
 #### Húrin auf seinem steinernen Stuhl, hoch oben auf Thangorodrim
 

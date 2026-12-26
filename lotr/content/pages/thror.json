@@ -1,0 +1,192 @@
+{
+  "sentence": {
+    "en": "Driven from Erebor by Smaug, the old Dwarf-king Thrór walked alone into Moria as its heir, and Azog branded his own name on the dead king's forehead.",
+    "de": "Von Smaug aus Erebor vertrieben, ging der alte Zwergenkönig Thrór allein nach Moria, als Erbe dieses Reiches, und Azog brannte dem Toten seinen eigenen Namen in die Stirn.",
+    "es": "Expulsado de Erebor por Smaug, el viejo rey enano Thrór entró solo en Moria como su heredero, y Azog marcó a fuego su propio nombre en la frente del rey muerto.",
+    "fr": "Chassé d'Erebor par Smaug, le vieux roi nain Thrór entra seul dans la Moria, en héritier, et Azog marqua son propre nom au fer sur le front du roi mort.",
+    "it": "Scacciato da Erebor da Smaug, il vecchio re dei Nani Thrór entrò da solo a Moria come suo erede, e Azog marchiò il proprio nome sulla fronte del re morto.",
+    "ja": "スマウグにエレボールを追われた老いたるドワーフ王スロールは、世継ぎとしてただ一人モリアに足を踏み入れ、アゾグはその亡骸の額に自らの名を焼きつけた。",
+    "ko": "스마우그에게 에레보르에서 쫓겨난 늙은 난쟁이 왕 스로르는 모리아의 후계자로서 홀로 그곳에 걸어 들어갔고, 아조그는 죽은 왕의 이마에 제 이름을 낙인으로 새겼다.",
+    "pt": "Expulso de Erebor por Smaug, o velho rei anão Thrór entrou sozinho em Moria, da qual era herdeiro, e Azog marcou a ferro o próprio nome na testa do rei morto.",
+    "ru": "Изгнанный из Эребора Смаугом, старый король гномов Трор один вошёл в Морию как её наследник, и Азог выжег на лбу мёртвого короля собственное имя.",
+    "tr": "Smaug'un Erebor'dan sürdüğü yaşlı cüce kral Thrór, Moria'ya vârisi olarak tek başına girdi; Azog, ölü kralın alnına kendi adını dağladı.",
+    "zh": "被斯毛格逐出埃瑞博后，年迈的矮人王瑟罗尔以继承人的身份独自走进墨瑞亚，阿佐格杀了他，还把自己的名字烙在他的额头上。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Durin's Folk",
+        "de": "König von Durins Volk",
+        "es": "Rey del Pueblo de Durin",
+        "fr": "Roi du Peuple de Durin",
+        "it": "Re del Popolo di Durin",
+        "ja": "ドゥリンの一族の王",
+        "ko": "두린 일족의 왕",
+        "pt": "Rei do Povo de Durin",
+        "ru": "Король народа Дурина",
+        "tr": "Durin'in Halkı'nın Kralı",
+        "zh": "都林一族之王"
+      }
+    },
+    {
+      "label": "realm",
+      "wiki": "erebor"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Azog, in Moria",
+        "de": "Azog, in Moria",
+        "es": "Azog, en Moria",
+        "fr": "Azog, dans la Moria",
+        "it": "Azog, a Moria",
+        "ja": "アゾグ（モリアにて）",
+        "ko": "아조그(모리아에서)",
+        "pt": "Azog, em Moria",
+        "ru": "Азог, в Мории",
+        "tr": "Azog, Moria'da",
+        "zh": "阿佐格，于墨瑞亚"
+      },
+      "wiki": "azog"
+    },
+    {
+      "label": "reigned",
+      "when": "TA 2589-2790"
+    },
+    {
+      "label": "son",
+      "wiki": "thrainII"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2589",
+      "text": {
+        "en": "A great Cold-drake kills Dáin I at his gates, and his son Thrór inherits the kingship",
+        "de": "Ein großer Kaltdrache tötet Dáin I. vor seinen Toren, und dessen Sohn Thrór erbt die Königswürde",
+        "es": "Un gran dragón frío mata a Dáin I a las puertas de su morada, y su hijo Thrór hereda el trono",
+        "fr": "Un grand dragon froid tue Dáin I devant ses portes, et son fils Thrór hérite de la royauté",
+        "it": "Un grande Drago Freddo uccide Dáin I davanti alle sue porte, e il figlio Thrór eredita il regno",
+        "ja": "大いなる冷血竜がダイン一世を館の門前で殺し、息子スロールが王位を継ぐ",
+        "ko": "거대한 냉룡이 다인 1세를 궁전 문 앞에서 죽이고, 아들 스로르가 왕위를 물려받는다",
+        "pt": "Um grande dragão frio mata Dáin I diante de seus portões, e seu filho Thrór herda o trono",
+        "ru": "Огромный холодный дракон убивает Даина I у самых его врат, и престол наследует его сын Трор",
+        "tr": "Büyük bir Soğuk Ejderha, I. Dáin'i kapılarının önünde öldürür; krallık oğlu Thrór'a geçer",
+        "zh": "一条巨大的冷龙在王宫门前杀死戴因一世，其子瑟罗尔继承王位"
+      }
+    },
+    {
+      "when": "TA 2590",
+      "text": {
+        "en": "Thrór leads part of Durin's Folk back to Erebor and takes the Arkenstone with him",
+        "de": "Thrór führt einen Teil von Durins Volk nach Erebor zurück und nimmt den Arkenstein mit",
+        "es": "Thrór conduce a parte del Pueblo de Durin de vuelta a Erebor y lleva consigo la Piedra del Arca",
+        "fr": "Thrór ramène une partie du Peuple de Durin à Erebor et emporte l'Arkenstone avec lui",
+        "it": "Thrór riconduce a Erebor parte del Popolo di Durin e porta con sé l'Arkengemma",
+        "ja": "スロールがドゥリンの一族の一部を率いてエレボールに戻り、アーケン石も携えていく",
+        "ko": "스로르가 두린 일족 일부를 이끌고 아르켄스톤을 지닌 채 에레보르로 돌아간다",
+        "pt": "Thrór conduz parte do Povo de Durin de volta a Erebor e leva consigo a Pedra Arken",
+        "ru": "Трор приводит часть народа Дурина обратно в Эребор и забирает с собой Аркенстон",
+        "tr": "Thrór, Durin'in Halkı'nın bir bölümünü Erebor'a geri götürür, Arkentaşı'nı da yanına alır",
+        "zh": "瑟罗尔率都林一族的部分族人重返埃瑞博，并带回阿肯宝石"
+      }
+    },
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug destroys the kingdom of Erebor and drives Thrór and his family into exile",
+        "de": "Smaug zerstört das Königreich Erebor und treibt Thrór und seine Familie ins Exil",
+        "es": "Smaug destruye el reino de Erebor y empuja al exilio a Thrór y a su familia",
+        "fr": "Smaug détruit le royaume d'Erebor et contraint Thrór et les siens à l'exil",
+        "it": "Smaug distrugge il regno di Erebor e costringe all'esilio Thrór e la sua famiglia",
+        "ja": "スマウグがエレボールの王国を滅ぼし、スロールとその家族を流浪の身に追いやる",
+        "ko": "스마우그가 에레보르 왕국을 무너뜨리고 스로르와 그 일가를 망명길로 내몬다",
+        "pt": "Smaug destrói o reino de Erebor e força Thrór e sua família ao exílio",
+        "ru": "Смауг уничтожает королевство Эребор и обрекает Трора с семьёй на изгнание",
+        "tr": "Smaug, Erebor krallığını yıkar, Thrór ile ailesini sürgüne zorlar",
+        "zh": "斯毛格摧毁埃瑞博王国，瑟罗尔与家人被迫流亡"
+      }
+    },
+    {
+      "when": "TA 2790",
+      "text": {
+        "en": "Thrór gives Thráin II the last of the Seven Rings and leaves Dunland with Nár",
+        "de": "Thrór gibt Thráin II. den letzten der Sieben Ringe und verlässt Dunland mit Nár",
+        "es": "Thrór entrega a Thráin II el último de los Siete Anillos y deja las Tierras Brunas en compañía de Nár",
+        "fr": "Thrór remet à Thráin II le dernier des Sept Anneaux et quitte le Pays de Dun avec Nár",
+        "it": "Thrór dona a Thráin II l'ultimo dei Sette Anelli e lascia il Dunland con Nár",
+        "ja": "スロールがスライン二世に七つの指輪の最後の一つを譲り、ナールと褐色人の国を去る",
+        "ko": "스로르가 스라인 2세에게 일곱 반지 중 마지막 하나를 주고 나르와 함께 던랜드를 떠난다",
+        "pt": "Thrór entrega a Thráin II o último dos Sete Anéis e deixa a Terra Parda com Nár",
+        "ru": "Трор отдаёт Траину II последнее из Семи колец и вместе с Наром покидает Дунланд",
+        "tr": "Thrór, Yedi Yüzük'ün sonuncusunu II. Thráin'e verir ve Nár'la birlikte Dunland'den ayrılır",
+        "zh": "瑟罗尔将七戒中的最后一枚交给瑟莱因二世，与纳尔一同离开黑蛮地"
+      }
+    },
+    {
+      "when": "TA 2790",
+      "text": {
+        "en": "Thrór enters Moria alone as its heir; Azog kills him and has his body thrown out on the steps",
+        "de": "Thrór betritt Moria allein als Erbe; Azog tötet ihn und lässt seine Leiche hinaus auf die Stufen werfen",
+        "es": "Thrór entra solo en Moria como su heredero; Azog lo mata y hace arrojar su cuerpo a la escalinata",
+        "fr": "Thrór entre seul dans la Moria, en héritier ; Azog le tue et fait jeter son corps dehors, sur les marches",
+        "it": "Thrór entra da solo a Moria come suo erede; Azog lo uccide e ne fa gettare fuori il corpo, sui gradini",
+        "ja": "スロールが世継ぎとして単身モリアに入るが、アゾグに殺され、亡骸は外の石段に投げ捨てられる",
+        "ko": "스로르가 후계자로서 홀로 모리아에 들어가고, 아조그가 그를 죽여 시신을 바깥 계단에 내던지게 한다",
+        "pt": "Thrór entra sozinho em Moria como seu herdeiro; Azog o mata e manda atirar o corpo nos degraus da entrada",
+        "ru": "Трор один входит в Морию как её наследник; Азог убивает его и велит выбросить тело на ступени",
+        "tr": "Thrór, Moria'ya vârisi olarak tek başına girer; Azog onu öldürür, cesedini basamaklara attırır",
+        "zh": "瑟罗尔以继承人的身份独自进入墨瑞亚，阿佐格将他杀害，并命人把尸体抛到门外台阶上"
+      }
+    },
+    {
+      "when": "TA 2793",
+      "text": {
+        "en": "Thráin II leads the gathered Dwarves to war against the Orcs to avenge his father Thrór",
+        "de": "Thráin II. führt die versammelten Zwerge in den Krieg gegen die Orks, um seinen Vater Thrór zu rächen",
+        "es": "Thráin II lleva a los Enanos reunidos a la guerra contra los Orcos para vengar a su padre, Thrór",
+        "fr": "Thráin II mène les Nains rassemblés en guerre contre les Orques pour venger son père Thrór",
+        "it": "Thráin II guida i Nani riuniti in guerra contro gli Orchi per vendicare il padre Thrór",
+        "ja": "スライン二世が父スロールの仇を討つため、集結したドワーフを率いてオークとの戦いに乗り出す",
+        "ko": "스라인 2세가 아버지 스로르의 원수를 갚고자 집결한 난쟁이들을 이끌고 오르크와 전쟁을 벌인다",
+        "pt": "Thráin II lidera os anões reunidos na guerra contra os orcs para vingar seu pai, Thrór",
+        "ru": "Траин II ведёт собравшихся гномов на войну с орками, чтобы отомстить за своего отца Трора",
+        "tr": "II. Thráin, babası Thrór'un öcünü almak için bir araya gelen cücelerin başında orklara savaş açar",
+        "zh": "瑟莱因二世率领集结的矮人向奥克开战，为父亲瑟罗尔复仇"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Dáin Ironfoot beheads Azog, the killer of Thrór, at the Battle of Azanulbizar",
+        "de": "Dáin Eisenfuß enthauptet Azog, den Mörder Thrórs, in der Schlacht von Azanulbizar",
+        "es": "Dáin Pie de Hierro decapita a Azog, el asesino de Thrór, en la Batalla de Azanulbizar",
+        "fr": "Dáin Pied d'Acier décapite Azog, le meurtrier de Thrór, à la Bataille d'Azanulbizar",
+        "it": "Dáin Piediferro decapita Azog, l'uccisore di Thrór, nella Battaglia di Azanulbizar",
+        "ja": "くろがね足のダインがアザヌルビザールの合戦で、スロールを殺したアゾグの首をはねる",
+        "ko": "무쇠발 다인이 아자눌비자르 전투에서 스로르를 죽인 아조그의 목을 벤다",
+        "pt": "Dáin Pé de Ferro decapita Azog, o assassino de Thrór, na Batalha de Azanulbizar",
+        "ru": "В Битве при Азанулбизаре Даин Железностоп обезглавливает Азога, убийцу Трора",
+        "tr": "Dáin Demirayak, Thrór'un katili Azog'un başını Azanulbizar Savaşı'nda keser",
+        "zh": "戴因·铁足在阿扎努比扎之战中斩下杀害瑟罗尔的凶手阿佐格的首级"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin Oakenshield and his company use Thrór's map on their quest to reclaim Erebor",
+        "de": "Thorin Eichenschild und seine Gemeinschaft nutzen Thrórs Karte auf der Fahrt zur Rückeroberung Erebors",
+        "es": "Thorin Escudo de Roble y su compañía usan el mapa de Thrór en su misión para recuperar Erebor",
+        "fr": "Thorin Écu-de-Chêne et sa compagnie se servent de la Carte de Thrór dans leur quête pour reprendre Erebor",
+        "it": "Thorin Scudodiquercia e la sua Compagnia usano la mappa di Thrór nella Cerca per riconquistare Erebor",
+        "ja": "トーリン・オーケンシールドとその一行が、エレボール奪還の遠征でスロールの地図を用いる",
+        "ko": "참나무방패 소린과 원정대가 에레보르를 되찾는 원정에서 스로르의 지도를 사용한다",
+        "pt": "Thorin Escudo de Carvalho e sua comitiva usam o Mapa de Thrór na busca para reconquistar Erebor",
+        "ru": "Торин Дубощит с отрядом отправляется отвоёвывать Эребор, и в походе им служит карта Трора",
+        "tr": "Thorin Meşekalkan ile grubu, Erebor'u geri alma görevinde Thrór'un haritasından yararlanır",
+        "zh": "梭林·橡木盾与远征队凭借瑟罗尔的地图，踏上夺回埃瑞博的征途"
+      }
+    }
+  ]
+}

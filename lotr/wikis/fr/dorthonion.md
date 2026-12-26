@@ -1,4 +1,4 @@
-![](dorthonion/1.jpg)
+![Les hautes terres du Dorthonion et leurs pins, un château dominant un lac](dorthonion/1.jpg)
 
 <53>**Dorthonion**, plus tard **Taur-nu-Fuin** (également appelé **Orod-na-Thôn** et **Deldúwath**), était une région de hautes terres du Premier Âge, située immédiatement au nord du Beleriand et au sud des plaines d'Ard-galen (plus tard Anfauglith), qui bordaient Thangorodrim, la forteresse de Morgoth.
 

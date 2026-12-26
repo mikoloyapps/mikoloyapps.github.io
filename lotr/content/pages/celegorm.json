@@ -1,0 +1,195 @@
+{
+  "sentence": {
+    "en": "Celegorm the Fair, huntsman and son of Fëanor, held Lúthien captive to force a marriage, but his own hound Huan turned against him and set her free.",
+    "de": "Celegorm der Schöne, Jäger und Sohn Feanors, hielt Lúthien gefangen, um sie zur Heirat zu zwingen, doch sein eigener Hund Huan wandte sich gegen ihn und befreite sie.",
+    "es": "Celegorm el Hermoso, cazador e hijo de Fëanor, retuvo a Lúthien para forzarla a casarse con él, pero Huan, su propio perro, se volvió en su contra y la liberó.",
+    "fr": "Chasseur et fils de Fëanor, Celegorm le Beau retint Lúthien captive pour la contraindre au mariage, mais Huan, son propre chien, se retourna contre lui et la libéra.",
+    "it": "Celegorm il Biondo, cacciatore e figlio di Fëanor, tenne prigioniera Lúthien per costringerla alle nozze, ma il suo stesso segugio Huan gli si rivoltò contro e la liberò.",
+    "ja": "狩人にしてフェアノールの息子、金髪のケレゴルムは、結婚を強いようとルーシエンを捕らえたが、自らの猟犬フアンが主に背いて彼女を解き放った。",
+    "ko": "페아노르의 아들이자 사냥꾼인 아름다운 켈레고름은 루시엔을 가두고 결혼을 강요하려 했으나, 그의 사냥개 후안마저 등을 돌려 루시엔을 풀어 주었다.",
+    "pt": "Caçador e filho de Fëanor, Celegorm, o Belo, manteve Lúthien cativa para forçá-la a se casar, mas Huan, seu próprio cão, voltou-se contra ele e a libertou.",
+    "ru": "Келегорм Прекрасный, охотник и сын Феанора, держал Лутиэн в плену, чтобы принудить её к браку, но его собственный пёс Хуан восстал против него и освободил её.",
+    "tr": "Fëanor'un avcı oğlu Güzel Celegorm, evliliğe zorlamak için Lúthien'i tutsak etti; ama kendi tazısı Huan ona sırt çevirip Lúthien'i özgürlüğüne kavuşturdu.",
+    "zh": "俊美的凯勒巩是费艾诺之子，也是一名猎手，他囚禁露西恩，想要逼婚，自己的猎犬胡安却背弃了他，放走了露西恩。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Fëanor and Nerdanel",
+        "de": "Feanor und Nerdanel",
+        "es": "Fëanor y Nerdanel",
+        "fr": "Fëanor et Nerdanel",
+        "it": "Fëanor e Nerdanel",
+        "ja": "フェアノールとネアダネル",
+        "ko": "페아노르와 네르다넬",
+        "pt": "Fëanor e Nerdanel",
+        "ru": "Феанор и Нерданель",
+        "tr": "Fëanor ve Nerdanel",
+        "zh": "费艾诺与诺丹妮尔"
+      },
+      "wiki": "feanor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Knowing the tongues of birds and beasts",
+        "de": "Kenntnis der Vogel- und Tiersprachen",
+        "es": "Conocer las lenguas de aves y bestias",
+        "fr": "Savoir parler aux oiseaux et aux bêtes",
+        "it": "Conoscere le lingue di uccelli e bestie",
+        "ja": "鳥や獣の言葉に通じていること",
+        "ko": "새와 짐승의 언어에 능통함",
+        "pt": "O domínio das línguas de aves e feras",
+        "ru": "Знание языков птиц и зверей",
+        "tr": "Kuş ve hayvan dillerini bilmesi",
+        "zh": "通晓鸟兽的语言"
+      }
+    },
+    {
+      "label": "brother",
+      "text": {
+        "en": "Curufin, his closest companion",
+        "de": "Curufin, sein engster Gefährte",
+        "es": "Curufin, su compañero más cercano",
+        "fr": "Curufin, son plus proche compagnon",
+        "it": "Curufin, il compagno a lui più vicino",
+        "ja": "クルフィン（最も近しい相棒）",
+        "ko": "쿠루핀(가장 가까운 동반자)",
+        "pt": "Curufin, seu companheiro mais próximo",
+        "ru": "Куруфин, его ближайший спутник",
+        "tr": "Curufin, en yakın yoldaşı",
+        "zh": "库茹芬，与他最为亲密"
+      },
+      "wiki": "curufin"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Himlad, later Nargothrond",
+        "de": "Himlad, später Nargothrond",
+        "es": "Himlad; más tarde, Nargothrond",
+        "fr": "Himlad, puis Nargothrond",
+        "it": "Himlad, poi Nargothrond",
+        "ja": "ヒムラド、のちにナルゴスロンド",
+        "ko": "힘라드, 이후 나르고스론드",
+        "pt": "Himlad, depois Nargothrond",
+        "ru": "Химлад, позднее Нарготронд",
+        "tr": "Himlad, sonra Nargothrond",
+        "zh": "希姆拉德，后居纳国斯隆德"
+      }
+    },
+    {
+      "label": "killedBy",
+      "wiki": "dior"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Vala Oromë gives Celegorm the great hound Huan in Valinor",
+        "de": "Der Vala Orome schenkt Celegorm in Valinor den großen Hund Huan",
+        "es": "El Vala Oromë regala a Celegorm el gran perro Huan en Valinor",
+        "fr": "En Valinor, le Vala Oromë offre à Celegorm le grand chien Huan",
+        "it": "A Valinor il Vala Oromë dona a Celegorm il grande segugio Huan",
+        "ja": "ヴァリノールで、ヴァラのオロメがケレゴルムに大いなる猟犬フアンを与える",
+        "ko": "발리노르에서 발라 오로메가 켈레고름에게 거대한 사냥개 후안을 준다",
+        "pt": "Em Valinor, o Vala Oromë dá a Celegorm o grande cão Huan",
+        "ru": "Вала Оромэ дарит Келегорму в Валиноре огромного пса Хуана",
+        "tr": "Vala Oromë, Valinor'da Celegorm'a büyük tazı Huan'ı verir",
+        "zh": "在维林诺，维拉欧洛米将巨犬胡安赠给凯勒巩"
+      }
+    },
+    {
+      "text": {
+        "en": "Celegorm swears with his father and brothers to recover the Silmarils at any cost",
+        "de": "Celegorm schwört mit Vater und Brüdern, die Silmaril um jeden Preis zurückzugewinnen",
+        "es": "Celegorm jura con su padre y sus hermanos recuperar los Silmarils a cualquier precio",
+        "fr": "Celegorm jure avec son père et ses frères de reprendre les Silmarils à tout prix",
+        "it": "Celegorm giura con il padre e i fratelli di riconquistare i Silmaril a ogni costo",
+        "ja": "ケレゴルムが父や兄弟とともに、いかなる犠牲を払ってもシルマリルを取り戻すと誓う",
+        "ko": "켈레고름이 아버지, 형제들과 함께 어떤 대가를 치르더라도 실마릴들을 되찾겠다고 맹세한다",
+        "pt": "Celegorm jura com o pai e os irmãos recuperar as Silmarils a qualquer preço",
+        "ru": "Келегорм вместе с отцом и братьями клянётся любой ценой вернуть Сильмариллы",
+        "tr": "Celegorm, babası ve kardeşleriyle ne pahasına olursa olsun Silmarilleri geri almaya ant içer",
+        "zh": "凯勒巩与父亲和兄弟一同立誓，不惜一切代价夺回精灵宝钻"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Morgoth's armies overrun Himlad, and Celegorm and Curufin take refuge in Nargothrond",
+        "de": "Morgoths Heere überrennen Himlad, und Celegorm und Curufin finden Zuflucht in Nargothrond",
+        "es": "Los ejércitos de Morgoth invaden Himlad, y Celegorm y Curufin se refugian en Nargothrond",
+        "fr": "Les armées de Morgoth submergent le Himlad, et Celegorm et Curufin se réfugient à Nargothrond",
+        "it": "Gli eserciti di Morgoth travolgono l'Himlad, e Celegorm e Curufin si rifugiano a Nargothrond",
+        "ja": "モルゴスの軍勢がヒムラドを席巻し、ケレゴルムとクルフィンはナルゴスロンドに逃れる",
+        "ko": "모르고스의 군대가 힘라드를 휩쓸자 켈레고름과 쿠루핀이 나르고스론드로 피신한다",
+        "pt": "Os exércitos de Morgoth invadem Himlad, e Celegorm e Curufin se refugiam em Nargothrond",
+        "ru": "Войска Моргота захватывают Химлад, и Келегорм с Куруфином находят убежище в Нарготронде",
+        "tr": "Morgoth'un orduları Himlad'ı istila eder, Celegorm ile Curufin Nargothrond'a sığınır",
+        "zh": "魔苟斯的军队攻占希姆拉德，凯勒巩和库茹芬到纳国斯隆德避难"
+      }
+    },
+    {
+      "text": {
+        "en": "Celegorm and Curufin capture Lúthien, whom Celegorm means to marry",
+        "de": "Celegorm und Curufin nehmen Lúthien gefangen, die Celegorm heiraten will",
+        "es": "Celegorm y Curufin capturan a Lúthien, a quien Celegorm pretende desposar",
+        "fr": "Celegorm et Curufin capturent Lúthien, que Celegorm entend épouser",
+        "it": "Celegorm e Curufin catturano Lúthien, che Celegorm intende sposare",
+        "ja": "ケレゴルムとクルフィンが、ケレゴルムの妻にしようとルーシエンを捕らえる",
+        "ko": "켈레고름과 쿠루핀이 루시엔을 붙잡고, 켈레고름은 그녀와 결혼하려 한다",
+        "pt": "Celegorm e Curufin capturam Lúthien, com quem Celegorm pretende se casar",
+        "ru": "Келегорм и Куруфин захватывают Лутиэн, на которой Келегорм намерен жениться",
+        "tr": "Celegorm ile Curufin, Celegorm'un evlenmeyi kafasına koyduğu Lúthien'i tutsak alır",
+        "zh": "凯勒巩和库茹芬抓住露西恩，凯勒巩打算娶她为妻"
+      }
+    },
+    {
+      "text": {
+        "en": "Huan breaks with Celegorm and helps Lúthien escape from Nargothrond",
+        "de": "Huan sagt sich von Celegorm los und verhilft Lúthien zur Flucht aus Nargothrond",
+        "es": "Huan rompe con Celegorm y ayuda a Lúthien a escapar de Nargothrond",
+        "fr": "Huan rompt avec Celegorm et aide Lúthien à s'échapper de Nargothrond",
+        "it": "Huan rompe con Celegorm e aiuta Lúthien a fuggire da Nargothrond",
+        "ja": "フアンがケレゴルムと袂を分かち、ルーシエンがナルゴスロンドから逃れるのを助ける",
+        "ko": "후안이 켈레고름을 저버리고 루시엔의 나르고스론드 탈출을 돕는다",
+        "pt": "Huan rompe com Celegorm e ajuda Lúthien a fugir de Nargothrond",
+        "ru": "Хуан порывает с Келегормом и помогает Лутиэн бежать из Нарготронда",
+        "tr": "Huan Celegorm'dan yüz çevirir ve Lúthien'in Nargothrond'dan kaçmasına yardım eder",
+        "zh": "胡安与凯勒巩决裂，帮助露西恩逃出纳国斯隆德"
+      }
+    },
+    {
+      "text": {
+        "en": "Celegorm and Curufin are expelled from Nargothrond",
+        "de": "Celegorm und Curufin werden aus Nargothrond verbannt",
+        "es": "Celegorm y Curufin son expulsados de Nargothrond",
+        "fr": "Celegorm et Curufin sont bannis de Nargothrond",
+        "it": "Celegorm e Curufin vengono banditi da Nargothrond",
+        "ja": "ケレゴルムとクルフィンがナルゴスロンドから追放される",
+        "ko": "켈레고름과 쿠루핀이 나르고스론드에서 추방된다",
+        "pt": "Celegorm e Curufin são expulsos de Nargothrond",
+        "ru": "Келегорма и Куруфина изгоняют из Нарготронда",
+        "tr": "Celegorm ile Curufin Nargothrond'dan kovulur",
+        "zh": "凯勒巩和库茹芬被逐出纳国斯隆德"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior slays Celegorm in the halls of Menegroth during the Second Kinslaying",
+        "de": "Dior erschlägt Celegorm beim Zweiten Sippenmord in den Hallen von Menegroth",
+        "es": "Dior mata a Celegorm en las estancias de Menegroth durante la Segunda Matanza de los Hermanos",
+        "fr": "Dior tue Celegorm dans les salles de Menegroth lors du Second Massacre Fratricide",
+        "it": "Dior uccide Celegorm nelle aule di Menegroth durante il Secondo Fratricidio",
+        "ja": "第二の同族殺害のさなか、ディオルがメネグロスの広間でケレゴルムを討つ",
+        "ko": "제2차 동족살해 때 디오르가 메네그로스의 궁정에서 켈레고름을 죽인다",
+        "pt": "Dior mata Celegorm nos salões de Menegroth durante o Segundo Fratricídio",
+        "ru": "Диор убивает Келегорма в чертогах Менегрота во время Второго братоубийства",
+        "tr": "Dior, İkinci Akraba Kıyımı sırasında Menegroth'un salonlarında Celegorm'u öldürür",
+        "zh": "第二次亲族残杀中，迪奥在明霓国斯的殿堂里杀死凯勒巩"
+      }
+    }
+  ]
+}

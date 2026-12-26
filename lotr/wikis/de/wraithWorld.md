@@ -1,4 +1,4 @@
-![](wraithWorld/0.jpg)
+![Ein gekrönter Ringgeist, wie er in der Geisterwelt erscheint](wraithWorld/0.jpg)
 
 <53>Die **Geisterwelt** war das unsichtbare Reich, in dem verfluchte Geister wie die Ringgeister Gestalt besaßen.
 

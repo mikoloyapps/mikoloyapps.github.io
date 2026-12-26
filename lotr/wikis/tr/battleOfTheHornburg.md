@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai, gece saldırısında merdivenlerle Dip Duvarı'na tırmanırken (film)](battleOfTheHornburg/1.jpg)
 
 > *"Yine de şafak, her zaman insanların umududur."*
 >> \- Aragorn, savaş sırasında Gamling'e, İki Kule

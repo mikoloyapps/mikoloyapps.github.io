@@ -1,4 +1,4 @@
-![](theoden/1.jpg)
+![King Théoden looks out over the plains of Rohan (film)](theoden/1.jpg)
 
 > *"A grim morn, and a glad day, and a golden sunset!"*
 >> \- Théoden, to Merry on the Pelennor Fields, in The Return of the King

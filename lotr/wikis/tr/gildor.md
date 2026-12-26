@@ -1,4 +1,4 @@
-![](gildor/1.jpg)
+![Gildor Inglorion gece vakti ormanda](gildor/1.jpg)
 
 > *"Cesaret, umulmadık yerlerde bulunur."*
 >> \- Gildor'dan Frodo'ya

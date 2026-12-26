@@ -1,4 +1,4 @@
-![](galadriel/1.jpg)
+![Galadriel, Ayrıkvadi'de hilalin altında (film)](galadriel/1.jpg)
 
 > *"Bu Nenya, Adamant Yüzüğü; ben de onun koruyucusuyum."*
 >> \- Galadriel'den Frodo Baggins'e

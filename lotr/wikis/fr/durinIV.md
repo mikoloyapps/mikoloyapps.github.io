@@ -1,4 +1,4 @@
-![](durinIV/1.jpg)
+![Durin IV brandit un morceau étincelant de minerai de mithril (série)](durinIV/1.jpg)
 
 <53>**Durin IV** était un Roi du Peuple de Durin et de Khazad-dûm au Second Âge.
 

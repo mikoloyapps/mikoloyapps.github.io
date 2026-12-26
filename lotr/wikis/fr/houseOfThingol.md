@@ -1,4 +1,4 @@
-![](houseOfThingol/1.jpg)
+![Le roi Thingol chevauche avec l'ost du Doriath sous ses bannières à lune ailée](houseOfThingol/1.jpg)
 
 <53>La **Maison de Thingol** était une maison noble d'Elfes Sindar. La Maison de Thingol régna sur le royaume de Doriath pendant près de quatre millénaires, de l'an 1152 des Années des Arbres jusqu'en 506 du Premier Âge et au Second Massacre Fratricide.
 

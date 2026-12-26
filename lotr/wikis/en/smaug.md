@@ -1,4 +1,4 @@
-![](smaug/1.jpg)
+![Smaug bares his teeth in the halls of Erebor (film)](smaug/1.jpg)
 
 > *"I kill where I wish and none dare resist."*
 >> \- Smaug, to Bilbo in the treasure hall, in The Hobbit

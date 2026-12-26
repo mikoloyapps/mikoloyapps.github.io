@@ -1,4 +1,4 @@
-![](greyHavens/1.jpg)
+![Um navio élfico de velas içadas diante das torres brancas dos Portos Cinzentos](greyHavens/1.jpg)
 
 > *"Não direi: não chorem; pois nem todas as lágrimas são um mal."*
 >> \- Gandalf, a Sam, Merry e Pippin no cais, em O Retorno do Rei

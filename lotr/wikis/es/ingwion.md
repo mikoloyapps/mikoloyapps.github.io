@@ -1,4 +1,4 @@
-![](ingwion/1.jpg)
+![Ingwion, con armadura dorada, y el Ejército de Valinor en la Guerra de la Cólera](ingwion/1.jpg)
 
 <53>**Ingwion** fue un elfo vanya, hijo de Ingwë, Rey Supremo de los Elfos.
 

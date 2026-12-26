@@ -1,4 +1,4 @@
-![](numenor/1.jpg)
+![Númenor'un başkentinin yukarıdan görünüşü (dizi)](numenor/1.jpg)
 
 > *"Geçmişte kalan Númenor'a, onun da ötesinde hâlâ var olan Elfyurdu'na doğru bakarız"*
 >> \- Faramir, Henneth Annûn'da Frodo ile Sam'e, İki Kule'de

@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "The hobbit Merry was told twice that the war was no place for him; he went anyway, and his dagger from an old grave made it possible to kill the Lord of the Nazgûl.",
+    "de": "Zweimal bekam der Hobbit Merry zu hören, der Krieg sei kein Ort für ihn; er zog trotzdem mit, und erst sein Dolch aus einem alten Grab machte es möglich, den Herrn der Nazgûl zu töten.",
+    "es": "Al hobbit Merry le dijeron dos veces que la guerra no era lugar para él; fue de todos modos, y su daga, hallada en un antiguo túmulo, hizo posible matar al Señor de los Nazgûl.",
+    "fr": "Deux fois, le Hobbit Merry s'entendit dire que la guerre n'était pas pour lui ; il partit quand même, et sa dague, tirée d'une antique tombe, permit d'abattre le Seigneur des Nazgûl.",
+    "it": "Due volte dissero allo Hobbit Merry che la guerra non era posto per lui; ci andò lo stesso, e il suo pugnale, preso da un antico tumulo, rese possibile uccidere il Signore dei Nazgûl.",
+    "ja": "戦に出る幕はないと二度も言われたホビットのメリーは、それでも出陣し、古い塚で得た短剣によってナズグルの首領を討つ道を開いた。",
+    "ko": "호빗 메리는 전쟁에 낄 자리가 없다는 말을 두 번이나 듣고도 길을 나섰고, 옛 무덤에서 얻은 그의 단검 덕분에 나즈굴의 군주를 죽일 수 있었다.",
+    "pt": "Duas vezes disseram ao hobbit Merry que a guerra não era lugar para ele; ele foi mesmo assim, e seu punhal, vindo de um túmulo antigo, tornou possível matar o Senhor dos Nazgûl.",
+    "ru": "Хоббиту Мерри дважды сказали, что на войне ему не место; он всё равно пошёл, и лишь благодаря его кинжалу из древнего могильника удалось сразить Повелителя назгулов.",
+    "tr": "Hobbit Merry'ye iki kez bu savaşta yeri olmadığı söylendi; o yine de gitti ve eski bir mezardan çıkma hançeri, Nazgûllerin Efendisi'nin öldürülmesini mümkün kıldı.",
+    "zh": "霍比特人梅里两次被告知，战场不是他该去的地方，他却还是去了；正是他那把得自古冢的短剑，让那兹古尔之首有了被杀死的可能。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Stabbing the Witch-king in the knee",
+        "de": "Stich ins Knie des Hexenkönigs",
+        "es": "Apuñalar al Rey Brujo en la rodilla",
+        "fr": "Avoir poignardé le Roi-Sorcier au genou",
+        "it": "Aver ferito il Re Stregone al ginocchio",
+        "ja": "魔王の膝を刺したこと",
+        "ko": "마술사왕의 무릎을 찌른 일",
+        "pt": "Apunhalar o Rei dos Bruxos no joelho",
+        "ru": "Ранил Короля-чародея в колено",
+        "tr": "Cadı Kral'ı dizinden bıçaklaması",
+        "zh": "刺中巫王的膝盖"
+      },
+      "wiki": "witchKing"
+    },
+    {
+      "label": "friend",
+      "wiki": "pippin"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Saradoc Brandybuck and Esmeralda Took",
+        "de": "Saradoc Brandybock und Esmeralda Tuk",
+        "es": "Saradoc Brandigamo y Esmeralda Tuk",
+        "fr": "Saradoc Brandebouc et Esmeralda Touque",
+        "it": "Saradoc Brandibuck ed Esmeralda Tuc",
+        "ja": "サラドクとエスメラルダ（旧姓トゥック）",
+        "ko": "강노루네 사라독과 툭네 에스메랄다",
+        "pt": "Saradoc Brandebuque e Esmeralda Tûk",
+        "ru": "Сарадок Брендибак и Эсмеральда Тук",
+        "tr": "Saradoc Brandybuck ve Esmeralda Took",
+        "zh": "萨拉道克·白兰地鹿与埃斯梅拉达·图克"
+      }
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Master of Buckland, knight of Rohan",
+        "de": "Herr von Bockland, Ritter von Rohan",
+        "es": "Señor de los Gamos, caballero de Rohan",
+        "fr": "Maître du Pays de Bouc, preux du Rohan",
+        "it": "Padrone della Terra di Buck e cavaliere",
+        "ja": "バック郷の館主、ローハンの騎士",
+        "ko": "노룻골의 주인, 로한의 기사",
+        "pt": "Mestre da Terra dos Buques, cavaleiro",
+        "ru": "Хозяин Бакленда, рыцарь Рохана",
+        "tr": "Erdiyarı Efendisi, Rohan şövalyesi",
+        "zh": "雄鹿地的主人，洛汗骑士"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Dominic Monaghan",
+        "de": "Dominic Monaghan",
+        "es": "Dominic Monaghan",
+        "fr": "Dominic Monaghan",
+        "it": "Dominic Monaghan",
+        "ja": "ドミニク・モナハン",
+        "ko": "도미닉 모나한",
+        "pt": "Dominic Monaghan",
+        "ru": "Доминик Монаган",
+        "tr": "Dominic Monaghan",
+        "zh": "多米尼克·莫纳汉"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Merry tells Frodo at Crickhollow that his friends have long known about the Ring",
+        "de": "Merry eröffnet Frodo in Krickloch, dass seine Freunde längst vom Ring wissen",
+        "es": "Merry revela a Frodo en Cricava que sus amigos saben desde hace tiempo lo del Anillo",
+        "fr": "À Creux-de-Crique, Merry révèle à Frodon que ses amis connaissent depuis longtemps l'existence de l'Anneau",
+        "it": "A Crifosso Merry rivela a Frodo che i suoi amici sanno dell'Anello da molto tempo",
+        "ja": "メリーが堀窪で、友人たちはとうに指輪のことを知っていたとフロドに打ち明ける",
+        "ko": "메리가 크릭구렁에서 프로도에게 친구들이 오래전부터 반지에 대해 알고 있었다고 털어놓는다",
+        "pt": "Em Cricôncavo, Merry conta a Frodo que os amigos sabem do Anel há muito tempo",
+        "ru": "В Крикхоллоу Мерри признаётся Фродо, что друзья давно знают о Кольце",
+        "tr": "Merry, Dereçukuru'nda Frodo'ya dostlarının Yüzük'ü çoktandır bildiğini söyler",
+        "zh": "梅里在克里克洼告诉弗罗多，朋友们早已知道魔戒的事"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Orcs carry off Merry and Pippin at Amon Hen, and Boromir dies trying to save them",
+        "de": "Orks verschleppen Merry und Pippin am Amon Hen, und Boromir stirbt bei dem Versuch, sie zu retten",
+        "es": "Los orcos se llevan a Merry y a Pippin en Amon Hen, y Boromir muere intentando salvarlos",
+        "fr": "Des Orques enlèvent Merry et Pippin à Amon Hen, et Boromir meurt en tentant de les sauver",
+        "it": "Ad Amon Hen gli Orchi rapiscono Merry e Pipino, e Boromir muore nel tentativo di salvarli",
+        "ja": "アモン・ヘンでメリーとピピンがオークにさらわれ、救おうとしたボロミアが命を落とす",
+        "ko": "아몬 헨에서 오르크가 메리와 피핀을 끌고 가고, 보로미르는 둘을 구하려다 죽는다",
+        "pt": "Orcs levam Merry e Pippin de Amon Hen, e Boromir morre tentando salvá-los",
+        "ru": "У Амон Хена орки похищают Мерри и Пиппина, а Боромир гибнет, пытаясь их спасти",
+        "tr": "Orklar Amon Hen'de Merry ile Pippin'i kaçırır; Boromir onları kurtarmaya çalışırken ölür",
+        "zh": "奥克在阿蒙汉掳走梅里和皮平，波洛米尔为救他们而死"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry and Pippin bring Treebeard news of the war, and the Ents march on Isengard",
+        "de": "Merry und Pippin bringen Baumbart Nachricht vom Krieg, und die Ents ziehen gegen Isengart",
+        "es": "Merry y Pippin llevan a Bárbol noticias de la guerra, y los Ents marchan contra Isengard",
+        "fr": "Merry et Pippin apportent à Sylvebarbe des nouvelles de la guerre, et les Ents marchent sur l'Isengard",
+        "it": "Merry e Pipino portano a Barbalbero notizie della guerra e gli Ent marciano su Isengard",
+        "ja": "メリーとピピンが木の鬚（きのひげ）に戦の知らせをもたらし、エントがアイゼンガルドへ進軍する",
+        "ko": "메리와 피핀이 나무수염에게 전쟁 소식을 전하고, 엔트들이 아이센가드로 진군한다",
+        "pt": "Merry e Pippin trazem a Barbárvore notícias da guerra, e os Ents marcham contra Isengard",
+        "ru": "Мерри и Пиппин приносят Древобороду вести о войне, и энты идут на Изенгард",
+        "tr": "Merry ile Pippin Ağaçsakal'a savaş haberleri getirir; entler Isengard'ın üzerine yürür",
+        "zh": "梅里和皮平给树须带来战争的消息，恩特向艾森加德进军"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry lays his sword on Théoden's knees and enters the king's service",
+        "de": "Merry legt Théoden sein Schwert auf die Knie und tritt in den Dienst des Königs",
+        "es": "Merry deposita su espada sobre las rodillas de Théoden y entra al servicio del rey",
+        "fr": "Merry dépose son épée sur les genoux de Théoden et entre au service du roi",
+        "it": "Merry depone la spada sulle ginocchia di Théoden ed entra al servizio del re",
+        "ja": "メリーがセオデンの膝に剣を置き、王に仕える身となる",
+        "ko": "메리가 세오덴의 무릎에 칼을 올려놓고 왕을 섬기게 된다",
+        "pt": "Merry depõe a espada sobre os joelhos de Théoden e entra a serviço do rei",
+        "ru": "Мерри кладёт свой меч на колени Теодену и поступает на службу к королю",
+        "tr": "Merry, kılıcını Théoden'in dizlerine koyar ve kralın hizmetine girer",
+        "zh": "梅里将剑放在希奥顿膝上，成为国王的侍从"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry stabs the Witch-king behind the knee, and Éowyn deals the killing blow",
+        "de": "Merry sticht dem Hexenkönig von hinten ins Knie, und Éowyn versetzt ihm den Todesstoß",
+        "es": "Merry apuñala al Rey Brujo en la corva y Éowyn asesta el golpe mortal",
+        "fr": "Merry frappe le Roi-Sorcier derrière le genou, et Éowyn porte le coup fatal",
+        "it": "Merry pugnala il Re Stregone dietro il ginocchio ed Éowyn gli infligge il colpo mortale",
+        "ja": "メリーが魔王の膝の裏を刺し、エオウィンがとどめを刺す",
+        "ko": "메리가 마술사왕의 무릎 뒤를 찌르고, 에오윈이 최후의 일격을 가한다",
+        "pt": "Merry apunhala o Rei dos Bruxos atrás do joelho, e Éowyn desfere o golpe mortal",
+        "ru": "Мерри вонзает клинок Королю-чародею под колено, а Эовин наносит смертельный удар",
+        "tr": "Merry, Cadı Kral'ı dizinin arkasından bıçaklar; öldürücü darbeyi Éowyn indirir",
+        "zh": "梅里从背后刺中巫王的膝弯，伊奥温随即给予致命一击"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry sounds his horn in Bywater and rouses the hobbits against Saruman's ruffians",
+        "de": "Merry bläst in Wasserau sein Horn und rüttelt die Hobbits gegen Sarumans Strolche auf",
+        "es": "Merry hace sonar su cuerno en Delagua y subleva a los hobbits contra los bandidos de Saruman",
+        "fr": "Merry sonne du cor à Lézeau et soulève les Hobbits contre les bandits de Saroumane",
+        "it": "Merry suona il corno a Lungacque e solleva gli Hobbit contro i Furfanti di Saruman",
+        "ja": "メリーが水の辺村で角笛を吹き鳴らし、サルマンのならず者に立ち向かうようホビットを奮い立たせる",
+        "ko": "메리가 강변마을에서 뿔나팔을 불어 사루만의 불한당에 맞서도록 호빗들을 일으킨다",
+        "pt": "Merry toca sua trompa em Beirágua e subleva os hobbits contra os rufiões de Saruman",
+        "ru": "Мерри трубит в рог в Байуотере и поднимает хоббитов против громил Сарумана",
+        "tr": "Merry, Subaşı'nda borusunu çalar ve hobbitleri Saruman'ın haydutlarına karşı ayaklandırır",
+        "zh": "梅里在傍水镇吹响号角，唤起霍比特人反抗萨茹曼的恶棍"
+      }
+    },
+    {
+      "when": "FO 11",
+      "text": {
+        "en": "Merry becomes Master of Buckland, thirteen years after the war",
+        "de": "Merry wird Herr von Bockland, dreizehn Jahre nach dem Krieg",
+        "es": "Merry se convierte en Señor de los Gamos, trece años después de la guerra",
+        "fr": "Merry devient Maître du Pays de Bouc, treize ans après la guerre",
+        "it": "Merry diventa Padrone della Terra di Buck, tredici anni dopo la guerra",
+        "ja": "戦後13年を経て、メリーがバック郷の館主となる",
+        "ko": "전쟁이 끝나고 13년 뒤, 메리가 노룻골의 주인이 된다",
+        "pt": "Merry torna-se Mestre da Terra dos Buques, treze anos após a guerra",
+        "ru": "Через тринадцать лет после войны Мерри становится Хозяином Бакленда",
+        "tr": "Merry, savaştan on üç yıl sonra Erdiyarı Efendisi olur",
+        "zh": "战后十三年，梅里成为雄鹿地的主人"
+      }
+    },
+    {
+      "when": "FO 63",
+      "text": {
+        "en": "Merry and Pippin leave the Shire for good and ride to King Éomer in Rohan",
+        "de": "Merry und Pippin verlassen das Auenland für immer und reiten zu König Éomer nach Rohan",
+        "es": "Merry y Pippin dejan la Comarca para siempre y cabalgan a Rohan, al encuentro del rey Éomer",
+        "fr": "Merry et Pippin quittent la Comté pour toujours et rejoignent à cheval le roi Éomer au Rohan",
+        "it": "Merry e Pipino lasciano per sempre la Contea e raggiungono a cavallo Re Éomer a Rohan",
+        "ja": "メリーとピピンがホビット庄を永久に去り、ローハンのエオメル王のもとへ馬を進める",
+        "ko": "메리와 피핀이 샤이어를 영영 떠나 로한의 에오메르 왕에게로 말을 달린다",
+        "pt": "Merry e Pippin deixam o Condado para sempre e cavalgam até o Rei Éomer, em Rohan",
+        "ru": "Мерри и Пиппин навсегда покидают Шир и едут в Рохан к королю Эомеру",
+        "tr": "Merry ile Pippin Shire'dan temelli ayrılır ve at sırtında Rohan'a, Kral Éomer'in yanına gider",
+        "zh": "梅里和皮平永远离开夏尔，骑马前往洛汗去见伊奥梅尔王"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "merry",
+      "occasion": {
+        "en": "to King Théoden at Dunharrow, before the ride to Gondor",
+        "de": "zu König Théoden in Dunharg, vor dem Ritt nach Gondor",
+        "es": "al rey Théoden en el Sagrario, antes de la cabalgata a Gondor",
+        "fr": "au roi Théoden, à Dunharrow, avant la chevauchée vers le Gondor",
+        "it": "a Re Théoden, a Dunclivo, prima della cavalcata verso Gondor",
+        "ja": "セオデン王に、ゴンドールへの出陣を前にした馬鍬砦で",
+        "ko": "곤도르로 출정하기 전, 검산오름에서 세오덴 왕에게",
+        "pt": "ao Rei Théoden, no Templo da Colina, antes da cavalgada para Gondor",
+        "ru": "королю Теодену в Дунхарроу, перед выступлением в Гондор",
+        "tr": "Kral Théoden'e, Dunharrow'da, Gondor'a doğru yola çıkılmadan önce",
+        "zh": "对希奥顿王，于黑蛮祠，驰援刚铎之前"
+      }
+    }
+  ]
+}

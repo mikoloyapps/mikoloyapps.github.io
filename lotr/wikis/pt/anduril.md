@@ -1,4 +1,4 @@
-![](aragorn/9.jpg)
+![Aragorn, Legolas e Gimli, à noite, diante de uma hoste armada](aragorn/9.jpg)
 
 > *"A espada há de, nova, luzir, O sem-coroa há de reinar."*
 >> \- Gandalf, em sua carta a Frodo em Bri, em A Sociedade do Anel
@@ -36,7 +36,7 @@
 
 ## **Reforjada**
 
-![](rivendell/1.jpg)
+![A Sociedade parte de Valfenda pela ponte de pedra (filme)](rivendell/1.jpg)
 
 #### Valfenda, onde ferreiros élficos forjaram a espada de novo (filme)
 

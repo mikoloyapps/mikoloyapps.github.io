@@ -1,4 +1,4 @@
-![](warOfTheLastAlliance/1.jpg)
+![Las filas élficas resisten firmes la carga de los orcos de Sauron (película)](warOfTheLastAlliance/1.jpg)
 
 > *"Fui testigo del último combate en las laderas del Orodruin, donde murió Gil-galad"*
 >> \- Elrond, ante su Concilio en Rivendel, en La Comunidad del Anillo
@@ -12,7 +12,7 @@
 
 ## **Sauron golpea primero**
 
-![](minasMorgul/1.jpg)
+![Estatuas de piedra guardan el puente hacia la puerta de Minas Morgul (película)](minasMorgul/1.jpg)
 
 #### Minas Ithil en tiempos posteriores, convertida ya en Minas Morgul (película)
 

@@ -1,4 +1,4 @@
-![](edoras/1.jpg)
+![Edoras e o Palácio Dourado aos pés das Montanhas Brancas](edoras/1.jpg)
 
 > *"A luz dele brilha até muito longe, por toda a região."*
 >> \- Legolas, a Gandalf, Aragorn e Gimli, em As Duas Torres

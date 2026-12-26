@@ -1,4 +1,4 @@
-![](gandalf/22.jpg)
+![Un Aigle vient chercher Frodon et Sam sur les pentes de la Montagne du Destin](gandalf/22.jpg)
 
 > *« Les Aigles arrivent ! Les Aigles arrivent ! »*
 >> \- Les soldats de l'Ouest, devant la Porte Noire, dans Le Retour du Roi

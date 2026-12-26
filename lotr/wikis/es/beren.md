@@ -1,4 +1,4 @@
-![](beren/1.jpg)
+![Beren y Lúthien ante el rey Thingol en Menegroth](beren/1.jpg)
 
 > *"Se ha cumplido. En este mismo instante hay un Silmaril en mi mano."*
 >> \- Beren, al rey Thingol en Menegroth, en El Silmarillion

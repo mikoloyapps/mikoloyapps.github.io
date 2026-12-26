@@ -1,0 +1,169 @@
+{
+  "sentence": {
+    "en": "The golden-haired house of the Ñoldor that exile split in two: Finarfin turned back to Valinor, while Galadriel and her brothers went on to Middle-earth.",
+    "de": "Das goldhaarige Haus Finarfins unter den Noldor zerbrach an der Verbannung: Finarfin kehrte nach Valinor um, Galadriel und ihre Brüder aber zogen weiter nach Mittelerde.",
+    "es": "La casa de cabellos dorados de los Noldor, que el exilio partió en dos: Finarfin regresó a Valinor, mientras Galadriel y sus hermanos siguieron hasta la Tierra Media.",
+    "fr": "Maison aux cheveux d'or des Noldor, elle fut divisée par l'exil : Finarfin revint en Valinor, tandis que Galadriel et ses frères poursuivaient jusqu'en Terre du Milieu.",
+    "it": "L'esilio divise in due la casa dai capelli d'oro dei Noldor: Finarfin tornò a Valinor, mentre Galadriel e i suoi fratelli proseguirono verso la Terra di Mezzo.",
+    "ja": "ノルドールの金髪の王家は、流謫によって二つに分かれた。フィナルフィンはヴァリノールへ引き返し、ガラドリエルと兄たちは中つ国へと進んだ。",
+    "ko": "놀도르의 금발 가문은 망명길에서 둘로 갈라져, 피나르핀은 발리노르로 발길을 돌리고 갈라드리엘과 오라비들은 가운데땅으로 나아갔다.",
+    "pt": "A casa de cabelos dourados dos Noldor que o exílio dividiu em duas: Finarfin voltou a Valinor, enquanto Galadriel e seus irmãos seguiram para a Terra-média.",
+    "ru": "Изгнание раскололо этот златовласый дом нолдор: Финарфин повернул назад, в Валинор, а Галадриэль и её братья ушли дальше, в Средиземье.",
+    "tr": "Sürgün, Noldor'un altın saçlı hanedanını ikiye böldü: Finarfin Valinor'a geri dönerken Galadriel ile erkek kardeşleri Orta Dünya'ya doğru yola devam etti.",
+    "zh": "这个金发的诺多家族因流亡而一分为二：菲纳芬折返维林诺，加拉德瑞尔与她的兄长则继续前往中洲。"
+  },
+  "facts": [
+    {
+      "label": "founder",
+      "text": {
+        "en": "Finarfin, son of Finwë",
+        "de": "Finarfin, Finwes Sohn",
+        "es": "Finarfin, hijo de Finwë",
+        "fr": "Finarfin, fils de Finwë",
+        "it": "Finarfin, figlio di Finwë",
+        "ja": "フィンウェの息子フィナルフィン",
+        "ko": "핀웨의 아들 피나르핀",
+        "pt": "Finarfin, filho de Finwë",
+        "ru": "Финарфин, сын Финвэ",
+        "tr": "Finwë oğlu Finarfin",
+        "zh": "芬威之子菲纳芬"
+      },
+      "wiki": "finarfin"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Golden hair, inherited from Indis",
+        "de": "Goldenes Haar, von Indis ererbt",
+        "es": "Cabellos dorados, herencia de Indis",
+        "fr": "Cheveux d'or hérités d'Indis",
+        "it": "I capelli d'oro, ereditati da Indis",
+        "ja": "インディス譲りの金髪",
+        "ko": "인디스에게 물려받은 금발",
+        "pt": "Cabelos dourados, herança de Indis",
+        "ru": "Золотые волосы, унаследованные от Индис",
+        "tr": "Indis'ten miras altın saçlar",
+        "zh": "承自茵迪丝的金发"
+      },
+      "wiki": "indis"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Finrod, Galadriel and their brothers",
+        "de": "Finrod, Galadriel und ihre Brüder",
+        "es": "Finrod, Galadriel y sus hermanos",
+        "fr": "Finrod, Galadriel et leurs frères",
+        "it": "Finrod, Galadriel e i loro fratelli",
+        "ja": "フィンロド、ガラドリエルとその兄弟",
+        "ko": "핀로드, 갈라드리엘과 그 형제들",
+        "pt": "Finrod, Galadriel e seus irmãos",
+        "ru": "Финрод, Галадриэль и их братья",
+        "tr": "Finrod, Galadriel ve erkek kardeşleri",
+        "zh": "芬罗德、加拉德瑞尔及其兄弟"
+      },
+      "wiki": "galadriel"
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "founded",
+      "when": "YT 1280"
+    }
+  ],
+  "moments": [
+    {
+      "when": "YT 1280",
+      "text": {
+        "en": "Finarfin marries Eärwen, daughter of Olwë, and founds his own house",
+        "de": "Finarfin heiratet Earwen, die Tochter Olwes, und gründet sein eigenes Haus",
+        "es": "Finarfin se casa con Eärwen, hija de Olwë, y funda su propia casa",
+        "fr": "Finarfin épouse Eärwen, fille d'Olwë, et fonde sa propre maison",
+        "it": "Finarfin sposa Eärwen, figlia di Olwë, e fonda la propria casa",
+        "ja": "フィナルフィンがオルウェの娘エアルウェンと結婚し、自らの家を興す",
+        "ko": "피나르핀이 올웨의 딸 에아르웬과 결혼하여 자신의 가문을 세운다",
+        "pt": "Finarfin casa-se com Eärwen, filha de Olwë, e funda sua própria casa",
+        "ru": "Финарфин женится на Эарвен, дочери Ольвэ, и основывает собственный дом",
+        "tr": "Finarfin, Olwë'nin kızı Eärwen'le evlenir ve kendi hanedanını kurar",
+        "zh": "菲纳芬迎娶欧尔威之女埃雅玟，建立自己的家族"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin and his household join the Revolt of the Ñoldor and march out of Tirion",
+        "de": "Finarfin und die Seinen schließen sich der Rebellion der Noldor an und ziehen aus Tirion fort",
+        "es": "Finarfin y los suyos se unen a la Rebelión de los Noldor y abandonan Tirion",
+        "fr": "Finarfin et les siens se joignent à la Révolte des Noldor et quittent Tirion",
+        "it": "Finarfin e la sua casa si uniscono alla Rivolta dei Noldor e lasciano Tirion in marcia",
+        "ja": "フィナルフィンとその一族がノルドールの反乱に加わり、ティリオンを出立する",
+        "ko": "피나르핀과 그의 집안이 놀도르의 반란에 가담하여 티리온을 떠나 행군길에 오른다",
+        "pt": "Finarfin e os seus aderem à Revolta dos Noldor e partem de Tirion",
+        "ru": "Финарфин со своими домочадцами примыкает к Мятежу нолдор и выступает из Тириона",
+        "tr": "Finarfin ile hane halkı Noldor'un İsyanı'na katılır ve Tirion'dan yola çıkar",
+        "zh": "菲纳芬率家族加入诺多族的反叛，离开提力安出征"
+      }
+    },
+    {
+      "text": {
+        "en": "Ñoldor slay the people of Eärwen at Alqualondë, and Finarfin grows reluctant to go on",
+        "de": "Noldor erschlagen in Alqualonde Earwens Volk, und Finarfin widerstrebt es zunehmend, weiterzuziehen",
+        "es": "Unos Noldor matan a la gente de Eärwen en Alqualondë, y Finarfin se resiste cada vez más a seguir",
+        "fr": "Des Noldor massacrent le peuple d'Eärwen à Alqualondë, et Finarfin répugne désormais à poursuivre",
+        "it": "Dei Noldor massacrano il popolo di Eärwen ad Alqualondë, e Finarfin è sempre più restio a proseguire",
+        "ja": "ノルドールがアルクウァロンデでエアルウェンの同胞を殺し、フィナルフィンは前進をためらい始める",
+        "ko": "놀도르가 알쿠알론데에서 에아르웬의 동족을 살해하자 피나르핀은 갈수록 나아가기를 꺼린다",
+        "pt": "Noldor massacram o povo de Eärwen em Alqualondë, e Finarfin reluta cada vez mais em prosseguir",
+        "ru": "Нолдор убивают сородичей Эарвен в Альквалондэ, и Финарфин всё неохотнее идёт дальше",
+        "tr": "Noldor, Alqualondë'de Eärwen'in halkını katleder; Finarfin yola devam etmekte isteksizleşir",
+        "zh": "诺多族在澳阔泷迪残杀埃雅玟的族人，菲纳芬越发不愿前行"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin hears the Doom of Mandos, repents and turns back to Valinor",
+        "de": "Finarfin hört den Spruch des Mandos, bereut und kehrt nach Valinor um",
+        "es": "Finarfin oye el Hado de Mandos, se arrepiente y regresa a Valinor",
+        "fr": "Finarfin entend le Sort de Mandos, se repent et s'en retourne en Valinor",
+        "it": "Finarfin ode la Sorte di Mandos, si pente e torna a Valinor",
+        "ja": "フィナルフィンがマンドスの宣告を聞いて悔い改め、ヴァリノールへ引き返す",
+        "ko": "피나르핀이 만도스의 심판을 듣고 뉘우치며 발리노르로 돌아간다",
+        "pt": "Finarfin ouve a Condenação de Mandos, arrepende-se e volta para Valinor",
+        "ru": "Финарфин слышит Приговор Мандоса, раскаивается и поворачивает назад, в Валинор",
+        "tr": "Finarfin, Mandos'un Hükmü'nü duyunca pişman olur ve Valinor'a geri döner",
+        "zh": "菲纳芬听到曼督斯的判决，心生悔意，折返维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin's children go on without him, and the House of Finrod arises in Middle-earth",
+        "de": "Finarfins Kinder ziehen ohne ihn weiter, und in Mittelerde entsteht das Haus Finrods",
+        "es": "Los hijos de Finarfin siguen sin él, y en la Tierra Media surge la Casa de Finrod",
+        "fr": "Les enfants de Finarfin poursuivent sans lui, et la Maison de Finrod naît en Terre du Milieu",
+        "it": "I figli di Finarfin proseguono senza di lui, e nella Terra di Mezzo nasce la Casa di Finrod",
+        "ja": "フィナルフィンの子らは父と別れて先へ進み、中つ国にフィンロド家が興る",
+        "ko": "피나르핀의 자녀들은 아버지 없이 길을 계속 가고, 가운데땅에서 핀로드 가문이 일어난다",
+        "pt": "Os filhos de Finarfin seguem sem ele, e a Casa de Finrod surge na Terra-média",
+        "ru": "Дети Финарфина идут дальше без него, и в Средиземье возникает Дом Финрода",
+        "tr": "Finarfin'in çocukları onsuz yola devam eder ve Orta Dünya'da Finrod Hanedanı doğar",
+        "zh": "菲纳芬的子女离开父亲继续前行，芬罗德家族在中洲兴起"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin becomes king of the Ñoldor who remain in Aman",
+        "de": "Finarfin wird König der in Aman verbliebenen Noldor",
+        "es": "Finarfin se convierte en rey de los Noldor que permanecen en Aman",
+        "fr": "Finarfin devient roi des Noldor restés en Aman",
+        "it": "Finarfin diventa re dei Noldor rimasti ad Aman",
+        "ja": "フィナルフィンが、アマンに残ったノルドールの王となる",
+        "ko": "피나르핀이 아만에 남은 놀도르의 왕이 된다",
+        "pt": "Finarfin torna-se rei dos Noldor que permanecem em Aman",
+        "ru": "Финарфин становится королём нолдор, оставшихся в Амане",
+        "tr": "Finarfin, Aman'da kalan Noldor'un kralı olur",
+        "zh": "菲纳芬成为留在阿门洲的诺多族之王"
+      }
+    }
+  ]
+}

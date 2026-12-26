@@ -1,4 +1,4 @@
-![](cirdan/1.jpg)
+![Círdan il Carpentiere tra le sartie di una nave, mentre indica il Mare](cirdan/1.jpg)
 
 <53>**Círdan**, conosciuto anche come Nowë e Círdan il Carpentiere, fu uno dei più eminenti e nobili tra i Sindar, Signore dei Falathrim durante la Prima Era e Signore dei Porti Grigi durante la Seconda, la Terza e la Quarta Era. Era uno degli Elfi più saggi e preveggenti e, già nella Seconda Era, il più anziano Elfo conosciuto nella Terra di Mezzo, e tale rimase per tutta quell'era e fin dentro la Quarta. Ricevette inoltre in dono da Gil-galad Narya, uno dei Tre Anelli, e lo custodì finché non lo cedette a Gandalf. Fu uno degli ultimi Elfi a lasciare la Terra di Mezzo, salpando verso Ovest in un momento imprecisato dopo la morte di Re Elessar, avvenuta nel 120 Q.E.
 

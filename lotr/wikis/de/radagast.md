@@ -1,4 +1,4 @@
-![](radagast/1.jpg)
+![Radagast der Braune mit seinem Stab im Wald (Film)](radagast/1.jpg)
 
 > *„Ich denke, er ist auf seine Weise ein sehr großer Zauberer. Er ist eine sanfte Seele, die die Gesellschaft von Tieren jeder anderen vorzieht.“*
 >> \- Gandalf über Radagast, *„Der Hobbit: Eine unerwartete Reise“*

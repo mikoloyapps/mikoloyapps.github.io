@@ -1,4 +1,4 @@
-![](aragorn/9.jpg)
+![Aragorn, Legolas ve Gimli, gece vakti silahlı bir ordunun karşısında](aragorn/9.jpg)
 
 > *"Yenilenecek kırılmış olan kılıç, Taçsız olan yine kral olacak."*
 >> \- Gandalf, Yüzük Kardeşliği'nde, Frodo'ya Bree'de bıraktığı mektuptan
@@ -36,7 +36,7 @@
 
 ## **Yeniden Dövülüş**
 
-![](rivendell/1.jpg)
+![Kardeşlik, taş köprüden geçerek Ayrıkvadi'den yola çıkıyor (film)](rivendell/1.jpg)
 
 #### Elf demircilerinin kılıcı yeniden dövdüğü Ayrıkvadi (film)
 

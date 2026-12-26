@@ -1,4 +1,4 @@
-![](boromir/1.jpg)
+![Boromir de Gondor, con capa de viaje y broches alados (película)](boromir/1.jpg)
 
 > *"¡Adiós, Aragorn! ¡Ve a Minas Tirith y salva a mi pueblo! Yo he fracasado."*
 >> \- Boromir, a Aragorn, cerca de Parth Galen, en Las dos torres
@@ -12,7 +12,7 @@
 
 ## **El heredero del Senescal**
 
-![](gondor/1.jpg)
+![Muros y torres blancos de Minas Tirith sobre los Campos del Pelennor (película)](gondor/1.jpg)
 
 #### Minas Tirith, la ciudad que Boromir nació para defender
 

@@ -1,0 +1,245 @@
+{
+  "sentence": {
+    "en": "Sauron could not bend the will of Denethor II, last Ruling Steward of Gondor, but the truths he saw in a seeing-stone drove him to burn himself alive.",
+    "de": "Sauron konnte Denethor II., Gondors letzten Regierenden Truchsess, nicht beugen, doch die Wahrheiten, die dieser in einem Sehenden Stein sah, trieben ihn dazu, sich lebendig zu verbrennen.",
+    "es": "Sauron no logró doblegar la voluntad de Denethor II, último Senescal Regente de Gondor, pero las verdades que este vio en una piedra vidente lo llevaron a quemarse vivo.",
+    "fr": "Sauron ne put faire plier Denethor II, dernier Intendant Régnant du Gondor, mais les vérités entrevues dans une pierre de vision le poussèrent à s'immoler par le feu.",
+    "it": "Sauron non riuscì a piegare la volontà di Denethor II, ultimo Sovrintendente Regnante di Gondor, ma le verità che questi vide in una pietra veggente lo spinsero a bruciarsi vivo.",
+    "ja": "ゴンドール最後の統治権を持つ執政デネソール二世は、サウロンにも意志を曲げられなかったが、見る石に映った真実に追いつめられ、生きながらわが身を焼いた。",
+    "ko": "곤도르의 마지막 통치 섭정 데네소르 2세는 사우론에게도 의지를 꺾이지 않았으나, 천리안의 돌로 본 진실에 내몰려 스스로 몸을 불살랐다.",
+    "pt": "Denethor II, último Regente Governante de Gondor, nunca se dobrou à vontade de Sauron, mas as verdades que viu numa pedra vidente o levaram a queimar-se vivo.",
+    "ru": "Саурон не смог сломить волю Денетора II, последнего Правящего наместника Гондора, но правда, которую тот узнал из видящего камня, толкнула его заживо сжечь себя.",
+    "tr": "Sauron, Gondor'un son Hükümran Vekilharcı II. Denethor'a boyun eğdiremedi; ama Denethor'un bir görü taşında gördüğü gerçekler onu kendini diri diri yakmaya sürükledi.",
+    "zh": "刚铎末代执政宰相德内梭尔二世，意志连索隆也无法折服，却因在真知晶石中目睹的真相而走上绝路，活活自焚。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Last Ruling Steward of Gondor",
+        "de": "Letzter Regierender Truchsess von Gondor",
+        "es": "Último Senescal Regente de Gondor",
+        "fr": "Dernier Intendant Régnant du Gondor",
+        "it": "Ultimo Sovrintendente Regnante di Gondor",
+        "ja": "ゴンドール最後の統治権を持つ執政",
+        "ko": "곤도르의 마지막 통치 섭정",
+        "pt": "Último Regente Governante de Gondor",
+        "ru": "Последний Правящий наместник Гондора",
+        "tr": "Gondor'un son Hükümran Vekilharcı",
+        "zh": "刚铎末代执政宰相"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Boromir and Faramir",
+        "de": "Boromir und Faramir",
+        "es": "Boromir y Faramir",
+        "fr": "Boromir et Faramir",
+        "it": "Boromir e Faramir",
+        "ja": "ボロミアとファラミア",
+        "ko": "보로미르와 파라미르",
+        "pt": "Boromir e Faramir",
+        "ru": "Боромир и Фарамир",
+        "tr": "Boromir ve Faramir",
+        "zh": "波洛米尔与法拉米尔"
+      }
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Finduilas of Dol Amroth",
+        "de": "Finduilas von Dol Amroth",
+        "es": "Finduilas de Dol Amroth",
+        "fr": "Finduilas de Dol Amroth",
+        "it": "Finduilas di Dol Amroth",
+        "ja": "ドル・アムロスのフィンドゥイラス",
+        "ko": "돌 암로스의 핀두일라스",
+        "pt": "Finduilas de Dol Amroth",
+        "ru": "Финдуилас из Дол Амрота",
+        "tr": "Dol Amrothlu Finduilas",
+        "zh": "多阿姆洛斯的芬杜伊拉丝"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Burned himself on a pyre in Rath Dínen",
+        "de": "Verbrannte sich selbst in Rath Dínen",
+        "es": "Se quemó en una pira en Rath Dínen",
+        "fr": "S'immole sur un bûcher à Rath Dínen",
+        "it": "Si diede fuoco su un rogo a Rath Dínen",
+        "ja": "ラス・ディーネンの薪の上で焼身",
+        "ko": "라스 디넨의 장작더미에서 분신",
+        "pt": "Queimou-se numa pira em Rath Dínen",
+        "ru": "Сжёг себя на костре на Рат Динен",
+        "tr": "Rath Dínen'de kendini ateşe verdi",
+        "zh": "在拉斯狄能的火葬堆上自焚"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "John Noble",
+        "de": "John Noble",
+        "es": "John Noble",
+        "fr": "John Noble",
+        "it": "John Noble",
+        "ja": "ジョン・ノーブル",
+        "ko": "존 노블",
+        "pt": "John Noble",
+        "ru": "Джон Ноубл",
+        "tr": "John Noble",
+        "zh": "约翰·诺布尔"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2976",
+      "text": {
+        "en": "Denethor marries Finduilas, daughter of the Prince of Dol Amroth",
+        "de": "Denethor heiratet Finduilas, die Tochter des Fürsten von Dol Amroth",
+        "es": "Denethor se casa con Finduilas, hija del Príncipe de Dol Amroth",
+        "fr": "Denethor épouse Finduilas, fille du Prince de Dol Amroth",
+        "it": "Denethor sposa Finduilas, figlia del Principe di Dol Amroth",
+        "ja": "デネソールがドル・アムロスの大公の娘フィンドゥイラスと結婚する",
+        "ko": "데네소르가 돌 암로스 대공의 딸 핀두일라스와 결혼한다",
+        "pt": "Denethor casa-se com Finduilas, filha do Príncipe de Dol Amroth",
+        "ru": "Денетор женится на Финдуилас, дочери Князя Дол Амрота",
+        "tr": "Denethor, Dol Amroth Prensi'nin kızı Finduilas'la evlenir",
+        "zh": "德内梭尔迎娶多阿姆洛斯亲王之女芬杜伊拉丝"
+      }
+    },
+    {
+      "when": "TA 2984",
+      "text": {
+        "en": "Ecthelion II dies, and his son Denethor becomes Ruling Steward of Gondor",
+        "de": "Ecthelion II. stirbt, und sein Sohn Denethor wird Regierender Truchsess von Gondor",
+        "es": "Muere Ecthelion II y su hijo Denethor se convierte en Senescal Regente de Gondor",
+        "fr": "Ecthelion II meurt, et son fils Denethor devient Intendant Régnant du Gondor",
+        "it": "Ecthelion II muore e suo figlio Denethor diventa Sovrintendente Regnante di Gondor",
+        "ja": "エクセリオン二世が死去し、息子デネソールがゴンドールの統治権を持つ執政となる",
+        "ko": "엑셀리온 2세가 죽고 아들 데네소르가 곤도르의 통치 섭정이 된다",
+        "pt": "Ecthelion II morre, e seu filho Denethor torna-se Regente Governante de Gondor",
+        "ru": "Эктелион II умирает, и Правящим наместником Гондора становится его сын Денетор",
+        "tr": "II. Ecthelion ölür, oğlu Denethor Gondor'un Hükümran Vekilharcı olur",
+        "zh": "埃克塞理安二世去世，其子德内梭尔继任刚铎执政宰相"
+      }
+    },
+    {
+      "when": "TA 2988",
+      "text": {
+        "en": "Finduilas dies in Minas Tirith, and Denethor grows harsher and more solitary",
+        "de": "Finduilas stirbt in Minas Tirith, und Denethor wird härter und einsamer",
+        "es": "Finduilas muere en Minas Tirith y Denethor se vuelve más severo y solitario",
+        "fr": "Finduilas meurt à Minas Tirith, et Denethor se fait plus dur et plus solitaire",
+        "it": "Finduilas muore a Minas Tirith e Denethor si fa sempre più duro e solitario",
+        "ja": "フィンドゥイラスがミナス・ティリスで死去し、デネソールはいっそう厳しく孤独になる",
+        "ko": "핀두일라스가 미나스 티리스에서 죽고, 데네소르는 더욱 엄혹하고 고독해진다",
+        "pt": "Finduilas morre em Minas Tirith, e Denethor fica mais duro e solitário",
+        "ru": "Финдуилас умирает в Минас Тирите, и Денетор становится всё суровее и нелюдимее",
+        "tr": "Finduilas Minas Tirith'te ölür; Denethor giderek sertleşir ve yalnızlığa gömülür",
+        "zh": "芬杜伊拉丝在米那斯提力斯去世，德内梭尔变得愈发严厉孤僻"
+      }
+    },
+    {
+      "text": {
+        "en": "Denethor dares to use the palantír and wrestles with Sauron, who cannot master him",
+        "de": "Denethor wagt es, den Palantír zu benutzen, und ringt mit Sauron, der ihn nicht bezwingen kann",
+        "es": "Denethor se atreve a usar el palantír y se mide con Sauron, que no consigue dominarlo",
+        "fr": "Denethor ose se servir du palantír et affronte Sauron, qui ne parvient pas à le soumettre",
+        "it": "Denethor osa usare il palantír e lotta con Sauron, che non riesce a dominarlo",
+        "ja": "デネソールがあえてパランティーアを使い、サウロンと意志を戦わせるが、サウロンは彼を屈服させられない",
+        "ko": "데네소르가 감히 팔란티르를 써서 사우론과 겨루지만, 사우론은 그를 굴복시키지 못한다",
+        "pt": "Denethor ousa usar a palantír e trava uma luta com Sauron, que não consegue dominá-lo",
+        "ru": "Денетор решается заглянуть в палантир и борется с Сауроном, который не в силах его подчинить",
+        "tr": "Denethor palantíri kullanmayı göze alır ve kendisine boyun eğdiremeyen Sauron'la boğuşur",
+        "zh": "德内梭尔大胆动用帕蓝提尔，与索隆角力，索隆无法将他制服"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Denethor unwillingly lets Boromir set out for Rivendell and never sees him again",
+        "de": "Widerwillig lässt Denethor Boromir nach Bruchtal ziehen und sieht ihn nie wieder",
+        "es": "Denethor deja partir a Boromir hacia Rivendel a regañadientes y no vuelve a verlo",
+        "fr": "Denethor laisse à contrecœur Boromir partir pour Fondcombe et ne le reverra jamais",
+        "it": "Denethor lascia partire a malincuore Boromir per Gran Burrone e non lo rivede mai più",
+        "ja": "デネソールは不本意ながらボロミアを裂け谷へ送り出し、二度とその姿を見ることはない",
+        "ko": "데네소르가 마지못해 보로미르를 깊은골로 떠나보내고, 다시는 아들을 보지 못한다",
+        "pt": "A contragosto, Denethor deixa Boromir partir para Valfenda e nunca mais o vê",
+        "ru": "Денетор скрепя сердце отпускает Боромира в Ривенделл и больше никогда его не видит",
+        "tr": "Denethor, Boromir'in Ayrıkvadi'ye gitmesine istemeye istemeye izin verir ve onu bir daha göremez",
+        "zh": "德内梭尔勉强同意波洛米尔前往幽谷，从此父子再未相见"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin offers Denethor his sword, because Boromir died defending him",
+        "de": "Weil Boromir starb, als er Pippin verteidigte, bietet dieser Denethor sein Schwert an",
+        "es": "Pippin ofrece su espada a Denethor en pago por la muerte de Boromir, que cayó defendiéndolo",
+        "fr": "Boromir étant mort pour le défendre, Pippin offre son épée à Denethor",
+        "it": "Pipino offre la propria spada a Denethor, perché è per difendere lui che Boromir è morto",
+        "ja": "ボロミアが自分を守って死んだことから、ピピンがデネソールに剣を捧げる",
+        "ko": "보로미르가 자신을 지키다 죽었기에, 피핀이 데네소르에게 칼을 바친다",
+        "pt": "Em dívida com Boromir, que morreu defendendo-o, Pippin oferece sua espada a Denethor",
+        "ru": "Пиппин предлагает Денетору свой меч: Боромир погиб, защищая хоббита",
+        "tr": "Boromir kendisini savunurken öldüğü için Pippin, Denethor'a kılıcını sunar",
+        "zh": "皮平因波洛米尔为保护自己而死，向德内梭尔献剑效忠"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Denethor insists on holding the Anduin crossing, and Faramir is carried home struck by a dart",
+        "de": "Denethor beharrt darauf, den Anduin-Übergang zu halten, und Faramir wird mit einer Pfeilwunde heimgetragen",
+        "es": "Denethor se empeña en defender el paso del Anduin, y a Faramir lo traen de vuelta herido por un dardo",
+        "fr": "Denethor s'obstine à faire tenir le passage de l'Anduin ; on lui ramène Faramir, frappé d'un trait",
+        "it": "Denethor si ostina a tenere il passaggio dell'Anduin, e Faramir è riportato in città colpito da un dardo",
+        "ja": "デネソールがアンドゥインの渡河点の固守を譲らず、ファラミアは投げ矢に傷ついて都へ運び帰される",
+        "ko": "데네소르가 안두인 도하 지점의 사수를 고집하고, 파라미르는 화살에 맞아 실려 돌아온다",
+        "pt": "Denethor insiste em defender a travessia do Anduin, e Faramir é trazido de volta, atingido por um dardo",
+        "ru": "Денетор настаивает на обороне переправы через Андуин, и Фарамира привозят назад, раненного дротиком",
+        "tr": "Denethor Anduin geçidinin savunulmasında diretir; Faramir okla vurulmuş halde şehre taşınır",
+        "zh": "德内梭尔执意坚守安都因河渡口，法拉米尔被飞镖击中，由人抬回城中"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Denethor tries to burn Faramir with him, but dies alone on the pyre, the palantír in his hands",
+        "de": "Denethor will Faramir mit sich verbrennen, stirbt aber allein auf dem Scheiterhaufen, den Palantír in Händen",
+        "es": "Denethor intenta quemar a Faramir consigo, pero muere solo en la pira, con el palantír en las manos",
+        "fr": "Denethor tente de brûler Faramir avec lui, mais meurt seul sur le bûcher, le palantír entre les mains",
+        "it": "Denethor tenta di bruciare Faramir con sé, ma muore solo sul rogo, con il palantír tra le mani",
+        "ja": "デネソールはファラミアを道連れに焼け死のうとするが、パランティーアを手に薪の上でひとり果てる",
+        "ko": "데네소르가 파라미르와 함께 타 죽으려 하나, 팔란티르를 손에 쥔 채 홀로 장작더미에서 죽는다",
+        "pt": "Denethor tenta queimar Faramir consigo, mas morre sozinho na pira, com a palantír nas mãos",
+        "ru": "Денетор пытается сжечь с собой Фарамира, но гибнет на костре один, с палантиром в руках",
+        "tr": "Denethor Faramir'i de kendisiyle yakmaya kalkar ama odun yığınının üzerinde, elinde palantírle yalnız ölür",
+        "zh": "德内梭尔企图带法拉米尔一同自焚，最终手捧帕蓝提尔，独自死在火葬堆上"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "denethorII",
+      "occasion": {
+        "en": "to Gandalf and Pippin, at their first audience in Minas Tirith",
+        "de": "zu Gandalf und Pippin, bei ihrer ersten Audienz in Minas Tirith",
+        "es": "a Gandalf y Pippin, en su primera audiencia en Minas Tirith",
+        "fr": "à Gandalf et Pippin, lors de leur première audience à Minas Tirith",
+        "it": "a Gandalf e Pipino, durante la loro prima udienza a Minas Tirith",
+        "ja": "ガンダルフとピピンに、ミナス・ティリスでの最初の謁見で",
+        "ko": "미나스 티리스의 첫 접견 자리에서 간달프와 피핀에게",
+        "pt": "a Gandalf e Pippin, na primeira audiência em Minas Tirith",
+        "ru": "Гэндальфу и Пиппину, на их первой аудиенции в Минас Тирите",
+        "tr": "Gandalf ile Pippin'e, Minas Tirith'te huzuruna ilk çıktıklarında",
+        "zh": "对甘道夫和皮平，于米那斯提力斯初次觐见时"
+      }
+    }
+  ]
+}

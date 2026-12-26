@@ -1,4 +1,4 @@
-![](irime/1.jpg)
+![Ein Abschied beim Aufbruch der Noldor aus Valinor](irime/1.jpg)
 
 <53>**Írime** war eine Noldor-Elbin, die jüngere Tochter von Finwe, dem Hochkönig der Noldor, und Indis; Schwester von Fingolfin, Finarfin und Findis sowie Halbschwester von Feanor.
 

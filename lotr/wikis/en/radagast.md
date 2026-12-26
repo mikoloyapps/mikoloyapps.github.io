@@ -1,4 +1,4 @@
-![](radagast/1.jpg)
+![Radagast the Brown with his staff in the forest (film)](radagast/1.jpg)
 
 > *"I think he's a very great wizard in his own way. He's a gentle soul who prefers the company of animals to others."*
 >> \- Gandalf on Radagast, *"The Hobbit: An Unexpected Journey"*

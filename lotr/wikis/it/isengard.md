@@ -1,4 +1,4 @@
-![](isengard/1.jpg)
+![Isengard devastata da Saruman, con pozzi fumanti attorno a Orthanc (film)](isengard/1.jpg)
 
 > *"Per quanto Isengard sia forte e dura, fredda come la pietra e nuda come l'osso"*
 >> \- Gli Ent, cantando in marcia verso la guerra, in Le due torri
@@ -75,7 +75,7 @@
 
 <53>Re Théoden arrivò a cavallo il 5 marzo, reduce dalla vittoria al Fosso di Helm, e trovò macerie, acqua dappertutto e due Hobbit ben pasciuti che fumavano davanti alla porta. Saruman parlò ai cavalieri dall'alto, confidando nell'incantesimo della propria voce. Théoden lo respinse, e Gandalf gli spezzò il bastone. Allora Gríma Vermilinguo, un tempo spia di Saruman alla corte di Théoden, scagliò da una finestra un pesante globo di cristallo. Era il palantír, il più grande tesoro della torre, gettato via in un accesso di collera.
 
-![](pippin/1.jpg)
+![Pipino e Merry fianco a fianco nei loro manti elfici (film)](pippin/1.jpg)
 
 #### Merry e Pipino a loro agio tra le rovine (film)
 

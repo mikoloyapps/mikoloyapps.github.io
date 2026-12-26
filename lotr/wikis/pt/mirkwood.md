@@ -1,4 +1,4 @@
-![](mirkwood/1.jpg)
+![Aranhas gigantes à espreita nas teias, em meio à Floresta das Trevas (filme)](mirkwood/1.jpg)
 
 > *"Não há caminhos seguros nesta parte do mundo."*
 >> \- Gandalf, a Bilbo, na orla da floresta, em O Hobbit

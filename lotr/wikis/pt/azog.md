@@ -1,4 +1,4 @@
-![](azog/1.jpg)
+![Azog, o Orc Pálido, coberto de cicatrizes, sob um céu que escurece (filme)](azog/1.jpg)
 
 > *"Fui eu que escrevi! Eu o matei! Eu sou o mestre!"*
 >> \- Azog, ao anão Nár, no portão de Moria, em O Senhor dos Anéis, Apêndice A

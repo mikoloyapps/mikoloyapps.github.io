@@ -1,0 +1,127 @@
+{
+  "sentence": {
+    "en": "Chief counsellor in Elrond's house, Erestor asked the Council whether Tom Bombadil might keep the One Ring, and called the plan to destroy it a path of despair.",
+    "de": "Erestor, der oberste Ratgeber in Elronds Haus, fragte im Rat, ob nicht Tom Bombadil den Einen Ring hüten könne, und nannte den Plan, ihn zu zerstören, einen Weg der Verzweiflung.",
+    "es": "Principal consejero de la casa de Elrond, Erestor preguntó al Concilio si Tom Bombadil podría guardar el Anillo Único, y llamó camino de desesperación al plan de destruirlo.",
+    "fr": "Premier conseiller de la maison d'Elrond, Erestor demanda au Conseil si Tom Bombadil ne pourrait garder l'Anneau Unique, et qualifia de voie du désespoir le projet de le détruire.",
+    "it": "Primo consigliere della casa di Elrond, Erestor chiese al Consiglio se Tom Bombadil potesse custodire l'Unico Anello e definì il piano di distruggerlo un sentiero di disperazione.",
+    "ja": "エルロンドの館の顧問長エレストールは、一つの指輪をトム・ボンバディルに預けられないかと会議で問い、指輪を滅ぼす案を絶望の道と呼んだ。",
+    "ko": "엘론드 집안의 수석 고문 에레스토르는 회의에서 톰 봄바딜이 절대반지를 맡을 수 있을지 물었고, 반지를 파괴하려는 계획을 절망의 길이라 불렀다.",
+    "pt": "Principal conselheiro da casa de Elrond, Erestor perguntou ao Conselho se Tom Bombadil poderia guardar o Um Anel e chamou de caminho do desespero o plano de destruí-lo.",
+    "ru": "Эрестор, главный советник в доме Элронда, спросил на Совете, нельзя ли доверить Кольцо Всевластья Тому Бомбадилу, а замысел уничтожить Кольцо назвал путём отчаяния.",
+    "tr": "Elrond'un evindeki başdanışman Erestor, Divan'a Tek Yüzük'ün Tom Bombadil'de kalıp kalamayacağını sordu; onu yok etme planına ise umutsuzluk yolu dedi.",
+    "zh": "埃瑞斯托是埃尔隆德家中的首席顾问，他在会议上询问能否让汤姆·邦巴迪尔保管至尊戒，并称销毁魔戒的计划是一条绝望之路。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "wiki": "elves"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Chief of Elrond's counsellors",
+        "de": "Oberster von Elronds Ratgebern",
+        "es": "Principal consejero de Elrond",
+        "fr": "Chef des conseillers d'Elrond",
+        "it": "Primo dei consiglieri di Elrond",
+        "ja": "エルロンドの顧問団の長",
+        "ko": "엘론드의 수석 고문",
+        "pt": "Chefe dos conselheiros de Elrond",
+        "ru": "Глава советников Элронда",
+        "tr": "Elrond'un başdanışmanı",
+        "zh": "埃尔隆德的首席顾问"
+      },
+      "wiki": "elrond"
+    },
+    {
+      "label": "home",
+      "wiki": "rivendell"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Asking if Bombadil could keep the Ring",
+        "de": "Frage, ob Bombadil den Ring hüten könne",
+        "es": "Proponer que Bombadil guarde el Anillo",
+        "fr": "L'idée de confier l'Anneau à Bombadil",
+        "it": "L'idea di affidare l'Anello a Bombadil",
+        "ja": "ボンバディルに指輪を託せるかとの問い",
+        "ko": "봄바딜이 반지를 맡을 수 있는지 물음",
+        "pt": "Perguntar se Bombadil guardaria o Anel",
+        "ru": "Вопрос о Бомбадиле как хранителе Кольца",
+        "tr": "Yüzük'ü Bombadil'e bırakma sorusu",
+        "zh": "询问邦巴迪尔能否保管魔戒"
+      },
+      "wiki": "tomBombadil"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Erestor asks the Council of Elrond whether Tom Bombadil could keep the One Ring safe",
+        "de": "Erestor fragt den Rat von Elrond, ob Tom Bombadil den Einen Ring sicher verwahren könnte",
+        "es": "Erestor pregunta al Concilio de Elrond si Tom Bombadil podría mantener a salvo el Anillo Único",
+        "fr": "Erestor demande au Conseil d'Elrond si Tom Bombadil pourrait garder l'Anneau Unique en sûreté",
+        "it": "Erestor chiede al Consiglio di Elrond se Tom Bombadil possa custodire al sicuro l'Unico Anello",
+        "ja": "エレストールがエルロンドの会議で、トム・ボンバディルなら一つの指輪を安全に守れるかと問う",
+        "ko": "에레스토르가 엘론드의 회의에서 톰 봄바딜이 절대반지를 안전하게 지킬 수 있을지 묻는다",
+        "pt": "Erestor pergunta ao Conselho de Elrond se Tom Bombadil poderia manter o Um Anel em segurança",
+        "ru": "Эрестор спрашивает на Совете Элронда, не мог бы Том Бомбадил сберечь Кольцо Всевластья",
+        "tr": "Erestor, Elrond'un Divanı'nda Tom Bombadil'in Tek Yüzük'ü güvende tutup tutamayacağını sorar",
+        "zh": "埃瑞斯托在埃尔隆德的会议上询问，汤姆·邦巴迪尔能否妥善保管至尊戒"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Erestor calls the plan to destroy the Ring in Mount Doom a path of despair",
+        "de": "Erestor nennt den Plan, den Ring im Schicksalsberg zu vernichten, einen Weg der Verzweiflung",
+        "es": "Erestor llama camino de desesperación al plan de destruir el Anillo en el Monte del Destino",
+        "fr": "Erestor qualifie de voie du désespoir le projet de détruire l'Anneau dans la Montagne du Destin",
+        "it": "Erestor definisce un sentiero di disperazione il piano di distruggere l'Anello nel Monte Fato",
+        "ja": "エレストールが、滅びの山で指輪を滅ぼす案を絶望の道と呼ぶ",
+        "ko": "에레스토르가 운명의 산에서 반지를 파괴하려는 계획을 절망의 길이라 부른다",
+        "pt": "Erestor chama de caminho do desespero o plano de destruir o Anel na Montanha da Perdição",
+        "ru": "Эрестор называет замысел уничтожить Кольцо в Роковой горе путём отчаяния",
+        "tr": "Erestor, Yüzük'ü Hüküm Dağı'nda yok etme planını umutsuzluk yolu diye niteler",
+        "zh": "埃瑞斯托称，前往末日山销毁魔戒的计划是一条绝望之路"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Erestor comes to Minas Tirith with Arwen for her wedding to Aragorn",
+        "de": "Erestor kommt mit Arwen zu ihrer Hochzeit mit Aragorn nach Minas Tirith",
+        "es": "Erestor llega a Minas Tirith con Arwen para la boda de ella con Aragorn",
+        "fr": "Erestor vient à Minas Tirith avec Arwen, qui doit y épouser Aragorn",
+        "it": "Erestor giunge a Minas Tirith con Arwen per le nozze di lei con Aragorn",
+        "ja": "エレストールが、アラゴルンとの婚礼に臨むアルウェンとともにミナス・ティリスを訪れる",
+        "ko": "에레스토르가 아라고른과 결혼할 아르웬과 함께 미나스 티리스에 온다",
+        "pt": "Erestor chega a Minas Tirith com Arwen para o casamento dela com Aragorn",
+        "ru": "Эрестор приезжает в Минас Тирит вместе с Арвен на её свадьбу с Арагорном",
+        "tr": "Erestor, Aragorn'la evlenecek olan Arwen'le birlikte düğün için Minas Tirith'e gelir",
+        "zh": "埃瑞斯托随阿尔玟来到米那斯提力斯，参加她与阿拉贡的婚礼"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "erestor",
+      "occasion": {
+        "en": "at the Council in Rivendell, on sending the Ring to the Fire",
+        "de": "beim Rat in Bruchtal, über den Plan, den Ring zum Feuer zu schicken",
+        "es": "en el Concilio de Rivendel, sobre enviar el Anillo al Fuego",
+        "fr": "au Conseil tenu à Fondcombe, sur l'idée d'envoyer l'Anneau au Feu",
+        "it": "al Consiglio di Gran Burrone, sull'invio dell'Anello al Fuoco",
+        "ja": "裂け谷の会議で、指輪を火へ送ることについて",
+        "ko": "깊은골의 회의에서, 반지를 불로 보내는 일을 두고",
+        "pt": "no Conselho em Valfenda, sobre enviar o Anel ao Fogo",
+        "ru": "на Совете в Ривенделле, о решении отправить Кольцо в Огонь",
+        "tr": "Ayrıkvadi'deki Divan'da, Yüzük'ün Ateş'e gönderilmesi üzerine",
+        "zh": "在幽谷的会议上，谈及将魔戒送往烈火"
+      }
+    }
+  ]
+}

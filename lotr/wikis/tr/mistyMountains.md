@@ -1,4 +1,4 @@
-![](mistyMountains/1.jpg)
+![Dumanlı Dağlar'da yüksek bir geçit (film)](mistyMountains/1.jpg)
 
 > *"Çok uzağa, soğuk ve dumanlı dağların ardına / Derin zindanlara, kadim mağaralara"*
 >> \- Thorin'in cüceleri, Bilbo'nun Çıkın Çıkmazı'ndaki evinde şarkı söylerken, Hobbit'te

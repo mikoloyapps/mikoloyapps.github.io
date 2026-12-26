@@ -1,4 +1,4 @@
-![](denethorII/1.jpg)
+![Denethor on the Steward's black chair below the empty throne (film)](denethorII/1.jpg)
 
 > *"My Boromir! Now we have need of you."*
 >> \- Denethor, to Gandalf and Pippin, in The Return of the King
@@ -14,7 +14,7 @@
 
 <53>Denethor was born in TA 2930, the son of Ecthelion II, the twenty-fifth Ruling Steward. His family had governed Gondor since King Eärnur rode to Minas Morgul and vanished, nearly nine centuries earlier. The Stewards held the power of kings, but they sat on a plain black chair below an empty throne. Denethor grew up tall, brave and learned, with a more royal bearing than Gondor had seen for generations.
 
-![](gondor/12.jpg)
+![Gandalf rides Shadowfax across the fields towards Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith, the city of the Stewards
 
@@ -101,7 +101,7 @@
 # Names
 ---
 
-![](denethor/1.jpg)
+![Denethor of the Laiquendi crouches on a branch with his spear](denethor/1.jpg)
 
 #### The first Denethor, leader of the Green-elves
 

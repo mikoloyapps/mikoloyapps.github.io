@@ -1,0 +1,210 @@
+{
+  "sentence": {
+    "en": "The seven Sons of Fëanor swore to win back the Silmarils at any cost; their oath turned them against their fellow Elves, and only one of them outlived the First Age.",
+    "de": "Die sieben Söhne Feanors schworen, die Silmaril um jeden Preis zurückzugewinnen; ihr Eid trieb sie gegen andere Elben, und nur einer von ihnen überlebte das Erste Zeitalter.",
+    "es": "Los siete Hijos de Fëanor juraron recuperar los Silmarils a cualquier precio; el juramento los enfrentó a los demás Elfos, y solo uno de ellos sobrevivió a la Primera Edad.",
+    "fr": "Les sept Fils de Fëanor jurèrent de reprendre les Silmarils à tout prix ; leur serment les dressa contre les autres Elfes, et un seul d'entre eux survécut au Premier Âge.",
+    "it": "I sette Figli di Fëanor giurarono di riprendersi i Silmaril a ogni costo; il giuramento li mise contro gli altri Elfi, e uno solo di loro sopravvisse alla Prima Era.",
+    "ja": "フェアノールの七人の息子たちは、いかなる代償を払ってもシルマリルを取り戻すと誓った。その誓言ゆえに彼らは同胞のエルフと敵対し、第一紀を越えて生き延びたのはただ一人であった。",
+    "ko": "어떤 대가를 치르더라도 실마릴들을 되찾겠다는 맹세로 동족 요정들과 등지게 된 페아노르의 일곱 아들 가운데, 제1시대가 끝난 뒤까지 살아남은 이는 단 한 명뿐이었다.",
+    "pt": "Os sete Filhos de Fëanor juraram reaver as Silmarils a qualquer preço; o juramento os voltou contra os outros elfos, e só um deles sobreviveu à Primeira Era.",
+    "ru": "Семеро сыновей Феанора поклялись вернуть Сильмариллы любой ценой; клятва обратила их против собратьев-эльфов, и лишь один из них пережил Первую Эпоху.",
+    "tr": "Fëanor'un yedi oğlu, ne pahasına olursa olsun Silmarilleri geri almaya ant içti; yeminleri onları kendi soydaşları elflere düşürdü ve Birinci Çağ'ın sonunu yalnızca biri gördü.",
+    "zh": "费艾诺的七个儿子立誓不惜一切代价夺回精灵宝钻；这誓言驱使他们与精灵同胞为敌，七人之中，只有一人活过了第一纪元。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Their oath to recover the Silmarils",
+        "de": "Eid, die Silmaril zurückzugewinnen",
+        "es": "Juramento de recuperar los Silmarils",
+        "fr": "Leur serment de reprendre les Silmarils",
+        "it": "Il giuramento di riprendere i Silmaril",
+        "ja": "シルマリル奪還の誓言",
+        "ko": "실마릴들을 되찾겠다는 맹세",
+        "pt": "Juramento de reaver as Silmarils",
+        "ru": "Клятва вернуть Сильмариллы",
+        "tr": "Silmarilleri geri alma yeminleri",
+        "zh": "夺回精灵宝钻的誓言"
+      },
+      "wiki": "silmarils"
+    },
+    {
+      "label": "leader",
+      "text": {
+        "en": "Maedhros, the eldest",
+        "de": "Maedhros, der Älteste",
+        "es": "Maedhros, el primogénito",
+        "fr": "Maedhros, l'aîné",
+        "it": "Maedhros, il maggiore",
+        "ja": "長兄マイズロス",
+        "ko": "맏이 마에드로스",
+        "pt": "Maedhros, o mais velho",
+        "ru": "Маэдрос, старший из братьев",
+        "tr": "En büyükleri Maedhros",
+        "zh": "长子迈兹洛斯"
+      },
+      "wiki": "maedhros"
+    },
+    {
+      "label": "mother",
+      "wiki": "nerdanel"
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Kingdoms in the Northeast of Beleriand",
+        "de": "Reiche im Nordosten Beleriands",
+        "es": "Reinos en el nordeste de Beleriand",
+        "fr": "Royaumes du nord-est du Beleriand",
+        "it": "Regni nel Nord-est del Beleriand",
+        "ja": "ベレリアンド北東部の諸王国",
+        "ko": "벨레리안드 북동부의 왕국들",
+        "pt": "Reinos no nordeste de Beleriand",
+        "ru": "Королевства северо-востока Белерианда",
+        "tr": "Kuzeydoğu Beleriand'daki krallıklar",
+        "zh": "贝烈瑞安德东北部诸王国"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Six dead, Maglor left to wander alone",
+        "de": "Sechs tot, Maglor irrt einsam umher",
+        "es": "Seis muertos; Maglor, errante y solo",
+        "fr": "Six morts, Maglor seul et errant",
+        "it": "Sei morti, Maglor ramingo e solo",
+        "ja": "六人は死に、マグロールは独りさすらう",
+        "ko": "여섯은 죽고 마글로르는 홀로 방랑",
+        "pt": "Seis mortos; Maglor, errante e só",
+        "ru": "Шестеро погибли, Маглор скитается один",
+        "tr": "Altısı öldü, Maglor yapayalnız dolaştı",
+        "zh": "六人身死，玛格洛尔独自流浪"
+      },
+      "wiki": "maglor"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Morgoth steals the Silmarils, and the seven brothers swear with Fëanor to win them back",
+        "de": "Morgoth raubt die Silmaril, und die sieben Brüder schwören mit Feanor, sie zurückzugewinnen",
+        "es": "Morgoth roba los Silmarils, y los siete hermanos juran con Fëanor recuperarlos",
+        "fr": "Morgoth vole les Silmarils, et les sept frères jurent avec Fëanor de les reconquérir",
+        "it": "Morgoth ruba i Silmaril e i sette fratelli giurano con Fëanor di riconquistarli",
+        "ja": "モルゴスがシルマリルを奪い、七人の兄弟はフェアノールとともに奪還を誓う",
+        "ko": "모르고스가 실마릴들을 훔치자 일곱 형제가 페아노르와 함께 이를 되찾겠다고 맹세한다",
+        "pt": "Morgoth rouba as Silmarils, e os sete irmãos juram com Fëanor recuperá-las",
+        "ru": "Моргот похищает Сильмариллы, и семеро братьев вместе с Феанором клянутся их вернуть",
+        "tr": "Morgoth Silmarilleri çalar; yedi kardeş, Fëanor'la birlikte onları geri almaya yemin eder",
+        "zh": "魔苟斯盗走精灵宝钻，七兄弟随费艾诺一同立誓夺回宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "The brothers and their father lead the Ñoldor from Valinor to Beleriand in pursuit of Morgoth",
+        "de": "Die Brüder und ihr Vater führen die Noldor auf der Jagd nach Morgoth von Valinor nach Beleriand",
+        "es": "Los hermanos y su padre conducen a los Noldor de Valinor a Beleriand en persecución de Morgoth",
+        "fr": "Les frères et leur père mènent les Noldor de Valinor au Beleriand, à la poursuite de Morgoth",
+        "it": "I fratelli e il padre guidano i Noldor da Valinor al Beleriand all'inseguimento di Morgoth",
+        "ja": "兄弟は父とともにノルドールを率い、モルゴスを追ってヴァリノールからベレリアンドへ渡る",
+        "ko": "형제들과 아버지가 모르고스를 쫓아 놀도르를 이끌고 발리노르에서 벨레리안드로 건너간다",
+        "pt": "Os irmãos e o pai conduzem os Noldor de Valinor a Beleriand em perseguição a Morgoth",
+        "ru": "Братья с отцом ведут нолдор из Валинора в Белерианд, преследуя Моргота",
+        "tr": "Kardeşler ve babaları, Morgoth'un peşinde Noldor'u Valinor'dan Beleriand'a götürür",
+        "zh": "七兄弟与父亲率领诺多族离开维林诺，前往贝烈瑞安德追击魔苟斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor is mortally wounded in his first battle in Beleriand, and his sons carry on the war",
+        "de": "Feanor wird in seiner ersten Schlacht in Beleriand tödlich verwundet, und seine Söhne führen den Krieg fort",
+        "es": "Fëanor cae herido de muerte en su primera batalla en Beleriand, y sus hijos prosiguen la guerra",
+        "fr": "Fëanor est mortellement blessé dès sa première bataille au Beleriand, et ses fils poursuivent la guerre",
+        "it": "Fëanor è ferito a morte nella sua prima battaglia nel Beleriand e i figli proseguono la guerra",
+        "ja": "フェアノールがベレリアンドでの最初の戦いで致命傷を負い、息子たちが戦いを引き継ぐ",
+        "ko": "페아노르가 벨레리안드에서 치른 첫 전투에서 치명상을 입고, 아들들이 전쟁을 이어 간다",
+        "pt": "Fëanor é ferido de morte em sua primeira batalha em Beleriand, e os filhos prosseguem a guerra",
+        "ru": "Феанор получает смертельную рану в первой своей битве в Белерианде, и войну продолжают его сыновья",
+        "tr": "Fëanor, Beleriand'daki ilk çarpışmasında ölümcül yara alır; savaşı oğulları sürdürür",
+        "zh": "费艾诺在贝烈瑞安德的首场战斗中受了致命伤，众子继续作战"
+      }
+    },
+    {
+      "text": {
+        "en": "The brothers rule the Northeast of Beleriand, with Maedhros on the hill of Himring",
+        "de": "Die Brüder herrschen über den Nordosten Beleriands, Maedhros auf dem Berg von Himring",
+        "es": "Los hermanos gobiernan el nordeste de Beleriand, con Maedhros en la Colina de Himring",
+        "fr": "Les frères règnent sur le nord-est du Beleriand, Maedhros tenant la Colline de Himring",
+        "it": "I fratelli governano il Nord-est del Beleriand, con Maedhros sul Colle di Himring",
+        "ja": "兄弟がベレリアンド北東部を治め、マイズロスはヒムリングの丘に拠る",
+        "ko": "형제들이 벨레리안드 북동부를 다스리고, 마에드로스는 힘링언덕에 자리 잡는다",
+        "pt": "Os irmãos governam o nordeste de Beleriand, com Maedhros na colina de Himring",
+        "ru": "Братья правят на северо-востоке Белерианда, Маэдрос — на холме Химринг",
+        "tr": "Kardeşler Beleriand'ın kuzeydoğusuna hükmeder; Maedhros Himring Tepesi'nde oturur",
+        "zh": "兄弟几人统治贝烈瑞安德东北部，迈兹洛斯驻守希姆凛山"
+      }
+    },
+    {
+      "text": {
+        "en": "Celegorm, Caranthir and Curufin fall in the brothers' attack on the Elves of Doriath",
+        "de": "Celegorm, Caranthir und Curufin fallen beim Angriff der Brüder auf die Elben von Doriath",
+        "es": "Celegorm, Caranthir y Curufin caen en el ataque de los hermanos a los Elfos de Doriath",
+        "fr": "Celegorm, Caranthir et Curufin tombent lors de l'attaque des frères contre les Elfes de Doriath",
+        "it": "Celegorm, Caranthir e Curufin cadono nell'attacco dei fratelli agli Elfi del Doriath",
+        "ja": "兄弟がドリアスのエルフを襲い、ケレゴルム、カランシア、クルフィンが討ち死にする",
+        "ko": "형제들이 도리아스의 요정들을 공격하다 켈레고름, 카란시르, 쿠루핀이 전사한다",
+        "pt": "Celegorm, Caranthir e Curufin tombam no ataque dos irmãos aos elfos de Doriath",
+        "ru": "Келегорм, Карантир и Куруфин гибнут, когда братья нападают на эльфов Дориата",
+        "tr": "Kardeşler Doriath elflerine saldırır; Celegorm, Caranthir ve Curufin bu saldırıda ölür",
+        "zh": "众兄弟进攻多瑞亚斯的精灵，凯勒巩、卡兰希尔和库茹芬战死"
+      }
+    },
+    {
+      "text": {
+        "en": "Amrod and Amras die in the assault on Elwing's people at the Mouths of Sirion",
+        "de": "Amrod und Amras fallen beim Überfall auf Elwings Volk an den Mündungen des Sirion",
+        "es": "Amrod y Amras mueren en el asalto al pueblo de Elwing en las Bocas del Sirion",
+        "fr": "Amrod et Amras meurent dans l'assaut contre le peuple d'Elwing aux Bouches du Sirion",
+        "it": "Amrod e Amras muoiono nell'assalto alla gente di Elwing alle Bocche del Sirion",
+        "ja": "シリオンの河口に住むエルウィングの民への襲撃で、アムロドとアムラスが命を落とす",
+        "ko": "시리온강 하구에 사는 엘윙의 백성을 습격하다 암로드와 암라스가 죽는다",
+        "pt": "Amrod e Amras morrem no ataque ao povo de Elwing nas Fozes do Sirion",
+        "ru": "Амрод и Амрас гибнут при нападении на народ Эльвинг в устьях Сириона",
+        "tr": "Amrod ile Amras, Sirion Ağızları'nda Elwing'in halkına düzenlenen saldırıda ölür",
+        "zh": "众兄弟袭击西瑞安河口的埃尔汶族人，阿姆罗德和阿姆拉斯丧生"
+      }
+    },
+    {
+      "text": {
+        "en": "Maedhros and Maglor seize the last two Silmarils, and the jewels burn their hands",
+        "de": "Maedhros und Maglor bringen die letzten beiden Silmaril an sich, und die Juwelen verbrennen ihnen die Hände",
+        "es": "Maedhros y Maglor se apoderan de los dos últimos Silmarils, y las joyas les queman las manos",
+        "fr": "Maedhros et Maglor s'emparent des deux derniers Silmarils, et les joyaux leur brûlent les mains",
+        "it": "Maedhros e Maglor s'impadroniscono degli ultimi due Silmaril, ma i gioielli bruciano loro le mani",
+        "ja": "マイズロスとマグロールが最後に残る二つのシルマリルを奪うが、宝玉は二人の手を焼く",
+        "ko": "마에드로스와 마글로르가 마지막 남은 두 실마릴을 빼앗지만, 보석에 손이 타들어 간다",
+        "pt": "Maedhros e Maglor se apoderam das duas últimas Silmarils, e as joias lhes queimam as mãos",
+        "ru": "Маэдрос и Маглор захватывают два последних Сильмарилла, и камни обжигают им руки",
+        "tr": "Maedhros ile Maglor son iki Silmaril'i ele geçirir, ama mücevherler ellerini yakar",
+        "zh": "迈兹洛斯和玛格洛尔夺得最后两颗精灵宝钻，双手却被宝钻灼伤"
+      }
+    },
+    {
+      "text": {
+        "en": "Maedhros kills himself, and Maglor wanders alone along the shores of Middle-earth",
+        "de": "Maedhros nimmt sich das Leben, und Maglor wandert einsam an den Küsten Mittelerdes umher",
+        "es": "Maedhros se quita la vida, y Maglor vaga solo por las costas de la Tierra Media",
+        "fr": "Maedhros se donne la mort, et Maglor erre seul le long des rivages de la Terre du Milieu",
+        "it": "Maedhros si toglie la vita e Maglor vaga solo lungo le rive della Terra di Mezzo",
+        "ja": "マイズロスは自ら命を絶ち、マグロールは中つ国の岸辺を独りさすらう",
+        "ko": "마에드로스는 스스로 목숨을 끊고, 마글로르는 가운데땅 바닷가를 홀로 떠돈다",
+        "pt": "Maedhros se mata, e Maglor vagueia sozinho pelas praias da Terra-média",
+        "ru": "Маэдрос лишает себя жизни, а Маглор в одиночестве скитается по берегам Средиземья",
+        "tr": "Maedhros canına kıyar, Maglor ise Orta Dünya kıyılarında tek başına dolaşır",
+        "zh": "迈兹洛斯自尽，玛格洛尔独自在中洲的海岸边流浪"
+      }
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "sentence": {
+    "en": "Strong enough to swing a siege ram yet turned to stone by daylight, trolls fought for Morgoth and Sauron, and three of them once argued over supper until sunrise.",
+    "de": "Trolle konnten einen Rammbock schwingen und wurden doch im Tageslicht zu Stein; sie kämpften für Morgoth und Sauron, und drei von ihnen stritten einst bis zum Sonnenaufgang ums Abendessen.",
+    "es": "Los trolls podían blandir un ariete de asedio, pero la luz del día los volvía de piedra; lucharon por Morgoth y por Sauron, y tres de ellos riñeron una vez por la cena hasta que salió el sol.",
+    "fr": "Assez forts pour manier un bélier de siège, mais changés en pierre par le jour, les Trolls se battirent pour Morgoth et Sauron ; une nuit, trois d'entre eux débattirent du souper jusqu'à l'aube.",
+    "it": "Tanto forti da manovrare un ariete d'assedio, eppure pietrificati dalla luce del giorno, i Troll combatterono per Morgoth e Sauron, e una volta tre di loro litigarono per la cena fino all'alba.",
+    "ja": "破城槌を振るう怪力を持ちながら日の光で石と化すトロルは、モルゴスとサウロンのために戦ったが、なかには夕食をめぐって日の出まで言い争った三人組もいた。",
+    "ko": "공성추를 휘두를 만큼 힘세지만 햇빛을 받으면 돌이 되는 트롤은 모르고스와 사우론을 위해 싸웠고, 그중 셋은 저녁거리를 두고 다투다 해돋이를 맞은 적도 있다.",
+    "pt": "Fortes o bastante para manejar um aríete, mas transformados em pedra pela luz do dia, os trolls lutaram por Morgoth e Sauron, e três deles certa vez discutiram sobre o jantar até o sol nascer.",
+    "ru": "Тролли, способные раскачать осадный таран, но каменеющие при свете дня, сражались за Моргота и Саурона, а трое из них однажды проспорили об ужине до самого рассвета.",
+    "tr": "Koçbaşı savuracak kadar güçlü ama gün ışığında taşa dönen troller, Morgoth ve Sauron için savaştı; içlerinden üçü ise bir keresinde akşam yemeği yüzünden gün doğana dek tartıştı.",
+    "zh": "食人妖力大无穷，挥得动攻城巨槌，见了日光却会变成石头；它们先后为魔苟斯和索隆作战，还有三个曾为一顿晚饭争吵到日出。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Turning to stone in daylight",
+        "de": "Versteinerung bei Tageslicht",
+        "es": "Volverse de piedra a la luz del día",
+        "fr": "Pétrification à la lumière du jour",
+        "it": "Diventare pietra alla luce del giorno",
+        "ja": "日光を浴びると石になること",
+        "ko": "햇빛을 받으면 돌로 변함",
+        "pt": "Virar pedra à luz do dia",
+        "ru": "Превращение в камень при свете дня",
+        "tr": "Gün ışığında taşa dönüşmek",
+        "zh": "遇日光化为石头"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Made in mockery of Ents, says Treebeard",
+        "de": "Laut Baumbart Spottbilder der Ents",
+        "es": "Burla de los Ents, según Bárbol",
+        "fr": "Parodie des Ents, selon Sylvebarbe",
+        "it": "Per Barbalbero, creati a beffa degli Ent",
+        "ja": "エントに似せた紛い物（木の鬚の談）",
+        "ko": "엔트를 조롱한 모조품(나무수염 설)",
+        "pt": "Arremedo dos Ents, segundo Barbárvore",
+        "ru": "По словам Древоборода, пародия на энтов",
+        "tr": "Ağaçsakal'a göre entlerin alaycı taklidi",
+        "zh": "据树须说，为嘲弄恩特而仿造"
+      },
+      "wiki": "ents"
+    },
+    {
+      "label": "serves",
+      "text": {
+        "en": "Morgoth, later Sauron",
+        "de": "Morgoth, später Sauron",
+        "es": "Morgoth; más tarde, Sauron",
+        "fr": "Morgoth, puis Sauron",
+        "it": "Morgoth, poi Sauron",
+        "ja": "モルゴス、のちにサウロン",
+        "ko": "모르고스, 이후 사우론",
+        "pt": "Morgoth; depois, Sauron",
+        "ru": "Моргот, позже Саурон",
+        "tr": "Morgoth, sonra Sauron",
+        "zh": "魔苟斯，后为索隆"
+      },
+      "wiki": "sauron"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The Ettenmoors, north of Rivendell",
+        "de": "Ettenöden, nördlich von Bruchtal",
+        "es": "Landas de Etten, al norte de Rivendel",
+        "fr": "Landes d'Etten, au nord de Fondcombe",
+        "it": "Erenbrulli, a nord di Gran Burrone",
+        "ja": "裂け谷の北のエテン高地",
+        "ko": "깊은골 북쪽의 에튼황야",
+        "pt": "Charneca Etten, ao norte de Valfenda",
+        "ru": "Эттенское нагорье севернее Ривенделла",
+        "tr": "Ayrıkvadi'nin kuzeyindeki Etten Kırları",
+        "zh": "幽谷以北的埃滕荒原"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Torog in Sindarin, olog in Black Speech",
+        "de": "Sindarin torog, Schwarze Sprache olog",
+        "es": "Torog en sindarin, olog en Lengua Negra",
+        "fr": "Torog (sindarin), olog (Noir Parler)",
+        "it": "Torog (Sindarin), olog (Linguaggio Nero)",
+        "ja": "シンダール語でトログ、暗黒語でオログ",
+        "ko": "토로그(신다린), 올로그(암흑어)",
+        "pt": "Torog em sindarin, olog na Língua Negra",
+        "ru": "Торог (синдарин), олог (Чёрное наречие)",
+        "tr": "Torog (Sindarin), olog (Kara Lisan)",
+        "zh": "托洛格（辛达语）、奥洛格（黑语）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Húrin hews at Gothmog's troll-guard in the Battle of Unnumbered Tears until his axe is ruined",
+        "de": "In der Schlacht der Ungezählten Tränen schlägt Húrin auf Gothmogs Trollwache ein, bis seine Axt zerstört ist",
+        "es": "En la Batalla de las Lágrimas Innumerables, Húrin destroza su hacha contra la guardia de trolls de Gothmog",
+        "fr": "À la Bataille des Larmes Innombrables, Húrin ruine sa hache à tailler dans la garde de Trolls de Gothmog",
+        "it": "Nella Battaglia delle Innumerevoli Lacrime Húrin falcia i Troll di guardia a Gothmog fino a rovinare l'ascia",
+        "ja": "涙尽きざる合戦で、フーリンがゴスモグのトロル護衛隊を斧が使い物にならなくなるまで斬りまくる",
+        "ko": "후린이 한없는 눈물의 전투에서 도끼가 망가질 때까지 고스모그의 트롤 호위대를 베어 넘긴다",
+        "pt": "Húrin golpeia a guarda de trolls de Gothmog na Batalha das Lágrimas Incontáveis até inutilizar o machado",
+        "ru": "В Битве Бессчётных Слёз Хурин рубит троллей-стражей Готмога, пока его топор не приходит в негодность",
+        "tr": "Húrin, Sayısız Gözyaşı Savaşı'nda baltası kullanılmaz olana dek Gothmog'un trol muhafızlarını biçer",
+        "zh": "泪雨之战中，胡林挥斧猛砍勾斯魔格的食人妖护卫，直至战斧损毁"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron teaches the dull trolls what little they can grasp and sharpens their wits with malice",
+        "de": "Sauron lehrt die dumpfen Trolle das wenige, das sie begreifen, und schärft ihren Verstand mit Bosheit",
+        "es": "Sauron enseña a los torpes trolls lo poco que pueden aprender y les aguza el ingenio con maldad",
+        "fr": "Sauron enseigne aux Trolls obtus le peu qu'ils peuvent saisir et aiguise leur esprit par la méchanceté",
+        "it": "Sauron insegna agli ottusi Troll il poco che riescono a capire e ne aguzza l'ingegno con la malvagità",
+        "ja": "サウロンが愚鈍なトロルに覚えられるだけのわずかなことを教え、悪意でその知恵を研ぎ澄ます",
+        "ko": "사우론이 우둔한 트롤들에게 알아들을 만한 몇 가지를 가르치고 악의로 그 꾀를 벼린다",
+        "pt": "Sauron ensina aos trolls obtusos o pouco que conseguem aprender e lhes aguça a mente com maldade",
+        "ru": "Саурон учит тупых троллей тому немногому, что они способны усвоить, и оттачивает их ум злобой",
+        "tr": "Sauron, kalın kafalı trollere kavrayabildikleri pek az şeyi öğretir, akıllarını kötülükle biler",
+        "zh": "索隆将愚钝的食人妖所能领会的一点东西教给它们，又以恶意磨利它们的头脑"
+      }
+    },
+    {
+      "when": "TA 2930",
+      "text": {
+        "en": "Hill-trolls kill Arador, chieftain of the Dúnedain and grandfather of Aragorn, in the Coldfells",
+        "de": "Hügeltrolle töten Arador, Stammesführer der Dúnedain und Großvater Aragorns, in den Kaltfelsen",
+        "es": "Unos trolls de las colinas matan en las Landas Frías a Arador, Capitán de los Dúnedain y abuelo de Aragorn",
+        "fr": "Des Trolls des collines tuent Arador, Chef des Dúnedain et grand-père d'Aragorn, dans les Hauteurs Froides",
+        "it": "I Troll di Collina uccidono Arador, Capo dei Dúnedain e nonno di Aragorn, nei Colli Freddi",
+        "ja": "丘トロルが寒冷高地で、ドゥーネダインの族長でアラゴルンの祖父であるアラドールを殺す",
+        "ko": "차가운고원에서 언덕트롤이 두네다인의 족장이자 아라고른의 할아버지인 아라도르를 죽인다",
+        "pt": "Trolls das colinas matam Arador, Chefe dos Dúnedain e avô de Aragorn, nas Colinas Frias",
+        "ru": "Тролли с холмов убивают на Холодных взгорьях Арадора, вождя дунэдайн и деда Арагорна",
+        "tr": "Tepe trolleri, Dúnedain Reisi ve Aragorn'un dedesi Arador'u Soğuk Bayırlar'da öldürür",
+        "zh": "山丘食人妖在寒岭杀死杜内丹人的族长、阿拉贡的祖父阿拉多"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gandalf keeps the trolls William, Bert and Tom quarrelling until the sunrise turns them to stone",
+        "de": "Gandalf hält die Trolle William, Bert und Tom am Streiten, bis die aufgehende Sonne sie zu Stein macht",
+        "es": "Gandalf hace que los trolls Guille, Berto y Tom sigan riñendo hasta que el amanecer los vuelve de piedra",
+        "fr": "Gandalf entretient la querelle des Trolls William, Bert et Tom jusqu'à ce que l'aube les change en pierre",
+        "it": "Gandalf fa litigare i Troll Guglielmo, Berto e Tom finché il sorgere del sole li muta in pietra",
+        "ja": "ガンダルフがトロルのウィリアム、バート、トムに口論を続けさせ、朝日が三人を石に変える",
+        "ko": "간달프가 부추긴 말다툼에 정신이 팔린 트롤 윌리엄, 버트, 톰이 해가 뜨자 돌로 변한다",
+        "pt": "Gandalf mantém os trolls William, Bert e Tom discutindo até que o nascer do sol os transforme em pedra",
+        "ru": "Гэндальф не даёт троллям Уильяму, Берту и Тому кончить спор, пока восход не обращает их в камень",
+        "tr": "Gandalf; William, Bert ve Tom adlı trolleri, doğan güneş onları taşa çevirene dek kavga ettirir",
+        "zh": "甘道夫引得食人妖威廉、伯特和汤姆争吵不休，直到日出将它们变成石头"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Frodo stabs a cave-troll's foot with Sting at the door of Balin's tomb in Moria",
+        "de": "Frodo stößt einem Höhlentroll an der Tür zu Balins Grab in Moria sein Schwert Stich in den Fuß",
+        "es": "Frodo clava a Dardo en el pie de un troll de las cavernas a la puerta de la tumba de Balin, en Moria",
+        "fr": "Frodon plante Dard dans le pied d'un Troll des cavernes à la porte de la Tombe de Balin, en Moria",
+        "it": "Frodo trafigge con Pungolo il piede di un Troll di Caverna alla porta della Tomba di Balin a Moria",
+        "ja": "モリアのバーリンの墓がある部屋の戸口で、フロドが洞窟トロルの足をつらぬき丸で刺す",
+        "ko": "프로도가 모리아에 있는 발린의 무덤 문간에서 스팅으로 동굴트롤의 발을 찌른다",
+        "pt": "Frodo crava Ferroada no pé de um troll das cavernas à porta do Túmulo de Balin, em Moria",
+        "ru": "Фродо вонзает Жало в ступню пещерного тролля у дверей гробницы Балина в Мории",
+        "tr": "Frodo, Moria'da Balin'in Mezarı'nın kapısında Sting'i bir mağara trolünün ayağına saplar",
+        "zh": "在墨瑞亚的巴林之墓门口，弗罗多用刺叮剑刺中一个洞穴食人妖的脚"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Mountain-trolls swing the great ram Grond against the gate of Minas Tirith",
+        "de": "Bergtrolle schwingen den großen Rammbock Grond gegen das Tor von Minas Tirith",
+        "es": "Unos trolls de las montañas descargan el gran ariete Grond contra la puerta de Minas Tirith",
+        "fr": "Des Trolls des montagnes lancent le grand bélier Grond contre la porte de Minas Tirith",
+        "it": "I Troll di Montagna fanno oscillare il grande ariete Grond contro il cancello di Minas Tirith",
+        "ja": "山トロルが大破城槌グロンドを振るい、ミナス・ティリスの城門を打つ",
+        "ko": "산악트롤들이 거대한 공성추 그론드로 미나스 티리스의 성문을 들이친다",
+        "pt": "Trolls das montanhas brandem o grande aríete Grond contra o portão de Minas Tirith",
+        "ru": "Горные тролли бьют в ворота Минас Тирита огромным тараном Гронд",
+        "tr": "Dağ trolleri, dev koçbaşı Grond'u Minas Tirith'in kapısına savurur",
+        "zh": "高山食人妖挥动巨槌格龙得，撞击米那斯提力斯的城门"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin kills a troll-chief at the Black Gate and is buried beneath its body",
+        "de": "Pippin tötet am Schwarzen Tor einen Trollhäuptling und wird unter dessen Leib begraben",
+        "es": "Pippin mata a un jefe troll ante la Puerta Negra y queda sepultado bajo su cuerpo",
+        "fr": "Pippin tue un chef troll à la Porte Noire et se retrouve enseveli sous son corps",
+        "it": "Pipino uccide un capo dei Troll al Cancello Nero e resta sepolto sotto il suo corpo",
+        "ja": "ピピンが黒門でトロルの首領を倒し、その巨体の下敷きになる",
+        "ko": "피핀이 암흑의 성문에서 트롤 대장을 죽이고 그 시체 밑에 깔린다",
+        "pt": "Pippin mata um chefe troll diante do Portão Negro e fica soterrado sob o corpo dele",
+        "ru": "Пиппин убивает вожака троллей у Чёрных врат и оказывается погребён под его тушей",
+        "tr": "Pippin, Kara Kapı'da bir trol reisini öldürür ve cesedinin altında kalır",
+        "zh": "皮平在黑门前杀死一个食人妖头领，被压在它的尸身之下"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The One Ring is destroyed, and Sauron's trolls run about in blind confusion",
+        "de": "Der Eine Ring wird vernichtet, und Saurons Trolle irren in blinder Verwirrung umher",
+        "es": "El Anillo Único es destruido, y los trolls de Sauron corren de un lado a otro, ciegos y desconcertados",
+        "fr": "L'Anneau Unique est détruit, et les Trolls de Sauron courent en tous sens dans un aveugle désarroi",
+        "it": "L'Unico Anello è distrutto e i Troll di Sauron corrono qua e là, ciechi e smarriti",
+        "ja": "一つの指輪が滅び、サウロンのトロルは訳もわからず右往左往する",
+        "ko": "절대반지가 파괴되자 사우론의 트롤들이 갈피를 잃고 이리저리 뛰어다닌다",
+        "pt": "O Um Anel é destruído, e os trolls de Sauron correm às cegas, desnorteados",
+        "ru": "Кольцо Всевластья уничтожено, и тролли Саурона мечутся в слепом смятении",
+        "tr": "Tek Yüzük yok edilir, Sauron'un trolleri şaşkına dönüp körlemesine sağa sola koşuşur",
+        "zh": "至尊戒被毁，索隆的食人妖茫然失措，四处乱窜"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "boromir",
+      "occasion": {
+        "en": "to the Fellowship in Balin's tomb in Moria",
+        "de": "zur Gemeinschaft, an Balins Grab in Moria",
+        "es": "a la Comunidad, en la tumba de Balin, en Moria",
+        "fr": "à la Communauté, dans la Tombe de Balin, en Moria",
+        "it": "alla Compagnia, nella Tomba di Balin a Moria",
+        "ja": "モリアのバーリンの墓で、旅の仲間に",
+        "ko": "모리아에 있는 발린의 무덤에서 원정대에게",
+        "pt": "à Sociedade, no Túmulo de Balin, em Moria",
+        "ru": "обращаясь к Братству, в гробнице Балина в Мории",
+        "tr": "Kardeşlik'e, Moria'da Balin'in Mezarı'nda",
+        "zh": "在墨瑞亚的巴林之墓对魔戒同盟众人说"
+      }
+    }
+  ]
+}

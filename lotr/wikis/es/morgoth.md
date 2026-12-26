@@ -1,4 +1,4 @@
-![](morgoth/1.jpg)
+![Morgoth, de armadura negra, con los tres Silmarils brillando en su corona](morgoth/1.jpg)
 
 > *"Morirán sin esperanza, maldiciendo la vida y la muerte."*
 >> \- Morgoth, a Húrin en Los hijos de Húrin

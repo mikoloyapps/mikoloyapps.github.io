@@ -1,4 +1,4 @@
-![](oneRing/1.jpg)
+![L'Unico Anello al dito corazzato di Sauron, con l'iscrizione che riluce (film)](oneRing/1.jpg)
 
 > *"Un Anello per domarli, Un Anello per trovarli"*
 >> \- Gandalf, mentre traduce l'iscrizione per Frodo a Casa Baggins, ne La Compagnia dell'Anello
@@ -12,7 +12,7 @@
 
 ## **Forgiatura**
 
-![](mordor/4.jpg)
+![Barad-dûr con l'Occhio di Sauron accanto a Monte Fato in eruzione (film)](mordor/4.jpg)
 
 #### Il Monte Fato e la Torre Oscura, dove l'Anello fu creato e distrutto (film)
 

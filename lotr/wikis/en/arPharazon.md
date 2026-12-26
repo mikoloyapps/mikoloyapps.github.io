@@ -1,4 +1,4 @@
-![](arPharazon/1.jpg)
+![Pharazôn over a glowing palantír (series)](arPharazon/1.jpg)
 
 > *"But great kings do not brook denials, but take what is their due."*
 >> \- Sauron, to Ar-Pharazôn in Númenor, in The Silmarillion

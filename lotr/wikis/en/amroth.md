@@ -1,4 +1,4 @@
-![](amroth/1.jpg)
+![Amroth and Nimrodel together at a carved balustrade](amroth/1.jpg)
 
 <53>**Amroth** was an Elven king of Lothlórien.
 
@@ -27,7 +27,7 @@
 
 <53>However, they somehow became separated on their journey. Amroth looked for Nimrodel, but his search was unsuccessful, so he continued south towards the Sundering Seas.
 
-![](amroth/0.jpg)
+![Amroth waits for Nimrodel on the shore beneath the stars](amroth/0.jpg)
 
 ## Fate
 

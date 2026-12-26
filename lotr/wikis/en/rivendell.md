@@ -1,4 +1,4 @@
-![](rivendell/1.jpg)
+![The Fellowship sets out from Rivendell across the stone bridge (film)](rivendell/1.jpg)
 
 > *"Merely to be there was a cure for weariness, fear, and sadness."*
 >> \- The narrator, on the house of Elrond, in The Fellowship of the Ring

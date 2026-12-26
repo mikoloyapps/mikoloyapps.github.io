@@ -1,4 +1,4 @@
-![](rivendell/1.jpg)
+![A Sociedade parte de Valfenda pela ponte de pedra (filme)](rivendell/1.jpg)
 
 > *"Simplesmente estar ali era uma cura para o cansaço, o medo e a tristeza."*
 >> \- O narrador, sobre a casa de Elrond, em A Sociedade do Anel

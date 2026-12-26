@@ -1,4 +1,4 @@
-![](argonath/1.jpg)
+![Os três barcos da Sociedade se aproximam dos Argonath no Anduin (filme)](argonath/1.jpg)
 
 > *"Vejam os Argonath, os Pilares dos Reis!"*
 >> \- Aragorn, para a Sociedade no Anduin, em A Sociedade do Anel

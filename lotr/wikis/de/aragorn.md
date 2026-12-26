@@ -1,4 +1,4 @@
-![](aragorn/1.jpg)
+![Aragorn mit gezogenem Schwert in der Schlacht um die Hornburg (Film)](aragorn/1.jpg)
 
 > *„Ich bin Aragorn, Arathorns Sohn, und werde Elessar genannt, der Elbenstein, Dúnadan, der Erbe Isildurs, des Sohnes Elendils, aus Gondor. Hier ist das Schwert, das zerbrochen war und neu geschmiedet ist!“*
 >> \- Aragorn im Gespräch mit Éomer in *Die zwei Türme*
@@ -35,19 +35,19 @@
 
 <53>Im Jahr 2956 begegnete Aragorn Gandalf dem Grauen, und sie wurden enge Freunde. Auf Gandalfs Rat hin begannen Aragorn und die Waldläufer, ein kleines Land namens Auenland zu bewachen, in dem die kleinwüchsigen, Ackerbau treibenden Hobbits lebten, und bei den Völkern gleich außerhalb der Grenzen des Auenlandes wurde er als Streicher bekannt.
 
-![](aragorn/25.jpg)
+![König Elessar und Arwen, bei seiner Krönung wieder vereint (Film)](aragorn/25.jpg)
 
 <53>Von 2957 D. Z. bis 2980 D. Z. unternahm Aragorn große Reisen und diente in den Heeren von König Thengel von Rohan und Truchsess Ecthelion II. von Gondor. Viele seiner Aufgaben trugen dazu bei, die Moral im Westen zu stärken und der wachsenden Bedrohung durch Sauron und seine Verbündeten entgegenzuwirken, und er sammelte unschätzbare Erfahrungen, die er später im Ringkrieg nutzen sollte. Aragorn diente diesen Herren unerkannt, und in Gondor und Rohan trug er in jener Zeit den Namen Thorongil („Adler des Sterns“). Mit einem kleinen Geschwader aus Gondor führte er 2980 einen Angriff auf die seit langem bestehende Corsarenstadt Umbar an, verbrannte viele Schiffe der Corsaren und bezwang im Kampf auf den Kais eigenhändig den Befehlshaber des Hafens. Nach dem Sieg in Umbar verließ „Thorongil“ Gondor und zog, zur Bestürzung seiner Männer, gen Osten.
 
 <53>Später im Jahr 2980 besuchte er Lothlórien und traf dort abermals auf Arwen. Er gab ihr das Erbstück seines Hauses, Barahirs Ring, und auf dem Hügel Cerin Amroth versprach Arwen ihm die Ehe; damit entsagte sie ihrer elbischen Abstammung und nahm die Gabe an die Menschen an: den Tod.
 
-![](aragorn/24.jpg)
+![Aragorn und Arwen in einem zärtlichen Moment, Stirn an Stirn (Film)](aragorn/24.jpg)
 
 <53>Elrond verweigerte Aragorn die Erlaubnis, seine Tochter zu heiraten, bis sein Ziehsohn König „beider“ Reiche sein würde, Gondors und Arnors. Wie Elrond und Aragorn wussten, würde Arwen für die Ehe mit einem Sterblichen die Sterblichkeit wählen müssen und damit den unsterblichen Elrond seiner Tochter berauben, solange die Welt bestand. Elrond war auch um Arwens eigenes Glück besorgt, denn er fürchtete, der Tod (ihr eigener und der ihres Geliebten) könnte ihr am Ende zu schwer zu ertragen sein.
 
 <53>Vor den eigentlichen Ereignissen des „Herrn der Ringe“ reiste Aragorn weit durch Mittelerde. Er betrat die Zwergenminen von Moria durch das Osttor von Moria, verließ sie aber auf demselben Weg wieder. Er reiste auch nach Harad, wo (in seinen eigenen Worten) „die Sterne fremd sind“. Tolkien gibt weder an, wann diese Reisen stattfanden, noch, was während Aragorns Aufenthalten geschah.
 
-![](aragorn/26.jpg)
+![König Elessar und Arwen vor dem Volk von Gondor (Film)](aragorn/26.jpg)
 
 <53>Im Jahr 3001 D. Z. schöpfte Gandalf Verdacht, was die Herkunft des Ringes betraf, der dem Hobbit Bilbo Beutlin gehörte und sich später als der Eine Ring erwies, der Schlüssel zur Macht des Dunklen Herrschers Sauron. Aragorn ließ das Auenland von Waldläufern bewachen und ging auf Gandalfs Bitte nach Rhovanion, um Gollum zu suchen, der den Ring einst besessen hatte. Er fing das Geschöpf in den Totensümpfen nahe Mordor und brachte es als Gefangenen in Thranduils Hallen im Düsterwald, wo Gandalf es verhörte. Gollum entkam jedoch einige Zeit später mit Hilfe von Saurons Orks.
 
@@ -64,7 +64,7 @@
 
 <53>Aragorn kehrte im Frühjahr 3018 D. Z. mit Gandalf zurück, begab sich dann auf eine eigene Reise und konnte nicht helfen, als Gandalf entdeckte, dass die Nazgûl im Auenland nach Frodo und dem Ring suchten. Nachdem Frodo Hobbingen verlassen hatte, teilte Gildor Inglorion Aragorn mit, dass die Neun nach ihm suchten und Gandalf verschollen war. Aragorn beobachtete weiterhin die Große Oststraße, bis Tom Bombadil und die vier Hobbits von den Hügelgräberhöhen kamen. Er folgte ihnen nach Bree und begegnete Frodo im Gasthaus Zum Tänzelnden Pony unter dem Namen „Streicher“, wie ihn die Menschen von Bree nannten. Die Hobbits misstrauten ihm anfangs, doch dann brachte Gerstenmann Butterblume einen Brief von Gandalf, der sie dazu bewog, ihm zu vertrauen. Aragorn war zu dieser Zeit 87 Jahre alt und kam damit für jemanden von königlicher númenórischer Abstammung allmählich in die besten Jahre.
 
-![](aragorn/23.jpg)
+![Aragorn und Arwen, einander ganz nah (Film)](aragorn/23.jpg)
 
 <53>Nach dem Überfall auf Bree führte Aragorn die Hobbits aus dem Breeland hinaus und durch die Mückenwassermoore. Von dort sah er aus der Ferne Gandalfs Kampf mit den Nazgûl auf der Wetterspitze. Als sie selbst zur Wetterspitze kamen, entdeckten sie, dass fünf der Nazgûl ihnen gefolgt waren, und bei dem späteren Angriff wehrte er die Ringgeister ab. Nachdem er versucht hatte, Frodo mit Athelas zu heilen, führte er die Hobbits durch die Einsamen Lande in Richtung der Trollhöhen. Sie trafen auf den Elbenfürsten Glorfindel, der sie zur Bruinenfurt führte. Als die Nazgûl sie einholten und Elrond eine Flut auslöste, entfachten Aragorn und die Hobbits ein Feuer und vertrieben die Nazgûl, die am Westufer zurückgeblieben waren. Anschließend begleitete er Frodo nach Bruchtal.
 
@@ -88,7 +88,7 @@
 
 ## Mit der Gemeinschaft
 
-![](aragorn/20.jpg)
+![Aragorn in seinem elbischen Umhang mit der Blattspange aus Lórien (Film)](aragorn/20.jpg)
 
 <53>Aragorn und Gandalf hatten ihre Reise nach Mordor wochenlang geplant. Er und Gandalf führten die Gemeinschaft am Nebelgebirge entlang nach Süden. Als sie nach Hulsten kamen, wurde Aragorn misstrauisch, weil kein Laut zu hören war, und entdeckte die Crebain, die das Land für Saruman auskundschafteten. Er überredete daraufhin Gandalf, es mit dem Pass über den Caradhras zu versuchen. Doch während sie noch weit unten am Berg waren, gerieten sie in ein ungewöhnlich heftiges Unwetter, das vielleicht Sauron herbeigeführt hatte, und wurden zum Rückzug gezwungen. Aragorn bahnte zusammen mit Boromir einen Weg durch den Schnee, damit die Gemeinschaft entkommen konnte.
 
@@ -133,11 +133,11 @@
 
 <53>Gemeinsam reisten Gandalf und die Drei Jäger nach Edoras, wo Gandalf Théoden von Sarumans Bann befreite und ihm half, die Rohirrim gegen Saruman zu sammeln. Aragorn verbündete sich mit Théoden und ritt mit dem Heer des Königs nach Helms Klamm.
 
-![](aragorn/19.jpg)
+![Aragorn zu Pferd an der Spitze des Heeres des Westens (Film)](aragorn/19.jpg)
 
 <53>Aragorn, Legolas und Gimli halfen dann dem Volk von Rohan in der Schlacht um die Hornburg, in der sie Sarumans Heer endgültig besiegten. Danach zog Aragorn mit Gandalf nach Isengart, das sie durch das Werk der Ents in Trümmern vorfanden. Zusammen mit Gandalf, Théoden, Éomer, Legolas und Gimli verhandelte Aragorn in einer letzten Unterredung mit Saruman. Saruman versuchte, Théoden seinem Willen zu beugen, und zunächst ließ sich der König beinahe umstimmen, doch dann wurde er wieder Herr seines Willens und weigerte sich, sich Saruman anzuschließen. Saruman versuchte auch Gandalf umzustimmen, scheiterte aber auch damit, und trotz allem bot Gandalf seinem Gegenüber die Möglichkeit der Vergebung an. Aus Stolz und um vor Sauron nicht als Abtrünniger dazustehen, weigerte sich Saruman zu bereuen, und so zerbrach Gandalf Sarumans Stab und verstieß ihn aus dem Orden der Zauberer und dem Weißen Rat. Nachdem Saruman davongekrochen war, warf Gríma Schlangenzunge den Palantír von Orthanc nach Gandalf, als dieser und die anderen gerade aufbrachen. Er verfehlte ihn jedoch, weil er sich nicht entscheiden konnte, ob er Saruman oder Gandalf mehr hasste, und so endeten die Schlacht um die Hornburg und die Schlacht um Isengart. Nachdem Pippin sich Sauron in dem Stein offenbart hatte, übergab Gandalf den Palantír Aragorn.
 
-![](aragorn/9.jpg)
+![Aragorn, Legolas und Gimli nachts vor einem bewaffneten Heer](aragorn/9.jpg)
 
 #### Nächtliche Schlacht um Helms Klamm
 
@@ -153,17 +153,17 @@
 
 <53>Aragorn, eine kleine Truppe von Waldläufern und ein großes Aufgebot an Männern und Soldaten aus den südlichen Gebieten fuhren daraufhin den Anduin hinauf nach Minas Tirith. Als sie in der Schlacht auf den Pelennor-Feldern eintrafen, entrollte Aragorn eine Standarte, die Arwen für ihn angefertigt hatte und die sowohl den Weißen Baum von Gondor als auch die juwelenbesetzte Krone und die sieben Sterne des Hauses Elendils zeigte. Mit Hilfe der südlichen Streitkräfte sammelten sich die Heere von Gondor und Rohan und besiegten Saurons Heer.
 
-![](aragorn/21.jpg)
+![Aragorn in der Wildnis, müde und wachsam (Film)](aragorn/21.jpg)
 
 <53>Der Truchsess Denethor II. erklärte, er werde sich keinem Nachkommen Isildurs beugen (Jahre zuvor hatte er in „Thorongil“ einen Rivalen um die Gunst seines Vaters gesehen und bald herausgefunden, wer dieser in Wahrheit war), und verbrannte sich während der Schlacht selbst, weil er am endgültigen Sieg verzweifelte. Aragorn heilte Faramir, Denethors letzten Erben, sowie Éowyn und Merry, die gemeinsam den Hexenkönig erschlagen hatten, und viele andere. Daraufhin erkannte Faramir ihn sofort als rechtmäßigen Thronerben an; mit seiner Demut und Selbstaufopferung gewann er die Herzen der Einwohner von Gondors Hauptstadt. Aragorns heilende Fähigkeiten waren für das Volk von Gondor zudem ein Zeichen dafür, wer sein wahrer König war; wie Ioreth sagte: „Die Hände des Königs sind die Hände eines Heilers. Und so war der rechtmäßige König stets zu erkennen.“ Das Volk jubelte ihm noch am selben Abend als König zu.
 
-![](aragorn/27.jpg)
+![König Elessar küsst Arwen bei seiner Krönung (Film)](aragorn/27.jpg)
 
 <53>Trotz seines unmittelbaren Erfolgs und seiner Beliebtheit und obwohl er mit dem Hissen des königlichen Banners Anspruch auf den Thron erhoben hatte, beschloss Aragorn jedoch, diesen Anspruch vorerst ruhen zu lassen. Er wusste, dass rivalisierende Thronanwärter oder Debatten über seine Legitimität nicht auszuschließen waren, wenn er seinen Anspruch mit Nachdruck verfolgte, und das hätte Gondor verhängnisvoll ablenken können, zu einer Zeit, da der Westen gegen Sauron geeint sein musste. Um Streit zu vermeiden, verließ er daher Minas Tirith, nachdem er in der folgenden Nacht vom 15. auf den 16. März Menschen geheilt hatte, und weigerte sich symbolisch, die Stadt wieder zu betreten, bis er am 1. Mai zum König gekrönt wurde.
 
 ## Heerführer des Westens
 
-![](aragorn/22.jpg)
+![Aragorn und Legolas in den Ebenen von Rohan (Film)](aragorn/22.jpg)
 
 <53>Aragorn führte daraufhin das Heer des Westens auf Gandalfs und Elronds Rat nach Mordor, um Saurons Aufmerksamkeit von Frodo und Sam abzulenken. Sie überquerten den Fluss Anduin, kamen nach Minas Morgul und steckten dort die Felder in Brand. Am Scheideweg ließen sie eine Wache zurück und begannen ihren Marsch nach Norden durch Ithilien, wobei Aragorn ein Scharmützel gegen einige Orks und Ostlinge gewann, die sie aus dem Hinterhalt zu überfallen versuchten. Dann erreichten sie die Wüste vor Mordor, und Aragorn erlaubte denen, die sich fürchteten, abzuziehen, um Cair Andros zurückzuerobern. Das Heer des Westens erreichte schließlich das Schwarze Tor, und Aragorn ritt zusammen mit Gandalf, Éomer, Imrahil, Pippin, Legolas und Gimli dorthin und forderte Sauron auf, herauszukommen. Er erlebte, wie Saurons Mund enthüllte, dass Sauron von Frodo und Sam wusste, und wie Gandalf Saurons Bedingungen zurückwies. Das Heer des Westens wurde daraufhin von Saurons Streitkräften eingekesselt, einem gewaltigen Heer von Orks und Menschen. Aragorn stellte das Heer des Westens auf zwei Schlackenhügeln zur Verteidigung auf, und die Schlacht am Schwarzen Tor begann.
 

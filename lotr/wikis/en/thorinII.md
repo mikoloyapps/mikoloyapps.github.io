@@ -1,4 +1,4 @@
-![](thorinII/1.jpg)
+![Thorin Oakenshield in his fur-collared coat amid driving snow (film)](thorinII/1.jpg)
 
 > *"If more of us valued food and cheer and song above hoarded gold, it would be a merrier world. But, sad or merry, I must leave it now. Farewell."*
 >> \- *The Hobbit*, The Return Journey
@@ -48,7 +48,7 @@
 
 ---
 
-![](thorinII/6.jpg)
+![Thorin holds a glowing golden stone to his breast](thorinII/6.jpg)
 
 <53>Thorin was smart, proud, brave, intelligent, vengeful, and a bit stubborn. He was sophisticated and noble, but tended to treat his allies as equals. He was respected by many throughout Middle-earth.
 

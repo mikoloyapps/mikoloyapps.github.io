@@ -1,4 +1,4 @@
-![](daeron/1.jpg)
+![El trovador Daeron toca la flauta, coronado de helechos y flores](daeron/1.jpg)
 
 <53>**Daeron** fue un elfo sindarin de Doriath, maestro de saber y trovador del rey Thingol. Debido a su amor por Lúthien, sentía celos de Beren Erchamion, y tuvo un papel clave en la traición por la que Thingol supo del amor de ambos.
 

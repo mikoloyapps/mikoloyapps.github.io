@@ -1,4 +1,4 @@
-![](khamul/1.jpg)
+![Khamûl zu Pferd, das Schwert gezogen, vor fackelheller Festung im Mondlicht](khamul/1.jpg)
 
 > *„Auenland ... Beutlin ...“*
 >> \- Khamûl, zu Bauer Maggot (Film)

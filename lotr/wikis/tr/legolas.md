@@ -1,4 +1,4 @@
-![](legolas/1.jpg)
+![Legolas savaşta yayını geriyor (film)](legolas/1.jpg)
 
 > *"Hayır, zaman asla durup beklemez; lakin değişim ve büyüme her şeyde ve her yerde aynı değildir. Elfler için dünya hareket eder, hem çok hızlı hem de çok yavaş hareket eder."*
 >> \- Legolas, Yüzük Kardeşliği'nde Frodo ile konuşurken

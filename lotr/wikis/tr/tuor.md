@@ -1,4 +1,4 @@
-![](tuor/1.jpg)
+![Ulmo, Vinyamar kıyısında Tuor'un önünde fırtınalı denizden yükselirken](tuor/1.jpg)
 
 > *"senden ve benden yeni bir yıldız doğacak"*
 >> \- Tuor'un babası Huor, Gondolin Kralı Turgon'a, Silmarillion'da

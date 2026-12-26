@@ -1,4 +1,4 @@
-![](mordor/4.jpg)
+![Barad-dûr com o Olho de Sauron junto à Montanha da Perdição em erupção (filme)](mordor/4.jpg)
 
 > *"Barad-dûr, Fortaleza de Sauron. Toda a esperança o abandonou."*
 >> \- O narrador, sobre a visão de Frodo em Amon Hen, em A Sociedade do Anel
@@ -73,7 +73,7 @@
 
 <53>No alto da fortaleza ficava a Janela do Olho, voltada para a porta da Montanha da Perdição. No livro, o Olho é o emblema de Sauron, usado por seus orcs, e também sua vontade perscrutadora. Frodo a sente em Amon Hen, quando põe o Anel e alguma coisa na torre desperta e se estende em sua direção. Sauron, por sua vez, tem um corpo. Gollum, que esteve diante dele, lembra que a Mão Negra tem apenas quatro dedos: o ferimento que Isildur lhe causou, portanto, nunca foi reparado.
 
-![](pippin/5.jpg)
+![Saruman estende a mão sobre a palantír, onde arde o Olho de Sauron (filme)](pippin/5.jpg)
 
 #### A palantír, por meio da qual Sauron falava de sua torre (filme)
 

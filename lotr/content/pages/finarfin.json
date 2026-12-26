@@ -1,0 +1,181 @@
+{
+  "sentence": {
+    "en": "Of Finwë's three sons, only Finarfin turned back from the road to Middle-earth, and he became King of the Ñoldor who stayed in Valinor.",
+    "de": "Von Finwes drei Söhnen kehrte nur Finarfin auf dem Weg nach Mittelerde um, und er wurde König der Noldor, die in Valinor geblieben waren.",
+    "es": "De los tres hijos varones de Finwë, solo Finarfin se volvió atrás en el camino a la Tierra Media, y llegó a ser Rey de los Noldor que permanecieron en Valinor.",
+    "fr": "Des trois fils de Finwë, seul Finarfin rebroussa chemin sur la route de la Terre du Milieu, et il devint Roi des Noldor restés en Valinor.",
+    "it": "Dei tre figli di Finwë, solo Finarfin tornò indietro dalla via per la Terra di Mezzo, e divenne Re dei Noldor rimasti a Valinor.",
+    "ja": "フィンウェの三人の息子のうちフィナルフィンだけが中つ国（なかつくに）への道半ばで引き返し、ヴァリノールに残ったノルドールの王となった。",
+    "ko": "핀웨의 세 아들 중 피나르핀만이 가운데땅으로 가던 길에서 돌아섰고, 발리노르에 남은 놀도르의 왕이 되었다.",
+    "pt": "Dos três filhos de Finwë, só Finarfin desistiu do caminho para a Terra-média e voltou, tornando-se Rei dos Noldor que ficaram em Valinor.",
+    "ru": "Из трёх сыновей Финвэ лишь Финарфин повернул назад с пути в Средиземье — и стал королём нолдор, оставшихся в Валиноре.",
+    "tr": "Finwë'nin üç oğlundan yalnızca Finarfin Orta Dünya yolundan geri döndü ve Valinor'da kalan Noldor'un kralı oldu.",
+    "zh": "芬威的三个儿子当中，唯有菲纳芬在前往中洲的途中折返，成为留在维林诺的诺多族之王。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of the Ñoldor in Aman",
+        "de": "König der Noldor in Aman",
+        "es": "Rey de los Noldor en Aman",
+        "fr": "Roi des Noldor en Aman",
+        "it": "Re dei Noldor in Aman",
+        "ja": "アマンのノルドールの王",
+        "ko": "아만의 놀도르 왕",
+        "pt": "Rei dos Noldor em Aman",
+        "ru": "Король нолдор в Амане",
+        "tr": "Aman'daki Noldor'un Kralı",
+        "zh": "阿门洲的诺多族之王"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Finwë and Indis of the Vanyar",
+        "de": "Finwe und Indis von den Vanyar",
+        "es": "Finwë e Indis de los Vanyar",
+        "fr": "Finwë et Indis des Vanyar",
+        "it": "Finwë e Indis dei Vanyar",
+        "ja": "フィンウェとヴァンヤールのインディス",
+        "ko": "핀웨와 바냐르 출신 인디스",
+        "pt": "Finwë e Indis, dos Vanyar",
+        "ru": "Финвэ и Индис из ваньяр",
+        "tr": "Finwë ve Vanyar'dan Indis",
+        "zh": "芬威与凡雅族的茵迪丝"
+      },
+      "wiki": "finwe"
+    },
+    {
+      "label": "spouse",
+      "wiki": "earwen"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Galadriel, Finrod and their brothers",
+        "de": "Galadriel, Finrod und ihre Brüder",
+        "es": "Galadriel, Finrod y sus hermanos",
+        "fr": "Galadriel, Finrod et leurs frères",
+        "it": "Galadriel, Finrod e i loro fratelli",
+        "ja": "ガラドリエル、フィンロドとその兄弟",
+        "ko": "갈라드리엘, 핀로드와 그 형제들",
+        "pt": "Galadriel, Finrod e seus irmãos",
+        "ru": "Галадриэль, Финрод и их братья",
+        "tr": "Galadriel, Finrod ve erkek kardeşleri",
+        "zh": "加拉德瑞尔、芬罗德及其兄弟"
+      },
+      "wiki": "houseOfFinarfin"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Golden hair, rare among the Ñoldor",
+        "de": "Goldenes Haar, selten unter den Noldor",
+        "es": "Cabello dorado, raro entre los Noldor",
+        "fr": "Cheveux d'or, rares chez les Noldor",
+        "it": "Capelli d'oro, rari fra i Noldor",
+        "ja": "ノルドールには珍しい金髪",
+        "ko": "놀도르에게 드문 금발",
+        "pt": "Cabelos dourados, raros entre os Noldor",
+        "ru": "Золотые волосы, редкие среди нолдор",
+        "tr": "Noldor'da ender görülen altın saçları",
+        "zh": "诺多族中罕见的金发"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "YT 1280",
+      "text": {
+        "en": "Finarfin marries Eärwen, the daughter of King Olwë of the Teleri",
+        "de": "Finarfin heiratet Earwen, die Tochter des Teleri-Königs Olwe",
+        "es": "Finarfin se casa con Eärwen, la hija del rey Olwë de los Teleri",
+        "fr": "Finarfin épouse Eärwen, la fille du roi Olwë des Teleri",
+        "it": "Finarfin sposa Eärwen, figlia di Olwë, re dei Teleri",
+        "ja": "フィナルフィンがテレリの王オルウェの娘エアルウェンと結婚する",
+        "ko": "피나르핀이 텔레리의 왕 올웨의 딸 에아르웬과 혼인한다",
+        "pt": "Finarfin casa-se com Eärwen, filha do Rei Olwë dos Teleri",
+        "ru": "Финарфин женится на Эарвен, дочери Ольвэ, короля телери",
+        "tr": "Finarfin, Teleri Kralı Olwë'nin kızı Eärwen'le evlenir",
+        "zh": "菲纳芬迎娶泰勒瑞族之王欧尔威的女儿埃雅玟"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin tries in vain to calm the Ñoldor after Fëanor's wrathful speech in Tirion",
+        "de": "Finarfin versucht vergeblich, die Noldor nach Feanors zorniger Rede in Tirion zu beruhigen",
+        "es": "Finarfin intenta en vano calmar a los Noldor tras el airado discurso de Fëanor en Tirion",
+        "fr": "Finarfin tente en vain d'apaiser les Noldor après le discours furieux de Fëanor à Tirion",
+        "it": "Finarfin tenta invano di placare i Noldor dopo il furente discorso di Fëanor a Tirion",
+        "ja": "ティリオンでのフェアノールの怒りの演説の後、フィナルフィンがノルドールを鎮めようとするが果たせない",
+        "ko": "티리온에서 페아노르가 분노에 찬 연설을 한 뒤, 피나르핀이 놀도르를 진정시키려 하나 실패한다",
+        "pt": "Finarfin tenta em vão acalmar os Noldor após o discurso irado de Fëanor em Tirion",
+        "ru": "Финарфин тщетно пытается успокоить нолдор после гневной речи Феанора в Тирионе",
+        "tr": "Fëanor'un Tirion'daki öfkeli konuşmasının ardından Finarfin, Noldor'u boş yere yatıştırmaya çalışır",
+        "zh": "费艾诺在提力安发表激愤的演说后，菲纳芬试图安抚诺多族，却徒劳无功"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin sets out for Middle-earth with his brothers despite his own warning",
+        "de": "Entgegen seiner eigenen Warnung bricht Finarfin mit seinen Brüdern nach Mittelerde auf",
+        "es": "Finarfin parte hacia la Tierra Media con sus hermanos pese a sus propias advertencias",
+        "fr": "Finarfin part pour la Terre du Milieu avec ses frères, malgré sa propre mise en garde",
+        "it": "Finarfin parte per la Terra di Mezzo con i fratelli, nonostante i suoi stessi ammonimenti",
+        "ja": "フィナルフィンが、自ら戒めたにもかかわらず、兄たちと共に中つ国へ旅立つ",
+        "ko": "피나르핀이 스스로 경고하고도 형들과 함께 가운데땅으로 길을 떠난다",
+        "pt": "Finarfin parte para a Terra-média com os irmãos, apesar de ele próprio ter advertido contra a viagem",
+        "ru": "Вопреки собственным предостережениям Финарфин отправляется с братьями в Средиземье",
+        "tr": "Finarfin, kendi uyarısına rağmen kardeşleriyle birlikte Orta Dünya'ya doğru yola çıkar",
+        "zh": "菲纳芬虽曾出言告诫，仍随两位兄长启程前往中洲"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin turns back when Mandos pronounces the Doom of the Ñoldor",
+        "de": "Finarfin kehrt um, als Mandos den Spruch der Noldor verkündet",
+        "es": "Finarfin se vuelve atrás cuando Mandos pronuncia el Hado de los Noldor",
+        "fr": "Finarfin fait demi-tour lorsque Mandos prononce le Sort des Noldor",
+        "it": "Finarfin torna indietro quando Mandos pronuncia la Sorte dei Noldor",
+        "ja": "マンドスがノルドールへの宣告を下し、フィナルフィンは引き返す",
+        "ko": "만도스가 놀도르의 심판을 선고하자 피나르핀이 발길을 돌린다",
+        "pt": "Finarfin volta atrás quando Mandos pronuncia a Condenação dos Noldor",
+        "ru": "Финарфин поворачивает назад, когда Мандос изрекает Приговор нолдор",
+        "tr": "Mandos, Noldor'un Yazgısı'nı bildirince Finarfin geri döner",
+        "zh": "曼督斯宣告诺多族的判决，菲纳芬就此折返"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar pardon Finarfin, and he becomes King of the Ñoldor left in Aman",
+        "de": "Die Valar verzeihen Finarfin, und er wird König der in Aman verbliebenen Noldor",
+        "es": "Los Valar perdonan a Finarfin, que se convierte en Rey de los Noldor que quedan en Aman",
+        "fr": "Les Valar pardonnent à Finarfin, qui devient Roi des Noldor demeurés en Aman",
+        "it": "I Valar perdonano Finarfin, che diviene Re dei Noldor rimasti in Aman",
+        "ja": "ヴァラールに赦されたフィナルフィンが、アマンに残るノルドールの王となる",
+        "ko": "발라들이 피나르핀을 용서하고, 그는 아만에 남은 놀도르의 왕이 된다",
+        "pt": "Os Valar perdoam Finarfin, e ele se torna Rei dos Noldor que restaram em Aman",
+        "ru": "Валар прощают Финарфина, и он становится королём нолдор, оставшихся в Амане",
+        "tr": "Valar, Finarfin'i bağışlar ve Finarfin, Aman'da kalan Noldor'un kralı olur",
+        "zh": "维拉赦免菲纳芬，他成为留在阿门洲的诺多族之王"
+      }
+    },
+    {
+      "text": {
+        "en": "Finarfin leads the Ñoldor of Aman to the War of Wrath",
+        "de": "Finarfin führt die Noldor von Aman in den Krieg des Zorns",
+        "es": "Finarfin conduce a los Noldor de Aman a la Guerra de la Cólera",
+        "fr": "Finarfin mène les Noldor d'Aman à la Guerre de la Colère",
+        "it": "Finarfin guida i Noldor di Aman nella Guerra d'Ira",
+        "ja": "フィナルフィンがアマンのノルドールを率いて怒りの戦いに赴く",
+        "ko": "피나르핀이 아만의 놀도르를 이끌고 분노의 전쟁에 나선다",
+        "pt": "Finarfin conduz os Noldor de Aman à Guerra da Ira",
+        "ru": "Финарфин ведёт нолдор Амана на Войну Гнева",
+        "tr": "Finarfin, Aman'daki Noldor'u Gazap Savaşı'na götürür",
+        "zh": "菲纳芬率领阿门洲的诺多族参加愤怒之战"
+      }
+    }
+  ]
+}

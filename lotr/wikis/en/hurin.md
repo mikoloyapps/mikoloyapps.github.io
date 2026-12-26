@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![Húrin in the stone chair on Thangorodrim, captive of Morgoth](turinTurambar/2.jpg)
 
 > *"Aurë entuluva! Day shall come again!"*
 >> \- Húrin, to the trolls of Gothmog in the Battle of Unnumbered Tears, in The Silmarillion

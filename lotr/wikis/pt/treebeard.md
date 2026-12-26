@@ -1,4 +1,4 @@
-![](treebeard/1.jpg)
+![Barbárvore em Isengard (filme)](treebeard/1.jpg)
 
 > *"Ninguém se importa com as florestas como eu me importo, nem mesmo os elfos, hoje em dia."*
 >> \- Barbárvore, a Merry e Pippin na Floresta de Fangorn, em As Duas Torres
@@ -71,7 +71,7 @@
 
 <53>Barbárvore tem pelo menos 4,25 metros de altura, a cabeça comprida, quase nenhum pescoço e sete dedos em cada pé. Do rosto lhe pende uma barba cinzenta, que parece feita de gravetos na raiz e de musgo nas pontas. Se o revestimento verde e cinza de seu corpo é roupa ou casca, os hobbits não sabem dizer. O que Pippin nunca esquece são os olhos, castanhos com um brilho verde, nos quais uma imensa reserva de memória repousa sob uma superfície desperta para o momento presente.
 
-![](treebeard/7.jpg)
+![Barbárvore com um hobbit entre os galhos (filme)](treebeard/7.jpg)
 
 #### Os olhos profundos e a barba musgosa de Barbárvore
 

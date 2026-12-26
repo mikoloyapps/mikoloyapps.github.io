@@ -1,0 +1,195 @@
+{
+  "sentence": {
+    "en": "Melian is the Maia who taught the nightingales their song, married an Elven-king and closed his realm of Doriath behind a girdle of enchantment.",
+    "de": "Die Maia Melian lehrte die Nachtigallen ihren Gesang, vermählte sich mit einem Elbenkönig und umschloss sein Reich Doriath mit einem Gürtel aus Zauber.",
+    "es": "Melian es la Maia que enseñó a cantar a los ruiseñores, se casó con un Rey Elfo y cerró su reino de Doriath tras una cintura de encantamiento.",
+    "fr": "Melian est la Maia qui apprit leur chant aux rossignols, épousa un Roi des Elfes et enferma son royaume de Doriath derrière une ceinture d'enchantement.",
+    "it": "Melian è la Maia che insegnò il canto agli usignoli, sposò un Re degli Elfi e chiuse il Doriath, regno dello sposo, entro una cintura d'incanti.",
+    "ja": "メリアンは、小夜啼鳥（さよなきどり）に歌を教え、エルフ王の妃となり、その王国ドリアスを魔法帯で囲って閉ざしたマイアである。",
+    "ko": "멜리안은 나이팅게일에게 노래를 가르치고, 요정왕과 혼인하여 그의 왕국 도리아스를 마법의 장막으로 둘러 닫은 마이아이다.",
+    "pt": "Melian é a Maia que ensinou aos rouxinóis o seu canto, desposou um Rei Élfico e encerrou o reino dele, Doriath, num cinturão de encantamento.",
+    "ru": "Майа Мелиан научила соловьёв их песням, стала женой короля эльфов и оградила его королевство Дориат завесой чар.",
+    "tr": "Melian, bülbüllere şarkılarını öğreten, bir Elf Kralı'yla evlenen ve onun ülkesi Doriath'ı büyülü bir kuşakla çevreleyip dışarıya kapatan Maia'dır.",
+    "zh": "美丽安是一位迈雅，她教会夜莺歌唱，嫁给一位精灵王，又以一道魔法环带将他的王国多瑞亚斯与外界隔开。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Maia, one of the Ainur",
+        "de": "Maia, eine der Ainur",
+        "es": "Maia, de los Ainur",
+        "fr": "Maia, l'une des Ainur",
+        "it": "Maia, una degli Ainur",
+        "ja": "マイア（アイヌアの一員）",
+        "ko": "아이누에 속하는 마이아",
+        "pt": "Maia, uma dos Ainur",
+        "ru": "Майа, одна из айнур",
+        "tr": "Maia, Ainur'dan biri",
+        "zh": "迈雅，爱努的一员"
+      }
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Queen of Doriath",
+        "de": "Königin von Doriath",
+        "es": "Reina de Doriath",
+        "fr": "Reine de Doriath",
+        "it": "Regina del Doriath",
+        "ja": "ドリアスの王妃",
+        "ko": "도리아스의 왕비",
+        "pt": "Rainha de Doriath",
+        "ru": "Королева Дориата",
+        "tr": "Doriath Kraliçesi",
+        "zh": "多瑞亚斯王后"
+      }
+    },
+    {
+      "label": "spouse",
+      "wiki": "thingol"
+    },
+    {
+      "label": "daughter",
+      "wiki": "luthien"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "The Girdle that guarded Doriath",
+        "de": "Der Gürtel, der Doriath schützte",
+        "es": "La Cintura que protegía Doriath",
+        "fr": "La Ceinture qui protégeait Doriath",
+        "it": "La Cintura che proteggeva il Doriath",
+        "ja": "ドリアスを守った魔法帯",
+        "ko": "도리아스를 지킨 장막",
+        "pt": "O Cinturão que protegia Doriath",
+        "ru": "Завеса, хранившая Дориат",
+        "tr": "Doriath'ı koruyan Kuşak",
+        "zh": "守护多瑞亚斯的环带"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Melian leaves Valinor when the Elves awake and fills the silence of Middle-earth with song",
+        "de": "Melian verlässt Valinor, als die Elben erwachen, und erfüllt die Stille Mittelerdes mit Gesang",
+        "es": "Melian deja Valinor cuando despiertan los Elfos y llena con su canto el silencio de la Tierra Media",
+        "fr": "À l'éveil des Elfes, Melian quitte Valinor et emplit de son chant le silence de la Terre du Milieu",
+        "it": "Al risveglio degli Elfi Melian lascia Valinor e colma del suo canto il silenzio della Terra di Mezzo",
+        "ja": "エルフが目覚める頃、メリアンはヴァリノールを去り、中つ国の静寂を歌で満たす",
+        "ko": "요정들이 깨어날 무렵 멜리안이 발리노르를 떠나 가운데땅의 정적을 노래로 채운다",
+        "pt": "Melian deixa Valinor quando os elfos despertam e enche de canto o silêncio da Terra-média",
+        "ru": "Мелиан покидает Валинор, когда пробуждаются эльфы, и наполняет безмолвие Средиземья песней",
+        "tr": "Elfler uyandığında Melian Valinor'dan ayrılır ve Orta Dünya'nın sessizliğini şarkılarla doldurur",
+        "zh": "精灵苏醒之时，美丽安离开维林诺，用歌声填满中洲的寂静"
+      }
+    },
+    {
+      "text": {
+        "en": "Melian and Thingol meet and fall in love in the forest of Nan Elmoth",
+        "de": "Melian und Thingol begegnen sich im Wald von Nan Elmoth und verlieben sich ineinander",
+        "es": "Melian y Thingol se encuentran y se enamoran en el bosque de Nan Elmoth",
+        "fr": "Melian et Thingol se rencontrent et s'éprennent l'un de l'autre dans la forêt de Nan Elmoth",
+        "it": "Melian e Thingol s'incontrano e s'innamorano nella foresta di Nan Elmoth",
+        "ja": "メリアンとシンゴルがナン・エルモスの森で出会い、恋に落ちる",
+        "ko": "멜리안과 싱골이 난 엘모스 숲에서 만나 사랑에 빠진다",
+        "pt": "Melian e Thingol encontram-se e apaixonam-se na floresta de Nan Elmoth",
+        "ru": "Мелиан и Тингол встречаются в лесу Нан Эльмот и влюбляются друг в друга",
+        "tr": "Melian ile Thingol, Nan Elmoth ormanında karşılaşır ve birbirlerine âşık olur",
+        "zh": "美丽安与辛葛在南埃尔莫斯森林相遇并相爱"
+      }
+    },
+    {
+      "text": {
+        "en": "Melian bears Lúthien, through whom the blood of the Maiar passes to both Elves and Men",
+        "de": "Melian bringt Lúthien zur Welt, durch die das Blut der Maiar auf Elben und Menschen übergeht",
+        "es": "Melian da a luz a Lúthien, por quien la sangre de los Maiar pasa tanto a los Elfos como a los Hombres",
+        "fr": "Melian donne le jour à Lúthien, par qui le sang des Maiar passe aux Elfes comme aux Hommes",
+        "it": "Melian dà alla luce Lúthien, grazie alla quale il sangue dei Maiar passa sia agli Elfi sia agli Uomini",
+        "ja": "メリアンがルーシエンを産み、マイアールの血がこの娘を通じてエルフと人間の双方に伝わる",
+        "ko": "멜리안이 루시엔을 낳고, 루시엔을 통해 마이아의 피가 요정과 인간 모두에게 이어진다",
+        "pt": "Melian dá à luz Lúthien, por quem o sangue dos Maiar passa tanto aos elfos quanto aos homens",
+        "ru": "Мелиан рождает Лутиэн, через которую кровь майар переходит и к эльфам, и к людям",
+        "tr": "Melian, Maiar kanını hem elflere hem insanlara taşıyacak olan Lúthien'i dünyaya getirir",
+        "zh": "美丽安生下露西恩，迈雅的血脉经由露西恩传入精灵与人类两族"
+      }
+    },
+    {
+      "text": {
+        "en": "Melian guards Doriath with the Girdle, a spell that bewilders all who try to enter",
+        "de": "Melian schützt Doriath mit dem Gürtel, einem Zauber, der alle verwirrt, die eindringen wollen",
+        "es": "Melian protege Doriath con la Cintura, un hechizo que confunde a todo el que intenta entrar",
+        "fr": "Melian protège Doriath par la Ceinture, un sortilège qui égare tous ceux qui tentent d'y entrer",
+        "it": "Melian protegge il Doriath con la Cintura, un incantesimo che confonde chiunque tenti di entrare",
+        "ja": "メリアンが、入ろうとする者をみな惑わす魔法帯を張りめぐらし、ドリアスを守る",
+        "ko": "멜리안이 들어오려는 모든 이를 미혹하는 마법의 장막으로 도리아스를 지킨다",
+        "pt": "Melian protege Doriath com o Cinturão, encanto que desnorteia todos os que tentam entrar",
+        "ru": "Мелиан ограждает Дориат Завесой — чарами, что сбивают с пути всякого, кто пытается войти",
+        "tr": "Melian, Doriath'ı içeri girmeye çalışan herkesi şaşırtan bir büyüyle, Kuşak'la korur",
+        "zh": "美丽安以环带守护多瑞亚斯，这道魔法使一切试图闯入者迷失方向"
+      }
+    },
+    {
+      "text": {
+        "en": "Melian befriends Galadriel in Doriath and becomes her mentor",
+        "de": "Melian schließt in Doriath Freundschaft mit Galadriel und wird ihre Lehrmeisterin",
+        "es": "Melian traba amistad con Galadriel en Doriath y se convierte en su mentora",
+        "fr": "En Doriath, Melian se lie d'amitié avec Galadriel et devient son mentor",
+        "it": "Nel Doriath Melian stringe amicizia con Galadriel e ne diventa la maestra",
+        "ja": "メリアンがドリアスでガラドリエルと親交を結び、その師となる",
+        "ko": "멜리안이 도리아스에서 갈라드리엘과 벗이 되고 그녀의 스승이 된다",
+        "pt": "Em Doriath, Melian faz amizade com Galadriel e torna-se sua mentora",
+        "ru": "Мелиан сближается с Галадриэлью в Дориате и становится её наставницей",
+        "tr": "Melian, Doriath'ta Galadriel'le dost olur ve ona akıl hocalığı yapar",
+        "zh": "美丽安在多瑞亚斯与加拉德瑞尔结下友谊，并成为她的导师"
+      }
+    },
+    {
+      "text": {
+        "en": "Melian counsels Thingol against sending Beren for a Silmaril",
+        "de": "Melian rät Thingol davon ab, Beren nach einem Silmaril auszusenden",
+        "es": "Melian aconseja a Thingol que no envíe a Beren en busca de un Silmaril",
+        "fr": "Melian déconseille à Thingol d'envoyer Beren chercher un Silmaril",
+        "it": "Melian sconsiglia a Thingol di mandare Beren alla ricerca di un Silmaril",
+        "ja": "メリアンが、シルマリルを求めてベレンを送り出さぬようシンゴルを諫める",
+        "ko": "멜리안이 싱골에게 베렌을 보내 실마릴을 찾게 하지 말라고 충고한다",
+        "pt": "Melian aconselha Thingol a não enviar Beren em busca de uma Silmaril",
+        "ru": "Мелиан отговаривает Тингола посылать Берена за Сильмариллом",
+        "tr": "Thingol, Beren'i bir Silmaril için göndermek isteyince Melian ona bundan vazgeçmesini öğütler",
+        "zh": "美丽安劝辛葛不要派贝伦去夺取精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Melian frees the old and grieving Húrin from the lies of Morgoth when he comes to Doriath",
+        "de": "Melian befreit den alten, trauernden Húrin von den Lügen Morgoths, als er nach Doriath kommt",
+        "es": "Melian libera de las mentiras de Morgoth al viejo y afligido Húrin cuando este llega a Doriath",
+        "fr": "Quand Húrin, vieux et accablé de chagrin, vient en Doriath, Melian le délivre des mensonges de Morgoth",
+        "it": "Melian libera dalle menzogne di Morgoth il vecchio e afflitto Húrin, giunto nel Doriath",
+        "ja": "ドリアスを訪れた、老いて悲嘆に暮れるフーリンを、メリアンがモルゴスの虚言から解き放つ",
+        "ko": "멜리안이 도리아스에 온 늙고 비탄에 잠긴 후린을 모르고스의 거짓에서 벗어나게 한다",
+        "pt": "Melian liberta das mentiras de Morgoth o velho e pesaroso Húrin quando ele chega a Doriath",
+        "ru": "Хурин, старый и скорбящий, приходит в Дориат, и Мелиан освобождает его от лжи Моргота",
+        "tr": "Melian, Doriath'a gelen yaşlı ve kederli Húrin'i Morgoth'un yalanlarından kurtarır",
+        "zh": "年迈悲伤的胡林来到多瑞亚斯，美丽安使他摆脱魔苟斯的谎言"
+      }
+    },
+    {
+      "text": {
+        "en": "After Thingol's death, Melian leaves Doriath and returns to the gardens of Lórien in Valinor",
+        "de": "Nach Thingols Tod verlässt Melian Doriath und kehrt in die Gärten von Lórien in Valinor zurück",
+        "es": "Tras la muerte de Thingol, Melian abandona Doriath y regresa a los jardines de Lórien, en Valinor",
+        "fr": "Après la mort de Thingol, Melian quitte Doriath et regagne les jardins de Lórien, en Valinor",
+        "it": "Morto Thingol, Melian lascia il Doriath e torna ai giardini di Lórien, a Valinor",
+        "ja": "シンゴルの死後、メリアンはドリアスを去り、ヴァリノールにあるロリアンの庭園へ帰る",
+        "ko": "싱골이 죽은 뒤 멜리안이 도리아스를 떠나 발리노르에 있는 로리엔의 정원으로 돌아간다",
+        "pt": "Após a morte de Thingol, Melian deixa Doriath e retorna aos jardins de Lórien, em Valinor",
+        "ru": "После гибели Тингола Мелиан покидает Дориат и возвращается в сады Лориэна в Валиноре",
+        "tr": "Thingol ölünce Melian Doriath'tan ayrılır ve Valinor'daki Lórien bahçelerine döner",
+        "zh": "辛葛死后，美丽安离开多瑞亚斯，回到维林诺的罗瑞恩花园"
+      }
+    }
+  ]
+}

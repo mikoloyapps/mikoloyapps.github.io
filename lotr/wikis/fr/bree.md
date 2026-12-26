@@ -1,4 +1,4 @@
-![](bree/1.jpg)
+![Les Hobbits entrent à Bree par une sombre nuit de pluie (film)](bree/1.jpg)
 
 > *« Mais l'Est et l'Ouest, ça ne s'explique pas, comme on dit à Bree »*
 >> \- Prosper Poiredebeurré, à Frodon, dans la salle commune du Poney Fringant, dans La Communauté de l'Anneau

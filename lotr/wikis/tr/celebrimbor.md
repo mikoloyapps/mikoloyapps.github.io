@@ -1,4 +1,4 @@
-![](celebrimbor/1.jpg)
+![Zırhlı Celebrimbor, kaldırdığı elinde parlayan ışığa bakarken](celebrimbor/1.jpg)
 
 <53>**Celebrimbor**, Orta Dünya'da yaşamış Noldorin bir prens ve Fëanor Hanedanı soyunun son temsilcisiydi. İkinci Çağ'da Eregion'un hükümdarlarından biri ve usta bir demirciydi. Öncelikle üç Güç Yüzüğü'nü, yani Nenya, Vilya ve Narya'yı yaratmasıyla hatırlanır; ancak (bir versiyona göre) Galadriel için ikinci Elftaşı'nı da o yapmış, Galadriel de bunu daha sonra Aragorn'a vermiştir.
 

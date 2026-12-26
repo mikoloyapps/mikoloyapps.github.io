@@ -1,4 +1,4 @@
-![](radagast/1.jpg)
+![Ormanda, elinde asasıyla Kahverengi Radagast (film)](radagast/1.jpg)
 
 > *"Bence kendine göre çok büyük bir büyücü. Hayvanların arkadaşlığını başkalarınınkine tercih eden nazik bir ruh."*
 >> \- Gandalf, Radagast hakkında, *"Hobbit: Beklenmedik Yolculuk"*

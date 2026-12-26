@@ -1,4 +1,4 @@
-![](aegnor/1.jpg)
+![Finarfin oğlu Aegnor, gri-mavi peleriniyle karanlık bir ormanın önünde](aegnor/1.jpg)
 
 <53>**Aegnor**, Finarfin'in üçüncü oğlu, Galadriel'in ağabeyi, Finrod Felagund ile Angrod'un küçük kardeşi ve Birinci Çağ'da Dorthonion'daki Noldor'un efendisi olan bir Noldorin elfiydi.
 

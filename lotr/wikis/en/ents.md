@@ -1,4 +1,4 @@
-![](treebeard/7.jpg)
+![Treebeard with a hobbit among his branches (film)](treebeard/7.jpg)
 
 > *"I am not altogether on anybody's side, because nobody is altogether on my side"*
 >> \- Treebeard, to Merry and Pippin in The Two Towers
@@ -12,7 +12,7 @@
 
 ## **Yavanna's wish**
 
-![](ents/2.jpg)
+![Yavanna among the trees she brought into the world](ents/2.jpg)
 
 #### Yavanna among the trees she brought into the world
 
@@ -61,7 +61,7 @@
 # Appearance and nature
 ---
 
-![](treebeard/1.jpg)
+![Treebeard in Isengard (film)](treebeard/1.jpg)
 
 #### Treebeard, with his bark and mossy beard
 

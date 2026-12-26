@@ -1,4 +1,4 @@
-![](dale/1.jpg)
+![Thorins Gemeinschaft blickt über die Ruinen von Thal (Film)](dale/1.jpg)
 
 > *„Die Glocken läuteten im Tal, / Und Menschen blickten auf, so fahl“*
 >> \- Thorins Zwerge, die im „Hobbit“ in Beutelsend für Bilbo singen

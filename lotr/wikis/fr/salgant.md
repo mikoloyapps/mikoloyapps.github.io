@@ -1,4 +1,4 @@
-![](salgant/0.jpg)
+![Salgant, seigneur de la Maison de la Harpe à Gondolin, avec sa harpe](salgant/0.jpg)
 
 <53>**Salgant** était un Elfe de Gondolin.
 

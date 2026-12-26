@@ -1,4 +1,4 @@
-![](dior/1.jpg)
+![Dior, Rei de Doriath, com uma coroa de folhas e a espada desembainhada](dior/1.jpg)
 
 <53>**Dior**, também conhecido como **Dior Eluchíl**, era filho de Beren Erchamion, da Casa de Bëor, e da princesa Lúthien Tinúviel, filha do Rei Thingol e de Melian. Mais tarde, tornou-se o segundo (e último) Rei de Doriath, como único herdeiro de Thingol, e assim também se tornou o Alto Rei dos Sindar. Dior era chamado de o Belo e foi o primeiro meio-elfo na história da Terra-média, pois seu pai era da raça dos homens, e sua mãe era uma donzela élfica.
 

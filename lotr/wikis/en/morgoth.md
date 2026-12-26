@@ -1,4 +1,4 @@
-![](morgoth/1.jpg)
+![Morgoth in black armour, the three Silmarils shining in his crown](morgoth/1.jpg)
 
 > *"They shall die without hope, cursing both life and death."*
 >> \- Morgoth, to Húrin in The Children of Húrin

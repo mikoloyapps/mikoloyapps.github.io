@@ -1,4 +1,4 @@
-![](cuivienen/1.jpg)
+![Die ersten Elben unter den Sternen am Ufer von Cuiviénen](cuivienen/1.jpg)
 
 <53>**Cuiviénen** war der Ort, an dem die Quendi (oder Elben) erwachten.
 
@@ -14,7 +14,7 @@
 
 <53>1050 J. B. fand das Erwachen der Elben statt. Die Elben wohnten hier lange Zeit in Seligkeit unter dem Sternenlicht und waren zufrieden. Hier teilten sich die Elben in ihre drei Grundgruppen: die Minyar (Vanyar), Tatyar (Noldor) und Nelyar (Teleri); hier erlernten und entwickelten sie die grundlegenden Fertigkeiten des Überlebens, der Kultur und der Sprache.
 
-![](cuivienen/2.jpg)
+![Eben erwachte Elben blicken zu den Sternen über dem Wasser von Cuiviénen auf](cuivienen/2.jpg)
 
 <53>Unglücklicherweise entdeckte Melkor dieses Land noch vor den anderen Valar. Viele Elben fürchteten ihn und waren gezwungen, sich zu verbergen, und jene, die das Unglück hatten, zurückgelassen oder von Furcht und Kummer überwältigt zu werden, wurden verschleppt oder erschlagen. Dann, Jahre später, entdeckte Orome Cuiviénen auf seinen Reisen durch Mittelerde. Orome berichtete den Valar in Valinor von seiner Entdeckung, und nach einiger Beratung beschlossen sie, dass die Elben in den Unsterblichen Landen, im Frieden und unter dem Schutz der Valar, sicherer leben würden. Orome kehrte nach Cuiviénen zurück und sprach dort mit den Elben über ihre Übersiedlung nach Valinor. Zur ersten Sonderung unter den Elben kam es dann, als die Eldar – der Name, den Orome den Elben in ihrer eigenen Sprache gab – von Cuiviénen nach Valinor aufbrachen. Einige dieser Elben weigerten sich aus Furcht vor dem Unbekannten fortzugehen, wandten sich ab, nachdem sie die gewaltige Kette des Nebelgebirges erreicht hatten, oder entschieden sich einfach aus freien Stücken, in Mittelerde zu bleiben.
 

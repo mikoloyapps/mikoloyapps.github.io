@@ -1,4 +1,4 @@
-![](fellbeast/1.jpg)
+![Frodo yıkık Osgiliath'ta, kanatlı yaratığa binmiş Nazgûl'ün karşısında (film)](fellbeast/1.jpg)
 
 <53>"**Kanatlı Yaratık**" terimi, Yüzüklerin Efendisi'nde Nazgûllerin Bruinen Geçidi'nde atlarını yitirdikten sonra bindikleri uçan yaratıkları ifade eder.
 

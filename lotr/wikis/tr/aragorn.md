@@ -1,4 +1,4 @@
-![](aragorn/1.jpg)
+![Boruşehir Savaşı'nda kılıcını çekmiş Aragorn (film)](aragorn/1.jpg)
 
 > *"Ben Arathorn oğlu Aragorn'um; bana Elessar, Elftaşı, Dúnadan, Gondorlu Elendil oğlu Isildur'un Vârisi derler. İşte kırılmış olan ve yeniden dövülen kılıç!"*
 >> \- Aragorn, *İki Kule*'de Éomer ile konuşurken
@@ -35,19 +35,19 @@
 
 <53>Aragorn 2956'da Gri Gandalf ile tanıştı ve ikisi yakın dost oldular. Gandalf'ın tavsiyesine uyan Aragorn ve Kolcular, ufak tefek ve tarımla uğraşan hobbitlerin yaşadığı, Shire adıyla bilinen küçük bir diyarı korumaya başladılar; Aragorn da Shire sınırlarının hemen dışındaki halklar arasında Yolgezer olarak tanındı.
 
-![](aragorn/25.jpg)
+![Kral Elessar ve Arwen, taç giyme töreninde yeniden bir arada (film)](aragorn/25.jpg)
 
 <53>Aragorn, Üçüncü Çağ'ın 2957 yılından 2980 yılına kadar büyük yolculuklara çıktı; Rohan Kralı Thengel'in ve Gondor Vekilharcı II. Ecthelion'un ordularında hizmet etti. Görevlerinin birçoğu Batı'da moralin yükselmesine ve Sauron ile müttefiklerinin büyüyen tehdidine karşı konmasına yardımcı oldu; Aragorn da daha sonra Yüzük Savaşı'nda yararlanacağı paha biçilmez bir deneyim kazandı. Bu beylere kimliğini gizleyerek hizmet etti; o dönemde Gondor ve Rohan'daki adı Thorongil'di ("Yıldızın Kartalı"). 2980'de Gondor'dan küçük bir gemi filosuyla köklü Korsan şehri Umbar'a bir saldırı düzenledi, Korsan gemilerinin birçoğunu yaktı ve rıhtımdaki çarpışmada Liman Komutanı'nı bizzat alt etti. Umbar'daki zaferden sonra "Thorongil" Gondor'dan ayrıldı ve adamlarını üzüntüye boğarak doğuya gitti.
 
 <53>2980'in ilerleyen aylarında Lothlórien'i ziyaret etti ve orada Arwen'le yeniden karşılaştı. Ona hanedanının yadigârı olan Barahir'in Yüzüğü'nü verdi; Arwen de Cerin Amroth tepesinde, elf soyundan vazgeçip İnsanlara Verilen Armağan'ı, yani ölümü kabul ederek onunla evlenmeye söz verdi.
 
-![](aragorn/24.jpg)
+![Aragorn ve Arwen, alın alına, şefkat dolu bir anda (film)](aragorn/24.jpg)
 
 <53>Elrond, evlatlığı Gondor ile Arnor'un "her ikisinin" de kralı olana dek Aragorn'un kızıyla evlenmesine izin vermedi. Hem Elrond'un hem de Aragorn'un bildiği gibi, Arwen'in bir ölümlüyle evlenebilmesi için ölümlülüğü seçmesi gerekecek, bu da ölümsüz Elrond'u dünya durdukça kızından yoksun bırakacaktı. Elrond ayrıca Arwen'in kendi mutluluğu için de kaygılanıyor, sonunda ölümü (hem kendi ölümünü hem de sevdiğininkini) taşınamayacak kadar ağır bulmasından korkuyordu.
 
 <53>Yüzüklerin Efendisi'ndeki olaylar asıl başlamadan önce Aragorn, Orta Dünya'yı bir uçtan bir uca gezdi; Moria'nın Doğu Kapısı'ndan cüce madenlerine girdi, ancak yine aynı yoldan çıktı. Ayrıca (kendi sözleriyle) "yıldızların yabancı olduğu" Harad'a da gitti. Tolkien bu yolculukların ne zaman yapıldığını belirtmediği gibi Aragorn'un ziyaretleri sırasında neler olduğuna da değinmez.
 
-![](aragorn/26.jpg)
+![Kral Elessar ve Arwen, Gondor halkının önünde (film)](aragorn/26.jpg)
 
 <53>Üçüncü Çağ'ın 3001 yılında Gandalf, hobbit Bilbo Baggins'e ait olan Yüzük'ün kökeninden kuşkulanmaya başladı; bunun, Karanlıklar Efendisi Sauron'un gücünün anahtarı olan Tek Yüzük olduğu sonradan anlaşılacaktı. Shire'ı korumak üzere Kolculardan nöbetçiler yerleştiren Aragorn, Gandalf'ın isteğiyle, bir zamanlar Yüzük'e sahip olan Gollum'u aramak için Rhovanion'a gitti. Yaratığı Mordor yakınlarındaki Ölü Bataklıklar'da yakaladı ve tutsak olarak Kuyutorman'daki Thranduil'in Salonları'na getirdi; Gandalf onu orada sorguladı. Ancak Gollum bir süre sonra Sauron'un orklarının yardımıyla kaçtı.
 
@@ -64,7 +64,7 @@
 
 <53>Aragorn, Üçüncü Çağ'ın 3018 yılının ilkbaharında Gandalf'la birlikte döndü, ardından kendi yolculuğuna çıktı; bu yüzden Gandalf, Nazgûllerin Shire'da Frodo'yu ve Yüzük'ü aradığını keşfettiğinde yardım edemedi. Frodo Hobbitköy'den ayrıldıktan sonra Gildor Inglorion, Dokuzların Frodo'yu aradığını ve Gandalf'ın kayıp olduğunu Aragorn'a bildirdi. Aragorn, Tom Bombadil ile dört hobbit Höyük Yaylaları'ndan gelene dek Büyük Doğu Yolu'nu gözlemeyi sürdürdü. Onları Bree'ye kadar izledi ve Sıçrayan Midilli Hanı'nda Frodo'yla, Bree İnsanlarının kendisine verdiği "Yolgezer" adıyla tanıştı. Hobbitler başlangıçta ondan kuşkulansalar da Arpadam Kaymakpürüzü'nün getirdiği, Gandalf'ın yazdığı bir mektup ona güvenmelerini sağladı. Aragorn o sırada 87 yaşındaydı ve Númenorlu kraliyet soyundan gelen biri için hayatının en güçlü çağına yaklaşıyordu.
 
-![](aragorn/23.jpg)
+![Birbirine sokulmuş Aragorn ve Arwen (film)](aragorn/23.jpg)
 
 <53>Bree'ye yapılan baskının ardından Aragorn, hobbitleri Bree Diyarı'ndan çıkarıp Tatarcıksuyu Bataklıkları'ndan geçirdi. Oradayken Gandalf'ın Fırtınabaşı'nda Nazgûllerle yaptığı savaşı uzaktan gördü. Kendileri Fırtınabaşı'na vardıklarında Nazgûllerden beşinin peşlerinden geldiğini fark ettiler; Aragorn daha sonraki saldırıda Yüzüktayflarını püskürttü. Frodo'yu athelas ile iyileştirmeye çalıştıktan sonra onları Issız Topraklar'dan geçirerek Trol Koruları'na doğru götürdü. Elf Beyi Glorfindel'le karşılaştılar; Glorfindel onları Bruinen Geçidi'ne götürdü. Nazgûller onlara yetişip Elrond da seli salıverince, Aragorn ve hobbitler ateş yakarak batı kıyısında kalmış olan Nazgûlleri sürüp çıkardılar. Aragorn daha sonra Frodo'ya Ayrıkvadi'ye kadar eşlik etti.
 
@@ -88,7 +88,7 @@
 
 ## Kardeşliğe Eşlik Etmesi
 
-![](aragorn/20.jpg)
+![Aragorn, Lórien'in yaprak broşunu taktığı elf peleriniyle (film)](aragorn/20.jpg)
 
 <53>Aragorn ve Gandalf, Mordor'a yapacakları yolculuğu haftalardır planlıyorlardı. İkisi, Dumanlı Dağlar boyunca güneye doğru Kardeşliğe kılavuzluk ettiler. Hollin'e vardıklarında Aragorn, hiçbir ses duymadığı için kuşkulandı ve Saruman adına bölgeyi gözetleyen Crebain'i fark etti. Bunun üzerine Gandalf'ı Caradhras geçidini denemeye ikna etti. Ancak dağın henüz epey aşağılarındayken, belki de Sauron'un çıkardığı, olağandışı bir fırtınaya yakalandılar ve geri çekilmek zorunda kaldılar. Aragorn, Boromir ile birlikte, Kardeşliğin kurtulabilmesi için karda bir yol açtı.
 
@@ -133,11 +133,11 @@
 
 <53>Gandalf ve Üç Avcı birlikte Edoras'a gittiler; Gandalf orada Théoden'i Saruman'ın büyüsünden kurtardı ve Rohirrim'i Saruman'a karşı örgütlemesine yardım etti. Aragorn, Théoden'le ittifak kurdu ve kralın ordusuyla birlikte Miğfer Dibi'ne at sürdü.
 
-![](aragorn/19.jpg)
+![Aragorn, at sırtında Batı Ordusu'nun başında (film)](aragorn/19.jpg)
 
 <53>Aragorn, Legolas ve Gimli daha sonra, Saruman'ın ordusunu kesin bir yenilgiye uğrattıkları Boruşehir Savaşı'nda Rohan halkına yardım ettiler. Ardından Aragorn, Gandalf'la birlikte Isengard'a gitti, ama orayı entler tarafından harabeye çevrilmiş halde buldu. Aragorn orada Gandalf, Théoden, Éomer, Legolas ve Gimli ile birlikte, Saruman'la yapılan son görüşmede müzakerelere katıldı. Saruman, Théoden'e iradesini kabul ettirmeye çalıştı; kral başta neredeyse kanacaktı, ama kendi iradesine hâkim olup Saruman'a katılmayı reddetti. Saruman, Gandalf'ı da etkilemeye çalıştı, ama bunda da başarısız oldu; Gandalf buna rağmen karşısındaki büyücüye bağışlanma fırsatı sundu. Saruman hem gururundan hem de Sauron'a asi gibi görünmemek için pişmanlık göstermeyi reddetti; bunun üzerine Gandalf, Saruman'ın asasını kırdı ve onu Büyücüler Tarikatı'ndan ve Ak Divan'dan kovdu. Saruman sürünerek uzaklaştıktan sonra, Gandalf ve diğerleri oradan ayrılırken Gríma Solucandil, Orthanc'ın palantírini Gandalf'a fırlattı. Ancak Saruman'dan mı yoksa Gandalf'tan mı daha çok nefret ettiğine karar veremediği için ıskaladı; böylece Boruşehir Savaşı ve Isengard Savaşı sona erdi. Pippin taşta kendini Sauron'a gösterdikten sonra Gandalf, palantíri Aragorn'a verdi.
 
-![](aragorn/9.jpg)
+![Aragorn, Legolas ve Gimli, gece vakti silahlı bir ordunun karşısında](aragorn/9.jpg)
 
 #### Miğfer Dibi'nde Gece Savaşı
 
@@ -153,17 +153,17 @@
 
 <53>Ardından Aragorn, küçük bir Kolcu birliği ve güney bölgelerinden gelen kalabalık bir adam ve asker topluluğuyla Anduin'den yukarı, Minas Tirith'e yelken açtı. Pelennor Çayırları Savaşı'na vardıklarında Aragorn, Arwen'in kendisi için yaptığı, üzerinde hem Gondor'un Ak Ağacı'nın hem de Elendil Hanedanı'nın mücevherli tacı ile yedi yıldızının bulunduğu sancağı açtı. Güney kuvvetlerinin yardımıyla Gondor ve Rohan orduları toparlanıp birleşti ve Sauron'un ordusunu yendi.
 
-![](aragorn/21.jpg)
+![Aragorn yabanda, yorgun ve tetikte (film)](aragorn/21.jpg)
 
 <53>Vekilharç II. Denethor, Isildur'un soyundan gelen birinin önünde eğilmeyeceğini ilan etti (yıllar önce "Thorongil"i, babasının gözüne girme konusunda bir rakip olarak görmüş ve çok geçmeden gerçek kimliğini keşfetmişti) ve nihai zaferden umudunu keserek savaş sırasında kendini yakıp canına kıydı. Aragorn, Denethor'un son vârisi Faramir'i, Cadı Kral'ı birlikte öldüren Éowyn ile Merry'yi ve daha pek çok kişiyi iyileştirdi. Bu sayede Faramir onu hemen tahtın meşru vârisi olarak tanıdı; alçakgönüllülüğü ve özverisi de ona Gondor'un başkentinde yaşayanların gönlünü kazandırdı. Üstelik Aragorn'un şifa verme yeteneği, Gondor halkı için gerçek krallarının kim olduğunu gösteren bir işaretti; Ioreth'in dediği gibi, "Kralın elleri şifacının elleridir. Meşru kral da her zaman böyle tanınabilirdi." Halk onu aynı akşam Kral olarak selamladı.
 
-![](aragorn/27.jpg)
+![Kral Elessar, taç giyme töreninde Arwen'i öpüyor (film)](aragorn/27.jpg)
 
 <53>Ancak bir anda kazandığı başarıya ve halkın sevgisine, üstelik kraliyet sancağını açarak tahtta hak iddia etmiş olmasına rağmen Aragorn, iddiasını şimdilik bir kenara bırakmaya karar verdi. İddiasını ısrarla öne sürerse başka hak iddia edenlerin çıkmasının ya da meşruiyetinin tartışılmasının ihtimal dışı olmadığını biliyordu; Batı'nın Sauron'a karşı birleşmesi gereken bir zamanda bu, Gondor'un dikkatini ölümcül biçimde dağıtabilirdi. Bu yüzden, çatışmadan kaçınmak için, savaşı izleyen 15–16 Mart gecesi insanları iyileştirdikten sonra Minas Tirith'ten ayrıldı ve 1 Mayıs'ta Kral olarak taç giyene dek şehre yeniden girmeyi simgesel olarak reddetti.
 
 ## Batı'nın Komutanı
 
-![](aragorn/22.jpg)
+![Aragorn ve Legolas, Rohan ovalarında (film)](aragorn/22.jpg)
 
 <53>Aragorn daha sonra Gandalf ve Elrond'un tavsiyesine uyarak, Sauron'un dikkatini Frodo ile Sam'den uzaklaştırmak için Batı Ordusu'nu Mordor'a götürdü. Anduin Nehri'ni geçip Minas Morgul'a vardılar ve oradaki çayırları ateşe verdiler. Kavşak'ta bir muhafız birliği bırakarak Ithilien üzerinden kuzeye yürümeye başladılar; Aragorn, onları pusuya düşürmeye çalışan bazı orklara ve Doğululara karşı bir çarpışma kazandı. Ardından Mordor'un önündeki çöle ulaştılar ve Aragorn, korkanların Cair Andros'u geri almak üzere ayrılmasına izin verdi. Batı Ordusu daha sonra Kara Kapı'ya vardı; Aragorn, Gandalf, Éomer, Imrahil, Pippin, Legolas ve Gimli ile birlikte kapının önüne kadar at sürdü ve Sauron'u dışarı çıkmaya çağırdı. Sauron'un Ağzı'nın, Sauron'un Frodo ile Sam'den haberdar olduğunu açığa vurmasına ve Gandalf'ın Sauron'un şartlarını reddetmesine tanık oldu. Ardından Batı Ordusu, Sauron'un kuvvetleri, yani orklardan ve insanlardan oluşan devasa bir ordu tarafından kuşatıldı. Bunun üzerine Aragorn, Batı Ordusu'nu savunma düzeninde iki Cüruf Tepesi'ne yerleştirdi ve Kara Kapı Savaşı başladı.
 

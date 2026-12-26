@@ -1,4 +1,4 @@
-![](dwarves/1.jpg)
+![Thorin Eichenschild und die Zwerge seiner Gemeinschaft (Film)](dwarves/1.jpg)
 
 > *„Über die Nebelberge weit Zu Höhlen tief aus alter Zeit“*
 >> \- Thorins Gemeinschaft beim Gesang in Bilbos Haus in Beutelsend, im „Hobbit“
@@ -58,7 +58,7 @@
 
 <53>Im Jahr 1980 des Dritten Zeitalters weckten die Bergleute von Khazad-dûm, die dem Mithril in immer größere Tiefen folgten, einen Balrog, einen Dämon aus Feuer und Schatten, der sich dort seit Morgoths Sturz verborgen hatte. Er tötete König Durin VI. und dann dessen Sohn, und das Volk floh. Thráin I. gründete ein neues Königreich in Erebor, dem Einsamen Berg. Unter seinem Nachkommen Thrór wurde der Reichtum dieses Königreichs berühmt, bis 2770 D. Z. der Drache Smaug kam, um ihn sich zu holen.
 
-![](battleOfAzanulbizar/1.jpg)
+![Ein Zwerg mit erhobener Axt trotzt den Orks vor einem großen Zwergentor](battleOfAzanulbizar/1.jpg)
 
 #### Die Schlacht von Azanulbizar vor den Toren Morias
 

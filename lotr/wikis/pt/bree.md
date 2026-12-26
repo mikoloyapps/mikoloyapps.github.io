@@ -1,4 +1,4 @@
-![](bree/1.jpg)
+![Os hobbits entram em Bri numa noite escura e chuvosa (filme)](bree/1.jpg)
 
 > *"Mas não há como explicar o Leste e o Oeste, como dizemos em Bri"*
 >> \- Cevado Carrapicho, a Frodo, no salão comum do Pônei Saltitante, em A Sociedade do Anel

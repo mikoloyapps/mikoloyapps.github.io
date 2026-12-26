@@ -1,4 +1,4 @@
-![](nainI/0.jpg)
+![Um rei anão ergue o machado à frente de seu exército](nainI/0.jpg)
 
 <53>**Náin I** era filho de Durin VI e sucedeu a seu pai como Rei de Khazad-dûm.
 

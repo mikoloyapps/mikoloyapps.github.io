@@ -1,4 +1,4 @@
-![](elladanAndElrohir/1.jpg)
+![Os irmãos gêmeos Elladan e Elrohir sob um céu noturno estrelado](elladanAndElrohir/1.jpg)
 
 <53>**Elladan** e **Elrohir** eram os filhos gêmeos de Elrond, o Meio-elfo, e Celebrían de Valfenda, e ficaram conhecidos por sua estreita amizade e cooperação com os Dúnedain do Norte, os Guardiões do Norte e os homens em geral, e por seus feitos durante a Guerra do Anel.
 

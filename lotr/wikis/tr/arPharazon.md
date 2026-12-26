@@ -1,4 +1,4 @@
-![](arPharazon/1.jpg)
+![Pharazôn, ışıldayan bir palantírin başında (dizi)](arPharazon/1.jpg)
 
 > *"Ama büyük krallar ret kabul etmez, hakları olanı alırlar."*
 >> \- Sauron, Númenor'da Ar-Pharazôn'a hitaben, Silmarillion

@@ -1,4 +1,4 @@
-![](gandalf/22.jpg)
+![An Eagle comes for Frodo and Sam on the slopes of Mount Doom](gandalf/22.jpg)
 
 > *"The Eagles are coming! The Eagles are coming!"*
 >> \- The soldiers of the West, before the Black Gate, in The Return of the King

@@ -1,0 +1,248 @@
+{
+  "sentence": {
+    "en": "Dol Guldur is the hill fortress in southern Mirkwood where Sauron hid for centuries as the Necromancer, and where a dying Dwarf gave Gandalf the key to the Lonely Mountain.",
+    "de": "Dol Guldur ist die Hügelfestung im südlichen Düsterwald, in der sich Sauron jahrhundertelang als Nekromant verbarg und in der ein sterbender Zwerg Gandalf den Schlüssel zum Einsamen Berg gab.",
+    "es": "En Dol Guldur, una colina fortificada del sur del Bosque Negro, Sauron se ocultó durante siglos como el Nigromante, y un enano moribundo entregó a Gandalf la llave de la Montaña Solitaria.",
+    "fr": "Sur sa colline du sud de la Forêt Noire, la forteresse de Dol Guldur cacha pendant des siècles Sauron, dit le Nécromancien ; un Nain mourant y remit à Gandalf la clef de la Montagne Solitaire.",
+    "it": "Dol Guldur è la fortezza sul colle, nel sud di Bosco Atro, dove Sauron si celò per secoli come Negromante e dove un Nano morente diede a Gandalf la chiave della Montagna Solitaria.",
+    "ja": "ドル・グルドゥアは、サウロンが死人占い師として幾世紀も身を潜め、瀕死のドワーフがガンダルフにはなれ山の鍵を託した、闇の森南部の丘の砦である。",
+    "ko": "돌 굴두르는 사우론이 강령술사로 행세하며 수백 년간 숨어 지낸 어둠숲 남부의 언덕 요새로, 죽어 가던 난쟁이가 간달프에게 외로운 산의 열쇠를 건넨 곳이다.",
+    "pt": "Numa colina no sul da Floresta das Trevas fica Dol Guldur, a fortaleza onde Sauron se escondeu por séculos como o Necromante e onde um anão moribundo deu a Gandalf a chave da Montanha Solitária.",
+    "ru": "Дол Гулдур — крепость на холме в южном Лихолесье, где Саурон веками скрывался под именем Некроманта и где умирающий гном отдал Гэндальфу ключ от Одинокой горы.",
+    "tr": "Dol Guldur, Sauron'un Ölüçağıran kimliğiyle yüzyıllarca gizlendiği, ölmek üzere olan bir cücenin Gandalf'a Yalnız Dağ'ın anahtarını verdiği, Kuyutorman'ın güneyindeki tepe kalesidir.",
+    "zh": "多古尔都是黑森林南部的山丘堡垒，索隆曾化身死灵法师在此藏匿数百年，一个垂死的矮人也是在这里把孤山的钥匙交给了甘道夫。"
+  },
+  "facts": [
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Sauron, as the Necromancer",
+        "de": "Sauron als Nekromant",
+        "es": "Sauron, como el Nigromante",
+        "fr": "Sauron, sous le nom de Nécromancien",
+        "it": "Sauron, nelle vesti del Negromante",
+        "ja": "サウロン（死人占い師として）",
+        "ko": "강령술사로 행세한 사우론",
+        "pt": "Sauron, como o Necromante",
+        "ru": "Саурон под именем Некроманта",
+        "tr": "Ölüçağıran kimliğiyle Sauron",
+        "zh": "索隆，以死灵法师的身份"
+      },
+      "wiki": "sauron"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "In south-west Mirkwood, facing Lórien",
+        "de": "Südwestlicher Düsterwald, vor Lórien",
+        "es": "Suroeste del Bosque Negro, ante Lórien",
+        "fr": "Forêt Noire, sud-ouest, face à la Lórien",
+        "it": "Sud-ovest di Bosco Atro, verso Lórien",
+        "ja": "闇の森南西部、ロリアンに相対する地",
+        "ko": "어둠숲 남서부, 로리엔 맞은편",
+        "pt": "Sudoeste da Floresta das Trevas",
+        "ru": "Юго-запад Лихолесья, напротив Лориэна",
+        "tr": "Güneybatı Kuyutorman, Lórien'in karşısı",
+        "zh": "黑森林西南部，与罗瑞恩相望"
+      },
+      "wiki": "mirkwood"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Amon Lanc, the Naked Hill",
+        "de": "Amon Lanc, der Kahle Berg",
+        "es": "Amon Lanc, la Colina Desnuda",
+        "fr": "Amon Lanc, la Colline Nue",
+        "it": "Amon Lanc, il Colle Nudo",
+        "ja": "アモン・ランク（裸の丘）",
+        "ko": "아몬 랑크, 벌거숭이언덕",
+        "pt": "Amon Lanc, a Colina Nua",
+        "ru": "Амон Ланк, Голый холм",
+        "tr": "Amon Lanc, Çıplak Tepe",
+        "zh": "阿蒙蓝克，意为“光秃山丘”"
+      }
+    },
+    {
+      "label": "keeper",
+      "text": {
+        "en": "Three Nazgûl, from TA 2951",
+        "de": "Drei Nazgûl, ab 2951 D. Z.",
+        "es": "Tres Nazgûl, desde 2951 T. E.",
+        "fr": "Trois Nazgûl, à partir de 2951 TA",
+        "it": "Tre Nazgûl, dal 2951 T.E.",
+        "ja": "ナズグル三名（第三紀2951年以降）",
+        "ko": "나즈굴 셋(제3시대 2951년부터)",
+        "pt": "Três Nazgûl, a partir de 2951 T.E.",
+        "ru": "Три назгула, с 2951 г. Т. Э.",
+        "tr": "Üç Nazgûl, Ü.Ç. 2951'den itibaren",
+        "zh": "三个那兹古尔，第三纪元2951年起"
+      },
+      "wiki": "nazgul"
+    },
+    {
+      "label": "destroyed",
+      "text": {
+        "en": "By Galadriel in TA 3019",
+        "de": "3019 D. Z. durch Galadriel",
+        "es": "Galadriel, 3019 T. E.",
+        "fr": "Galadriel, en 3019 TA",
+        "it": "Opera di Galadriel, 3019 T.E.",
+        "ja": "第三紀3019年、ガラドリエルによる",
+        "ko": "갈라드리엘(제3시대 3019년)",
+        "pt": "Por Galadriel, em 3019 T.E.",
+        "ru": "Галадриэль, 3019 г. Т. Э.",
+        "tr": "Galadriel, Ü.Ç. 3019",
+        "zh": "第三纪元3019年，由加拉德瑞尔摧毁"
+      },
+      "wiki": "galadriel"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "About TA 1100 the Wise learn that evil holds Dol Guldur and take it for one of the Nazgûl",
+        "de": "Um 1100 D. Z. erfahren die Weisen, dass Böses in Dol Guldur haust, und halten es für einen der Nazgûl",
+        "es": "Hacia 1100 T. E. los Sabios descubren que el mal ocupa Dol Guldur y creen que es uno de los Nazgûl",
+        "fr": "Vers 1100 TA, les Sages découvrent qu'un être maléfique tient Dol Guldur et le prennent pour l'un des Nazgûl",
+        "it": "Intorno al 1100 T.E. i Saggi scoprono che il male occupa Dol Guldur e lo credono uno dei Nazgûl",
+        "ja": "第三紀1100年頃、賢者がドル・グルドゥアに悪しき者が拠るのを知り、ナズグルの一人と考える",
+        "ko": "제3시대 1100년경 현자들이 돌 굴두르를 차지한 악의 존재를 알아채고 나즈굴의 하나로 여긴다",
+        "pt": "Por volta de 1100 T.E., os Sábios descobrem um poder maligno em Dol Guldur e julgam ser um dos Nazgûl",
+        "ru": "Около 1100 г. Т. Э. Мудрые узнают, что в Дол Гулдуре засело зло, и принимают его за одного из назгулов",
+        "tr": "Ü.Ç. 1100 dolaylarında Bilgeler Dol Guldur'un kötülüğün elinde olduğunu öğrenir, bunu bir Nazgûl sanır",
+        "zh": "约第三纪元1100年，智者得知有邪恶力量盘踞多古尔都，以为那是某个那兹古尔"
+      }
+    },
+    {
+      "when": "TA 2063",
+      "text": {
+        "en": "Gandalf goes to Dol Guldur to learn who rules there, and Sauron slips away into the East",
+        "de": "Gandalf geht nach Dol Guldur, um zu erfahren, wer dort herrscht, und Sauron entweicht in den Osten",
+        "es": "Gandalf va a Dol Guldur a averiguar quién gobierna allí, y Sauron se escabulle hacia el Este",
+        "fr": "Gandalf se rend à Dol Guldur pour savoir qui y règne, et Sauron s'éclipse dans l'Est",
+        "it": "Gandalf va a Dol Guldur per scoprire chi vi regna, e Sauron si dilegua a Est",
+        "ja": "ガンダルフが主の正体を探りにドル・グルドゥアへ赴き、サウロンは東方へ逃れ去る",
+        "ko": "간달프가 지배자의 정체를 알아내려고 돌 굴두르로 가자 사우론이 동쪽으로 자취를 감춘다",
+        "pt": "Gandalf vai a Dol Guldur para descobrir quem ali governa, e Sauron escapa às escondidas para o Leste",
+        "ru": "Гэндальф отправляется в Дол Гулдур узнать, кто там правит, и Саурон ускользает на Восток",
+        "tr": "Gandalf, kimin hüküm sürdüğünü öğrenmek için Dol Guldur'a gider, Sauron ise gizlice Doğu'ya kaçar",
+        "zh": "甘道夫前往多古尔都，要查明那里的主人是谁，索隆则悄然遁入东方"
+      }
+    },
+    {
+      "when": "TA 2460",
+      "text": {
+        "en": "Sauron returns to Dol Guldur stronger than he left, and the Watchful Peace ends",
+        "de": "Sauron kehrt stärker als zuvor nach Dol Guldur zurück, und der Wachsame Friede endet",
+        "es": "Sauron regresa a Dol Guldur más fuerte que cuando se marchó, y termina la Paz Vigilante",
+        "fr": "Sauron revient à Dol Guldur plus puissant qu'à son départ, et la Paix Vigilante prend fin",
+        "it": "Sauron torna a Dol Guldur più forte di quando l'aveva lasciata, e la Pace Vigile ha fine",
+        "ja": "サウロンが以前より力を増してドル・グルドゥアに戻り、警戒的平和が終わる",
+        "ko": "떠날 때보다 강해진 사우론이 돌 굴두르로 돌아오면서 경계 속의 평화가 끝난다",
+        "pt": "Sauron volta a Dol Guldur mais forte do que partira, e a Paz Vigilante chega ao fim",
+        "ru": "Саурон возвращается в Дол Гулдур сильнее прежнего, и Бдительный мир заканчивается",
+        "tr": "Sauron Dol Guldur'a gittiğinden daha güçlü döner ve Temkinli Barış sona erer",
+        "zh": "索隆重返多古尔都，力量更胜离去之时，警戒和平时期就此终结"
+      }
+    },
+    {
+      "when": "TA 2850",
+      "text": {
+        "en": "Gandalf finds the dying Thráin in the pits and learns that the Necromancer is Sauron",
+        "de": "Gandalf findet in den Verliesen den sterbenden Thráin und erfährt, dass der Nekromant Sauron ist",
+        "es": "Gandalf encuentra en los pozos a Thráin moribundo y descubre que el Nigromante es Sauron",
+        "fr": "Gandalf trouve Thráin mourant dans les fosses et apprend que le Nécromancien est Sauron",
+        "it": "Gandalf trova Thráin morente nelle segrete e apprende che il Negromante è Sauron",
+        "ja": "ガンダルフが地下牢で瀕死のスラインを見つけ、死人占い師の正体がサウロンだと知る",
+        "ko": "간달프가 지하 감옥에서 죽어 가는 스라인을 발견하고 강령술사가 사우론임을 알아낸다",
+        "pt": "Gandalf encontra Thráin moribundo nos calabouços e descobre que o Necromante é Sauron",
+        "ru": "Гэндальф находит в подземельях умирающего Траина и узнаёт, что Некромант — это Саурон",
+        "tr": "Gandalf zindan çukurlarında can çekişen Thráin'i bulur ve Ölüçağıran'ın Sauron olduğunu öğrenir",
+        "zh": "甘道夫在地牢中找到垂死的瑟莱因，并得知死灵法师就是索隆"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The White Council drives Sauron from Dol Guldur, but his flight is only a pretence",
+        "de": "Der Weiße Rat vertreibt Sauron aus Dol Guldur, doch dessen Flucht ist nur vorgetäuscht",
+        "es": "El Concilio Blanco expulsa a Sauron de Dol Guldur, pero su huida es solo un engaño",
+        "fr": "Le Conseil Blanc chasse Sauron de Dol Guldur, mais sa fuite n'est qu'une feinte",
+        "it": "Il Bianco Consiglio scaccia Sauron da Dol Guldur, ma la sua fuga è solo una finzione",
+        "ja": "白の会議がサウロンをドル・グルドゥアから追い出すが、その逃走は見せかけにすぎない",
+        "ko": "백색회의가 사우론을 돌 굴두르에서 몰아내지만, 그의 도주는 속임수일 뿐이다",
+        "pt": "O Conselho Branco expulsa Sauron de Dol Guldur, mas a fuga dele não passa de fingimento",
+        "ru": "Белый Совет изгоняет Саурона из Дол Гулдура, но его бегство — лишь притворство",
+        "tr": "Ak Divan Sauron'u Dol Guldur'dan sürer, ama onun kaçışı yalnızca bir aldatmacadır",
+        "zh": "白道会将索隆逐出多古尔都，但他的败逃只是假象"
+      }
+    },
+    {
+      "when": "TA 2951",
+      "text": {
+        "en": "Sauron sends three of the Nazgûl to hold Dol Guldur for him",
+        "de": "Sauron entsendet drei der Nazgûl, die Dol Guldur für ihn halten sollen",
+        "es": "Sauron envía a tres de los Nazgûl a ocupar Dol Guldur en su nombre",
+        "fr": "Sauron envoie trois des Nazgûl tenir Dol Guldur en son nom",
+        "it": "Sauron invia tre dei Nazgûl a tenere Dol Guldur in suo nome",
+        "ja": "サウロンがナズグルのうち三名を送り、ドル・グルドゥアを守らせる",
+        "ko": "사우론이 나즈굴 셋을 보내 돌 굴두르를 지키게 한다",
+        "pt": "Sauron envia três dos Nazgûl para ocupar Dol Guldur em seu nome",
+        "ru": "Саурон посылает троих назгулов удерживать для него Дол Гулдур",
+        "tr": "Sauron, Dol Guldur'u kendi adına elde tutmaları için Nazgûllerden üçünü gönderir",
+        "zh": "索隆派出三个那兹古尔，替他据守多古尔都"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The armies of Dol Guldur attack Lórien three times and invade Thranduil's realm",
+        "de": "Die Heere von Dol Guldur greifen dreimal Lórien an und fallen in Thranduils Reich ein",
+        "es": "Los ejércitos de Dol Guldur atacan Lórien tres veces e invaden el reino de Thranduil",
+        "fr": "Les armées de Dol Guldur attaquent trois fois la Lórien et envahissent le royaume de Thranduil",
+        "it": "Gli eserciti di Dol Guldur attaccano tre volte Lórien e invadono il regno di Thranduil",
+        "ja": "ドル・グルドゥアの軍勢がロリアンを三度攻撃し、スランドゥイルの王国にも攻め入る",
+        "ko": "돌 굴두르의 군대가 로리엔을 세 차례 공격하고 스란두일의 왕국을 침공한다",
+        "pt": "Os exércitos de Dol Guldur atacam Lórien três vezes e invadem o reino de Thranduil",
+        "ru": "Войска Дол Гулдура трижды нападают на Лориэн и вторгаются во владения Трандуила",
+        "tr": "Dol Guldur orduları Lórien'e üç kez saldırır ve Thranduil'in ülkesini istila eder",
+        "zh": "多古尔都的军队三度进攻罗瑞恩，并入侵瑟兰杜伊的王国"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Galadriel brings down the walls of Dol Guldur and opens its dungeons to daylight",
+        "de": "Galadriel reißt die Mauern von Dol Guldur nieder und öffnet seine Verliese dem Tageslicht",
+        "es": "Galadriel derriba los muros de Dol Guldur y abre sus mazmorras a la luz del día",
+        "fr": "Galadriel abat les murs de Dol Guldur et ouvre ses cachots à la lumière du jour",
+        "it": "Galadriel abbatte le mura di Dol Guldur e ne apre le segrete alla luce del giorno",
+        "ja": "ガラドリエルがドル・グルドゥアの城壁を崩し、地下牢を白日のもとにさらす",
+        "ko": "갈라드리엘이 돌 굴두르의 성벽을 무너뜨리고 지하 감옥을 햇빛 아래 드러낸다",
+        "pt": "Galadriel derruba as muralhas de Dol Guldur e abre suas masmorras à luz do dia",
+        "ru": "Галадриэль рушит стены Дол Гулдура и открывает его темницы дневному свету",
+        "tr": "Galadriel Dol Guldur'un surlarını yıkar ve zindanlarını gün ışığına açar",
+        "zh": "加拉德瑞尔推倒多古尔都的城墙，让幽深的地牢敞露在天光之下"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "haldir",
+      "occasion": {
+        "en": "to Frodo, on the high platform at Cerin Amroth, looking towards Dol Guldur",
+        "de": "zu Frodo, auf der hohen Plattform von Cerin Amroth, mit Blick auf Dol Guldur",
+        "es": "a Frodo, en la alta plataforma de Cerin Amroth, mirando hacia Dol Guldur",
+        "fr": "à Frodon, sur la haute plate-forme de Cerin Amroth, le regard vers Dol Guldur",
+        "it": "a Frodo, sull'alta piattaforma di Cerin Amroth, guardando verso Dol Guldur",
+        "ja": "フロドに、ケリン・アムロスの高い台の上でドル・グルドゥアの方を望みながら",
+        "ko": "케린 암로스의 높은 단 위에서 돌 굴두르 쪽을 바라보며 프로도에게",
+        "pt": "a Frodo, na alta plataforma de Cerin Amroth, olhando para Dol Guldur",
+        "ru": "к Фродо, на высоком помосте в Керин Амроте, глядя в сторону Дол Гулдура",
+        "tr": "Frodo'ya, Cerin Amroth'taki yüksek platformda, Dol Guldur'a doğru bakarken",
+        "zh": "对弗罗多，在凯林阿姆洛斯的高台上遥望多古尔都时"
+      }
+    }
+  ]
+}

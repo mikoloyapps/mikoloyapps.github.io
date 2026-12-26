@@ -1,4 +1,4 @@
-![](grimaWormtongue/1.jpg)
+![Gríma Langue de Serpent, le conseiller félon du roi Théoden (film)](grimaWormtongue/1.jpg)
 
 > *« Je vous nomme Láthspell, Mauvaise Nouvelle ; et mauvaise nouvelle est mauvais hôte, dit-on. »*
 >> \- Gríma, à Gandalf dans la grande salle de Meduseld, dans Les Deux Tours

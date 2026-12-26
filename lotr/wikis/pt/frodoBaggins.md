@@ -1,4 +1,4 @@
-![](frodoBaggins/1.jpg)
+![O Um Anel cai no dedo de Frodo no Pônei Saltitante (filme)](frodoBaggins/1.jpg)
 
 > *"Levarei o Anel, embora não conheça o caminho."*
 >> \- Frodo, no Conselho de Elrond

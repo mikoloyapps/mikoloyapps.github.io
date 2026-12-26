@@ -1,4 +1,4 @@
-![](avari/1.jpg)
+![Karanlık bir ormanda yayı ve sadağıyla çömelmiş bir Avarin elfi](avari/1.jpg)
 
 <53>**Avari**, Orta Dünya'daki elf ırkının bir koluydu; Aman'a hiç yolculuk etmemiş olan Moriquendi ("Karanlığın Elfleri") topluluğu ile onların soyundan gelenlerden oluşuyordu. Amanyar ("Aman'dan Olanlar") ve Úmanyar'dan ("Aman'dan Olmayanlar") farklı olarak **Avamanyar** (Quenya dilinde "Aman'a Gitmek İstemeyenler") adıyla da bilinirlerdi.
 

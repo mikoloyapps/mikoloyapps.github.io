@@ -1,4 +1,4 @@
-![](samwiseGamgee/1.jpg)
+![Samvise Gamgee con fiori davanti alla porta gialla di una caverna hobbit (film)](samwiseGamgee/1.jpg)
 
 > *"So che percorreremo una strada molto lunga, verso l'oscurità; ma so che non posso tornare indietro. Ora quel che voglio non è vedere gli Elfi, né i draghi, né le montagne – non so bene neppure io che cosa voglio: ma ho qualcosa da fare prima della fine, e si trova davanti a me, non nella Contea."*
 >> \- La Compagnia dell'Anello
@@ -13,7 +13,7 @@
 
 ## **Primi anni**
 
-![](samwiseGamgee/2.jpg)
+![Sam con il mantello elfico tra colline rocciose durante la Cerca (film)](samwiseGamgee/2.jpg)
 
 <53>Sam era il figlio maschio più giovane di Hamfast e Bell Gamgee, e aveva molti fratelli e sorelle. Giardiniere di mestiere, Sam sembrava un semplice Hobbit dal parlare schietto. Tuttavia, l'amore per gli Elfi, il talento per la poesia e la convinzione che il mondo contenesse meraviglie più grandi di quelle note alla maggior parte degli Hobbit (tutte cose coltivate in lui dal suo maestro Bilbo Baggins) lo distinsero fin dall'inizio. Fu Sam a introdurre per primo (nei romanzi di J.R.R. Tolkien) il tema degli Elfi che salpano dalla Terra di Mezzo, una sottile prefigurazione dell'ultimo viaggio di Bilbo e Frodo attraverso il mare dai Porti Grigi. Viveva con il padre, Hamfast Gamgee, comunemente noto come "il Gaffiere", in Via Saccoforino, nella Contea, vicino a Casa Baggins. Aveva cinque tra fratelli e sorelle: Hamson, Halfred, Margherita, May e Calendula.
 

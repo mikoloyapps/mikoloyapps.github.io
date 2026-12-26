@@ -1,4 +1,4 @@
-![](cirdan/1.jpg)
+![Círdan el Carpintero de Barcos, en la jarcia de un barco, señala hacia el Mar](cirdan/1.jpg)
 
 <53>**Círdan**, también conocido como Nowë y Círdan el Carpintero de Barcos, fue uno de los más altos y nobles de los Sindar, Señor de los Falathrim durante la Primera Edad y Señor de los Puertos Grises a lo largo de la Segunda, la Tercera y la Cuarta Edad. Fue uno de los más sabios y clarividentes de los Elfos y, ya en la Segunda Edad, el elfo más anciano que se conocía en la Tierra Media, y siguió siéndolo durante toda esa edad y hasta entrada la Cuarta. También recibió Narya, uno de los Tres Anillos, de manos de Gil-galad, y lo conservó hasta que se lo entregó a Gandalf. Fue uno de los últimos Elfos en abandonar la Tierra Media: navegó hacia el Oeste en un momento desconocido, después de la muerte del Rey Elessar en el año 120 de la Cuarta Edad.
 

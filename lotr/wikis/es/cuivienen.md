@@ -1,4 +1,4 @@
-![](cuivienen/1.jpg)
+![Los primeros Elfos bajo las estrellas, a orillas de Cuiviénen](cuivienen/1.jpg)
 
 <53>**Cuiviénen** fue el lugar donde despertaron los Quendi (o Elfos).
 
@@ -14,7 +14,7 @@
 
 <53>En 1050 A. Á. tuvo lugar el Despertar de los Elfos. Los Elfos moraron allí durante largo tiempo, dichosos bajo la luz de las estrellas, y vivían contentos. Allí se dividieron en sus tres grupos básicos: los Minyar (Vanyar), los Tatyar (Noldor) y los Nelyar (Teleri); y allí aprendieron y desarrollaron las habilidades básicas de la supervivencia, la cultura y la lengua.
 
-![](cuivienen/2.jpg)
+![Elfos recién despertados contemplan las estrellas sobre el agua de Cuiviénen](cuivienen/2.jpg)
 
 <53>Por desgracia, Melkor descubrió esta tierra antes que los demás Valar. Muchos elfos le temían y se vieron obligados a esconderse, y los que tuvieron la desdicha de quedar rezagados o de verse dominados por el miedo y la infelicidad fueron capturados o asesinados. Años después, Oromë descubrió Cuiviénen en sus viajes por la Tierra Media. Informó de su descubrimiento a los Valar en Valinor y, tras cierto debate, estos decidieron que los Elfos estarían más seguros en las Tierras Imperecederas, en la paz y bajo la protección de los Valar. Oromë regresó a Cuiviénen y allí habló con los Elfos sobre su traslado a Valinor. La primera Separación de los Elfos tuvo lugar entonces, cuando los Eldar, nombre que Oromë dio a los Elfos en la propia lengua de estos, partieron de Cuiviénen hacia Valinor. Algunos de estos elfos se negaron a partir por temor a lo desconocido, se desviaron del camino al llegar a la enorme cordillera de las Montañas Nubladas o simplemente decidieron quedarse en la Tierra Media por voluntad propia.
 

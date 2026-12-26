@@ -1,4 +1,4 @@
-![](ulmo/1.jpg)
+![Koca bir dalga kırılırken Ulmo, üç dişli yabasıyla denizden yükseliyor](ulmo/1.jpg)
 
 > *"Ellerinin eserini haddinden fazla sevme …"*
 >> \- Ulmo, Turgon'a, Silmarillion'da

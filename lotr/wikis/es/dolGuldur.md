@@ -1,4 +1,4 @@
-![](dolGuldur/1.jpg)
+![La fortaleza en ruinas de Dol Guldur, en su colina del Bosque Negro (película)](dolGuldur/1.jpg)
 
 > *"Tememos que ahora esté habitada de nuevo, y con un poder septuplicado."*
 >> \- Haldir, hablando con Frodo en La Comunidad del Anillo

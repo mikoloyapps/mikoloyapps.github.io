@@ -1,4 +1,4 @@
-![](galadriel/1.jpg)
+![Galadriel unter einer Mondsichel in Bruchtal (Film)](galadriel/1.jpg)
 
 > *„Dies ist Nenya, der Ring aus Adamant, und ich bin seine Hüterin.“*
 >> \- Galadriel zu Frodo Beutlin

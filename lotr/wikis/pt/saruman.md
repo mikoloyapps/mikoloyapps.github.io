@@ -1,4 +1,4 @@
-![](saruman/1.jpg)
+![Saruman ergue a palantír no alto de Orthanc (filme)](saruman/1.jpg)
 
 > *"Outrora ele foi tão grande quanto sua fama o fazia. Seu conhecimento era profundo, seu pensamento era sutil, e suas mãos, maravilhosamente hábeis; e ele tinha poder sobre a mente dos outros. Os sábios ele conseguia persuadir, e a gente mais humilde conseguia intimidar. Esse poder ele certamente ainda conserva. Não há muitos na Terra-média que eu diria estarem a salvo se fossem deixados a sós para conversar com ele, mesmo agora que sofreu uma derrota. Gandalf, Elrond e Galadriel, talvez, agora que sua maldade foi exposta, mas pouquíssimos outros."*
 >> \- Aragorn II Elessar, *"As Duas Torres"*
@@ -96,13 +96,13 @@
 
 ## Legado
 
-![](saruman/11.jpg)
+![Saruman vê o Olho de Sauron na palantír de Orthanc (filme)](saruman/11.jpg)
 
 <53>Depois que Saruman partiu de Orthanc, o Rei Elessar entrou na torre com a intenção de reorganizá-la. Lá dentro, os homens de Elessar encontraram muitos tesouros que Saruman havia arrancado do Rei Théoden com trapaças. Havia um armário secreto que só pôde ser encontrado com a ajuda de Gimli; ele continha a Elendilmir original, que se julgava perdida para sempre desde que Isildur pereceu nos Campos de Lis, bem como uma corrente de ouro que, supunha-se, outrora havia sustentado o Um Anel.
 
 ## Destino
 
-![](saruman/12.jpg)
+![Saruman empunha o cajado na Torre de Orthanc (filme)](saruman/12.jpg)
 
 <53>Saruman, sendo um Maia, não morreu de verdade. Seu espírito separou-se do corpo, de modo muito semelhante ao de seu mestre Sauron após a Queda de Númenor. Como espírito incorpóreo, deveria ter sido chamado aos Salões de Mandos, mas a história dá a entender que lhe foi vedado o retorno. Tolkien indicou que seu espírito ficou nu, impotente e errante, para nunca mais voltar à Terra-média:
 
@@ -127,7 +127,7 @@
 
 ---
 
-![](saruman/13.jpg)
+![Saruman contempla seu exército de Uruk-hai em Isengard (filme)](saruman/13.jpg)
 
 <53>A posição de Saruman como chefe dos magos e líder do Conselho Branco (antes de Gandalf) deu-lhe acesso a uma variedade de poderes. Embora viesse a ser derrotado por Gandalf, o Branco, Saruman era de fato muito poderoso em seu auge e conseguiu aprisionar Gandalf, o Cinzento. Gandalf descreveu Saruman como um indivíduo de grande conhecimento, astúcia e habilidade. Era capaz de criar seus próprios Uruk-hai e tinha muitos espiões, quer andassem sobre duas pernas, quer fossem aves, que passavam despercebidos. Era extremamente versado na tradição dos Anéis e em mecânica, e seu conhecimento lhe permitiu criar grandes forjas e explosivos capazes de abrir uma brecha nas muralhas do Abismo de Helm e queimar um Ent até a morte. Infelizmente, o vasto conhecimento de Saruman sobre os Anéis de Poder foi uma das razões que levaram à sua queda, pois ele ficou fascinado pelo poder dos anéis, e em particular pelo Um Anel.
 

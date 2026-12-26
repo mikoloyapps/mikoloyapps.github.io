@@ -1,0 +1,211 @@
+{
+  "sentence": {
+    "en": "Ungoliant, a spirit in the shape of a giant spider, drank the Two Trees dead, then bound the first Dark Lord in her webs until his Balrogs cut him free.",
+    "de": "Ungolianth, ein Geist in Gestalt einer Riesenspinne, saugte den Zwei Bäumen das Leben aus und fesselte dann den ersten Dunklen Herrscher mit ihren Netzen, bis ihn seine Balrogs freischnitten.",
+    "es": "Ungoliant, un espíritu con forma de araña gigante, bebió la vida de los Dos Árboles y luego atrapó en sus telas al primer Señor Oscuro, hasta que los Balrogs de este lo liberaron a tajos.",
+    "fr": "Ungoliant, esprit à forme d'araignée géante, but toute la vie des Deux Arbres, puis ligota le premier Seigneur Ténébreux dans ses toiles, d'où les Balrogs vinrent le délivrer.",
+    "it": "Ungoliant, spirito in forma di ragno gigante, bevve i Due Alberi fino a ucciderli, poi imprigionò il primo Oscuro Signore nelle sue tele, finché i suoi Balrog non lo liberarono recidendole.",
+    "ja": "大蜘蛛の姿をした精霊ウンゴリアントは、二つの木を吸い尽くして枯らし、さらには初代の冥王を糸で縛り上げて、バルログが断ち切って救い出すまで放さなかった。",
+    "ko": "웅골리안트는 거대 거미의 형상을 한 영으로, 두 나무를 말라 죽도록 빨아 마시고 최초의 암흑의 군주마저 거미줄로 옭아맸으나, 발로그들이 줄을 끊고 그를 구해 냈다.",
+    "pt": "Ungoliant, espírito em forma de aranha gigante, bebeu as Duas Árvores até matá-las e depois enredou em suas teias o primeiro Senhor do Escuro, até que os Balrogs dele o soltaram a golpes.",
+    "ru": "Унголиант, дух в облике исполинской паучихи, досуха выпила Два Древа, погубив их, а потом опутала первого Тёмного Властелина паутиной, и освободили его лишь балроги.",
+    "tr": "Dev örümcek biçiminde bir ruh olan Ungoliant, İki Ağaç'ı içip kuruttu; sonra da ilk Karanlıklar Efendisi'ni ağlarıyla sardı, ta ki Balrogları ağları kesip onu kurtarana dek.",
+    "zh": "乌苟立安特是化作巨蜘蛛的神灵，她吸干双圣树，令其枯死，随后又用蛛网缚住首位黑暗魔君，直到他的炎魔赶来斩网相救。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Spirit of darkness in spider form",
+        "de": "Geist der Finsternis in Spinnengestalt",
+        "es": "Espíritu de oscuridad en forma de araña",
+        "fr": "Esprit des ténèbres à forme d'araignée",
+        "it": "Spirito delle tenebre in forma di ragno",
+        "ja": "蜘蛛の姿をした闇の精霊",
+        "ko": "거미 형상을 한 어둠의 영",
+        "pt": "Espírito das trevas em forma de aranha",
+        "ru": "Дух тьмы в облике паука",
+        "tr": "Örümcek biçimli bir karanlık ruhu",
+        "zh": "化身蜘蛛的黑暗神灵"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Killing the Two Trees with Melkor",
+        "de": "Tötung der Zwei Bäume mit Melkor",
+        "es": "Matar a los Dos Árboles con Melkor",
+        "fr": "Destruction des Deux Arbres avec Melkor",
+        "it": "Aver ucciso i Due Alberi con Melkor",
+        "ja": "メルコールと組み二つの木を枯らす",
+        "ko": "멜코르와 함께 두 나무를 죽임",
+        "pt": "Matar as Duas Árvores com Melkor",
+        "ru": "Убийство Двух Древ вместе с Мелькором",
+        "tr": "Melkor'la İki Ağaç'ı öldürmek",
+        "zh": "与米尔寇合谋毁灭双圣树"
+      },
+      "wiki": "twoTreesOfValinor"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Avathar, later Nan Dungortheb",
+        "de": "Avathar, später Nan Dungortheb",
+        "es": "Avathar; más tarde, Nan Dungortheb",
+        "fr": "Avathar, puis Nan Dungortheb",
+        "it": "Avathar, poi Nan Dungortheb",
+        "ja": "アヴァサール、のちナン・ドゥンゴルセブ",
+        "ko": "아바사르, 이후 난 둥고르세브",
+        "pt": "Avathar; depois, Nan Dungortheb",
+        "ru": "Аватар, позже Нан Дунгортеб",
+        "tr": "Avathar, sonra Nan Dungortheb",
+        "zh": "阿瓦沙，后为南顿埚塞布"
+      }
+    },
+    {
+      "label": "daughter",
+      "wiki": "shelob"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Said to have devoured herself",
+        "de": "Soll sich selbst verschlungen haben",
+        "es": "Se devoró a sí misma, según se dice",
+        "fr": "Se serait dévorée elle-même",
+        "it": "Si dice che abbia divorato sé stessa",
+        "ja": "自らを食らい尽くしたという",
+        "ko": "스스로를 먹어 치웠다고 전해짐",
+        "pt": "Teria devorado a si mesma",
+        "ru": "По слухам, пожрала саму себя",
+        "tr": "Söylentiye göre kendini yedi",
+        "zh": "据说吞噬了自己"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Ungoliant deserts Melkor and settles as a spider in shadowed Avathar",
+        "de": "Ungolianth sagt sich von Melkor los und lässt sich als Spinne im schattigen Avathar nieder",
+        "es": "Ungoliant abandona a Melkor y se instala en la sombría Avathar con forma de araña",
+        "fr": "Ungoliant abandonne Melkor et s'établit, sous forme d'araignée, dans l'ombre d'Avathar",
+        "it": "Ungoliant abbandona Melkor e si stabilisce in forma di ragno nell'ombrosa Avathar",
+        "ja": "ウンゴリアントがメルコールのもとを離れ、影深いアヴァサールに蜘蛛の姿で住みつく",
+        "ko": "웅골리안트가 멜코르를 저버리고 그늘진 아바사르에 거미의 모습으로 자리 잡는다",
+        "pt": "Ungoliant abandona Melkor e se instala, em forma de aranha, nas sombras de Avathar",
+        "ru": "Унголиант покидает Мелькора и в облике паучихи поселяется в сумрачном Аватаре",
+        "tr": "Ungoliant, Melkor'u terk eder ve gölgeli Avathar'a örümcek biçiminde yerleşir",
+        "zh": "乌苟立安特背弃米尔寇，化作蜘蛛栖居在幽暗的阿瓦沙"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor seeks out Ungoliant and swears to satisfy any craving she has left",
+        "de": "Melkor sucht Ungolianth auf und schwört, jedes Verlangen zu stillen, das ihr noch bleibt",
+        "es": "Melkor busca a Ungoliant y le jura saciar cualquier ansia que aún le quede",
+        "fr": "Melkor va trouver Ungoliant et jure d'assouvir toute faim qui lui resterait",
+        "it": "Melkor va in cerca di Ungoliant e giura di appagare ogni brama che ancora le resti",
+        "ja": "メルコールがウンゴリアントを探し出し、なお残る渇望を何なりと満たすと誓う",
+        "ko": "멜코르가 웅골리안트를 찾아가 그래도 남는 갈망은 무엇이든 채워 주겠다고 맹세한다",
+        "pt": "Melkor procura Ungoliant e jura saciar qualquer desejo que ainda lhe reste",
+        "ru": "Мелькор отыскивает Унголиант и клянётся утолить любой голод, какой у неё останется",
+        "tr": "Melkor, Ungoliant'ı arayıp bulur ve hâlâ duyduğu her açlığı doyuracağına yemin eder",
+        "zh": "米尔寇找到乌苟立安特，起誓说她若仍有渴求，他必予以满足"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor spears the Two Trees, and Ungoliant drinks them dry and poisons them",
+        "de": "Melkor durchbohrt die Zwei Bäume mit dem Speer, und Ungolianth trinkt sie leer und vergiftet sie",
+        "es": "Melkor alancea los Dos Árboles, y Ungoliant los bebe hasta secarlos y los envenena",
+        "fr": "Melkor transperce les Deux Arbres de sa lance ; Ungoliant les vide de leur sève et les empoisonne",
+        "it": "Melkor trafigge con la lancia i Due Alberi, e Ungoliant li prosciuga e li avvelena",
+        "ja": "メルコールが二つの木を槍で貫き、ウンゴリアントがそれを吸い尽くして毒で侵す",
+        "ko": "멜코르가 창으로 두 나무를 찌르고, 웅골리안트가 수액을 모조리 빨아 마시며 독을 퍼뜨린다",
+        "pt": "Melkor trespassa as Duas Árvores com a lança, e Ungoliant as bebe até secarem e as envenena",
+        "ru": "Мелькор пронзает копьём Два Древа, а Унголиант выпивает их досуха и отравляет",
+        "tr": "Melkor İki Ağaç'a mızrağını saplar, Ungoliant da onları kurutana dek içip zehirler",
+        "zh": "米尔寇用长矛刺穿双圣树，乌苟立安特吸干树液，并注入毒素"
+      }
+    },
+    {
+      "text": {
+        "en": "Ungoliant demands the Silmarils as her pay, but Melkor, now called Morgoth, keeps his fist closed",
+        "de": "Ungolianth fordert die Silmaril als Lohn, doch Melkor, nun Morgoth genannt, hält die Faust geschlossen",
+        "es": "Ungoliant exige los Silmarils como pago, pero Melkor, ahora llamado Morgoth, no abre el puño",
+        "fr": "Ungoliant réclame les Silmarils pour salaire, mais Melkor, désormais nommé Morgoth, garde le poing fermé",
+        "it": "Ungoliant esige i Silmaril come compenso, ma Melkor, ormai chiamato Morgoth, tiene il pugno chiuso",
+        "ja": "ウンゴリアントが報酬にシルマリルを求めるが、今やモルゴスと呼ばれるメルコールは拳を開かない",
+        "ko": "웅골리안트가 대가로 실마릴들을 요구하지만, 이제 모르고스라 불리는 멜코르는 주먹을 펴지 않는다",
+        "pt": "Ungoliant exige as Silmarils como paga, mas Melkor, agora chamado Morgoth, mantém o punho fechado",
+        "ru": "Унголиант требует в уплату Сильмариллы, но Мелькор, отныне Моргот, не разжимает кулака",
+        "tr": "Ungoliant, karşılık olarak Silmarilleri ister; artık Morgoth denen Melkor ise yumruğunu açmaz",
+        "zh": "乌苟立安特索要精灵宝钻作为报酬，已被称为魔苟斯的米尔寇却攥紧拳头不肯交出"
+      }
+    },
+    {
+      "text": {
+        "en": "Ungoliant binds Morgoth in her webs, and his scream brings the Balrogs to free him",
+        "de": "Ungolianth fesselt Morgoth mit ihren Netzen, und sein Schrei ruft die Balrogs herbei, die ihn befreien",
+        "es": "Ungoliant envuelve a Morgoth en sus telas, y el grito de este atrae a los Balrogs, que lo liberan",
+        "fr": "Ungoliant ligote Morgoth dans ses toiles ; à son cri, les Balrogs accourent le délivrer",
+        "it": "Ungoliant avvolge Morgoth nelle sue tele, e l'urlo di lui fa accorrere i Balrog a liberarlo",
+        "ja": "ウンゴリアントがモルゴスを糸で縛り上げ、その絶叫を聞いたバルログが駆けつけて救い出す",
+        "ko": "웅골리안트가 모르고스를 거미줄로 옭아매자 그의 비명을 들은 발로그들이 달려와 구해 낸다",
+        "pt": "Ungoliant enreda Morgoth em suas teias, e o grito dele atrai os Balrogs, que o libertam",
+        "ru": "Унголиант опутывает Моргота паутиной, и на его вопль приходят балроги и освобождают его",
+        "tr": "Ungoliant, Morgoth'u ağlarıyla sarar; çığlığına koşan Balroglar onu kurtarır",
+        "zh": "乌苟立安特用蛛网缚住魔苟斯，他的惨叫引来炎魔，将他解救"
+      }
+    },
+    {
+      "text": {
+        "en": "Ungoliant settles below Ered Gorgoroth, mates with the spider creatures there and eats them",
+        "de": "Ungolianth lässt sich am Fuß der Ered Gorgoroth nieder, paart sich mit den Spinnenwesen dort und frisst sie",
+        "es": "Ungoliant se instala al pie de Ered Gorgoroth, se aparea con las criaturas arácnidas del lugar y las devora",
+        "fr": "Ungoliant s'installe au pied des Ered Gorgoroth, s'y accouple avec les créatures arachnéennes et les dévore",
+        "it": "Ungoliant si insedia ai piedi degli Ered Gorgoroth, vi si accoppia con le creature ragnesche e le divora",
+        "ja": "ウンゴリアントがエレド・ゴルゴロスの麓に住みつき、そこの蜘蛛の怪物と交わっては食らう",
+        "ko": "웅골리안트가 에레드 고르고로스 기슭에 자리 잡고 그곳의 거미들과 짝지은 뒤 잡아먹는다",
+        "pt": "Ungoliant se instala ao pé das Ered Gorgoroth, acasala com as criaturas em forma de aranha dali e as devora",
+        "ru": "Унголиант селится у подножия Эред Горгорот, спаривается с тамошними паучьими тварями и пожирает их",
+        "tr": "Ungoliant, Ered Gorgoroth'un eteklerine yerleşir, oradaki örümcek yaratıklarla çiftleşir ve onları yer",
+        "zh": "乌苟立安特在埃瑞德戈埚洛斯山下住下，与当地的蜘蛛类生物交配，再将它们吃掉"
+      }
+    },
+    {
+      "text": {
+        "en": "Ungoliant wanders into the far south, where rumour says she devours herself",
+        "de": "Ungolianth zieht weit in den Süden, wo sie sich dem Gerücht nach selbst verschlingt",
+        "es": "Ungoliant vaga hasta el lejano sur, donde, según se rumorea, se devora a sí misma",
+        "fr": "Ungoliant s'enfonce dans le Sud lointain où, dit-on, elle finit par se dévorer elle-même",
+        "it": "Ungoliant vaga fino all'estremo sud, dove si narra che divori sé stessa",
+        "ja": "ウンゴリアントがはるか南へさまよい去り、その地で自らを食らい尽くしたと噂される",
+        "ko": "웅골리안트가 머나먼 남쪽으로 떠나고, 그곳에서 스스로를 먹어 치웠다는 소문이 남는다",
+        "pt": "Ungoliant vagueia até o extremo sul, onde, segundo rumores, devora a si mesma",
+        "ru": "Унголиант уходит на дальний юг, где, по слухам, пожирает саму себя",
+        "tr": "Ungoliant uzak güneye çekip gider, söylentiye göre orada kendi kendini yer",
+        "zh": "乌苟立安特流浪到遥远的南方，传说她在那里吞噬了自己"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "morgoth",
+      "occasion": {
+        "en": "to Ungoliant in Avathar, to win her help against the Valar",
+        "de": "zu Ungolianth in Avathar, um ihre Hilfe gegen die Valar zu gewinnen",
+        "es": "a Ungoliant, en Avathar, para ganarse su ayuda contra los Valar",
+        "fr": "à Ungoliant, en Avathar, pour gagner son aide contre les Valar",
+        "it": "a Ungoliant, ad Avathar, per averne l'aiuto contro i Valar",
+        "ja": "ヴァラールに抗する助けを得ようと、アヴァサールでウンゴリアントに",
+        "ko": "아바사르에서 웅골리안트에게, 발라들에 맞설 도움을 청하며",
+        "pt": "a Ungoliant, em Avathar, para obter sua ajuda contra os Valar",
+        "ru": "обращаясь к Унголиант в Аватаре, чтобы заручиться её помощью против валар",
+        "tr": "Ungoliant'a, Avathar'da, Valar'a karşı yardımını kazanmak için",
+        "zh": "在阿瓦沙对乌苟立安特说，以求她相助对抗维拉"
+      }
+    }
+  ]
+}

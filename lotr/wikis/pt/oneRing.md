@@ -1,4 +1,4 @@
-![](oneRing/1.jpg)
+![O Um Anel no dedo encouraçado de Sauron, com a inscrição em brasa (filme)](oneRing/1.jpg)
 
 > *"Um Anel para a todos governar, Um Anel para encontrá-los"*
 >> \- Gandalf, traduzindo a inscrição para Frodo em Bolsão, em A Sociedade do Anel
@@ -12,7 +12,7 @@
 
 ## **A forja**
 
-![](mordor/4.jpg)
+![Barad-dûr com o Olho de Sauron junto à Montanha da Perdição em erupção (filme)](mordor/4.jpg)
 
 #### A Montanha da Perdição e a Torre Escura, onde o Anel foi feito e desfeito (filme)
 

@@ -1,4 +1,4 @@
-![](mithril/1.jpg)
+![Elrond bir mithril parçasını incelerken Prens Durin onu izliyor (dizi)](mithril/1.jpg)
 
 > *"Mithril! Bütün halklar onu arzulardı."*
 >> \- Gandalf, Moria'da Kardeşlik'e, Yüzük Kardeşliği

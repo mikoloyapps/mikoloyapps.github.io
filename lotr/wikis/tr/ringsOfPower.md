@@ -1,4 +1,4 @@
-![](ringsOfPower/1.jpg)
+![Elflerin Üç Yüzüğü (dizi)](ringsOfPower/1.jpg)
 
 > *"Hepsine hükmedecek Tek Yüzük, hepsini o bulacak"*
 >> \- Gandalf, Yüzük Kardeşliği'nde Frodo'ya Çıkın Çıkmazı'nda Yüzük dizelerini okurken

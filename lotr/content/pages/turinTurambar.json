@@ -1,0 +1,256 @@
+{
+  "sentence": {
+    "en": "Túrin Turambar killed the Father of Dragons with one thrust from below, and within a day he had fallen on the same sword, undone by a curse and by his own choices.",
+    "de": "Túrin Turambar tötete den Vater der Drachen mit einem einzigen Stoß von unten, und binnen eines Tages stürzte er sich in dasselbe Schwert, durch einen Fluch und eigene Entscheidungen vernichtet.",
+    "es": "Túrin Turambar mató al Padre de los Dragones de una sola estocada desde abajo, y en menos de un día cayó sobre la misma espada, perdido por una maldición y por sus propias decisiones.",
+    "fr": "Túrin Turambar tua le Père des Dragons d'un seul coup porté par-dessous et, moins d'un jour plus tard, se jeta sur la même épée, perdu par une malédiction et par ses propres choix.",
+    "it": "Túrin Turambar uccise il Padre dei Draghi con un solo colpo dal basso, ed entro un giorno cadde sulla stessa spada, rovinato da una maledizione e dalle proprie scelte.",
+    "ja": "トゥーリン・トゥランバールは竜の祖を下からの一突きで仕留めたが、呪いと自らの選択に追い詰められ、一日と経たぬうちに同じ剣に身を投げて果てた。",
+    "ko": "투린 투람바르는 밑에서 찌른 단 한 번의 일격으로 용들의 아버지를 죽였으나, 저주와 스스로 내린 선택에 무너져 하루도 지나지 않아 같은 검 위에 몸을 던졌다.",
+    "pt": "Túrin Turambar matou o Pai dos Dragões com uma só estocada por baixo e, em menos de um dia, tombou sobre a mesma espada, arruinado por uma maldição e pelas próprias escolhas.",
+    "ru": "Турин Турамбар сразил Отца драконов одним ударом снизу, но не прошло и суток, как он сам бросился на тот же меч: его погубили проклятие и собственный выбор.",
+    "tr": "Túrin Turambar, Ejderhaların Babası'nı alttan tek hamleyle öldürdü; bir gün geçmeden de bir lanetin ve kendi seçimlerinin kurbanı olarak aynı kılıcın üzerine atıldı.",
+    "zh": "图林·图伦拔从下方一剑刺死恶龙之祖，然而不出一天，他便伏在同一把剑上自尽，毁于诅咒，也毁于他自己的抉择。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Killing the dragon Glaurung",
+        "de": "Tötung des Drachen Glaurung",
+        "es": "Matar al dragón Glaurung",
+        "fr": "Avoir tué le dragon Glaurung",
+        "it": "Aver ucciso il drago Glaurung",
+        "ja": "竜グラウルングを討ったこと",
+        "ko": "용 글라우룽을 죽임",
+        "pt": "Matar o dragão Glaurung",
+        "ru": "Убийство дракона Глаурунга",
+        "tr": "Ejderha Glaurung'u öldürmek",
+        "zh": "杀死恶龙格劳龙"
+      },
+      "wiki": "glaurung"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Húrin and Morwen of Dor-lómin",
+        "de": "Húrin und Morwen aus Dor-lómin",
+        "es": "Húrin y Morwen de Dor-lómin",
+        "fr": "Húrin et Morwen de Dor-lómin",
+        "it": "Húrin e Morwen del Dor-lómin",
+        "ja": "ドル＝ローミンのフーリンとモルウェン",
+        "ko": "도르로민의 후린과 모르웬",
+        "pt": "Húrin e Morwen, de Dor-lómin",
+        "ru": "Хурин и Морвен из Дор-ломина",
+        "tr": "Dor-lóminli Húrin ve Morwen",
+        "zh": "多尔-罗明的胡林与墨玟"
+      },
+      "wiki": "hurin"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Niënor, his unrecognised sister",
+        "de": "Nienor, seine unerkannte Schwester",
+        "es": "Niënor, su hermana, sin reconocerla",
+        "fr": "Niënor, sa sœur, sans le savoir",
+        "it": "Niënor, la sorella non riconosciuta",
+        "ja": "妹と気づかずに娶ったニエノール",
+        "ko": "누이인 줄 몰랐던 니에노르",
+        "pt": "Niënor, sua irmã, sem que ele soubesse",
+        "ru": "Ниэнор, его неузнанная сестра",
+        "tr": "Niënor, tanımadığı kız kardeşi",
+        "zh": "涅诺尔，他未能认出的妹妹"
+      }
+    },
+    {
+      "label": "friend",
+      "text": {
+        "en": "Beleg, whom he killed by mistake",
+        "de": "Beleg, den er versehentlich tötete",
+        "es": "Beleg, a quien mató por error",
+        "fr": "Beleg, qu'il tua par erreur",
+        "it": "Beleg, da lui ucciso per errore",
+        "ja": "誤って自ら殺したベレグ",
+        "ko": "실수로 죽인 벨레그",
+        "pt": "Beleg, que ele matou por engano",
+        "ru": "Белег, которого он убил по ошибке",
+        "tr": "Yanlışlıkla öldürdüğü Beleg",
+        "zh": "贝烈格，被他误杀"
+      },
+      "wiki": "beleg"
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "On his own sword, Gurthang, in FA 499",
+        "de": "499 E. Z., durch sein Schwert Gurthang",
+        "es": "Sobre su espada Gurthang, en 499 P. E.",
+        "fr": "Sur sa propre épée, Gurthang, P.A. 499",
+        "it": "Sulla sua spada Gurthang, nel 499 P.E.",
+        "ja": "第一紀499年、自らの剣グアサングで",
+        "ko": "제1시대 499년, 자기 검 구르상에",
+        "pt": "Pela própria espada, Gurthang, 499 P.E.",
+        "ru": "От своего меча Гуртанга, 499 г. П. Э.",
+        "tr": "Kendi kılıcı Gurthang'la, B.Ç. 499",
+        "zh": "第一纪元499年，以佩剑古尔桑自尽"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Morgoth captures Húrin and curses him, his wife and his children",
+        "de": "Morgoth nimmt Húrin gefangen und verflucht ihn, seine Frau und seine Kinder",
+        "es": "Morgoth captura a Húrin y lo maldice a él, a su esposa y a sus hijos",
+        "fr": "Morgoth capture Húrin et le maudit, lui, sa femme et ses enfants",
+        "it": "Morgoth cattura Húrin e maledice lui, la moglie e i figli",
+        "ja": "モルゴスがフーリンを捕らえ、彼とその妻子に呪いをかける",
+        "ko": "모르고스가 후린을 사로잡아 그와 아내, 자식들에게 저주를 내린다",
+        "pt": "Morgoth captura Húrin e lança uma maldição sobre ele, a esposa e os filhos",
+        "ru": "Моргот берёт в плен Хурина и проклинает его самого, его жену и детей",
+        "tr": "Morgoth, Húrin'i tutsak alır; onu, karısını ve çocuklarını lanetler",
+        "zh": "魔苟斯俘获胡林，对他和他的妻子儿女降下诅咒"
+      }
+    },
+    {
+      "text": {
+        "en": "King Thingol of Doriath takes in the boy Túrin and raises him as his own",
+        "de": "König Thingol von Doriath nimmt den Knaben Túrin auf und zieht ihn wie einen eigenen Sohn groß",
+        "es": "El rey Thingol de Doriath acoge al niño Túrin y lo cría como a un hijo",
+        "fr": "Le roi Thingol de Doriath recueille le jeune Túrin et l'élève comme son fils",
+        "it": "Re Thingol del Doriath accoglie il piccolo Túrin e lo cresce come un figlio",
+        "ja": "ドリアスの王シンゴルが少年トゥーリンを引き取り、わが子として育てる",
+        "ko": "도리아스의 왕 싱골이 어린 투린을 거두어 친자식처럼 키운다",
+        "pt": "O rei Thingol de Doriath acolhe o menino Túrin e o cria como filho",
+        "ru": "Тингол, король Дориата, принимает мальчика Турина и растит его как родного сына",
+        "tr": "Doriath Kralı Thingol, küçük Túrin'i yanına alır ve kendi oğlu gibi büyütür",
+        "zh": "多瑞亚斯之王辛葛收留年幼的图林，将他视如己出，抚养成人"
+      }
+    },
+    {
+      "text": {
+        "en": "Túrin flees Doriath after the death of Saeros, before King Thingol can pardon him",
+        "de": "Túrin flieht nach dem Tod des Saeros aus Doriath, ehe König Thingol ihn begnadigen kann",
+        "es": "Túrin huye de Doriath tras la muerte de Saeros, antes de que el rey Thingol pueda perdonarlo",
+        "fr": "Túrin s'enfuit de Doriath après la mort de Saeros, avant que le roi Thingol puisse lui pardonner",
+        "it": "Túrin fugge dal Doriath dopo la morte di Saeros, prima che re Thingol possa perdonarlo",
+        "ja": "サイロスの死後、トゥーリンはシンゴル王が赦しを与える前にドリアスから逃げ去る",
+        "ko": "사에로스가 죽은 뒤 투린이 싱골 왕의 사면을 받기도 전에 도리아스에서 달아난다",
+        "pt": "Túrin foge de Doriath após a morte de Saeros, antes que o rei Thingol possa perdoá-lo",
+        "ru": "После гибели Саэроса Турин бежит из Дориата, прежде чем король Тингол успевает его простить",
+        "tr": "Túrin, Saeros'un ölümünden sonra, Kral Thingol onu bağışlayamadan Doriath'tan kaçar",
+        "zh": "赛罗斯死后，图林逃离多瑞亚斯，辛葛王未及将他赦免"
+      }
+    },
+    {
+      "text": {
+        "en": "Túrin wakes in the dark, takes his rescuer Beleg for a tormentor and kills him",
+        "de": "Túrin erwacht im Dunkeln, hält seinen Retter Beleg für einen Peiniger und tötet ihn",
+        "es": "Túrin despierta en la oscuridad, toma a su salvador, Beleg, por un torturador y lo mata",
+        "fr": "Túrin s'éveille dans le noir, prend Beleg, son sauveur, pour un tourmenteur et le tue",
+        "it": "Túrin si desta nel buio, scambia il suo salvatore Beleg per un aguzzino e lo uccide",
+        "ja": "闇の中で目覚めたトゥーリンが、救いに来たベレグを責め苦を与える敵と思い込んで殺す",
+        "ko": "어둠 속에서 깨어난 투린이 자신을 구한 벨레그를 고문자로 착각해 죽인다",
+        "pt": "Túrin desperta no escuro, toma Beleg, que o resgatara, por um algoz e o mata",
+        "ru": "Турин, очнувшись в темноте, принимает своего спасителя Белега за мучителя и убивает его",
+        "tr": "Karanlıkta uyanan Túrin, kurtarıcısı Beleg'i bir işkenceci sanıp öldürür",
+        "zh": "图林在黑暗中醒来，把前来救他的贝烈格当成折磨他的敌人，将其杀死"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Glaurung and his Orcs enter Nargothrond over the bridge that Túrin had built",
+        "de": "Glaurung und seine Orks dringen über die Brücke, die Túrin hat bauen lassen, in Nargothrond ein",
+        "es": "Glaurung y sus orcos entran en Nargothrond por el puente que Túrin había hecho construir",
+        "fr": "Glaurung et ses Orques entrent dans Nargothrond par le pont que Túrin a fait bâtir",
+        "it": "Glaurung e i suoi Orchi entrano a Nargothrond dal ponte fatto costruire da Túrin",
+        "ja": "グラウルングとオークの軍勢が、トゥーリンの架けさせた橋を渡ってナルゴスロンドに攻め入る",
+        "ko": "글라우룽과 휘하의 오르크들이 투린이 놓은 다리를 건너 나르고스론드로 들어간다",
+        "pt": "Glaurung e seus orcs entram em Nargothrond pela ponte que Túrin mandara construir",
+        "ru": "Глаурунг и его орки входят в Нарготронд по мосту, который построил Турин",
+        "tr": "Glaurung ve orkları, Túrin'in yaptırdığı köprüden geçip Nargothrond'a girer",
+        "zh": "格劳龙与麾下的奥克经由图林所建的桥攻入纳国斯隆德"
+      }
+    },
+    {
+      "text": {
+        "en": "Túrin marries Níniel in Brethil, not knowing that she is his sister Niënor",
+        "de": "Túrin heiratet in Brethil Níniel, ohne zu wissen, dass sie seine Schwester Nienor ist",
+        "es": "Túrin se casa con Níniel en Brethil sin saber que es su hermana Niënor",
+        "fr": "Túrin épouse Níniel en Brethil, sans savoir qu'elle est sa sœur Niënor",
+        "it": "Túrin sposa Níniel nel Brethil, senza sapere che è sua sorella Niënor",
+        "ja": "トゥーリンがブレシルで、妹ニエノールとは知らずにニーニエルを妻に迎える",
+        "ko": "투린이 브레실에서 누이 니에노르인 줄 모르고 니니엘과 결혼한다",
+        "pt": "Túrin se casa com Níniel em Brethil, sem saber que ela é sua irmã Niënor",
+        "ru": "Турин женится в Бретиле на Ниниэль, не зная, что она его сестра Ниэнор",
+        "tr": "Túrin, Brethil'de Níniel'le evlenir; onun kız kardeşi Niënor olduğunu bilmez",
+        "zh": "图林在布瑞希尔与妮涅尔成婚，不知她就是自己的妹妹涅诺尔"
+      }
+    },
+    {
+      "when": "FA 499",
+      "text": {
+        "en": "Túrin kills Glaurung from below at the gorge of Cabed-en-Aras",
+        "de": "Túrin tötet Glaurung an der Schlucht von Cabed-en-Aras von unten her",
+        "es": "Túrin mata a Glaurung desde abajo en la garganta de Cabed-en-Aras",
+        "fr": "Au ravin de Cabed-en-Aras, Túrin tue Glaurung en le frappant par-dessous",
+        "it": "Túrin uccide Glaurung dal basso alla gola di Cabed-en-Aras",
+        "ja": "トゥーリンがカベド＝エン＝アラスの峡谷で、グラウルングを下から刺し殺す",
+        "ko": "투린이 카베드엔아라스 협곡에서 글라우룽을 밑에서 찔러 죽인다",
+        "pt": "Túrin mata Glaurung por baixo, no desfiladeiro de Cabed-en-Aras",
+        "ru": "Турин убивает Глаурунга ударом снизу у ущелья Кабед-эн-Арас",
+        "tr": "Túrin, Cabed-en-Aras boğazında Glaurung'u alttan vurup öldürür",
+        "zh": "图林在卡贝得-恩-阿拉斯峡谷从下方刺死格劳龙"
+      }
+    },
+    {
+      "when": "FA 499",
+      "text": {
+        "en": "Túrin learns who his wife was and falls on his sword Gurthang",
+        "de": "Túrin erfährt, wer seine Frau war, und stürzt sich in sein Schwert Gurthang",
+        "es": "Túrin descubre quién era su esposa y se arroja sobre su espada Gurthang",
+        "fr": "Túrin apprend qui était sa femme et se jette sur son épée Gurthang",
+        "it": "Túrin scopre chi era sua moglie e si getta sulla propria spada Gurthang",
+        "ja": "トゥーリンが妻の正体を知り、自らの剣グアサングに身を投げる",
+        "ko": "아내의 정체를 알게 된 투린이 자신의 검 구르상 위로 몸을 던진다",
+        "pt": "Túrin descobre quem era sua esposa e se lança sobre a espada Gurthang",
+        "ru": "Турин узнаёт, кем была его жена, и бросается на свой меч Гуртанг",
+        "tr": "Túrin, karısının kim olduğunu öğrenir ve kılıcı Gurthang'ın üzerine atılır",
+        "zh": "图林得知妻子的真实身份，伏在佩剑古尔桑上自尽"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Niënor",
+        "de": "Nienor",
+        "es": "Niënor",
+        "fr": "Niënor",
+        "it": "Niënor",
+        "ja": "ニエノール",
+        "ko": "니에노르",
+        "pt": "Niënor",
+        "ru": "Ниэнор",
+        "tr": "Niënor",
+        "zh": "涅诺尔"
+      },
+      "occasion": {
+        "en": "to the unconscious Túrin, before she throws herself into the gorge",
+        "de": "zum bewusstlosen Túrin, bevor sie sich in die Schlucht stürzt",
+        "es": "a Túrin, inconsciente, antes de arrojarse a la garganta",
+        "fr": "à Túrin inconscient, avant de se jeter dans le ravin",
+        "it": "a Túrin privo di sensi, prima di gettarsi nella gola",
+        "ja": "峡谷に身を投げる前、意識のないトゥーリンに",
+        "ko": "협곡에 몸을 던지기 전, 의식을 잃은 투린에게",
+        "pt": "a Túrin, desacordado, antes de se atirar no desfiladeiro",
+        "ru": "бесчувственному Турину, перед тем как броситься в ущелье",
+        "tr": "baygın yatan Túrin'e, kendini boğaza atmadan önce",
+        "zh": "纵身跃入峡谷之前，对昏迷不醒的图林说"
+      }
+    }
+  ]
+}

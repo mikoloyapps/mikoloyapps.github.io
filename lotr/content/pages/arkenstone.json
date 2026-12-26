@@ -1,0 +1,230 @@
+{
+  "sentence": {
+    "en": "The Arkenstone is the white jewel of Erebor's Dwarf-kings: Thorin wanted it above all the dragon's gold, and Bilbo gave it away in the hope of peace.",
+    "de": "Der Arkenstein ist das weiße Juwel der Zwergenkönige vom Erebor: Thorin begehrte ihn mehr als alles Gold des Drachen, und Bilbo gab ihn fort, weil er auf Frieden hoffte.",
+    "es": "La Piedra del Arca es la joya blanca de los reyes enanos de Erebor: Thorin la ansiaba más que todo el oro del dragón, y Bilbo la entregó con la esperanza de lograr la paz.",
+    "fr": "L'Arkenstone est le joyau blanc des rois nains d'Erebor : Thorin la convoitait plus que tout l'or du dragon, et Bilbon s'en défit dans l'espoir de la paix.",
+    "it": "L'Arkengemma è il bianco gioiello dei re nanici di Erebor: Thorin la bramava più di tutto l'oro del drago, e Bilbo la cedette nella speranza della pace.",
+    "ja": "アーケン石は、エレボールのドワーフ王たちの白い宝玉。トーリンが竜のどの黄金よりも欲したこの石を、ビルボは和平を願って手放した。",
+    "ko": "아르켄스톤은 에레보르 난쟁이 왕들의 흰 보석으로, 소린은 용의 황금 전부보다 이것을 더 원했고 빌보는 평화를 바라며 이것을 남에게 내주었다.",
+    "pt": "A Pedra Arken é a joia branca dos reis anões de Erebor: Thorin a desejava mais que todo o ouro do dragão, e Bilbo a entregou na esperança de paz.",
+    "ru": "Аркенстон — белый самоцвет гномьих королей Эребора: Торин жаждал его сильнее, чем всего золота дракона, а Бильбо отдал его в надежде на мир.",
+    "tr": "Arkentaşı, Erebor'un cüce krallarının ak mücevheridir: Thorin onu ejderhanın bütün altınlarından çok istedi, Bilbo ise barış umuduyla başkasına verdi.",
+    "zh": "阿肯宝石是埃瑞博历代矮人王的白色宝石：梭林看重它胜过恶龙的所有黄金，比尔博却为求和平将它拱手送出。"
+  },
+  "facts": [
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Heart of the Mountain",
+        "de": "Herz des Berges",
+        "es": "Corazón de la Montaña",
+        "fr": "Cœur de la Montagne",
+        "it": "Cuore della Montagna",
+        "ja": "山の精髄",
+        "ko": "산의 심장",
+        "pt": "Coração da Montanha",
+        "ru": "Сердце Горы",
+        "tr": "Dağın Kalbi",
+        "zh": "大山之心"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Dug up at the roots of Erebor",
+        "de": "An den Wurzeln des Erebor ausgegraben",
+        "es": "Extraída de las raíces de Erebor",
+        "fr": "Extraite des racines d'Erebor",
+        "it": "Estratta dalle radici di Erebor",
+        "ja": "エレボールの山の根で発掘",
+        "ko": "에레보르의 뿌리에서 발굴",
+        "pt": "Desenterrada nas raízes de Erebor",
+        "ru": "Добыт у корней Эребора",
+        "tr": "Erebor'un köklerinden çıkarılma",
+        "zh": "掘自埃瑞博的山根深处"
+      },
+      "wiki": "erebor"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Shines in the dark with its own light",
+        "de": "Leuchtet im Dunkeln mit eigenem Licht",
+        "es": "Brilla en la oscuridad con luz propia",
+        "fr": "Luit dans le noir de son propre éclat",
+        "it": "Brilla al buio di luce propria",
+        "ja": "闇の中でみずから光を放つ",
+        "ko": "어둠 속에서 스스로 빛남",
+        "pt": "Brilha no escuro com luz própria",
+        "ru": "Сияет в темноте собственным светом",
+        "tr": "Karanlıkta kendi ışığıyla parlar",
+        "zh": "在黑暗中自行发光"
+      }
+    },
+    {
+      "label": "bearers",
+      "text": {
+        "en": "Thrór, Bilbo Baggins, Bard",
+        "de": "Thrór, Bilbo Beutlin, Bard",
+        "es": "Thrór, Bilbo Bolsón, Bardo",
+        "fr": "Thrór, Bilbon Sacquet, Bard",
+        "it": "Thrór, Bilbo Baggins, Bard",
+        "ja": "スロール、ビルボ・バギンズ、バルド",
+        "ko": "스로르, 골목쟁이네 빌보, 바르드",
+        "pt": "Thrór, Bilbo Bolseiro, Bard",
+        "ru": "Трор, Бильбо Бэггинс, Бард",
+        "tr": "Thrór, Bilbo Baggins, Bard",
+        "zh": "瑟罗尔、比尔博·巴金斯、巴德"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Laid on Thorin's breast in his tomb",
+        "de": "Thorin im Grab auf die Brust gelegt",
+        "es": "En la tumba, sobre el pecho de Thorin",
+        "fr": "Au tombeau, sur la poitrine de Thorin",
+        "it": "Posta sul petto di Thorin nella tomba",
+        "ja": "墓所でトーリンの胸に置かれる",
+        "ko": "무덤 속 소린의 가슴 위에 놓임",
+        "pt": "Sobre o peito de Thorin, em seu túmulo",
+        "ru": "Возложен на грудь Торина в гробнице",
+        "tr": "Mezarında Thorin'in göğsüne konuldu",
+        "zh": "安放在墓中梭林的胸前"
+      },
+      "wiki": "thorinII"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The people of Thráin I find a white gem at the roots of Erebor and cut it into a shining globe",
+        "de": "Das Volk Thráins I. findet an den Wurzeln des Erebor ein weißes Juwel und schleift es zur leuchtenden Kugel",
+        "es": "El pueblo de Thráin I halla una gema blanca en las raíces de Erebor y la talla en forma de globo brillante",
+        "fr": "Le peuple de Thráin Ier trouve une gemme blanche aux racines d'Erebor et la taille en un globe étincelant",
+        "it": "Il popolo di Thráin I trova una gemma bianca alle radici di Erebor e la intaglia in un globo splendente",
+        "ja": "スライン一世の民がエレボールの山の根で白い宝石を見つけ、輝く球形に切り磨く",
+        "ko": "스라인 1세의 백성이 에레보르의 뿌리에서 흰 보석을 캐내 빛나는 구체로 깎아 낸다",
+        "pt": "O povo de Thráin I encontra uma gema branca nas raízes de Erebor e a lapida em forma de globo reluzente",
+        "ru": "Народ Траина I находит у корней Эребора белый самоцвет и огранкой превращает его в сияющий шар",
+        "tr": "I. Thráin'in halkı Erebor'un köklerinde ak bir mücevher bulur, yontup ışıldayan bir küreye çevirir",
+        "zh": "瑟莱因一世的族人在埃瑞博的山根处发现一颗白色宝石，将它琢磨成璀璨的圆球"
+      }
+    },
+    {
+      "when": "TA 2590",
+      "text": {
+        "en": "Thrór carries the Arkenstone from the Grey Mountains back to the hall of Thráin in Erebor",
+        "de": "Thrór bringt den Arkenstein aus dem Grauen Gebirge zurück in die Halle Thráins im Erebor",
+        "es": "Thrór lleva la Piedra del Arca desde las Montañas Grises de vuelta al salón de Thráin, en Erebor",
+        "fr": "Thrór rapporte l'Arkenstone des Montagnes Grises à la grande salle de Thráin, à Erebor",
+        "it": "Thrór riporta l'Arkengemma dalle Montagne Grigie nella sala di Thráin a Erebor",
+        "ja": "スロールが灰色山脈からアーケン石を携え、エレボールのスラインの広間に持ち帰る",
+        "ko": "스로르가 아르켄스톤을 회색산맥에서 에레보르에 있는 스라인의 궁전으로 다시 가져온다",
+        "pt": "Thrór leva a Pedra Arken das Montanhas Cinzentas de volta ao salão de Thráin em Erebor",
+        "ru": "Трор переносит Аркенстон из Серых гор обратно в чертог Траина в Эреборе",
+        "tr": "Thrór Arkentaşı'nı Gri Dağlar'dan alıp Erebor'a, Thráin'in salonuna geri getirir",
+        "zh": "瑟罗尔带着阿肯宝石离开灰色山脉，重返埃瑞博的瑟莱因大厅"
+      }
+    },
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug seizes Erebor, and the Arkenstone is lost in the heap of treasure he sleeps on",
+        "de": "Smaug erobert den Erebor, und der Arkenstein verschwindet in dem Schatzhaufen, auf dem der Drache schläft",
+        "es": "Smaug se apodera de Erebor, y la Piedra del Arca se pierde en el montón de tesoros sobre el que duerme",
+        "fr": "Smaug s'empare d'Erebor, et l'Arkenstone se perd dans le monceau de trésors sur lequel il dort",
+        "it": "Smaug conquista Erebor e l'Arkengemma si perde nel cumulo di tesori su cui il drago dorme",
+        "ja": "スマウグがエレボールを奪い、アーケン石はその寝床となった財宝の山に埋もれる",
+        "ko": "스마우그가 에레보르를 차지하고, 아르켄스톤은 그가 깔고 자는 보물 더미에 묻힌다",
+        "pt": "Smaug toma Erebor, e a Pedra Arken se perde no monte de tesouros sobre o qual ele dorme",
+        "ru": "Смауг захватывает Эребор, и Аркенстон теряется в груде сокровищ, на которой спит дракон",
+        "tr": "Smaug Erebor'u ele geçirir ve Arkentaşı, ejderhanın üzerinde uyuduğu hazine yığınında kaybolur",
+        "zh": "斯毛格夺取埃瑞博，阿肯宝石从此湮没在它身下的财宝堆中"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo finds the Arkenstone in the dragon's hall, pockets it and tells none of the Dwarves",
+        "de": "Bilbo findet den Arkenstein in der Halle des Drachen, steckt ihn ein und sagt keinem der Zwerge etwas",
+        "es": "Bilbo encuentra la Piedra del Arca en la sala del dragón, se la guarda y no dice nada a los enanos",
+        "fr": "Bilbon trouve l'Arkenstone dans la salle du dragon, l'empoche et n'en dit rien aux Nains",
+        "it": "Bilbo trova l'Arkengemma nella sala del drago, la intasca e non ne fa parola ai Nani",
+        "ja": "ビルボが竜の広間でアーケン石を見つけて懐に入れ、ドワーフの誰にも打ち明けない",
+        "ko": "빌보가 용의 방에서 아르켄스톤을 찾아 주머니에 넣고 난쟁이들에게는 입을 다문다",
+        "pt": "Bilbo acha a Pedra Arken no salão do dragão, guarda-a no bolso e não conta a nenhum dos anões",
+        "ru": "Бильбо находит Аркенстон в чертоге дракона, прячет его в карман и не говорит об этом никому из гномов",
+        "tr": "Bilbo ejderhanın salonunda Arkentaşı'nı bulur, cebine atar ve cücelerin hiçbirine söylemez",
+        "zh": "比尔博在恶龙的大厅里找到阿肯宝石，揣进口袋，没有告诉任何一个矮人"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo slips out of the besieged Mountain at night and gives the jewel to Bard as a bargaining piece",
+        "de": "Nachts schleicht Bilbo aus dem belagerten Berg und gibt Bard das Juwel als Pfand für die Verhandlungen",
+        "es": "Bilbo se escabulle de noche de la Montaña sitiada y entrega la joya a Bardo como baza para negociar",
+        "fr": "De nuit, Bilbon quitte en secret la Montagne assiégée et remet le joyau à Bard comme monnaie d'échange",
+        "it": "Di notte Bilbo sguscia fuori dalla Montagna assediata e consegna il gioiello a Bard come merce di scambio",
+        "ja": "ビルボが夜、包囲されたはなれ山を抜け出し、取引の切り札として宝玉をバルドに渡す",
+        "ko": "빌보가 밤중에 포위된 산을 빠져나가 바르드에게 보석을 협상 카드로 건넨다",
+        "pt": "Bilbo sai às escondidas da Montanha sitiada, à noite, e entrega a joia a Bard como trunfo para negociar",
+        "ru": "Ночью Бильбо выбирается из осаждённой Горы и отдаёт камень Барду, чтобы тому было чем торговаться",
+        "tr": "Bilbo geceleyin kuşatma altındaki Dağ'dan gizlice çıkar ve mücevheri pazarlık kozu olarak Bard'a verir",
+        "zh": "比尔博趁夜溜出被围的孤山，把宝石交给巴德作为谈判筹码"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin agrees to pay a fourteenth of the silver and gold for the stone and drives Bilbo out",
+        "de": "Thorin willigt ein, für den Stein ein Vierzehntel des Silbers und Goldes zu zahlen, und jagt Bilbo fort",
+        "es": "Thorin accede a pagar por la piedra una catorceava parte de la plata y el oro, y expulsa a Bilbo",
+        "fr": "Thorin accepte de céder un quatorzième de l'argent et de l'or contre la pierre et chasse Bilbon",
+        "it": "Thorin accetta di dare per la gemma un quattordicesimo dell'argento e dell'oro e scaccia Bilbo",
+        "ja": "トーリンが石と引き換えに金銀の十四分の一を払うと認め、ビルボを追い出す",
+        "ko": "소린이 보석의 대가로 금은의 14분의 1을 내주기로 하고 빌보를 쫓아낸다",
+        "pt": "Thorin aceita pagar pela pedra a décima quarta parte da prata e do ouro e expulsa Bilbo",
+        "ru": "Торин соглашается отдать за камень четырнадцатую часть серебра и золота и прогоняет Бильбо",
+        "tr": "Thorin taşa karşılık gümüş ve altının on dörtte birini ödemeyi kabul eder ve Bilbo'yu kovar",
+        "zh": "梭林同意以十四分之一的金银换回宝石，并赶走了比尔博"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard lays the Arkenstone on the dead Thorin's breast in his tomb deep under the Mountain",
+        "de": "Bard legt dem toten Thorin im Grab tief unter dem Berg den Arkenstein auf die Brust",
+        "es": "Bardo deposita la Piedra del Arca sobre el pecho del difunto Thorin, en su tumba en lo hondo de la Montaña",
+        "fr": "Bard dépose l'Arkenstone sur la poitrine de Thorin mort, dans son tombeau au plus profond de la Montagne",
+        "it": "Bard depone l'Arkengemma sul petto di Thorin morto, nella tomba nel profondo della Montagna",
+        "ja": "バルドがはなれ山の地下深くの墓所で、亡きトーリンの胸にアーケン石を置く",
+        "ko": "바르드가 산속 깊은 무덤에 누운 소린의 가슴에 아르켄스톤을 올려놓는다",
+        "pt": "Bard deposita a Pedra Arken sobre o peito de Thorin morto, em seu túmulo nas profundezas da Montanha",
+        "ru": "Бард кладёт Аркенстон на грудь мёртвого Торина в его гробнице глубоко под Горой",
+        "tr": "Bard, Dağ'ın derinliklerindeki mezarında yatan Thorin'in göğsüne Arkentaşı'nı koyar",
+        "zh": "在孤山深处的墓中，巴德将阿肯宝石放在死去的梭林胸前"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "thorinII",
+      "occasion": {
+        "en": "murmured half in a dream, in the dark tunnel under the Mountain",
+        "de": "halb im Traum gemurmelt, im dunklen Gang unter dem Berg",
+        "es": "en un murmullo, medio en sueños, en el oscuro túnel bajo la Montaña",
+        "fr": "murmuré à demi en rêve, dans le tunnel obscur sous la Montagne",
+        "it": "in un mormorio, quasi in sogno, nella galleria buia sotto la Montagna",
+        "ja": "はなれ山の下の暗いトンネルで、夢うつつにつぶやいて",
+        "ko": "산 밑 어두운 굴에서, 꿈결에 잠긴 듯 중얼거리며",
+        "pt": "murmurando, meio em sonho, no túnel escuro sob a Montanha",
+        "ru": "бормоча в полусне, в тёмном туннеле под Горой",
+        "tr": "yarı düş içinde mırıldanarak, Dağ'ın altındaki karanlık tünelde",
+        "zh": "在孤山下漆黑的隧道里，半梦半醒间的低语"
+      }
+    }
+  ]
+}

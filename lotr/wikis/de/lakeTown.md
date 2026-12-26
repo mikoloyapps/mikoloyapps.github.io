@@ -1,4 +1,4 @@
-![](lakeTown/1.jpg)
+![Die Holzdächer, Türme und vereisten Kanäle von Seestadt (Film)](lakeTown/1.jpg)
 
 > *„Doch alles wird in Trauer enden, und der See wird leuchten und brennen.“*
 >> \- Bard beim Vortrag der alten Prophezeiung in Seestadt, in „Der Hobbit: Smaugs Einöde“ (Film)

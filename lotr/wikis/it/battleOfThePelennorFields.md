@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![I Rohirrim caricano gli Orchi che assediano Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"Destatevi, destatevi, Cavalieri di Théoden! Feroci gesta si risvegliano: fuoco e massacro!"*
 >> \- Théoden ai Rohirrim, prima della carica, in Il ritorno del re

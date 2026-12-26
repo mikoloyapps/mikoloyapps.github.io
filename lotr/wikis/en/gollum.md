@@ -1,4 +1,4 @@
-![](gollum/1.jpg)
+![Gollum with a sly, sidelong grin in his dark cave (film)](gollum/1.jpg)
 
 > *"My precious!"*
 >> \- Gollum referring to the Ring

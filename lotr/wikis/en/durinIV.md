@@ -1,4 +1,4 @@
-![](durinIV/1.jpg)
+![Durin IV holds up a shining piece of mithril ore (series)](durinIV/1.jpg)
 
 <53>**Durin IV** was a King of Durin's Folk and of Khazad-dûm in the Second Age.
 

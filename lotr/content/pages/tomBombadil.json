@@ -1,0 +1,232 @@
+{
+  "sentence": {
+    "en": "Tom Bombadil slips the One Ring onto his finger and stays in plain sight; he lives beside the Old Forest with the River-woman's daughter, and no one can say what he is.",
+    "de": "Tom Bombadil streift sich den Einen Ring über den Finger und bleibt doch sichtbar; er lebt mit der Tochter der Flussfrau am Rand des Alten Waldes, und niemand weiß zu sagen, was er ist.",
+    "es": "Tom Bombadil se pone en el dedo el Anillo Único y sigue a la vista de todos; vive junto al Bosque Viejo con la hija de la Mujer del Río, y nadie sabe decir qué es.",
+    "fr": "Tom Bombadil passe l'Anneau Unique à son doigt et reste bien visible ; il vit près de la Vieille Forêt avec la fille de la Femme de la Rivière, et nul ne saurait dire ce qu'il est.",
+    "it": "Tom Bombadil si infila al dito l'Unico Anello e resta visibile a tutti; vive ai margini della Vecchia Foresta con la figlia della Donna del Fiume, e nessuno sa dire che cosa sia.",
+    "ja": "トム・ボンバディルは一つの指輪を指にはめても姿が消えない。古森のそばで川の女の娘と暮らすこの男が何者なのか、答えられる者は誰もいない。",
+    "ko": "절대반지를 손가락에 끼고도 모습이 사라지지 않는 톰 봄바딜은 강의 여인의 딸과 함께 묵은숲 곁에 살며, 그의 정체는 아무도 말하지 못한다.",
+    "pt": "Tom Bombadil põe o Um Anel no dedo e continua à vista de todos; mora à beira da Floresta Velha com a filha da Mulher do Rio, e ninguém sabe dizer o que ele é.",
+    "ru": "Том Бомбадил надевает на палец Кольцо Всевластья — и остаётся у всех на виду; он живёт у Вековечного леса с дочерью Речной Женщины, и никто не может сказать, кто он такой.",
+    "tr": "Tom Bombadil Tek Yüzük'ü parmağına geçirir ama gözden kaybolmaz; Yaşlı Orman'ın kıyısında Nehir Kadını'nın kızıyla yaşar ve kimse onun ne olduğunu söyleyemez.",
+    "zh": "汤姆·邦巴迪尔把至尊戒套上手指，却依然好端端地坐在众人眼前；他与河婆的女儿住在老林子边上，谁也说不清他究竟是什么。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Unknown, a riddle Tolkien left open",
+        "de": "Unbekannt, ein offenes Rätsel Tolkiens",
+        "es": "Desconocida: Tolkien no aclaró el enigma",
+        "fr": "Inconnue, énigme laissée par Tolkien",
+        "it": "Ignota: Tolkien lasciò aperto l'enigma",
+        "ja": "不明（トールキンが残した謎）",
+        "ko": "미상, 톨킨이 남겨 둔 수수께끼",
+        "pt": "Desconhecida, enigma deixado por Tolkien",
+        "ru": "Неизвестна: Толкин не раскрыл загадку",
+        "tr": "Bilinmiyor; Tolkien'in çözmediği bilmece",
+        "zh": "不明，托尔金有意留下的谜"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Being untouched by the One Ring",
+        "de": "Unempfindlichkeit gegen den Einen Ring",
+        "es": "Ser inmune al Anillo Único",
+        "fr": "Son insensibilité à l'Anneau Unique",
+        "it": "Immune al potere dell'Unico Anello",
+        "ja": "一つの指輪の力が及ばないこと",
+        "ko": "절대반지에 영향받지 않음",
+        "pt": "Ser imune ao Um Anel",
+        "ru": "Неподвластность Кольцу Всевластья",
+        "tr": "Tek Yüzük'ten etkilenmemesi",
+        "zh": "丝毫不受至尊戒影响"
+      },
+      "wiki": "oneRing"
+    },
+    {
+      "label": "spouse",
+      "wiki": "goldberry"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Between Old Forest and Barrow-downs",
+        "de": "Zwischen Altem Wald und Hügelgräberhöhen",
+        "es": "Entre el Bosque Viejo y los Túmulos",
+        "fr": "Entre Vieille Forêt et Hauts des Galgals",
+        "it": "Tra Vecchia Foresta e Tumulilande",
+        "ja": "古森と塚山丘陵の間",
+        "ko": "묵은숲과 고분구릉 사이",
+        "pt": "Entre a Floresta Velha e os Túmulos",
+        "ru": "Между Вековечным лесом и Могильниками",
+        "tr": "Yaşlı Orman ile Höyük Yaylaları arası",
+        "zh": "老林子与古冢岗之间"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Iarwain Ben-adar, Forn, Orald",
+        "de": "Iarwain Ben-adar, Forn, Orald",
+        "es": "Iarwain Ben-adar, Forn, Orald",
+        "fr": "Iarwain Ben-adar, Forn, Orald",
+        "it": "Iarwain Ben-adar, Forn, Orald",
+        "ja": "イアルワイン、フォルン、オラルド",
+        "ko": "이아르와인 벤아다르, 포른, 오랄드",
+        "pt": "Iarwain Ben-adar, Forn, Orald",
+        "ru": "Йарвайн Бен-адар, Форн, Оральд",
+        "tr": "Iarwain Ben-adar, Forn, Orald",
+        "zh": "伊阿尔瓦因·本-阿达尔、佛恩、欧拉尔德"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Tom walks the land before it has a river or a single tree",
+        "de": "Tom streift durchs Land, ehe es dort einen Fluss oder auch nur einen einzigen Baum gibt",
+        "es": "Tom recorre la tierra antes de que haya en ella un río o un solo árbol",
+        "fr": "Tom arpente le pays avant même la première rivière et le premier arbre",
+        "it": "Tom percorre la terra prima ancora che vi siano un fiume o un solo albero",
+        "ja": "まだ川もなく、木の一本すらない大地をトムが歩く",
+        "ko": "강도 나무 한 그루도 없던 시절, 톰이 이미 그 땅을 거닌다",
+        "pt": "Tom percorre a terra antes que nela haja um rio ou uma só árvore",
+        "ru": "Том бродит по этой земле, когда на ней нет ещё ни реки, ни единого дерева",
+        "tr": "Tom, henüz ne bir nehir ne de tek bir ağaç varken bu topraklarda dolaşır",
+        "zh": "大地上还没有河流，也没有一棵树，汤姆便已行走其间"
+      }
+    },
+    {
+      "text": {
+        "en": "Tom catches Goldberry in the reeds of the Withywindle and marries her",
+        "de": "Tom fängt Goldbeere im Schilf der Weidenwinde und nimmt sie zur Frau",
+        "es": "Tom atrapa a Baya de Oro entre los juncos del Tornasauce y se casa con ella",
+        "fr": "Tom attrape Baie d'Or parmi les roseaux du Tournesaules et l'épouse",
+        "it": "Tom cattura Baccador tra le canne del Sinuosalice e la prende in moglie",
+        "ja": "トムが枝垂川の葦の茂みでゴールドベリを捕まえ、妻に迎える",
+        "ko": "톰이 버들강 갈대밭에서 금딸기를 붙잡아 아내로 맞는다",
+        "pt": "Tom apanha Fruta d'Ouro entre os juncos do Voltavime e casa-se com ela",
+        "ru": "Том ловит Золотинку в камышах Ветлянки и берёт её в жёны",
+        "tr": "Tom, Söğütlüdere'nin sazları arasında Altınyemiş'i yakalar ve onunla evlenir",
+        "zh": "汤姆在柳条河的芦苇丛中捉住金莓，娶她为妻"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Tom sings Old Man Willow back to sleep and frees Merry and Pippin from the tree",
+        "de": "Tom singt den Alten Weidenmann wieder in den Schlaf und befreit Merry und Pippin aus dem Baum",
+        "es": "Tom adormece de nuevo con su canto al Viejo Hombre-Sauce y libera del árbol a Merry y a Pippin",
+        "fr": "Par son chant, Tom rendort le Vieil Homme-Saule et délivre Merry et Pippin de l'arbre",
+        "it": "Tom riaddormenta col canto il Vecchio Uomo Salice e libera Merry e Pipino dall'albero",
+        "ja": "トムが歌で柳じじいを再び眠らせ、メリーとピピンを木の中から救い出す",
+        "ko": "톰이 노래로 버드나무 영감을 다시 잠재우고 나무에 갇힌 메리와 피핀을 구한다",
+        "pt": "Com seu canto, Tom faz o Velho Salgueiro-homem voltar a dormir e liberta Merry e Pippin da árvore",
+        "ru": "Том песней снова усыпляет Старого Вяза и вызволяет из дерева Мерри и Пиппина",
+        "tr": "Tom, İhtiyar Söğüt Adam'ı şarkısıyla yeniden uyutur, Merry ile Pippin'i ağaçtan kurtarır",
+        "zh": "汤姆用歌声让柳树老头重新睡去，把梅里和皮平从树中救出"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Tom puts on the One Ring in front of Frodo and does not fade from sight",
+        "de": "Tom steckt sich vor Frodos Augen den Einen Ring an und wird nicht unsichtbar",
+        "es": "Tom se pone el Anillo Único delante de Frodo y no desaparece",
+        "fr": "Tom met l'Anneau Unique à son doigt devant Frodon et ne disparaît pas",
+        "it": "Tom si infila l'Unico Anello davanti a Frodo e non scompare alla vista",
+        "ja": "トムがフロドの目の前で一つの指輪をはめるが、その姿は消えない",
+        "ko": "톰이 프로도 앞에서 절대반지를 끼지만 모습이 사라지지 않는다",
+        "pt": "Tom põe o Um Anel no dedo diante de Frodo e não desaparece",
+        "ru": "Том на глазах у Фродо надевает Кольцо Всевластья и не исчезает",
+        "tr": "Tom, Frodo'nun gözü önünde Tek Yüzük'ü takar ama görünmez olmaz",
+        "zh": "汤姆当着弗罗多的面戴上至尊戒，身形却没有消失"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Tom sings a Barrow-wight out of its grave and saves the four hobbits",
+        "de": "Tom vertreibt mit seinem Gesang einen Grabunhold aus dem Hügelgrab und rettet die vier Hobbits",
+        "es": "Tom expulsa con su canto a un tumulario de su tumba y salva a los cuatro hobbits",
+        "fr": "Par son chant, Tom chasse un Être des Galgals de son tertre et sauve les quatre Hobbits",
+        "it": "Tom scaccia col canto uno Spettro dei Tumuli dal suo sepolcro e salva i quattro Hobbit",
+        "ja": "トムが歌の力で塚人を塚から追い払い、四人のホビットを救う",
+        "ko": "톰이 노래로 고분악령을 무덤에서 몰아내고 네 호빗을 구한다",
+        "pt": "Com seu canto, Tom expulsa uma Criatura Tumular do túmulo e salva os quatro hobbits",
+        "ru": "Том песней изгоняет умертвие из могилы и спасает четверых хоббитов",
+        "tr": "Tom, söylediği şarkıyla bir Höyüklü Kişi'yi mezarından kovar ve dört hobbiti kurtarır",
+        "zh": "汤姆用歌声把古冢尸妖逐出坟冢，救下四个霍比特人"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gandalf tells the Council of Elrond that Tom would soon forget the Ring or throw it away",
+        "de": "Gandalf erklärt im Rat von Elrond, Tom würde den Ring bald vergessen oder wegwerfen",
+        "es": "Gandalf dice en el Concilio de Elrond que Tom pronto olvidaría el Anillo o lo tiraría",
+        "fr": "Gandalf déclare au Conseil d'Elrond que Tom aurait tôt fait d'oublier l'Anneau ou de le jeter",
+        "it": "Gandalf dice al Consiglio di Elrond che Tom dimenticherebbe presto l'Anello o lo getterebbe via",
+        "ja": "ガンダルフがエルロンドの会議で、トムは指輪をじきに忘れるか捨ててしまうだろうと語る",
+        "ko": "간달프가 엘론드의 회의에서 톰은 반지를 곧 잊거나 버릴 것이라고 말한다",
+        "pt": "Gandalf diz ao Conselho de Elrond que Tom logo esqueceria o Anel ou o jogaria fora",
+        "ru": "Гэндальф говорит на Совете Элронда, что Том скоро забыл бы о Кольце или выбросил бы его",
+        "tr": "Gandalf, Elrond'un Divanı'nda Tom'un Yüzük'ü çok geçmeden unutacağını ya da atacağını söyler",
+        "zh": "甘道夫在埃尔隆德的会议上说，汤姆很快就会忘掉魔戒，或是把它随手丢开"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry wounds the Witch-king with the barrow blade that Tom gave him",
+        "de": "Merry verwundet den Hexenkönig mit der Klinge aus dem Hügelgrab, die Tom ihm gegeben hat",
+        "es": "Merry hiere al Rey Brujo con la hoja de los Túmulos que le dio Tom",
+        "fr": "Merry blesse le Roi-Sorcier avec la lame des Galgals que Tom lui a donnée",
+        "it": "Merry ferisce il Re Stregone con la lama dei Tumuli che Tom gli ha donato",
+        "ja": "メリーが、トムから授かった塚山の剣で魔王に傷を負わせる",
+        "ko": "메리가 톰에게 받은 고분의 칼로 마술사왕에게 상처를 입힌다",
+        "pt": "Merry fere o Rei dos Bruxos com a lâmina dos túmulos que Tom lhe deu",
+        "ru": "Мерри ранит Короля-чародея клинком из Могильников — подарком Тома",
+        "tr": "Merry, Tom'un verdiği höyük kılıcıyla Cadı Kral'ı yaralar",
+        "zh": "梅里用汤姆所赠的古冢宝剑刺伤巫王"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf leaves the hobbits on their road home and goes to Tom for a long talk",
+        "de": "Gandalf trennt sich auf dem Heimweg von den Hobbits und sucht Tom zu einem langen Gespräch auf",
+        "es": "Gandalf se separa de los hobbits en el camino de regreso y va a ver a Tom para charlar largo y tendido",
+        "fr": "Gandalf quitte les Hobbits sur le chemin du retour et va s'entretenir longuement avec Tom",
+        "it": "Gandalf lascia gli Hobbit sulla via di casa e va da Tom per una lunga chiacchierata",
+        "ja": "ガンダルフが家路をたどるホビットたちと別れ、トムとゆっくり語り合うため彼のもとへ向かう",
+        "ko": "간달프가 귀향길의 호빗들과 헤어져 톰과 긴 이야기를 나누러 간다",
+        "pt": "Gandalf deixa os hobbits no caminho de casa e vai ter uma longa conversa com Tom",
+        "ru": "Гэндальф расстаётся с хоббитами на их пути домой и сворачивает к Тому для долгой беседы",
+        "tr": "Gandalf, eve dönen hobbitlerden yolda ayrılıp uzun uzun konuşmak üzere Tom'a gider",
+        "zh": "甘道夫在归乡途中与霍比特人分别，去找汤姆长谈"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "tomBombadil",
+      "occasion": {
+        "en": "to Frodo and his friends in his house, when Frodo asks him who he is",
+        "de": "zu Frodo und seinen Freunden in seinem Haus, als Frodo ihn fragt, wer er ist",
+        "es": "a Frodo y sus amigos en su casa, cuando Frodo le pregunta quién es",
+        "fr": "à Frodon et à ses amis, dans sa maison, quand Frodon lui demande qui il est",
+        "it": "a Frodo e ai suoi amici, in casa sua, quando Frodo gli chiede chi sia",
+        "ja": "自宅で、何者なのかと尋ねるフロドとその友人たちに",
+        "ko": "프로도가 누구냐고 묻자, 자기 집에서 프로도와 친구들에게",
+        "pt": "a Frodo e seus amigos, em sua casa, quando Frodo lhe pergunta quem ele é",
+        "ru": "в своём доме — Фродо и его друзьям, когда Фродо спрашивает, кто он",
+        "tr": "evinde Frodo ile dostlarına, Frodo ona kim olduğunu sorunca",
+        "zh": "在自己家中，弗罗多问他是谁时，对弗罗多和他的朋友们"
+      }
+    }
+  ]
+}

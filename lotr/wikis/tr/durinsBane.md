@@ -1,4 +1,4 @@
-![](durinsBane/1.jpg)
+![Kral III. Durin, Khazad-dûm'un derinliklerinde Balrog'un karşısında (dizi)](durinsBane/1.jpg)
 
 > *"Karanlık ateş sana fayda etmez, Udûn alevi."*
 >> \- Gandalf, Khazad-dûm Köprüsü'nde Balrog'a, Yüzük Kardeşliği

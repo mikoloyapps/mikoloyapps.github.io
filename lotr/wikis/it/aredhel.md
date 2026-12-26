@@ -1,4 +1,4 @@
-![](aredhel/1.jpg)
+![Aredhel prende la mano di Eöl, l'Elfo Scuro, nella foresta di Nan Elmoth](aredhel/1.jpg)
 
 <53>**Aredhel**, nota anche come Aredhel Ar-Feiniel, la "Bianca Signora dei Noldor", era l'unica figlia femmina e la terzogenita del Principe Supremo noldorin Fingolfin e di sua moglie Anairë. Aredhel era la sorella di Fingon, Turgon e Argon, e la madre di Maeglin.
 

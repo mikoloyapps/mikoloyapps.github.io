@@ -1,0 +1,151 @@
+{
+  "sentence": {
+    "en": "Aegnor, a brother of Galadriel, loved the mortal wise-woman Andreth but never married her, and he fell when Morgoth broke the Siege of Angband.",
+    "de": "Aegnor, ein Bruder Galadriels, liebte die sterbliche weise Frau Andreth, heiratete sie aber nie; er fiel, als Morgoth die Belagerung von Angband durchbrach.",
+    "es": "Aegnor, hermano de Galadriel, amó a la sabia mortal Andreth, pero nunca se casó con ella, y cayó cuando Morgoth rompió el Sitio de Angband.",
+    "fr": "Frère de Galadriel, Aegnor aima Andreth, sage parmi les mortels, sans jamais l'épouser, et tomba lorsque Morgoth rompit le Siège d'Angband.",
+    "it": "Aegnor, uno dei fratelli di Galadriel, amò la saggia mortale Andreth ma non la sposò mai, e cadde quando Morgoth ruppe l'Assedio di Angband.",
+    "ja": "ガラドリエルの兄アイグノールは、死すべき人間の賢女アンドレスを愛しながらも結婚することはなく、モルゴスがアングバンドの包囲を破ったときに討ち死にした。",
+    "ko": "갈라드리엘의 오빠 아에그노르는 지혜로운 인간 여인 안드레스를 사랑했으나 끝내 혼인하지 않았고, 모르고스가 앙반드 공성을 깨뜨렸을 때 전사했다.",
+    "pt": "Aegnor, irmão de Galadriel, amou a sábia mortal Andreth, mas nunca se casou com ela, e tombou quando Morgoth rompeu o Cerco de Angband.",
+    "ru": "Аэгнор, брат Галадриэли, любил смертную — мудрую Андрет, но так и не взял её в жёны и пал, когда Моргот прорвал Осаду Ангбанда.",
+    "tr": "Galadriel'in ağabeylerinden Aegnor, ölümlü bilge kadın Andreth'i sevdi ama onunla hiç evlenmedi; Morgoth Angband Kuşatması'nı yardığında da can verdi.",
+    "zh": "加拉德瑞尔的兄长艾格诺尔爱上了凡人女智者安德瑞丝，却始终没有娶她；魔苟斯突破安格班合围之时，他战死沙场。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "His love for the mortal Andreth",
+        "de": "Seine Liebe zur sterblichen Andreth",
+        "es": "Su amor por la mortal Andreth",
+        "fr": "Son amour pour la mortelle Andreth",
+        "it": "L'amore per la mortale Andreth",
+        "ja": "死すべき人間アンドレスへの愛",
+        "ko": "인간 여인 안드레스를 향한 사랑",
+        "pt": "Seu amor pela mortal Andreth",
+        "ru": "Любовь к смертной деве Андрет",
+        "tr": "Ölümlü Andreth'e duyduğu aşk",
+        "zh": "对凡人女子安德瑞丝的爱"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "finarfin"
+    },
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Finrod, Angrod and Galadriel",
+        "de": "Finrod, Angrod und Galadriel",
+        "es": "Finrod, Angrod y Galadriel",
+        "fr": "Finrod, Angrod et Galadriel",
+        "it": "Finrod, Angrod e Galadriel",
+        "ja": "フィンロド、アングロド、ガラドリエル",
+        "ko": "핀로드, 앙그로드, 갈라드리엘",
+        "pt": "Finrod, Angrod e Galadriel",
+        "ru": "Финрод, Ангрод и Галадриэль",
+        "tr": "Finrod, Angrod ve Galadriel",
+        "zh": "芬罗德、安格罗德与加拉德瑞尔"
+      }
+    },
+    {
+      "label": "realm",
+      "wiki": "dorthonion"
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "In the Dagor Bragollach, FA 455",
+        "de": "455 E. Z., in der Dagor Bragollach",
+        "es": "En la Dagor Bragollach, 455 P. E.",
+        "fr": "Dagor Bragollach, P.A. 455",
+        "it": "Nella Dagor Bragollach, 455 P.E.",
+        "ja": "第一紀455年、ダゴール・ブラゴルラハ",
+        "ko": "제1시대 455년, 다고르 브라골라크",
+        "pt": "Na Dagor Bragollach, 455 P.E.",
+        "ru": "В Дагор Браголлах, 455 г. П. Э.",
+        "tr": "Dagor Bragollach, B.Ç. 455",
+        "zh": "第一纪元455年，达戈·布拉戈拉赫之战"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Aegnor is born in Tirion during the Noontide of Valinor",
+        "de": "Aegnor wird während des Mittags von Valinor in Tirion geboren",
+        "es": "Aegnor nace en Tirion durante el Mediodía de Valinor",
+        "fr": "Aegnor naît à Tirion pendant le Midi de Valinor",
+        "it": "Aegnor nasce a Tirion durante il Meriggio di Valinor",
+        "ja": "ヴァリノールの真昼の時代、アイグノールがティリオンに生まれる",
+        "ko": "발리노르의 전성기에 아에그노르가 티리온에서 태어난다",
+        "pt": "Aegnor nasce em Tirion durante o Apogeu de Valinor",
+        "ru": "Аэгнор рождается в Тирионе в пору Полдня Валинора",
+        "tr": "Aegnor, Valinor'un Öğle Vakti'nde Tirion'da doğar",
+        "zh": "艾格诺尔在维林诺的全盛时期生于提力安"
+      }
+    },
+    {
+      "text": {
+        "en": "Aegnor and his brothers follow the host of the Ñoldor to Middle-earth",
+        "de": "Aegnor und seine Brüder folgen dem Heer der Noldor nach Mittelerde",
+        "es": "Aegnor y sus hermanos siguen a la hueste de los Noldor hasta la Tierra Media",
+        "fr": "Aegnor et ses frères suivent l'ost des Noldor jusqu'en Terre du Milieu",
+        "it": "Aegnor e i suoi fratelli seguono la schiera dei Noldor nella Terra di Mezzo",
+        "ja": "アイグノールと兄たちが、ノルドールの軍勢に続いて中つ国（なかつくに）へ渡る",
+        "ko": "아에그노르와 형제들이 놀도르 대군을 따라 가운데땅으로 향한다",
+        "pt": "Aegnor e seus irmãos seguem o exército dos Noldor rumo à Terra-média",
+        "ru": "Аэгнор и его братья следуют за войском нолдор в Средиземье",
+        "tr": "Aegnor ile kardeşleri, Noldor ordusunun peşinden Orta Dünya'ya gider",
+        "zh": "艾格诺尔与兄弟们跟随诺多族大军前往中洲"
+      }
+    },
+    {
+      "text": {
+        "en": "Aegnor and Angrod hold the northern slopes of Dorthonion against Morgoth",
+        "de": "Aegnor und Angrod halten die Nordhänge Dorthonions gegen Morgoth",
+        "es": "Aegnor y Angrod defienden de Morgoth las laderas septentrionales de Dorthonion",
+        "fr": "Aegnor et Angrod tiennent les pentes septentrionales du Dorthonion face à Morgoth",
+        "it": "Aegnor e Angrod difendono contro Morgoth le pendici settentrionali del Dorthonion",
+        "ja": "アイグノールとアングロドが、ドルソニオンの北斜面を守ってモルゴスに備える",
+        "ko": "아에그노르와 앙그로드가 도르소니온 북쪽 비탈을 지키며 모르고스에 맞선다",
+        "pt": "Aegnor e Angrod defendem as encostas setentrionais de Dorthonion contra Morgoth",
+        "ru": "Аэгнор и Ангрод удерживают северные склоны Дортониона против Моргота",
+        "tr": "Aegnor ile Angrod, Dorthonion'un kuzey yamaçlarını Morgoth'a karşı tutar",
+        "zh": "艾格诺尔与安格罗德驻守多松尼安北坡，抵御魔苟斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Aegnor and the mortal wise-woman Andreth fall in love, but they never marry",
+        "de": "Aegnor und die sterbliche weise Frau Andreth verlieben sich ineinander, heiraten aber nie",
+        "es": "Aegnor y la sabia mortal Andreth se enamoran, pero nunca llegan a casarse",
+        "fr": "Aegnor et Andreth, sage parmi les mortels, s'éprennent l'un de l'autre, mais ne se marient jamais",
+        "it": "Aegnor e la saggia mortale Andreth si innamorano, ma non si sposano mai",
+        "ja": "アイグノールと死すべき人間の賢女アンドレスが恋に落ちるが、二人が結婚することはない",
+        "ko": "아에그노르와 지혜로운 인간 여인 안드레스가 사랑에 빠지지만 끝내 혼인하지 않는다",
+        "pt": "Aegnor e a sábia mortal Andreth se apaixonam, mas nunca se casam",
+        "ru": "Аэгнор и мудрая Андрет, смертная женщина, влюбляются друг в друга, но так и не вступают в брак",
+        "tr": "Aegnor ile ölümlü bilge kadın Andreth birbirlerine âşık olur, ama hiç evlenmezler",
+        "zh": "艾格诺尔与凡人女智者安德瑞丝相爱，但两人始终没有成婚"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Morgoth breaks the Siege of Angband, and Aegnor is killed along with his brother Angrod",
+        "de": "Morgoth durchbricht die Belagerung von Angband, und Aegnor fällt zusammen mit seinem Bruder Angrod",
+        "es": "Morgoth rompe el Sitio de Angband, y Aegnor muere junto a su hermano Angrod",
+        "fr": "Morgoth rompt le Siège d'Angband, et Aegnor est tué ainsi que son frère Angrod",
+        "it": "Morgoth rompe l'Assedio di Angband e Aegnor viene ucciso insieme al fratello Angrod",
+        "ja": "モルゴスがアングバンドの包囲を破り、アイグノールは兄アングロドとともに討たれる",
+        "ko": "모르고스가 앙반드 공성을 깨뜨리고, 아에그노르는 형 앙그로드와 함께 전사한다",
+        "pt": "Morgoth rompe o Cerco de Angband, e Aegnor é morto junto com seu irmão Angrod",
+        "ru": "Моргот прорывает Осаду Ангбанда, и Аэгнор гибнет вместе со своим братом Ангродом",
+        "tr": "Morgoth Angband Kuşatması'nı yarar; Aegnor, kardeşi Angrod'la birlikte öldürülür",
+        "zh": "魔苟斯突破安格班合围，艾格诺尔与兄长安格罗德一同阵亡"
+      }
+    }
+  ]
+}

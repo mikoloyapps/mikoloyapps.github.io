@@ -1,0 +1,194 @@
+{
+  "sentence": {
+    "en": "The Laiquendi, or Green-elves, lost their king Denethor in battle against Morgoth's army and never chose another, living hidden among the rivers of Ossiriand.",
+    "de": "Die Laiquendi oder Grünelben verloren ihren König Denethor im Kampf gegen Morgoths Heer, wählten nie wieder einen neuen und lebten verborgen an den Flüssen von Ossiriand.",
+    "es": "Los Laiquendi, o Elfos Verdes, perdieron a su rey Denethor en combate contra el ejército de Morgoth y nunca eligieron a otro; vivían ocultos entre los ríos de Ossiriand.",
+    "fr": "Les Laiquendi, ou Elfes Verts, perdirent leur roi Denethor au combat contre l'armée de Morgoth et n'en choisirent jamais d'autre, vivant cachés parmi les rivières de l'Ossiriand.",
+    "it": "I Laiquendi, o Elfi Verdi, persero re Denethor in battaglia contro l'esercito di Morgoth e non ne scelsero mai un altro, vivendo nascosti tra i fiumi dell'Ossiriand.",
+    "ja": "緑のエルフことライクウェンディは、モルゴス軍との戦いで王デネソールを失うと、二度と王を選ぶことなく、オッシリアンドの川のあいだに隠れ住んだ。",
+    "ko": "라이퀜디, 곧 초록요정은 모르고스 군대와의 전투에서 왕 데네소르를 잃은 뒤 다시는 왕을 세우지 않고 옷시리안드의 강들 사이에 숨어 살았다.",
+    "pt": "Os Laiquendi, ou elfos verdes, perderam seu rei Denethor em batalha contra o exército de Morgoth e nunca escolheram outro, vivendo ocultos entre os rios de Ossiriand.",
+    "ru": "Лаиквенди, или зелёные эльфы, потеряли своего короля Денетора в битве с войском Моргота, нового так и не избрали и жили скрытно среди рек Оссирианда.",
+    "tr": "Laiquendi, yani Yeşil Elfler, kralları Denethor'u Morgoth'un ordusuyla savaşta yitirince bir daha kral seçmedi, Ossiriand'ın nehirleri arasında gizlenerek yaşadı.",
+    "zh": "莱昆迪即绿精灵，他们的王德内梭尔在与魔苟斯大军的交战中阵亡，此后他们再未立王，隐居在欧西瑞安德的河流之间。"
+  },
+  "facts": [
+    {
+      "label": "home",
+      "text": {
+        "en": "Ossiriand, Land of Seven Rivers",
+        "de": "Ossiriand, Land der Sieben Flüsse",
+        "es": "Ossiriand, Tierra de los Siete Ríos",
+        "fr": "Ossiriand, Pays des Sept Rivières",
+        "it": "Ossiriand, Terra dei Sette Fiumi",
+        "ja": "七つの川の国オッシリアンド",
+        "ko": "일곱 강의 땅 옷시리안드",
+        "pt": "Ossiriand, Terra dos Sete Rios",
+        "ru": "Оссирианд, Земля Семи Рек",
+        "tr": "Ossiriand, Yedi Nehir Ülkesi",
+        "zh": "七河之地欧西瑞安德"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Nandor who crossed the Blue Mountains",
+        "de": "Nandor von jenseits der Blauen Berge",
+        "es": "Nandor que cruzaron las Montañas Azules",
+        "fr": "Nandor venus par les Montagnes Bleues",
+        "it": "Nandor che varcarono i Monti Azzurri",
+        "ja": "青の山脈を越えたナンドール",
+        "ko": "청색산맥을 넘어온 난도르",
+        "pt": "Nandor que cruzaram as Montanhas Azuis",
+        "ru": "Нандор, перешедшие Синие горы",
+        "tr": "Mavi Dağlar'ı aşan Nandor",
+        "zh": "翻越蓝色山脉的南多族"
+      },
+      "wiki": "nandor"
+    },
+    {
+      "label": "leader",
+      "wiki": "denethor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Green clothing and singing by day",
+        "de": "Grüne Kleidung und Gesang bei Tag",
+        "es": "Vestir de verde y cantar de día",
+        "fr": "Habits verts et chants en plein jour",
+        "it": "Vesti verdi e canti in pieno giorno",
+        "ja": "緑の衣をまとい、昼に歌うこと",
+        "ko": "초록빛 옷과 낮에 부르는 노래",
+        "pt": "Trajes verdes e cantos durante o dia",
+        "ru": "Зелёные одежды и пение при свете дня",
+        "tr": "Yeşil giysileri ve gündüz şarkıları",
+        "zh": "身着绿衣，白日歌唱"
+      }
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Spears and bows, no steel",
+        "de": "Speere und Bogen, kein Stahl",
+        "es": "Lanzas y arcos, nada de acero",
+        "fr": "Lances et arcs, sans acier",
+        "it": "Lance e archi, niente acciaio",
+        "ja": "槍と弓（鋼の武器は持たない）",
+        "ko": "창과 활, 강철 무기는 없음",
+        "pt": "Lanças e arcos, sem aço",
+        "ru": "Копья и луки, никакой стали",
+        "tr": "Mızrak ve yay, çelik kullanmazlar",
+        "zh": "长矛与弓箭，没有钢制兵器"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Lenwë's followers leave Olwë's host at the Anduin rather than cross the Misty Mountains",
+        "de": "Lenwes Gefolgsleute trennen sich am Anduin von Olwes Schar, statt das Nebelgebirge zu überqueren",
+        "es": "Los seguidores de Lenwë dejan la hueste de Olwë en el Anduin por no cruzar las Montañas Nubladas",
+        "fr": "Les fidèles de Lenwë quittent l'ost d'Olwë au bord de l'Anduin plutôt que de franchir les Monts Brumeux",
+        "it": "I seguaci di Lenwë lasciano la schiera di Olwë presso l'Anduin per non varcare le Montagne Nebbiose",
+        "ja": "レンウェに従う者たちが霧ふり山脈を越えようとせず、アンドゥインでオルウェの一行と別れる",
+        "ko": "렌웨를 따르는 이들이 안개산맥을 넘는 대신 안두인강에서 올웨의 무리를 떠난다",
+        "pt": "Os seguidores de Lenwë deixam a hoste de Olwë no Anduin para não cruzar as Montanhas Sombrias",
+        "ru": "Спутники Ленвэ покидают народ Ольвэ у Андуина, не желая переходить Мглистые горы",
+        "tr": "Lenwë'yi izleyenler, Dumanlı Dağlar'ı aşmak yerine Anduin'de Olwë'nin kafilesinden ayrılır",
+        "zh": "兰威的追随者不愿翻越迷雾山脉，在安都因河畔离开欧尔威的队伍"
+      }
+    },
+    {
+      "text": {
+        "en": "Denethor leads his people over the Blue Mountains to settle in Ossiriand",
+        "de": "Denethor führt sein Volk über die Blauen Berge nach Ossiriand, wo es sich niederlässt",
+        "es": "Denethor conduce a su pueblo a través de las Montañas Azules para establecerse en Ossiriand",
+        "fr": "Denethor conduit son peuple par-delà les Montagnes Bleues pour s'établir en Ossiriand",
+        "it": "Denethor guida il suo popolo oltre i Monti Azzurri per stabilirsi nell'Ossiriand",
+        "ja": "デネソールが民を率いて青の山脈を越え、オッシリアンドに住み着く",
+        "ko": "데네소르가 백성을 이끌고 청색산맥을 넘어 옷시리안드에 정착한다",
+        "pt": "Denethor conduz seu povo através das Montanhas Azuis para se estabelecer em Ossiriand",
+        "ru": "Денетор ведёт свой народ через Синие горы и селится с ним в Оссирианде",
+        "tr": "Denethor, halkını Mavi Dağlar'ın ötesine geçirip Ossiriand'a yerleştirir",
+        "zh": "德内梭尔率领族人翻越蓝色山脉，定居欧西瑞安德"
+      }
+    },
+    {
+      "text": {
+        "en": "Denethor answers Thingol's call for aid and is slain by Morgoth's forces at Amon Ereb",
+        "de": "Denethor folgt Thingols Hilferuf und wird am Amon Ereb von Morgoths Truppen erschlagen",
+        "es": "Denethor acude a la llamada de auxilio de Thingol y cae ante las fuerzas de Morgoth en Amon Ereb",
+        "fr": "Denethor répond à l'appel à l'aide de Thingol et tombe à Amon Ereb sous les coups des forces de Morgoth",
+        "it": "Denethor accoglie la richiesta d'aiuto di Thingol ed è ucciso dalle forze di Morgoth ad Amon Ereb",
+        "ja": "デネソールがシンゴルの救援の求めに応じ、アモン・エレブでモルゴスの軍勢に討たれる",
+        "ko": "데네소르가 싱골의 원군 요청에 응했다가 아몬 에레브에서 모르고스 군대에 목숨을 잃는다",
+        "pt": "Denethor atende ao pedido de ajuda de Thingol e é morto pelas forças de Morgoth em Amon Ereb",
+        "ru": "Денетор откликается на призыв Тингола о помощи и гибнет от рук воинов Моргота на Амон Эребе",
+        "tr": "Denethor, Thingol'ün yardım çağrısına koşar ve Amon Ereb'de Morgoth'un güçlerince öldürülür",
+        "zh": "德内梭尔响应辛葛的求援，在阿蒙埃瑞布被魔苟斯的军队杀害"
+      }
+    },
+    {
+      "text": {
+        "en": "The Green-elves take no new king after Denethor and become a secretive people",
+        "de": "Nach Denethor wählen die Grünelben keinen neuen König und werden zu einem verschlossenen Volk",
+        "es": "Los Elfos Verdes no toman nuevo rey tras Denethor y se convierten en un pueblo reservado",
+        "fr": "Les Elfes Verts ne se donnent plus de roi après Denethor et deviennent un peuple secret",
+        "it": "Dopo Denethor gli Elfi Verdi non scelgono un nuovo re e diventano un popolo elusivo",
+        "ja": "緑のエルフはデネソールの後に新たな王を立てず、人目を避けて暮らす民となる",
+        "ko": "초록요정이 데네소르 이후 새 왕을 세우지 않고 은밀히 숨어 사는 종족이 된다",
+        "pt": "Os elfos verdes não aceitam novo rei depois de Denethor e se tornam um povo reservado",
+        "ru": "После Денетора зелёные эльфы не избирают нового короля и становятся скрытным народом",
+        "tr": "Yeşil Elfler, Denethor'dan sonra yeni bir kral seçmez ve gizliliğe bürünen bir halk olur",
+        "zh": "德内梭尔死后，绿精灵不再立新王，从此行踪隐秘"
+      }
+    },
+    {
+      "when": "FA 310",
+      "text": {
+        "en": "The Green-elves demand that Finrod lead the newly arrived Men out of Ossiriand",
+        "de": "Die Grünelben verlangen von Finrod, die neu angekommenen Menschen aus Ossiriand fortzuführen",
+        "es": "Los Elfos Verdes exigen a Finrod que se lleve de Ossiriand a los Hombres recién llegados",
+        "fr": "Les Elfes Verts exigent que Finrod emmène hors d'Ossiriand les Hommes nouvellement arrivés",
+        "it": "Gli Elfi Verdi esigono che Finrod conduca fuori dall'Ossiriand gli Uomini appena giunti",
+        "ja": "緑のエルフがフィンロドに、来たばかりの人間をオッシリアンドから連れ出すよう求める",
+        "ko": "초록요정이 핀로드에게 새로 온 인간들을 옷시리안드 밖으로 데려가라고 요구한다",
+        "pt": "Os elfos verdes exigem que Finrod leve para fora de Ossiriand os homens recém-chegados",
+        "ru": "Зелёные эльфы требуют, чтобы Финрод увёл из Оссирианда недавно пришедших людей",
+        "tr": "Yeşil Elfler, yeni gelen insanları Ossiriand'dan götürmesini Finrod'dan talep eder",
+        "zh": "绿精灵要求芬罗德带领新来的人类离开欧西瑞安德"
+      }
+    },
+    {
+      "text": {
+        "en": "The Green-elves help Beren and his son Dior ambush the Dwarves who sacked Menegroth",
+        "de": "Die Grünelben helfen Beren und seinem Sohn Dior, den Zwergen aufzulauern, die Menegroth geplündert haben",
+        "es": "Los Elfos Verdes ayudan a Beren y a su hijo Dior a emboscar a los Enanos que saquearon Menegroth",
+        "fr": "Les Elfes Verts aident Beren et son fils Dior à tendre une embuscade aux Nains qui ont pillé Menegroth",
+        "it": "Gli Elfi Verdi aiutano Beren e suo figlio Dior a tendere un agguato ai Nani saccheggiatori di Menegroth",
+        "ja": "緑のエルフがベレンとその息子ディオルに加勢し、メネグロスを略奪したドワーフを待ち伏せる",
+        "ko": "초록요정이 베렌과 그 아들 디오르를 도와 메네그로스를 약탈한 난쟁이들을 매복 습격한다",
+        "pt": "Os elfos verdes ajudam Beren e seu filho Dior a emboscar os anões que saquearam Menegroth",
+        "ru": "Зелёные эльфы помогают Берену и его сыну Диору устроить засаду на гномов, разоривших Менегрот",
+        "tr": "Yeşil Elfler, Menegroth'u yağmalayan cücelere pusu kuran Beren ile oğlu Dior'a yardım eder",
+        "zh": "绿精灵协助贝伦和他的儿子迪奥，伏击洗劫明霓国斯的矮人"
+      }
+    },
+    {
+      "text": {
+        "en": "After Beleriand is destroyed, surviving Green-elves join Lindon, Lothlórien and Mirkwood",
+        "de": "Nach dem Untergang Beleriands ziehen überlebende Grünelben nach Lindon, Lothlórien und in den Düsterwald",
+        "es": "Tras la ruina de Beleriand, los Elfos Verdes supervivientes pasan a Lindon, Lothlórien y el Bosque Negro",
+        "fr": "Après la ruine du Beleriand, les Elfes Verts survivants gagnent le Lindon, la Lothlórien et la Forêt Noire",
+        "it": "Distrutto il Beleriand, gli Elfi Verdi superstiti si uniscono alle genti di Lindon, Lothlórien e Bosco Atro",
+        "ja": "ベレリアンドの滅亡後、生き残った緑のエルフがリンドン、ロスロリアン、闇の森の民に加わる",
+        "ko": "벨레리안드가 파괴된 뒤 살아남은 초록요정이 린돈과 로스로리엔, 어둠숲에 합류한다",
+        "pt": "Destruída Beleriand, elfos verdes sobreviventes se unem a Lindon, Lothlórien e Floresta das Trevas",
+        "ru": "После гибели Белерианда уцелевшие зелёные эльфы вливаются в народы Линдона, Лотлориэна и Лихолесья",
+        "tr": "Beleriand yok olunca sağ kalan Yeşil Elfler Lindon, Lothlórien ve Kuyutorman halklarına katılır",
+        "zh": "贝烈瑞安德毁灭后，幸存的绿精灵融入林顿、洛丝罗瑞恩和黑森林"
+      }
+    }
+  ]
+}

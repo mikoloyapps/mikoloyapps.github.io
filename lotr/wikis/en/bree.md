@@ -1,4 +1,4 @@
-![](bree/1.jpg)
+![The hobbits enter Bree on a dark, rainy night (film)](bree/1.jpg)
 
 > *"But there's no accounting for East and West, as we say in Bree"*
 >> \- Barliman Butterbur, to Frodo in the common room of the Prancing Pony, in The Fellowship of the Ring

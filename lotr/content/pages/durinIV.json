@@ -1,0 +1,100 @@
+{
+  "sentence": {
+    "en": "Durin IV ruled Khazad-dûm in the Second Age with a Ring of Power inherited from Durin III, and looked so like Durin I that many took him for the first king reborn.",
+    "de": "Durin IV. herrschte im Zweiten Zeitalter über Khazad-dûm, trug einen von Durin III. ererbten Ring der Macht und glich Durin I. so sehr, dass viele in ihm den wiedergeborenen ersten König sahen.",
+    "es": "Durin IV reinó en Khazad-dûm en la Segunda Edad con un Anillo de Poder heredado de Durin III, y se parecía tanto a Durin I que muchos lo tuvieron por el primer rey renacido.",
+    "fr": "Roi de Khazad-dûm au Second Âge, Durin IV hérita d’un Anneau de Pouvoir de Durin III et ressemblait tant à Durin Ier que beaucoup crurent voir en lui le premier roi réincarné.",
+    "it": "Durin IV regnò su Khazad-dûm nella Seconda Era con un Anello del Potere ereditato da Durin III, e somigliava tanto a Durin I che molti lo credettero il primo re rinato.",
+    "ja": "ドゥリン四世は、ドゥリン三世から受け継いだ力の指輪を帯びて第二紀のカザド＝ドゥムを治め、ドゥリン一世に生き写しだったため、多くの者から最初の王の生まれ変わりと信じられた。",
+    "ko": "두린 4세는 두린 3세에게서 내려온 힘의 반지를 지니고 제2시대 크하잣둠을 다스렸으며, 두린 1세를 빼닮아 많은 이가 첫 왕의 환생으로 여겼다.",
+    "pt": "Durin IV governou Khazad-dûm na Segunda Era com um Anel de Poder herdado de Durin III e era tão parecido com Durin I que muitos viam nele o primeiro rei renascido.",
+    "ru": "Дурин IV правил Кхазад-думом во Вторую Эпоху, унаследовал от Дурина III Кольцо власти и был так похож на Дурина I, что многие считали его возродившимся первым королём.",
+    "tr": "IV. Durin, İkinci Çağ'da III. Durin'den miras kalan bir Güç Yüzüğü'yle Khazad-dûm'a hükmetti; I. Durin'e öyle benziyordu ki birçokları onu yeniden doğan ilk kral sandı.",
+    "zh": "都林四世在第二纪元统治卡扎督姆，持有传自都林三世的力量之戒；他的相貌酷似都林一世，许多人都认为他就是那位始王转世。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Khazad-dûm in the Second Age",
+        "de": "König Khazad-dûms im Zweiten Zeitalter",
+        "es": "Rey de Khazad-dûm en la Segunda Edad",
+        "fr": "Roi de Khazad-dûm au Second Âge",
+        "it": "Re di Khazad-dûm nella Seconda Era",
+        "ja": "第二紀のカザド＝ドゥムの王",
+        "ko": "제2시대 크하잣둠의 왕",
+        "pt": "Rei de Khazad-dûm na Segunda Era",
+        "ru": "Король Кхазад-дума во Вторую Эпоху",
+        "tr": "İkinci Çağ'da Khazad-dûm Kralı",
+        "zh": "第二纪元的卡扎督姆之王"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Held by many to be Durin I reborn",
+        "de": "Für viele Durin I., wiedergeboren",
+        "es": "Ser para muchos Durin I renacido",
+        "fr": "Durin Ier réincarné, selon beaucoup",
+        "it": "Creduto da molti Durin I rinato",
+        "ja": "ドゥリン一世の生まれ変わりとの評判",
+        "ko": "두린 1세의 환생으로 널리 여겨짐",
+        "pt": "Ser, para muitos, Durin I renascido",
+        "ru": "Для многих — возрождённый Дурин I",
+        "tr": "Çoklarınca dirilmiş I. Durin sayılması",
+        "zh": "被许多人视为都林一世转世"
+      }
+    },
+    {
+      "label": "house",
+      "text": {
+        "en": "Durin's Folk",
+        "de": "Durins Volk",
+        "es": "Pueblo de Durin",
+        "fr": "Peuple de Durin",
+        "it": "Popolo di Durin",
+        "ja": "ドゥリンの一族",
+        "ko": "두린 일족",
+        "pt": "Povo de Durin",
+        "ru": "Народ Дурина",
+        "tr": "Durin'in Halkı",
+        "zh": "都林一族"
+      },
+      "wiki": "dwarves"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Descendant of Durin III",
+        "de": "Nachkomme Durins III",
+        "es": "Descendiente de Durin III",
+        "fr": "Descendant de Durin III",
+        "it": "Discendente di Durin III",
+        "ja": "ドゥリン三世の子孫",
+        "ko": "두린 3세의 후손",
+        "pt": "Descendente de Durin III",
+        "ru": "Потомок Дурина III",
+        "tr": "III. Durin'in soyundan",
+        "zh": "都林三世的后裔"
+      },
+      "wiki": "durinIII"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Owain Arthur (The Rings of Power)",
+        "de": "Owain Arthur (Die Ringe der Macht)",
+        "es": "Owain Arthur (Los Anillos de Poder)",
+        "fr": "Owain Arthur (Les Anneaux de pouvoir)",
+        "it": "Owain Arthur (Gli Anelli del Potere)",
+        "ja": "オワイン・アーサー（『力の指輪』）",
+        "ko": "오와인 아서(〈힘의 반지〉)",
+        "pt": "Owain Arthur (Os Anéis de Poder)",
+        "ru": "Оуайн Артур («Кольца власти»)",
+        "tr": "Owain Arthur (Güç Yüzükleri)",
+        "zh": "欧文·阿瑟（《力量之戒》）"
+      }
+    }
+  ]
+}

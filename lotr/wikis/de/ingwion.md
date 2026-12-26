@@ -1,4 +1,4 @@
-![](ingwion/1.jpg)
+![Ingwion in goldener Rüstung mit dem Heer von Valinor im Krieg des Zorns](ingwion/1.jpg)
 
 <53>**Ingwion** war ein Vanyar-Elb und der Sohn von Ingwe, dem Hochkönig der Elben.
 

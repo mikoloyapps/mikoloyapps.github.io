@@ -1,4 +1,4 @@
-![](mouthOfSauron/1.jpg)
+![La Bouche de Sauron, les yeux cachés sous son haut heaume (film)](mouthOfSauron/1.jpg)
 
 > *« Je suis la Bouche de Sauron. »*
 >> \- La Bouche de Sauron, telle qu'elle se nomme elle-même dans le chapitre sur la Porte Noire, dans Le Retour du Roi

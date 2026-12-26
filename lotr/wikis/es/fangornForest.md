@@ -1,4 +1,4 @@
-![](fangornForest/1.jpg)
+![Dos figuras con capa ante un arroyo rocoso, bajo los viejos árboles de Fangorn](fangornForest/1.jpg)
 
 > *"Es viejo y está lleno de recuerdos."*
 >> \- Legolas, a Aragorn y Gimli en el lindero del bosque, en Las dos torres
@@ -99,7 +99,7 @@
 
 <53>El cambio más importante afecta a la decisión de ir a la guerra. En la película, la Cámara de los Ents opta por mantenerse al margen, y Pippin consigue que Bárbol los lleve por las cercanías de Isengard, donde el Ent descubre un campo de tocones y llama a los suyos con un rugido. Los Ents de Tolkien están al tanto de la tala y toman la decisión por sí mismos. La película gana un giro repentino; el libro muestra a unas criaturas lentas a las que nada puede detener una vez que se han decidido.
 
-![](treebeard/1.jpg)
+![Bárbol en Isengard (película)](treebeard/1.jpg)
 
 #### Bárbol, el más viejo de los Ents (película)
 

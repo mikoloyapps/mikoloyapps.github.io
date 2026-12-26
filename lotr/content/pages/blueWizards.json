@@ -1,0 +1,217 @@
+{
+  "sentence": {
+    "en": "Alatar and Pallando, two wizards in sea-blue robes, went into the East to work against Sauron, and even Tolkien was unsure how they fared.",
+    "de": "Alatar und Pallando, zwei Zauberer in meerblauen Gewändern, zogen in den Osten, um gegen Sauron zu wirken, und selbst Tolkien war sich nicht sicher, wie es ihnen erging.",
+    "es": "Alatar y Pallando, dos magos de túnicas azul mar, se adentraron en el Este para combatir a Sauron, y ni el propio Tolkien sabía con certeza qué suerte corrieron.",
+    "fr": "Alatar et Pallando, deux magiciens en robe bleu de mer, partirent dans l'Est œuvrer contre Sauron, et Tolkien lui-même ne savait trop quel fut leur sort.",
+    "it": "Alatar e Pallando, due Stregoni dalle vesti blu mare, andarono nell'Est per contrastare Sauron, e nemmeno Tolkien era certo di quale fosse stata la loro sorte.",
+    "ja": "海の青のローブをまとう二人の魔法使いアラタールとパルランドは、サウロンに抗するため東方へ赴いたが、その首尾はトールキンにさえ定かでなかった。",
+    "ko": "바다처럼 푸른 로브를 입은 두 마법사 알라타르와 팔란도는 사우론에 맞서기 위해 동부로 떠났으며, 그들의 성패는 톨킨조차 확신하지 못했다.",
+    "pt": "Alatar e Pallando, dois magos de vestes azul-mar, foram para o Leste agir contra Sauron, e nem o próprio Tolkien sabia ao certo como se saíram.",
+    "ru": "Алатар и Палландо, двое волшебников в одеяниях цвета морской синевы, ушли на Восток бороться с Сауроном, и даже Толкин не знал наверняка, насколько они преуспели.",
+    "tr": "Deniz mavisi cüppeli iki büyücü, Alatar ile Pallando, Sauron'a karşı çalışmak üzere Doğu'ya gitti; başlarına ne geldiğinden Tolkien bile emin değildi.",
+    "zh": "阿拉塔尔与帕蓝多这两位身穿海蓝色长袍的巫师深入东方对抗索隆，而他们结局如何，就连托尔金也说不准。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Maiar, two of the five Wizards",
+        "de": "Maiar, zwei der fünf Zauberer",
+        "es": "Maiar, dos de los cinco Magos",
+        "fr": "Maiar, deux des cinq Magiciens",
+        "it": "Maiar, due dei cinque Stregoni",
+        "ja": "マイアール、五人の魔法使いのうち二人",
+        "ko": "마이아, 다섯 마법사 중 둘",
+        "pt": "Maiar, dois dos cinco magos",
+        "ru": "Майар, двое из пяти волшебников",
+        "tr": "Maiar, beş Büyücü'nün ikisi",
+        "zh": "迈雅，五位巫师中的两位"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Alatar and Pallando, Ithryn Luin",
+        "de": "Alatar und Pallando, Ithryn Luin",
+        "es": "Alatar y Pallando, Ithryn Luin",
+        "fr": "Alatar et Pallando, Ithryn Luin",
+        "it": "Alatar e Pallando, Ithryn Luin",
+        "ja": "アラタールとパルランド、イスリン・ルイン",
+        "ko": "알라타르와 팔란도, 이스륀 루인",
+        "pt": "Alatar e Pallando, Ithryn Luin",
+        "ru": "Алатар и Палландо, Итрин Луин",
+        "tr": "Alatar ve Pallando, Ithryn Luin",
+        "zh": "阿拉塔尔与帕蓝多、伊斯林路因"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Their mission against Sauron in the East",
+        "de": "Ihr Auftrag gegen Sauron im Osten",
+        "es": "Su misión contra Sauron en el Este",
+        "fr": "Leur mission contre Sauron dans l'Est",
+        "it": "La missione contro Sauron nell'Est",
+        "ja": "サウロンに抗する東方での使命",
+        "ko": "동부에서 사우론에 맞선 임무",
+        "pt": "Missão contra Sauron no Leste",
+        "ru": "Миссия против Саурона на Востоке",
+        "tr": "Doğu'da Sauron'a karşı görevleri",
+        "zh": "前往东方对抗索隆的使命"
+      },
+      "wiki": "sauron"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Uncertain; Tolkien feared they failed",
+        "de": "Ungewiss; laut Tolkien wohl gescheitert",
+        "es": "Incierto; Tolkien temía que fracasaran",
+        "fr": "Incertain ; Tolkien craignait un échec",
+        "it": "Incerto; Tolkien temeva un fallimento",
+        "ja": "不明、トールキンは失敗を危惧",
+        "ko": "불확실함, 톨킨은 실패를 우려",
+        "pt": "Incerto; Tolkien temia seu fracasso",
+        "ru": "Неясна; Толкин опасался их неудачи",
+        "tr": "Belirsiz; Tolkien'e göre belki başarısız",
+        "zh": "不明，托尔金担心他们失败了"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Vala Oromë chooses his Maia Alatar to go to Middle-earth as one of the Wizards",
+        "de": "Der Vala Orome wählt seinen Maia Alatar aus, als einer der Zauberer nach Mittelerde zu gehen",
+        "es": "El Vala Oromë elige a su Maia Alatar para ir a la Tierra Media como uno de los Magos",
+        "fr": "Le Vala Oromë choisit son Maia Alatar pour aller en Terre du Milieu comme l'un des Magiciens",
+        "it": "Il Vala Oromë sceglie il suo Maia Alatar perché vada nella Terra di Mezzo come uno degli Stregoni",
+        "ja": "ヴァラのオロメが、中つ国へ赴く魔法使いの一人に自らのマイア、アラタールを選ぶ",
+        "ko": "발라 오로메가 자신의 마이아 알라타르를 가운데땅으로 갈 마법사로 선택한다",
+        "pt": "O Vala Oromë escolhe seu Maia Alatar para ir à Terra-média como um dos magos",
+        "ru": "Вала Оромэ выбирает своего майа Алатара, чтобы отправить его в Средиземье одним из волшебников",
+        "tr": "Vala Oromë, Büyücülerden biri olarak Orta Dünya'ya gitmesi için Maia'sı Alatar'ı seçer",
+        "zh": "维拉欧洛米选派麾下的迈雅阿拉塔尔，以巫师身份前往中洲"
+      }
+    },
+    {
+      "text": {
+        "en": "Alatar asks his friend Pallando to join him on the mission to Middle-earth",
+        "de": "Alatar bittet seinen Freund Pallando, ihn auf der Mission nach Mittelerde zu begleiten",
+        "es": "Alatar pide a su amigo Pallando que lo acompañe en la misión a la Tierra Media",
+        "fr": "Alatar demande à son ami Pallando de l'accompagner dans sa mission en Terre du Milieu",
+        "it": "Alatar chiede all'amico Pallando di accompagnarlo in missione nella Terra di Mezzo",
+        "ja": "アラタールが友パルランドを中つ国への使命に誘う",
+        "ko": "알라타르가 친구 팔란도에게 가운데땅으로 가는 임무에 함께하자고 청한다",
+        "pt": "Alatar pede ao amigo Pallando que o acompanhe na missão à Terra-média",
+        "ru": "Алатар просит своего друга Палландо присоединиться к его миссии в Средиземье",
+        "tr": "Alatar, dostu Pallando'dan Orta Dünya'daki göreve kendisiyle birlikte gelmesini ister",
+        "zh": "阿拉塔尔邀请好友帕蓝多同赴中洲，共担使命"
+      }
+    },
+    {
+      "text": {
+        "en": "The five Wizards arrive in Middle-earth, around TA 1000 by the account in Unfinished Tales",
+        "de": "Die fünf Zauberer treffen in Mittelerde ein, laut „Nachrichten aus Mittelerde“ um 1000 D. Z.",
+        "es": "Los cinco Magos llegan a la Tierra Media, hacia 1000 T. E. según el relato de Cuentos inconclusos",
+        "fr": "Les cinq Magiciens arrivent en Terre du Milieu, vers T.A. 1000 selon les Contes et légendes inachevés",
+        "it": "I cinque Stregoni giungono nella Terra di Mezzo, intorno al 1000 T.E. secondo i Racconti incompiuti",
+        "ja": "『終わらざりし物語』によれば第三紀1000年頃、五人の魔法使いが中つ国に到着する",
+        "ko": "『끝나지 않은 이야기』에 따르면 제3시대 1000년경 다섯 마법사가 가운데땅에 도착한다",
+        "pt": "Os cinco magos chegam à Terra-média por volta de 1000 T.E., segundo o relato de Contos Inacabados",
+        "ru": "Пятеро волшебников прибывают в Средиземье — около 1000 г. Т. Э., согласно «Неоконченным преданиям»",
+        "tr": "Beş Büyücü, Bitmemiş Öyküler'deki anlatıya göre Ü.Ç. 1000 dolaylarında Orta Dünya'ya varır",
+        "zh": "五位巫师来到中洲，据《未完的传说》记述，时间约为第三纪元1000年"
+      }
+    },
+    {
+      "text": {
+        "en": "Alatar and Pallando journey into the East with Saruman to weaken Sauron's forces there",
+        "de": "Alatar und Pallando ziehen mit Saruman in den Osten, um Saurons Streitkräfte dort zu schwächen",
+        "es": "Alatar y Pallando viajan al Este con Saruman para debilitar allí a las fuerzas de Sauron",
+        "fr": "Alatar et Pallando gagnent l'Est avec Saroumane pour y affaiblir les forces de Sauron",
+        "it": "Alatar e Pallando viaggiano nell'Est con Saruman per indebolire le forze di Sauron in quelle terre",
+        "ja": "アラタールとパルランドがサルマンとともに東方へ旅立ち、その地のサウロンの勢力を弱めようとする",
+        "ko": "알라타르와 팔란도가 사우론의 동부 세력을 약화하려고 사루만과 함께 동부로 떠난다",
+        "pt": "Alatar e Pallando viajam com Saruman ao Leste para enfraquecer as forças de Sauron na região",
+        "ru": "Алатар и Палландо уходят с Саруманом на Восток, чтобы ослабить там силы Саурона",
+        "tr": "Alatar ve Pallando, Sauron'un oradaki güçlerini zayıflatmak için Saruman'la birlikte Doğu'ya gider",
+        "zh": "阿拉塔尔和帕蓝多与萨茹曼一同前往东方，以削弱索隆在那里的势力"
+      }
+    },
+    {
+      "text": {
+        "en": "Saruman comes back from the East, but the two Blue Wizards never return to the West",
+        "de": "Saruman kommt aus dem Osten zurück, doch die beiden Blauen Zauberer kehren nie in den Westen heim",
+        "es": "Saruman vuelve del Este, pero los dos Magos Azules nunca regresan al Oeste",
+        "fr": "Saroumane revient de l'Est, mais les deux Magiciens Bleus ne regagnent jamais l'Ouest",
+        "it": "Saruman torna dall'Est, ma i due Stregoni Blu non fanno mai ritorno all'Ovest",
+        "ja": "サルマンは東方から戻るが、二人の青の魔法使いは二度と西方に帰らない",
+        "ko": "사루만은 동부에서 돌아오지만 두 청색의 마법사는 끝내 서녘으로 돌아오지 않는다",
+        "pt": "Saruman volta do Leste, mas os dois Magos Azuis nunca retornam ao Oeste",
+        "ru": "Саруман приходит с Востока обратно, но двое Синих волшебников на Запад так и не возвращаются",
+        "tr": "Saruman Doğu'dan geri gelir, ama iki Mavi Büyücü bir daha Batı'ya dönmez",
+        "zh": "萨茹曼从东方归来，两位蓝袍巫师却再也没有回到西方"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "J.R.R. Tolkien",
+        "de": "J.R.R. Tolkien",
+        "es": "J.R.R. Tolkien",
+        "fr": "J.R.R. Tolkien",
+        "it": "J.R.R. Tolkien",
+        "ja": "J.R.R.トールキン",
+        "ko": "J.R.R. 톨킨",
+        "pt": "J.R.R. Tolkien",
+        "ru": "Дж. Р. Р. Толкин",
+        "tr": "J.R.R. Tolkien",
+        "zh": "J.R.R.托尔金"
+      },
+      "occasion": {
+        "en": "in a late note on the five Wizards",
+        "de": "in einer späten Notiz über die fünf Zauberer",
+        "es": "en una nota tardía sobre los cinco Magos",
+        "fr": "dans une note tardive sur les cinq Magiciens",
+        "it": "in una nota tarda sui cinque Stregoni",
+        "ja": "五人の魔法使いをめぐる晩年の覚え書きで",
+        "ko": "다섯 마법사에 관한 만년의 기록에서",
+        "pt": "em uma nota tardia sobre os cinco magos",
+        "ru": "в поздней заметке о пяти волшебниках",
+        "tr": "beş Büyücü üzerine geç dönem bir notta",
+        "zh": "在关于五位巫师的一篇晚期笔记中"
+      }
+    },
+    {
+      "speaker": {
+        "en": "J.R.R. Tolkien",
+        "de": "J.R.R. Tolkien",
+        "es": "J.R.R. Tolkien",
+        "fr": "J.R.R. Tolkien",
+        "it": "J.R.R. Tolkien",
+        "ja": "J.R.R.トールキン",
+        "ko": "J.R.R. 톨킨",
+        "pt": "J.R.R. Tolkien",
+        "ru": "Дж. Р. Р. Толкин",
+        "tr": "J.R.R. Tolkien",
+        "zh": "J.R.R.托尔金"
+      },
+      "occasion": {
+        "en": "in a letter to Rhona Beare, October 1958",
+        "de": "in einem Brief an Rhona Beare, Oktober 1958",
+        "es": "en una carta a Rhona Beare, octubre de 1958",
+        "fr": "dans une lettre à Rhona Beare, octobre 1958",
+        "it": "in una lettera a Rhona Beare, ottobre 1958",
+        "ja": "1958年10月、ローナ・ビア宛ての手紙で",
+        "ko": "1958년 10월 로나 베어에게 보낸 편지에서",
+        "pt": "em carta a Rhona Beare, outubro de 1958",
+        "ru": "в письме к Роне Бир, октябрь 1958 года",
+        "tr": "Rhona Beare'e bir mektupta, Ekim 1958",
+        "zh": "在致罗娜·比尔的信中，1958年10月"
+      }
+    }
+  ]
+}

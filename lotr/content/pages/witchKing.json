@@ -1,0 +1,241 @@
+{
+  "sentence": {
+    "en": "The Lord of the Nazgûl destroyed the North Kingdom and ended the line of Gondor's kings; a woman and a hobbit brought him down on the Pelennor Fields.",
+    "de": "Der Herr der Nazgûl vernichtete das Nördliche Königreich und beendete die Linie der Könige von Gondor; auf den Pelennor-Feldern brachten ihn eine Frau und ein Hobbit zu Fall.",
+    "es": "El Señor de los Nazgûl destruyó el Reino del Norte y puso fin al linaje de los reyes de Gondor; una mujer y un hobbit lo abatieron en los Campos del Pelennor.",
+    "fr": "Le Seigneur des Nazgûl anéantit le Royaume du Nord et mit fin à la lignée des rois du Gondor ; une femme et un Hobbit l'abattirent aux Champs du Pelennor.",
+    "it": "Il Signore dei Nazgûl distrusse il Regno del Nord e pose fine alla stirpe dei re di Gondor; sui Campi del Pelennor, ad abbatterlo furono una donna e uno Hobbit.",
+    "ja": "ナズグルの首領は北方王国を滅ぼし、ゴンドールの王統を絶やしたが、ペレンノール野で一人の女と一人のホビットに討ち果たされた。",
+    "ko": "나즈굴의 군주는 북왕국을 멸망시키고 곤도르 왕들의 계보를 끊었으나, 펠렌노르 평원에서 한 여인과 한 호빗의 손에 쓰러졌다.",
+    "pt": "O Senhor dos Nazgûl destruiu o Reino do Norte e pôs fim à linhagem dos reis de Gondor; uma mulher e um hobbit o derrubaram nos Campos de Pelennor.",
+    "ru": "Повелитель назгулов сокрушил Северное королевство и пресёк род королей Гондора, но на Пеленнорских полях его сразили женщина и хоббит.",
+    "tr": "Nazgûllerin Efendisi, Kuzey Krallığı'nı yıktı ve Gondor krallarının soyunu sona erdirdi; onu Pelennor Çayırları'nda bir kadınla bir hobbit devirdi.",
+    "zh": "那兹古尔之首摧毁了北方王国，断绝了刚铎诸王的血脉；最终在佩兰诺平野上将他击倒的，是一个女子和一个霍比特人。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Nazgûl, once a mortal Man",
+        "de": "Nazgûl, einst ein sterblicher Mensch",
+        "es": "Nazgûl, antaño un Hombre mortal",
+        "fr": "Nazgûl, jadis Homme mortel",
+        "it": "Nazgûl, un tempo Uomo mortale",
+        "ja": "ナズグル、かつては死すべき人間",
+        "ko": "나즈굴, 본래 필멸의 인간",
+        "pt": "Nazgûl, outrora um homem mortal",
+        "ru": "Назгул, некогда смертный человек",
+        "tr": "Nazgûl, bir zamanlar ölümlü bir insan",
+        "zh": "那兹古尔，原为凡人"
+      },
+      "wiki": "nazgul"
+    },
+    {
+      "label": "master",
+      "wiki": "sauron"
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Angmar, later Minas Morgul",
+        "de": "Angmar, später Minas Morgul",
+        "es": "Angmar, más tarde Minas Morgul",
+        "fr": "Angmar, puis Minas Morgul",
+        "it": "Angmar, poi Minas Morgul",
+        "ja": "アングマール、のちにミナス・モルグル",
+        "ko": "앙그마르, 훗날 미나스 모르굴",
+        "pt": "Angmar, depois Minas Morgul",
+        "ru": "Ангмар, позднее Минас Моргул",
+        "tr": "Angmar, sonra Minas Morgul",
+        "zh": "安格玛，后为米那斯魔古尔"
+      },
+      "wiki": "minasMorgul"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Éowyn, with Merry's help",
+        "de": "Éowyn, mit Merrys Hilfe",
+        "es": "Éowyn, con la ayuda de Merry",
+        "fr": "Éowyn, avec l'aide de Merry",
+        "it": "Éowyn, con l'aiuto di Merry",
+        "ja": "エオウィン（メリーの助力による）",
+        "ko": "에오윈(메리의 도움으로)",
+        "pt": "Éowyn, com a ajuda de Merry",
+        "ru": "Эовин, с помощью Мерри",
+        "tr": "Éowyn, Merry'nin yardımıyla",
+        "zh": "伊奥温，得梅里相助"
+      },
+      "wiki": "eowyn"
+    },
+    {
+      "label": "died",
+      "when": "TA 3019"
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 2251",
+      "text": {
+        "en": "The Nazgûl, Men enslaved through the Nine Rings, are first seen in Middle-earth",
+        "de": "Die Nazgûl, durch die Neun Ringe versklavte Menschen, werden erstmals in Mittelerde gesehen",
+        "es": "Los Nazgûl, Hombres esclavizados por los Nueve Anillos, aparecen por primera vez en la Tierra Media",
+        "fr": "Les Nazgûl, Hommes asservis par les Neuf Anneaux, apparaissent pour la première fois en Terre du Milieu",
+        "it": "I Nazgûl, Uomini resi schiavi dai Nove Anelli, compaiono per la prima volta nella Terra di Mezzo",
+        "ja": "九つの指輪の奴隷となった人間、ナズグルが初めて中つ国に姿を現す",
+        "ko": "아홉 반지의 노예가 된 인간들인 나즈굴이 가운데땅에 처음 모습을 드러낸다",
+        "pt": "Os Nazgûl, homens escravizados pelos Nove Anéis, são vistos pela primeira vez na Terra-média",
+        "ru": "В Средиземье впервые появляются назгулы — люди, порабощённые Девятью кольцами",
+        "tr": "Dokuz Yüzük'le köleleştirilmiş insanlar olan Nazgûller, Orta Dünya'da ilk kez görülür",
+        "zh": "那兹古尔首次现身中洲，他们原是被九戒奴役的人类"
+      }
+    },
+    {
+      "when": "TA 1300",
+      "text": {
+        "en": "The Lord of the Nazgûl founds the realm of Angmar to destroy the Dúnedain of the north",
+        "de": "Der Herr der Nazgûl gründet das Reich Angmar, um die Dúnedain des Nordens zu vernichten",
+        "es": "El Señor de los Nazgûl funda el reino de Angmar para destruir a los Dúnedain del Norte",
+        "fr": "Le Seigneur des Nazgûl fonde le royaume d'Angmar pour détruire les Dúnedain du Nord",
+        "it": "Il Signore dei Nazgûl fonda il reame di Angmar per distruggere i Dúnedain del Nord",
+        "ja": "ナズグルの首領が北方のドゥーネダインを滅ぼすため、アングマールの国を興す",
+        "ko": "나즈굴의 군주가 북부의 두네다인을 멸하려고 앙그마르 왕국을 세운다",
+        "pt": "O Senhor dos Nazgûl funda o reino de Angmar para destruir os Dúnedain do Norte",
+        "ru": "Повелитель назгулов основывает королевство Ангмар, чтобы уничтожить дунэдайн Севера",
+        "tr": "Nazgûllerin Efendisi, Kuzey Dúnedain'ini yok etmek için Angmar ülkesini kurar",
+        "zh": "那兹古尔之首建立安格玛王国，图谋消灭北方的杜内丹人"
+      }
+    },
+    {
+      "when": "TA 1974",
+      "text": {
+        "en": "The Witch-king captures Fornost and brings the North Kingdom to its end",
+        "de": "Der Hexenkönig erobert Fornost und bereitet dem Nördlichen Königreich das Ende",
+        "es": "El Rey Brujo toma Fornost y pone fin al Reino del Norte",
+        "fr": "Le Roi-Sorcier prend Fornost et met fin au Royaume du Nord",
+        "it": "Il Re Stregone conquista Fornost e pone fine al Regno del Nord",
+        "ja": "魔王がフォルノストを攻め落とし、北方王国を滅亡させる",
+        "ko": "마술사왕이 포르노스트를 함락하고 북왕국을 멸망시킨다",
+        "pt": "O Rei dos Bruxos toma Fornost e põe fim ao Reino do Norte",
+        "ru": "Король-чародей захватывает Форност и кладёт конец Северному королевству",
+        "tr": "Cadı Kral, Fornost'u ele geçirir ve Kuzey Krallığı'nın sonunu getirir",
+        "zh": "巫王攻占佛诺斯特，北方王国就此覆灭"
+      }
+    },
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "The Witch-king flees the Battle of Fornost, and Glorfindel foretells that no man will kill him",
+        "de": "Der Hexenkönig flieht aus der Schlacht von Fornost; Glorfindel sagt voraus, dass kein Mann ihn töten wird",
+        "es": "El Rey Brujo huye de la Batalla de Fornost, y Glorfindel predice que ningún hombre lo matará",
+        "fr": "Le Roi-Sorcier fuit la Bataille de Fornost, et Glorfindel prédit qu'aucun homme ne le tuera",
+        "it": "Il Re Stregone fugge dalla Battaglia di Fornost, e Glorfindel predice che nessun uomo lo ucciderà",
+        "ja": "魔王がフォルノストの合戦から逃走し、グロールフィンデルは彼が人間の男に討たれることはないと予言する",
+        "ko": "마술사왕이 포르노스트 전투에서 달아나고, 글로르핀델은 그가 남자의 손에 죽지 않으리라 예언한다",
+        "pt": "O Rei dos Bruxos foge da Batalha de Fornost, e Glorfindel prevê que nenhum homem o matará",
+        "ru": "Король-чародей бежит с поля Битвы при Форносте, и Глорфиндель предрекает: он падёт не от руки мужа",
+        "tr": "Cadı Kral, Fornost Savaşı'ndan kaçar; Glorfindel onu hiçbir erkeğin öldürmeyeceğini öngörür",
+        "zh": "巫王从佛诺斯特之战中逃脱，格罗芬德尔预言他不会死于男人之手"
+      }
+    },
+    {
+      "when": "TA 2050",
+      "text": {
+        "en": "King Eärnur accepts the Witch-king's challenge, rides into Minas Morgul and never returns",
+        "de": "König Earnur nimmt die Herausforderung des Hexenkönigs an, reitet nach Minas Morgul und kehrt nie zurück",
+        "es": "El rey Eärnur acepta el desafío del Rey Brujo, entra a caballo en Minas Morgul y no regresa jamás",
+        "fr": "Le roi Eärnur relève le défi du Roi-Sorcier, entre à cheval dans Minas Morgul et n'en revient jamais",
+        "it": "Re Eärnur accetta la sfida del Re Stregone, entra a cavallo a Minas Morgul e non fa più ritorno",
+        "ja": "エアルヌア王が魔王の挑戦に応じてミナス・モルグルに馬を乗り入れ、二度と戻らない",
+        "ko": "에아르누르 왕이 마술사왕의 도전에 응해 미나스 모르굴로 말을 타고 들어가 영영 돌아오지 않는다",
+        "pt": "O Rei Eärnur aceita o desafio do Rei dos Bruxos, entra a cavalo em Minas Morgul e nunca mais volta",
+        "ru": "Король Эарнур принимает вызов Короля-чародея, въезжает в Минас Моргул и больше не возвращается",
+        "tr": "Kral Eärnur, Cadı Kral'ın meydan okumasını kabul eder, Minas Morgul'a at sürer ve bir daha dönmez",
+        "zh": "埃雅努尔王接受巫王的挑战，策马进入米那斯魔古尔，从此一去不返"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Witch-king stabs Frodo with a Morgul-knife on Weathertop",
+        "de": "Der Hexenkönig verwundet Frodo auf der Wetterspitze mit einem Morgul-Messer",
+        "es": "El Rey Brujo hiere a Frodo con un puñal de Morgul en la Cima de los Vientos",
+        "fr": "Le Roi-Sorcier frappe Frodon d'un Poignard de Morgul au Mont Venteux",
+        "it": "Il Re Stregone trafigge Frodo con un Pugnale Morgul a Colle Vento",
+        "ja": "魔王が風見が丘でフロドをモルグルの短剣で刺す",
+        "ko": "마술사왕이 바람마루에서 모르굴 칼로 프로도를 찌른다",
+        "pt": "O Rei dos Bruxos apunhala Frodo com uma Faca de Morgul no Topo do Vento",
+        "ru": "На Заверти Король-чародей ранит Фродо моргульским ножом",
+        "tr": "Cadı Kral, Fırtınabaşı'nda Frodo'yu Morgul Bıçağı'yla yaralar",
+        "zh": "巫王在风云顶用魔古尔刀刺伤弗罗多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Witch-king enters the broken gate of Minas Tirith and is halted by Gandalf",
+        "de": "Der Hexenkönig dringt durch das zerbrochene Tor von Minas Tirith ein und wird von Gandalf aufgehalten",
+        "es": "El Rey Brujo cruza la puerta destrozada de Minas Tirith y Gandalf le cierra el paso",
+        "fr": "Le Roi-Sorcier franchit la porte brisée de Minas Tirith, et Gandalf l'arrête",
+        "it": "Il Re Stregone varca la porta infranta di Minas Tirith e viene fermato da Gandalf",
+        "ja": "魔王が破られたミナス・ティリスの城門を入り、ガンダルフに行く手を阻まれる",
+        "ko": "마술사왕이 미나스 티리스의 부서진 성문으로 들어서다 간달프에게 가로막힌다",
+        "pt": "O Rei dos Bruxos entra pelo portão destruído de Minas Tirith e é detido por Gandalf",
+        "ru": "Король-чародей въезжает в разбитые ворота Минас Тирита, но путь ему преграждает Гэндальф",
+        "tr": "Cadı Kral, Minas Tirith'in kırılan kapısından girer, ama Gandalf onu durdurur",
+        "zh": "巫王踏入米那斯提力斯被攻破的城门，被甘道夫拦住去路"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éowyn and Merry slay the Witch-king on the Pelennor Fields after he strikes down King Théoden",
+        "de": "Éowyn und Merry töten den Hexenkönig auf den Pelennor-Feldern, nachdem er König Théoden niedergestreckt hat",
+        "es": "Éowyn y Merry matan al Rey Brujo en los Campos del Pelennor después de que este derribe al rey Théoden",
+        "fr": "Éowyn et Merry tuent le Roi-Sorcier aux Champs du Pelennor après qu'il a terrassé le roi Théoden",
+        "it": "Sui Campi del Pelennor Éowyn e Merry uccidono il Re Stregone, che ha appena abbattuto re Théoden",
+        "ja": "セオデン王を打ち倒した魔王を、エオウィンとメリーがペレンノール野で討ち取る",
+        "ko": "에오윈과 메리가 펠렌노르 평원에서 세오덴 왕을 쓰러뜨린 마술사왕을 죽인다",
+        "pt": "Éowyn e Merry matam o Rei dos Bruxos nos Campos de Pelennor depois que ele abate o Rei Théoden",
+        "ru": "Король-чародей сражает короля Теодена на Пеленнорских полях, но гибнет от рук Эовин и Мерри",
+        "tr": "Éowyn ile Merry, Kral Théoden'i deviren Cadı Kral'ı Pelennor Çayırları'nda öldürür",
+        "zh": "巫王在佩兰诺平野击倒希奥顿王，随后被伊奥温与梅里杀死"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "as the winged beast settles over the fallen Théoden on the Pelennor Fields",
+        "de": "auf dem Pelennor, als die Geflügelte Bestie über dem gefallenen Théoden landet",
+        "es": "cuando la bestia alada se posa sobre Théoden, caído en los Campos del Pelennor",
+        "fr": "quand la bête ailée se pose sur Théoden tombé, aux Champs du Pelennor",
+        "it": "mentre la bestia alata si posa su Théoden caduto, sui Campi del Pelennor",
+        "ja": "ペレンノール野で、倒れたセオデンの上に翼ある獣が舞い降りたとき",
+        "ko": "펠렌노르 평원, 날개 달린 짐승이 쓰러진 세오덴 위에 내려앉을 때",
+        "pt": "quando a besta alada pousa sobre Théoden caído, nos Campos de Pelennor",
+        "ru": "на Пеленнорских полях, когда крылатая тварь опускается на павшего Теодена",
+        "tr": "kanatlı yaratık Pelennor Çayırları'nda düşmüş Théoden'in üzerine çökerken",
+        "zh": "于佩兰诺平野，有翼飞兽落在倒下的希奥顿身上之时"
+      }
+    },
+    {
+      "speaker": "glorfindel",
+      "occasion": {
+        "en": "to Eärnur, after the Battle of Fornost",
+        "de": "zu Earnur, nach der Schlacht von Fornost",
+        "es": "a Eärnur, tras la Batalla de Fornost",
+        "fr": "à Eärnur, après la Bataille de Fornost",
+        "it": "a Eärnur, dopo la Battaglia di Fornost",
+        "ja": "フォルノストの合戦の後、エアルヌアに",
+        "ko": "포르노스트 전투 후 에아르누르에게",
+        "pt": "a Eärnur, após a Batalha de Fornost",
+        "ru": "Эарнуру, после Битвы при Форносте",
+        "tr": "Fornost Savaşı'ndan sonra Eärnur'a",
+        "zh": "佛诺斯特之战后，对埃雅努尔"
+      }
+    },
+    {},
+    {}
+  ]
+}

@@ -1,4 +1,4 @@
-![](shadowfax/1.jpg)
+![Gölgeyele, Gandalf ile Pippin'i Minas Tirith'e doğru taşırken](shadowfax/1.jpg)
 
 > *"Gümüş gibi parlamıyor mu, hızlı bir dere gibi akıcı koşmuyor mu?"*
 >> \- Gandalf, Fangorn Ormanı yakınlarında Legolas'a, İki Kule

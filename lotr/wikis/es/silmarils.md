@@ -1,4 +1,4 @@
-![](silmarils/1.jpg)
+![Los tres Silmarils, resplandecientes con la luz de los Dos Árboles](silmarils/1.jpg)
 
 > *"...si he de romperlos, se me romperá el corazón..."*
 >> \- Fëanor, a los Valar, en El Silmarillion
@@ -75,7 +75,7 @@
 
 <53>La Guerra de la Cólera quebró el poder de Morgoth y hundió bajo las aguas la mayor parte de Beleriand, la tierra donde había sucedido todo esto. Eönwë, que mandaba el ejército de los Valar, tomó de la corona los otros dos Silmarils. Maedhros y Maglor, los únicos hermanos que seguían con vida, los exigieron, y Eönwë contestó que sus crímenes habían anulado su derecho. Maglor quería someterse a juicio. Maedhros alegó que el juramento los ataría aunque los Valar dijeran que no, de modo que mataron a los guardias por la noche y se llevaron una joya cada uno.
 
-![](maglor/1.jpg)
+![Maglor toca el arpa junto al mar y llora la pérdida del Silmaril](maglor/1.jpg)
 
 #### Maglor con su arpa junto al mar
 

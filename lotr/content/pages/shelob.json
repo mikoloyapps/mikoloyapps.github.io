@@ -1,0 +1,232 @@
+{
+  "sentence": {
+    "en": "Shelob, the giant spider above Minas Morgul, serves nobody and eats Elves, Men and Orcs alike, until a gardener from the Shire gives her the worst wound of her life.",
+    "de": "Kankra, die Riesenspinne über Minas Morgul, dient niemandem und frisst Elben, Menschen und Orks gleichermaßen, bis ein Gärtner aus dem Auenland ihr die schlimmste Wunde ihres Lebens beibringt.",
+    "es": "Ella-Laraña, la araña gigante que mora sobre Minas Morgul, no sirve a nadie y devora por igual a Elfos, Hombres y Orcos, hasta que un jardinero de la Comarca le causa la peor herida de su vida.",
+    "fr": "Arachne, l'araignée géante tapie au-dessus de Minas Morgul, ne sert personne et dévore Elfes, Hommes et Orques, jusqu'au jour où un jardinier de la Comté lui inflige la pire blessure de sa vie.",
+    "it": "Shelob, ragno gigante annidato sopra Minas Morgul, non serve nessuno e divora chiunque, Elfi, Uomini o Orchi, finché un giardiniere della Contea non le infligge la peggior ferita della sua vita.",
+    "ja": "ミナス・モルグルの上方に巣くう大蜘蛛シェロブは、誰にも仕えず、エルフも人間もオークも見境なく食らうが、やがてホビット庄の庭師に生涯最大の深手を負わされる。",
+    "ko": "미나스 모르굴 위쪽에 사는 거대 거미 쉴로브는 누구도 섬기지 않으며 요정이든 인간이든 오르크든 닥치는 대로 잡아먹지만, 샤이어의 정원사에게 생애 최악의 상처를 입는다.",
+    "pt": "Laracna, a aranha gigante que vive acima de Minas Morgul, não serve a ninguém e devora elfos, homens e orcs sem distinção, até que um jardineiro do Condado lhe abre a pior ferida de sua vida.",
+    "ru": "Шелоб, гигантская паучиха над Минас Моргулом, никому не служит и пожирает без разбора эльфов, людей и орков, пока садовник из Шира не наносит ей самую страшную рану в её жизни.",
+    "tr": "Minas Morgul'un yukarısında yaşayan dev örümcek Shelob kimseye hizmet etmez; elf, insan, ork demeden yer, ta ki Shirelı bir bahçıvan ona hayatının en ağır yarasını açana dek.",
+    "zh": "盘踞在米那斯魔古尔上方的巨蜘蛛希洛布不侍奉任何人，精灵、人类、奥克一概照吃不误，直到一个来自夏尔的园丁给了她平生最重的一击。"
+  },
+  "facts": [
+    {
+      "label": "mother",
+      "wiki": "ungoliant"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Torech Ungol, below Cirith Ungol",
+        "de": "Torech Ungol, unter Cirith Ungol",
+        "es": "Torech Ungol, bajo Cirith Ungol",
+        "fr": "Torech Ungol, sous Cirith Ungol",
+        "it": "Torech Ungol, sotto Cirith Ungol",
+        "ja": "キリス・ウンゴルの下、トレヒ・ウンゴル",
+        "ko": "키리스 웅골 아래 토레크 웅골",
+        "pt": "Torech Ungol, abaixo de Cirith Ungol",
+        "ru": "Торех Унгол, под Кирит Унголом",
+        "tr": "Torech Ungol, Cirith Ungol'un altı",
+        "zh": "奇立斯乌苟下方的托雷赫乌苟"
+      },
+      "wiki": "cirithUngol"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Stunning Frodo with her venom",
+        "de": "Betäubung Frodos mit ihrem Gift",
+        "es": "Paralizar a Frodo con su veneno",
+        "fr": "Avoir paralysé Frodon de son venin",
+        "it": "Aver stordito Frodo col suo veleno",
+        "ja": "毒でフロドを昏睡させたこと",
+        "ko": "독으로 프로도를 마비시킴",
+        "pt": "Paralisar Frodo com seu veneno",
+        "ru": "Ядовитый укус, оглушивший Фродо",
+        "tr": "Frodo'yu zehriyle bayıltması",
+        "zh": "用毒液使弗罗多昏迷"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Wounded by Sam, end unknown",
+        "de": "Von Sam verwundet, Ende ungewiss",
+        "es": "Herida por Sam, final desconocido",
+        "fr": "Blessée par Sam, fin inconnue",
+        "it": "Ferita da Sam, fine ignota",
+        "ja": "サムに傷を負わされ、最期は不明",
+        "ko": "샘에게 상처 입음, 최후는 불명",
+        "pt": "Ferida por Sam, fim desconhecido",
+        "ru": "Ранена Сэмом, дальнейшее неизвестно",
+        "tr": "Sam yaraladı, sonu bilinmiyor",
+        "zh": "被山姆刺伤，下落不明"
+      },
+      "wiki": "samwiseGamgee"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Her Ladyship, Sauron's cat",
+        "de": "Ihre Gnaden, Saurons Katze",
+        "es": "Su Señoría, la gata de Sauron",
+        "fr": "Sa Seigneurie, le chat de Sauron",
+        "it": "Sua Signoria, la gatta di Sauron",
+        "ja": "奥方様、サウロンの猫",
+        "ko": "마님, 사우론의 고양이",
+        "pt": "Sua Senhoria, gata de Sauron",
+        "ru": "Её Милость, кошка Саурона",
+        "tr": "Hanımefendi, Sauron'un kedisi",
+        "zh": "夫人大人、索隆的猫"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Shelob escapes the ruin of Beleriand and settles in the mountains on Mordor's border",
+        "de": "Kankra entkommt dem Untergang Beleriands und lässt sich im Gebirge an Mordors Grenze nieder",
+        "es": "Ella-Laraña escapa de la ruina de Beleriand y se instala en las montañas que bordean Mordor",
+        "fr": "Arachne échappe à la ruine du Beleriand et s'établit dans les montagnes aux confins du Mordor",
+        "it": "Shelob scampa alla rovina del Beleriand e si stabilisce sui monti al confine di Mordor",
+        "ja": "シェロブがベレリアンドの滅亡を逃れ、モルドールの境の山中に住みつく",
+        "ko": "쉴로브가 벨레리안드의 파멸을 피해 모르도르 경계의 산맥에 자리 잡는다",
+        "pt": "Laracna escapa da ruína de Beleriand e se instala nas montanhas da fronteira de Mordor",
+        "ru": "Шелоб спасается из гибнущего Белерианда и поселяется в горах на границе Мордора",
+        "tr": "Shelob, Beleriand'ın yıkımından kurtulur ve Mordor sınırındaki dağlara yerleşir",
+        "zh": "希洛布逃离贝烈瑞安德的毁灭，在魔多边境的群山中安身"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron makes Mordor his stronghold and leaves Shelob in peace to guard the pass",
+        "de": "Sauron macht Mordor zu seiner Festung und lässt Kankra als Wächterin des Passes unbehelligt",
+        "es": "Sauron hace de Mordor su fortaleza y deja en paz a Ella-Laraña para que guarde el paso",
+        "fr": "Sauron fait du Mordor sa place forte et laisse Arachne en paix pour qu'elle garde le col",
+        "it": "Sauron fa di Mordor la sua roccaforte e lascia in pace Shelob a guardia del passo",
+        "ja": "サウロンがモルドールを本拠とし、シェロブには手を出さず峠の番をさせておく",
+        "ko": "사우론이 모르도르를 근거지로 삼고, 고개를 지키도록 쉴로브를 그대로 놓아둔다",
+        "pt": "Sauron faz de Mordor sua fortaleza e deixa Laracna em paz para guardar a passagem",
+        "ru": "Саурон делает Мордор своей твердыней и не трогает Шелоб: пусть стережёт перевал",
+        "tr": "Sauron Mordor'u kalesi yapar, geçidi korusun diye Shelob'a dokunmaz",
+        "zh": "索隆以魔多为据点，对希洛布不加侵扰，任她看守隘口"
+      }
+    },
+    {
+      "text": {
+        "en": "Gollum creeps into Shelob's tunnels, bows down before her and promises to bring her food",
+        "de": "Gollum kriecht in Kankras Stollen, wirft sich vor ihr nieder und verspricht, ihr Nahrung zu bringen",
+        "es": "Gollum se desliza en los túneles de Ella-Laraña, se postra ante ella y promete llevarle comida",
+        "fr": "Gollum se glisse dans les tunnels d'Arachne, se prosterne devant elle et promet de lui apporter à manger",
+        "it": "Gollum s'insinua nelle gallerie di Shelob, si prostra davanti a lei e promette di portarle cibo",
+        "ja": "ゴクリがシェロブの坑道に忍び込み、その前にひれ伏して食べ物を運ぶと約束する",
+        "ko": "골룸이 쉴로브의 굴에 숨어들어 그 앞에 엎드려 절하고 먹이를 바치겠다고 약속한다",
+        "pt": "Gollum se esgueira pelos túneis de Laracna, curva-se diante dela e promete trazer-lhe comida",
+        "ru": "Голлум пробирается в туннели Шелоб, склоняется перед ней и обещает добывать ей пищу",
+        "tr": "Gollum, Shelob'un tünellerine sızar, önünde eğilir ve ona yiyecek getireceğine söz verir",
+        "zh": "咕噜潜入希洛布的隧道，向她俯首膜拜，许诺为她带来食物"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum leads Frodo and Sam into Shelob's dark tunnel and vanishes",
+        "de": "Gollum führt Frodo und Sam in Kankras finsteren Stollen und verschwindet",
+        "es": "Gollum conduce a Frodo y a Sam al oscuro túnel de Ella-Laraña y desaparece",
+        "fr": "Gollum conduit Frodon et Sam dans le tunnel obscur d'Arachne et disparaît",
+        "it": "Gollum conduce Frodo e Sam nella buia galleria di Shelob e svanisce",
+        "ja": "ゴクリがフロドとサムをシェロブの暗い坑道に誘い込み、姿をくらます",
+        "ko": "골룸이 프로도와 샘을 쉴로브의 어두운 굴로 끌어들이고 자취를 감춘다",
+        "pt": "Gollum conduz Frodo e Sam ao túnel escuro de Laracna e desaparece",
+        "ru": "Голлум заводит Фродо и Сэма в тёмный туннель Шелоб и исчезает",
+        "tr": "Gollum, Frodo ile Sam'i Shelob'un karanlık tüneline sokar ve ortadan kaybolur",
+        "zh": "咕噜把弗罗多和山姆引进希洛布漆黑的隧道，随即不见踪影"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Frodo walks towards Shelob with Sting and the Phial of Galadriel in his hands, and she gives way",
+        "de": "Mit Stich und Galadriels Phiole in den Händen geht Frodo auf Kankra zu, und sie weicht zurück",
+        "es": "Frodo avanza hacia Ella-Laraña con Dardo y el Frasco de Galadriel en las manos, y ella retrocede",
+        "fr": "Frodon marche sur Arachne, Dard et la Fiole de Galadriel en main, et elle recule",
+        "it": "Frodo avanza verso Shelob con Pungolo e la Fiala di Galadriel in mano, e lei indietreggia",
+        "ja": "フロドがつらぬき丸とガラドリエルの玻璃瓶を手に歩み寄り、シェロブが後ずさる",
+        "ko": "프로도가 스팅과 갈라드리엘의 유리병을 들고 다가가자 쉴로브가 물러선다",
+        "pt": "Frodo avança contra Laracna com Ferroada e o Frasco de Galadriel nas mãos, e ela recua",
+        "ru": "Фродо идёт на Шелоб с Жалом и Фиалом Галадриэли в руках, и она отступает",
+        "tr": "Frodo, elinde Sting ve Galadriel'in Şişesi'yle Shelob'un üzerine yürür, Shelob geri çekilir",
+        "zh": "弗罗多手持刺叮剑和加拉德瑞尔的水晶瓶步步逼近，希洛布向后退却"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Shelob catches Frodo near the pass, stuns him with her venom and binds him in cords",
+        "de": "Kankra erwischt Frodo nahe dem Pass, betäubt ihn mit ihrem Gift und fesselt ihn mit ihren Fäden",
+        "es": "Ella-Laraña atrapa a Frodo cerca del paso, lo paraliza con su veneno y lo amarra con sus hilos",
+        "fr": "Près du col, Arachne rattrape Frodon, le paralyse de son venin et le ligote de ses fils",
+        "it": "Shelob raggiunge Frodo vicino al passo, lo stordisce col veleno e lo lega con i suoi fili",
+        "ja": "シェロブが峠の近くでフロドを捕らえ、毒で気を失わせて糸で縛り上げる",
+        "ko": "쉴로브가 고개 근처에서 프로도를 붙잡아 독으로 마비시키고 거미줄로 휘감는다",
+        "pt": "Laracna apanha Frodo perto da passagem, paralisa-o com seu veneno e o amarra com seus fios",
+        "ru": "Шелоб настигает Фродо у перевала, оглушает его ядом и опутывает паутиной",
+        "tr": "Shelob, Frodo'yu geçidin yakınında yakalar, zehriyle bayıltır ve iplerle sarar",
+        "zh": "希洛布在隘口附近抓住弗罗多，用毒液使他昏迷，再以蛛丝将他捆缚"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam holds Sting upright beneath Shelob, and she drives herself onto the point",
+        "de": "Sam hält Stich aufrecht unter Kankra, und sie rammt sich die Klinge selbst in den Leib",
+        "es": "Sam sostiene Dardo en alto bajo Ella-Laraña, y ella misma se clava en la punta",
+        "fr": "Sam tient Dard à la verticale sous Arachne, qui s'enfonce elle-même sur la pointe",
+        "it": "Sam regge Pungolo dritto sotto Shelob, che si trafigge da sé sulla punta",
+        "ja": "サムがシェロブの下でつらぬき丸を真上に構え、シェロブが自らその切っ先に身を沈める",
+        "ko": "샘이 쉴로브 밑에서 스팅을 곧추세우자 쉴로브가 스스로 칼끝에 몸을 내리꽂는다",
+        "pt": "Sam segura Ferroada com a ponta para cima sob Laracna, e ela mesma se crava na lâmina",
+        "ru": "Сэм под брюхом Шелоб держит Жало остриём вверх, и она сама насаживается на клинок",
+        "tr": "Sam, Sting'i Shelob'un altında dik tutar; Shelob kendini kılıcın ucuna saplar",
+        "zh": "山姆在希洛布身下竖直举起刺叮剑，她猛力压下，自己撞上了剑尖"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Half blinded by the Phial, Shelob crawls into a hole, and no tale tells whether she lives",
+        "de": "Von der Phiole halb geblendet, kriecht Kankra in ein Loch, und keine Geschichte sagt, ob sie überlebt",
+        "es": "Medio cegada por el Frasco, Ella-Laraña se arrastra hasta un agujero; ninguna historia cuenta si sobrevive",
+        "fr": "À demi aveuglée par la Fiole, Arachne rampe dans un trou, et nul récit ne dit si elle survit",
+        "it": "Mezza accecata dalla Fiala, Shelob striscia in un buco, e nessun racconto dice se sopravviva",
+        "ja": "玻璃瓶の光に半ば視力を奪われたシェロブが穴に這い込み、その生死を伝える物語はない",
+        "ko": "유리병의 빛에 반쯤 눈먼 쉴로브가 구멍으로 기어들고, 그 생사는 어떤 이야기에도 전하지 않는다",
+        "pt": "Meio cega pelo Frasco, Laracna rasteja para um buraco, e nenhuma história conta se ela sobrevive",
+        "ru": "Полуослеплённая Фиалом, Шелоб уползает в нору, и ни одно предание не говорит, выжила ли она",
+        "tr": "Şişe'nin ışığıyla yarı kör olan Shelob bir deliğe sürünür; yaşayıp yaşamadığını hiçbir öykü anlatmaz",
+        "zh": "希洛布被水晶瓶的光芒照得半瞎，爬进洞中，是生是死，没有故事提及"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "as Frodo runs from her tunnel towards the pass, believing he is free",
+        "de": "als Frodo aus ihrem Stollen zum Pass rennt und sich schon in Freiheit glaubt",
+        "es": "cuando Frodo sale corriendo de su túnel hacia el paso, creyéndose libre",
+        "fr": "tandis que Frodon, se croyant libre, fuit le tunnel d'Arachne vers le col",
+        "it": "mentre Frodo corre dalla galleria di Shelob verso il passo, credendosi libero",
+        "ja": "逃げ切れたと信じたフロドが、シェロブの坑道から峠へと走る場面で",
+        "ko": "프로도가 벗어났다고 믿고 굴에서 고개를 향해 달릴 때",
+        "pt": "enquanto Frodo corre do túnel dela para a passagem, acreditando estar livre",
+        "ru": "когда Фродо бежит из туннеля Шелоб к перевалу, уверенный, что свободен",
+        "tr": "Frodo kurtulduğunu sanıp onun tünelinden geçide doğru koşarken",
+        "zh": "弗罗多跑出她的隧道奔向隘口，自以为已经脱险时"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](ents/2.jpg)
+![Yavanna, var ettiği ağaçların arasında](ents/2.jpg)
 
 > *"Keşke ağaçlar, kökü olan her şey adına konuşabilseydi..."*
 >> \- Yavanna, Valinor'da Manwë'ye, Silmarillion

@@ -1,4 +1,4 @@
-![](gollum/1.jpg)
+![Gollum, un sourire en coin sournois, dans sa caverne obscure (film)](gollum/1.jpg)
 
 > *« Mon précieux ! »*
 >> \- Gollum, à propos de l'Anneau

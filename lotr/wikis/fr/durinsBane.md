@@ -1,4 +1,4 @@
-![](durinsBane/1.jpg)
+![Le roi Durin III affronte le Balrog dans les profondeurs de Khazad-dûm (série)](durinsBane/1.jpg)
 
 > *« Le feu sombre ne vous servira de rien, flamme d'Udûn. »*
 >> \- Gandalf, au Balrog, sur le Pont de Khazad-dûm, dans La Communauté de l'Anneau

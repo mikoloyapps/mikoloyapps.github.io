@@ -1,4 +1,4 @@
-![](glorfindel/1.jpg)
+![Glorfindel, Bruinen Geçidi'nde Kara Süvarilerin karşısına dikiliyor](glorfindel/1.jpg)
 
 > *"Glorfindel uzun boylu ve dimdikti; saçları ışıl ışıl altın rengindeydi, yüzü güzel, genç, korkusuz ve neşe doluydu; gözleri parlak ve keskindi, sesi müzik gibiydi; alnında bilgelik, elinde kuvvet vardı."* 
 >> \- Yüzük Kardeşliği

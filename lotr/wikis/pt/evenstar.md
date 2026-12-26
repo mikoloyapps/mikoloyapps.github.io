@@ -1,4 +1,4 @@
-![](evenstar/1.jpg)
+![Arwen com o pingente da Estrela Vespertina, banhada em luz pálida (filme)](evenstar/1.jpg)
 
 > *"use isto agora em memória de Pedra Élfica e Estrela Vespertina"*
 >> \- Arwen, a Frodo, em O Retorno do Rei

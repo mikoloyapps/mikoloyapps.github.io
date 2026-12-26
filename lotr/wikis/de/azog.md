@@ -1,4 +1,4 @@
-![](azog/1.jpg)
+![Azog, der narbige Bleiche Ork, unter dunkelndem Himmel (Film)](azog/1.jpg)
 
 > *„Ich habe es geschrieben! Ich habe ihn getötet! Ich bin der Herr!“*
 >> \- Azog zum Zwerg Nár am Tor von Moria, in „Der Herr der Ringe“, Anhang A

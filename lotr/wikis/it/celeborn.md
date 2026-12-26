@@ -1,4 +1,4 @@
-![](celeborn/1.jpg)
+![Celeborn, Signore di Lothlórien, nella luce azzurra di Caras Galadhon (film)](celeborn/1.jpg)
 
 <53>**Celeborn** era il Signore di Lothlórien e il marito di Galadriel, la Dama del Bosco d'Oro. Si diceva che fosse uno degli Elfi più saggi della Terra di Mezzo alla fine della Terza Era.
 
@@ -55,7 +55,7 @@
 
 <53>La figlia di Celeborn e Galadriel, Celebrían, sposò Elrond nel 109 T.E. Elrond e Celebrían ebbero tre figli: i gemelli Elladan ed Elrohir, nati nel 130 T.E., e una figlia, Arwen, nata nel 241 T.E.
 
-![](celeborn/0.jpg)
+![Celeborn ai Porti Grigi, accanto alla nave per le Terre Imperiture (film)](celeborn/0.jpg)
 
 <53>Intorno al 1050 T.E., il Negromante, che era in realtà Sauron, costruì la roccaforte di Dol Guldur sulla sponda dell'Anduin opposta a Lothlórien. Si dice che Celeborn e Galadriel siano tornati a Lothlórien per indagare sul Negromante e garantire la sicurezza del reame. Ma dopo un certo tempo partirono ancora una volta, forse alla volta di Gran Burrone. Lothlórien rimase sotto il dominio di Re Amroth.
 

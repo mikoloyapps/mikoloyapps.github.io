@@ -1,4 +1,4 @@
-![](arkenstone/1.jpg)
+![A Pedra Arken engastada acima do trono do Rei Thrór em Erebor (filme)](arkenstone/1.jpg)
 
 > *"brilhava como prata à luz do fogo, como água ao sol"*
 >> \- Thorin, murmurando como que em sonho no túnel escuro sob a Montanha, em O Hobbit
@@ -23,7 +23,7 @@
 
 ## **O Coração da Montanha**
 
-![](erebor/1.jpg)
+![O Portão Dianteiro de Erebor entre suas estátuas gigantescas (filme)](erebor/1.jpg)
 
 #### O Grande Portão de Erebor, o Reino sob a Montanha (filme)
 
@@ -77,7 +77,7 @@
 # A teoria das Silmarils
 ---
 
-![](silmarils/1.jpg)
+![As três Silmarils, brilhando com a luz das Duas Árvores](silmarils/1.jpg)
 
 #### As três Silmarils, tal como um artista as imaginou
 

@@ -1,4 +1,4 @@
-![](boromir/1.jpg)
+![Boromir de Gondor em sua capa de viagem com fechos em forma de asas (filme)](boromir/1.jpg)
 
 > *"Adeus, Aragorn! Vá para Minas Tirith e salve meu povo! Eu falhei."*
 >> \- Boromir, a Aragorn, perto de Parth Galen, em As Duas Torres
@@ -12,7 +12,7 @@
 
 ## **O Herdeiro do Regente**
 
-![](gondor/1.jpg)
+![Muralhas e torres brancas de Minas Tirith acima dos Campos de Pelennor (filme)](gondor/1.jpg)
 
 #### Minas Tirith, a cidade que Boromir nasceu para defender
 

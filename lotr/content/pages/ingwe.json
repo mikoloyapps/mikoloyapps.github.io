@@ -1,0 +1,153 @@
+{
+  "sentence": {
+    "en": "Ingwë saw Valinor as an envoy and led the first kindred of the Elves there; reckoned High King of all the Eldalië, he never set foot in Middle-earth again.",
+    "de": "Ingwe sah Valinor als Gesandter und führte den ersten Stamm der Elben dorthin; er gilt als Hochkönig aller Eldalie und setzte nie wieder einen Fuß nach Mittelerde.",
+    "es": "Ingwë vio Valinor como embajador y condujo hasta allí al primer linaje de los Elfos; tenido por Rey Supremo de todos los Eldalië, nunca volvió a pisar la Tierra Media.",
+    "fr": "Ingwë découvrit Valinor en ambassadeur, puis y mena le premier clan des Elfes ; tenu pour le Haut Roi de tous les Eldalië, il ne remit jamais le pied en Terre du Milieu.",
+    "it": "Ingwë vide Valinor da ambasciatore e vi condusse la prima stirpe degli Elfi; considerato Re Supremo di tutti gli Eldalië, non rimise mai più piede nella Terra di Mezzo.",
+    "ja": "イングウェは使者としてヴァリノールを目にし、エルフの第一の氏族をかの地へ導いた。全エルダリエの上級王と仰がれ、二度と中つ国の土を踏むことはなかった。",
+    "ko": "잉궤는 사절로 발리노르를 본 뒤 요정의 첫째 무리를 그곳으로 이끌었고, 온 엘달리에의 대왕으로 받들어졌으나 다시는 가운데땅에 발을 들이지 않았다.",
+    "pt": "Ingwë conheceu Valinor como embaixador e para lá conduziu o primeiro clã dos elfos; tido por Alto Rei de todos os Eldalië, nunca mais pisou na Terra-média.",
+    "ru": "Ингвэ увидел Валинор как посланник, а затем привёл туда первый род эльфов; его почитают Верховным королём всех эльдалиэ, но в Средиземье он больше не ступал.",
+    "tr": "Ingwë, Valinor'u elçi olarak gördü ve elflerin ilk boyunu oraya götürdü; tüm Eldalië'nin Yüce Kralı sayılan Ingwë, Orta Dünya'ya bir daha ayak basmadı.",
+    "zh": "英格威曾作为使者亲见维林诺，后来率领精灵的第一支宗族前往那里；他被尊为全体埃尔达利伊的至高王，此后再未踏足中洲。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "High King of the Elves",
+        "de": "Hochkönig der Elben",
+        "es": "Rey Supremo de los Elfos",
+        "fr": "Haut Roi des Elfes",
+        "it": "Re Supremo degli Elfi",
+        "ja": "エルフの上級王",
+        "ko": "요정의 대왕",
+        "pt": "Alto Rei dos Elfos",
+        "ru": "Верховный король эльфов",
+        "tr": "Elflerin Yüce Kralı",
+        "zh": "精灵至高王"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "vanyar"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Taniquetil, beneath Manwë",
+        "de": "Taniquetil, zu Füßen Manwes",
+        "es": "Taniquetil, a los pies de Manwë",
+        "fr": "Taniquetil, au-dessous de Manwë",
+        "it": "Taniquetil, al di sotto di Manwë",
+        "ja": "タニクウェティルのマンウェの膝元",
+        "ko": "만웨의 발아래, 타니퀘틸",
+        "pt": "Taniquetil, abaixo de Manwë",
+        "ru": "Таникветиль, ниже чертогов Манвэ",
+        "tr": "Taniquetil, Manwë'nin aşağısında",
+        "zh": "塔尼魁提尔山上，曼威座下"
+      }
+    },
+    {
+      "label": "born",
+      "wiki": "cuivienen"
+    },
+    {
+      "label": "son",
+      "wiki": "ingwion"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Ingwë is born in Cuiviénen during the Years of the Trees",
+        "de": "Ingwe wird in den Jahren der Bäume in Cuiviénen geboren",
+        "es": "Ingwë nace en Cuiviénen durante los Años de los Árboles",
+        "fr": "Ingwë naît à Cuiviénen pendant les Années des Arbres",
+        "it": "Ingwë nasce a Cuiviénen durante gli Anni degli Alberi",
+        "ja": "二つの木の時代、イングウェがクイヴィエーネンで生まれる",
+        "ko": "나무의 시대에 잉궤가 쿠이비에넨에서 태어난다",
+        "pt": "Ingwë nasce em Cuiviénen durante os Anos das Árvores",
+        "ru": "Ингвэ рождается в Куивиэнене в Годы Древ",
+        "tr": "Ingwë, Ağaçların Yılları'nda Cuiviénen'de doğar",
+        "zh": "双树纪元期间，英格威生于奎维耶能"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwë travels to Valinor with Finwë and Elwë in the first embassy of the Elves",
+        "de": "Ingwe reist mit Finwe und Elwe in der ersten Gesandtschaft der Elben nach Valinor",
+        "es": "Ingwë viaja a Valinor con Finwë y Elwë en la primera embajada de los Elfos",
+        "fr": "Ingwë se rend en Valinor avec Finwë et Elwë, lors de la première ambassade des Elfes",
+        "it": "Ingwë si reca a Valinor con Finwë ed Elwë nella prima ambasceria degli Elfi",
+        "ja": "イングウェがフィンウェ、エルウェとともに、エルフ最初の使節としてヴァリノールへ赴く",
+        "ko": "잉궤가 핀웨, 엘웨와 함께 요정의 첫 사절로 발리노르에 간다",
+        "pt": "Ingwë viaja a Valinor com Finwë e Elwë na primeira embaixada dos elfos",
+        "ru": "Ингвэ отправляется в Валинор вместе с Финвэ и Эльвэ в составе первого посольства эльфов",
+        "tr": "Ingwë, Finwë ve Elwë'yle birlikte elflerin ilk elçileri olarak Valinor'a gider",
+        "zh": "英格威与芬威、埃尔威一同前往维林诺，成为精灵的首批使者"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwë returns to his people and urges them to set out for Aman",
+        "de": "Ingwe kehrt zu seinem Volk zurück und drängt es zum Aufbruch nach Aman",
+        "es": "Ingwë regresa junto a su pueblo y lo exhorta a partir hacia Aman",
+        "fr": "Ingwë revient auprès des siens et les exhorte à partir pour Aman",
+        "it": "Ingwë torna dalla sua gente e la esorta a mettersi in cammino per Aman",
+        "ja": "イングウェが民のもとへ戻り、アマンへ旅立つよう説く",
+        "ko": "잉궤가 동족에게 돌아와 아만으로 떠나자고 설득한다",
+        "pt": "Ingwë volta para junto de seu povo e o exorta a partir para Aman",
+        "ru": "Ингвэ возвращается к своему народу и призывает его отправиться в Аман",
+        "tr": "Ingwë halkının yanına döner ve onları Aman'a doğru yola çıkmaya çağırır",
+        "zh": "英格威回到族人当中，力劝他们启程前往阿门洲"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwë leads the first kindred, the later Vanyar, on the Great Journey",
+        "de": "Ingwe führt den ersten Stamm, die späteren Vanyar, auf der Großen Wanderung an",
+        "es": "Ingwë guía en el Gran Viaje al primer linaje, los futuros Vanyar",
+        "fr": "Ingwë conduit le premier clan, celui des futurs Vanyar, lors du Grand Voyage",
+        "it": "Ingwë guida la prima stirpe, i futuri Vanyar, nel Grande Viaggio",
+        "ja": "イングウェが第一の氏族、のちのヴァンヤールを率いて大いなる旅を行く",
+        "ko": "잉궤가 훗날 바냐르라 불리는 첫째 무리를 이끌고 대장정에 나선다",
+        "pt": "Ingwë conduz o primeiro clã, os futuros Vanyar, na Grande Viagem",
+        "ru": "Ингвэ ведёт в Великое странствие первый род эльфов, будущих ваньяр",
+        "tr": "Ingwë, sonradan Vanyar adını alacak ilk boya Büyük Yolculuk'ta önderlik eder",
+        "zh": "英格威率领第一支宗族，即后来的凡雅族，踏上伟大旅程"
+      }
+    },
+    {
+      "text": {
+        "en": "The Vanyar decide to stay in Aman and make Ingwë their king",
+        "de": "Die Vanyar beschließen, in Aman zu bleiben, und machen Ingwe zu ihrem König",
+        "es": "Los Vanyar deciden quedarse en Aman y hacen rey a Ingwë",
+        "fr": "Les Vanyar décident de rester en Aman et font d'Ingwë leur roi",
+        "it": "I Vanyar decidono di restare in Aman e fanno di Ingwë il loro re",
+        "ja": "ヴァンヤールがアマンにとどまることを決め、イングウェを王に戴く",
+        "ko": "바냐르가 아만에 머물기로 하고 잉궤를 왕으로 세운다",
+        "pt": "Os Vanyar decidem ficar em Aman e fazem de Ingwë seu rei",
+        "ru": "Ваньяр решают остаться в Амане и провозглашают Ингвэ своим королём",
+        "tr": "Vanyar Aman'da kalmaya karar verir ve Ingwë'yi kralı yapar",
+        "zh": "凡雅族决定留在阿门洲，并奉英格威为王"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwion leads the Vanyar to the War of Wrath while his father Ingwë stays behind",
+        "de": "Ingwion führt die Vanyar in den Krieg des Zorns, während sein Vater Ingwe zurückbleibt",
+        "es": "Ingwion conduce a los Vanyar a la Guerra de la Cólera, mientras su padre, Ingwë, se queda en Aman",
+        "fr": "Ingwion mène les Vanyar à la Guerre de la Colère, tandis que son père, Ingwë, reste au pays",
+        "it": "Ingwion guida i Vanyar alla Guerra d'Ira, mentre suo padre Ingwë non parte",
+        "ja": "イングウィオンがヴァンヤールを率いて怒りの戦いに赴き、父イングウェはあとに残る",
+        "ko": "잉귀온이 바냐르를 이끌고 분노의 전쟁에 나서고, 아버지 잉궤는 뒤에 남는다",
+        "pt": "Ingwion conduz os Vanyar à Guerra da Ira, enquanto o pai, Ingwë, fica para trás",
+        "ru": "Ингвион ведёт ваньяр на Войну Гнева, а его отец Ингвэ остаётся дома",
+        "tr": "Ingwion, Vanyar'ı Gazap Savaşı'na götürür, babası Ingwë ise geride kalır",
+        "zh": "英格威安率领凡雅族参加愤怒之战，其父英格威则留守后方"
+      }
+    }
+  ]
+}

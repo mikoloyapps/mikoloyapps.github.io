@@ -1,0 +1,142 @@
+{
+  "sentence": {
+    "en": "Galadriel's brother Angrod was the first of the exiled Ñoldor to enter Thingol's halls, and he died holding the heights of Dorthonion against Morgoth.",
+    "de": "Galadriels Bruder Angrod betrat als Erster der verbannten Noldor Thingols Hallen und fiel, als er die Höhen von Dorthonion gegen Morgoth verteidigte.",
+    "es": "Angrod, hermano de Galadriel, fue el primero de los Noldor exiliados que entró en las estancias de Thingol, y murió defendiendo de Morgoth las alturas de Dorthonion.",
+    "fr": "Frère de Galadriel, Angrod fut le premier des Noldor exilés à pénétrer dans les demeures de Thingol, et il mourut en défendant contre Morgoth les hauteurs de Dorthonion.",
+    "it": "Fratello di Galadriel, Angrod fu il primo dei Noldor in esilio a entrare nelle aule di Thingol, e morì difendendo le alture del Dorthonion contro Morgoth.",
+    "ja": "ガラドリエルの兄アングロドは、流謫のノルドールのうち最初にシンゴルの宮廷に足を踏み入れた者であり、モルゴスを相手にドルソニオンの高地を守って命を落とした。",
+    "ko": "갈라드리엘의 오빠 앙그로드는 망명한 놀도르 중 처음으로 싱골의 궁정에 들어섰고, 모르고스에 맞서 도르소니온 고지를 지키다 전사했다.",
+    "pt": "Angrod, irmão de Galadriel, foi o primeiro dos Noldor exilados a entrar nos palácios de Thingol e morreu defendendo as alturas de Dorthonion contra Morgoth.",
+    "ru": "Ангрод, брат Галадриэли, первым из нолдор-изгнанников вошёл в чертоги Тингола и погиб, обороняя от Моргота нагорья Дортониона.",
+    "tr": "Galadriel'in ağabeyi Angrod, sürgündeki Noldor'dan Thingol'ün salonlarına ilk giren kişiydi; Dorthonion'un yükseklerini Morgoth'a karşı savunurken can verdi.",
+    "zh": "加拉德瑞尔的哥哥安格罗德，是流亡的诺多族中第一个踏入辛葛殿堂的人；他坚守多松尼安高地，抵御魔苟斯，直至战死。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "finarfin"
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Northern slopes of Dorthonion",
+        "de": "Nordhänge von Dorthonion",
+        "es": "Laderas septentrionales de Dorthonion",
+        "fr": "Versants nord de Dorthonion",
+        "it": "Pendici settentrionali del Dorthonion",
+        "ja": "ドルソニオンの北斜面",
+        "ko": "도르소니온 북쪽 비탈",
+        "pt": "Encostas setentrionais de Dorthonion",
+        "ru": "Северные склоны Дортониона",
+        "tr": "Dorthonion'un kuzey yamaçları",
+        "zh": "多松尼安北坡"
+      },
+      "wiki": "dorthonion"
+    },
+    {
+      "label": "spouse",
+      "wiki": "eldalote"
+    },
+    {
+      "label": "son",
+      "wiki": "orodreth"
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "In the Dagor Bragollach, FA 455",
+        "de": "In der Dagor Bragollach, 455 E. Z.",
+        "es": "En la Dagor Bragollach, 455 P. E.",
+        "fr": "Dans la Dagor Bragollach, P.A. 455",
+        "it": "Dagor Bragollach, 455 P.E.",
+        "ja": "第一紀455年、ダゴール・ブラゴルラハ",
+        "ko": "제1시대 455년 다고르 브라골라크",
+        "pt": "Na Dagor Bragollach, 455 P.E.",
+        "ru": "Дагор Браголлах, 455 г. П. Э.",
+        "tr": "Dagor Bragollach, B.Ç. 455",
+        "zh": "第一纪元455年，达戈·布拉戈拉赫"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Angrod crosses the ice of the Helcaraxë to Middle-earth with the host of Fingolfin",
+        "de": "Angrod zieht mit Fingolfins Heer über das Eis der Helcaraxe nach Mittelerde",
+        "es": "Angrod cruza los hielos del Helcaraxë hacia la Tierra Media con la hueste de Fingolfin",
+        "fr": "Angrod gagne la Terre du Milieu par les glaces de l'Helcaraxë avec l'armée de Fingolfin",
+        "it": "Angrod attraversa i ghiacci dell'Helcaraxë verso la Terra di Mezzo con la schiera di Fingolfin",
+        "ja": "アングロドがフィンゴルフィンの軍勢とともにヘルカラクセの氷原を越え、中つ国に渡る",
+        "ko": "앙그로드가 핑골핀의 무리와 함께 헬카락세의 얼음을 건너 가운데땅으로 간다",
+        "pt": "Angrod atravessa o gelo da Helcaraxë rumo à Terra-média com a hoste de Fingolfin",
+        "ru": "Ангрод с войском Финголфина переходит льды Хелкараксэ и попадает в Средиземье",
+        "tr": "Angrod, Fingolfin'in ordusuyla Helcaraxë'nin buzlarını aşarak Orta Dünya'ya geçer",
+        "zh": "安格罗德随芬国昐的大军越过赫尔卡拉克西的坚冰，来到中洲"
+      }
+    },
+    {
+      "when": "FA 6",
+      "text": {
+        "en": "Angrod comes to King Thingol in Doriath to ask leave for the Ñoldor to found realms in Beleriand",
+        "de": "Angrod ersucht König Thingol in Doriath um Erlaubnis für die Noldor, in Beleriand Reiche zu gründen",
+        "es": "Angrod pide al rey Thingol, en Doriath, que permita a los Noldor fundar reinos en Beleriand",
+        "fr": "Venu en Doriath, Angrod demande au roi Thingol que les Noldor puissent fonder des royaumes en Beleriand",
+        "it": "Angrod si presenta a re Thingol nel Doriath per chiedere che i Noldor possano fondare regni nel Beleriand",
+        "ja": "アングロドがドリアスのシンゴル王を訪ね、ノルドールがベレリアンドに王国を築く許しを求める",
+        "ko": "앙그로드가 도리아스의 싱골 왕을 찾아가 놀도르가 벨레리안드에 왕국을 세울 허락을 구한다",
+        "pt": "Angrod vai ao rei Thingol, em Doriath, pedir permissão para os Noldor fundarem reinos em Beleriand",
+        "ru": "Ангрод приходит в Дориат просить короля Тингола, чтобы тот позволил нолдор основать королевства в Белерианде",
+        "tr": "Angrod, Noldor'un Beleriand'da ülkeler kurması için izin istemeye Doriath'a, Kral Thingol'e gelir",
+        "zh": "安格罗德前往多瑞亚斯觐见辛葛王，请求准许诺多族在贝烈瑞安德建立王国"
+      }
+    },
+    {
+      "when": "FA 67",
+      "text": {
+        "en": "Angrod tells Thingol the truth about the Kinslaying at Alqualondë",
+        "de": "Angrod sagt Thingol die Wahrheit über den Sippenmord von Alqualonde",
+        "es": "Angrod cuenta a Thingol la verdad sobre la Matanza de los Hermanos en Alqualondë",
+        "fr": "Angrod révèle à Thingol la vérité sur le Massacre Fratricide d'Alqualondë",
+        "it": "Angrod rivela a Thingol la verità sul Fratricidio di Alqualondë",
+        "ja": "アングロドがシンゴルにアルクウァロンデの同族殺害の真相を明かす",
+        "ko": "앙그로드가 싱골에게 알쿠알론데의 동족살해에 관한 진실을 털어놓는다",
+        "pt": "Angrod conta a Thingol a verdade sobre o Fratricídio de Alqualondë",
+        "ru": "Ангрод рассказывает Тинголу правду о Братоубийстве в Альквалондэ",
+        "tr": "Angrod, Alqualondë Akraba Kıyımı'na dair gerçeği Thingol'e anlatır",
+        "zh": "安格罗德向辛葛道出澳阔泷迪的亲族残杀的真相"
+      }
+    },
+    {
+      "text": {
+        "en": "Angrod and Aegnor hold the northern slopes of Dorthonion against Morgoth",
+        "de": "Angrod und Aegnor halten die Nordhänge von Dorthonion gegen Morgoth",
+        "es": "Angrod y Aegnor defienden de Morgoth las laderas septentrionales de Dorthonion",
+        "fr": "Angrod et Aegnor tiennent les versants nord de Dorthonion face à Morgoth",
+        "it": "Angrod e Aegnor tengono le pendici settentrionali del Dorthonion contro Morgoth",
+        "ja": "アングロドとアイグノールがモルゴスに対してドルソニオンの北斜面を守る",
+        "ko": "앙그로드와 아에그노르가 모르고스에 맞서 도르소니온 북쪽 비탈을 지킨다",
+        "pt": "Angrod e Aegnor defendem as encostas setentrionais de Dorthonion contra Morgoth",
+        "ru": "Ангрод и Аэгнор обороняют от Моргота северные склоны Дортониона",
+        "tr": "Angrod ile Aegnor, Dorthonion'un kuzey yamaçlarını Morgoth'a karşı savunur",
+        "zh": "安格罗德与艾格诺尔镇守多松尼安北坡，抵御魔苟斯"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Angrod and Aegnor are killed in the Dagor Bragollach, when Morgoth's fires break the Siege of Angband",
+        "de": "Angrod und Aegnor fallen in der Dagor Bragollach, als Morgoths Feuer die Belagerung von Angband sprengen",
+        "es": "Angrod y Aegnor mueren en la Dagor Bragollach, cuando los fuegos de Morgoth rompen el Sitio de Angband",
+        "fr": "Angrod et Aegnor sont tués dans la Dagor Bragollach, quand les feux de Morgoth brisent le Siège d'Angband",
+        "it": "Angrod e Aegnor cadono nella Dagor Bragollach, quando i fuochi di Morgoth spezzano l'Assedio di Angband",
+        "ja": "ダゴール・ブラゴルラハでモルゴスの火がアングバンドの包囲を破り、アングロドとアイグノールが討たれる",
+        "ko": "다고르 브라골라크에서 모르고스의 불길에 앙반드 공성이 무너지고 앙그로드와 아에그노르가 전사한다",
+        "pt": "Angrod e Aegnor morrem na Dagor Bragollach, quando o fogo de Morgoth rompe o Cerco de Angband",
+        "ru": "Ангрод и Аэгнор гибнут в Дагор Браголлах, когда пламя Моргота прорывает Осаду Ангбанда",
+        "tr": "Morgoth'un ateşleri Angband Kuşatması'nı yararken Angrod ile Aegnor Dagor Bragollach'ta öldürülür",
+        "zh": "魔苟斯的烈火冲破安格班合围，安格罗德与艾格诺尔在达戈·布拉戈拉赫中阵亡"
+      }
+    }
+  ]
+}

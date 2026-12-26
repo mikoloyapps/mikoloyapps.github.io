@@ -1,4 +1,4 @@
-![](earnur/1.jpg)
+![Glorfindel ile Eärnur, Fornost Savaşı'nda Cadı Kral'ın karşısında](earnur/1.jpg)
 
 <53>**Eärnur**, II. Aragorn Elessar'ın tahta çıkışına kadar otuz üçüncü ve son Gondor Kralı'ydı. Ü.Ç. 2043'te babası II. Eärnil'in ölümü üzerine tahta geçti; ortadan kaybolmasından sonra Gondor Vekilharçları nesiller boyunca onun adına hüküm sürdüler.
 

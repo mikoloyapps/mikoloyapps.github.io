@@ -1,0 +1,225 @@
+{
+  "sentence": {
+    "en": "The Ñoldor, the most skilled of the Elves in lore and craft, left Valinor to win back the stolen Silmarils, and shed the blood of other Elves before they had even crossed the sea.",
+    "de": "Die Noldor, in Wissen und Handwerk die kundigsten der Elben, verließen Valinor, um die geraubten Silmaril zurückzuholen, und vergossen das Blut anderer Elben, noch ehe sie das Meer überquert hatten.",
+    "es": "Los Noldor, los Elfos más diestros en saberes y oficios, dejaron Valinor para recobrar los Silmarils robados y derramaron sangre de otros Elfos antes incluso de cruzar el mar.",
+    "fr": "Les Noldor, les plus savants et les plus habiles des Elfes, quittèrent Valinor pour reprendre les Silmarils volés et versèrent le sang d'autres Elfes avant même d'avoir franchi la mer.",
+    "it": "I Noldor, i più abili tra gli Elfi nel sapere e nelle arti, lasciarono Valinor per riprendersi i Silmaril rubati e versarono il sangue di altri Elfi ancor prima di attraversare il mare.",
+    "ja": "エルフの中でも学問と技に最も秀でたノルドールは、奪われたシルマリルを取り戻すべくヴァリノールを去り、海を渡りもしないうちに同じエルフの血を流した。",
+    "ko": "요정 가운데 학문과 기예가 가장 뛰어난 놀도르는 빼앗긴 실마릴들을 되찾으러 발리노르를 떠났고, 바다를 건너기도 전에 다른 요정들의 피를 흘리게 했다.",
+    "pt": "Os Noldor, os mais hábeis dos elfos no saber e nos ofícios, deixaram Valinor para reaver as Silmarils roubadas e, antes mesmo de cruzar o mar, derramaram o sangue de outros elfos.",
+    "ru": "Нолдор, первые среди эльфов в знаниях и ремёслах, покинули Валинор, чтобы вернуть похищенные Сильмариллы, и пролили кровь других эльфов, ещё не успев пересечь море.",
+    "tr": "Elflerin ilim ve zanaatta en ustası olan Noldor, çalınan Silmarilleri geri almak için Valinor'dan ayrıldı ve daha denizi bile aşmadan başka elflerin kanını döktü.",
+    "zh": "诺多族是精灵中学识最深、技艺最精的一支，他们离开维林诺，誓要夺回被盗的精灵宝钻，却还没渡过大海，双手就已沾上其他精灵的鲜血。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Lore, craft and the Silmarils",
+        "de": "Wissen, Handwerk und die Silmaril",
+        "es": "Saber, artesanía y los Silmarils",
+        "fr": "Le savoir, l'artisanat, les Silmarils",
+        "it": "Il sapere, le arti e i Silmaril",
+        "ja": "学問、工芸、シルマリル",
+        "ko": "학문과 기예, 실마릴들",
+        "pt": "Saber, ofícios e as Silmarils",
+        "ru": "Знания, ремёсла и Сильмариллы",
+        "tr": "İlim, zanaat ve Silmariller",
+        "zh": "学识、技艺与精灵宝钻"
+      },
+      "wiki": "silmarils"
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Finwë, their first High King",
+        "de": "Finwe, ihr erster Hochkönig",
+        "es": "Finwë, su primer Rey Supremo",
+        "fr": "Finwë, leur premier Haut Roi",
+        "it": "Finwë, il loro primo Re Supremo",
+        "ja": "初代上級王フィンウェ",
+        "ko": "초대 대왕 핀웨",
+        "pt": "Finwë, seu primeiro Alto Rei",
+        "ru": "Финвэ, первый Верховный король",
+        "tr": "İlk Yüce Kralları Finwë",
+        "zh": "芬威，首任至高王"
+      },
+      "wiki": "finwe"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Tirion, later Beleriand and Eregion",
+        "de": "Tirion, später Beleriand und Eregion",
+        "es": "Tirion; luego, Beleriand y Eregion",
+        "fr": "Tirion, puis le Beleriand et l'Eregion",
+        "it": "Tirion, poi il Beleriand e l'Eregion",
+        "ja": "ティリオン、後にベレリアンドとエレギオン",
+        "ko": "티리온, 이후 벨레리안드와 에레기온",
+        "pt": "Tirion; depois, Beleriand e Eregion",
+        "ru": "Тирион, позже Белерианд и Эрегион",
+        "tr": "Tirion, sonra Beleriand ve Eregion",
+        "zh": "提力安，后为贝烈瑞安德和埃瑞吉安"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Deep-elves, Gnomes, Golodhrim",
+        "de": "Tiefelben, Gnomen, Golodhrim",
+        "es": "Elfos Profundos, Gnomos, Golodhrim",
+        "fr": "Elfes des Profondeurs, Gnomes, Golodhrim",
+        "it": "Elfi Profondi, Gnomi, Golodhrim",
+        "ja": "深きエルフ、ノーム、ゴロズリム",
+        "ko": "깊은요정, 놈, 골로드림",
+        "pt": "Elfos profundos, gnomos, Golodhrim",
+        "ru": "Глубинные эльфы, номы, голодрим",
+        "tr": "Derin Elfler, Gnomlar, Golodhrim",
+        "zh": "渊博精灵、诺姆族、戈洛兹民"
+      }
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Quenya, in its Ñoldorin dialect",
+        "de": "Quenya, im Noldorin-Dialekt",
+        "es": "Quenya, en su dialecto noldorin",
+        "fr": "Quenya, dans son dialecte noldorin",
+        "it": "Quenya, nel dialetto Noldorin",
+        "ja": "クウェンヤのノルドール語方言",
+        "ko": "퀘냐의 놀도린 방언",
+        "pt": "Quenya, no dialeto noldorin",
+        "ru": "Квенья, нолдоринский диалект",
+        "tr": "Quenya'nın Noldorin lehçesi",
+        "zh": "昆雅语（诺多语方言）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Finwë leads most of the Ñoldor to the Undying Lands and becomes their king",
+        "de": "Finwe führt die meisten Noldor in die Unsterblichen Lande und wird ihr König",
+        "es": "Finwë conduce a la mayoría de los Noldor a las Tierras Imperecederas y se convierte en su rey",
+        "fr": "Finwë conduit la plupart des Noldor aux Terres Immortelles et devient leur roi",
+        "it": "Finwë guida la maggior parte dei Noldor alle Terre Imperiture e diventa il loro re",
+        "ja": "フィンウェがノルドールの大半を不死の国へ導き、その王となる",
+        "ko": "핀웨가 놀도르 대부분을 이끌고 불사의 땅으로 가 그들의 왕이 된다",
+        "pt": "Finwë conduz a maioria dos Noldor às Terras Imortais e torna-se seu rei",
+        "ru": "Финвэ приводит большую часть нолдор в Бессмертные земли и становится их королём",
+        "tr": "Finwë, Noldor'un çoğunu Ölümsüz Topraklar'a götürür ve onların kralı olur",
+        "zh": "芬威率领大部分诺多族前往不死之地，成为他们的王"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor and his sons swear a terrible oath to win back the Silmarils from Morgoth",
+        "de": "Feanor und seine Söhne schwören einen furchtbaren Eid, Morgoth die Silmaril wieder zu entreißen",
+        "es": "Fëanor y sus hijos pronuncian un terrible juramento para arrebatar los Silmarils a Morgoth",
+        "fr": "Fëanor et ses fils font le terrible serment de reprendre les Silmarils à Morgoth",
+        "it": "Fëanor e i suoi figli fanno il terribile giuramento di riprendere i Silmaril a Morgoth",
+        "ja": "フェアノールと息子たちが、モルゴスからシルマリルを奪い返すという恐るべき誓いを立てる",
+        "ko": "페아노르와 아들들이 모르고스에게서 실마릴들을 되찾겠다는 무시무시한 맹세를 한다",
+        "pt": "Fëanor e seus filhos fazem um juramento terrível: recuperar as Silmarils das mãos de Morgoth",
+        "ru": "Феанор и его сыновья дают страшную клятву отвоевать Сильмариллы у Моргота",
+        "tr": "Fëanor ile oğulları, Silmarilleri Morgoth'tan geri almak için korkunç bir yemin eder",
+        "zh": "费艾诺和儿子们立下可怕的誓言，要从魔苟斯手中夺回精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor's host attacks the Teleri at Alqualondë for their ships, the first Kinslaying",
+        "de": "Feanors Heer überfällt die Teleri in Alqualonde wegen ihrer Schiffe: der Erste Sippenmord",
+        "es": "La hueste de Fëanor ataca a los Teleri en Alqualondë por sus barcos: la Primera Matanza de los Hermanos",
+        "fr": "L'armée de Fëanor attaque les Teleri à Alqualondë pour leurs navires : c'est le Premier Massacre Fratricide",
+        "it": "La schiera di Fëanor attacca i Teleri ad Alqualondë per prenderne le navi: è il Primo Fratricidio",
+        "ja": "フェアノールの軍勢が船を求めてアルクウァロンデのテレリを襲い、第一の同族殺害が起こる",
+        "ko": "페아노르의 군대가 배를 빼앗으려 알쿠알론데의 텔레리를 공격하니, 이것이 제1차 동족살해다",
+        "pt": "A hoste de Fëanor ataca os Teleri em Alqualondë para tomar seus navios: é o Primeiro Fratricídio",
+        "ru": "Войско Феанора нападает на телери в Альквалондэ ради их кораблей — это Первое братоубийство",
+        "tr": "Fëanor'un ordusu, gemilerini almak için Alqualondë'de Teleri'ye saldırır: Birinci Akraba Kıyımı",
+        "zh": "费艾诺的大军为夺船在澳阔泷迪袭击泰勒瑞族，酿成第一次亲族残杀"
+      }
+    },
+    {
+      "text": {
+        "en": "Fingolfin leads his host over the ice of the Helcaraxë to Middle-earth, and many die",
+        "de": "Fingolfin führt sein Heer über das Eis der Helcaraxe nach Mittelerde, und viele kommen um",
+        "es": "Fingolfin guía a su hueste por los hielos del Helcaraxë hasta la Tierra Media, y muchos mueren",
+        "fr": "Fingolfin mène les siens en Terre du Milieu par les glaces du Helcaraxë, et beaucoup périssent",
+        "it": "Fingolfin guida la sua schiera nella Terra di Mezzo attraverso i ghiacci dell'Helcaraxë, e molti muoiono",
+        "ja": "フィンゴルフィンが軍勢を率いてヘルカラクセの氷原を越え、多くの死者を出しつつ中つ国へ渡る",
+        "ko": "핑골핀이 무리를 이끌고 헬카락세의 얼음을 건너 가운데땅으로 가고, 많은 이가 목숨을 잃는다",
+        "pt": "Fingolfin conduz sua hoste à Terra-média pelo gelo do Helcaraxë, e muitos morrem",
+        "ru": "Финголфин ведёт своё войско в Средиземье через льды Хелкараксэ, и многие гибнут в пути",
+        "tr": "Fingolfin, halkını Helcaraxë'nin buzları üzerinden Orta Dünya'ya götürür; birçoğu yolda ölür",
+        "zh": "芬国昐率众越过赫尔卡拉克西的坚冰前往中洲，途中死者众多"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Morgoth breaks the Siege of Angband and kills Fingolfin in single combat",
+        "de": "Morgoth durchbricht die Belagerung von Angband und tötet Fingolfin im Zweikampf",
+        "es": "Morgoth rompe el Sitio de Angband y mata a Fingolfin en combate singular",
+        "fr": "Morgoth brise le Siège d'Angband et tue Fingolfin en combat singulier",
+        "it": "Morgoth spezza l'Assedio di Angband e uccide Fingolfin in duello",
+        "ja": "モルゴスがアングバンドの包囲を破り、一騎討ちでフィンゴルフィンを殺す",
+        "ko": "모르고스가 앙반드 공성을 깨뜨리고 일대일 결투에서 핑골핀을 죽인다",
+        "pt": "Morgoth rompe o Cerco de Angband e mata Fingolfin em combate singular",
+        "ru": "Моргот прорывает Осаду Ангбанда и убивает Финголфина в поединке",
+        "tr": "Morgoth, Angband Kuşatması'nı yarar ve Fingolfin'i teke tek dövüşte öldürür",
+        "zh": "魔苟斯突破安格班合围，并在单独决斗中杀死芬国昐"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Maeglin betrays the hidden city of Gondolin, and King Turgon dies in its fall",
+        "de": "Maeglin verrät die Verborgene Stadt Gondolin, und König Turgon stirbt bei ihrem Untergang",
+        "es": "Maeglin traiciona a la ciudad escondida de Gondolin, y el rey Turgon muere en su caída",
+        "fr": "Maeglin trahit Gondolin, la Cité Cachée, et le roi Turgon meurt quand elle tombe",
+        "it": "Maeglin tradisce la città nascosta di Gondolin, e re Turgon muore nella sua caduta",
+        "ja": "マイグリンが隠れ都市ゴンドリンを裏切り、その陥落のさなかにトゥアゴン王が死ぬ",
+        "ko": "마에글린이 은둔의 도시 곤돌린을 배반하고, 투르곤 왕은 도시의 함락과 함께 죽는다",
+        "pt": "Maeglin trai a cidade oculta de Gondolin, e o Rei Turgon morre na queda da cidade",
+        "ru": "Маэглин предаёт Сокрытый город Гондолин, и король Тургон гибнет при его падении",
+        "tr": "Maeglin, Saklı Şehir Gondolin'e ihanet eder; Kral Turgon şehrin düşüşünde ölür",
+        "zh": "迈格林出卖隐匿之城刚多林，图尔巩王在城破时阵亡"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Gil-galad, last High King of the Ñoldor in Middle-earth, dies in the fight against Sauron",
+        "de": "Gil-galad, der letzte Hochkönig der Noldor in Mittelerde, fällt im Kampf gegen Sauron",
+        "es": "Gil-galad, último Rey Supremo de los Noldor en la Tierra Media, muere en la lucha contra Sauron",
+        "fr": "Gil-galad, dernier Haut Roi des Noldor en Terre du Milieu, meurt en combattant Sauron",
+        "it": "Gil-galad, ultimo Re Supremo dei Noldor nella Terra di Mezzo, muore combattendo contro Sauron",
+        "ja": "中つ国における最後のノルドールの上級王ギル＝ガラドが、サウロンとの戦いで命を落とす",
+        "ko": "가운데땅 놀도르의 마지막 대왕 길갈라드가 사우론과 싸우다 죽는다",
+        "pt": "Gil-galad, último Alto Rei dos Noldor na Terra-média, morre na luta contra Sauron",
+        "ru": "Гил-галад, последний Верховный король нолдор в Средиземье, погибает в битве с Сауроном",
+        "tr": "Noldor'un Orta Dünya'daki son Yüce Kralı Gil-galad, Sauron'a karşı savaşırken ölür",
+        "zh": "中洲最后一位诺多族至高王吉尔-加拉德在对抗索隆的战斗中阵亡"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Galadriel and Elrond take ship for Valinor and leave Middle-earth behind",
+        "de": "Galadriel und Elrond fahren zu Schiff nach Valinor und lassen Mittelerde hinter sich",
+        "es": "Galadriel y Elrond se embarcan hacia Valinor y dejan atrás la Tierra Media",
+        "fr": "Galadriel et Elrond s'embarquent pour Valinor et quittent la Terre du Milieu",
+        "it": "Galadriel ed Elrond salpano per Valinor e si lasciano alle spalle la Terra di Mezzo",
+        "ja": "ガラドリエルとエルロンドが船でヴァリノールへ向かい、中つ国を後にする",
+        "ko": "갈라드리엘과 엘론드가 발리노르로 가는 배에 올라 가운데땅을 떠난다",
+        "pt": "Galadriel e Elrond embarcam para Valinor e deixam para trás a Terra-média",
+        "ru": "Галадриэль и Элронд отплывают в Валинор и навсегда покидают Средиземье",
+        "tr": "Galadriel ile Elrond, Valinor'a giden gemiye biner ve Orta Dünya'yı geride bırakır",
+        "zh": "加拉德瑞尔与埃尔隆德乘船前往维林诺，从此告别中洲"
+      }
+    }
+  ]
+}

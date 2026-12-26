@@ -1,4 +1,4 @@
-![](gondor/1.jpg)
+![The white walls and towers of Minas Tirith above the Pelennor Fields (film)](gondor/1.jpg)
 
 <53>**Gondor** was the most prominent kingdom of Men in Middle-earth, bordered by Rohan to the north, Harad to the south, the cape of Andrast and the Sea to the west, and Mordor to the east. Its first capital was Osgiliath, moved to Minas Anor in TA 1640. This city, later renamed Minas Tirith, remained the capital of Gondor for the rest of the Third Age and into the Fourth Age; other major fortresses included Pelargir, Dol Amroth in Belfalas and Minas Ithil.
 
@@ -159,7 +159,7 @@
 
 ---
 
-![](gondor/12.jpg)
+![Gandalf rides Shadowfax across the fields towards Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith
 

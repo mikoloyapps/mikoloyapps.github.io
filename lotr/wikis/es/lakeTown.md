@@ -1,4 +1,4 @@
-![](lakeTown/1.jpg)
+![Tejados de madera, torres y canales helados de la Ciudad del Lago (película)](lakeTown/1.jpg)
 
 > *"Mas todo acabará en tristeza, y el Lago brillará y arderá."*
 >> \- Bardo, recitando la antigua profecía en la Ciudad del Lago, en El hobbit: La desolación de Smaug (película)

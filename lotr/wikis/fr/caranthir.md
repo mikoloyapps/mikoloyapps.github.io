@@ -1,4 +1,4 @@
-![](caranthir/1.jpg)
+![Caranthir le Sombre, quatrième fils de Fëanor, devant des sapins enneigés](caranthir/1.jpg)
 
 <53>**Caranthir**, également connu sous le nom de Caranthir le Sombre, était le quatrième fils de Fëanor, le plus dur et le plus prompt à la colère des sept frères.
 

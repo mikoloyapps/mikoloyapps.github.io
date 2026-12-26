@@ -1,0 +1,259 @@
+{
+  "sentence": {
+    "en": "The Uruk-hai were soldier Orcs bred to outfight and outmarch their kin; Sauron sent them against Gondor over five centuries before Saruman raised his own at Isengard.",
+    "de": "Die Uruk-hai waren Ork-Soldaten, gezüchtet, um ihresgleichen in Kampf und Marsch zu übertreffen; Sauron sandte sie gegen Gondor, gut fünf Jahrhunderte, bevor Saruman in Isengart eigene heranzog.",
+    "es": "Los Uruk-hai, orcos soldados, se criaron para combatir y marchar mejor que los demás; Sauron los lanzó contra Gondor más de cinco siglos antes de que Saruman criase los suyos en Isengard.",
+    "fr": "Soldats orques créés pour surpasser les leurs au combat et à la marche, les Uruk-hai assaillirent le Gondor pour Sauron plus de cinq siècles avant que Saroumane n'élève les siens en Isengard.",
+    "it": "Gli Uruk-hai erano Orchi soldato allevati per superare i loro simili in battaglia e in marcia: Sauron li lanciò contro Gondor oltre cinque secoli prima che Saruman creasse i suoi a Isengard.",
+    "ja": "ウルク＝ハイは戦いでも行軍でも同族をしのぐべく生み出されたオークの兵士で、サルマンがアイゼンガルドで自前のウルクを育てる五百年以上も前に、サウロンがゴンドールへ差し向けていた。",
+    "ko": "우루크하이는 동족보다 잘 싸우고 멀리 행군하도록 길러진 오르크 병사로, 사루만이 아이센가드에서 제 군대를 키우기 500여 년 전에 이미 사우론이 곤도르로 내보냈다.",
+    "pt": "Os Uruk-hai eram orcs soldados, criados para lutar e marchar melhor que os outros; Sauron os lançou contra Gondor mais de cinco séculos antes de Saruman formar os seus em Isengard.",
+    "ru": "Урук-хай — орки-солдаты, выведенные, чтобы превзойти сородичей в бою и на марше; Саурон бросил их на Гондор за пять с лишним веков до того, как Саруман вырастил своих в Изенгарде.",
+    "tr": "Uruk-hai, soydaşlarından iyi dövüşsün, hızlı yürüsün diye yetiştirilmiş asker orklardı; Sauron onları Gondor'a saldığında Saruman'ın Isengard'da kendi ordusunu kurmasına beş yüzyıldan fazla vardı.",
+    "zh": "乌鲁克族是为征战而培育的奥克，比同类更善战，也更能长途行军；索隆派他们进攻刚铎，五百多年后，萨茹曼才在艾森加德养出自己的一支。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Orcs bred for war",
+        "de": "Für den Krieg gezüchtete Orks",
+        "es": "Orcos criados para la guerra",
+        "fr": "Orques créés pour la guerre",
+        "it": "Orchi allevati per la guerra",
+        "ja": "戦のために生み出されたオーク",
+        "ko": "전쟁을 위해 길러진 오르크",
+        "pt": "Orcs criados para a guerra",
+        "ru": "Орки, выведенные для войны",
+        "tr": "Savaş için yetiştirilmiş orklar",
+        "zh": "为战争培育的奥克"
+      },
+      "wiki": "orcs"
+    },
+    {
+      "label": "master",
+      "text": {
+        "en": "Sauron, and later also Saruman",
+        "de": "Sauron, später auch Saruman",
+        "es": "Sauron y, más tarde, también Saruman",
+        "fr": "Sauron, puis aussi Saroumane",
+        "it": "Sauron, più tardi anche Saruman",
+        "ja": "サウロン、のちにサルマンも",
+        "ko": "사우론, 훗날 사루만도",
+        "pt": "Sauron e, mais tarde, também Saruman",
+        "ru": "Саурон, позднее также Саруман",
+        "tr": "Sauron, sonradan Saruman da",
+        "zh": "索隆，后来还有萨茹曼"
+      },
+      "wiki": "sauron"
+    },
+    {
+      "label": "firstSeen",
+      "text": {
+        "en": "About TA 2475, out of Mordor",
+        "de": "Um 2475 D. Z., aus Mordor",
+        "es": "Hacia 2475 T. E., desde Mordor",
+        "fr": "Vers T.A. 2475, venus du Mordor",
+        "it": "Verso il 2475 T.E., da Mordor",
+        "ja": "第三紀2475年頃、モルドールから",
+        "ko": "제3시대 2475년경, 모르도르에서",
+        "pt": "Cerca de 2475 T.E., vindos de Mordor",
+        "ru": "Около 2475 г. Т. Э., из Мордора",
+        "tr": "Ü.Ç. 2475 dolayları, Mordor",
+        "zh": "约第三纪元2475年，来自魔多"
+      },
+      "wiki": "mordor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Size, strength and marching in daylight",
+        "de": "Größe, Kraft, Märsche bei Tageslicht",
+        "es": "Tamaño, fuerza y marchas a plena luz",
+        "fr": "Taille, force et marche en plein jour",
+        "it": "Stazza, forza e marce in pieno giorno",
+        "ja": "大きな体と力、日の下での行軍",
+        "ko": "큰 몸집과 힘, 대낮의 행군",
+        "pt": "Tamanho, força e marcha à luz do dia",
+        "ru": "Рост, сила и марши при дневном свете",
+        "tr": "İrilik, güç, gün ışığında yürüyüş",
+        "zh": "体形高大、力气过人、能在日光下行军"
+      }
+    },
+    {
+      "label": "leader",
+      "text": {
+        "en": "Uglúk, in the raid at Amon Hen",
+        "de": "Uglúk, beim Überfall am Amon Hen",
+        "es": "Uglúk, en el ataque de Amon Hen",
+        "fr": "Uglúk, lors du raid d'Amon Hen",
+        "it": "Uglúk, nella scorreria di Amon Hen",
+        "ja": "ウグルク（アモン・ヘン襲撃時）",
+        "ko": "우글루크(아몬 헨 습격)",
+        "pt": "Uglúk, no ataque em Amon Hen",
+        "ru": "Углук (в набеге у Амон Хена)",
+        "tr": "Uglúk (Amon Hen baskınında)",
+        "zh": "乌格鲁克（阿蒙汉突袭）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2475",
+      "text": {
+        "en": "Uruks from Mordor overrun Ithilien and capture Osgiliath, the old capital of Gondor",
+        "de": "Uruks aus Mordor überrennen Ithilien und erobern Osgiliath, die alte Hauptstadt Gondors",
+        "es": "Uruks de Mordor invaden Ithilien y toman Osgiliath, la antigua capital de Gondor",
+        "fr": "Des Uruks venus du Mordor envahissent l'Ithilien et prennent Osgiliath, l'ancienne capitale du Gondor",
+        "it": "Gli Uruk di Mordor invadono l'Ithilien e conquistano Osgiliath, l'antica capitale di Gondor",
+        "ja": "モルドールのウルクがイシリアンを蹂躙し、ゴンドールの旧都オスギリアスを攻め落とす",
+        "ko": "모르도르의 우루크들이 이실리엔을 휩쓸고 곤도르의 옛 수도 오스길리아스를 함락한다",
+        "pt": "Uruks de Mordor invadem Ithilien e tomam Osgiliath, a antiga capital de Gondor",
+        "ru": "Уруки из Мордора захватывают Итилиэн и берут Осгилиат, древнюю столицу Гондора",
+        "tr": "Mordor'dan gelen Uruklar Ithilien'i istila eder ve Gondor'un eski başkenti Osgiliath'ı ele geçirir",
+        "zh": "魔多的乌鲁克横扫伊希利恩，攻占刚铎旧都欧斯吉利亚斯"
+      }
+    },
+    {
+      "when": "TA 2901",
+      "text": {
+        "en": "Uruk raids drive most of the last inhabitants out of Ithilien",
+        "de": "Überfälle der Uruks vertreiben die meisten der letzten Bewohner aus Ithilien",
+        "es": "Las incursiones de los Uruks expulsan de Ithilien a la mayoría de sus últimos habitantes",
+        "fr": "Les raids des Uruks chassent de l'Ithilien la plupart de ses derniers habitants",
+        "it": "Le scorrerie degli Uruk scacciano dall'Ithilien gran parte degli ultimi abitanti",
+        "ja": "ウルクの度重なる襲撃により、イシリアンに最後まで残っていた住民の大半が土地を追われる",
+        "ko": "우루크의 습격으로 마지막까지 남은 주민 대부분이 이실리엔을 떠난다",
+        "pt": "Ataques de Uruks expulsam de Ithilien a maior parte dos últimos habitantes",
+        "ru": "Набеги уруков вынуждают большинство последних жителей покинуть Итилиэн",
+        "tr": "Ithilien'in son sakinlerinin çoğu, Uruk akınları yüzünden bölgeyi terk eder",
+        "zh": "乌鲁克屡屡来袭，伊希利恩最后的居民大多被迫离开"
+      }
+    },
+    {
+      "text": {
+        "en": "Saruman secretly raises an army of his own at Isengard, with Uruks at its core",
+        "de": "Saruman stellt in Isengart heimlich ein eigenes Heer auf, dessen Kern Uruks bilden",
+        "es": "Saruman reúne en secreto un ejército propio en Isengard, con los Uruks como núcleo",
+        "fr": "Saroumane lève en secret sa propre armée en Isengard, avec des Uruks pour noyau",
+        "it": "Saruman raduna in segreto a Isengard un esercito proprio, con gli Uruk come nerbo",
+        "ja": "サルマンがアイゼンガルドで、ウルクを中核とする独自の軍勢をひそかに組織する",
+        "ko": "사루만이 아이센가드에서 우루크를 주축으로 한 자신의 군대를 몰래 키운다",
+        "pt": "Em segredo, Saruman forma em Isengard um exército próprio, que tem os Uruks como núcleo",
+        "ru": "Саруман тайно собирает в Изенгарде собственное войско, ядро которого составляют уруки",
+        "tr": "Saruman Isengard'da, çekirdeğini Urukların oluşturduğu kendi ordusunu gizlice kurar",
+        "zh": "萨茹曼在艾森加德秘密组建自己的军队，以乌鲁克为核心"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf recognises black Uruks of Mordor among the attackers in Moria",
+        "de": "Gandalf erkennt unter den Angreifern in Moria Schwarze Uruks aus Mordor",
+        "es": "Gandalf reconoce a Uruks Negros de Mordor entre los atacantes de Moria",
+        "fr": "Gandalf reconnaît des Uruks Noirs du Mordor parmi les assaillants, dans la Moria",
+        "it": "Gandalf riconosce degli Uruk Neri di Mordor tra gli assalitori a Moria",
+        "ja": "ガンダルフが、モリアで襲ってきた敵の中にモルドールの黒いウルクがいることを見抜く",
+        "ko": "간달프가 모리아의 습격자들 가운데서 모르도르의 검은 우루크를 알아본다",
+        "pt": "Gandalf reconhece Uruks negros de Mordor entre os atacantes em Moria",
+        "ru": "Гэндальф узнаёт чёрных уруков Мордора среди нападающих в Мории",
+        "tr": "Gandalf, Moria'da saldıranların arasında Mordor'un Kara Uruklarını fark eder",
+        "zh": "甘道夫在墨瑞亚的来袭之敌中认出魔多的黑乌鲁克"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Uglúk's band kills Boromir at Amon Hen and carries off Merry and Pippin",
+        "de": "Uglúks Trupp tötet Boromir am Amon Hen und verschleppt Merry und Pippin",
+        "es": "La banda de Uglúk mata a Boromir en Amon Hen y se lleva a Merry y Pippin",
+        "fr": "La bande d'Uglúk tue Boromir à Amon Hen et enlève Merry et Pippin",
+        "it": "La banda di Uglúk uccide Boromir ad Amon Hen e rapisce Merry e Pipino",
+        "ja": "ウグルクの一隊がアモン・ヘンでボロミアを討ち、メリーとピピンを連れ去る",
+        "ko": "우글루크 무리가 아몬 헨에서 보로미르를 죽이고 메리와 피핀을 끌고 간다",
+        "pt": "O bando de Uglúk mata Boromir em Amon Hen e leva Merry e Pippin como prisioneiros",
+        "ru": "Отряд Углука убивает Боромира у Амон Хена и уносит Мерри и Пиппина",
+        "tr": "Uglúk'un çetesi Amon Hen'de Boromir'i öldürür, Merry ile Pippin'i kaçırır",
+        "zh": "乌格鲁克的队伍在阿蒙汉杀死波洛米尔，掳走梅里和皮平"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éomer kills Uglúk sword against sword as the Riders destroy his band near Fangorn",
+        "de": "Éomer erschlägt Uglúk im Zweikampf mit dem Schwert, als die Reiter dessen Trupp nahe Fangorn vernichten",
+        "es": "Éomer mata a Uglúk espada contra espada mientras los Jinetes aniquilan a su banda cerca de Fangorn",
+        "fr": "Éomer tue Uglúk, épée contre épée, tandis que les Cavaliers anéantissent sa bande près de Fangorn",
+        "it": "Éomer uccide Uglúk, spada contro spada, mentre i Cavalieri ne annientano la banda presso Fangorn",
+        "ja": "ファンゴルンの近くでローハンの騎士たちがウグルクの隊を滅ぼし、エオメルが剣を交えてウグルクを討ち取る",
+        "ko": "에오메르가 팡고른 근처에서 우글루크를 칼 대 칼로 쓰러뜨리고, 로한 기사들이 그 무리를 섬멸한다",
+        "pt": "Éomer mata Uglúk, espada contra espada, quando os Cavaleiros destroem o bando dele perto de Fangorn",
+        "ru": "Всадники истребляют отряд Углука близ Фангорна, а его самого Эомер убивает в поединке на мечах",
+        "tr": "Süvariler Fangorn yakınında Uglúk'un çetesini yok ederken Éomer, Uglúk'u kılıç kılıca dövüşte öldürür",
+        "zh": "洛汗骑兵在范贡森林附近歼灭乌格鲁克的队伍，伊奥梅尔与他持剑对决，将其斩杀"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Saruman's Uruks breach the wall at Helm's Deep, then flee into a wood of Huorns and never return",
+        "de": "Sarumans Uruks durchbrechen in Helms Klamm den Wall, fliehen dann in einen Huorn-Wald und kehren nie zurück",
+        "es": "Los Uruks de Saruman rompen el muro del Abismo de Helm y huyen a un bosque de Ucornos del que no vuelven",
+        "fr": "Les Uruks de Saroumane percent le mur du Gouffre de Helm, puis fuient dans un bois de Huorns dont nul ne sort",
+        "it": "Gli Uruk di Saruman sfondano il muro al Fosso di Helm, poi fuggono in un bosco di Ucorni e non tornano più",
+        "ja": "サルマンのウルクがヘルム峡谷の城壁を破るが、敗走してフオルンの森に逃げ込み、二度と戻らない",
+        "ko": "사루만의 우루크들이 헬름협곡의 성벽을 뚫지만, 후오른의 숲으로 달아나 다시는 돌아오지 못한다",
+        "pt": "Os Uruks de Saruman rompem a muralha do Abismo de Helm, mas fogem para um bosque de Huorns e jamais voltam",
+        "ru": "Уруки Сарумана пробивают стену Хельмовой Пади, но затем бегут в лес хуорнов и не возвращаются",
+        "tr": "Saruman'ın Urukları Miğfer Dibi'nde surda gedik açar, sonra bir Huorn ormanına kaçar ve bir daha dönmez",
+        "zh": "萨茹曼的乌鲁克攻破海尔姆深谷的城墙，随后逃进胡奥恩的树林，再也没有出来"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Two Uruk drivers in Mordor force the disguised Frodo and Sam to march with their column",
+        "de": "Zwei Uruk-Treiber in Mordor zwingen die verkleideten Hobbits Frodo und Sam, in ihrem Zug mitzumarschieren",
+        "es": "En Mordor, dos capataces Uruks obligan a Frodo y Sam, disfrazados, a marchar con su columna",
+        "fr": "Au Mordor, deux gardes-chiourme uruks forcent Frodon et Sam, déguisés, à marcher dans leur colonne",
+        "it": "A Mordor due Uruk aguzzini costringono Frodo e Sam, travestiti, a marciare con la loro colonna",
+        "ja": "モルドールでウルクの追い立て役二人が、変装したフロドとサムを隊列に加え、無理やり行軍させる",
+        "ko": "모르도르에서 우루크 몰이꾼 둘이 변장한 프로도와 샘을 대열에 끼워 억지로 행군시킨다",
+        "pt": "Em Mordor, dois Uruks feitores obrigam Frodo e Sam, disfarçados, a marchar com a coluna deles",
+        "ru": "В Мордоре двое уруков-надсмотрщиков заставляют переодетых Фродо и Сэма идти со своей колонной",
+        "tr": "Mordor'da bir bölüğü güden iki Uruk, kılık değiştirmiş Frodo ile Sam'i bölükle birlikte yürümeye zorlar",
+        "zh": "在魔多，两个押队的乌鲁克逼迫乔装的弗罗多和山姆随队行军"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Uglúk",
+        "de": "Uglúk",
+        "es": "Uglúk",
+        "fr": "Ouglouk",
+        "it": "Uglúk",
+        "ja": "ウグルク",
+        "ko": "우글룩",
+        "pt": "Uglúk",
+        "ru": "Углук",
+        "tr": "Uglúk",
+        "zh": "乌格鲁克"
+      },
+      "occasion": {
+        "en": "to the Orcs of Mordor and Moria, in the quarrel over the captive hobbits",
+        "de": "zu den Orks aus Mordor und Moria, im Streit um die gefangenen Hobbits",
+        "es": "a los orcos de Mordor y Moria, en la disputa por los hobbits cautivos",
+        "fr": "aux Orques du Mordor et de la Moria, dans la querelle sur les Hobbits captifs",
+        "it": "agli Orchi di Mordor e di Moria, nella lite sugli Hobbit prigionieri",
+        "ja": "捕虜のホビットをめぐる口論で、モルドールとモリアのオークたちに",
+        "ko": "사로잡은 호빗들을 두고 다투며 모르도르와 모리아의 오르크들에게",
+        "pt": "aos orcs de Mordor e de Moria, na disputa pelos hobbits capturados",
+        "ru": "оркам из Мордора и Мории, в споре о пленных хоббитах",
+        "tr": "tutsak hobbitler için çıkan kavgada, Mordor ve Moria orklarına",
+        "zh": "对魔多和墨瑞亚的奥克，为被俘的霍比特人争吵时"
+      }
+    }
+  ]
+}

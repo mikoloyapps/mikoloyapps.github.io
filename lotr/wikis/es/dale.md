@@ -1,4 +1,4 @@
-![](dale/1.jpg)
+![La Compañía de Thorin contempla las ruinas de Valle (película)](dale/1.jpg)
 
 > *"Las campanas tocaban en el valle / y hombres pálidos observaban el cielo"*
 >> \- Los enanos de Thorin, cantando ante Bilbo en Bolsón Cerrado, en El hobbit

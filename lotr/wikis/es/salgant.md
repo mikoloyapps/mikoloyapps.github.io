@@ -1,4 +1,4 @@
-![](salgant/0.jpg)
+![Salgant, señor de la Casa del Arpa en Gondolin, con su arpa](salgant/0.jpg)
 
 <53>**Salgant** era un elfo de Gondolin.
 

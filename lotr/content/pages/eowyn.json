@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "Éowyn of Rohan rode to war in disguise, hoping to die, and killed the Witch-king of Angmar; afterwards she laid down the sword and chose to become a healer.",
+    "de": "Éowyn von Rohan ritt verkleidet und in der Hoffnung auf den Tod in den Krieg und tötete den Hexenkönig von Angmar; danach legte sie das Schwert nieder und entschied sich, Heilerin zu werden.",
+    "es": "Éowyn de Rohan cabalgó a la guerra disfrazada, con la esperanza de morir, y mató al Rey Brujo de Angmar; después dejó la espada y eligió ser sanadora.",
+    "fr": "Éowyn du Rohan partit à la guerre sous un déguisement, espérant y mourir, et tua le Roi-Sorcier d'Angmar ; puis elle déposa l'épée et choisit de devenir guérisseuse.",
+    "it": "Éowyn di Rohan andò in guerra travestita, sperando di morire, e uccise il Re Stregone di Angmar; poi depose la spada e scelse di diventare guaritrice.",
+    "ja": "死を願い、身をやつして戦に赴いたローハンのエオウィンは、アングマールの魔王を討ち果たし、のちに剣を置いて癒し手となる道を選んだ。",
+    "ko": "로한의 에오윈은 죽음을 바라며 변장한 채 전장으로 달려가 앙그마르의 마술사왕을 쓰러뜨렸고, 그 뒤 검을 내려놓고 치유자의 길을 택했다.",
+    "pt": "Éowyn de Rohan cavalgou para a guerra disfarçada, em busca da morte, e matou o Rei dos Bruxos de Angmar; depois, depôs a espada e escolheu tornar-se curadora.",
+    "ru": "Эовин из Рохана тайно, в чужом обличье, отправилась на войну искать смерти и сразила Короля-чародея Ангмара, а потом отложила меч и решила стать целительницей.",
+    "tr": "Rohanlı Éowyn, ölmeyi umarak kılık değiştirip savaşa at sürdü ve Angmar'ın Cadı Kralı'nı öldürdü; sonra kılıcını bırakıp şifacı olmayı seçti.",
+    "zh": "洛汗的伊奥温一心求死，乔装出征，却杀死了安格玛巫王；此后她放下刀剑，选择成为一名医者。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Slaying the Witch-king with Merry's help",
+        "de": "Sieg über den Hexenkönig (mit Merry)",
+        "es": "Matar al Rey Brujo con ayuda de Merry",
+        "fr": "Avoir tué le Roi-Sorcier, aidée de Merry",
+        "it": "Uccisione del Re Stregone con Merry",
+        "ja": "メリーの助けを得て魔王を討伐",
+        "ko": "메리와 함께 마술사왕을 쓰러뜨림",
+        "pt": "Matar, com Merry, o Rei dos Bruxos",
+        "ru": "Сразила Короля-чародея с помощью Мерри",
+        "tr": "Cadı Kral'ı Merry'yle birlikte öldürmesi",
+        "zh": "在梅里相助下斩杀巫王"
+      },
+      "wiki": "witchKing"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Éomund and Théodwyn, Théoden's sister",
+        "de": "Éomund und Théodwyn, Théodens Schwester",
+        "es": "Éomund y Théodwyn, hermana de Théoden",
+        "fr": "Éomund et Théodwyn, sœur de Théoden",
+        "it": "Éomund e Théodwyn, sorella di Théoden",
+        "ja": "エオムンドとセオドウィン（セオデンの妹）",
+        "ko": "에오문드, 세오드윈(세오덴의 누이)",
+        "pt": "Éomund e Théodwyn, irmã de Théoden",
+        "ru": "Эомунд и Теодвин, сестра Теодена",
+        "tr": "Éomund ve Théodwyn (Théoden'in kardeşi)",
+        "zh": "伊奥蒙德与希奥德温（希奥顿之妹）"
+      },
+      "wiki": "theoden"
+    },
+    {
+      "label": "spouse",
+      "wiki": "faramir"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Dernhelm, Lady of the Shield-arm",
+        "de": "Dernhelm, Herrin des Schildarms",
+        "es": "Dernhelm, Dama del Brazo del Escudo",
+        "fr": "Dernhelm, Dame au Bras de Bouclier",
+        "it": "Dernhelm, Dama dal Braccio dello Scudo",
+        "ja": "デルンヘルム、盾の腕の姫君",
+        "ko": "데른헬름, 방패팔의 귀부인",
+        "pt": "Dernhelm, Senhora do Braço do Escudo",
+        "ru": "Дернхельм, Владычица Щитоносной Руки",
+        "tr": "Dernhelm, Kalkan Kolu Hanımı",
+        "zh": "德恩海尔姆、盾臂夫人"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Miranda Otto",
+        "de": "Miranda Otto",
+        "es": "Miranda Otto",
+        "fr": "Miranda Otto",
+        "it": "Miranda Otto",
+        "ja": "ミランダ・オットー",
+        "ko": "미란다 오토",
+        "pt": "Miranda Otto",
+        "ru": "Миранда Отто",
+        "tr": "Miranda Otto",
+        "zh": "米兰达·奥托"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3002",
+      "text": {
+        "en": "Orcs kill Éowyn's father Éomund; her mother dies soon after, and King Théoden raises the orphans",
+        "de": "Orks töten Éowyns Vater Éomund; bald darauf stirbt die Mutter, und König Théoden zieht die Waisen auf",
+        "es": "Los orcos matan a Éomund, padre de Éowyn; su madre muere poco después y el rey Théoden cría a los huérfanos",
+        "fr": "Éowyn perd son père Éomund, tué par des Orques, et bientôt sa mère ; le roi Théoden élève les orphelins",
+        "it": "Gli Orchi uccidono Éomund, padre di Éowyn; la madre muore poco dopo e re Théoden alleva gli orfani",
+        "ja": "エオウィンの父エオムンドがオークに殺され、まもなく母も世を去り、セオデン王が遺児たちを引き取って育てる",
+        "ko": "오르크가 아버지 에오문드를 죽이고 어머니도 곧 세상을 뜨자, 세오덴 왕이 에오윈 남매를 거둔다",
+        "pt": "Orcs matam Éomund, pai de Éowyn; a mãe morre pouco depois, e o Rei Théoden cria os órfãos",
+        "ru": "Орки убивают Эомунда, отца Эовин; вскоре умирает и мать, и сирот берёт на воспитание король Теоден",
+        "tr": "Éowyn'in babası Éomund'u orklar öldürür; annesi de çok geçmeden ölünce yetimleri Kral Théoden büyütür",
+        "zh": "伊奥温的父亲伊奥蒙德被奥克杀害，母亲不久也去世，希奥顿王将遗孤抚养成人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "At Dunharrow, Aragorn refuses to take Éowyn with him on the Paths of the Dead",
+        "de": "In Dunharg weigert sich Aragorn, Éowyn auf die Pfade der Toten mitzunehmen",
+        "es": "En Sagrario, Aragorn se niega a llevar a Éowyn consigo por los Senderos de los Muertos",
+        "fr": "À Dunharrow, Aragorn refuse d'emmener Éowyn sur les Chemins des Morts",
+        "it": "A Dunclivo Aragorn rifiuta di portare Éowyn con sé sui Sentieri dei Morti",
+        "ja": "馬鍬砦でアラゴルンが、死者の道へエオウィンを伴うことを拒む",
+        "ko": "검산오름에서 아라고른이 사자의 길에 함께 가게 해 달라는 에오윈의 청을 거절한다",
+        "pt": "No Templo da Colina, Aragorn se recusa a levar Éowyn consigo pelas Sendas dos Mortos",
+        "ru": "В Дунхарроу Арагорн отказывается взять Эовин с собой на Тропу Мёртвых",
+        "tr": "Aragorn, Dunharrow'da Éowyn'i Ölülerin Yolları'na yanında götürmeyi reddeder",
+        "zh": "在黑蛮祠，阿拉贡拒绝带伊奥温同走亡者之路"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Disguised as the Rider Dernhelm, Éowyn hides Merry under a cloak and carries him to war",
+        "de": "Als Reiter Dernhelm verkleidet, verbirgt Éowyn Merry unter einem Mantel und nimmt ihn mit in den Krieg",
+        "es": "Bajo la identidad del Jinete Dernhelm, Éowyn oculta a Merry con una capa y lo lleva a la guerra",
+        "fr": "Déguisée en Cavalier sous le nom de Dernhelm, Éowyn cache Merry sous une cape et l'emmène à la guerre",
+        "it": "Nei panni del Cavaliere Dernhelm, Éowyn nasconde Merry sotto un mantello e lo porta in guerra",
+        "ja": "乗手デルンヘルムに扮したエオウィンが、メリーをマントの下に隠して戦場へ連れてゆく",
+        "ko": "기사 데른헬름으로 변장한 에오윈이 메리를 망토 속에 숨겨 전장으로 데려간다",
+        "pt": "Disfarçada como o Cavaleiro Dernhelm, Éowyn esconde Merry sob uma capa e o leva para a guerra",
+        "ru": "Под видом всадника Дернхельма Эовин везёт на войну Мерри, спрятав его под плащом",
+        "tr": "Süvari Dernhelm kılığına giren Éowyn, Merry'yi pelerininin altında gizleyip savaşa götürür",
+        "zh": "伊奥温扮作骑手德恩海尔姆，把梅里藏在斗篷下，带他奔赴战场"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éowyn beheads the winged beast and, with Merry's help, destroys the Witch-king",
+        "de": "Éowyn enthauptet das geflügelte Untier und vernichtet mit Merrys Hilfe den Hexenkönig",
+        "es": "Éowyn decapita a la bestia alada y, con la ayuda de Merry, destruye al Rey Brujo",
+        "fr": "Éowyn décapite la bête ailée et, avec l'aide de Merry, anéantit le Roi-Sorcier",
+        "it": "Éowyn decapita la bestia alata e, con l'aiuto di Merry, annienta il Re Stregone",
+        "ja": "エオウィンが翼ある獣の首をはね、メリーの助けを得て魔王を滅ぼす",
+        "ko": "에오윈이 날개 달린 짐승의 목을 베고, 메리의 도움으로 마술사왕을 없앤다",
+        "pt": "Éowyn decapita a besta alada e, com a ajuda de Merry, destrói o Rei dos Bruxos",
+        "ru": "Эовин отсекает голову крылатой твари и с помощью Мерри уничтожает Короля-чародея",
+        "tr": "Éowyn kanatlı yaratığın başını keser ve Merry'nin yardımıyla Cadı Kral'ı yok eder",
+        "zh": "伊奥温斩下飞兽的头颅，并在梅里相助下消灭巫王"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn calls Éowyn back from the Black Breath in the Houses of Healing",
+        "de": "Aragorn ruft Éowyn in den Häusern der Heilung aus dem Schwarzen Atem zurück",
+        "es": "En las Casas de Curación, Aragorn rescata a Éowyn del Hálito Negro",
+        "fr": "Aux Maisons de Guérison, Aragorn arrache Éowyn au Souffle Noir",
+        "it": "Nelle Case di Guarigione Aragorn richiama Éowyn dall'Alito Nero",
+        "ja": "療病院でアラゴルンが、黒の息に冒されたエオウィンを呼び戻す",
+        "ko": "아라고른이 치유의 집에서 에오윈을 검은 숨결로부터 불러낸다",
+        "pt": "Nas Casas de Cura, Aragorn traz Éowyn de volta do Hálito Negro",
+        "ru": "В Палатах Врачевания Арагорн вырывает Эовин из власти Чёрного дыхания",
+        "tr": "Aragorn, Şifa Evleri'nde Éowyn'i Kara Nefes'ten geri çağırır",
+        "zh": "阿拉贡在诊疗院将伊奥温从黑息中唤回"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éowyn accepts Faramir's love and resolves to become a healer",
+        "de": "Éowyn nimmt Faramirs Liebe an und beschließt, Heilerin zu werden",
+        "es": "Éowyn acepta el amor de Faramir y decide hacerse sanadora",
+        "fr": "Éowyn accepte l'amour de Faramir et décide de devenir guérisseuse",
+        "it": "Éowyn accetta l'amore di Faramir e decide di diventare guaritrice",
+        "ja": "エオウィンがファラミアの愛を受け入れ、癒し手になろうと心に決める",
+        "ko": "에오윈이 파라미르의 사랑을 받아들이고 치유자가 되기로 마음먹는다",
+        "pt": "Éowyn aceita o amor de Faramir e decide tornar-se curadora",
+        "ru": "Эовин принимает любовь Фарамира и решает стать целительницей",
+        "tr": "Éowyn, Faramir'in aşkını kabul eder ve şifacı olmaya karar verir",
+        "zh": "伊奥温接受法拉米尔的爱，决心成为医者"
+      }
+    },
+    {
+      "text": {
+        "en": "Éowyn and Faramir make their home in the hills of Emyn Arnen in Ithilien",
+        "de": "Éowyn und Faramir lassen sich in den Hügeln von Emyn Arnen in Ithilien nieder",
+        "es": "Éowyn y Faramir establecen su hogar en las colinas de Emyn Arnen, en Ithilien",
+        "fr": "Éowyn et Faramir s'établissent dans les collines d'Emyn Arnen, en Ithilien",
+        "it": "Éowyn e Faramir si stabiliscono sui colli di Emyn Arnen, nell'Ithilien",
+        "ja": "エオウィンとファラミアが、イシリアンのエミン・アルネンの丘陵に居を構える",
+        "ko": "에오윈과 파라미르가 이실리엔의 에뮌 아르넨 언덕에 보금자리를 꾸민다",
+        "pt": "Éowyn e Faramir fixam morada nas colinas de Emyn Arnen, em Ithilien",
+        "ru": "Эовин и Фарамир поселяются в Итилиэне, среди холмов Эмин Арнен",
+        "tr": "Éowyn ile Faramir, Ithilien'deki Emyn Arnen tepelerinde yuva kurar",
+        "zh": "伊奥温与法拉米尔在伊希利恩的埃敏阿尔能丘陵安家"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "eowyn",
+      "occasion": {
+        "en": "to the Witch-king on the Pelennor Fields",
+        "de": "zum Hexenkönig auf den Pelennor-Feldern",
+        "es": "al Rey Brujo en los Campos del Pelennor",
+        "fr": "au Roi-Sorcier, sur les Champs du Pelennor",
+        "it": "al Re Stregone, sui Campi del Pelennor",
+        "ja": "ペレンノール野で魔王に",
+        "ko": "펠렌노르 평원에서 마술사왕에게",
+        "pt": "ao Rei dos Bruxos, nos Campos de Pelennor",
+        "ru": "Королю-чародею на Пеленнорских полях",
+        "tr": "Pelennor Çayırları'nda Cadı Kral'a",
+        "zh": "在佩兰诺平野上对巫王所说"
+      }
+    }
+  ]
+}

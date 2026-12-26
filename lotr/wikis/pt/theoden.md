@@ -1,4 +1,4 @@
-![](theoden/1.jpg)
+![O Rei Théoden contempla as planícies de Rohan (filme)](theoden/1.jpg)
 
 > *"Uma manhã sombria, e um dia feliz, e um pôr do sol dourado!"*
 >> \- Théoden, a Merry, nos Campos de Pelennor, em O Retorno do Rei

@@ -1,4 +1,4 @@
-![](beren/1.jpg)
+![Beren and Lúthien before King Thingol in Menegroth](beren/1.jpg)
 
 > *"It is fulfilled. Even now a Silmaril is in my hand."*
 >> \- Beren, to King Thingol in Menegroth, in The Silmarillion

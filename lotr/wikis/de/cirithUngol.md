@@ -1,4 +1,4 @@
-![](cirithUngol/1.jpg)
+![Der Turm von Cirith Ungol im Schattengebirge (Film)](cirithUngol/1.jpg)
 
 > *„Sein Name war Cirith Ungol, ein Name von schrecklichem Ruf.“*
 >> \- Der Erzähler über den Pass, den Gollum Frodo vorschlägt, in „Die zwei Türme“

@@ -1,4 +1,4 @@
-![](mistyMountains/1.jpg)
+![Ein hoher Pass im Nebelgebirge (Film)](mistyMountains/1.jpg)
 
 > *„Über die Nebelberge weit / Zu Höhlen tief aus alter Zeit“*
 >> \- Thorins Zwerge, singend in Bilbos Zuhause in Beutelsend, im „Hobbit“

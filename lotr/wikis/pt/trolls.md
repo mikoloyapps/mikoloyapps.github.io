@@ -1,4 +1,4 @@
-![](trolls/1.jpg)
+![Um troll ao lado de um Balrog com um machado negro](trolls/1.jpg)
 
 > *"Eles têm um troll das cavernas."*
 >> \- Boromir, à Sociedade, no Túmulo de Balin, em A Sociedade do Anel (filme)

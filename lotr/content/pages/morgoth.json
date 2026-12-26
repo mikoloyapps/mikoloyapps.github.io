@@ -1,0 +1,240 @@
+{
+  "sentence": {
+    "en": "Sauron was only his servant: Morgoth, first called Melkor, stole the Silmarils, bred the first dragons and wore himself out in ruining the world he wanted to own.",
+    "de": "Sauron war nur sein Diener: Morgoth, anfangs Melkor genannt, stahl die Silmaril, züchtete die ersten Drachen und rieb sich dabei auf, die Welt zu verderben, die er besitzen wollte.",
+    "es": "Sauron fue solo su sirviente: Morgoth, llamado Melkor al principio, robó los Silmarils, crio a los primeros dragones y se consumió arruinando el mundo que quería poseer.",
+    "fr": "Sauron n'était que son serviteur : Morgoth, d'abord nommé Melkor, vola les Silmarils, fit naître les premiers dragons et s'épuisa à ruiner le monde qu'il voulait posséder.",
+    "it": "Sauron era soltanto il suo servo: Morgoth, in origine chiamato Melkor, rubò i Silmaril, generò i primi draghi e si consumò nel devastare il mondo che voleva per sé.",
+    "ja": "サウロンさえ召使にすぎなかったモルゴスは、もとの名をメルコールといい、シルマリルを奪い、最初の竜を生み出し、我がものにと望んだ世界を荒らすことに自らの力を使い果たした。",
+    "ko": "사우론마저 부하로 부린 모르고스는 본디 멜코르라 불렸으며, 실마릴들을 훔치고 최초의 용들을 길러 냈으나 제 것으로 삼으려던 세상을 망가뜨리는 데 스스로를 소진했다.",
+    "pt": "Sauron foi apenas seu servo: Morgoth, de início chamado Melkor, roubou as Silmarils, criou os primeiros dragões e se consumiu arruinando o mundo que queria possuir.",
+    "ru": "Саурон был лишь его слугой: Моргот, прежде звавшийся Мелькором, похитил Сильмариллы, вывел первых драконов и растратил себя, разрушая мир, которым хотел владеть.",
+    "tr": "Sauron onun yalnızca hizmetkârıydı: İlk adı Melkor olan Morgoth, Silmarilleri çaldı, ilk ejderhaları türetti ve sahip olmak istediği dünyayı mahvederken kendini tüketti.",
+    "zh": "索隆不过是他的仆从：魔苟斯原名米尔寇，他盗走精灵宝钻，育出最早的龙，又为毁坏这个他一心想占有的世界而耗尽了自己。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "One of the Ainur, the mightiest of them",
+        "de": "Mächtigster der Ainur",
+        "es": "Uno de los Ainur, el más poderoso",
+        "fr": "Le plus puissant des Ainur",
+        "it": "Uno degli Ainur, il più potente",
+        "ja": "アイヌア（その中で最も力ある者）",
+        "ko": "아이누 중 가장 강력한 자",
+        "pt": "Um dos Ainur, o mais poderoso deles",
+        "ru": "Один из айнур, самый могучий из них",
+        "tr": "Ainur'dan biri, en kudretlileri",
+        "zh": "爱努，其中最强大的一位"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Melkor, Bauglir, the Great Enemy",
+        "de": "Melkor, Bauglir, der Große Feind",
+        "es": "Melkor, Bauglir, el Gran Enemigo",
+        "fr": "Melkor, Bauglir, le Grand Ennemi",
+        "it": "Melkor, Bauglir, Grande Nemico",
+        "ja": "メルコール、バウグリア、大敵",
+        "ko": "멜코르, 바우글리르, 대적",
+        "pt": "Melkor, Bauglir, o Grande Inimigo",
+        "ru": "Мелькор, Бауглир, Великий Враг",
+        "tr": "Melkor, Bauglir, Büyük Düşman",
+        "zh": "米尔寇、包格力尔、头号大敌"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Utumno, later Angband",
+        "de": "Utumno, später Angband",
+        "es": "Utumno, más tarde Angband",
+        "fr": "Utumno, puis Angband",
+        "it": "Utumno, poi Angband",
+        "ja": "ウトゥムノ、のちにアングバンド",
+        "ko": "우툼노, 이후 앙반드",
+        "pt": "Utumno, depois Angband",
+        "ru": "Утумно, позднее Ангбанд",
+        "tr": "Utumno, sonra Angband",
+        "zh": "乌图姆诺，后为安格班"
+      },
+      "wiki": "angband"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Grond, his hammer",
+        "de": "Grond, sein Hammer",
+        "es": "Grond, su martillo",
+        "fr": "Grond, son marteau",
+        "it": "Grond, il suo martello",
+        "ja": "大鎚グロンド",
+        "ko": "망치 그론드",
+        "pt": "Grond, seu martelo",
+        "ru": "Гронд, его молот",
+        "tr": "Grond adlı çekiç",
+        "zh": "战锤格龙得"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Thrust out of the world into the Void",
+        "de": "Aus der Welt in die Leere verstoßen",
+        "es": "Expulsado del mundo al Vacío",
+        "fr": "Rejeté hors du monde, dans le Vide",
+        "it": "Scacciato dal mondo, nel Vuoto",
+        "ja": "世界の外の虚空へ放逐",
+        "ko": "세상 밖 공허로 추방됨",
+        "pt": "Expulso do mundo para o Vazio",
+        "ru": "Изгнан за пределы мира, в Пустоту",
+        "tr": "Dünyanın dışına, Boşluk'a sürüldü",
+        "zh": "被逐出世界，投入空虚之境"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Melkor weaves his own discord into the great Music of the Ainur",
+        "de": "Melkor webt seinen eigenen Missklang in die große Musik der Ainur",
+        "es": "Melkor entreteje su propia discordia en la gran Música de los Ainur",
+        "fr": "Melkor mêle sa propre discorde à la grande Musique des Ainur",
+        "it": "Melkor intreccia la propria dissonanza alla grande Musica degli Ainur",
+        "ja": "メルコールが大いなるアイヌアの音楽に、自ら生んだ不協和音を織り込む",
+        "ko": "멜코르가 장대한 아이누의 음악에 자신의 불협화음을 엮어 넣는다",
+        "pt": "Melkor entremeia sua própria dissonância na grande Música dos Ainur",
+        "ru": "Мелькор вплетает в великую Музыку айнур собственный разлад",
+        "tr": "Melkor, Ainur'un yüce Müziği'ne kendi uyumsuz ezgisini işler",
+        "zh": "米尔寇在爱努的大乐章中织入自己的不谐之音"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor topples the two Lamps, and the Valar withdraw to Valinor",
+        "de": "Melkor stürzt die beiden Lampen um, und die Valar ziehen sich nach Valinor zurück",
+        "es": "Melkor derriba las dos Lámparas, y los Valar se retiran a Valinor",
+        "fr": "Melkor renverse les deux Lampes, et les Valar se retirent en Valinor",
+        "it": "Melkor abbatte le due Lampade, e i Valar si ritirano a Valinor",
+        "ja": "メルコールが二つの灯火を倒し、ヴァラールはヴァリノールに退く",
+        "ko": "멜코르가 두 등불을 무너뜨리고, 발라들은 발리노르로 물러난다",
+        "pt": "Melkor derruba as duas Lamparinas, e os Valar se retiram para Valinor",
+        "ru": "Мелькор низвергает два Светильника, и валар уходят в Валинор",
+        "tr": "Melkor iki Lamba'yı devirir, Valar da Valinor'a çekilir",
+        "zh": "米尔寇推倒两盏巨灯，维拉退居维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor and Ungoliant destroy the Two Trees, and he carries off the Silmarils",
+        "de": "Melkor und Ungolianth vernichten die Zwei Bäume, und er raubt die Silmaril",
+        "es": "Melkor y Ungoliant destruyen los Dos Árboles, y él se lleva los Silmarils",
+        "fr": "Melkor détruit les Deux Arbres avec Ungoliant et emporte les Silmarils",
+        "it": "Melkor e Ungoliant distruggono i Due Alberi, e Melkor fugge con i Silmaril",
+        "ja": "メルコールとウンゴリアントが二つの木を滅ぼし、メルコールがシルマリルを奪い去る",
+        "ko": "멜코르와 웅골리안트가 두 나무를 파괴하고, 멜코르는 실마릴들을 빼앗아 달아난다",
+        "pt": "Melkor e Ungoliant destroem as Duas Árvores, e ele foge com as Silmarils",
+        "ru": "Мелькор вместе с Унголиант губит Два Древа и уносит Сильмариллы",
+        "tr": "Melkor ile Ungoliant İki Ağaç'ı yok eder; Melkor Silmarilleri alıp kaçar",
+        "zh": "米尔寇伙同乌苟立安特毁掉双圣树，并夺走精灵宝钻"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Morgoth breaks the siege of Angband with rivers of fire",
+        "de": "Morgoth durchbricht die Belagerung von Angband mit Strömen von Feuer",
+        "es": "Morgoth rompe el Sitio de Angband con ríos de fuego",
+        "fr": "Morgoth brise le Siège d'Angband par des fleuves de feu",
+        "it": "Morgoth spezza l'Assedio di Angband con fiumi di fuoco",
+        "ja": "モルゴスが火の川を放ち、アングバンドの包囲を破る",
+        "ko": "모르고스가 불의 강을 쏟아 내어 앙반드 공성을 깨뜨린다",
+        "pt": "Morgoth rompe o Cerco de Angband com rios de fogo",
+        "ru": "Моргот прорывает осаду Ангбанда реками огня",
+        "tr": "Morgoth, Angband Kuşatması'nı ateş nehirleriyle yarar",
+        "zh": "魔苟斯以滚滚火河冲破安格班合围"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth kills Fingolfin in single combat, but takes seven wounds that never stop hurting",
+        "de": "Morgoth tötet Fingolfin im Zweikampf, trägt aber sieben Wunden davon, die nie aufhören zu schmerzen",
+        "es": "Morgoth mata a Fingolfin en combate singular, pero recibe siete heridas que nunca dejan de dolerle",
+        "fr": "Morgoth tue Fingolfin en combat singulier, mais reçoit sept blessures qui le font souffrir à jamais",
+        "it": "Morgoth uccide Fingolfin in duello, ma riporta sette ferite che non smettono più di dolergli",
+        "ja": "モルゴスが一騎打ちでフィンゴルフィンを討つが、永久に痛みのやまぬ七つの傷を負う",
+        "ko": "모르고스가 일대일 결투에서 핑골핀을 죽이지만, 고통이 영영 가시지 않는 일곱 상처를 입는다",
+        "pt": "Morgoth mata Fingolfin em combate singular, mas sofre sete ferimentos que nunca param de doer",
+        "ru": "Моргот убивает Финголфина в поединке, но получает семь ран, боль от которых не утихнет никогда",
+        "tr": "Morgoth, Fingolfin'i teke tek dövüşte öldürür ama acısı hiç dinmeyen yedi yara alır",
+        "zh": "魔苟斯在单打独斗中杀死芬国昐，自己也身受七处创伤，痛楚永不消退"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien sings Morgoth to sleep, and Beren cuts a Silmaril from his crown",
+        "de": "Lúthien singt Morgoth in den Schlaf, und Beren schneidet einen Silmaril aus seiner Krone",
+        "es": "Lúthien duerme a Morgoth con su canto, y Beren arranca un Silmaril de su corona",
+        "fr": "Lúthien endort Morgoth par son chant, et Beren détache un Silmaril de sa couronne",
+        "it": "Lúthien addormenta Morgoth con il suo canto, e Beren gli stacca un Silmaril dalla corona",
+        "ja": "ルーシエンが歌でモルゴスを眠らせ、ベレンがその王冠からシルマリルを一つ切り取る",
+        "ko": "루시엔이 노래로 모르고스를 잠재우고, 베렌이 그의 왕관에서 실마릴 하나를 잘라 낸다",
+        "pt": "Lúthien adormece Morgoth com seu canto, e Beren corta uma Silmaril da coroa dele",
+        "ru": "Лутиэн усыпляет Моргота песней, и Берен вырезает Сильмарилл из его короны",
+        "tr": "Lúthien şarkısıyla Morgoth'u uyutur, Beren de onun tacından bir Silmaril kesip alır",
+        "zh": "露西恩以歌声使魔苟斯沉睡，贝伦从他的王冠上割下一颗精灵宝钻"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Morgoth crushes the great alliance of his enemies in the Nirnaeth Arnoediad",
+        "de": "Morgoth zerschlägt das große Bündnis seiner Feinde in der Nirnaeth Arnoediad",
+        "es": "Morgoth aplasta la gran alianza de sus enemigos en la Nirnaeth Arnoediad",
+        "fr": "Morgoth écrase la grande alliance de ses ennemis lors de la Nirnaeth Arnoediad",
+        "it": "Morgoth annienta la grande alleanza dei suoi nemici nella Nirnaeth Arnoediad",
+        "ja": "モルゴスがニルナイス・アルノイディアドで、敵対する者たちの大同盟を打ち砕く",
+        "ko": "모르고스가 니르나에스 아르노에디아드에서 적들의 대연합군을 궤멸시킨다",
+        "pt": "Morgoth esmaga a grande aliança de seus inimigos na Nirnaeth Arnoediad",
+        "ru": "Моргот сокрушает великий союз своих врагов в Нирнаэт Арноэдиад",
+        "tr": "Morgoth, düşmanlarının büyük ittifakını Nirnaeth Arnoediad'da ezer",
+        "zh": "魔苟斯在尼尔耐斯·阿诺迪亚德中击溃敌方的大联盟"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar defeat Morgoth in the War of Wrath and thrust him into the Void",
+        "de": "Die Valar besiegen Morgoth im Krieg des Zorns und verstoßen ihn in die Leere",
+        "es": "Los Valar derrotan a Morgoth en la Guerra de la Cólera y lo arrojan al Vacío",
+        "fr": "Les Valar vainquent Morgoth lors de la Guerre de la Colère et le rejettent dans le Vide",
+        "it": "I Valar sconfiggono Morgoth nella Guerra d'Ira e lo scacciano nel Vuoto",
+        "ja": "ヴァラールが怒りの戦いでモルゴスを破り、虚空へ放逐する",
+        "ko": "발라들이 분노의 전쟁에서 모르고스를 물리치고 공허로 추방한다",
+        "pt": "Os Valar derrotam Morgoth na Guerra da Ira e o lançam no Vazio",
+        "ru": "Валар побеждают Моргота в Войне Гнева и низвергают его в Пустоту",
+        "tr": "Valar, Gazap Savaşı'nda Morgoth'u yener ve Boşluk'a atar",
+        "zh": "维拉在愤怒之战中击败魔苟斯，将他投入空虚之境"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "morgoth",
+      "occasion": {
+        "en": "to Húrin, his captive after the Nirnaeth Arnoediad",
+        "de": "zu Húrin, seinem Gefangenen nach der Nirnaeth Arnoediad",
+        "es": "a Húrin, su cautivo tras la Nirnaeth Arnoediad",
+        "fr": "à Húrin, son captif après la Nirnaeth Arnoediad",
+        "it": "a Húrin, suo prigioniero dopo la Nirnaeth Arnoediad",
+        "ja": "ニルナイス・アルノイディアドの後、捕虜としたフーリンに",
+        "ko": "니르나에스 아르노에디아드 이후 포로로 잡힌 후린에게",
+        "pt": "a Húrin, seu prisioneiro depois da Nirnaeth Arnoediad",
+        "ru": "Хурину, своему пленнику, после Нирнаэт Арноэдиад",
+        "tr": "Nirnaeth Arnoediad'dan sonra tutsağı olan Húrin'e",
+        "zh": "对尼尔耐斯·阿诺迪亚德之后沦为俘虏的胡林"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](erestor/1.jpg)
+![Erestor spricht im Rat an einem Tisch in Bruchtal](erestor/1.jpg)
 
 > *„Das ist der Weg der Verzweiflung. Der Torheit, würde ich sagen, wenn Elronds lange Weisheit es mir nicht verböte.“*
 >> \- Die Gefährten

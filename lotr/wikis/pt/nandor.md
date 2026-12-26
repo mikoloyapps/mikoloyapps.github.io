@@ -1,4 +1,4 @@
-![](nandor/1.jpg)
+![Um elfo nandorin entre as árvores de uma floresta ensolarada](nandor/1.jpg)
 
 <53>Os **Nandor** (quenya; singular Nando) eram elfos de ascendência telerin que abandonaram a Grande Viagem de Cuiviénen a Valinor quando os elfos chegaram às Montanhas Sombrias.
 

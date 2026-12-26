@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![La Porte Noire du Mordor, close entre ses deux tours de guet (film)](battleOfTheBlackGate/1.jpg)
 
 > *« Nous devons faire de nous-mêmes l'appât, dussent ses mâchoires se refermer sur nous. »*
 >> \- Gandalf, aux Capitaines de l'Ouest, dans Le Retour du Roi

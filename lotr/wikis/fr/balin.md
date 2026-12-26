@@ -1,4 +1,4 @@
-![](balin/1.jpg)
+![Balin, fils de Fundin (film)](balin/1.jpg)
 
 > *« BALIN FILS DE FUNDIN SEIGNEUR DE LA MORIA »*
 >> \- Gandalf, lisant à la Communauté les runes gravées sur la tombe, dans La Communauté de l'Anneau

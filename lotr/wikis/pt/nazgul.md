@@ -1,4 +1,4 @@
-![](nazgul/1.jpg)
+![Os Nazgûl, de capuz e manto, espadas em punho em meio a um turbilhão de névoa](nazgul/1.jpg)
 
 > *"Nove ele deu aos homens mortais, orgulhosos e poderosos, e assim os enredou. Há muito tempo caíram sob o domínio do Um, e tornaram-se Espectros do Anel, sombras sob sua grande Sombra, seus servos mais terríveis. Há muito tempo. Faz muitos anos que os Nove não andam pelo mundo. Mas quem sabe? Agora que a Sombra cresce mais uma vez, eles também podem voltar a andar."*
 >> \- Gandalf explicando a Frodo o que são os Nazgûl
@@ -18,7 +18,7 @@
 
 <53>Apenas dois dos Nove chegaram a ser nomeados: o Rei dos Bruxos de Angmar e Khamûl, o Oriental.
 
-![](nazgul/3.jpg)
+![Um Espectro do Anel encapuzado ergue a espada na mão coberta de armadura (filme)](nazgul/3.jpg)
 
 <53>Os Nove foram observados pela primeira vez por volta do ano 2251 da Segunda Era, e logo se tornaram os principais servos de Sauron. Apesar de seu grande poder e de sua posição como instrumentos da vontade de Sauron, não se sabe muito sobre suas atividades durante a Segunda Era. Eles foram temporariamente dispersos após a queda de Sauron em 3441 S.E., na Guerra da Última Aliança. Embora já não conseguissem manter uma forma física, tal como Sauron após perder o Um Anel, tanto os Nazgûl quanto Sauron puderam perdurar enquanto o Anel existisse.
 

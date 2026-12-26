@@ -1,4 +1,4 @@
-![](irime/1.jpg)
+![A farewell as the Ñoldor leave Valinor](irime/1.jpg)
 
 <53>**Írimë** was a Ñoldorin Elf, the younger daughter of Finwë, High King of the Ñoldor, and Indis; sister of Fingolfin, Finarfin, and Findis, and half-sister of Fëanor.
 

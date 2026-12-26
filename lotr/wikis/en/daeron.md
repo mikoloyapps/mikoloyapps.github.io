@@ -1,4 +1,4 @@
-![](daeron/1.jpg)
+![Daeron the minstrel plays his flute, crowned with ferns and flowers](daeron/1.jpg)
 
 <53>**Daeron** was a Sindarin elf of Doriath and King Thingol's loremaster and minstrel. Because of his love for Lúthien, he was jealous of Beren Erchamion, and was a key figure in the betrayal of their love to Thingol.
 

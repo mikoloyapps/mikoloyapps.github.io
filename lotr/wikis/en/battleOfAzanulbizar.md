@@ -1,4 +1,4 @@
-![](battleOfAzanulbizar/1.jpg)
+![A Dwarf with raised axe defies the Orcs before a great Dwarven gate](battleOfAzanulbizar/1.jpg)
 
 > *"If this is victory, then our hands are too small to hold it."*
 >> \- The Dwarves, to Thráin after the battle, in The Return of the King, Appendix A

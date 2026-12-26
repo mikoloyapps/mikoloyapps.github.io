@@ -1,4 +1,4 @@
-![](amroth/1.jpg)
+![Amroth y Nimrodel juntos ante una balaustrada tallada](amroth/1.jpg)
 
 <53>**Amroth** fue un rey elfo de Lothlórien.
 
@@ -27,7 +27,7 @@
 
 <53>Sin embargo, de algún modo se separaron durante el viaje. Amroth buscó a Nimrodel, pero su búsqueda fue infructuosa, así que continuó hacia el sur en dirección a los Mares Divisorios.
 
-![](amroth/0.jpg)
+![Amroth espera a Nimrodel en la orilla bajo las estrellas](amroth/0.jpg)
 
 ## Destino
 

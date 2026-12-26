@@ -1,4 +1,4 @@
-![](rivendell/1.jpg)
+![La Comunidad parte de Rivendel por el puente de piedra (película)](rivendell/1.jpg)
 
 > *"El mero hecho de estar allí curaba el cansancio, el miedo y la tristeza."*
 >> \- El narrador, sobre la casa de Elrond, en La Comunidad del Anillo

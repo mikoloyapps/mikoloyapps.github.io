@@ -1,4 +1,4 @@
-![](legolas/1.jpg)
+![Legolas tende l'arco in battaglia (film)](legolas/1.jpg)
 
 > *"No, il tempo non indugia mai, ma il mutamento e la crescita non sono uguali in tutte le cose e in tutti i luoghi. Per gli Elfi il mondo si muove, e si muove assai veloce e al tempo stesso assai lento."*
 >> \- Legolas, rivolto a Frodo ne La Compagnia dell'Anello

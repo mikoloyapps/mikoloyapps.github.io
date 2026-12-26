@@ -1,4 +1,4 @@
-![](helmHammerhand/1.jpg)
+![Zırhı ve boynuzlu miğferiyle Miğfer Tokmakel, arkasında savaşçılar](helmHammerhand/1.jpg)
 
 <53>**Miğfer Tokmakel**, Rohan'ın dokuzuncu Kralı ve Kralların ilk soyunun sonuncusuydu. Hükümdarlığı, Rohan üzerindeki egemenliğini gasbetmeye çalışan Dunlandlılarla yapılan savaşların gölgesinde geçti.
 

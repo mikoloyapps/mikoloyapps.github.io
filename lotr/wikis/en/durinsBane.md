@@ -1,4 +1,4 @@
-![](durinsBane/1.jpg)
+![King Durin III faces the Balrog deep beneath Khazad-dûm (series)](durinsBane/1.jpg)
 
 > *"The dark fire will not avail you, flame of Udûn."*
 >> \- Gandalf, to the Balrog on the Bridge of Khazad-dûm, in The Fellowship of the Ring

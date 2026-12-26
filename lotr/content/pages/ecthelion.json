@@ -1,0 +1,177 @@
+{
+  "sentence": {
+    "en": "Ecthelion, lord of the House of the Fountain in Gondolin, drove the spike of his helmet into Gothmog, Lord of Balrogs, and drowned with him in the king's fountain.",
+    "de": "Ecthelion, Herr des Hauses der Quelle in Gondolin, stieß den Dorn seines Helms in Gothmog, den Fürsten der Balrogs, und ertrank mit ihm im Brunnen des Königs.",
+    "es": "Ecthelion, señor de la Casa de la Fuente de Gondolin, clavó la púa de su yelmo en Gothmog, Señor de los Balrogs, y se ahogó con él en la fuente del rey.",
+    "fr": "Ecthelion, seigneur de la Maison de la Fontaine à Gondolin, planta la pointe de son casque dans le corps de Gothmog, Seigneur des Balrogs, et se noya avec lui dans la fontaine du roi.",
+    "it": "Ecthelion, signore della Casa della Fontana a Gondolin, trafisse con la punta dell'elmo Gothmog, Signore dei Balrog, e annegò con lui nella fontana del re.",
+    "ja": "ゴンドリンの泉家の長エクセリオンは、兜の尖頭をバルログの王ゴスモグに突き立て、もろともに王の噴水に沈んで果てた。",
+    "ko": "곤돌린 샘물 가문의 영주 엑셀리온은 투구의 뾰족한 침을 발로그의 군주 고스모그에게 박아 넣고 왕의 분수에서 그와 함께 익사했다.",
+    "pt": "Ecthelion, senhor da Casa da Fonte em Gondolin, cravou a ponta de seu elmo em Gothmog, Senhor dos Balrogs, e afogou-se com ele na fonte do rei.",
+    "ru": "Эктелион, глава Дома Фонтана в Гондолине, вонзил шип своего шлема в Готмога, Повелителя балрогов, и вместе с ним утонул в королевском фонтане.",
+    "tr": "Gondolin'deki Pınar Hanesi'nin beyi Ecthelion, miğferinin sivri ucunu Balrogların Efendisi Gothmog'a sapladı ve onunla birlikte kralın çeşmesinde boğuldu.",
+    "zh": "刚多林涌泉家族的领主埃克塞理安，将头盔的尖刺扎进炎魔之首勾斯魔格的身躯，与他一同溺亡在国王喷泉之中。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of the House of the Fountain",
+        "de": "Herr des Hauses der Quelle",
+        "es": "Señor de la Casa de la Fuente",
+        "fr": "Seigneur de la Maison de la Fontaine",
+        "it": "Signore della Casa della Fontana",
+        "ja": "泉家の長",
+        "ko": "샘물 가문의 영주",
+        "pt": "Senhor da Casa da Fonte",
+        "ru": "Глава Дома Фонтана",
+        "tr": "Pınar Hanesi'nin Beyi",
+        "zh": "涌泉家族领主"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Slaying Gothmog, Lord of Balrogs",
+        "de": "Tötung Gothmogs, des Fürsten der Balrogs",
+        "es": "Matar a Gothmog, Señor de los Balrogs",
+        "fr": "Avoir tué Gothmog, Seigneur des Balrogs",
+        "it": "Uccisione di Gothmog, Signore dei Balrog",
+        "ja": "バルログの王ゴスモグを討ったこと",
+        "ko": "발로그의 군주 고스모그를 처치함",
+        "pt": "Matar Gothmog, Senhor dos Balrogs",
+        "ru": "Убил Готмога, Повелителя балрогов",
+        "tr": "Balrogların Efendisi Gothmog'u öldürmesi",
+        "zh": "杀死炎魔之首勾斯魔格"
+      },
+      "wiki": "balrogs"
+    },
+    {
+      "label": "home",
+      "wiki": "gondolin"
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "died",
+      "when": "FA 510"
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 316",
+      "text": {
+        "en": "Ecthelion rides out as Aredhel's escort and loses her in the shadows near Nan Dungortheb",
+        "de": "Ecthelion reitet als Aredhels Geleit aus und verliert sie in den Schatten nahe Nan Dungortheb",
+        "es": "Ecthelion parte como escolta de Aredhel y la pierde entre las sombras cerca de Nan Dungortheb",
+        "fr": "Ecthelion part escorter Aredhel et la perd dans les ombres, près de Nan Dungortheb",
+        "it": "Ecthelion parte a cavallo come scorta di Aredhel e la perde tra le ombre presso Nan Dungortheb",
+        "ja": "エクセリオンがアレゼルの護衛として出立し、ナン・ドゥンゴルセブ近くの暗がりで彼女を見失う",
+        "ko": "엑셀리온이 아레델을 호위해 나섰다가 난 둥고르세브 근처의 어둠 속에서 그녀를 놓친다",
+        "pt": "Ecthelion parte na escolta de Aredhel e a perde nas sombras perto de Nan Dungortheb",
+        "ru": "Эктелион выезжает в свите Арэдели и теряет её среди теней близ Нан Дунгортеба",
+        "tr": "Aredhel'in maiyetinde yola çıkan Ecthelion, onu Nan Dungortheb yakınındaki gölgelerde kaybeder",
+        "zh": "埃克塞理安护送阿瑞蒂尔出行，在南顿埚塞布附近的阴影中与她失散"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Ecthelion guards a flank as Turgon retreats from the Nírnaeth Arnoediad",
+        "de": "Ecthelion deckt eine Flanke, als Turgon sich aus der Nirnaeth Arnoediad zurückzieht",
+        "es": "Ecthelion protege un flanco mientras Turgon se retira de la Nirnaeth Arnoediad",
+        "fr": "Ecthelion protège un flanc pendant que Turgon se retire de la Nírnaeth Arnoediad",
+        "it": "Ecthelion protegge un fianco durante la ritirata di Turgon dalla Nírnaeth Arnoediad",
+        "ja": "ニアナイス・アルノイディアドから退くトゥアゴンの側面を、エクセリオンが守る",
+        "ko": "투르곤이 니르나에스 아르노에디아드에서 퇴각할 때 엑셀리온이 측면을 지킨다",
+        "pt": "Ecthelion protege um dos flancos enquanto Turgon se retira da Nirnaeth Arnoediad",
+        "ru": "Эктелион прикрывает фланг, когда Тургон отступает с поля Нирнаэт Арноэдиад",
+        "tr": "Turgon, Nírnaeth Arnoediad'dan çekilirken Ecthelion ordunun bir kanadını korur",
+        "zh": "图尔巩从尼尔耐斯·阿诺迪亚德的战场撤退，埃克塞理安护卫一侧侧翼"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "As Warden of the Great Gate, Ecthelion admits Tuor to Gondolin as the messenger of Ulmo",
+        "de": "Als Hüter des Großen Tores lässt Ecthelion Tuor als Boten Ulmos nach Gondolin ein",
+        "es": "Ecthelion, Guardián de la Gran Puerta, admite a Tuor en Gondolin como mensajero de Ulmo",
+        "fr": "Gardien de la Grande Porte, Ecthelion laisse entrer Tuor à Gondolin en tant que messager d'Ulmo",
+        "it": "Come Guardiano del Grande Cancello, Ecthelion accoglie Tuor a Gondolin quale messaggero di Ulmo",
+        "ja": "大門の守護者エクセリオンが、ウルモの使者トゥオルをゴンドリンに迎え入れる",
+        "ko": "대문의 수호자 엑셀리온이 울모의 전령으로 온 투오르를 곤돌린에 들인다",
+        "pt": "Guardião do Grande Portão, Ecthelion admite Tuor em Gondolin como mensageiro de Ulmo",
+        "ru": "Эктелион, Страж Великих врат, впускает Туора в Гондолин как посланца Улмо",
+        "tr": "Büyük Kapı Muhafızı Ecthelion, Ulmo'nun habercisi olarak gelen Tuor'u Gondolin'e kabul eder",
+        "zh": "大门的守护者埃克塞理安准许乌欧牟的使者图奥进入刚多林"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Ecthelion leads his house into battle to the music of flutes as Gondolin is attacked",
+        "de": "Beim Angriff auf Gondolin führt Ecthelion sein Haus zum Klang von Flöten in die Schlacht",
+        "es": "Ecthelion guía a su casa a la batalla al son de las flautas durante el ataque a Gondolin",
+        "fr": "Quand Gondolin est attaquée, Ecthelion mène sa maison au combat au son des flûtes",
+        "it": "Ecthelion guida la sua Casa in battaglia al suono dei flauti durante l'attacco a Gondolin",
+        "ja": "ゴンドリンが攻撃を受け、エクセリオンが笛の音とともに一族を率いて戦いに赴く",
+        "ko": "곤돌린이 공격받자 엑셀리온이 피리 소리에 맞춰 가문을 이끌고 싸움터로 나선다",
+        "pt": "Ecthelion conduz sua casa à batalha ao som de flautas quando Gondolin é atacada",
+        "ru": "Враг нападает на Гондолин, и Эктелион ведёт свой дом в бой под пение флейт",
+        "tr": "Gondolin saldırıya uğrayınca Ecthelion, hanesini flüt ezgileri eşliğinde savaşa götürür",
+        "zh": "刚多林遭到进攻，埃克塞理安在长笛声中率领家族投入战斗"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Ecthelion kills three Balrogs, but his left arm is wounded and Tuor carries him away",
+        "de": "Ecthelion tötet drei Balrogs, doch sein linker Arm wird verwundet, und Tuor trägt ihn fort",
+        "es": "Ecthelion mata a tres Balrogs, pero recibe una herida en el brazo izquierdo y Tuor se lo lleva a cuestas",
+        "fr": "Ecthelion tue trois Balrogs mais, blessé au bras gauche, il est emporté par Tuor",
+        "it": "Ecthelion uccide tre Balrog, ma è ferito al braccio sinistro e Tuor lo porta via",
+        "ja": "エクセリオンはバルログを三体倒すが、左腕に傷を負い、トゥオルに担がれて退く",
+        "ko": "엑셀리온이 발로그 셋을 죽이지만 왼팔에 부상을 입고, 투오르가 그를 떠메고 물러난다",
+        "pt": "Ecthelion mata três Balrogs, mas é ferido no braço esquerdo, e Tuor o carrega para longe",
+        "ru": "Эктелион убивает трёх балрогов, но получает рану в левую руку, и Туор уносит его прочь",
+        "tr": "Ecthelion üç Balrog öldürür, ama sol kolundan yaralanır ve Tuor onu taşıyarak oradan uzaklaştırır",
+        "zh": "埃克塞理安杀死三只炎魔，但左臂负伤，由图奥背离战场"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Ecthelion drives his helmet spike into Gothmog, and both drown in the Fountain of the King",
+        "de": "Ecthelion rammt seinen Helmdorn in Gothmog, und beide ertrinken im Brunnen des Königs",
+        "es": "Ecthelion clava la púa de su yelmo en Gothmog, y ambos se ahogan en la Fuente del Rey",
+        "fr": "Ecthelion enfonce la pointe de son casque dans Gothmog, et tous deux se noient dans la Fontaine du Roi",
+        "it": "Ecthelion conficca la punta dell'elmo in Gothmog, ed entrambi annegano nella Fontana del Re",
+        "ja": "エクセリオンが兜の尖頭をゴスモグに突き立て、両者とも王の噴水で溺れ死ぬ",
+        "ko": "엑셀리온이 투구의 침을 고스모그에게 박아 넣고, 둘 다 왕의 분수에 빠져 죽는다",
+        "pt": "Ecthelion crava a ponta do elmo em Gothmog, e ambos se afogam na Fonte do Rei",
+        "ru": "Эктелион вонзает шип шлема в Готмога, и оба тонут в Королевском фонтане",
+        "tr": "Ecthelion miğferinin sivri ucunu Gothmog'a saplar ve ikisi de Kralın Çeşmesi'nde boğulur",
+        "zh": "埃克塞理安将头盔尖刺扎进勾斯魔格的身躯，双双溺亡于国王喷泉"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "as Ecthelion meets Tuor and Voronwë at the last of the Seven Gates",
+        "de": "als Ecthelion am letzten der Sieben Tore auf Tuor und Voronwe trifft",
+        "es": "al encontrarse con Tuor y Voronwë en la última de las Siete Puertas",
+        "fr": "quand Ecthelion rencontre Tuor et Voronwë à la dernière des Sept Portes",
+        "it": "all'incontro con Tuor e Voronwë presso l'ultima delle Sette Porte",
+        "ja": "七つの門の最後の門でトゥオルとヴォロンウェに出会って",
+        "ko": "일곱 관문의 마지막 문에서 투오르와 보론웨를 만나며",
+        "pt": "ao encontrar Tuor e Voronwë no último dos Sete Portões",
+        "ru": "при встрече с Туором и Воронвэ у последних из Семи Врат",
+        "tr": "Yedi Kapı'nın sonuncusunda Tuor ile Voronwë'yi karşılarken",
+        "zh": "埃克塞理安在七重门的最后一道门前遇见图奥与沃隆威时"
+      }
+    }
+  ]
+}

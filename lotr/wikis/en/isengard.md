@@ -1,4 +1,4 @@
-![](isengard/1.jpg)
+![Isengard laid waste by Saruman, with smoking pits around Orthanc (film)](isengard/1.jpg)
 
 > *"Though Isengard be strong and hard, as cold as stone and bare as bone"*
 >> \- The Ents, singing on their march to war, in The Two Towers
@@ -75,7 +75,7 @@
 
 <53>King Théoden rode up on 5 March, fresh from his victory at Helm's Deep, and found rubble, floodwater and two well-fed hobbits smoking at the gate. Saruman spoke to the riders from above, trusting to the spell of his voice. Théoden rejected him, and Gandalf broke his staff. Then Gríma Wormtongue, once Saruman's spy at Théoden's court, hurled a heavy crystal globe from a window. It was the palantír, the tower's greatest treasure, thrown away in a fit of temper.
 
-![](pippin/1.jpg)
+![Pippin and Merry side by side in their Elven-cloaks (film)](pippin/1.jpg)
 
 #### Merry and Pippin at ease among the ruins (film)
 

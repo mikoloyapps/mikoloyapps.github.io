@@ -1,4 +1,4 @@
-![](wraiths/0.jpg)
+![Gli Spettri dell'Anello come li vede chi porta l'Anello](wraiths/0.jpg)
 
 <53>Uno **spettro** è qualcuno che è svanito o è stato ucciso, ma continua a vivere grazie a qualche oscura stregoneria (negromanzia o una lama Morgul), oppure qualcuno che è morto nell'oscurità o in grave disonore (questi ultimi sono paragonabili ai fantasmi della cultura popolare).
 

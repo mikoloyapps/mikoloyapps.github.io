@@ -1,4 +1,4 @@
-![](sauron/1.jpg)
+![Sauron, başında tacı, elinde gürzüyle alevlerin içinden çıkıyor](sauron/1.jpg)
 
 > *"Sauron'un ihtirası ve kibri artık sınır tanımaz hale gelene dek büyüdü; Orta Dünya'daki her şeyin efendisi olmaya, elfleri yok etmeye ve elinden gelirse Númenor'un çöküşünü hazırlamaya karar verdi. Ne özgürlüğe ne de herhangi bir rekabete tahammülü vardı ve kendini Yeryüzünün Efendisi ilan etti. Hâlâ bir maske takabiliyordu; böylece dilediğinde insanların gözlerini aldatıp onlara bilge ve güzel görünebiliyordu. Ama işe yaradıkları sürece zor ve korkuyla hükmetmeyi yeğliyordu; gölgesinin dünyaya yayıldığını sezenler ona Karanlıklar Efendisi diyor, onu Düşman diye adlandırıyorlardı; Morgoth'un günlerinden yeryüzünde ya da yerin altında kalmış bütün kötü varlıkları yeniden yönetimi altında topladı; orklar da onun buyruğundaydı ve sinekler gibi çoğalıyorlardı."*
 >> \- Silmarillion
@@ -14,13 +14,13 @@
 
 ## **Lambaların Yılları**
 
-![](sauron/18.jpg)
+![Sauron'un miğferi, yakından (film)](sauron/18.jpg)
 
 <53>Sauron'un asıl adı **Mairon**'du. Vala Demirci Aulë'nin en güçlü Maia'sıydı; demircilik ve el sanatları konusunda Aulë'den çok şey öğrenerek büyük bir zanaatkâr oldu ve Aulë halkının "irfanında kudretli" biri haline geldi. Maiar'ın en güçlülerinden biriydi.
 
 <53>Bu dönemde Mairon, Eru'nun onu yarattığı gibiydi: iyi ve bozulmamış. En büyük erdemi, düzeni ve kusursuzluğu sevmesi, israfın her türünden hoşlanmamasıydı. Ne var ki bu, çöküşünün de nedeni olacaktı; çünkü Mairon, kişisel amaçlarına tek başına çabalayarak ulaşacağından daha çabuk ulaşmasını sağlayacak irade ve gücü Melkor'da gördü. Yine de Melkor Orta Dünya'nın kendisini ya denetim altına almak ya da yok etmek isterken, Mairon'un arzusu oradaki canlıların zihinlerine ve iradelerine, kendince onların iyiliği için hükmetmekti. Olağanüstü tasarılarını hayata geçirmek için doğuştan gelen gücünü artırmaya çalıştı ve bu güç zamanla başlı başına bir amaca dönüştü; böylece Melkor'un ağına düştü, onun takipçilerine katıldı ve kısa sürede (kendi çıkarını gözeten) başlıca vekili oldu.
 
-![](sauron/0.jpg)
+![Karanlıklar Efendisi Sauron, dikenli miğferi ve kara zırhıyla (film)](sauron/0.jpg)
 
 <53>Morgoth'la ittifak kurduktan sonra Mairon, Valar'a görünürde sadık kaldı, ama onların işleri hakkında Morgoth'a gizlice bilgi sızdırdı. Valinor'dan ayrılıp bağlılığını açıkça ilan etmesi ve Valar'ın bilinen bir düşmanı haline gelmesi, ancak Morgoth'un Orta Dünya'daki kalelerini kurmasıyla oldu.
 
@@ -196,7 +196,7 @@
 
 ---
 
-![](sauron/17.jpg)
+![Barad-dûr'un tepesinde, alevlerle sarılı Sauron'un Gözü (film)](sauron/17.jpg)
 
 <53>Sauron'un sembolü, özellikle Kuyutorman'daki Dol Guldur'da yükselmesinden sonra, Sauron'un Gözü'ydü. Yüzüklerin Efendisi'nde ona Büyük Göz, Barad-dûr'un Gözü, Kızıl Göz, Kapaksız Göz ve Kem Göz de denir. Bu sembol, Karanlıklar Efendisi'nin görünürde her şeyi gören ve her şeyi bilen doğasının açık bir ifadesidir; bu doğa da onun bir tanrı-kral olarak her şeye kadir olduğuna dair kibirli inancından kaynaklanır.
 

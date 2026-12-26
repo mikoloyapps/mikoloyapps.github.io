@@ -1,4 +1,4 @@
-![](sindar/1.jpg)
+![Thingol und Melian auf dem Thron inmitten ihres Hofstaats in Menegroth](sindar/1.jpg)
 
 <53>Die **Sindar** (Q.: „Graue“), Singular **Sinda**, auch bekannt als die **Grauelben**, waren eine Untergruppe der Teleri-Elben, die beschloss, in Beleriand zu bleiben, und daher die Große Wanderung nach Aman nicht vollendete. Diese Elben galten den Verbannten der Noldor vermutlich deshalb als „grau“, weil sie weder Elben des Lichts waren, da sie nie die Unsterblichen Lande betreten hatten, noch Avari, also Elben der Dunkelheit, da sie zu der Wanderung aufgebrochen waren und daher zu den Eldar zählten. Schließlich rechnete man die Sindar zu den Úmanyar, den Elben des Zwielichts, ebenso wie ihre Brüder von den Nandor, von denen einige zu den Laiquendi von Ossiriand wurden.
 

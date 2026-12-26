@@ -1,4 +1,4 @@
-![](greyHavens/1.jpg)
+![Ein elbisches Schiff unter Segeln vor den weißen Türmen der Grauen Anfurten](greyHavens/1.jpg)
 
 > *„Ich will nicht sagen: Weinet nicht; denn nicht alle Tränen sind von Übel.“*
 >> \- Gandalf zu Sam, Merry und Pippin am Kai, in der „Rückkehr des Königs“

@@ -1,0 +1,217 @@
+{
+  "sentence": {
+    "en": "Founded by exiles from drowned Númenor, Gondor held out beside Mordor for more than three thousand years, nearly a thousand of them without a king.",
+    "de": "Gegründet von Verbannten aus dem versunkenen Númenor, behauptete sich Gondor mehr als dreitausend Jahre lang neben Mordor, fast tausend davon ohne König.",
+    "es": "Fundado por exiliados de la sumergida Númenor, Gondor resistió junto a Mordor durante más de tres mil años, casi mil de ellos sin rey.",
+    "fr": "Fondé par des exilés de Númenor l'engloutie, le Gondor tint tête au Mordor voisin pendant plus de trois mille ans, dont près de mille sans roi.",
+    "it": "Fondato dagli esuli della sommersa Númenor, Gondor resistette accanto a Mordor per più di tremila anni, quasi mille dei quali senza un re.",
+    "ja": "海に沈んだヌーメノールの流謫の民が建てたゴンドールは、モルドールと隣り合いながら三千年以上も持ちこたえ、そのうち千年近くは王のいない国であった。",
+    "ko": "바다에 잠긴 누메노르의 망명자들이 세운 곤도르는 삼천 년 넘게 모르도르 곁에서 버텨 냈으며, 그중 천 년 가까이는 왕도 없이 견뎠다.",
+    "pt": "Reino fundado por exilados da submersa Númenor, Gondor resistiu às portas de Mordor por mais de três mil anos, quase mil deles sem rei.",
+    "ru": "Основанный изгнанниками с затонувшего Нуменора, Гондор более трёх тысяч лет держался бок о бок с Мордором, и почти тысячу из них — без короля.",
+    "tr": "Sulara gömülen Númenor'dan gelen sürgünlerin kurduğu Gondor, üç bin yılı aşkın bir süre Mordor'un yanı başında ayakta kaldı; bu sürenin neredeyse bin yılını kralsız geçirdi.",
+    "zh": "刚铎由沉没的努门诺尔的流亡者建立，在魔多近旁屹立三千多年，其中将近一千年没有国王。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "South of Rohan, west of Mordor",
+        "de": "Südlich von Rohan, westlich von Mordor",
+        "es": "Al sur de Rohan y al oeste de Mordor",
+        "fr": "Au sud du Rohan, à l'ouest du Mordor",
+        "it": "A sud di Rohan, a ovest di Mordor",
+        "ja": "ローハンの南、モルドールの西",
+        "ko": "로한의 남쪽, 모르도르의 서쪽",
+        "pt": "Ao sul de Rohan, a oeste de Mordor",
+        "ru": "К югу от Рохана, к западу от Мордора",
+        "tr": "Rohan'ın güneyi, Mordor'un batısı",
+        "zh": "洛汗以南，魔多以西"
+      }
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Isildur and his brother Anárion",
+        "de": "Isildur und sein Bruder Anárion",
+        "es": "Isildur y su hermano Anárion",
+        "fr": "Isildur et son frère Anárion",
+        "it": "Isildur e suo fratello Anárion",
+        "ja": "イシルドゥアと弟アナーリオン",
+        "ko": "이실두르와 동생 아나리온",
+        "pt": "Isildur e seu irmão Anárion",
+        "ru": "Исилдур и его брат Анарион",
+        "tr": "Isildur ve kardeşi Anárion",
+        "zh": "伊熙尔杜与弟弟阿纳瑞安"
+      },
+      "wiki": "isildur"
+    },
+    {
+      "label": "founded",
+      "when": "SA 3320"
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Kings, then Stewards until Aragorn",
+        "de": "Könige, dann Truchsesse bis Aragorn",
+        "es": "Reyes; luego Senescales, hasta Aragorn",
+        "fr": "Rois, puis Intendants jusqu'à Aragorn",
+        "it": "Re, poi Sovrintendenti fino ad Aragorn",
+        "ja": "王、のちにアラゴルン即位まで執政",
+        "ko": "왕, 이후 아라고른 즉위까지 섭정",
+        "pt": "Reis; depois, Regentes até Aragorn",
+        "ru": "Короли, затем наместники до Арагорна",
+        "tr": "Önce Krallar, Aragorn'a dek Vekilharçlar",
+        "zh": "先为国王，后为宰相，直至阿拉贡"
+      },
+      "wiki": "aragorn"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "The South-kingdom",
+        "de": "Das Südliche Königreich",
+        "es": "El Reino del Sur",
+        "fr": "Le Royaume du Sud",
+        "it": "Regno del Sud",
+        "ja": "南方王国",
+        "ko": "남왕국",
+        "pt": "Reino do Sul",
+        "ru": "Южное королевство",
+        "tr": "Güney Krallığı",
+        "zh": "南方王国"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3320",
+      "text": {
+        "en": "Isildur and Anárion, exiles from Númenor, found the kingdom of Gondor on the Anduin",
+        "de": "Isildur und Anárion, Verbannte aus Númenor, gründen am Anduin das Königreich Gondor",
+        "es": "Isildur y Anárion, exiliados de Númenor, fundan el reino de Gondor a orillas del Anduin",
+        "fr": "Isildur et Anárion, exilés de Númenor, fondent le royaume de Gondor au bord de l'Anduin",
+        "it": "Isildur e Anárion, esuli di Númenor, fondano il regno di Gondor sulle rive dell'Anduin",
+        "ja": "ヌーメノールの流謫の民イシルドゥアとアナーリオンが、アンドゥインのほとりにゴンドール王国を建てる",
+        "ko": "누메노르의 망명자 이실두르와 아나리온이 안두인강 가에 곤도르 왕국을 세운다",
+        "pt": "Isildur e Anárion, exilados de Númenor, fundam o reino de Gondor às margens do Anduin",
+        "ru": "Исилдур и Анарион, изгнанники из Нуменора, основывают на Андуине королевство Гондор",
+        "tr": "Númenor sürgünleri Isildur ve Anárion, Anduin kıyısında Gondor krallığını kurar",
+        "zh": "努门诺尔流亡者伊熙尔杜与阿纳瑞安在安都因河畔建立刚铎王国"
+      }
+    },
+    {
+      "when": "SA 3429",
+      "text": {
+        "en": "Sauron attacks the young kingdom and overruns Minas Ithil but fails to take Osgiliath",
+        "de": "Sauron greift das junge Königreich an und überrennt Minas Ithil, kann Osgiliath aber nicht einnehmen",
+        "es": "Sauron ataca el joven reino y se apodera de Minas Ithil, pero no logra tomar Osgiliath",
+        "fr": "Sauron attaque le jeune royaume et s'empare de Minas Ithil, mais ne parvient pas à prendre Osgiliath",
+        "it": "Sauron attacca il giovane regno e conquista Minas Ithil, ma non riesce a prendere Osgiliath",
+        "ja": "サウロンが建国まもない王国を襲い、ミナス・イシルを攻め落とすが、オスギリアスは奪えずに終わる",
+        "ko": "사우론이 신생 왕국을 공격해 미나스 이실을 점령하나 오스길리아스는 빼앗지 못한다",
+        "pt": "Sauron ataca o jovem reino e toma Minas Ithil, mas não consegue conquistar Osgiliath",
+        "ru": "Саурон нападает на молодое королевство и захватывает Минас Итиль, но взять Осгилиат не может",
+        "tr": "Sauron genç krallığa saldırır, Minas Ithil'i ele geçirir ama Osgiliath'ı alamaz",
+        "zh": "索隆进攻这个新生的王国，攻占米那斯伊希尔，却未能拿下欧斯吉利亚斯"
+      }
+    },
+    {
+      "when": "TA 1437",
+      "text": {
+        "en": "Castamir overthrows King Eldacar in the Kin-strife, and Osgiliath is sacked",
+        "de": "Castamir stürzt im Sippenstreit König Eldacar, und Osgiliath wird geplündert",
+        "es": "Castamir derroca al rey Eldacar en la Lucha entre Parientes, y Osgiliath es saqueada",
+        "fr": "Castamir renverse le roi Eldacar lors de la Lutte Fratricide, et Osgiliath est mise à sac",
+        "it": "Castamir rovescia Re Eldacar nella Lotta delle Stirpi, e Osgiliath viene saccheggiata",
+        "ja": "同族の争いでカスタミアがエルダカール王を追い落とし、オスギリアスが略奪される",
+        "ko": "친족분쟁에서 카스타미르가 엘다카르 왕을 몰아내고 오스길리아스가 약탈당한다",
+        "pt": "Castamir destrona o Rei Eldacar na Contenda das Famílias, e Osgiliath é saqueada",
+        "ru": "Во время Распри родичей Кастамир свергает короля Эльдакара, а Осгилиат подвергается разграблению",
+        "tr": "Akraba Kavgası'nda Castamir, Kral Eldacar'ı tahttan indirir ve Osgiliath yağmalanır",
+        "zh": "卡斯塔米尔在亲族争斗中推翻国王埃尔达卡，欧斯吉利亚斯遭到洗劫"
+      }
+    },
+    {
+      "when": "TA 1636",
+      "text": {
+        "en": "The Great Plague kills King Telemnar and all his children and empties much of Gondor",
+        "de": "Die Große Pest rafft König Telemnar und all seine Kinder dahin und entvölkert weite Teile Gondors",
+        "es": "La Gran Peste mata al rey Telemnar y a todos sus hijos, y despuebla buena parte de Gondor",
+        "fr": "La Grande Peste emporte le roi Telemnar et tous ses enfants et dépeuple une grande partie du Gondor",
+        "it": "La Grande Peste uccide Re Telemnar e tutti i suoi figli e spopola gran parte di Gondor",
+        "ja": "大悪疫がテレムナール王とその子すべての命を奪い、ゴンドールの多くの土地から人が消える",
+        "ko": "대역병으로 텔렘나르 왕과 그 자녀가 모두 죽고 곤도르의 많은 지역이 텅 빈다",
+        "pt": "A Grande Peste mata o Rei Telemnar e todos os seus filhos e despovoa grande parte de Gondor",
+        "ru": "Великая чума губит короля Телемнара и всех его детей и опустошает большую часть Гондора",
+        "tr": "Büyük Veba, Kral Telemnar'ı ve bütün çocuklarını öldürür, Gondor'un büyük bölümünü ıssız bırakır",
+        "zh": "大瘟疫夺去国王泰勒姆纳尔及其所有子女的性命，刚铎许多地方十室九空"
+      }
+    },
+    {
+      "when": "TA 2050",
+      "text": {
+        "en": "King Eärnur rides to Minas Morgul to fight the Witch-king and is never heard from again",
+        "de": "König Earnur reitet nach Minas Morgul zum Kampf gegen den Hexenkönig und bleibt für immer verschollen",
+        "es": "El rey Eärnur cabalga a Minas Morgul para enfrentarse al Rey Brujo y nunca más se sabe de él",
+        "fr": "Parti à cheval affronter le Roi-Sorcier à Minas Morgul, le roi Eärnur ne donne plus jamais signe de vie",
+        "it": "Re Eärnur cavalca fino a Minas Morgul per battersi con il Re Stregone e di lui non si sa più nulla",
+        "ja": "エアルヌア王が魔王と戦うためミナス・モルグルへ馬を進め、そのまま消息を絶つ",
+        "ko": "에아르누르 왕이 마술사왕과 싸우러 미나스 모르굴로 떠난 뒤 영영 소식이 끊긴다",
+        "pt": "O Rei Eärnur cavalga até Minas Morgul para enfrentar o Rei dos Bruxos e nunca mais se tem notícia dele",
+        "ru": "Король Эарнур едет в Минас Моргул на бой с Королём-чародеем и пропадает без вести",
+        "tr": "Kral Eärnur, Cadı Kral'la dövüşmek için Minas Morgul'a at sürer; ondan bir daha haber alınmaz",
+        "zh": "国王埃雅努尔策马前往米那斯魔古尔与巫王决斗，从此杳无音信"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Eorl and the Éothéod save Gondor's army, and Steward Cirion gives them the land that becomes Rohan",
+        "de": "Eorl und die Éothéod retten Gondors Heer, und Truchsess Cirion schenkt ihnen das Land, das zu Rohan wird",
+        "es": "Eorl y los Éothéod salvan al ejército de Gondor, y el senescal Cirion les cede la tierra que será Rohan",
+        "fr": "Eorl et les Éothéod sauvent l'armée du Gondor ; l'Intendant Cirion leur cède les terres du futur Rohan",
+        "it": "Eorl e gli Éothéod salvano l'esercito di Gondor, e il Sovrintendente Cirion dona loro la futura Rohan",
+        "ja": "エオルとエーオセーオドがゴンドール軍を救い、執政キリオンがのちのローハンとなる土地を贈る",
+        "ko": "에오를과 에오세오드가 곤도르군을 구하고, 섭정 키리온이 훗날 로한이 될 땅을 내준다",
+        "pt": "Eorl e os Éothéod salvam o exército de Gondor, e o Regente Cirion lhes dá a terra que se tornará Rohan",
+        "ru": "Эорл и эотеод спасают войско Гондора, и наместник Кирион дарит им земли, которые станут Роханом",
+        "tr": "Eorl ile Éothéod, Gondor ordusunu kurtarır; Vekilharç Cirion onlara ileride Rohan olacak toprakları verir",
+        "zh": "埃奥尔率伊奥希奥德人救下刚铎大军，宰相奇瑞安将日后的洛汗之地赠予他们"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gondor and the Rohirrim defeat the army of Mordor on the Pelennor Fields",
+        "de": "Gondor und die Rohirrim schlagen das Heer Mordors auf den Pelennor-Feldern",
+        "es": "Gondor y los Rohirrim derrotan al ejército de Mordor en los Campos del Pelennor",
+        "fr": "Le Gondor et les Rohirrim défont l'armée du Mordor sur les Champs du Pelennor",
+        "it": "Gondor e i Rohirrim sconfiggono l'esercito di Mordor sui Campi del Pelennor",
+        "ja": "ゴンドールとロヒアリムが、ペレンノール野でモルドール軍を破る",
+        "ko": "곤도르와 로히림이 펠렌노르 평원에서 모르도르 군대를 물리친다",
+        "pt": "Gondor e os Rohirrim derrotam o exército de Mordor nos Campos de Pelennor",
+        "ru": "Гондор и рохиррим разбивают войско Мордора на Пеленнорских полях",
+        "tr": "Gondor ve Rohirrim, Pelennor Çayırları'nda Mordor ordusunu bozguna uğratır",
+        "zh": "刚铎与洛希尔人在佩兰诺平野上击败魔多大军"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn is crowned King Elessar and reunites Gondor with Arnor",
+        "de": "Aragorn wird als König Elessar gekrönt und vereint Gondor wieder mit Arnor",
+        "es": "Aragorn es coronado como Rey Elessar y reunifica Gondor y Arnor",
+        "fr": "Aragorn est couronné sous le nom de Roi Elessar et réunit le Gondor et l'Arnor",
+        "it": "Aragorn è incoronato Re Elessar e riunisce Gondor e Arnor",
+        "ja": "アラゴルンがエレスサール王として即位し、ゴンドールとアルノールをふたたび統一する",
+        "ko": "아라고른이 엘렛사르 왕으로 즉위해 곤도르와 아르노르를 다시 통합한다",
+        "pt": "Aragorn é coroado Rei Elessar e reunifica Gondor e Arnor",
+        "ru": "Арагорн венчается на царство как король Элессар и воссоединяет Гондор с Арнором",
+        "tr": "Aragorn, Kral Elessar olarak taç giyer ve Gondor ile Arnor'u yeniden birleştirir",
+        "zh": "阿拉贡加冕为埃莱萨王，使刚铎与阿尔诺重归一统"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](anaire/1.jpg)
+![Anaire und ihr Gemahl Fingolfin Hand in Hand in Valinor](anaire/1.jpg)
 
 <53>**Anaire** war eine Elbin aus Valinor und die Gemahlin Fingolfins.
 

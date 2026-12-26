@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Ein geflügelter Nazgûl zwischen Barad-dûr und dem brennenden Schicksalsberg](mordor/1.jpg)
 
 > *„Ich will diese Tat nicht vollbringen. Der Ring gehört mir!“*
 >> \- Frodo zu Sam an den Schicksalsklüften, in „Die Rückkehr des Königs“
@@ -12,7 +12,7 @@
 
 ## **Die Schmiede des Rings**
 
-![](oneRing/1.jpg)
+![Der Eine Ring an Saurons gepanzertem Finger, mit glühender Inschrift (Film)](oneRing/1.jpg)
 
 #### Der Eine Ring und seine feurigen Schriftzeichen (Film)
 
@@ -56,7 +56,7 @@
 
 <53>Im Innern, am Rand des Feuers, erhob Frodo Anspruch auf den Ring und steckte ihn an. Sauron war nie auf den Gedanken gekommen, dass jemand den Ring würde vernichten wollen. Nun erkannte er seinen Irrtum, vergaß seine Heere am Schwarzen Tor und ließ die Nazgûl, seine Ringgeister, zum Berg jagen. Gollum war schneller: Er biss Frodo den Ring mitsamt dem Finger von der Hand, tanzte vor Freude und trat über den Rand.
 
-![](gandalf/22.jpg)
+![Ein Adler holt Frodo und Sam von den Hängen des Schicksalsbergs](gandalf/22.jpg)
 
 #### Inmitten der Lava kommt ein Adler, um Frodo und Sam zu holen
 

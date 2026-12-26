@@ -1,4 +1,4 @@
-![](tuor/1.jpg)
+![Ulmo surge del mar tempestuoso ante Tuor en la costa de Vinyamar](tuor/1.jpg)
 
 > *"de ti y de mí se alzará una nueva estrella"*
 >> \- Huor, padre de Tuor, al rey Turgon de Gondolin, en El Silmarillion

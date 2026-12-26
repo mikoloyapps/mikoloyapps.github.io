@@ -1,4 +1,4 @@
-![](khamul/1.jpg)
+![Khamûl on horseback, sword drawn, before a torchlit fortress by moonlight](khamul/1.jpg)
 
 > *"Shire... Baggins..."*
 >> \- Khamûl, to Farmer Maggot (film)

@@ -1,4 +1,4 @@
-![](bard/1.jpg)
+![Bard, yıkık Dale'de elf okçularının safları arasında (film)](bard/1.jpg)
 
 > *"Ok! Kara ok! Seni en sona sakladım."*
 >> \- Bard, Hobbit'te son okuna seslenirken

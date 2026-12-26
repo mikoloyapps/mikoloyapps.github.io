@@ -1,4 +1,4 @@
-![](barrowWights/1.jpg)
+![Un túmulo con runas brillantes y una pálida luz verde en la entrada](barrowWights/1.jpg)
 
 > *"Fríos sean la mano, el corazón y los huesos, y frío sea el sueño bajo la piedra"*
 >> \- El tumulario, en su cántico sobre los hobbits cautivos en La Comunidad del Anillo

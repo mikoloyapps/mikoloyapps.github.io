@@ -1,4 +1,4 @@
-![](lakeTown/1.jpg)
+![The wooden roofs, towers and icy canals of Lake-town (film)](lakeTown/1.jpg)
 
 > *"But all shall fail in sadness, and the Lake will shine and burn."*
 >> \- Bard, reciting the old prophecy in Lake-town, in The Hobbit: The Desolation of Smaug (film)

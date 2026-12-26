@@ -1,4 +1,4 @@
-![](tomBombadil/7.jpg)
+![Fruta d'Ouro puxa Tom Bombadil pela barba para dentro da água](tomBombadil/7.jpg)
 
 > *"Riam e alegrem-se! Eu sou Fruta d'Ouro, filha do Rio."*
 >> \- Fruta d'Ouro, para Frodo, em A Sociedade do Anel

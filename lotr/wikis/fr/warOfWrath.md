@@ -1,4 +1,4 @@
-![](warOfWrath/1.jpg)
+![Des dragons ailés fondent sur l'armée des Valar](warOfWrath/1.jpg)
 
 > *« les Elfes crurent que le mal était à jamais terminé, et il n'en était rien »*
 >> \- Elrond, au Conseil de Fondcombe, dans La Communauté de l'Anneau
@@ -12,7 +12,7 @@
 
 ## **Une supplique par-delà la Mer**
 
-![](elwing/1.jpg)
+![Elwing la Blanche, des oiseaux blancs volant à ses côtés dans les nuages](elwing/1.jpg)
 
 #### Elwing parmi les oiseaux blancs de la Mer
 

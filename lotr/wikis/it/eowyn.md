@@ -1,4 +1,4 @@
-![](eowyn/1.jpg)
+![Éowyn sorridente, con una coroncina di fiori dorati tra i capelli (film)](eowyn/1.jpg)
 
 > *"Ma io non sono un uomo vivente! Stai guardando una donna."*
 >> \- Éowyn al Re Stregone, sui Campi del Pelennor, in Il ritorno del re

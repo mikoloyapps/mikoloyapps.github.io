@@ -1,4 +1,4 @@
-![](elrond/1.jpg)
+![Elrond begutachtet in Bruchtal ein Schwert aus dem Trollhort (Film)](elrond/1.jpg)
 
 > *„Elronds Gesicht war alterslos, weder alt noch jung, wenn auch die Erinnerung an viele Dinge, fröhliche und traurige, darin geschrieben stand. Sein Haar war dunkel wie die Schatten der Dämmerung, und darauf ruhte ein Reif aus Silber; seine Augen waren grau wie ein klarer Abend, und in ihnen lag ein Licht wie das Licht von Sternen. Ehrwürdig wirkte er wie ein König, den viele Winter krönen, und doch rüstig wie ein erprobter Krieger in der Fülle seiner Kraft. Er war der Herr von Bruchtal und mächtig unter Elben und Menschen.“*
 >> \- Die Gefährten

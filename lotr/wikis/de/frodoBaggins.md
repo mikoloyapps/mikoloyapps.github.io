@@ -1,4 +1,4 @@
-![](frodoBaggins/1.jpg)
+![Der Eine Ring fällt im Tänzelnden Pony auf Frodos Finger (Film)](frodoBaggins/1.jpg)
 
 > *„Ich will den Ring nehmen, obwohl ich den Weg nicht weiß.“*
 >> \- Frodo, beim Rat von Elrond

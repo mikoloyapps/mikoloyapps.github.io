@@ -1,4 +1,4 @@
-![](nellas/1.jpg)
+![Nellas, Doriath ormanlarında bir ağacın kökleri arasında dinlenirken](nellas/1.jpg)
 
 <53>**Nellas**, Birinci Çağ'da yaşamış Doriathlı bir elf kızıydı.
 

@@ -1,4 +1,4 @@
-![](valinor/1.jpg)
+![Un blanc navire elfique devant un havre aux dômes d'or](valinor/1.jpg)
 
 > *« Des rivages blancs et, au-delà, un lointain pays verdoyant sous un rapide lever de soleil. »*
 >> \- Gandalf, à Pippin, à Minas Tirith, dans Le Retour du Roi (film)
@@ -10,7 +10,7 @@
 # Géographie
 ---
 
-![](valinor/2.jpg)
+![Les hauteurs de Valinor au-dessus des nuages](valinor/2.jpg)
 
 #### Les hauteurs de Valinor au-dessus des nuages
 

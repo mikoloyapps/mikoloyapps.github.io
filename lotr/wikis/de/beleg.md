@@ -1,4 +1,4 @@
-![](beleg/1.jpg)
+![Beleg Starkbogen spannt im Wald seinen Bogen, auf dem Arm ein Eichhörnchen](beleg/1.jpg)
 
 <53>**Beleg**, wegen seiner Kunst im Bogenschießen auch als **Beleg Cúthalion** oder **Beleg Starkbogen** bekannt, war ein Elb der Sindar, der im Heer von König Elu Thingol von Doriath als Oberster Grenzwächter diente – und er war ein bedeutender Gefährte von Túrin Turambar.
 

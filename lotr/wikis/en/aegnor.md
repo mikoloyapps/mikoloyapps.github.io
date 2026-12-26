@@ -1,4 +1,4 @@
-![](aegnor/1.jpg)
+![Aegnor, son of Finarfin, in a grey-blue cloak before a dark forest](aegnor/1.jpg)
 
 <53>**Aegnor** was a Ñoldorin Elf, the third son of Finarfin, elder brother of Galadriel, younger brother of Finrod Felagund and Angrod and lord of the Ñoldor of Dorthonion in the First Age.
 

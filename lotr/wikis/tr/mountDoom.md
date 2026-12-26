@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Barad-dûr ile alevler içindeki Hüküm Dağı arasında uçan kanatlı bir Nazgûl](mordor/1.jpg)
 
 > *"Bu işi yapmayacağım. Yüzük benim!"*
 >> \- Frodo, Hüküm Çatlakları'nda Sam'e, Kralın Dönüşü
@@ -12,7 +12,7 @@
 
 ## **Yüzük'ün dövüldüğü ocak**
 
-![](oneRing/1.jpg)
+![Sauron'un zırhlı parmağında, yazısı parıldayan Tek Yüzük (film)](oneRing/1.jpg)
 
 #### Tek Yüzük ve ateşten harfleri (film)
 
@@ -56,7 +56,7 @@
 
 <53>İçeride, ateşin kıyısında, Frodo Yüzük'ün kendisine ait olduğunu ilan etti ve onu parmağına taktı. Birinin Yüzük'ü yok etmek isteyebileceği Sauron'un aklına hiç gelmemişti. Şimdi hatasını anladı, Kara Kapı'daki ordularını unuttu ve Nazgûlleri, yani Yüzüktayflarını, son hızla dağa gönderdi. Gollum daha hızlı davrandı: Yüzük'ü parmağıyla birlikte Frodo'nun elinden ısırıp kopardı, sevinçten dans etti ve kenardan boşluğa adım attı.
 
-![](gandalf/22.jpg)
+![Bir Kartal, Hüküm Dağı'nın yamaçlarında Frodo ile Sam'i almaya geliyor](gandalf/22.jpg)
 
 #### Lavların ortasında bir Kartal, Frodo ile Sam'i almaya geliyor
 

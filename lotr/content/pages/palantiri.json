@@ -1,0 +1,247 @@
+{
+  "sentence": {
+    "en": "The palantíri never show a false picture, yet through these dark crystal globes Sauron ensnares Saruman and drives Denethor to despair.",
+    "de": "Die Palantíri zeigen niemals ein falsches Bild, und doch umgarnt Sauron durch diese dunklen Kristallkugeln Saruman und treibt Denethor in die Verzweiflung.",
+    "es": "Los palantíri nunca muestran una imagen falsa, y sin embargo, con estos globos de cristal oscuro, Sauron atrapa a Saruman y empuja a Denethor a la desesperación.",
+    "fr": "Jamais les palantíri ne montrent d'image fausse ; pourtant, à travers ces sombres globes de cristal, Sauron prend Saroumane au piège et pousse Denethor au désespoir.",
+    "it": "I palantíri non mostrano mai immagini false, eppure attraverso questi globi di cristallo scuro Sauron irretisce Saruman e spinge Denethor alla disperazione.",
+    "ja": "パランティーアが偽りの像を映すことは決してないが、サウロンはこの黒い水晶の球を通じてサルマンを罠にかけ、デネソールを絶望へと追いやる。",
+    "ko": "팔란티르는 결코 거짓 영상을 보여 주지 않지만, 사우론은 이 검은 수정구를 통해 사루만을 옭아매고 데네소르를 절망으로 몰아넣는다.",
+    "pt": "As palantíri nunca mostram uma imagem falsa, mas é por meio desses globos escuros de cristal que Sauron enreda Saruman e leva Denethor ao desespero.",
+    "ru": "Палантиры никогда не показывают ложных картин, и всё же через эти тёмные хрустальные шары Саурон завлекает в свои сети Сарумана и доводит до отчаяния Денетора.",
+    "tr": "Palantírler asla yalan bir görüntü göstermez; yine de Sauron bu karanlık kristal küreler aracılığıyla Saruman'ı tuzağına düşürür, Denethor'u umutsuzluğa sürükler.",
+    "zh": "帕蓝提尔从不显现虚假的景象，然而正是借着这些幽暗的水晶球，索隆诱陷了萨茹曼，又将德内梭尔逼入绝望。"
+  },
+  "facts": [
+    {
+      "label": "power",
+      "text": {
+        "en": "Show far places and join distant minds",
+        "de": "Blick in die Ferne, Austausch im Geist",
+        "es": "Mostrar lo remoto y unir mentes lejanas",
+        "fr": "Voir au loin, unir des esprits éloignés",
+        "it": "Visione a distanza e contatto tra menti",
+        "ja": "遠方を映し、離れた心を結ぶ",
+        "ko": "먼 곳을 보이고 먼 정신을 이음",
+        "pt": "Ver ao longe e unir mentes distantes",
+        "ru": "Показывают дали, связывают далёкие умы",
+        "tr": "Uzağı gösterir, uzak zihinleri bağlar",
+        "zh": "显现远方景象，连通遥隔的心灵"
+      }
+    },
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "The Noldor, perhaps Fëanor himself",
+        "de": "Die Noldor, vielleicht Feanor selbst",
+        "es": "Los Noldor, quizá el propio Fëanor",
+        "fr": "Les Noldor, peut-être Fëanor lui-même",
+        "it": "I Noldor, forse lo stesso Fëanor",
+        "ja": "ノルドール、おそらくフェアノール自身",
+        "ko": "놀도르, 어쩌면 페아노르 본인",
+        "pt": "Os Noldor, talvez o próprio Fëanor",
+        "ru": "Нолдор, возможно, сам Феанор",
+        "tr": "Noldor, belki bizzat Fëanor",
+        "zh": "诺多族，或为费艾诺亲手所制"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "size",
+      "text": {
+        "en": "Seven in Middle-earth, one in the West",
+        "de": "Sieben in Mittelerde, einer im Westen",
+        "es": "7 en la Tierra Media, 1 en el Oeste",
+        "fr": "Sept en Terre du Milieu, un dans l'Ouest",
+        "it": "Sette nella Terra di Mezzo, uno a Ovest",
+        "ja": "中つ国に七つ、西方に一つ",
+        "ko": "가운데땅에 일곱, 서녘에 하나",
+        "pt": "Sete na Terra-média, uma no Oeste",
+        "ru": "Семь в Средиземье, один на Западе",
+        "tr": "Orta Dünya'da yedi, Batı'da bir",
+        "zh": "中洲七颗，西方一颗"
+      }
+    },
+    {
+      "label": "keeper",
+      "text": {
+        "en": "Elendil's heirs, in Arnor and Gondor",
+        "de": "Elendils Erben in Arnor und Gondor",
+        "es": "Herederos de Elendil, en Arnor y Gondor",
+        "fr": "Héritiers d'Elendil (Arnor et Gondor)",
+        "it": "Gli eredi di Elendil, ad Arnor e Gondor",
+        "ja": "アルノールとゴンドールのエレンディル家",
+        "ko": "아르노르와 곤도르의 엘렌딜 후계자",
+        "pt": "Herdeiros de Elendil, em Arnor e Gondor",
+        "ru": "Наследники Элендила в Арноре и Гондоре",
+        "tr": "Arnor ve Gondor'da Elendil'in varisleri",
+        "zh": "阿尔诺与刚铎的埃兰迪尔后嗣"
+      },
+      "wiki": "elendil"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "One remained in use, with King Aragorn",
+        "de": "Einer blieb nutzbar, bei König Aragorn",
+        "es": "Uno siguió en uso, con el rey Aragorn",
+        "fr": "Seul reste en usage celui du roi Aragorn",
+        "it": "Uno rimase in uso, presso Re Aragorn",
+        "ja": "一つのみアラゴルン王のもとで使われ続ける",
+        "ko": "하나만 아라고른 왕이 계속 사용",
+        "pt": "Uma seguiu em uso, com o Rei Aragorn",
+        "ru": "Служит лишь один — королю Арагорну",
+        "tr": "Biri kullanımda kaldı, Kral Aragorn'da",
+        "zh": "仅一颗仍可使用，归国王阿拉贡"
+      },
+      "wiki": "aragorn"
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Elendil escapes the drowning of Númenor with seven palantíri aboard his ships",
+        "de": "Elendil entkommt dem Untergang von Númenor mit sieben Palantíri an Bord seiner Schiffe",
+        "es": "Elendil escapa del hundimiento de Númenor con siete palantíri a bordo de sus naves",
+        "fr": "Elendil échappe à l'engloutissement de Númenor avec sept palantíri à bord de ses navires",
+        "it": "Elendil scampa all'inabissamento di Númenor con sette palantíri a bordo delle sue navi",
+        "ja": "エレンディルは七つのパランティーアを船団に積み、ヌーメノールの水没を逃れる",
+        "ko": "엘렌딜이 일곱 팔란티르를 배에 싣고 물에 잠기는 누메노르를 탈출한다",
+        "pt": "Elendil escapa de Númenor, tragada pelo mar, com sete palantíri a bordo de seus navios",
+        "ru": "Элендил спасается из тонущего Нуменора, увозя на своих кораблях семь палантиров",
+        "tr": "Elendil, gemilerinde yedi palantírle Númenor'un sulara gömülüşünden kurtulur",
+        "zh": "努门诺尔沉没，埃兰迪尔乘船逃生，船上载着七颗帕蓝提尔"
+      }
+    },
+    {
+      "when": "TA 1437",
+      "text": {
+        "en": "The great Stone of Osgiliath is lost in the Anduin during the Kin-strife",
+        "de": "Der große Stein von Osgiliath geht während des Sippenstreits im Anduin verloren",
+        "es": "La gran Piedra de Osgiliath se pierde en el Anduin durante la Lucha entre Parientes",
+        "fr": "La grande Pierre d'Osgiliath disparaît dans l'Anduin pendant la Lutte Fratricide",
+        "it": "La grande Pietra di Osgiliath si perde nell'Anduin durante la Lotta delle Stirpi",
+        "ja": "同族の争いのさなか、オスギリアスの大いなる石がアンドゥインの流れに失われる",
+        "ko": "친족분쟁 중에 오스길리아스의 큰 돌이 안두인강에 빠져 사라진다",
+        "pt": "A grande Pedra de Osgiliath se perde no Anduin durante a Contenda das Famílias",
+        "ru": "Во время Распри родичей великий Камень Осгилиата пропадает в водах Андуина",
+        "tr": "Osgiliath'ın büyük Taşı, Akraba Kavgası sırasında Anduin'in sularında kaybolur",
+        "zh": "亲族争斗期间，欧斯吉利亚斯的大晶石失落于安都因河"
+      }
+    },
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "King Arvedui drowns in the ice of Forochel, and two Stones of the North sink with him",
+        "de": "König Arvedui ertrinkt im Eis von Forochel, und mit ihm versinken zwei Steine des Nordens",
+        "es": "El rey Arvedui se ahoga entre los hielos de Forochel, y con él se hunden dos Piedras del Norte",
+        "fr": "Le roi Arvedui se noie dans les glaces de Forochel, et deux Pierres du Nord sombrent avec lui",
+        "it": "Re Arvedui annega tra i ghiacci di Forochel, e con lui affondano due Pietre del Nord",
+        "ja": "アルヴェドゥイ王がフォロヘルの氷の海で溺死し、北方の二つの石もともに沈む",
+        "ko": "아르베두이 왕이 포로켈의 얼음 바다에서 익사하고, 북방의 돌 두 개도 함께 가라앉는다",
+        "pt": "O Rei Arvedui se afoga entre os gelos de Forochel, e duas Pedras do Norte afundam com ele",
+        "ru": "Король Арведуи тонет во льдах Форохела, и вместе с ним уходят на дно два Камня Севера",
+        "tr": "Kral Arvedui, Forochel'in buzları arasında boğulur; Kuzey'in iki Taşı da onunla birlikte batar",
+        "zh": "国王阿维杜伊溺亡于佛洛赫尔的冰海，北方的两颗晶石随他沉没"
+      }
+    },
+    {
+      "when": "TA 2002",
+      "text": {
+        "en": "The Nazgûl capture Minas Ithil, and its palantír passes to Sauron",
+        "de": "Die Nazgûl erobern Minas Ithil, und der dortige Palantír fällt an Sauron",
+        "es": "Los Nazgûl toman Minas Ithil, y su palantír pasa a manos de Sauron",
+        "fr": "Les Nazgûl s'emparent de Minas Ithil, et son palantír passe aux mains de Sauron",
+        "it": "I Nazgûl conquistano Minas Ithil, e il suo palantír passa a Sauron",
+        "ja": "ナズグルがミナス・イシルを攻め落とし、そのパランティーアはサウロンの手に渡る",
+        "ko": "나즈굴이 미나스 이실을 점령하고, 그곳의 팔란티르가 사우론의 손에 넘어간다",
+        "pt": "Os Nazgûl tomam Minas Ithil, e a palantír da cidade passa às mãos de Sauron",
+        "ru": "Назгулы захватывают Минас Итиль, и его палантир достаётся Саурону",
+        "tr": "Nazgûller Minas Ithil'i ele geçirir, oradaki palantír Sauron'un eline düşer",
+        "zh": "那兹古尔攻占米那斯伊希尔，城中的帕蓝提尔落入索隆之手"
+      }
+    },
+    {
+      "text": {
+        "en": "Around TA 3000 Saruman looks into the Orthanc-stone and is ensnared by Sauron",
+        "de": "Um 3000 D. Z. blickt Saruman in den Orthanc-Stein und geht Sauron ins Netz",
+        "es": "Hacia el 3000 T. E., Saruman mira en la Piedra de Orthanc y cae en las redes de Sauron",
+        "fr": "Vers T.A. 3000, Saroumane regarde dans la Pierre d'Orthanc et tombe dans les rets de Sauron",
+        "it": "Intorno al 3000 T.E. Saruman guarda nella Pietra di Orthanc e viene irretito da Sauron",
+        "ja": "第三紀3000年頃、サルマンはオルサンクの石をのぞき込み、サウロンの罠に落ちる",
+        "ko": "제3시대 3000년경 사루만이 오르상크의 돌을 들여다보다 사우론의 덫에 걸린다",
+        "pt": "Por volta de 3000 T.E., Saruman olha na Pedra de Orthanc e é enredado por Sauron",
+        "ru": "Около 3000 г. Т. Э. Саруман заглядывает в Камень Ортханка и попадает в сети Саурона",
+        "tr": "Ü.Ç. 3000 dolaylarında Saruman, Orthanc Taşı'na bakar ve Sauron'un tuzağına düşer",
+        "zh": "第三纪元3000年前后，萨茹曼窥视欧尔桑克晶石，落入索隆的罗网"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin looks into the Orthanc-stone, and Sauron takes him for Saruman's prisoner",
+        "de": "Pippin blickt in den Orthanc-Stein, und Sauron hält ihn für Sarumans Gefangenen",
+        "es": "Pippin mira en la Piedra de Orthanc, y Sauron lo toma por prisionero de Saruman",
+        "fr": "Pippin regarde dans la Pierre d'Orthanc, et Sauron le prend pour un prisonnier de Saroumane",
+        "it": "Pipino guarda nella Pietra di Orthanc, e Sauron lo crede prigioniero di Saruman",
+        "ja": "ピピンがオルサンクの石をのぞき込み、サウロンは彼をサルマンの虜と思い込む",
+        "ko": "피핀이 오르상크의 돌을 들여다보자 사우론은 그를 사루만의 포로로 여긴다",
+        "pt": "Pippin olha na Pedra de Orthanc, e Sauron julga que ele é prisioneiro de Saruman",
+        "ru": "Пиппин заглядывает в Камень Ортханка, и Саурон принимает его за пленника Сарумана",
+        "tr": "Pippin Orthanc Taşı'na bakar; Sauron onu Saruman'ın tutsağı sanır",
+        "zh": "皮平窥视欧尔桑克晶石，索隆误以为他是萨茹曼的俘虏"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn shows Sauron the reforged sword and wrenches the Orthanc-stone from his control",
+        "de": "Aragorn zeigt Sauron das neu geschmiedete Schwert und entreißt den Orthanc-Stein seiner Gewalt",
+        "es": "Aragorn muestra a Sauron la espada reforjada y le arrebata el dominio de la Piedra de Orthanc",
+        "fr": "Aragorn montre à Sauron l'épée reforgée et arrache la Pierre d'Orthanc à son emprise",
+        "it": "Aragorn mostra a Sauron la spada riforgiata e strappa la Pietra di Orthanc al suo controllo",
+        "ja": "アラゴルンはサウロンに鍛え直された剣を見せ、オルサンクの石をその支配からもぎ取る",
+        "ko": "아라고른이 사우론에게 다시 벼린 검을 보여 주고 오르상크의 돌을 그의 지배에서 빼앗는다",
+        "pt": "Aragorn mostra a Sauron a espada reforjada e arranca do controle dele a Pedra de Orthanc",
+        "ru": "Арагорн показывает Саурону перекованный меч и вырывает Камень Ортханка из-под его власти",
+        "tr": "Aragorn, yeniden dövülen kılıcı Sauron'a gösterir ve Orthanc Taşı'nı onun denetiminden söküp alır",
+        "zh": "阿拉贡向索隆亮出重铸之剑，从他的掌控中夺回欧尔桑克晶石"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Denethor burns on a pyre with the Stone of Minas Tirith clasped to his breast",
+        "de": "Denethor verbrennt auf einem Scheiterhaufen, den Stein von Minas Tirith an die Brust gedrückt",
+        "es": "Denethor arde en una pira con la Piedra de Minas Tirith apretada contra el pecho",
+        "fr": "Denethor brûle sur un bûcher, la Pierre de Minas Tirith serrée contre sa poitrine",
+        "it": "Denethor brucia su una pira stringendo al petto la Pietra di Minas Tirith",
+        "ja": "デネソールはミナス・ティリスの石を胸に抱きしめ、薪の山の上で焼け死ぬ",
+        "ko": "데네소르가 미나스 티리스의 돌을 가슴에 끌어안은 채 장작더미 위에서 불타 죽는다",
+        "pt": "Denethor arde numa pira com a Pedra de Minas Tirith apertada contra o peito",
+        "ru": "Денетор сгорает на костре, прижимая к груди Камень Минас Тирита",
+        "tr": "Denethor, Minas Tirith'in Taşı'nı göğsüne bastırmış hâlde cenaze ateşinde yanar",
+        "zh": "德内梭尔将米那斯提力斯的晶石紧抱胸前，在柴堆上自焚而死"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the captains of the West, in the last debate outside Minas Tirith",
+        "de": "zu den Heerführern des Westens, bei der Letzten Beratung vor Minas Tirith",
+        "es": "a los Capitanes del Oeste, en la Última Deliberación, fuera de Minas Tirith",
+        "fr": "aux Capitaines de l'Ouest, lors de la Dernière Délibération devant Minas Tirith",
+        "it": "ai Capitani dell'Ovest, nell'Ultima Discussione fuori da Minas Tirith",
+        "ja": "ミナス・ティリス城外での最終戦略会議で、西軍の大将たちに",
+        "ko": "미나스 티리스 성 밖의 마지막 회합에서 서부의 대장들에게",
+        "pt": "aos Capitães do Oeste, no Último Debate, fora dos muros de Minas Tirith",
+        "ru": "полководцам Запада на последнем совете у стен Минас Тирита",
+        "tr": "Batı'nın Komutanları'na, Minas Tirith dışındaki Son Tartışma'da",
+        "zh": "在米那斯提力斯城外最后的辩论中，对西方将领说"
+      }
+    }
+  ]
+}

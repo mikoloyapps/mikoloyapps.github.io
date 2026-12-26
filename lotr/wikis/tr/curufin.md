@@ -1,4 +1,4 @@
-![](curufin/1.jpg)
+![Fëanor'un beşinci oğlu Hünerli Curufin, gümüş zırhıyla](curufin/1.jpg)
 
 <53>**Curufin** ya da diğer adıyla **Hünerli Curufin**, bir Noldorin prensi ve Fëanor ile Nerdanel'in yedi oğlunun beşincisiydi. Curufin, ileride elflerin üç Güç Yüzüğü'nü dövecek olan, Eregion'un büyük Mücevher Ustası Celebrimbor'un babasıydı.
 

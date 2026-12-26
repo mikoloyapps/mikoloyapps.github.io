@@ -1,4 +1,4 @@
-![](samwiseGamgee/1.jpg)
+![Samwise Gamgee with flowers before a yellow hobbit-hole door (film)](samwiseGamgee/1.jpg)
 
 > *"I know we are going to take a very long road, into darkness; but I know I can't turn back. It isn't to see Elves now, nor dragons, nor mountains, that I want - I don't rightly know what I want: but I have something to do before the end, and it lies ahead, not in the Shire."*
 >> \- The Fellowship of the Ring
@@ -13,7 +13,7 @@
 
 ## **Early life**
 
-![](samwiseGamgee/2.jpg)
+![Sam in his Elven cloak among rocky hills on the quest (film)](samwiseGamgee/2.jpg)
 
 <53>Sam was the youngest son of Hamfast and Bell Gamgee, and had many brothers and sisters. A gardener by trade, Sam seemed to be a simple Hobbit of plain speech. However, his love for Elves, his gift for poetry, and his belief that the world contained greater wonders than most hobbits were aware of (all nurtured by his tutor Bilbo Baggins) set him apart from the beginning. It was Sam who first introduced (in J.R.R. Tolkien's novels) the theme of the Elves sailing from Middle-earth, a subtle foreshadowing of Bilbo and Frodo's final journey across the sea from the Grey Havens. He lived with his father, Hamfast Gamgee, known commonly as "The Gaffer", on Bagshot Row in the Shire, close to Bag End. He had five siblings: Hamson, Halfred, Daisy, May, and Marigold.
 

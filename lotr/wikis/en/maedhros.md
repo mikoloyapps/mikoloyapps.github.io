@@ -1,4 +1,4 @@
-![](maedhros/1.jpg)
+![Maedhros in armour, wielding his sword with his left hand](maedhros/1.jpg)
 
 <53>**Maedhros**, also called **Maedhros the Tall**, was one of the princes of the Ñoldor, the eldest of the seven Sons of Fëanor and head of the House of Fëanor following the death of his father in Middle-earth.
 

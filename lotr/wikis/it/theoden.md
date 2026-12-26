@@ -1,4 +1,4 @@
-![](theoden/1.jpg)
+![Re Théoden contempla le pianure di Rohan (film)](theoden/1.jpg)
 
 > *"Un'alba fosca, un giorno lieto e un tramonto dorato!"*
 >> \- Théoden, a Merry sui Campi del Pelennor, in Il ritorno del re

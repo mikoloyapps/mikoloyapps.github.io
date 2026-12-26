@@ -1,4 +1,4 @@
-![](moria/1.jpg)
+![Zwergenwachen führen Elrond in die belebte Stadt Khazad-dûm (Serie)](moria/1.jpg)
 
 > *„sie schürften zu gierig und zu tief und störten das auf, wovor sie flohen“*
 >> \- Gandalf, zur Gemeinschaft in den Hallen von Moria, in „Die Gefährten“
@@ -34,7 +34,7 @@
 
 ## **Durins Fluch**
 
-![](moria/4.jpg)
+![Durins Fluch, der Balrog von Moria, brüllt inmitten von Feuer und Rauch (Serie)](moria/4.jpg)
 
 #### Der Balrog erwacht in den tiefsten Minen
 

@@ -1,4 +1,4 @@
-![](ingwion/1.jpg)
+![Ingwion in armatura d'oro con l'Esercito di Valinor nella Guerra d'Ira](ingwion/1.jpg)
 
 <53>**Ingwion** era un Elfo Vanyar, figlio di Ingwë, Re Supremo degli Elfi.
 

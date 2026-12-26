@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![앙반드 성벽 아래의 요정 군대](nirnaethArnoediad/1.jpg)
 
 > *"아우레 엔툴루바! 낮이 다시 오리라!"*
 >> \- 후린, 『실마릴리온』에서 고스모그의 호위 트롤들을 향해

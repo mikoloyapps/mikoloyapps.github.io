@@ -1,4 +1,4 @@
-![](arwen/1.jpg)
+![Arwen e Aragorn se beijam à noite em Valfenda (filme)](arwen/1.jpg)
 
 >*"Pois eu sou a filha de Elrond. Não irei com ele agora, quando partir para os Portos: pois a minha escolha é a de Lúthien, e como ela eu também escolhi, tanto o doce quanto o amargo."*
 >> \- O Retorno do Rei
@@ -58,7 +58,7 @@
 
 <53>Arwen era a filha mais nova de Elrond e Celebrían; seus irmãos mais velhos eram os gêmeos Elladan e Elrohir. Por parte de pai, era neta de Eärendil, o Marinheiro (o segundo dos meio-elfos), bisneta de Tuor de Gondolin e, portanto, descendente direta da antiga Casa de Hador. Arwen também era descendente de Turgon, Alto Rei dos Noldor, através de sua bisavó, Idril. Por parte de mãe, era neta da Senhora Galadriel e bisneta de Finarfin. Éomer de Rohan disse que a Senhora Arwen era mais bela que a Senhora Galadriel de Lórien, mas Gimli, filho de Glóin, pensava de outra forma. Tanto pelo pai quanto pela mãe, Arwen era descendente direta da antiga Casa de Finwë, dos elfos. Além disso, Arwen era descendente de Beren e Lúthien Tinúviel, cuja história se assemelhava à sua. De fato, considerava-se que em Arwen reaparecera a imagem de sua ancestral Lúthien, a mais bela de todos os elfos, que era chamada de Rouxinol (Tinúviel).
 
-![](arwen/5.jpg)
+![Arwen na cavalgada pela floresta (filme)](arwen/5.jpg)
 
 <53>Arwen era uma parente muito distante de seu marido Aragorn. O ancestral de Aragorn, Elros Tar-Minyatur, o primeiro Rei de Númenor, era irmão de Elrond, pai de Arwen, e escolheu viver como homem, e não como um dos Eldar. Isso significa que Aragorn também tem uma ascendência élfica muito distante. Elros morreu no ano 442 da Segunda Era, cerca de 3240 anos antes de Arwen nascer.
 

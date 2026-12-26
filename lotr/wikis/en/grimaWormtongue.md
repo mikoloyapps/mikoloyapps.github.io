@@ -1,4 +1,4 @@
-![](grimaWormtongue/1.jpg)
+![Gríma Wormtongue, the treacherous counsellor of King Théoden (film)](grimaWormtongue/1.jpg)
 
 > *"Láthspell I name you, Ill-news; and ill news is an ill guest they say."*
 >> \- Gríma, to Gandalf in the hall of Meduseld, in The Two Towers

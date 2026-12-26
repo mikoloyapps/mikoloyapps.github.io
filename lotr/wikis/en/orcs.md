@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![The Rohirrim charge the Orcs besieging Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"The Shadow that bred them can only mock, it cannot make: not real new things of its own."*
 >> \- Frodo, to Sam in the Tower of Cirith Ungol, in The Return of the King
@@ -36,7 +36,7 @@
 
 ## **Sauron's soldiers**
 
-![](battleOfAzanulbizar/1.jpg)
+![A Dwarf with raised axe defies the Orcs before a great Dwarven gate](battleOfAzanulbizar/1.jpg)
 
 #### Dwarves and Orcs clash before the gates of Moria
 
@@ -48,7 +48,7 @@
 
 ## **The War of the Ring**
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai scale the Deeping Wall on ladders during the night assault (film)](battleOfTheHornburg/1.jpg)
 
 #### The Uruk-hai storm the wall at Helm's Deep (film)
 

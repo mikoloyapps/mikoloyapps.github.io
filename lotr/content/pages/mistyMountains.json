@@ -1,0 +1,257 @@
+{
+  "sentence": {
+    "en": "Melkor raised the Misty Mountains to stop a hunter; ages later Bilbo went under them and came out with the One Ring, and Frodo came out without Gandalf.",
+    "de": "Melkor türmte das Nebelgebirge auf, um einen Jäger aufzuhalten; Zeitalter später ging Bilbo darunter hindurch und kam mit dem Einen Ring heraus, Frodo aber ohne Gandalf.",
+    "es": "Melkor alzó las Montañas Nubladas para detener a un cazador; edades después, Bilbo pasó bajo ellas y salió con el Anillo Único, y Frodo salió sin Gandalf.",
+    "fr": "Melkor dressa les Monts Brumeux pour arrêter un chasseur ; bien des âges plus tard, Bilbon passa dessous et en ressortit avec l'Anneau Unique, et Frodon en ressortit sans Gandalf.",
+    "it": "Melkor innalzò le Montagne Nebbiose per fermare un cacciatore; ere dopo Bilbo vi passò sotto e ne uscì con l'Unico Anello, e Frodo ne uscì senza Gandalf.",
+    "ja": "狩人を阻むためにメルコールが築いた霧ふり山脈は、はるか後の世、ビルボが地下をくぐって一つの指輪を持ち帰り、フロドがガンダルフを失って抜け出た山々である。",
+    "ko": "안개산맥은 멜코르가 한 사냥꾼을 막으려고 세운 산맥으로, 먼 훗날 그 밑에서 빌보는 절대반지를 지니고 나왔고 프로도는 간달프를 잃은 채 나왔다.",
+    "pt": "Melkor ergueu as Montanhas Sombrias para deter um caçador; eras depois, Bilbo passou por baixo delas e saiu com o Um Anel, e Frodo saiu de lá sem Gandalf.",
+    "ru": "Мелькор воздвиг Мглистые горы, чтобы остановить охотника; спустя эпохи Бильбо прошёл под ними и вынес Кольцо Всевластья, а Фродо вышел оттуда без Гэндальфа.",
+    "tr": "Melkor Dumanlı Dağlar'ı bir avcıyı durdurmak için yükseltti; çağlar sonra Bilbo dağların altına girip Tek Yüzük'le çıktı, Frodo ise oradan Gandalfsız ayrıldı.",
+    "zh": "米尔寇筑起迷雾山脉，只为阻挡一位猎手；许多个纪元之后，比尔博从山底带出了至尊戒，弗罗多从山底走出时却失去了甘道夫。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Between Eriador and the Anduin vale",
+        "de": "Zwischen Eriador und dem Anduin-Tal",
+        "es": "Entre Eriador y el valle del Anduin",
+        "fr": "Entre l'Eriador et le val d'Anduin",
+        "it": "Tra l'Eriador e la valle dell'Anduin",
+        "ja": "エリアドールとアンドゥインの谷の間",
+        "ko": "에리아도르와 안두인 계곡 사이",
+        "pt": "Entre Eriador e o vale do Anduin",
+        "ru": "Между Эриадором и долиной Андуина",
+        "tr": "Eriador ile Anduin vadisi arası",
+        "zh": "埃利阿多与安都因河谷之间"
+      }
+    },
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Melkor, to block the hunter Oromë",
+        "de": "Melkor, um den Jäger Orome aufzuhalten",
+        "es": "Melkor, para frenar al cazador Oromë",
+        "fr": "Melkor, pour arrêter le chasseur Oromë",
+        "it": "Melkor, per fermare il cacciatore Oromë",
+        "ja": "狩人オロメを阻もうとしたメルコール",
+        "ko": "사냥꾼 오로메를 막으려 한 멜코르",
+        "pt": "Melkor, para barrar o caçador Oromë",
+        "ru": "Мелькор, чтобы задержать охотника Оромэ",
+        "tr": "Avcı Oromë'yi engellemek isteyen Melkor",
+        "zh": "米尔寇，为阻挡猎手欧洛米"
+      },
+      "wiki": "morgoth"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Moria, the greatest city of the Dwarves",
+        "de": "Moria, die größte Stadt der Zwerge",
+        "es": "Moria, la mayor ciudad de los Enanos",
+        "fr": "La Moria, plus grande cité des Nains",
+        "it": "Moria, la più grande città dei Nani",
+        "ja": "ドワーフ最大の都モリア",
+        "ko": "난쟁이 최대의 도시 모리아",
+        "pt": "Moria, a maior cidade dos anões",
+        "ru": "Мория, величайший город гномов",
+        "tr": "Cücelerin en büyük şehri Moria",
+        "zh": "矮人最宏伟的城市墨瑞亚"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Orcs, Great Eagles and stone-giants",
+        "de": "Orks, Große Adler und Steinriesen",
+        "es": "Orcos, Grandes Águilas, gigantes de roca",
+        "fr": "Orques, Grands Aigles, géants de pierre",
+        "it": "Orchi, Grandi Aquile e giganti di pietra",
+        "ja": "オーク、大鷲、石の巨人",
+        "ko": "오르크, 큰독수리, 바위거인",
+        "pt": "Orcs, Grandes águias e gigantes de pedra",
+        "ru": "Орки, Великие орлы и каменные великаны",
+        "tr": "Orklar, Büyük Kartallar ve taş devleri",
+        "zh": "奥克、大鹰和石巨人"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Hithaeglir, in Elvish",
+        "de": "Hithaeglir (elbisch)",
+        "es": "Hithaeglir, en élfico",
+        "fr": "Hithaeglir, en elfique",
+        "it": "Hithaeglir, in elfico",
+        "ja": "ヒサイグリア（エルフ語）",
+        "ko": "히사에글리르(요정어)",
+        "pt": "Hithaeglir, em élfico",
+        "ru": "Хитаэглир (по-эльфийски)",
+        "tr": "Hithaeglir (Elfçe)",
+        "zh": "希斯艾格利尔（精灵语）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Melkor raises the mountains to block the path of Oromë, who hunts his monsters",
+        "de": "Melkor türmt das Gebirge auf, um Orome den Weg zu versperren, der seine Ungeheuer jagt",
+        "es": "Melkor levanta las montañas para cerrar el paso a Oromë, que da caza a sus monstruos",
+        "fr": "Melkor dresse les montagnes pour barrer la route à Oromë, qui chasse ses monstres",
+        "it": "Melkor innalza le montagne per sbarrare la strada a Oromë, che dà la caccia ai suoi mostri",
+        "ja": "メルコールが、自らの怪物を狩るオロメの行く手を阻もうと山脈を隆起させる",
+        "ko": "멜코르가 자신의 괴물들을 사냥하는 오로메의 길을 막으려고 산맥을 세운다",
+        "pt": "Melkor ergue as montanhas para barrar o caminho de Oromë, que caça seus monstros",
+        "ru": "Мелькор воздвигает горы, чтобы преградить путь Оромэ, который охотится на его чудовищ",
+        "tr": "Melkor, canavarlarını avlayan Oromë'nin yolunu kesmek için dağları yükseltir",
+        "zh": "米尔寇筑起群山，阻挡猎杀他麾下怪物的欧洛米"
+      }
+    },
+    {
+      "text": {
+        "en": "Durin begins the city of Khazad-dûm in the caves above the lake Mirrormere",
+        "de": "In den Höhlen über dem Spiegelsee beginnt Durin mit dem Bau der Stadt Khazad-dûm",
+        "es": "Durin funda la ciudad de Khazad-dûm en las cavernas que dominan el Lago Espejo",
+        "fr": "Durin commence à bâtir la cité de Khazad-dûm dans les cavernes qui dominent le Lac du Miroir",
+        "it": "Durin dà inizio alla città di Khazad-dûm nelle caverne sopra il Mirolago",
+        "ja": "ドゥリンが鏡の湖を見下ろす洞窟に、カザド＝ドゥムの都を築き始める",
+        "ko": "두린이 거울호수 위쪽 동굴에 도시 크하잣둠을 세우기 시작한다",
+        "pt": "Durin dá início à cidade de Khazad-dûm nas cavernas acima do Lago-espelho",
+        "ru": "Дурин закладывает город Кхазад-дум в пещерах над Зеркальным озером",
+        "tr": "Durin, Aynagöl'ün yukarısındaki mağaralarda Khazad-dûm şehrini kurmaya başlar",
+        "zh": "都林在镜影湖上方的洞穴中开始兴建卡扎督姆"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "The Dwarves of Khazad-dûm dig too deep for mithril and rouse a Balrog",
+        "de": "Die Zwerge von Khazad-dûm graben auf der Suche nach Mithril zu tief und wecken einen Balrog",
+        "es": "Los Enanos de Khazad-dûm cavan demasiado hondo en busca de mithril y despiertan a un Balrog",
+        "fr": "Les Nains de Khazad-dûm creusent trop profond en quête de mithril et réveillent un Balrog",
+        "it": "I Nani di Khazad-dûm scavano troppo a fondo in cerca di mithril e risvegliano un Balrog",
+        "ja": "カザド＝ドゥムのドワーフがミスリルを求めて深く掘りすぎ、バルログを目覚めさせる",
+        "ko": "크하잣둠의 난쟁이들이 미스릴을 찾아 너무 깊이 파다가 발로그를 깨운다",
+        "pt": "Os anões de Khazad-dûm cavam fundo demais em busca de mithril e despertam um Balrog",
+        "ru": "Гномы Кхазад-дума в поисках мифрила копают слишком глубоко и пробуждают балрога",
+        "tr": "Khazad-dûm cüceleri mithril uğruna fazla derine iner ve bir Balrog'u uyandırır",
+        "zh": "卡扎督姆的矮人为采秘银挖掘过深，惊醒了一只炎魔"
+      }
+    },
+    {
+      "when": "TA 2509",
+      "text": {
+        "en": "Orcs capture Celebrían, the wife of Elrond, on the Redhorn Pass",
+        "de": "Auf dem Rothornpass nehmen Orks Elronds Gemahlin Celebrían gefangen",
+        "es": "Los orcos capturan a Celebrían, esposa de Elrond, en el Paso del Cuerno Rojo",
+        "fr": "Des Orques capturent Celebrían, l'épouse d'Elrond, au Col de Rubicorne",
+        "it": "Gli Orchi catturano Celebrían, moglie di Elrond, al Passo di Cornorosso",
+        "ja": "オークが赤角峠で、エルロンドの妻ケレブリアンを捕らえる",
+        "ko": "오르크들이 붉은뿔고개에서 엘론드의 아내 켈레브리안을 사로잡는다",
+        "pt": "Orcs capturam Celebrían, esposa de Elrond, no Passo do Chifre Vermelho",
+        "ru": "Орки захватывают Келебриан, жену Элронда, на перевале Багровый Рог",
+        "tr": "Orklar, Elrond'un eşi Celebrían'ı Kızılboynuz Geçidi'nde tutsak eder",
+        "zh": "奥克在红角隘口掳走埃尔隆德的妻子凯勒布莉安"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "The Dwarves defeat the Orcs at Moria's eastern gate, and young Dáin kills Azog",
+        "de": "Die Zwerge besiegen die Orks am Osttor von Moria, und der junge Dáin tötet Azog",
+        "es": "Los Enanos derrotan a los Orcos ante la puerta oriental de Moria, y el joven Dáin mata a Azog",
+        "fr": "Les Nains défont les Orques à la porte orientale de la Moria, et le jeune Dáin tue Azog",
+        "it": "I Nani sconfiggono gli Orchi alla porta orientale di Moria e il giovane Dáin uccide Azog",
+        "ja": "ドワーフがモリアの東門でオークを破り、若きダインがアゾグを討ち取る",
+        "ko": "난쟁이들이 모리아 동문에서 오르크를 무찌르고, 젊은 다인이 아조그를 죽인다",
+        "pt": "Os anões derrotam os orcs no portão leste de Moria, e o jovem Dáin mata Azog",
+        "ru": "Гномы побеждают орков у восточных ворот Мории, и юный Даин убивает Азога",
+        "tr": "Cüceler Moria'nın doğu kapısında orkları yener, genç Dáin de Azog'u öldürür",
+        "zh": "矮人在墨瑞亚东大门前击败奥克，年轻的戴因杀死阿佐格"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo finds the One Ring in the Orc tunnels and escapes from Gollum",
+        "de": "Bilbo findet in den Orkstollen den Einen Ring und entkommt Gollum",
+        "es": "Bilbo encuentra el Anillo Único en los túneles de los orcos y escapa de Gollum",
+        "fr": "Bilbon trouve l'Anneau Unique dans les galeries des Orques et échappe à Gollum",
+        "it": "Bilbo trova l'Unico Anello nelle gallerie degli Orchi e sfugge a Gollum",
+        "ja": "ビルボがオークの坑道で一つの指輪を見つけ、ゴクリから逃れる",
+        "ko": "빌보가 오르크 굴에서 절대반지를 발견하고 골룸에게서 달아난다",
+        "pt": "Bilbo encontra o Um Anel nos túneis dos orcs e escapa de Gollum",
+        "ru": "Бильбо находит Кольцо Всевластья в туннелях орков и ускользает от Голлума",
+        "tr": "Bilbo ork tünellerinde Tek Yüzük'ü bulur ve Gollum'dan kaçar",
+        "zh": "比尔博在奥克的隧道里发现至尊戒，并从咕噜手中逃脱"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Snow on Caradhras drives the Fellowship back, and the company turns to Moria",
+        "de": "Schnee am Caradhras zwingt die Gemeinschaft zur Umkehr, und sie wendet sich nach Moria",
+        "es": "La nieve de Caradhras hace retroceder a la Comunidad, que se encamina a Moria",
+        "fr": "La neige du Caradhras repousse la Communauté, qui se tourne vers la Moria",
+        "it": "La neve sul Caradhras respinge la Compagnia, che ripiega su Moria",
+        "ja": "カラズラスの雪に阻まれた旅の仲間が引き返し、モリアへ向かう",
+        "ko": "카라드라스의 눈에 막혀 물러난 원정대가 모리아로 발길을 돌린다",
+        "pt": "A neve no Caradhras faz a Sociedade recuar, e a Comitiva toma o rumo de Moria",
+        "ru": "Снегопад на Карадрасе заставляет Братство отступить, и отряд сворачивает к Мории",
+        "tr": "Caradhras'ta bastıran kar Kardeşlik'i geri püskürtür, grup Moria'ya yönelir",
+        "zh": "卡拉兹拉斯的大雪逼退魔戒同盟，一行人转往墨瑞亚"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf throws the Balrog down from Celebdil, dies and is sent back to life",
+        "de": "Gandalf stürzt den Balrog vom Celebdil hinab, stirbt und wird ins Leben zurückgesandt",
+        "es": "Gandalf arroja al Balrog desde lo alto del Celebdil, muere y es devuelto a la vida",
+        "fr": "Gandalf précipite le Balrog du haut du Celebdil, meurt et est renvoyé à la vie",
+        "it": "Gandalf fa precipitare il Balrog dal Celebdil, muore e viene rimandato in vita",
+        "ja": "ガンダルフがケレブディルからバルログを投げ落とし、命を落とすが、再び生へと送り返される",
+        "ko": "간달프가 발로그를 켈레브딜 아래로 내던지고 숨을 거두었다가, 되살아나 세상으로 돌려보내진다",
+        "pt": "Gandalf lança o Balrog do alto do Celebdil, morre e é mandado de volta à vida",
+        "ru": "Гэндальф сбрасывает балрога с Келебдила, умирает, но его вновь посылают в мир живых",
+        "tr": "Gandalf, Balrog'u Celebdil'den aşağı atar, ölür ve hayata geri gönderilir",
+        "zh": "甘道夫将炎魔从凯勒布迪尔峰上打落，自己也随之死去，后又被送回人世"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Thorin's Dwarves",
+        "de": "Thorins Zwerge",
+        "es": "Los Enanos de Thorin",
+        "fr": "Les Nains de Thorin",
+        "it": "I Nani di Thorin",
+        "ja": "トーリンのドワーフたち",
+        "ko": "소린의 난쟁이들",
+        "pt": "Os anões de Thorin",
+        "ru": "Гномы Торина",
+        "tr": "Thorin'in cüceleri",
+        "zh": "梭林的矮人"
+      },
+      "occasion": {
+        "en": "sung in Bilbo's home at Bag End, before the journey begins",
+        "de": "gesungen bei Bilbo in Beutelsend, vor Beginn der Fahrt",
+        "es": "cantado en Bolsón Cerrado, el hogar de Bilbo, antes de emprender el viaje",
+        "fr": "chanté chez Bilbon, à Cul-de-Sac, avant le début du voyage",
+        "it": "cantando a Casa Baggins, dimora di Bilbo, prima dell'inizio del viaggio",
+        "ja": "旅立ちの前、ビルボの住まい袋小路屋敷での歌",
+        "ko": "여정을 앞두고 빌보의 집 골목쟁이집에서 부르는 노래",
+        "pt": "cantando na casa de Bilbo, em Bolsão, antes do início da viagem",
+        "ru": "песня в доме Бильбо в Бэг-Энде, перед началом путешествия",
+        "tr": "yolculuktan önce, Bilbo'nun evi Çıkın Çıkmazı'nda şarkı söylerken",
+        "zh": "启程之前，在比尔博的家袋底洞中所唱"
+      }
+    }
+  ]
+}

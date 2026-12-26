@@ -1,4 +1,4 @@
-![](ungoliant/1.jpg)
+![Ungolianth ragt über Morgoth auf, der die leuchtenden Silmaril emporhält](ungoliant/1.jpg)
 
 > *„Ich will dir geben, wonach es deine Gier auch verlangen mag. Ja, mit beiden Händen.“*
 >> \- Melkor zu Ungolianth in Avathar, im „Silmarillion“

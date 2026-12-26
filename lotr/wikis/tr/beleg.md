@@ -1,4 +1,4 @@
-![](beleg/1.jpg)
+![Beleg Güçlüyay ormanda yayını geriyor, kolunda bir sincap](beleg/1.jpg)
 
 <53>**Beleg**, okçuluktaki ustalığı nedeniyle anıldığı diğer adlarla **Beleg Cúthalion** veya **Beleg Güçlüyay**, Doriath Kralı Elu Thingol'ün ordusunda Baş Sınır Muhafızı olarak görev yapan bir Sindar Elfi ve Túrin Turambar'ın önde gelen yoldaşlarından biriydi.
 

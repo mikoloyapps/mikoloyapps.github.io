@@ -1,4 +1,4 @@
-![](boromir/1.jpg)
+![Boromir di Gondor con il mantello da viaggio dai fermagli alati (film)](boromir/1.jpg)
 
 > *"Addio, Aragorn! Va' a Minas Tirith e salva la mia gente! Io ho fallito."*
 >> \- Boromir, ad Aragorn presso Parth Galen, in Le due torri
@@ -12,7 +12,7 @@
 
 ## **Erede del Sovrintendente**
 
-![](gondor/1.jpg)
+![Le mura e le torri bianche di Minas Tirith sopra i Campi del Pelennor (film)](gondor/1.jpg)
 
 #### Minas Tirith, la città che Boromir era nato per difendere
 

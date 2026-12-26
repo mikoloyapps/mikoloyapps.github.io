@@ -1,4 +1,4 @@
-![](arkenstone/1.jpg)
+![The Arkenstone set above the throne of King Thrór in Erebor (film)](arkenstone/1.jpg)
 
 > *"it shone like silver in the firelight, like water in the sun"*
 >> \- Thorin, murmuring half in a dream in the dark tunnel under the Mountain, in The Hobbit
@@ -23,7 +23,7 @@
 
 ## **The Heart of the Mountain**
 
-![](erebor/1.jpg)
+![The Front Gate of Erebor between its giant statues (film)](erebor/1.jpg)
 
 #### The great gate of Erebor, the Kingdom under the Mountain (film)
 
@@ -77,7 +77,7 @@
 # The Silmaril Theory
 ---
 
-![](silmarils/1.jpg)
+![The three Silmarils, shining with the light of the Two Trees](silmarils/1.jpg)
 
 #### The three Silmarils, as one artist imagined them
 

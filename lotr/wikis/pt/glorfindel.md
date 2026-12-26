@@ -1,4 +1,4 @@
-![](glorfindel/1.jpg)
+![Glorfindel enfrenta os Cavaleiros Negros no Vau do Bruinen](glorfindel/1.jpg)
 
 > *"Glorfindel era alto e ereto; seu cabelo era de ouro brilhante, seu rosto belo, jovem, destemido e cheio de alegria; seus olhos eram brilhantes e penetrantes, e sua voz como música; em sua fronte assentava-se a sabedoria, e em sua mão havia força."* 
 >> \- A Sociedade do Anel

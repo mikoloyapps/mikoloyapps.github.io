@@ -1,4 +1,4 @@
-![](treebeard/7.jpg)
+![Barbárvore com um hobbit entre os galhos (filme)](treebeard/7.jpg)
 
 > *"Não estou totalmente do lado de ninguém, porque ninguém está totalmente do meu lado"*
 >> \- Barbárvore, a Merry e Pippin em As Duas Torres
@@ -12,7 +12,7 @@
 
 ## **O desejo de Yavanna**
 
-![](ents/2.jpg)
+![Yavanna entre as árvores que trouxe ao mundo](ents/2.jpg)
 
 #### Yavanna entre as árvores que trouxe ao mundo
 
@@ -61,7 +61,7 @@
 # Aparência e natureza
 ---
 
-![](treebeard/1.jpg)
+![Barbárvore em Isengard (filme)](treebeard/1.jpg)
 
 #### Barbárvore, com sua casca e sua barba musgosa
 

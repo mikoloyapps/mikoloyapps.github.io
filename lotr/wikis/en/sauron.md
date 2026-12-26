@@ -1,4 +1,4 @@
-![](sauron/1.jpg)
+![Sauron strides out of the flames, crowned and with his mace in hand](sauron/1.jpg)
 
 > *"Now Sauron's lust and pride increased, until he knew no bounds, and he determined to make himself master of all things in Middle-earth, and to destroy the Elves, and to compass, if he might, the downfall of Númenor. He brooked no freedom nor any rivalry, and he named himself Lord of the Earth. A mask he still could wear so that if he wished he might deceive the eyes of Men, seeming to them wise and fair. But he ruled rather by force and fear, if they might avail; and those who perceived his shadow spreading over the world called him the Dark Lord and named him the Enemy; and he gathered again under his government all the evil things of the days of Morgoth that remained on earth or beneath it, and the Orcs were at his command and multiplied like flies."*
 >> \- The Silmarillion
@@ -14,13 +14,13 @@
 
 ## **Years of the Lamps**
 
-![](sauron/18.jpg)
+![The helm of Sauron, seen close (film)](sauron/18.jpg)
 
 <53>Sauron's original name was **Mairon**. He was the mightiest Maia of the Vala Aulë the Smith, and learned much from Aulë in the ways of smithing and handiwork, becoming a great craftsman, and "mighty in the lore of" Aulë's people. He was among the most powerful Maiar.
 
 <53>During this time, Mairon was as Eru had created him: good and uncorrupted. His greatest virtue was his love of order and perfection, and dislike of anything wasteful. However, this would also prove to be the cause of his downfall, as Mairon saw in Melkor the will and power that would help him achieve his personal ends quicker than if he pursued them alone. However, while Melkor wanted to either control or destroy Middle-earth itself, Mairon's desire was to dominate the minds and wills of its creatures for what he perceived to be their own benefit. To see his marvelous designs through, Mairon sought to increase his innate power and this power in time became the end in itself; so he was ensnared by Melkor, entering his following and soon becoming his (self-centered) chief agent.
 
-![](sauron/0.jpg)
+![Sauron the Dark Lord in his spiked helm and black armour (film)](sauron/0.jpg)
 
 <53>After allying with Morgoth, Mairon maintained apparent fidelity to the Valar, but secretly fed Morgoth information of their dealings. It was only when Morgoth established his strongholds in Middle-earth that Mairon left Valinor and openly declared his allegiance, becoming a recognized foe of the Valar.
 
@@ -196,7 +196,7 @@
 
 ---
 
-![](sauron/17.jpg)
+![The Eye of Sauron, wreathed in flame atop Barad-dûr (film)](sauron/17.jpg)
 
 <53>The symbol of Sauron was the Eye of Sauron, particularly after he arose in Mirkwood at Dol Guldur. In The Lord of the Rings it is called also the Great Eye, the Eye of Barad-dûr, the Red Eye, the Lidless Eye, and the Evil Eye. It is clearly an exemplification of the Dark Lord's apparent all-seeing and all-knowing nature, stemming from his vain belief in his god-king omnipotence.
 

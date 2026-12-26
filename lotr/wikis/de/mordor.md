@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Ein geflügelter Nazgûl zwischen Barad-dûr und dem brennenden Schicksalsberg](mordor/1.jpg)
 
 <53>**Mordor** war eine schwarze, vulkanische Ebene im Südosten von Mittelerde, östlich von Gondor, Ithilien und dem großen Strom Anduin. Sauron wählte Mordor zu seinem Reich, weil die Gebirgsketten, die es auf drei Seiten umgaben, eine natürliche Festung gegen seine Feinde bildeten.
 
@@ -8,13 +8,13 @@
 
 <53>Mordor war auf drei Seiten durch große Gebirgsketten geschützt, die annähernd rechteckig angeordnet waren: das Aschengebirge („Ered Lithui“) im Norden und das Ephel Dúath („Schattengebirge“) im Westen und Süden. In der Nordwestecke von Mordor war das tiefe Tal von Udûn einer der wenigen Zugänge für große Heere. Den Eingang bewachte das Schwarze Tor von Mordor. Vor dem Schwarzen Tor lag die Dagorlad oder Schlachtebene. Saurons Hauptfestung Barad-dûr stand am Ende eines Ausläufers des Ered Lithui. Südwestlich von Barad-dûr lagen die dürre Hochebene von Gorgoroth und der Schicksalsberg, im Osten lag die Ebene von Lithlad. Mordors Geografie eignete sich hervorragend zur Verteidigung gegen Feinde, die an allen Fronten angriffen, denn nahezu unbezwingbare Berge schützten Mordor auf drei Seiten, während das zerklüftete, schroffe Land von Gorgoroth und Núrn jedes Heer, dem der Durchbruch gelang, stark behindern würde.
 
-![](mordor/2.jpg)
+![Karte von Mittelerde, Mordor rot hervorgehoben](mordor/2.jpg)
 
 <53>Das trockene, verödete Land wäre zudem äußerst unwirtlich für jedes Heer, das auf den Ebenen biwakierte, und würde es binnen weniger Tage zum Rückzug zwingen (es sei denn, es hätte Vorräte für Monate). Die einzigen anderen Wege, auf denen Heere von Westen her über das Ephel Dúath nach Mordor gelangen konnten, waren der Morgulpass und der Pass von Cirith Ungol. Isildur erbaute ursprünglich die Stadt Minas Ithil, um das westliche Ende beider Pässe vor jeder Bedrohung aus Mordor zu schützen, doch im Dritten Zeitalter schwand die Bevölkerung der Stadt, und sie wurde von den Nazgûl erobert. Sie wurde zur Heimstatt der Ringgeister und in Minas Morgul umbenannt; fortan war sie eine große Festung des Bösen, die bis zum Ende des Ringkriegs unablässig mit Gondor im Westen Krieg führte. Selbst wer der Wachsamkeit von Morgul entging, musste auf dem Weg nach Mordor noch an Kankras Lauer und am Turm von Cirith Ungol vorbei – eine Tat, die nur Frodo Beutlin und Samweis Gamdschie (geführt von Gollum) jemals vollbrachten, allerdings nicht, ohne dass ihnen die große, furchterregende Spinne Kankra auflauerte und Frodo als Gefangener in den Turm von Cirith Ungol gebracht wurde.
 
 <53>Der südliche Teil von Mordor, Núrn genannt, war etwas fruchtbarer und wasserreich genug, um das Meer von Núrnen, ein Binnenmeer, zu speisen. Einigermaßen fruchtbar war Núrn deshalb, weil die vom Schicksalsberg herübergewehte Asche den Boden nährstoffreich machte, was Trockenfeldbau ermöglichte.
 
-![](mordor/3.jpg)
+![Karte von Mordor mit der Hochebene von Gorgoroth, Núrn und dem Meer von Núrnen](mordor/3.jpg)
 
 <53>Im Westen von Mordor lag das schmale Land Ithilien mit der Stadt Osgiliath und dem großen Strom Anduin, während direkt östlich von Mordor Rhûn und im Südosten Khand lagen.
 
@@ -48,7 +48,7 @@
 
 ---
 
-![](mordor/4.jpg)
+![Barad-dûr mit dem Auge Saurons neben dem ausbrechenden Schicksalsberg (Film)](mordor/4.jpg)
 
 #### Der Schicksalsberg und der Dunkle Turm
 

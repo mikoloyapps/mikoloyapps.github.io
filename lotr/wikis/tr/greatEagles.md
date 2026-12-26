@@ -1,4 +1,4 @@
-![](gandalf/22.jpg)
+![Bir Kartal, Hüküm Dağı'nın yamaçlarında Frodo ile Sam'i almaya geliyor](gandalf/22.jpg)
 
 > *"Kartallar geliyor! Kartallar geliyor!"*
 >> \- Batı'nın askerleri, Kara Kapı'nın önünde, Kralın Dönüşü

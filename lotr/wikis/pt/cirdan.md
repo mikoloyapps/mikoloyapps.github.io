@@ -1,4 +1,4 @@
-![](cirdan/1.jpg)
+![Círdan, o Armador, no cordame de um navio, aponta para além do Mar](cirdan/1.jpg)
 
 <53>**Círdan**, também conhecido como Nowë e Círdan, o Armador, era um dos mais eminentes e nobres dos Sindar, Senhor dos Falathrim durante a Primeira Era e Senhor dos Portos Cinzentos ao longo da Segunda, da Terceira e da Quarta Era. Era um dos elfos mais sábios e clarividentes e, já na Segunda Era, o elfo mais velho de que se tinha notícia na Terra-média, permanecendo assim por toda aquela era e também Quarta Era adentro. Além disso, recebeu Narya, um dos Três Anéis, de presente de Gil-galad, e o guardou até entregá-lo a Gandalf. Foi um dos últimos elfos a deixar a Terra-média, navegando para o Oeste em data desconhecida, após a morte do Rei Elessar em 120 Q.E.
 

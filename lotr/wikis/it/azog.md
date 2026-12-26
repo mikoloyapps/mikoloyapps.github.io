@@ -1,4 +1,4 @@
-![](azog/1.jpg)
+![Azog, l'Orco Pallido coperto di cicatrici, sotto un cielo che si oscura (film)](azog/1.jpg)
 
 > *"L'ho scritto io! L'ho ucciso io! Sono io il padrone!"*
 >> \- Azog al Nano Nár, davanti al cancello di Moria, ne Il Signore degli Anelli, Appendice A

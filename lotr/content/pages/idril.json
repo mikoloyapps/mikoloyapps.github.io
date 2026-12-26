@@ -1,0 +1,212 @@
+{
+  "sentence": {
+    "en": "Idril, Turgon's barefoot daughter, married a mortal Man and had a secret way out of Gondolin made before the city fell.",
+    "de": "Idril, Turgons barfüßige Tochter, heiratete einen sterblichen Menschen und ließ einen geheimen Weg aus Gondolin anlegen, ehe die Stadt fiel.",
+    "es": "Idril, la hija descalza de Turgon, se casó con un hombre mortal e hizo abrir un camino secreto para salir de Gondolin antes de que la ciudad cayera.",
+    "fr": "Idril, la fille aux pieds nus de Turgon, épousa un Homme mortel et fit aménager une issue secrète hors de Gondolin avant la chute de la cité.",
+    "it": "Idril, la figlia di Turgon dai piedi nudi, sposò un Uomo mortale e fece preparare una via segreta per fuggire da Gondolin prima che la città cadesse.",
+    "ja": "トゥアゴンの娘、素足のイドリルは、死すべき人間を夫とし、ゴンドリンが陥落する前に、都から逃れる秘密の道を造らせていた。",
+    "ko": "늘 맨발로 다닌 투르곤의 딸 이드릴은 유한한 생명의 인간과 결혼했고, 곤돌린이 함락되기 전에 도시를 빠져나갈 비밀 통로를 만들게 했다.",
+    "pt": "Idril, a filha descalça de Turgon, casou-se com um homem mortal e mandou abrir uma saída secreta de Gondolin antes que a cidade caísse.",
+    "ru": "Идриль, босоногая дочь Тургона, вышла замуж за смертного и ещё до падения Гондолина велела проложить из города тайный ход.",
+    "tr": "Turgon'un yalınayak gezen kızı Idril, ölümlü bir insanla evlendi ve şehir düşmeden önce Gondolin'den çıkan gizli bir yol yaptırdı.",
+    "zh": "伊缀尔是图尔巩那位赤足的女儿，她嫁给了一位凡人，并在刚多林陷落之前命人修好了一条出城的密道。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "text": {
+        "en": "Turgon, King of Gondolin",
+        "de": "Turgon, König von Gondolin",
+        "es": "Turgon, Rey de Gondolin",
+        "fr": "Turgon, Roi de Gondolin",
+        "it": "Turgon, Re di Gondolin",
+        "ja": "ゴンドリンの王トゥアゴン",
+        "ko": "곤돌린의 왕 투르곤",
+        "pt": "Turgon, Rei de Gondolin",
+        "ru": "Тургон, король Гондолина",
+        "tr": "Gondolin Kralı Turgon",
+        "zh": "图尔巩，刚多林国王"
+      },
+      "wiki": "turgon"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Tuor, a mortal Man",
+        "de": "Tuor, ein sterblicher Mensch",
+        "es": "Tuor, un hombre mortal",
+        "fr": "Tuor, un Homme mortel",
+        "it": "Tuor, un Uomo mortale",
+        "ja": "死すべき人間トゥオル",
+        "ko": "유한한 생명의 인간 투오르",
+        "pt": "Tuor, um homem mortal",
+        "ru": "Туор, смертный человек",
+        "tr": "Ölümlü bir insan olan Tuor",
+        "zh": "图奥，凡人"
+      },
+      "wiki": "tuor"
+    },
+    {
+      "label": "son",
+      "text": {
+        "en": "Eärendil the Mariner",
+        "de": "Earendil der Seefahrer",
+        "es": "Eärendil el Marinero",
+        "fr": "Eärendil le Marin",
+        "it": "Eärendil il Marinaio",
+        "ja": "航海者エアレンディル",
+        "ko": "항해자 에아렌딜",
+        "pt": "Eärendil, o Marinheiro",
+        "ru": "Эарендиль Мореход",
+        "tr": "Denizci Eärendil",
+        "zh": "水手埃雅仁迪尔"
+      },
+      "wiki": "earendil"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Celebrindal, \"silver-foot\"",
+        "de": "Celebrindal, „Silberfuß“",
+        "es": "Celebrindal, «Pies de Plata»",
+        "fr": "Celebrindal, « Pied d'Argent »",
+        "it": "Celebrindal, \"Piè d'Argento\"",
+        "ja": "ケレブリンダル、「銀の足」",
+        "ko": "켈레브린달, ‘은빛발’",
+        "pt": "Celebrindal, “Pés de Prata”",
+        "ru": "Келебриндал, «Среброногая»",
+        "tr": "Celebrindal, \"Gümüşayak\"",
+        "zh": "凯勒布琳达尔，意为“银足”"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The secret passage out of Gondolin",
+        "de": "Der geheime Weg aus Gondolin",
+        "es": "El Camino Secreto para salir de Gondolin",
+        "fr": "Le passage secret hors de Gondolin",
+        "it": "La via di fuga segreta da Gondolin",
+        "ja": "ゴンドリンから逃れる秘密の道",
+        "ko": "곤돌린을 빠져나가는 비밀 통로",
+        "pt": "A saída secreta de Gondolin",
+        "ru": "Тайный ход из Гондолина",
+        "tr": "Gondolin'den çıkan gizli geçit",
+        "zh": "逃出刚多林的密道"
+      },
+      "wiki": "gondolin"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Idril loses her mother Elenwë during the crossing of the Helcaraxë",
+        "de": "Idril verliert beim Zug über die Helcaraxe ihre Mutter Elenwe",
+        "es": "Idril pierde a su madre, Elenwë, durante la travesía del Helcaraxë",
+        "fr": "Idril perd sa mère, Elenwë, durant la traversée de l'Helcaraxë",
+        "it": "Idril perde la madre Elenwë durante la traversata dell'Helcaraxë",
+        "ja": "イドリルが、ヘルカラクセを渡るさなかに母エレンウェを失う",
+        "ko": "이드릴이 헬카락세를 건너던 중 어머니 엘렌웨를 잃는다",
+        "pt": "Idril perde a mãe, Elenwë, durante a travessia do Helcaraxë",
+        "ru": "Идриль теряет мать, Эленвэ, при переходе через Хелкараксэ",
+        "tr": "Idril, Helcaraxë geçilirken annesi Elenwë'yi kaybeder",
+        "zh": "伊缀尔在穿越赫尔卡拉克西途中失去母亲埃兰薇"
+      }
+    },
+    {
+      "text": {
+        "en": "Idril scorns the love of her cousin Maeglin, too near in kin and too dark of heart",
+        "de": "Idril verschmäht die Liebe ihres Vetters Maeglin, der ihr zu nah verwandt und zu finsteren Herzens ist",
+        "es": "Idril desdeña el amor de su primo Maeglin, de parentesco demasiado cercano y corazón demasiado oscuro",
+        "fr": "Idril dédaigne l'amour de son cousin Maeglin, trop proche par le sang et trop sombre de cœur",
+        "it": "Idril disdegna l'amore del cugino Maeglin, parente troppo stretto e d'animo troppo oscuro",
+        "ja": "あまりに血が近く、あまりに心の暗い従弟マイグリンの愛を、イドリルがはねつける",
+        "ko": "이드릴이 너무 가까운 혈족인 데다 마음이 어두운 사촌 마에글린의 사랑을 차갑게 뿌리친다",
+        "pt": "Idril despreza o amor do primo Maeglin, parente próximo demais e de coração sombrio demais",
+        "ru": "Идриль отвергает любовь двоюродного брата Маэглина: он слишком близок по крови и тёмен сердцем",
+        "tr": "Idril, hem fazla yakın akrabası hem de kara yürekli olan kuzeni Maeglin'in aşkını hor görür",
+        "zh": "伊缀尔鄙弃表亲迈格林的爱意，因他血缘太近，内心又太过阴暗"
+      }
+    },
+    {
+      "when": "FA 502",
+      "text": {
+        "en": "Idril marries Tuor, the second union of Elves and Men after Beren and Lúthien",
+        "de": "Idril heiratet Tuor: der zweite Bund zwischen Elben und Menschen nach Beren und Lúthien",
+        "es": "Idril se casa con Tuor: es la segunda unión de Elfos y Hombres, después de la de Beren y Lúthien",
+        "fr": "Idril épouse Tuor : c'est la deuxième union entre Elfes et Hommes, après celle de Beren et Lúthien",
+        "it": "Idril sposa Tuor: è la seconda unione tra Elfi e Uomini dopo quella di Beren e Lúthien",
+        "ja": "イドリルがトゥオルと結婚し、ベレンとルーシエンに続く、エルフと人間の二度目の結びつきとなる",
+        "ko": "이드릴이 투오르와 결혼하여 베렌과 루시엔에 이어 요정과 인간의 두 번째 결합을 이룬다",
+        "pt": "Idril casa-se com Tuor, na segunda união entre elfos e homens, depois da de Beren e Lúthien",
+        "ru": "Идриль выходит замуж за Туора: это второй союз эльфов и людей после Берена и Лутиэн",
+        "tr": "Idril, Tuor'la evlenir; bu, Beren ile Lúthien'den sonra elflerle insanların ikinci birleşmesidir",
+        "zh": "伊缀尔与图奥成婚，这是继贝伦与露西恩之后精灵与人类的第二次联姻"
+      }
+    },
+    {
+      "when": "FA 503",
+      "text": {
+        "en": "Idril gives birth to Eärendil, her son with Tuor, in Gondolin",
+        "de": "Idril bringt in Gondolin Earendil zur Welt, ihren Sohn mit Tuor",
+        "es": "Idril da a luz en Gondolin a Eärendil, el hijo que tiene con Tuor",
+        "fr": "Idril met au monde à Gondolin Eärendil, le fils qu'elle a de Tuor",
+        "it": "A Gondolin Idril dà alla luce Eärendil, il figlio avuto da Tuor",
+        "ja": "イドリルがゴンドリンで、トゥオルとの息子エアレンディルを産む",
+        "ko": "이드릴이 곤돌린에서 투오르와의 사이에 아들 에아렌딜을 낳는다",
+        "pt": "Idril dá à luz Eärendil, seu filho com Tuor, em Gondolin",
+        "ru": "В Гондолине у Идрили и Туора рождается сын Эарендиль",
+        "tr": "Idril, Gondolin'de Tuor'dan olan oğlu Eärendil'i doğurur",
+        "zh": "伊缀尔在刚多林生下她与图奥的儿子埃雅仁迪尔"
+      }
+    },
+    {
+      "text": {
+        "en": "Idril senses danger and has a secret passage prepared under Gondolin",
+        "de": "Idril ahnt Gefahr und lässt unter Gondolin einen geheimen Weg anlegen",
+        "es": "Idril presiente el peligro y manda preparar un pasadizo secreto bajo Gondolin",
+        "fr": "Idril pressent le danger et fait préparer un passage secret sous Gondolin",
+        "it": "Idril presagisce il pericolo e fa preparare un passaggio segreto sotto Gondolin",
+        "ja": "イドリルが危険を察し、ゴンドリンの地下に秘密の道を用意させる",
+        "ko": "이드릴이 위험을 예감하고 곤돌린 지하에 비밀 통로를 마련하게 한다",
+        "pt": "Idril pressente o perigo e manda preparar uma passagem secreta sob Gondolin",
+        "ru": "Предчувствуя беду, Идриль велит проложить под Гондолином тайный ход",
+        "tr": "Idril tehlikeyi sezer ve Gondolin'in altında gizli bir geçit hazırlatır",
+        "zh": "伊缀尔预感到危险，命人在刚多林地下备好一条密道"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Gondolin falls, and Idril and Tuor lead survivors through the passage to the Mouths of Sirion",
+        "de": "Gondolin fällt, und Idril und Tuor führen Überlebende durch den Gang zu den Mündungen des Sirion",
+        "es": "Cae Gondolin, e Idril y Tuor guían a los supervivientes por el pasadizo hasta las Bocas del Sirion",
+        "fr": "Gondolin tombe ; par le passage, Idril et Tuor mènent des survivants jusqu'aux Bouches du Sirion",
+        "it": "Gondolin cade; Idril e Tuor guidano dei superstiti attraverso il passaggio fino alle Bocche del Sirion",
+        "ja": "ゴンドリンが陥落し、イドリルとトゥオルが生き残りを率いて秘密の道を抜け、シリオンの河口へ逃れる",
+        "ko": "곤돌린이 함락되자 이드릴과 투오르가 생존자들을 이끌고 통로를 지나 시리온강 하구로 간다",
+        "pt": "Gondolin cai, e Idril e Tuor conduzem sobreviventes pela passagem até as Fozes do Sirion",
+        "ru": "Гондолин падает, и Идриль с Туором выводят уцелевших тайным ходом к устьям Сириона",
+        "tr": "Gondolin düşer; Idril ile Tuor, sağ kalanları geçitten Sirion Ağızları'na götürür",
+        "zh": "刚多林陷落，伊缀尔与图奥带领幸存者穿过密道，前往西瑞安河口"
+      }
+    },
+    {
+      "when": "FA 525",
+      "text": {
+        "en": "Idril sails into the West with Tuor, who has grown old",
+        "de": "Idril segelt mit dem alt gewordenen Tuor in den Westen",
+        "es": "Idril zarpa hacia el Oeste con Tuor, que ya ha envejecido",
+        "fr": "Idril fait voile vers l'Ouest avec Tuor, qui a vieilli",
+        "it": "Idril salpa verso l'Ovest con Tuor, ormai invecchiato",
+        "ja": "イドリルが、年老いたトゥオルとともに西方へ船出する",
+        "ko": "이드릴이 노년에 접어든 투오르와 함께 배를 타고 서녘으로 떠난다",
+        "pt": "Idril navega para o Oeste com Tuor, já envelhecido",
+        "ru": "Идриль уплывает на Запад вместе с состарившимся Туором",
+        "tr": "Idril, yaşlanan Tuor'la birlikte Batı'ya yelken açar",
+        "zh": "伊缀尔与年事已高的图奥一同扬帆驶入西方"
+      }
+    }
+  ]
+}

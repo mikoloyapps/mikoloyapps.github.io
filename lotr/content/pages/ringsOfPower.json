@@ -1,0 +1,243 @@
+{
+  "sentence": {
+    "en": "Elven-smiths forged the Rings of Power to hold back time; Sauron, who had taught them the craft, secretly made one more to rule all the others.",
+    "de": "Elbenschmiede schufen die Ringe der Macht, um die Zeit aufzuhalten; Sauron, ihr Lehrmeister in dieser Kunst, schmiedete heimlich noch einen, der alle anderen beherrschen sollte.",
+    "es": "Los herreros elfos forjaron los Anillos de Poder para contener el paso del tiempo; Sauron, que les había enseñado el oficio, hizo en secreto uno más para gobernar a todos los demás.",
+    "fr": "Les forgerons elfes créèrent les Anneaux de Pouvoir pour retenir le temps ; Sauron, qui leur avait enseigné cet art, en forgea un de plus en secret, pour gouverner tous les autres.",
+    "it": "I fabbri elfici forgiarono gli Anelli del Potere per frenare il tempo; Sauron, che aveva insegnato loro l'arte, ne creò in segreto un altro per dominarli tutti.",
+    "ja": "エルフの金銀細工師たちは、時の流れを押しとどめようと力の指輪を鍛えた。だが彼らに技を授けたサウロンは、ほかのすべてを統べるもう一つの指輪をひそかに作り上げていた。",
+    "ko": "요정 장인들은 시간을 붙들어 두려고 힘의 반지를 만들었으나, 그 기술을 가르친 사우론은 나머지 모두를 지배할 반지 하나를 몰래 더 만들었다.",
+    "pt": "Os ferreiros élficos forjaram os Anéis de Poder para deter o tempo; Sauron, que lhes ensinara o ofício, fez em segredo mais um, para governar todos os outros.",
+    "ru": "Эльфийские кузнецы выковали Кольца власти, чтобы удержать время, но Саурон, обучивший их этому искусству, тайно создал ещё одно — чтобы править всеми остальными.",
+    "tr": "Elf Demircileri, Güç Yüzükleri'ni zamanın akışını dizginlemek için dövdü; onlara bu sanatı öğreten Sauron ise gizlice bir tane daha yaptı: hepsine hükmedecek olanı.",
+    "zh": "精灵工匠铸造力量之戒，为的是挽住时光；曾向他们传授这门技艺的索隆，却暗中另铸一枚，以统御其余所有戒指。"
+  },
+  "facts": [
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Celebrimbor's smiths, the One by Sauron",
+        "de": "Celebrimbors Schmiede; Sauron (der Eine)",
+        "es": "Herreros de Celebrimbor y Sauron (Único)",
+        "fr": "Forge de Celebrimbor ; Sauron (l'Unique)",
+        "it": "Fabbri di Celebrimbor; Sauron per l'Uno",
+        "ja": "ケレブリンボールら、一つの指輪はサウロン",
+        "ko": "켈레브림보르의 장인, 사우론(유일자)",
+        "pt": "Ferreiros de Celebrimbor; Sauron (Único)",
+        "ru": "Кузнецы Келебримбора, Единое — Саурон",
+        "tr": "Celebrimbor'un demircileri; Sauron (Tek)",
+        "zh": "凯勒布林博的工匠；至尊戒为索隆所铸"
+      },
+      "wiki": "celebrimbor"
+    },
+    {
+      "label": "size",
+      "text": {
+        "en": "Twenty: three, seven, nine and one",
+        "de": "Zwanzig: drei, sieben, neun und einer",
+        "es": "Veinte: tres, siete, nueve y uno",
+        "fr": "Vingt : trois, sept, neuf et un",
+        "it": "Venti: tre, sette, nove e uno",
+        "ja": "二十（三つ、七つ、九つ、一つ）",
+        "ko": "스무 개(셋·일곱·아홉·하나)",
+        "pt": "Vinte: três, sete, nove e um",
+        "ru": "Двадцать: три, семь, девять и одно",
+        "tr": "Yirmi: üç, yedi, dokuz ve bir",
+        "zh": "共二十枚：三、七、九、一"
+      }
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Slowing decay, preserving what is loved",
+        "de": "Verfall hemmen, Geliebtes bewahren",
+        "es": "Frenar el declive, preservar lo amado",
+        "fr": "Freiner le déclin, garder ce qu'on aime",
+        "it": "Frenare il declino, serbare le cose care",
+        "ja": "衰えを遅らせ、愛するものを保つこと",
+        "ko": "쇠락을 늦추고 아끼는 것을 보존함",
+        "pt": "Frear o declínio, preservar o que se ama",
+        "ru": "Замедляют увядание, хранят любимое",
+        "tr": "Çürümeyi yavaşlatma, sevileni koruma",
+        "zh": "延缓衰朽，留存所爱之物"
+      }
+    },
+    {
+      "label": "made",
+      "text": {
+        "en": "About SA 1500 to 1600",
+        "de": "Etwa 1500–1600 Z. Z.",
+        "es": "Hacia 1500-1600 S. E.",
+        "fr": "Vers S.A. 1500-1600",
+        "it": "Tra il 1500 e il 1600 S.E. circa",
+        "ja": "第二紀1500年頃～1600年頃",
+        "ko": "제2시대 1500~1600년경",
+        "pt": "Por volta de 1500–1600 S.E.",
+        "ru": "Около 1500–1600 гг. В. Э.",
+        "tr": "Yaklaşık İ.Ç. 1500-1600",
+        "zh": "约第二纪元1500年—1600年"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Powerless once the One melted, TA 3019",
+        "de": "Machtlos mit Ende des Einen, 3019 D. Z.",
+        "es": "Sin poder, fundido el Único (3019 T. E.)",
+        "fr": "Inertes dès l'Unique fondu (T.A. 3019)",
+        "it": "Spenti con la fine dell'Uno, 3019 T.E.",
+        "ja": "第三紀3019年、一つの指輪が溶け無力に",
+        "ko": "제3시대 3019년 유일자 녹자 실효",
+        "pt": "Sem poder após o fim do Único, 3019 T.E.",
+        "ru": "Угасли с гибелью Единого, 3019 г. Т. Э.",
+        "tr": "Tek Olan eriyince güçsüz (Ü.Ç. 3019)",
+        "zh": "第三纪元3019年至尊戒熔毁后失效"
+      },
+      "wiki": "oneRing"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Sauron comes to the smiths of Eregion in a fair disguise and teaches them his craft",
+        "de": "Getarnt in schöner Gestalt kommt Sauron zu den Schmieden von Eregion und lehrt sie seine Kunst",
+        "es": "Sauron se presenta ante los herreros de Eregion bajo una hermosa apariencia y les enseña su arte",
+        "fr": "Sous une belle apparence, Sauron vient trouver les forgerons d'Eregion et leur enseigne son art",
+        "it": "Sauron si presenta ai fabbri dell'Eregion sotto belle sembianze e insegna loro la sua arte",
+        "ja": "サウロンが麗しい姿に身をやつしてエレギオンの細工師たちを訪れ、その技を伝授する",
+        "ko": "사우론이 아름다운 모습으로 꾸미고 에레기온의 장인들을 찾아와 기술을 가르친다",
+        "pt": "Sauron chega aos ferreiros de Eregion sob um belo disfarce e lhes ensina sua arte",
+        "ru": "Саурон в прекрасном обличье приходит к кузнецам Эрегиона и обучает их своему искусству",
+        "tr": "Sauron güzel bir surete bürünüp Eregion demircilerine gelir ve onlara zanaatını öğretir",
+        "zh": "索隆以俊美的伪装来到埃瑞吉安，向当地工匠传授技艺"
+      }
+    },
+    {
+      "text": {
+        "en": "Celebrimbor forges the Three alone, and Sauron never touches them",
+        "de": "Celebrimbor schmiedet die Drei allein, und Sauron berührt sie nie",
+        "es": "Celebrimbor forja a solas los Tres, y Sauron nunca llega a tocarlos",
+        "fr": "Celebrimbor forge seul les Trois, et jamais Sauron ne les touche",
+        "it": "Celebrimbor forgia da solo i Tre, e Sauron non li tocca mai",
+        "ja": "ケレブリンボールが独力で三つの指輪を鍛え、サウロンはついにこれに触れることがない",
+        "ko": "켈레브림보르가 홀로 세 반지를 만들고, 사우론의 손은 한 번도 닿지 않는다",
+        "pt": "Celebrimbor forja os Três sozinho, e Sauron jamais os toca",
+        "ru": "Келебримбор в одиночку выковывает Три кольца, и Саурон к ним ни разу не прикасается",
+        "tr": "Celebrimbor Üçleri tek başına döver; Sauron onlara hiç el sürmez",
+        "zh": "凯勒布林博独自铸成三戒，索隆从未碰过它们"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron puts on the One in Mount Doom, and the Elves sense him and pull off their rings",
+        "de": "Sauron steckt im Schicksalsberg den Einen an; die Elben spüren ihn und ziehen ihre Ringe ab",
+        "es": "Sauron se pone el Único en el Monte del Destino, y los Elfos lo perciben y se quitan los anillos",
+        "fr": "Dans la Montagne du Destin, Sauron passe l'Unique au doigt ; les Elfes le perçoivent et ôtent leurs anneaux",
+        "it": "Nel Monte Fato Sauron s'infila l'Uno: gli Elfi si accorgono di lui e si sfilano gli anelli",
+        "ja": "サウロンが滅びの山で一つの指輪をはめ、エルフはその存在を感じ取って自らの指輪を外す",
+        "ko": "사우론이 운명의 산에서 유일자를 끼자, 요정들이 그를 알아채고 반지를 빼낸다",
+        "pt": "Na Montanha da Perdição, Sauron põe o Único no dedo; os elfos o percebem e tiram seus anéis",
+        "ru": "Саурон надевает Единое Кольцо в недрах Роковой горы, и эльфы, почуяв его, снимают свои кольца",
+        "tr": "Sauron Hüküm Dağı'nda Tek Olan'ı takar; onu sezen elfler yüzüklerini çıkarır",
+        "zh": "索隆在末日山戴上至尊戒，精灵察觉到他，纷纷摘下自己的戒指"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Eregion falls, and Celebrimbor dies without telling Sauron where the Three are hidden",
+        "de": "Eregion fällt, und Celebrimbor stirbt, ohne Sauron das Versteck der Drei zu verraten",
+        "es": "Cae Eregion, y Celebrimbor muere sin revelar a Sauron dónde están ocultos los Tres",
+        "fr": "L'Eregion tombe, et Celebrimbor meurt sans révéler à Sauron où sont cachés les Trois",
+        "it": "L'Eregion cade e Celebrimbor muore senza rivelare a Sauron dove sono nascosti i Tre",
+        "ja": "エレギオンが陥落し、ケレブリンボールは三つの指輪の隠し場所をサウロンに明かさぬまま死ぬ",
+        "ko": "에레기온이 함락되고, 켈레브림보르는 세 반지를 숨긴 곳을 사우론에게 말하지 않은 채 죽는다",
+        "pt": "Eregion cai, e Celebrimbor morre sem revelar a Sauron onde estão escondidos os Três",
+        "ru": "Эрегион гибнет, а Келебримбор умирает, не выдав Саурону, где спрятаны Три кольца",
+        "tr": "Eregion düşer; Celebrimbor, Üçlerin nerede saklı olduğunu Sauron'a söylemeden ölür",
+        "zh": "埃瑞吉安陷落，凯勒布林博至死没有向索隆吐露三戒藏在何处"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron hands the captured rings to lords of Dwarves and Men, and the Men fade into the Nazgûl",
+        "de": "Sauron gibt die erbeuteten Ringe Zwergen- und Menschenfürsten; die Menschen schwinden und werden zu Nazgûl",
+        "es": "Sauron da los anillos capturados a señores enanos y humanos; los Hombres se desvanecen hasta volverse Nazgûl",
+        "fr": "Sauron remet à des seigneurs nains et humains les anneaux saisis ; les Hommes s'effacent et deviennent Nazgûl",
+        "it": "Sauron dona a signori dei Nani e degli Uomini gli anelli predati, e gli Uomini svaniscono e diventano Nazgûl",
+        "ja": "サウロンが奪った指輪をドワーフと人間の領主たちに与え、人間たちは姿が薄れてナズグルと化す",
+        "ko": "사우론이 빼앗은 반지를 난쟁이와 인간 군주들에게 나눠 주고, 인간들은 스러져 나즈굴이 된다",
+        "pt": "Sauron entrega os anéis tomados a senhores de anões e homens, e os homens definham até se tornarem os Nazgûl",
+        "ru": "Саурон раздаёт захваченные кольца вождям гномов и людей, и люди, истаяв, становятся назгулами",
+        "tr": "Sauron ele geçirdiği yüzükleri cüce ve insan beylerine dağıtır; insanlar solup Nazgûl'e dönüşür",
+        "zh": "索隆把夺来的戒指分给矮人与人类的首领，那些人类渐渐隐没，沦为那兹古尔"
+      }
+    },
+    {
+      "when": "TA 2845",
+      "text": {
+        "en": "Sauron captures the Dwarf-king Thráin and takes the last of the Seven still in Dwarvish hands",
+        "de": "Sauron nimmt den Zwergenkönig Thráin gefangen und raubt den letzten der Sieben, der noch in Zwergenhand ist",
+        "es": "Sauron captura al rey enano Thráin y le arrebata el último de los Siete que quedaba en manos enanas",
+        "fr": "Sauron capture le roi nain Thráin et lui prend le dernier des Sept que les Nains détiennent encore",
+        "it": "Sauron cattura il re dei Nani Thráin e gli strappa l'ultimo dei Sette ancora in possesso del suo popolo",
+        "ja": "サウロンがドワーフ王スラインを捕らえ、七つの指輪のうちドワーフの手に残る最後の一つを奪う",
+        "ko": "사우론이 난쟁이 왕 스라인을 붙잡아, 난쟁이 손에 남은 일곱 반지 중 마지막 하나를 빼앗는다",
+        "pt": "Sauron captura o rei anão Thráin e toma o último dos Sete que ainda restava em mãos de anões",
+        "ru": "Саурон берёт в плен короля гномов Траина и отнимает последнее из Семи колец, ещё остававшееся у гномов",
+        "tr": "Sauron, cüce kralı Thráin'i tutsak eder ve Yedilerden cücelerin elinde kalan son yüzüğü alır",
+        "zh": "索隆俘获矮人王瑟莱因，夺走七戒中最后一枚仍在矮人手中的戒指"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The One melts in Mount Doom, and the power of all the other rings ends with it",
+        "de": "Der Eine schmilzt im Schicksalsberg, und mit ihm erlischt die Macht aller anderen Ringe",
+        "es": "El Único se funde en el Monte del Destino, y con él se extingue el poder de todos los demás anillos",
+        "fr": "L'Unique fond dans la Montagne du Destin, et avec lui s'éteint le pouvoir de tous les autres anneaux",
+        "it": "L'Uno si fonde nel Monte Fato e con esso si spegne il potere di tutti gli altri anelli",
+        "ja": "一つの指輪が滅びの山で溶け、ほかのすべての指輪の力も共に尽きる",
+        "ko": "유일자가 운명의 산에서 녹아 없어지고, 다른 모든 반지의 힘도 함께 사라진다",
+        "pt": "O Único derrete na Montanha da Perdição, e com ele se extingue o poder de todos os outros anéis",
+        "ru": "Единое Кольцо плавится в Роковой горе, и вместе с ним иссякает сила всех остальных колец",
+        "tr": "Tek Olan Hüküm Dağı'nda erir ve öteki bütün yüzüklerin gücü de onunla birlikte son bulur",
+        "zh": "至尊戒在末日山中熔毁，其余所有戒指的力量也随之终结"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Elrond, Galadriel and Gandalf sail into the West, wearing the Three openly at last",
+        "de": "Elrond, Galadriel und Gandalf segeln in den Westen und tragen die Drei endlich offen",
+        "es": "Elrond, Galadriel y Gandalf zarpan hacia el Oeste, llevando al fin los Tres a la vista de todos",
+        "fr": "Elrond, Galadriel et Gandalf font voile vers l'Ouest, portant enfin les Trois au grand jour",
+        "it": "Elrond, Galadriel e Gandalf salpano per l'Ovest e portano finalmente i Tre allo scoperto",
+        "ja": "エルロンド、ガラドリエル、ガンダルフが、ついに三つの指輪を隠さず指にはめ、西方へ船出する",
+        "ko": "엘론드, 갈라드리엘, 간달프가 마침내 세 반지를 드러내어 끼고 배를 타고 서녘으로 떠난다",
+        "pt": "Elrond, Galadriel e Gandalf partem de navio para o Oeste, enfim usando os Três à vista de todos",
+        "ru": "Элронд, Галадриэль и Гэндальф уплывают на Запад, наконец-то открыто надев Три кольца",
+        "tr": "Üç Yüzük'ü nihayet açıkça takan Elrond, Galadriel ve Gandalf, Batı'ya yelken açar",
+        "zh": "埃尔隆德、加拉德瑞尔和甘道夫渡海前往西方，三戒终于公开戴在他们手上"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Frodo at Bag End, reciting an old verse",
+        "de": "zu Frodo in Beutelsend, beim Aufsagen eines alten Verses",
+        "es": "a Frodo en Bolsón Cerrado, recitando unos antiguos versos",
+        "fr": "à Frodon, à Cul-de-Sac, en récitant de vieux vers",
+        "it": "a Frodo, a Casa Baggins, recitando antichi versi",
+        "ja": "袋小路屋敷でフロドに、古い詩を唱えて",
+        "ko": "골목쟁이집에서 프로도에게, 옛 시를 읊으며",
+        "pt": "a Frodo, em Bolsão, recitando uns versos antigos",
+        "ru": "Фродо в Бэг-Энде, читая старинные стихи",
+        "tr": "Çıkın Çıkmazı'nda Frodo'ya, eski bir şiiri okurken",
+        "zh": "对弗罗多，于袋底洞，吟诵一首古诗"
+      }
+    }
+  ]
+}

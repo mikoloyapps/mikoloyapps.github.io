@@ -1,4 +1,4 @@
-![](isengard/1.jpg)
+![Isengard arrasada por Saruman, com poços fumegantes em torno de Orthanc (filme)](isengard/1.jpg)
 
 > *"Embora Isengard seja forte e dura, fria como a pedra e nua como o osso"*
 >> \- Os Ents, cantando em sua marcha para a guerra, em As Duas Torres
@@ -75,7 +75,7 @@
 
 <53>O Rei Théoden chegou a cavalo em 5 de março, recém-saído da vitória no Abismo de Helm, e encontrou escombros, água por toda parte e dois hobbits bem alimentados fumando junto ao portão. Saruman falou do alto aos cavaleiros, confiando no feitiço de sua voz. Théoden o rejeitou, e Gandalf lhe quebrou o cajado. Então Gríma Língua de Cobra, antigo espião de Saruman na corte de Théoden, arremessou de uma janela um pesado globo de cristal. Era a palantír, o maior tesouro da torre, jogada fora num acesso de raiva.
 
-![](pippin/1.jpg)
+![Pippin e Merry lado a lado, com suas capas élficas (filme)](pippin/1.jpg)
 
 #### Merry e Pippin à vontade entre as ruínas (filme)
 

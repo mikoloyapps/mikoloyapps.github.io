@@ -1,4 +1,4 @@
-![](merry/1.jpg)
+![Merry im Helm von Rohan, mit elbischem Mantel und Blattspange (Film)](merry/1.jpg)
 
 > *„Ich möchte nicht auf diese Weise von Euch getrennt werden, Théoden König.“*
 >> \- Merry in Dunharg zu König Théoden, in „Die Rückkehr des Königs“
@@ -82,7 +82,7 @@
 
 <53>Merry heiratete Estella Bolger, Fredegars Schwester, und wurde im Jahr 1432 des Auenland-Kalenders, dreizehn Jahre nach dem Krieg, Herr von Bockland. Auch unter die Gelehrten ging er. Er schrieb die „Kräuterkunde des Auenlandes“, die von der Geschichte des Pfeifenkrauts handelt, von ebenjenem Thema also, das er Théoden einst zu erläutern begonnen hatte, und erforschte Kalender und die Verwandtschaft zwischen alten Wörtern des Auenlandes und der Sprache von Rohan. Jedes Jahr am 2. November wurde in Bockland bei Sonnenuntergang sein Horn geblasen, und darauf folgten Freudenfeuer und Festessen.
 
-![](gondor/1.jpg)
+![Die weißen Mauern und Türme von Minas Tirith über den Pelennor-Feldern (Film)](gondor/1.jpg)
 
 #### Minas Tirith, wo Merry und Pippin ihre letzte Ruhestätte fanden
 

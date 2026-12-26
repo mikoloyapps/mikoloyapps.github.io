@@ -1,4 +1,4 @@
-![](aegnor/1.jpg)
+![Aegnor, Finarfins Sohn, in graublauem Umhang vor einem dunklen Wald](aegnor/1.jpg)
 
 <53>**Aegnor** war ein Noldor-Elb, der dritte Sohn Finarfins, der ältere Bruder Galadriels, der jüngere Bruder von Finrod Felagund und Angrod und im Ersten Zeitalter der Herr der Noldor von Dorthonion.
 

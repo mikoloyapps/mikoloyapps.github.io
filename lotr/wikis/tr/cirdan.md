@@ -1,4 +1,4 @@
-![](cirdan/1.jpg)
+![Gemi Yapımcısı Círdan, gemi halatları arasında Deniz'in ötesini gösterirken](cirdan/1.jpg)
 
 <53>**Círdan** (Nowë ve Gemi Yapımcısı Círdan olarak da bilinir), Sindar'ın en yüce ve en soylularından biriydi; Birinci Çağ'da Falathrim'in Efendisi, İkinci, Üçüncü ve Dördüncü Çağ boyunca da Gri Limanlar'ın Efendisi oldu. Elflerin en bilgelerinden ve en ileri görüşlülerinden biriydi; İkinci Çağ'a gelindiğinde Orta Dünya'nın bilinen en yaşlı elfiydi ve o çağ boyunca da, Dördüncü Çağ'a girildiğinde de öyle kaldı. Üç Yüzük'ten biri olan Narya'yı ona Gil-galad armağan etti; Círdan yüzüğü Gandalf'a teslim edene dek sakladı. Orta Dünya'dan ayrılan son elflerden biriydi; Kral Elessar'ın Dördüncü Çağ'ın 120 yılındaki ölümünden sonra, ne kadar süre geçtiği bilinmeyen bir zamanda Batı'ya yelken açtı.
 

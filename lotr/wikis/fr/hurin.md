@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![Húrin sur le siège de pierre du Thangorodrim, captif de Morgoth](turinTurambar/2.jpg)
 
 > *« Aurë entuluva ! Le jour reviendra ! »*
 >> \- Húrin, aux Trolls de Gothmog pendant la Bataille des Larmes Innombrables, dans Le Silmarillion

@@ -1,4 +1,4 @@
-![](shelob/1.jpg)
+![Shelob looms behind Frodo at the rocks of Cirith Ungol (film)](shelob/1.jpg)
 
 > *"she served none but herself, drinking the blood of Elves and Men"*
 >> \- The narrator, describing Shelob, in The Two Towers

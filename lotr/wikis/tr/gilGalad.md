@@ -1,4 +1,4 @@
-![](gilGalad/1.jpg)
+![Altın rengi giysileri ve mızrağı Aeglos'la Yüce Kral Gil-galad (dizi)](gilGalad/1.jpg)
 
 <53>**Gil-galad** (doğum adıyla Artanáro), bir Noldorin elfi ve Orodreth'in oğluydu. Noldor'un Orta Dünya'daki son Yüce Kralı'ydı ve Batı Elflerinin Yüce Kralı, Eldar'ın Kralı, Lindon Kralı, Yüce Elflerin Efendisi ve Eriador Efendisi gibi birçok unvan taşıyordu.
 

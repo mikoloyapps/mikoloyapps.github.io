@@ -1,4 +1,4 @@
-![](gimli/1.jpg)
+![Gimli, hijo de Glóin, con su yelmo y su barba pelirroja trenzada (película)](gimli/1.jpg)
 
 > *"Desleal es aquel que se despide cuando el camino se oscurece."*
 >> \- Gimli, a Elrond en Rivendel, en La Comunidad del Anillo
@@ -74,7 +74,7 @@
 
 ## **Después de la guerra**
 
-![](gondor/12.jpg)
+![Gandalf cruza los campos hacia Minas Tirith a lomos de Sombragrís (película)](gondor/12.jpg)
 
 #### Minas Tirith, cuya puerta reconstruyó más tarde el pueblo de Gimli (película)
 

@@ -1,4 +1,4 @@
-![](gondolin/1.jpg)
+![As muralhas brancas de Gondolin diante das Montanhas Circundantes](gondolin/1.jpg)
 
 > *"Não ames em demasia a obra de tuas mãos..."*
 >> \- Ulmo, a Turgon, antes que este deixe Nevrast, em O Silmarillion

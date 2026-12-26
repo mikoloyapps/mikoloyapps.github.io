@@ -1,0 +1,244 @@
+{
+  "sentence": {
+    "en": "The Silvan Elves gave up the Great Journey at the Misty Mountains and stayed in the forests, where Elves of other kindreds later came to rule them.",
+    "de": "Die Waldelben gaben die Große Wanderung am Nebelgebirge auf und blieben in den Wäldern, wo später Elben aus anderen Stämmen die Herrschaft über sie erlangten.",
+    "es": "Los Elfos Silvanos abandonaron el Gran Viaje ante las Montañas Nubladas y se quedaron en los bosques, donde más tarde llegaron a gobernarlos elfos de otros linajes.",
+    "fr": "Les Elfes Sylvains renoncèrent au Grand Voyage devant les Monts Brumeux et restèrent dans les forêts, où des Elfes d'autres lignées vinrent plus tard les gouverner.",
+    "it": "Gli Elfi Silvani rinunciarono al Grande Viaggio davanti alle Montagne Nebbiose e rimasero nelle foreste, dove in seguito Elfi di altre stirpi vennero a governarli.",
+    "ja": "シルヴァン・エルフは霧ふり山脈で大いなる旅を断念して森にとどまり、のちにはその地で他の氏族のエルフに治められるようになった。",
+    "ko": "숲요정은 안개산맥에서 대장정을 포기하고 숲에 남은 요정들로, 훗날 다른 갈래의 요정들이 와서 이들을 다스리게 되었다.",
+    "pt": "Os elfos silvestres abandonaram a Grande Viagem nas Montanhas Sombrias e ficaram nas florestas, onde elfos de outras linhagens mais tarde vieram a governá-los.",
+    "ru": "Лесные эльфы прервали Великое странствие у Мглистых гор и остались в лесах, где позже ими стали править эльфы из других племён.",
+    "tr": "Silvan Elfleri, Büyük Yolculuk'tan Dumanlı Dağlar'da vazgeçip ormanlarda kaldı; sonradan başka soylardan elfler gelip onlara hükmetti.",
+    "zh": "西尔凡精灵在迷雾山脉前放弃了伟大旅程，留居森林；后来，其他宗族的精灵来到这里，成为他们的统治者。"
+  },
+  "facts": [
+    {
+      "label": "home",
+      "text": {
+        "en": "Lothlórien and the Woodland Realm",
+        "de": "Lothlórien und das Waldlandreich",
+        "es": "Lothlórien y el Reino del Bosque",
+        "fr": "Lothlórien et le Royaume Sylvestre",
+        "it": "Lothlórien e il Reame Boscoso",
+        "ja": "ロスロリアンと森の王国",
+        "ko": "로스로리엔과 숲속왕국",
+        "pt": "Lothlórien e o Reino da Floresta",
+        "ru": "Лотлориэн и Лесное королевство",
+        "tr": "Lothlórien ve Orman Diyarı",
+        "zh": "洛丝罗瑞恩与林地王国"
+      },
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Nandor who stayed east of the mountains",
+        "de": "Nandor, die östlich des Gebirges blieben",
+        "es": "Nandor que no cruzaron las montañas",
+        "fr": "Nandor restés à l'est des montagnes",
+        "it": "Nandor rimasti a est delle montagne",
+        "ja": "山脈の東にとどまったナンドール",
+        "ko": "안개산맥 동쪽에 남은 난도르",
+        "pt": "Nandor que ficaram a leste das montanhas",
+        "ru": "Нандор, оставшиеся к востоку от гор",
+        "tr": "Dağların doğusunda kalan Nandor",
+        "zh": "留在山脉以东的南多族"
+      },
+      "wiki": "nandor"
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Sindar such as Thranduil and Amroth",
+        "de": "Sindar wie Thranduil und Amroth",
+        "es": "Sindar como Thranduil y Amroth",
+        "fr": "Sindar, dont Thranduil et Amroth",
+        "it": "Sindar come Thranduil e Amroth",
+        "ja": "スランドゥイル、アムロスらシンダール",
+        "ko": "스란두일, 암로스 등 신다르",
+        "pt": "Sindar como Thranduil e Amroth",
+        "ru": "Синдар, например Трандуил и Амрот",
+        "tr": "Thranduil ve Amroth gibi Sindar",
+        "zh": "瑟兰杜伊、阿姆洛斯等辛达族"
+      },
+      "wiki": "sindar"
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Silvan, later Sindarin",
+        "de": "Waldelbisch, später Sindarin",
+        "es": "Silvano, más tarde sindarin",
+        "fr": "Sylvain, puis sindarin",
+        "it": "Silvano, poi Sindarin",
+        "ja": "シルヴァン語、のちにシンダール語",
+        "ko": "숲요정어, 이후 신다린",
+        "pt": "Silvestre, depois sindarin",
+        "ru": "Лесное наречие, позже синдарин",
+        "tr": "Silvan, sonraları Sindarin",
+        "zh": "西尔凡语，后为辛达语"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Wood-elves, Tawarwaith",
+        "de": "Waldelben, Tawarwaith",
+        "es": "Elfos del Bosque, Tawarwaith",
+        "fr": "Elfes des Bois, Tawarwaith",
+        "it": "Elfi dei Boschi, Tawarwaith",
+        "ja": "森のエルフ、タワルワイス",
+        "ko": "숲요정, 타와르와이스",
+        "pt": "Elfos da floresta, Tawarwaith",
+        "ru": "Лесные эльфы, таварвайт",
+        "tr": "Orman Elfleri, Tawarwaith",
+        "zh": "森林精灵、陶瓦怀斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Lenwë's followers abandon the Great Journey and stay east of the Misty Mountains",
+        "de": "Lenwes Gefolgsleute brechen die Große Wanderung ab und bleiben östlich des Nebelgebirges",
+        "es": "Los seguidores de Lenwë abandonan el Gran Viaje y se quedan al este de las Montañas Nubladas",
+        "fr": "Les suivants de Lenwë abandonnent le Grand Voyage et restent à l'est des Monts Brumeux",
+        "it": "Il seguito di Lenwë abbandona il Grande Viaggio e resta a est delle Montagne Nebbiose",
+        "ja": "レンウェに従う者たちが大いなる旅を捨て、霧ふり山脈の東にとどまる",
+        "ko": "렌웨를 따르는 무리가 대장정을 포기하고 안개산맥 동쪽에 남는다",
+        "pt": "Os seguidores de Lenwë abandonam a Grande Viagem e ficam a leste das Montanhas Sombrias",
+        "ru": "Спутники Ленвэ прерывают Великое странствие и остаются к востоку от Мглистых гор",
+        "tr": "Lenwë'nin peşinden gidenler Büyük Yolculuk'u bırakır ve Dumanlı Dağlar'ın doğusunda kalır",
+        "zh": "兰威的追随者放弃伟大旅程，留在迷雾山脉以东"
+      }
+    },
+    {
+      "text": {
+        "en": "Sindar refugees from ruined Beleriand join the Silvan Elves and soon rule many of them",
+        "de": "Sindar fliehen aus dem zerstörten Beleriand zu den Waldelben und herrschen bald über viele von ihnen",
+        "es": "Refugiados Sindar de la arruinada Beleriand se unen a los Elfos Silvanos y pronto gobiernan a muchos de ellos",
+        "fr": "Des Sindar fuyant le Beleriand ravagé rejoignent les Elfes Sylvains et en gouvernent bientôt beaucoup",
+        "it": "Profughi Sindar dal Beleriand in rovina si uniscono agli Elfi Silvani e presto ne governano molti",
+        "ja": "荒廃したベレリアンドを逃れたシンダールがシルヴァン・エルフに加わり、やがてその多くを治める",
+        "ko": "폐허가 된 벨레리안드에서 온 신다르 난민이 숲요정에 합류해 곧 그들 다수를 다스린다",
+        "pt": "Refugiados Sindar da Beleriand em ruínas juntam-se aos elfos silvestres e logo governam muitos deles",
+        "ru": "Синдар, бежавшие из разорённого Белерианда, присоединяются к лесным эльфам и вскоре правят многими из них",
+        "tr": "Yıkılan Beleriand'dan kaçan Sindar, Silvan Elflerine katılır ve çok geçmeden birçoğuna hükmeder",
+        "zh": "辛达族难民离开沦为废墟的贝烈瑞安德，加入西尔凡精灵，不久便统治了其中许多人"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Ñoldor fleeing the destruction of Eregion reach Lórien through Khazad-dûm",
+        "de": "Noldor, die vor der Zerstörung Eregions fliehen, gelangen durch Khazad-dûm nach Lórien",
+        "es": "Noldor huidos de la destrucción de Eregion llegan a Lórien a través de Khazad-dûm",
+        "fr": "Des Noldor fuyant la destruction de l'Eregion gagnent la Lórien par Khazad-dûm",
+        "it": "Noldor in fuga dalla distruzione dell'Eregion raggiungono Lórien attraverso Khazad-dûm",
+        "ja": "エレギオンの滅亡を逃れたノルドールが、カザド＝ドゥムを抜けてロリアンに至る",
+        "ko": "에레기온의 파멸을 피해 달아난 놀도르가 크하잣둠을 지나 로리엔에 이른다",
+        "pt": "Noldor em fuga da destruição de Eregion chegam a Lórien por Khazad-dûm",
+        "ru": "Нолдор, бежавшие из гибнущего Эрегиона, приходят в Лориэн через Кхазад-дум",
+        "tr": "Eregion'un yıkımından kaçan Noldor, Khazad-dûm'dan geçerek Lórien'e ulaşır",
+        "zh": "埃瑞吉安毁灭，出逃的诺多族穿过卡扎督姆，抵达罗瑞恩"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "King Amdír of Lórien is killed in the Battle of Dagorlad, and his son Amroth succeeds him",
+        "de": "König Amdír von Lórien fällt in der Schlacht auf der Dagorlad, und sein Sohn Amroth folgt ihm nach",
+        "es": "El rey Amdír de Lórien muere en la Batalla de Dagorlad y su hijo Amroth lo sucede",
+        "fr": "Le roi Amdír de Lórien est tué à la Bataille de Dagorlad, et son fils Amroth lui succède",
+        "it": "Re Amdír di Lórien cade nella Battaglia di Dagorlad, e gli succede il figlio Amroth",
+        "ja": "ロリアンの王アムディーアがダゴルラドの合戦で討ち死にし、息子アムロスが跡を継ぐ",
+        "ko": "로리엔의 암디르 왕이 다고를라드 전투에서 전사하고 아들 암로스가 왕위를 잇는다",
+        "pt": "O Rei Amdír de Lórien é morto na Batalha de Dagorlad, e seu filho Amroth o sucede",
+        "ru": "Король Лориэна Амдир гибнет в Битве на Дагорладе, и ему наследует его сын Амрот",
+        "tr": "Lórien Kralı Amdír, Dagorlad Savaşı'nda öldürülür, yerine oğlu Amroth geçer",
+        "zh": "罗瑞恩之王阿姆迪尔在达戈拉德之战中阵亡，其子阿姆洛斯继位"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron's shadow falls on Greenwood the Great, and Men begin to call it Mirkwood",
+        "de": "Saurons Schatten fällt auf den Großen Grünwald, und die Menschen beginnen, ihn Düsterwald zu nennen",
+        "es": "La sombra de Sauron cae sobre el Gran Bosque Verde, y los Hombres empiezan a llamarlo Bosque Negro",
+        "fr": "L'ombre de Sauron s'étend sur Vert-Bois-le-Grand, que les Hommes commencent à nommer Forêt Noire",
+        "it": "L'Ombra di Sauron cala su Boscoverde il Grande, e gli Uomini cominciano a chiamarlo Bosco Atro",
+        "ja": "サウロンの影が緑森大森林を覆い、人間がそこを闇の森と呼び始める",
+        "ko": "사우론의 그림자가 초록큰숲에 드리우고, 인간들이 그곳을 어둠숲이라 부르기 시작한다",
+        "pt": "A sombra de Sauron cai sobre a Grande Floresta Verde, e os homens passam a chamá-la de Floresta das Trevas",
+        "ru": "Тень Саурона ложится на Великое Зеленолесье, и люди начинают звать его Лихолесьем",
+        "tr": "Sauron'un gölgesi Büyük Yeşilorman'ın üzerine düşer, insanlar oraya Kuyutorman demeye başlar",
+        "zh": "索隆的魔影笼罩大绿林，人类开始称它为黑森林"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "King Amroth is lost at sea, and Galadriel and Celeborn become Lady and Lord of Lórien",
+        "de": "König Amroth kommt auf See um, und Galadriel und Celeborn werden Herrin und Herr von Lórien",
+        "es": "El rey Amroth se pierde en el mar, y Galadriel y Celeborn pasan a ser la Dama y el Señor de Lórien",
+        "fr": "Le roi Amroth se perd en mer, et Galadriel et Celeborn deviennent Dame et Seigneur de Lórien",
+        "it": "Re Amroth si perde in mare, e Galadriel e Celeborn diventano Signora e Signore di Lórien",
+        "ja": "アムロス王が海に消え、ガラドリエルとケレボルンがロリアンの奥方と殿になる",
+        "ko": "암로스 왕이 바다에서 실종되고, 갈라드리엘과 켈레보른이 로리엔의 귀부인과 영주가 된다",
+        "pt": "O Rei Amroth se perde no mar, e Galadriel e Celeborn tornam-se a Senhora e o Senhor de Lórien",
+        "ru": "Король Амрот гибнет в море, а Галадриэль и Келеборн становятся Владычицей и Владыкой Лориэна",
+        "tr": "Kral Amroth denizde kaybolur, Galadriel ile Celeborn Lórien'in Hanımı ve Beyi olur",
+        "zh": "阿姆洛斯王消失于大海，加拉德瑞尔与凯勒博恩成为罗瑞恩的夫人与领主"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo Baggins rescues Thorin's Dwarves from the Elves of Mirkwood",
+        "de": "Bilbo Beutlin befreit Thorins Zwerge aus der Gewalt der Elben des Düsterwalds",
+        "es": "Bilbo Bolsón rescata a los enanos de Thorin de manos de los Elfos del Bosque Negro",
+        "fr": "Bilbon Sacquet délivre les Nains de Thorin, captifs des Elfes de la Forêt Noire",
+        "it": "Bilbo Baggins libera i Nani di Thorin dagli Elfi di Bosco Atro",
+        "ja": "ビルボ・バギンズが、トーリン一行のドワーフを闇の森のエルフのもとから救い出す",
+        "ko": "골목쟁이네 빌보가 소린 일행의 난쟁이들을 어둠숲 요정들에게서 구해 낸다",
+        "pt": "Bilbo Bolseiro resgata os anões de Thorin dos elfos da Floresta das Trevas",
+        "ru": "Бильбо Бэггинс вызволяет гномов Торина из плена у эльфов Лихолесья",
+        "tr": "Bilbo Baggins, Thorin'in cücelerini Kuyutorman elflerinin elinden kurtarır",
+        "zh": "比尔博·巴金斯从黑森林的精灵手中救出梭林一行的矮人"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The Elves of the Woodland Realm send a host to the Battle of Five Armies",
+        "de": "Die Elben des Waldlandreichs schicken ein Heer in die Schlacht der Fünf Heere",
+        "es": "Los Elfos del Reino del Bosque envían una hueste a la Batalla de los Cinco Ejércitos",
+        "fr": "Les Elfes du Royaume Sylvestre envoient leurs troupes à la Bataille des Cinq Armées",
+        "it": "Gli Elfi del Reame Boscoso mandano un esercito alla Battaglia delle Cinque Armate",
+        "ja": "森の王国のエルフが五軍の合戦に軍勢を送る",
+        "ko": "숲속왕국의 요정들이 다섯 군대 전투에 군사를 보낸다",
+        "pt": "Os elfos do Reino da Floresta enviam uma hoste à Batalha dos Cinco Exércitos",
+        "ru": "Эльфы Лесного королевства посылают войско на Битву пяти воинств",
+        "tr": "Orman Diyarı'nın elfleri Beş Ordunun Savaşı'na bir ordu gönderir",
+        "zh": "林地王国的精灵派出大军，参加五军之战"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "of the feasting Elves in Mirkwood who have just captured Thorin",
+        "de": "über die tafelnden Elben im Düsterwald, die eben Thorin gefangen genommen haben",
+        "es": "sobre los elfos que festejan en el Bosque Negro y acaban de capturar a Thorin",
+        "fr": "sur les Elfes qui festoient dans la Forêt Noire et viennent de capturer Thorin",
+        "it": "sugli Elfi a banchetto a Bosco Atro che hanno appena catturato Thorin",
+        "ja": "闇の森で宴を開き、トーリンを捕らえたばかりのエルフについて",
+        "ko": "소린을 막 붙잡은, 어둠숲에서 잔치하던 요정들에 대해",
+        "pt": "sobre os elfos em festa na Floresta das Trevas que acabam de capturar Thorin",
+        "ru": "о пирующих в Лихолесье эльфах, которые только что схватили Торина",
+        "tr": "Kuyutorman'da şölen yapan ve Thorin'i yeni yakalamış elfler hakkında",
+        "zh": "谈黑森林中刚刚俘获梭林的宴饮精灵"
+      }
+    }
+  ]
+}

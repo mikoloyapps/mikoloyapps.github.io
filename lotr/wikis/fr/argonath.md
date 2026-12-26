@@ -1,4 +1,4 @@
-![](argonath/1.jpg)
+![Les trois barques de la Communauté approchent de l'Argonath sur l'Anduin (film)](argonath/1.jpg)
 
 > *« Contemplez l'Argonath, les Piliers des Rois ! »*
 >> \- Aragorn, à la Communauté, sur l'Anduin, dans La Communauté de l'Anneau

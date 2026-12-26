@@ -1,4 +1,4 @@
-![](witchKing/1.jpg)
+![Cadı Kral, kanatlı yaratığının sırtında alevli kılıcını kaldırırken (film)](witchKing/1.jpg)
 
 > *"Üzerinde siyah pelerinli, devasa ve tehditkâr bir şekil oturuyordu. Çelikten bir taç takmıştı ama tacın kenarı ile pelerini arasında, gözlerin ölümcül parıltısı dışında görülecek hiçbir şey yoktu: Nazgûllerin Efendisi... şimdi yeniden gelmişti; yıkım getiriyor, umudu umutsuzluğa, zaferi ölüme çeviriyordu. Kocaman, siyah bir gürz savuruyordu."*
 >> \- Kralın Dönüşü
@@ -46,7 +46,7 @@
 
 <53>Artık güçlerine direnen tek yer Arthedain Krallığı'ydı. Cadı Kral'ın orduları Arthedain'i istila etti ve onu yok etmeye çok yaklaştı, ancak Kral Araphor, Lindon ve Ayrıkvadi elflerinin yardımıyla başkent Fornost Erain'i savunmayı ve istilacıları geri püskürtmeyi başardı.
 
-![](witchKing/6.jpg)
+![Cadı Kral alevlerin ortasında, elleri parlayan bir kılıca dayalı](witchKing/6.jpg)
 
 <53>Tedirgin bir barış dönemi başladı, ancak Nazgûllerin ölümsüz Efendisi savaşını yüzlerce yıl boyunca sürdürebilirdi. Cardolan'ın hayatta kalan son Dúnadan'ı Ü.Ç. 1636'da öldükten sonra, o krallığın yeniden doğuşunu engellemek için Höyük Yaylaları'na kötücül ruhları, yani Höyüklü Kişileri gönderdi. Nihayet Ü.Ç. 1974'te, güçleri Fornost Erain'i ele geçirdiğinde Cadı Kral kuzeyde zafere ulaştı. Buranın düşmesiyle birlikte eski Kuzey Krallığı'nın son kalesi de çöktü; Son Kral Arvedui uzak kuzey üzerinden kaçmaya çalışsa da Forochel Buz Körfezi'nde boğuldu ve Arnor krallığının son kalıntıları da silindi.
 

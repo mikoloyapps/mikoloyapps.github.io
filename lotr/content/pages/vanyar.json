@@ -1,0 +1,209 @@
+{
+  "sentence": {
+    "en": "The golden-haired Vanyar were the smallest kindred of the Eldar and the first to set out for Aman; they came back to Middle-earth only once, for the War of Wrath.",
+    "de": "Die goldhaarigen Vanyar waren die kleinste Sippe der Eldar und brachen als Erste nach Aman auf; nach Mittelerde kehrten sie nur ein einziges Mal zurück, zum Krieg des Zorns.",
+    "es": "Los Vanyar, de cabellos dorados, fueron el linaje menos numeroso de los Eldar y el primero en partir hacia Aman; solo volvieron a la Tierra Media una vez, para la Guerra de la Cólera.",
+    "fr": "Les Vanyar aux cheveux d'or, le moins nombreux des peuples des Eldar, partirent les premiers pour Aman ; ils ne revinrent en Terre du Milieu qu'une fois, pour la Guerre de la Colère.",
+    "it": "I Vanyar dai capelli d'oro erano la stirpe meno numerosa degli Eldar e la prima a partire per Aman; nella Terra di Mezzo tornarono una volta sola, per la Guerra d'Ira.",
+    "ja": "金髪のヴァンヤールは、エルダールのうち最も数少なく、真っ先にアマンへ旅立った一族で、中つ国に戻ったのは怒りの戦いのときただ一度きりである。",
+    "ko": "금발의 바냐르는 엘다르 가운데 가장 작은 무리이자 가장 먼저 아만으로 길을 떠난 이들로, 가운데땅에는 분노의 전쟁 때 단 한 번 돌아왔을 뿐이다.",
+    "pt": "Os Vanyar, de cabelos dourados, eram o menor dos clãs dos Eldar e foram os primeiros a partir para Aman; só voltaram à Terra-média uma vez, para a Guerra da Ira.",
+    "ru": "Златовласые ваньяр, самый малочисленный род эльдар, первыми отправились в Аман и лишь однажды вернулись в Средиземье — на Войну Гнева.",
+    "tr": "Altın saçlı Vanyar, Eldar'ın en küçük koluydu ve Aman'a ilk yola çıkan onlardı; Orta Dünya'ya yalnızca bir kez, Gazap Savaşı için döndüler.",
+    "zh": "金发的凡雅族是埃尔达中人数最少的一支，也最先启程前往阿门洲；此后他们只重返中洲一次，为的是愤怒之战。"
+  },
+  "facts": [
+    {
+      "label": "ruler",
+      "wiki": "ingwe"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The slopes of Taniquetil, in Valinor",
+        "de": "Die Hänge des Taniquetil in Valinor",
+        "es": "Las laderas de Taniquetil, en Valinor",
+        "fr": "Les pentes du Taniquetil, en Valinor",
+        "it": "Le pendici del Taniquetil, a Valinor",
+        "ja": "ヴァリノールのタニクウェティルの斜面",
+        "ko": "발리노르 타니퀘틸 산비탈",
+        "pt": "As encostas de Taniquetil, em Valinor",
+        "ru": "Склоны Таникветиля, Валинор",
+        "tr": "Taniquetil'in yamaçları, Valinor",
+        "zh": "维林诺的塔尼魁提尔山坡"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Golden hair and the finest Elven poetry",
+        "de": "Goldenes Haar und schönste Elbendichtung",
+        "es": "Cabello dorado y la mejor poesía élfica",
+        "fr": "Cheveux d'or, poésie elfique sans égale",
+        "it": "Chiome d'oro e la miglior poesia elfica",
+        "ja": "金色の髪とエルフ随一の詩",
+        "ko": "금발과 가장 빼어난 요정 시가",
+        "pt": "Cabelo dourado e a melhor poesia élfica",
+        "ru": "Золотые волосы и лучшая поэзия эльфов",
+        "tr": "Altın saçlar ve en güzel elf şiirleri",
+        "zh": "金发与最优美的精灵诗歌"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Fair-elves, Light-elves, Minyar",
+        "de": "Schöne Elben, Lichtelben, Minyar",
+        "es": "Hermosos Elfos, Elfos de la Luz, Minyar",
+        "fr": "Elfes Blonds ou de la Lumière, Minyar",
+        "it": "Elfi Chiari, Elfi Luminosi, Minyar",
+        "ja": "美しきエルフ、光のエルフ、ミンヤール",
+        "ko": "아름다운 요정, 빛의 요정, 미냐르",
+        "pt": "Elfos belos, elfos claros, Minyar",
+        "ru": "Прекрасные эльфы, светлые эльфы, миньяр",
+        "tr": "Güzel Elfler, Işık Elfleri, Minyar",
+        "zh": "美丽精灵、光明精灵、明雅"
+      }
+    },
+    {
+      "label": "size",
+      "text": {
+        "en": "Fourteen Elves at the beginning",
+        "de": "Vierzehn Elben zu Beginn",
+        "es": "Catorce elfos al principio",
+        "fr": "Quatorze Elfes à l'origine",
+        "it": "Quattordici Elfi all'inizio",
+        "ja": "当初はエルフ14人",
+        "ko": "처음에는 요정 열네 명",
+        "pt": "Catorze elfos no início",
+        "ru": "Вначале — четырнадцать эльфов",
+        "tr": "Başlangıçta on dört elf",
+        "zh": "最初为十四名精灵"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Imin awakes first of all Elves at Cuiviénen and gathers a clan of only fourteen",
+        "de": "Imin erwacht als erster aller Elben bei Cuiviénen und schart eine Sippe von nur vierzehn um sich",
+        "es": "Imin despierta en Cuiviénen antes que ningún otro elfo y reúne un clan de solo catorce",
+        "fr": "Premier de tous les Elfes à s'éveiller à Cuiviénen, Imin réunit un clan de quatorze membres seulement",
+        "it": "Imin si desta a Cuiviénen, primo fra tutti gli Elfi, e raduna un clan di soli quattordici membri",
+        "ja": "イミンが全エルフの中で最初にクイヴィエーネンで目覚め、わずか14人の氏族を集める",
+        "ko": "이민이 쿠이비에넨에서 모든 요정 중 가장 먼저 깨어나 열넷뿐인 무리를 이룬다",
+        "pt": "Imin é o primeiro de todos os elfos a despertar em Cuiviénen e reúne um clã de apenas catorze",
+        "ru": "Имин первым из всех эльфов пробуждается у Куивиэнен и собирает род всего в четырнадцать душ",
+        "tr": "Imin, Cuiviénen'de bütün elflerden önce uyanır ve yalnızca on dört kişilik bir boy toplar",
+        "zh": "伊敏在奎维耶能先于所有精灵醒来，聚起一个仅有十四人的氏族"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwë goes with Oromë to see Valinor, and his report wins his people over to the journey",
+        "de": "Ingwe geht mit Orome, um Valinor zu sehen, und gewinnt mit seinem Bericht sein Volk für die Wanderung",
+        "es": "Ingwë va con Oromë a ver Valinor, y su relato convence a su pueblo de emprender el viaje",
+        "fr": "Ingwë va voir Valinor avec Oromë, et son récit gagne son peuple à l'idée du voyage",
+        "it": "Ingwë va con Oromë a vedere Valinor, e il suo racconto convince la sua gente a mettersi in viaggio",
+        "ja": "イングウェがオロメとともにヴァリノールを見に行き、その報告に動かされた民が旅立ちを決意する",
+        "ko": "잉궤가 오로메와 함께 발리노르를 보고 와, 그 이야기로 백성의 마음을 여정으로 돌린다",
+        "pt": "Ingwë vai com Oromë conhecer Valinor, e seu relato convence o povo a fazer a viagem",
+        "ru": "Ингвэ отправляется с Оромэ увидеть Валинор, и его рассказ склоняет народ к походу",
+        "tr": "Ingwë, Oromë'yle birlikte Valinor'u görmeye gider; anlattıkları halkını yolculuğa ikna eder",
+        "zh": "英格威随欧洛米前去亲睹维林诺，归来后的讲述使族人甘愿踏上旅程"
+      }
+    },
+    {
+      "text": {
+        "en": "Ingwë leads his people west, and they are the first Elves to reach the shores of Belegaer",
+        "de": "Ingwe führt sein Volk nach Westen, und als erste Elben erreichen sie die Küste des Belegaer",
+        "es": "Ingwë guía a su pueblo hacia el oeste, y son los primeros elfos en llegar a las costas de Belegaer",
+        "fr": "Ingwë mène son peuple vers l'ouest ; ils sont les premiers Elfes à atteindre les rivages de Belegaer",
+        "it": "Ingwë guida il suo popolo verso ovest: sono i primi Elfi a raggiungere le rive del Belegaer",
+        "ja": "イングウェが民を西へ導き、エルフの中で最初にベレガイアの岸辺にたどり着く",
+        "ko": "잉궤가 백성을 서쪽으로 이끌어, 요정 가운데 가장 먼저 벨레가에르 해안에 이른다",
+        "pt": "Ingwë conduz seu povo para o oeste, e eles são os primeiros elfos a chegar às praias de Belegaer",
+        "ru": "Ингвэ ведёт свой народ на запад, и ваньяр первыми из эльфов выходят к берегам Белегаэра",
+        "tr": "Ingwë halkını batıya götürür; Belegaer kıyılarına ilk ulaşan elfler onlar olur",
+        "zh": "英格威率领族人西行，他们成为最先抵达贝烈盖尔海岸的精灵"
+      }
+    },
+    {
+      "text": {
+        "en": "The Vanyar cross the sea to Aman on the first voyage of Tol Eressëa",
+        "de": "Die Vanyar gelangen mit der ersten Fahrt Tol Eresseas über das Meer nach Aman",
+        "es": "Los Vanyar cruzan el mar hasta Aman en el primer viaje de Tol Eressëa",
+        "fr": "Les Vanyar passent la mer jusqu'en Aman lors du premier voyage de Tol Eressëa",
+        "it": "I Vanyar attraversano il mare fino ad Aman nel primo viaggio di Tol Eressëa",
+        "ja": "ヴァンヤールがトル・エレッセアの最初の航海で海を渡り、アマンに至る",
+        "ko": "바냐르가 톨 에렛세아의 첫 항해 때 바다를 건너 아만으로 간다",
+        "pt": "Os Vanyar atravessam o mar até Aman na primeira viagem de Tol Eressëa",
+        "ru": "Ваньяр переправляются через море в Аман с первым плаванием Тол Эрессеа",
+        "tr": "Vanyar, Tol Eressëa'nın ilk seferinde denizi aşıp Aman'a geçer",
+        "zh": "凡雅族乘托尔埃瑞西亚首航，渡海前往阿门洲"
+      }
+    },
+    {
+      "text": {
+        "en": "The Vanyar leave Tirion for the full light of the Two Trees and settle on Taniquetil",
+        "de": "Die Vanyar verlassen Tirion, um im vollen Licht der Zwei Bäume zu leben, und siedeln am Taniquetil",
+        "es": "Los Vanyar dejan Tirion por la plena luz de los Dos Árboles y se establecen en Taniquetil",
+        "fr": "Les Vanyar quittent Tirion pour la pleine lumière des Deux Arbres et s'établissent sur le Taniquetil",
+        "it": "I Vanyar lasciano Tirion per la piena luce dei Due Alberi e si stabiliscono sul Taniquetil",
+        "ja": "ヴァンヤールが二つの木の満ちあふれる光を求めてティリオンを去り、タニクウェティルに住み着く",
+        "ko": "바냐르가 두 나무의 온전한 빛을 찾아 티리온을 떠나 타니퀘틸에 정착한다",
+        "pt": "Os Vanyar deixam Tirion em busca da luz plena das Duas Árvores e se estabelecem em Taniquetil",
+        "ru": "Ваньяр покидают Тирион ради полного света Двух Древ и селятся на Таникветиле",
+        "tr": "Vanyar, İki Ağaç'ın tam ışığına kavuşmak için Tirion'dan ayrılıp Taniquetil'e yerleşir",
+        "zh": "凡雅族向往双圣树的全盛光辉，离开提力安，定居塔尼魁提尔"
+      }
+    },
+    {
+      "text": {
+        "en": "Indis of the Vanyar becomes the second wife of Finwë, High King of the Ñoldor",
+        "de": "Indis von den Vanyar wird die zweite Frau Finwes, des Hochkönigs der Noldor",
+        "es": "Indis, de los Vanyar, se convierte en la segunda esposa de Finwë, Rey Supremo de los Noldor",
+        "fr": "Indis, des Vanyar, devient la seconde épouse de Finwë, Haut Roi des Noldor",
+        "it": "Indis dei Vanyar diviene la seconda moglie di Finwë, Re Supremo dei Noldor",
+        "ja": "ヴァンヤールのインディスが、ノルドールの上級王フィンウェの二番目の妻となる",
+        "ko": "바냐르 출신 인디스가 놀도르의 대왕 핀웨의 두 번째 아내가 된다",
+        "pt": "Indis, dos Vanyar, torna-se a segunda esposa de Finwë, Alto Rei dos Noldor",
+        "ru": "Индис из ваньяр становится второй женой Финвэ, Верховного короля нолдор",
+        "tr": "Vanyar'dan Indis, Noldor'un Yüce Kralı Finwë'nin ikinci eşi olur",
+        "zh": "凡雅族的茵迪丝成为诺多族至高王芬威的第二任妻子"
+      }
+    },
+    {
+      "when": "FA 545-587",
+      "text": {
+        "en": "Ingwion leads a host of the Vanyar to Middle-earth to fight in the War of Wrath",
+        "de": "Ingwion führt ein Heer der Vanyar nach Mittelerde in den Krieg des Zorns",
+        "es": "Ingwion conduce una hueste de los Vanyar a la Tierra Media para combatir en la Guerra de la Cólera",
+        "fr": "Ingwion conduit une armée de Vanyar en Terre du Milieu pour livrer la Guerre de la Colère",
+        "it": "Ingwion guida un esercito di Vanyar nella Terra di Mezzo per combattere nella Guerra d'Ira",
+        "ja": "イングウィオンがヴァンヤールの軍勢を率いて中つ国に渡り、怒りの戦いに加わる",
+        "ko": "잉귀온이 바냐르 군대를 이끌고 가운데땅으로 가 분노의 전쟁에서 싸운다",
+        "pt": "Ingwion conduz um exército dos Vanyar à Terra-média para lutar na Guerra da Ira",
+        "ru": "Ингвион приводит войско ваньяр в Средиземье сражаться в Войне Гнева",
+        "tr": "Ingwion, Gazap Savaşı'nda çarpışacak bir Vanyar ordusunu Orta Dünya'ya götürür",
+        "zh": "英格威安率领凡雅族大军前往中洲，参加愤怒之战"
+      }
+    },
+    {
+      "text": {
+        "en": "After the War of Wrath the Vanyar go home to Aman at the end of the First Age",
+        "de": "Nach dem Krieg des Zorns kehren die Vanyar am Ende des Ersten Zeitalters heim nach Aman",
+        "es": "Tras la Guerra de la Cólera, los Vanyar regresan a Aman, al final de la Primera Edad",
+        "fr": "Après la Guerre de la Colère, les Vanyar rentrent en Aman, à la fin du Premier Âge",
+        "it": "Dopo la Guerra d'Ira, alla fine della Prima Era, i Vanyar fanno ritorno ad Aman",
+        "ja": "怒りの戦いののち、第一紀の終わりにヴァンヤールがアマンへ帰る",
+        "ko": "분노의 전쟁이 끝난 뒤 제1시대 말에 바냐르가 고향 아만으로 돌아간다",
+        "pt": "Após a Guerra da Ira, os Vanyar voltam para casa, em Aman, no fim da Primeira Era",
+        "ru": "После Войны Гнева, в конце Первой Эпохи, ваньяр возвращаются домой, в Аман",
+        "tr": "Gazap Savaşı'nın ardından Vanyar, Birinci Çağ'ın sonunda yurtları Aman'a döner",
+        "zh": "愤怒之战结束后，凡雅族在第一纪元之末返回阿门洲的家园"
+      }
+    }
+  ]
+}

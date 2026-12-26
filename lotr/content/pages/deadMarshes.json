@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "In the Dead Marshes, a fen outside Mordor, the faces of Elves, Men and Orcs look up from the pools three thousand years after they fell in battle.",
+    "de": "In den Totensümpfen, einem Moor vor Mordor, blicken die Gesichter von Elben, Menschen und Orks aus den Tümpeln empor, dreitausend Jahre nachdem sie in der Schlacht gefallen sind.",
+    "es": "En la Ciénaga de los Muertos, un pantano a las afueras de Mordor, los rostros de elfos, hombres y orcos miran desde el fondo de las charcas tres mil años después de caer en combate.",
+    "fr": "Dans les Marais des Morts, aux abords du Mordor, des visages d'Elfes, d'Hommes et d'Orques vous regardent du fond des mares, trois mille ans après leur mort au combat.",
+    "it": "Nelle Paludi Morte, un acquitrino alle soglie di Mordor, i volti di Elfi, Uomini e Orchi guardano dal fondo degli stagni tremila anni dopo la loro morte in battaglia.",
+    "ja": "モルドールの外に広がる死者の沼地では、戦に倒れて三千年を経たエルフや人間やオークの顔が、淀んだ水の中からこちらを見上げている。",
+    "ko": "모르도르 바깥의 늪지대 죽음늪에서는 전투에서 쓰러진 지 삼천 년이 지난 요정과 인간과 오르크의 얼굴이 물웅덩이 속에서 위를 올려다본다.",
+    "pt": "Nos Pântanos Mortos, um charco às portas de Mordor, os rostos de elfos, homens e orcs olham do fundo das poças três mil anos depois de tombarem em batalha.",
+    "ru": "В Мёртвых топях, болоте на подступах к Мордору, из глубины озёрец смотрят лица эльфов, людей и орков, павших в битве три тысячи лет назад.",
+    "tr": "Mordor'un dışında uzanan Ölü Bataklıklar'da, savaşta can vermelerinden üç bin yıl sonra elflerin, insanların ve orkların yüzleri su birikintilerinden yukarı bakar.",
+    "zh": "在魔多外围的死亡沼泽，精灵、人类和奥克战死三千年后，他们的面孔仍从一个个水潭中向上凝望。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Between the Emyn Muil and Dagorlad",
+        "de": "Zwischen Emyn Muil und Dagorlad",
+        "es": "Entre Emyn Muil y Dagorlad",
+        "fr": "Entre l'Emyn Muil et Dagorlad",
+        "it": "Tra Emyn Muil e Dagorlad",
+        "ja": "エミン・ムイルとダゴルラドの間",
+        "ko": "에뮌 무일과 다고를라드 사이",
+        "pt": "Entre Emyn Muil e Dagorlad",
+        "ru": "Между Эмин Муилом и Дагорладом",
+        "tr": "Emyn Muil ile Dagorlad arası",
+        "zh": "埃敏穆伊与达戈拉德之间"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Drowned faces and candle-like lights",
+        "de": "Versunkene Gesichter, Lichter wie Kerzen",
+        "es": "Rostros ahogados y luces como velas",
+        "fr": "Visages noyés et lueurs de chandelle",
+        "it": "Volti sommersi e luci simili a candele",
+        "ja": "水に沈んだ死者の顔と蝋燭のような灯",
+        "ko": "물에 잠긴 얼굴과 촛불 같은 빛",
+        "pt": "Rostos afogados e luzes como de velas",
+        "ru": "Лица под водой и огоньки, словно свечи",
+        "tr": "Sudaki ölü yüzler, mum gibi ışıklar",
+        "zh": "水下的亡者面孔与烛火般的幽光"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "A fen that crept over old war graves",
+        "de": "Moor, das alte Kriegsgräber überzog",
+        "es": "Pantano que invadió tumbas de guerra",
+        "fr": "Tombes de guerre gagnées par le marais",
+        "it": "Palude estesa su antiche tombe di guerra",
+        "ja": "古い戦の墓地に広がった沼",
+        "ko": "옛 전쟁 무덤까지 번진 늪",
+        "pt": "Charco que tomou velhas covas de guerra",
+        "ru": "Болото, затянувшее старые могилы павших",
+        "tr": "Eski savaş mezarlarını yutan bataklık",
+        "zh": "漫过古战场坟冢的沼泽"
+      },
+      "wiki": "warOfTheLastAlliance"
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "King Malgalad of Lórien and many Elves",
+        "de": "König Malgalad von Lórien, viele Elben",
+        "es": "El rey Malgalad de Lórien y muchos elfos",
+        "fr": "Roi Malgalad de Lórien et maints Elfes",
+        "it": "Re Malgalad di Lórien e molti Elfi",
+        "ja": "ロリアン王マルガラドと多数のエルフ",
+        "ko": "로리엔의 말갈라드 왕과 많은 요정",
+        "pt": "Rei Malgalad de Lórien e muitos elfos",
+        "ru": "Король Лориэна Малгалад и многие эльфы",
+        "tr": "Lórien Kralı Malgalad ve pek çok elf",
+        "zh": "罗瑞恩之王马尔加拉德与众多精灵"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "The Last Alliance defeats Sauron's army on Dagorlad and leaves the plain full of graves",
+        "de": "Das Letzte Bündnis besiegt Saurons Heer auf Dagorlad und lässt die Ebene voller Gräber zurück",
+        "es": "La Última Alianza derrota al ejército de Sauron en Dagorlad y deja la llanura sembrada de tumbas",
+        "fr": "La Dernière Alliance défait l'armée de Sauron à Dagorlad et laisse la plaine couverte de tombes",
+        "it": "L'Ultima Alleanza sconfigge l'esercito di Sauron a Dagorlad e lascia la piana disseminata di tombe",
+        "ja": "最後の同盟がダゴルラドでサウロンの軍勢を破り、平原に無数の墓が残る",
+        "ko": "최후의 동맹이 다고를라드에서 사우론의 군대를 무찌르고, 평원은 무덤으로 뒤덮인다",
+        "pt": "A Última Aliança derrota o exército de Sauron em Dagorlad e deixa a planície coberta de túmulos",
+        "ru": "Последний союз разбивает войско Саурона на Дагорладе, и равнина остаётся усеянной могилами",
+        "tr": "Son İttifak Sauron'un ordusunu Dagorlad'da yener, geride mezarlarla dolu bir ova bırakır",
+        "zh": "最后联盟在达戈拉德击败索隆的军队，平原上留下遍地坟冢"
+      }
+    },
+    {
+      "text": {
+        "en": "The fen spreads across the plain until the graves of the battle lie under water",
+        "de": "Das Moor breitet sich über die Ebene aus, bis die Gräber der Schlacht unter Wasser liegen",
+        "es": "El pantano se extiende por la llanura hasta que las tumbas de la batalla quedan bajo el agua",
+        "fr": "Le marais s'étend sur la plaine, jusqu'à noyer les tombes de la bataille",
+        "it": "L'acquitrino invade la piana finché le tombe della battaglia non finiscono sott'acqua",
+        "ja": "沼が平原に広がり、やがて合戦の死者の墓が水の下に没する",
+        "ko": "늪이 평원으로 번져 마침내 전사자들의 무덤이 물에 잠긴다",
+        "pt": "O charco avança pela planície até deixar os túmulos da batalha debaixo d'água",
+        "ru": "Болото расползается по равнине, пока могилы павших в битве не оказываются под водой",
+        "tr": "Bataklık ovaya yayılır, sonunda savaşın mezarları sular altında kalır",
+        "zh": "沼泽在平原上不断蔓延，终将那场大战的坟冢淹没水下"
+      }
+    },
+    {
+      "when": "TA 1944",
+      "text": {
+        "en": "Eärnil of Gondor surprises the Wainriders in Ithilien and drives much of their host into the marshes",
+        "de": "Earnil von Gondor überrascht die Wagenfahrer in Ithilien und treibt ihr Heer großenteils in die Sümpfe",
+        "es": "Eärnil de Gondor sorprende a los Aurigas en Ithilien y empuja a gran parte de su hueste a la ciénaga",
+        "fr": "Eärnil du Gondor surprend les Gens-des-Chariots en Ithilien et en rejette une bonne part dans les marais",
+        "it": "Eärnil di Gondor sorprende i Carrieri nell'Ithilien e ricaccia gran parte del loro esercito nelle paludi",
+        "ja": "ゴンドールのエアルニルがイシリアンで馬車族を急襲し、その軍勢の多くを沼地へ追い込む",
+        "ko": "곤도르의 에아르닐이 이실리엔에서 전차몰이족을 기습해 대군 상당수를 죽음늪으로 몰아넣는다",
+        "pt": "Eärnil de Gondor surpreende os Carroceiros em Ithilien e empurra boa parte da hoste para os pântanos",
+        "ru": "Эарнил из Гондора застаёт врасплох людей повозок в Итилиэне и загоняет большую часть их войска в топи",
+        "tr": "Gondorlu Eärnil, Ithilien'de Arabasürücülerini gafil avlar ve ordularının çoğunu bataklıklara sürer",
+        "zh": "刚铎的埃雅尼尔在伊希利恩奇袭战车民，将其大批人马赶入沼泽"
+      }
+    },
+    {
+      "when": "TA 3017",
+      "text": {
+        "en": "Aragorn captures Gollum beside stagnant water at the edge of the marshes",
+        "de": "Aragorn fängt Gollum an einem stehenden Gewässer am Rand der Sümpfe",
+        "es": "Aragorn captura a Gollum junto a unas aguas estancadas al borde de la ciénaga",
+        "fr": "Aragorn capture Gollum près d'une eau stagnante, à la lisière des marais",
+        "it": "Aragorn cattura Gollum presso acque stagnanti ai margini delle paludi",
+        "ja": "アラゴルンが沼地のはずれの淀んだ水辺でゴクリを捕らえる",
+        "ko": "아라고른이 죽음늪 가장자리의 고인 물가에서 골룸을 붙잡는다",
+        "pt": "Aragorn captura Gollum junto a águas estagnadas, na orla dos pântanos",
+        "ru": "Арагорн ловит Голлума у стоячей воды на краю топей",
+        "tr": "Aragorn, bataklıkların kıyısındaki durgun bir suyun başında Gollum'u yakalar",
+        "zh": "阿拉贡在沼泽边缘的一潭死水旁抓住咕噜"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum leads Frodo and Sam into the fen, the one unwatched approach to the Black Gate",
+        "de": "Gollum führt Frodo und Sam ins Moor, den einzigen unbewachten Zugang zum Schwarzen Tor",
+        "es": "Gollum guía a Frodo y Sam por el pantano, el único acceso sin vigilancia a la Puerta Negra",
+        "fr": "Gollum mène Frodon et Sam dans les marais, seule approche non surveillée de la Porte Noire",
+        "it": "Gollum conduce Frodo e Sam nell'acquitrino, l'unica via non sorvegliata verso il Cancello Nero",
+        "ja": "ゴクリがフロドとサムを沼地へ導き、黒門に近づく唯一の見張りのない道をたどる",
+        "ko": "골룸이 암흑의 성문으로 가는 길 중 유일하게 감시가 없는 늪으로 프로도와 샘을 이끈다",
+        "pt": "Gollum conduz Frodo e Sam pelo charco, o único acesso não vigiado ao Portão Negro",
+        "ru": "Голлум ведёт Фродо и Сэма в топи — единственный неохраняемый подступ к Чёрным вратам",
+        "tr": "Gollum, Frodo ile Sam'i Kara Kapı'ya giden gözetlenmeyen tek yola, bataklığa sokar",
+        "zh": "咕噜带弗罗多和山姆走进沼泽，这是通往黑门的唯一无人监视之路"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam trips at a pool and sees the faces of dead Elves, Men and Orcs under the water",
+        "de": "Sam stolpert an einem Tümpel und sieht unter Wasser die Gesichter toter Elben, Menschen und Orks",
+        "es": "Sam tropieza junto a una charca y ve bajo el agua los rostros de elfos, hombres y orcos muertos",
+        "fr": "Sam trébuche près d'une mare et voit sous l'eau des visages d'Elfes, d'Hommes et d'Orques morts",
+        "it": "Sam inciampa presso uno stagno e vede sott'acqua i volti di Elfi, Uomini e Orchi morti",
+        "ja": "サムが水たまりのそばでつまずき、水中に死んだエルフや人間やオークの顔を見る",
+        "ko": "웅덩이에서 발이 걸려 넘어진 샘이 물속에서 죽은 요정과 인간과 오르크의 얼굴을 본다",
+        "pt": "Sam tropeça junto a uma poça e vê rostos de elfos, homens e orcs mortos sob a água",
+        "ru": "Сэм спотыкается у озерца и видит под водой лица мёртвых эльфов, людей и орков",
+        "tr": "Sam bir gölcüğün başında tökezler ve suyun altında ölü elflerin, insanların, orkların yüzlerini görür",
+        "zh": "山姆在水潭边绊倒，看见水下精灵、人类和奥克死者的面孔"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "A winged Nazgûl passes over the marshes, and Frodo feels the Ring grow heavier",
+        "de": "Ein geflügelter Nazgûl zieht über die Sümpfe hinweg, und Frodo spürt, wie der Ring schwerer wird",
+        "es": "Un Nazgûl alado sobrevuela la ciénaga, y Frodo siente que el Anillo pesa cada vez más",
+        "fr": "Un Nazgûl ailé survole les marais, et Frodon sent l'Anneau s'alourdir",
+        "it": "Un Nazgûl alato passa sopra le paludi, e Frodo sente l'Anello farsi più pesante",
+        "ja": "翼あるナズグルが沼地の上空を過ぎ、フロドは指輪がいっそう重くなるのを感じる",
+        "ko": "날개 달린 나즈굴이 늪 위를 지나가고, 프로도는 반지가 더 무거워짐을 느낀다",
+        "pt": "Um Nazgûl alado sobrevoa os pântanos, e Frodo sente o Anel pesar mais",
+        "ru": "Крылатый назгул проносится над топями, и Фродо чувствует, как тяжелеет Кольцо",
+        "tr": "Kanatlı bir Nazgûl bataklıkların üzerinden geçer, Frodo Yüzük'ün ağırlaştığını hisseder",
+        "zh": "一个飞行的那兹古尔掠过沼泽上空，弗罗多感到魔戒愈发沉重"
+      }
+    },
+    {
+      "when": "1960",
+      "text": {
+        "en": "Tolkien writes that the marshes owe something to northern France after the Battle of the Somme",
+        "de": "Tolkien schreibt, die Sümpfe verdankten Nordfrankreich nach der Schlacht an der Somme einiges",
+        "es": "Tolkien escribe que la ciénaga debe algo al norte de Francia tras la Batalla del Somme",
+        "fr": "Tolkien écrit que les marais doivent quelque chose au nord de la France après la bataille de la Somme",
+        "it": "Tolkien scrive che le paludi devono qualcosa alla Francia settentrionale dopo la Battaglia della Somme",
+        "ja": "トールキンが、沼地はソンムの戦いの後の北フランスにいくらか負うと記す",
+        "ko": "톨킨이 죽음늪은 솜 전투 이후의 프랑스 북부에 얼마간 빚지고 있다고 쓴다",
+        "pt": "Tolkien escreve que os pântanos devem algo ao norte da França depois da Batalha do Somme",
+        "ru": "Толкин пишет, что топи кое-чем обязаны северной Франции после битвы на Сомме",
+        "tr": "Tolkien, bataklıkların Somme Muharebesi sonrasındaki Kuzey Fransa'ya bir şeyler borçlu olduğunu yazar",
+        "zh": "托尔金写道，这片沼泽多少源自索姆河战役后的法国北部"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "frodoBaggins",
+      "occasion": {
+        "en": "to Sam, while Gollum leads them through the fen at night",
+        "de": "zu Sam, während Gollum die beiden nachts durch das Moor führt",
+        "es": "a Sam, mientras Gollum los guía de noche por el pantano",
+        "fr": "à Sam, tandis que Gollum les guide de nuit à travers les marais",
+        "it": "a Sam, mentre Gollum li guida di notte attraverso l'acquitrino",
+        "ja": "サムに、ゴクリの案内で夜の沼地を進みながら",
+        "ko": "밤중에 골룸을 따라 늪을 지나며 샘에게",
+        "pt": "a Sam, enquanto Gollum os guia pelo charco à noite",
+        "ru": "Сэму, пока Голлум ночью ведёт их через топи",
+        "tr": "Sam'e, Gollum geceleyin onlara bataklıkta yol gösterirken",
+        "zh": "对山姆，咕噜领他们夜穿沼泽时"
+      }
+    }
+  ]
+}

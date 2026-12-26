@@ -1,4 +1,4 @@
-![](lothlorien/1.jpg)
+![Galadriel devant la Communauté, parmi les mallorns de la Lothlórien](lothlorien/1.jpg)
 
 > *« Il n'est pas d'arbres comparables à ceux de ce pays. »*
 >> \- Legolas, à la Communauté, sur la route au sortir de la Moria, dans La Communauté de l'Anneau
@@ -51,7 +51,7 @@
 
 ## **Galadriel et Celeborn**
 
-![](galadriel/1.jpg)
+![Galadriel sous un croissant de lune à Fondcombe (film)](galadriel/1.jpg)
 
 #### Galadriel, Dame du Bois d'Or (film)
 

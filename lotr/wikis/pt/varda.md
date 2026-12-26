@@ -1,4 +1,4 @@
-![](varda/1.jpg)
+![Varda, coroada, diante de um círculo de luz branca](varda/1.jpg)
 
 > *"Mais mortal para ele foi o nome de Elbereth."*
 >> \- Aragorn, aos hobbits, depois do ataque no Topo do Vento, em A Sociedade do Anel
@@ -28,7 +28,7 @@
 
 ## **Novas estrelas para os elfos**
 
-![](cuivienen/1.jpg)
+![Os primeiros elfos sob as estrelas, na margem de Cuiviénen](cuivienen/1.jpg)
 
 #### Os primeiros elfos despertam sob as estrelas em Cuiviénen
 
@@ -76,7 +76,7 @@
 # A Senhora na montanha
 ---
 
-![](valinor/2.jpg)
+![As alturas de Valinor acima das nuvens](valinor/2.jpg)
 
 #### As alturas de Valinor acima das nuvens
 

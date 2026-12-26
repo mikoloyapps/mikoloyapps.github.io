@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![미나스 티리스를 포위한 오르크에게 돌격하는 로히림](battleOfThePelennorFields/1.jpg)
 
 > *"일어나라, 일어나라, 세오덴의 기사들이여! 잔혹한 일들이 깨어난다. 불과 살육이!"*
 >> \- 세오덴, 돌격에 앞서 로히림에게, 『왕의 귀환』

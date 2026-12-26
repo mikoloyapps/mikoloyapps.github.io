@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Un Nazgûl alato vola tra Barad-dûr e Monte Fato in fiamme](mordor/1.jpg)
 
 <53>**Mordor** era una piana nera e vulcanica nel sud-est della Terra di Mezzo, a est di Gondor, dell'Ithilien e del grande fiume Anduin. Sauron la scelse come suo regno per via delle catene montuose che la circondavano su tre lati, creando una fortezza naturale contro i suoi nemici.
 
@@ -8,13 +8,13 @@
 
 <53>Mordor era protetta su tre lati da grandi catene montuose, disposte più o meno a rettangolo: i Monti Cenere ("Ered Lithui") a nord e gli Ephel Dúath ("Montagne dell'Ombra") a ovest e a sud. Nell'angolo nord-occidentale di Mordor, la profonda valle di Udûn era uno dei pochi ingressi praticabili per i grandi eserciti. A guardia dell'ingresso c'era il Cancello Nero di Mordor. Davanti al Cancello Nero si estendeva la Dagorlad, o Piana della Battaglia. La fortezza principale di Sauron, Barad-dûr, sorgeva all'estremità di un contrafforte degli Ered Lithui. A sud-ovest di Barad-dûr si trovavano l'arido altopiano di Gorgoroth e il Monte Fato; a est si estendeva la piana di Lithlad. La geografia di Mordor era eccellente per difendersi da nemici che attaccassero su tutti i fronti, poiché montagne quasi invalicabili la proteggevano su tre lati, mentre il terreno accidentato e frastagliato di Gorgoroth e di Núrn avrebbe ostacolato enormemente qualsiasi esercito fosse riuscito a penetrarvi.
 
-![](mordor/2.jpg)
+![Mappa della Terra di Mezzo con Mordor evidenziata in rosso](mordor/2.jpg)
 
 <53>Il territorio arido e devastato di Mordor sarebbe stato inoltre estremamente ostile a qualsiasi esercito accampato nelle pianure, costringendolo a ritirarsi entro pochi giorni (a meno che non disponesse di scorte sufficienti per mesi). Le uniche altre vie che permettevano agli eserciti di entrare a Mordor da ovest, attraverso gli Ephel Dúath, erano il Passo di Morgul e il Passo di Cirith Ungol. In origine Isildur costruì la città di Minas Ithil per difendere l'estremità occidentale di entrambi i passi da qualsiasi minaccia proveniente da Mordor, ma nella Terza Era la popolazione della città diminuì ed essa fu conquistata dai Nazgûl. Divenne la dimora degli Spettri dell'Anello e fu ribattezzata Minas Morgul; da allora fu una grande roccaforte del male, costantemente in guerra con Gondor, a ovest, fino alla fine della Guerra dell'Anello. Anche dopo essere sfuggiti alla vigilanza di Morgul, per entrare a Mordor bisognava ancora superare la tana di Shelob e la Torre di Cirith Ungol: un'impresa che solo Frodo Baggins e Samvise Gamgee (guidati da Gollum) riuscirono mai a compiere, sebbene non senza cadere nell'agguato del grande e temibile ragno Shelob e non senza che Frodo fosse fatto prigioniero e portato nella Torre di Cirith Ungol.
 
 <53>La parte meridionale di Mordor, chiamata Núrn, era leggermente più fertile e abbastanza ricca d'acqua da ospitare un mare interno, il Mare di Núrnen. Núrn doveva la sua relativa fertilità alla cenere soffiata dal Monte Fato, che lasciava il suolo ricco di sostanze nutritive, consentendo così l'aridocoltura.
 
-![](mordor/3.jpg)
+![Mappa di Mordor con l'Altopiano di Gorgoroth, Núrn e il Mare di Núrnen](mordor/3.jpg)
 
 <53>A ovest di Mordor c'era la stretta terra dell'Ithilien, con la città di Osgiliath e il grande fiume Anduin, mentre direttamente a est si trovava Rhûn e a sud-est Khand.
 
@@ -48,7 +48,7 @@
 
 ---
 
-![](mordor/4.jpg)
+![Barad-dûr con l'Occhio di Sauron accanto a Monte Fato in eruzione (film)](mordor/4.jpg)
 
 #### Il Monte Fato e la Torre Oscura
 

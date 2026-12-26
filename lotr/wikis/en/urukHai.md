@@ -1,4 +1,4 @@
-![](urukHai/1.jpg)
+![Armoured Uruk-hai stand in the rain at Helm's Deep (film)](urukHai/1.jpg)
 
 > *"We are the fighting Uruk-hai! We slew the great warrior."*
 >> \- Uglúk, to the Orcs of Mordor and Moria, in The Two Towers

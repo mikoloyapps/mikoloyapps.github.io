@@ -1,4 +1,4 @@
-![](olwe/1.jpg)
+![Olwë, Roi des Teleri, couronné de perles au bord de la Mer](olwe/1.jpg)
 
 <53>**Olwë** était un Elfe des Teleri d'Aman. Lorsque lui et les siens atteignirent Aman, ils choisirent d'y demeurer, tant à Tol Eressëa qu'à Alqualondë, à l'écart des autres Elfes d'Aman. Olwë devint Seigneur d'Alqualondë et Roi des Teleri.
 

@@ -1,4 +1,4 @@
-![](valinor/2.jpg)
+![Le vette di Valinor sopra le nubi](valinor/2.jpg)
 
 > *"A caro prezzo si diranno acquistati quei canti, eppure saranno stati bene acquistati."*
 >> \- Manwë, nell'udire la risposta di Fëanor al suo araldo, nel Silmarillion

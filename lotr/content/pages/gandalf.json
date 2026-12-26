@@ -1,0 +1,268 @@
+{
+  "sentence": {
+    "en": "A Maia who admitted he feared Sauron was sent to oppose him, and as the Wizard Gandalf he wandered Middle-earth for two thousand years until the task was done.",
+    "de": "Ein Maia, der seine Furcht vor Sauron eingestand, wurde gegen ihn ausgesandt und durchwanderte als Zauberer Gandalf zweitausend Jahre lang Mittelerde, bis die Aufgabe erfüllt war.",
+    "es": "Maia que confesó temer a Sauron, fue enviado a hacerle frente y, como el Mago Gandalf, recorrió la Tierra Media durante dos mil años hasta cumplir su tarea.",
+    "fr": "Un Maia qui avouait craindre Sauron fut envoyé pour le combattre : devenu le magicien Gandalf, il parcourut la Terre du Milieu pendant deux mille ans, jusqu'à l'accomplissement de sa tâche.",
+    "it": "Un Maia che confessò di temere Sauron fu mandato a contrastarlo: come Stregone, con il nome di Gandalf, vagò per la Terra di Mezzo per duemila anni, finché il compito non fu assolto.",
+    "ja": "サウロンへの恐れを打ち明けたマイアは、その敵に立ち向かうべく遣わされ、魔法使いガンダルフとして、使命を果たすまで二千年にわたり中つ国（なかつくに）をさすらった。",
+    "ko": "사우론이 두렵다고 털어놓은 마이아가 바로 그 사우론에 맞설 자로 보내졌고, 마법사 간달프가 되어 임무를 마칠 때까지 이천 년 동안 가운데땅을 떠돌았다.",
+    "pt": "Um Maia que admitiu temer Sauron foi enviado para se opor a ele e, como o mago Gandalf, vagou pela Terra-média por dois mil anos, até cumprir sua missão.",
+    "ru": "Майа, признавшийся, что боится Саурона, был послан ему противостоять и под именем волшебника Гэндальфа две тысячи лет странствовал по Средиземью, пока не исполнил свой долг.",
+    "tr": "Sauron'dan korktuğunu itiraf eden bir Maia, ona karşı koymaya gönderildi; büyücü Gandalf olarak, görevi tamamlanana dek iki bin yıl Orta Dünya'yı dolaştı.",
+    "zh": "一位迈雅坦言自己惧怕索隆，却仍受命前去与之对抗；他就是巫师甘道夫，在中洲漫游两千年，直至使命完成。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Maia, one of the five Wizards",
+        "de": "Maia, einer der fünf Zauberer",
+        "es": "Maia, uno de los cinco Magos",
+        "fr": "Maia, l'un des cinq Magiciens",
+        "it": "Maia, uno dei cinque Stregoni",
+        "ja": "マイア、五人の魔法使いの一人",
+        "ko": "마이아, 다섯 마법사 중 하나",
+        "pt": "Maia, um dos cinco magos",
+        "ru": "Майа, один из пяти волшебников",
+        "tr": "Maia, beş büyücüden biri",
+        "zh": "迈雅，五位巫师之一"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Olórin, Mithrandir, Tharkûn",
+        "de": "Olórin, Mithrandir, Tharkûn",
+        "es": "Olórin, Mithrandir, Tharkûn",
+        "fr": "Olórin, Mithrandir, Tharkûn",
+        "it": "Olórin, Mithrandir, Tharkûn",
+        "ja": "オローリン、ミスランディア、サルクーン",
+        "ko": "올로린, 미스란디르, 타르쿤",
+        "pt": "Olórin, Mithrandir, Tharkûn",
+        "ru": "Олорин, Митрандир, Таркун",
+        "tr": "Olórin, Mithrandir, Tharkûn",
+        "zh": "欧罗林、米斯兰迪尔、沙库恩"
+      }
+    },
+    {
+      "label": "steed",
+      "wiki": "shadowfax"
+    },
+    {
+      "label": "weapon",
+      "wiki": "glamdring"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Ian McKellen",
+        "de": "Ian McKellen",
+        "es": "Ian McKellen",
+        "fr": "Ian McKellen",
+        "it": "Ian McKellen",
+        "ja": "イアン・マッケラン",
+        "ko": "이언 매켈런",
+        "pt": "Ian McKellen",
+        "ru": "Иэн Маккеллен",
+        "tr": "Ian McKellen",
+        "zh": "伊恩·麦克莱恩"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Círdan gives the newly arrived Gandalf his own Elven Ring, Narya, at the Grey Havens",
+        "de": "Círdan überreicht Gandalf bei dessen Ankunft an den Grauen Anfurten seinen eigenen Elbenring Narya",
+        "es": "Círdan entrega su propio Anillo élfico, Narya, a Gandalf, recién llegado a los Puertos Grises",
+        "fr": "Aux Havres Gris, Círdan remet à Gandalf, qui vient de débarquer, son propre Anneau Elfique, Narya",
+        "it": "Ai Porti Grigi Círdan dona a Gandalf, appena giunto, il proprio Anello degli Elfi, Narya",
+        "ja": "キーアダンが、灰色港に着いたばかりのガンダルフに自らのエルフの指輪ナルヤを授ける",
+        "ko": "키르단이 회색항구에 막 도착한 간달프에게 자신의 요정 반지 나랴를 건넨다",
+        "pt": "Nos Portos Cinzentos, Círdan dá ao recém-chegado Gandalf seu próprio Anel Élfico, Narya",
+        "ru": "Кирдан в Серых Гаванях отдаёт только что прибывшему Гэндальфу своё эльфийское кольцо — Нарью",
+        "tr": "Círdan, Gri Limanlar'a yeni gelen Gandalf'a kendi Elf Yüzüğü Narya'yı verir",
+        "zh": "奇尔丹在灰港将自己的精灵戒指纳雅赠予初来乍到的甘道夫"
+      }
+    },
+    {
+      "when": "TA 2850",
+      "text": {
+        "en": "Gandalf finds Thráin in Dol Guldur and learns that the Necromancer is Sauron",
+        "de": "Gandalf findet Thráin in Dol Guldur und erfährt, dass der Nekromant Sauron ist",
+        "es": "Gandalf encuentra a Thráin en Dol Guldur y descubre que el Nigromante es Sauron",
+        "fr": "Gandalf trouve Thráin à Dol Guldur et apprend que le Nécromancien n'est autre que Sauron",
+        "it": "Gandalf trova Thráin a Dol Guldur e scopre che il Negromante è Sauron",
+        "ja": "ガンダルフがドル・グルドゥアでスラインを見つけ、死人占い師の正体がサウロンだと知る",
+        "ko": "간달프가 돌 굴두르에서 스라인을 발견하고 강령술사가 사우론임을 알아낸다",
+        "pt": "Gandalf encontra Thráin em Dol Guldur e descobre que o Necromante é Sauron",
+        "ru": "В Дол Гулдуре Гэндальф находит Траина и узнаёт, что Некромант — это Саурон",
+        "tr": "Gandalf, Dol Guldur'da Thráin'i bulur ve Ölüçağıran'ın Sauron olduğunu öğrenir",
+        "zh": "甘道夫在多古尔都找到瑟莱因，并查明死灵法师就是索隆"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gandalf picks Bilbo Baggins as the burglar for Thorin's quest to Erebor",
+        "de": "Gandalf wählt Bilbo Beutlin als Meisterdieb für Thorins Fahrt zum Erebor aus",
+        "es": "Gandalf elige a Bilbo Bolsón como saqueador para la misión de Thorin a Erebor",
+        "fr": "Gandalf choisit Bilbon Sacquet comme cambrioleur pour la quête de Thorin vers Erebor",
+        "it": "Gandalf sceglie Bilbo Baggins come scassinatore per la Cerca di Thorin verso Erebor",
+        "ja": "ガンダルフが、エレボールを目指すトーリンの遠征の忍びの者にビルボ・バギンズを選ぶ",
+        "ko": "간달프가 소린의 에레보르 원정에 함께할 좀도둑으로 골목쟁이네 빌보를 고른다",
+        "pt": "Gandalf escolhe Bilbo Bolseiro como ladrão para a busca de Thorin rumo a Erebor",
+        "ru": "Гэндальф выбирает Бильбо Бэггинса взломщиком для похода Торина к Эребору",
+        "tr": "Gandalf, Thorin'in Erebor seferi için hırsız olarak Bilbo Baggins'i seçer",
+        "zh": "甘道夫选中比尔博·巴金斯担任飞贼，加入梭林前往埃瑞博的远征"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gandalf throws Frodo's ring into the hearth fire and proves it is the One Ring",
+        "de": "Gandalf wirft Frodos Ring ins Kaminfeuer und beweist, dass er der Eine Ring ist",
+        "es": "Gandalf arroja el anillo de Frodo al fuego de la chimenea y demuestra que es el Anillo Único",
+        "fr": "Gandalf jette l'anneau de Frodon dans le feu de l'âtre et prouve qu'il s'agit de l'Anneau Unique",
+        "it": "Gandalf getta l'anello di Frodo nel fuoco del camino e dimostra che è l'Unico Anello",
+        "ja": "ガンダルフがフロドの指輪を暖炉の火に投じ、一つの指輪であることを証明する",
+        "ko": "간달프가 프로도의 반지를 벽난로 불에 던져 절대반지임을 밝혀낸다",
+        "pt": "Gandalf joga o anel de Frodo no fogo da lareira e comprova que é o Um Anel",
+        "ru": "Гэндальф бросает кольцо Фродо в огонь камина и доказывает, что это Кольцо Всевластья",
+        "tr": "Gandalf, Frodo'nun yüzüğünü şömine ateşine atar ve onun Tek Yüzük olduğunu kanıtlar",
+        "zh": "甘道夫将弗罗多的戒指投入炉火，证实它就是至尊戒"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf breaks the Bridge of Khazad-dûm and falls into the abyss with the Balrog",
+        "de": "Gandalf zerbricht die Brücke von Khazad-dûm und stürzt mit dem Balrog in den Abgrund",
+        "es": "Gandalf rompe el Puente de Khazad-dûm y cae al abismo con el Balrog",
+        "fr": "Gandalf brise le Pont de Khazad-dûm et tombe dans l'abîme avec le Balrog",
+        "it": "Gandalf spezza il Ponte di Khazad-dûm e precipita nell'abisso con il Balrog",
+        "ja": "ガンダルフがカザド＝ドゥムの橋を砕き、バルログとともに奈落へ落ちる",
+        "ko": "간달프가 크하잣둠의 다리를 부수고 발로그와 함께 심연으로 떨어진다",
+        "pt": "Gandalf quebra a Ponte de Khazad-dûm e cai no abismo com o Balrog",
+        "ru": "Гэндальф разрушает мост Кхазад-дума и падает в бездну вместе с балрогом",
+        "tr": "Gandalf, Khazad-dûm Köprüsü'nü kırar ve Balrog'la birlikte uçuruma düşer",
+        "zh": "甘道夫击断卡扎督姆桥，与炎魔一同坠入深渊"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf slays the Balrog, dies on a peak above Moria and is sent back as Gandalf the White",
+        "de": "Gandalf tötet den Balrog, stirbt auf einem Gipfel über Moria und wird als Gandalf der Weiße zurückgesandt",
+        "es": "Gandalf mata al Balrog, muere en una cumbre sobre Moria y es enviado de vuelta como Gandalf el Blanco",
+        "fr": "Gandalf tue le Balrog, meurt sur un pic au-dessus de la Moria et, renvoyé à la vie, devient Gandalf le Blanc",
+        "it": "Gandalf uccide il Balrog, muore su una vetta sopra Moria ed è rimandato indietro come Gandalf il Bianco",
+        "ja": "ガンダルフがバルログを討ち、モリアの上の山頂で息絶え、白のガンダルフとして送り返される",
+        "ko": "간달프가 발로그를 죽이고 모리아 위 산봉우리에서 숨을 거둔 뒤 백색의 간달프로 돌려보내진다",
+        "pt": "Gandalf mata o Balrog, morre num pico acima de Moria e é enviado de volta como Gandalf, o Branco",
+        "ru": "Сразив балрога, Гэндальф умирает на вершине над Морией, но его посылают назад — уже Гэндальфом Белым",
+        "tr": "Gandalf, Balrog'u öldürür, Moria'nın üstündeki bir zirvede can verir ve Ak Gandalf olarak geri gönderilir",
+        "zh": "甘道夫斩杀炎魔，死于墨瑞亚上方的山巅，随后被送回世间，成为白袍甘道夫"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf leads the army of the West to the Black Gate to draw Sauron's eye from Frodo",
+        "de": "Gandalf führt das Heer des Westens zum Schwarzen Tor, um Saurons Auge von Frodo abzulenken",
+        "es": "Gandalf conduce al Ejército del Oeste a la Puerta Negra para apartar de Frodo el Ojo de Sauron",
+        "fr": "Gandalf mène l'Armée de l'Ouest à la Porte Noire pour détourner de Frodon l'Œil de Sauron",
+        "it": "Gandalf guida l'Esercito dell'Ovest al Cancello Nero per distogliere da Frodo l'Occhio di Sauron",
+        "ja": "サウロンの目をフロドからそらすため、ガンダルフが西軍を率いて黒門へ進む",
+        "ko": "간달프가 프로도에게서 사우론의 눈을 돌리려고 서부군을 이끌고 암흑의 성문으로 향한다",
+        "pt": "Gandalf conduz o Exército do Oeste ao Portão Negro para desviar de Frodo o olhar de Sauron",
+        "ru": "Гэндальф ведёт армию Запада к Чёрным вратам, чтобы отвлечь Око Саурона от Фродо",
+        "tr": "Gandalf, Sauron'un gözünü Frodo'dan uzaklaştırmak için Batı Ordusu'nu Kara Kapı'ya götürür",
+        "zh": "甘道夫率领西方大军进逼黑门，引开索隆的魔眼，使其无暇注意弗罗多"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Gandalf sails from the Grey Havens with Frodo, Bilbo and Elrond, his task fulfilled",
+        "de": "Nach erfüllter Aufgabe segelt Gandalf mit Frodo, Bilbo und Elrond von den Grauen Anfurten fort",
+        "es": "Gandalf zarpa de los Puertos Grises con Frodo, Bilbo y Elrond, cumplida ya su tarea",
+        "fr": "Sa tâche accomplie, Gandalf s'embarque aux Havres Gris avec Frodon, Bilbon et Elrond",
+        "it": "Compiuta la sua missione, Gandalf salpa dai Porti Grigi con Frodo, Bilbo ed Elrond",
+        "ja": "使命を果たしたガンダルフが、フロド、ビルボ、エルロンドとともに灰色港から船出する",
+        "ko": "임무를 다한 간달프가 프로도, 빌보, 엘론드와 함께 회색항구에서 배를 타고 떠난다",
+        "pt": "Cumprida a missão, Gandalf parte de navio dos Portos Cinzentos com Frodo, Bilbo e Elrond",
+        "ru": "Исполнив свой долг, Гэндальф отплывает из Серых Гаваней вместе с Фродо, Бильбо и Элрондом",
+        "tr": "Görevini tamamlayan Gandalf; Frodo, Bilbo ve Elrond'la birlikte Gri Limanlar'dan denize açılır",
+        "zh": "甘道夫使命已成，与弗罗多、比尔博和埃尔隆德一同从灰港启航"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the Balrog on the Bridge of Khazad-dûm",
+        "de": "zum Balrog auf der Brücke von Khazad-dûm",
+        "es": "al Balrog, en el Puente de Khazad-dûm",
+        "fr": "au Balrog, sur le Pont de Khazad-dûm",
+        "it": "al Balrog, sul Ponte di Khazad-dûm",
+        "ja": "カザド＝ドゥムの橋で、バルログに",
+        "ko": "크하잣둠의 다리에서 발로그에게",
+        "pt": "ao Balrog, na Ponte de Khazad-dûm",
+        "ru": "балрогу, на мосту Кхазад-дума",
+        "tr": "Khazad-dûm Köprüsü'nde Balrog'a",
+        "zh": "在卡扎督姆桥上，对炎魔"
+      }
+    },
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Aragorn, Legolas and Gimli in Fangorn Forest",
+        "de": "zu Aragorn, Legolas und Gimli im Fangorn-Wald",
+        "es": "a Aragorn, Legolas y Gimli, en el Bosque de Fangorn",
+        "fr": "à Aragorn, Legolas et Gimli, dans la Forêt de Fangorn",
+        "it": "ad Aragorn, Legolas e Gimli nella Foresta di Fangorn",
+        "ja": "ファンゴルンの森で、アラゴルン、レゴラス、ギムリに",
+        "ko": "팡고른숲에서 아라고른, 레골라스, 김리에게",
+        "pt": "a Aragorn, Legolas e Gimli, na Floresta de Fangorn",
+        "ru": "Арагорну, Леголасу и Гимли в лесу Фангорн",
+        "tr": "Fangorn Ormanı'nda Aragorn, Legolas ve Gimli'ye",
+        "zh": "在范贡森林，对阿拉贡、莱戈拉斯和吉姆利"
+      }
+    },
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Aragorn, Éomer and the men of the king's household, on the ride west",
+        "de": "zu Aragorn, Éomer und den Gefolgsleuten des Königs, auf dem Ritt nach Westen",
+        "es": "a Aragorn, Éomer y los hombres de la casa del rey, cabalgando hacia el oeste",
+        "fr": "à Aragorn, à Éomer et aux hommes de la maison du roi, chevauchant vers l'ouest",
+        "it": "ad Aragorn, a Éomer e agli uomini della casa del re, cavalcando verso ovest",
+        "ja": "西へ馬を進める途上、アラゴルン、エオメル、王の直属の兵たちに",
+        "ko": "서쪽으로 말을 달리며 아라고른, 에오메르와 왕실 근위대에게",
+        "pt": "a Aragorn, a Éomer e aos homens da casa do rei, na cavalgada para o oeste",
+        "ru": "Арагорну, Эомеру и воинам королевской дружины, по пути на запад",
+        "tr": "batıya at sürerken Aragorn, Éomer ve kralın maiyetindeki askerlere",
+        "zh": "策马西行途中，对阿拉贡、伊奥梅尔和国王的近卫"
+      }
+    },
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Frodo at Bag End, about Gollum",
+        "de": "zu Frodo in Beutelsend, über Gollum",
+        "es": "a Frodo, en Bolsón Cerrado, acerca de Gollum",
+        "fr": "à Frodon, à Cul-de-Sac, au sujet de Gollum",
+        "it": "a Frodo, a Casa Baggins, parlando di Gollum",
+        "ja": "袋小路屋敷でフロドに、ゴクリについて",
+        "ko": "골목쟁이집에서 프로도에게, 골룸에 대해",
+        "pt": "a Frodo, em Bolsão, sobre Gollum",
+        "ru": "Фродо в Бэг-Энде, о Голлуме",
+        "tr": "Çıkın Çıkmazı'nda Frodo'ya, Gollum hakkında",
+        "zh": "在袋底洞，对弗罗多谈起咕噜"
+      }
+    }
+  ]
+}

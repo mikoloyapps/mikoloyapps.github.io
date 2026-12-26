@@ -1,0 +1,219 @@
+{
+  "sentence": {
+    "en": "Balin, Bilbo's closest friend among Thorin's Dwarves, left the peace of Erebor to reclaim Moria, and died as its lord within five years.",
+    "de": "Balin, unter Thorins Zwergen Bilbos engster Freund, verließ das friedliche Erebor, um Moria zurückzugewinnen, und starb als dessen Herr binnen fünf Jahren.",
+    "es": "Balin, el mejor amigo de Bilbo entre los enanos de Thorin, dejó la paz de Erebor para reconquistar Moria y murió como su señor antes de que pasaran cinco años.",
+    "fr": "Balin, l'ami le plus proche de Bilbon parmi les Nains de Thorin, quitta la paix d'Erebor pour reconquérir la Moria, et mourut seigneur des lieux moins de cinq ans plus tard.",
+    "it": "Balin, il più caro amico di Bilbo tra i Nani di Thorin, lasciò la pace di Erebor per riconquistare Moria, e vi morì da signore nel giro di cinque anni.",
+    "ja": "トーリンのドワーフ一行でビルボと最も親しかったバーリンは、平和なエレボールを離れてモリアの奪還に挑み、五年と経たぬうちにその領主として命を落とした。",
+    "ko": "소린의 난쟁이들 가운데 빌보와 가장 가까웠던 발린은 평화로운 에레보르를 떠나 모리아를 되찾으러 갔고, 채 5년이 안 되어 그곳의 영주로 죽었다.",
+    "pt": "Balin, o maior amigo de Bilbo entre os anões de Thorin, deixou a paz de Erebor para retomar Moria e morreu como seu senhor antes que se completassem cinco anos.",
+    "ru": "Балин, самый близкий друг Бильбо среди гномов Торина, покинул мирный Эребор, чтобы отвоевать Морию, и не прошло и пяти лет, как он погиб её владыкой.",
+    "tr": "Thorin'in cüceleri arasında Bilbo'nun en yakın dostu olan Balin, Moria'yı geri almak için Erebor'un huzurunu bıraktı ve beş yıl geçmeden oranın efendisi olarak öldü.",
+    "zh": "在梭林手下的矮人中，巴林与比尔博交情最深；他舍下埃瑞博的太平日子，前去收复墨瑞亚，不到五年便以墨瑞亚之主的身份死在那里。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of Moria",
+        "de": "Herr von Moria",
+        "es": "Señor de Moria",
+        "fr": "Seigneur de la Moria",
+        "it": "Signore di Moria",
+        "ja": "モリアの領主",
+        "ko": "모리아의 영주",
+        "pt": "Senhor de Moria",
+        "ru": "Владыка Мории",
+        "tr": "Moria Efendisi",
+        "zh": "墨瑞亚之主"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "friend",
+      "wiki": "bilboBaggins"
+    },
+    {
+      "label": "brother",
+      "text": {
+        "en": "Dwalin, also of Thorin's company",
+        "de": "Dwalin, auch in Thorins Gemeinschaft",
+        "es": "Dwalin, también de la Compañía de Thorin",
+        "fr": "Dwalin, lui aussi compagnon de Thorin",
+        "it": "Dwalin, anch'egli compagno di Thorin",
+        "ja": "ドワーリン（同じくトーリンの一行）",
+        "ko": "드왈린(역시 소린의 원정대원)",
+        "pt": "Dwalin, também da Comitiva de Thorin",
+        "ru": "Двалин, тоже из отряда Торина",
+        "tr": "Dwalin (o da Thorin'in Grubu'ndan)",
+        "zh": "德瓦林，同为梭林远征队成员"
+      }
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "An Orc archer beside Mirrormere",
+        "de": "Ork-Bogenschütze am Spiegelsee",
+        "es": "Un arquero orco junto al Lago Espejo",
+        "fr": "Un archer orque près du Lac du Miroir",
+        "it": "Un arciere orchesco presso il Mirolago",
+        "ja": "鏡の湖のほとりのオークの射手",
+        "ko": "거울호수 옆의 오르크 궁수",
+        "pt": "Um arqueiro orc junto ao Lago-espelho",
+        "ru": "Орк-лучник у Зеркального озера",
+        "tr": "Aynagöl kıyısında bir ork okçu",
+        "zh": "镜影湖畔的一名奥克弓箭手"
+      },
+      "wiki": "orcs"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Ken Stott in the Hobbit films",
+        "de": "Ken Stott in den Hobbit-Filmen",
+        "es": "Ken Stott, en las películas de El hobbit",
+        "fr": "Ken Stott dans les films Le Hobbit",
+        "it": "Ken Stott nei film de Lo Hobbit",
+        "ja": "ケン・ストット（映画『ホビット』）",
+        "ko": "켄 스탓(〈호빗〉 영화 시리즈)",
+        "pt": "Ken Stott, nos filmes de O Hobbit",
+        "ru": "Кен Стотт (кинотрилогия «Хоббит»)",
+        "tr": "Ken Stott (Hobbit filmleri)",
+        "zh": "肯·斯托特（《霍比特人》系列电影）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug falls upon the Lonely Mountain and drives the seven-year-old Balin into exile",
+        "de": "Smaug fällt über den Einsamen Berg her und treibt den siebenjährigen Balin ins Exil",
+        "es": "Smaug cae sobre la Montaña Solitaria y empuja al exilio a Balin, de siete años",
+        "fr": "Smaug fond sur la Montagne Solitaire et contraint Balin, âgé de sept ans, à l'exil",
+        "it": "Smaug piomba sulla Montagna Solitaria e costringe all'esilio Balin, che ha sette anni",
+        "ja": "スマウグがはなれ山を襲い、七歳のバーリンは故郷を追われて流浪の身となる",
+        "ko": "스마우그가 외로운 산을 덮치고, 일곱 살 난 발린은 망명길에 오른다",
+        "pt": "Smaug ataca a Montanha Solitária e força ao exílio Balin, então com sete anos",
+        "ru": "Смауг обрушивается на Одинокую гору, и семилетний Балин становится изгнанником",
+        "tr": "Smaug, Yalnız Dağ'ın üzerine çöker ve yedi yaşındaki Balin'i sürgüne zorlar",
+        "zh": "斯毛格袭击孤山，七岁的巴林被迫流亡"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Balin's father Fundin is killed in the battle before the East-gate of Moria",
+        "de": "Balins Vater Fundin fällt in der Schlacht vor dem Osttor von Moria",
+        "es": "Fundin, padre de Balin, muere en la batalla ante la Puerta del Este de Moria",
+        "fr": "Fundin, père de Balin, est tué à la bataille livrée devant la Porte de l'Est de la Moria",
+        "it": "Fundin, padre di Balin, cade nella battaglia davanti al Cancello Orientale di Moria",
+        "ja": "バーリンの父フンディンが、モリアの東門の前の戦いで討ち死にする",
+        "ko": "발린의 아버지 푼딘이 모리아 동문 앞 전투에서 전사한다",
+        "pt": "Fundin, pai de Balin, é morto na batalha diante do Portão Leste de Moria",
+        "ru": "Отец Балина Фундин гибнет в битве перед Восточными вратами Мории",
+        "tr": "Balin'in babası Fundin, Moria'nın Doğu Kapısı önündeki savaşta öldürülür",
+        "zh": "巴林的父亲芬丁在墨瑞亚东门前的大战中阵亡"
+      }
+    },
+    {
+      "when": "TA 2841",
+      "text": {
+        "en": "Balin and Dwalin set out with Thorin's father Thráin on a journey that never reaches Erebor",
+        "de": "Balin und Dwalin brechen mit Thorins Vater Thráin zu einer Fahrt auf, die Erebor nie erreicht",
+        "es": "Balin y Dwalin parten con Thráin, padre de Thorin, en un viaje que nunca llega a Erebor",
+        "fr": "Balin et Dwalin partent avec Thráin, père de Thorin, pour un voyage qui ne les mène jamais à Erebor",
+        "it": "Balin e Dwalin partono con Thráin, padre di Thorin, per un viaggio che non giunge mai a Erebor",
+        "ja": "バーリンとドワーリンがトーリンの父スラインの旅に加わるが、一行はエレボールにたどり着かない",
+        "ko": "발린과 드왈린이 소린의 아버지 스라인을 따라 길을 떠나지만 끝내 에레보르에 닿지 못한다",
+        "pt": "Balin e Dwalin partem com Thráin, pai de Thorin, numa viagem que nunca chega a Erebor",
+        "ru": "Балин и Двалин отправляются с Траином, отцом Торина, в путь, который так и не приводит к Эребору",
+        "tr": "Balin ile Dwalin, Thorin'in babası Thráin'le Erebor'a hiç varamayacak bir yolculuğa çıkar",
+        "zh": "巴林和德瓦林随梭林之父瑟莱因踏上旅程，却终究未能抵达埃瑞博"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Balin alone goes with Bilbo into the secret tunnel that leads down to Smaug",
+        "de": "Nur Balin geht mit Bilbo in den geheimen Gang, der zu Smaug hinabführt",
+        "es": "Solo Balin se adentra con Bilbo en el túnel secreto que baja hasta Smaug",
+        "fr": "Seul Balin accompagne Bilbon dans le tunnel secret qui descend jusqu'à Smaug",
+        "it": "Soltanto Balin accompagna Bilbo nella galleria segreta che scende fino a Smaug",
+        "ja": "バーリンただ一人がビルボに付き添い、スマウグのもとへ下る秘密のトンネルに入る",
+        "ko": "발린만이 빌보와 함께 스마우그에게로 내려가는 비밀 굴에 들어선다",
+        "pt": "Só Balin entra com Bilbo no túnel secreto que desce até Smaug",
+        "ru": "Один лишь Балин входит вместе с Бильбо в потайной ход, ведущий вниз, к Смаугу",
+        "tr": "Smaug'a inen gizli tünele Bilbo'yla birlikte yalnızca Balin girer",
+        "zh": "唯有巴林陪比尔博走进密道，这条路一直向下通往斯毛格所在之处"
+      }
+    },
+    {
+      "when": "TA 2989",
+      "text": {
+        "en": "Balin leads a large following of Dwarves from Erebor to reclaim Moria",
+        "de": "Balin führt eine große Schar Zwerge aus Erebor fort, um Moria zurückzugewinnen",
+        "es": "Balin sale de Erebor al frente de un nutrido grupo de enanos para reconquistar Moria",
+        "fr": "Balin quitte Erebor à la tête d'une nombreuse troupe de Nains pour reconquérir la Moria",
+        "it": "Balin guida da Erebor un folto seguito di Nani alla riconquista di Moria",
+        "ja": "バーリンが大勢のドワーフを率いてエレボールを発ち、モリアの奪還に向かう",
+        "ko": "발린이 모리아를 되찾고자 많은 난쟁이를 이끌고 에레보르를 떠난다",
+        "pt": "Balin parte de Erebor à frente de um grande grupo de anões para retomar Moria",
+        "ru": "Балин ведёт большой отряд гномов из Эребора отвоёвывать Морию",
+        "tr": "Balin, Moria'yı geri almak için kalabalık bir cüce topluluğunun başında Erebor'dan ayrılır",
+        "zh": "巴林率领大批矮人从埃瑞博出发，前去收复墨瑞亚"
+      }
+    },
+    {
+      "when": "TA 2994",
+      "text": {
+        "en": "An Orc hidden behind a stone shoots Balin, who has gone alone to look into Mirrormere",
+        "de": "Ein hinter einem Stein versteckter Ork erschießt Balin, als er allein in den Spiegelsee blicken will",
+        "es": "Un orco oculto tras una piedra mata de un flechazo a Balin, que ha ido solo a mirar en el Lago Espejo",
+        "fr": "Un Orque caché derrière une pierre abat d'une flèche Balin, venu seul regarder dans le Lac du Miroir",
+        "it": "Un Orco nascosto dietro una pietra uccide con una freccia Balin, andato da solo a guardare nel Mirolago",
+        "ja": "一人で鏡の湖をのぞきに行ったバーリンを、岩陰に潜むオークが射殺す",
+        "ko": "홀로 거울호수를 들여다보러 간 발린이 바위 뒤에 숨은 오르크의 화살에 맞는다",
+        "pt": "Um orc escondido atrás de uma pedra flecha Balin, que fora sozinho contemplar o Lago-espelho",
+        "ru": "Балин в одиночку идёт взглянуть в Зеркальное озеро, и его убивает стрелой орк, укрывшийся за камнем",
+        "tr": "Aynagöl'ün sularına bakmaya tek başına giden Balin'i, bir taşın ardına gizlenmiş bir ork okla vurur",
+        "zh": "巴林独自前去观看镜影湖，被躲在石头后的奥克射杀"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gimli and the Fellowship find Balin's tomb in the Chamber of Mazarbul",
+        "de": "Gimli und die Gemeinschaft finden in der Kammer von Mazarbul Balins Grab",
+        "es": "Gimli y la Comunidad encuentran la tumba de Balin en la Cámara de Mazarbul",
+        "fr": "Gimli et la Communauté découvrent la tombe de Balin dans la Chambre de Mazarbul",
+        "it": "Gimli e la Compagnia trovano la Tomba di Balin nella Camera di Mazarbul",
+        "ja": "ギムリと旅の仲間がマザルブルの間でバーリンの墓を見つける",
+        "ko": "김리와 원정대가 마자르불의 방에서 발린의 무덤을 발견한다",
+        "pt": "Gimli e a Sociedade encontram o túmulo de Balin na Câmara de Mazarbul",
+        "ru": "Гимли и Братство находят гробницу Балина в Чертоге Мазарбул",
+        "tr": "Gimli ve Kardeşlik, Mazarbul Odası'nda Balin'in mezarını bulur",
+        "zh": "吉姆利与魔戒同盟众人在马扎布尔室发现巴林之墓"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the Fellowship, reading the runes on the tomb in the Chamber of Mazarbul",
+        "de": "zur Gemeinschaft, beim Lesen der Runen auf dem Grab in der Kammer von Mazarbul",
+        "es": "a la Comunidad, leyendo las runas de la tumba en la Cámara de Mazarbul",
+        "fr": "à la Communauté, en lisant les runes de la tombe dans la Chambre de Mazarbul",
+        "it": "alla Compagnia, leggendo le rune sulla tomba nella Camera di Mazarbul",
+        "ja": "マザルブルの間で墓のルーン文字を読み、旅の仲間に",
+        "ko": "마자르불의 방에서 원정대에게, 무덤의 룬 문자를 읽으며",
+        "pt": "à Sociedade, lendo as runas do túmulo na Câmara de Mazarbul",
+        "ru": "Братству, читая руны на гробнице в Чертоге Мазарбул",
+        "tr": "Kardeşlik'e, Mazarbul Odası'nda mezarın üzerindeki rünleri okurken",
+        "zh": "对魔戒同盟众人，于马扎布尔室，念出墓上的如尼文"
+      }
+    }
+  ]
+}

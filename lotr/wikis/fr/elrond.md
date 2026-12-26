@@ -1,4 +1,4 @@
-![](elrond/1.jpg)
+![Elrond examine à Fondcombe une épée du trésor des Trolls (film)](elrond/1.jpg)
 
 > *« Le visage d'Elrond était sans âge, ni vieux ni jeune, bien qu'on pût y lire le souvenir de bien des choses, joyeuses et tristes. Ses cheveux étaient sombres comme les ombres du crépuscule, et sur eux était posé un diadème d'argent ; ses yeux étaient gris comme un soir clair, et on y voyait une lumière pareille à la lumière des étoiles. Il paraissait vénérable, tel un roi couronné de nombreux hivers, et pourtant vigoureux comme un guerrier éprouvé dans la plénitude de sa force. Il était le Seigneur de Fondcombe et puissant parmi les Elfes comme parmi les Hommes. »*
 >> \- La Communauté de l'Anneau

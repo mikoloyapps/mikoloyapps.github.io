@@ -1,4 +1,4 @@
-![](ulmo/1.jpg)
+![Ulmo ergue-se do mar com seu tridente enquanto uma grande onda arrebenta](ulmo/1.jpg)
 
 > *"Não ames em demasia a obra de tuas mãos …"*
 >> \- Ulmo, a Turgon, em O Silmarillion

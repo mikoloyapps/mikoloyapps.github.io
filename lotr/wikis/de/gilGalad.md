@@ -1,4 +1,4 @@
-![](gilGalad/1.jpg)
+![Hochkönig Gil-galad in goldenem Gewand mit seinem Speer Aeglos (Serie)](gilGalad/1.jpg)
 
 <53>**Gil-galad**, geboren als Artanáro, war ein Elb vom Volk der Noldor und der Sohn von Orodreth. Er war der letzte Hochkönig der Noldor in Mittelerde und trug viele Titel, darunter Hochkönig der Elben des Westens, König der Eldar, König von Lindon, Herr der Hochelben und Herr von Eriador.
 

@@ -1,4 +1,4 @@
-![](rohan/8.jpg)
+![Cavalieri con lunghe lance e stendardi verdi nelle pianure](rohan/8.jpg)
 
 > *"Vieni qui, Flagello degli Uomini, e ricevi un nuovo nome!"*
 >> \- Eorl al cavallo selvaggio che aveva ucciso suo padre, in Il ritorno del re, Appendice A

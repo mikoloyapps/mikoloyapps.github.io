@@ -1,4 +1,4 @@
-![](nienna/1.jpg)
+![Nienna, la Vala della pietà e del lutto, in lacrime](nienna/1.jpg)
 
 <53>**Nienna** era un'Ainu, annoverata fra gli Aratar, e una Vala responsabile della misericordia e del dolore diffusi in tutta Arda. Era sorella di Mandos e Irmo e non aveva sposo. La sua parte nella Musica degli Ainur fu di profonda tristezza, e da essa il dolore entrò nel mondo al suo principio. Aveva dominio sulle Aule di Nienna, che si trovavano al margine occidentale di Valinor, affacciate sul mare.
 

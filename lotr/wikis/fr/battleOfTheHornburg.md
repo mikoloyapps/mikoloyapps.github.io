@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![Assaut de nuit : des Uruk-hai escaladent le Mur du Gouffre à l'échelle (film)](battleOfTheHornburg/1.jpg)
 
 > *« Pourtant, l'aube est toujours l'espoir des hommes. »*
 >> \- Aragorn, à Gamelin pendant la bataille, dans Les Deux Tours

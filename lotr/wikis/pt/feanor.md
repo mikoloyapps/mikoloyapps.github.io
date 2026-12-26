@@ -1,4 +1,4 @@
-![](feanor/1.jpg)
+![Fëanor com as três Silmarils brilhando acima das mãos](feanor/1.jpg)
 
 <53>**Fëanor** era um elfo noldorin, o segundo Rei dos Noldor e um dos elfos da linhagem que partiu de Valinor, na terra de Aman, onde haviam vivido com os Valar.
 

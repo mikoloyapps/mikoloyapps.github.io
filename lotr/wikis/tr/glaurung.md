@@ -1,4 +1,4 @@
-![](glaurung/1.jpg)
+![Glaurung, Sayısız Gözyaşı Savaşı'nda cücelere ateş püskürtüyor](glaurung/1.jpg)
 
 > *"Selam sana, Húrin'in oğlu. Ne hoş bir karşılaşma!"*
 >> \- Glaurung, Nargothrond'un kapıları önünde Túrin'e, Silmarillion'da
@@ -58,7 +58,7 @@
 
 ## **Uçurumda Ölüm**
 
-![](turinTurambar/5.jpg)
+![Túrin, can çekişen Glaurung'un yanında baygın yatarken Níniel onlara bakıyor](turinTurambar/5.jpg)
 
 #### Glaurung uçurumda, Túrin kılıcının yanında yatıyor
 

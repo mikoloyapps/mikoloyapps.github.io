@@ -1,4 +1,4 @@
-![](finarfin/1.jpg)
+![Finarfin karda, yeşil bir höyüğün yanında diz çökmüş](finarfin/1.jpg)
 
 <53>**Finarfin**, Valinorlu bir Noldorin elfiydi.
 

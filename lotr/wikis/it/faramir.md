@@ -1,4 +1,4 @@
-![](faramir/1.jpg)
+![Faramir, Capitano di Gondor e figlio minore di Denethor (film)](faramir/1.jpg)
 
 > *"Non prenderei quest'oggetto nemmeno se lo trovassi sul ciglio della strada."*
 >> \- Faramir, a Frodo nell'Ithilien, in Le due torri

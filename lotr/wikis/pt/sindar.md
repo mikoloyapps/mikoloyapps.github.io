@@ -1,4 +1,4 @@
-![](sindar/1.jpg)
+![Thingol e Melian no trono, em meio à sua corte em Menegroth](sindar/1.jpg)
 
 <53>Os **Sindar** (Q.: "Cinzentos"), singular **Sinda**, também conhecidos como **elfos cinzentos**, eram um subgrupo dos elfos telerin que optaram por ficar em Beleriand e, portanto, não completaram a Grande Viagem até Aman. Esses elfos eram provavelmente considerados "cinzentos" pelos Exilados noldorin porque não eram nem elfos da luz, já que nunca haviam posto os pés nas Terras Imortais, nem Avari, ou elfos da escuridão, visto que tinham partido na viagem e, portanto, eram contados entre os Eldar. Por fim, os Sindar passaram a ser considerados Úmanyar, ou elfos do crepúsculo, juntamente com seus irmãos nandorin, alguns dos quais se tornaram os Laiquendi de Ossiriand.
 

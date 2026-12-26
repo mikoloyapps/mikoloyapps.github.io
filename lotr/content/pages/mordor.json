@@ -1,0 +1,203 @@
+{
+  "sentence": {
+    "en": "Walled by mountains on three sides, Mordor is the black land where Sauron raised Barad-dûr, forged the One Ring in Mount Doom and lost everything when it was destroyed there.",
+    "de": "An drei Seiten von Bergen umgeben, ist Mordor das schwarze Land, in dem Sauron Barad-dûr erbaute, im Schicksalsberg den Einen Ring schmiedete und alles verlor, als dieser dort vernichtet wurde.",
+    "es": "Cercada por montañas en tres de sus lados, Mordor es la tierra negra donde Sauron alzó Barad-dûr, forjó el Anillo Único en el Monte del Destino y lo perdió todo cuando allí mismo fue destruido.",
+    "fr": "Ceint de montagnes sur trois côtés, le Mordor est le pays noir où Sauron éleva Barad-dûr, forgea l'Anneau Unique dans la Montagne du Destin et perdit tout quand celui-ci y fut détruit.",
+    "it": "Cinta da monti su tre lati, Mordor è la terra nera dove Sauron innalzò Barad-dûr, forgiò l'Unico Anello nel Monte Fato e perse tutto quando lì l'Anello fu distrutto.",
+    "ja": "三方を山に囲まれたモルドールは、サウロンがバラド＝ドゥアを築き、滅びの山で一つの指輪を鍛え、その指輪が同じ山で破壊されたときにすべてを失った黒の国である。",
+    "ko": "삼면이 산맥으로 둘러싸인 암흑의 땅 모르도르는 사우론이 바랏두르를 세우고 운명의 산에서 절대반지를 벼려 냈으며, 그 반지가 그곳에서 파괴되면서 모든 것을 잃은 곳이다.",
+    "pt": "Cercada de montanhas por três lados, Mordor é a terra negra onde Sauron ergueu Barad-dûr, forjou o Um Anel na Montanha da Perdição e perdeu tudo quando o Anel foi ali destruído.",
+    "ru": "Мордор — чёрная страна, с трёх сторон закрытая горами: здесь Саурон воздвиг Барад-дур, выковал в Роковой горе Кольцо Всевластья и лишился всего, когда оно было там уничтожено.",
+    "tr": "Üç yanı dağlarla çevrili Mordor, Sauron'un Barad-dûr'u yükselttiği, Tek Yüzük'ü Hüküm Dağı'nda dövdüğü ve Yüzük orada yok edilince her şeyini yitirdiği kara ülkedir.",
+    "zh": "魔多三面环山，是一片黑暗的土地：索隆在此建起巴拉督尔，在末日山中铸成至尊戒，又因至尊戒在此销毁而失去一切。"
+  },
+  "facts": [
+    {
+      "label": "ruler",
+      "wiki": "sauron"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "East of Gondor and the river Anduin",
+        "de": "Östlich von Gondor und dem Anduin",
+        "es": "Al este de Gondor y del río Anduin",
+        "fr": "À l'est du Gondor et de l'Anduin",
+        "it": "A est di Gondor e del fiume Anduin",
+        "ja": "ゴンドールと大河アンドゥインの東",
+        "ko": "곤도르와 안두인강의 동쪽",
+        "pt": "A leste de Gondor e do rio Anduin",
+        "ru": "К востоку от Гондора и реки Андуин",
+        "tr": "Gondor'un ve Anduin Nehri'nin doğusu",
+        "zh": "刚铎与安都因河以东"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "The Black Land, the Land of Shadow",
+        "de": "Das Schwarze Land, Land des Schattens",
+        "es": "La Tierra Negra, el País de la Sombra",
+        "fr": "Le Pays Noir, le Pays de l'Ombre",
+        "it": "Terra Nera, Terra d'Ombra",
+        "ja": "黒の国、影の国",
+        "ko": "암흑의 땅, 어둠의 땅",
+        "pt": "Terra Negra, Terra da Sombra",
+        "ru": "Чёрная страна, Земля Тени",
+        "tr": "Kara Ülke, Gölge Ülkesi",
+        "zh": "黑暗之地、魔影之地"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Orcs, Trolls and enslaved Men",
+        "de": "Orks, Trolle und versklavte Menschen",
+        "es": "Orcos, Trolls y Hombres esclavizados",
+        "fr": "Orques, Trolls et Hommes asservis",
+        "it": "Orchi, Troll e Uomini in schiavitù",
+        "ja": "オーク、トロル、奴隷にされた人間",
+        "ko": "오르크, 트롤, 노예가 된 인간",
+        "pt": "Orcs, trolls e homens escravizados",
+        "ru": "Орки, тролли и порабощённые люди",
+        "tr": "Orklar, troller ve köle insanlar",
+        "zh": "奥克、食人妖和受奴役的人类"
+      },
+      "wiki": "orcs"
+    },
+    {
+      "label": "fell",
+      "when": "TA 3019"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Sauron chooses Mordor as his realm because mountains guard it on three sides",
+        "de": "Sauron wählt Mordor zu seinem Reich, weil Berge es an drei Seiten schützen",
+        "es": "Sauron elige Mordor como reino porque las montañas lo protegen por tres lados",
+        "fr": "Sauron choisit pour royaume le Mordor, que des montagnes protègent sur trois côtés",
+        "it": "Sauron sceglie Mordor come suo regno perché le montagne la proteggono su tre lati",
+        "ja": "サウロンが、三方を山に守られたモルドールを自らの王国に選ぶ",
+        "ko": "사우론이 삼면을 산맥이 지켜 주는 모르도르를 자신의 영토로 택한다",
+        "pt": "Sauron escolhe Mordor como seu reino porque as montanhas a protegem por três lados",
+        "ru": "Саурон выбирает Мордор своим владением: с трёх сторон его защищают горы",
+        "tr": "Sauron, üç yanını dağlar koruduğu için Mordor'u kendine ülke seçer",
+        "zh": "索隆看中魔多三面有群山拱卫，选择此地作为自己的国度"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron forges the One Ring in the fires of Mount Doom",
+        "de": "Sauron schmiedet den Einen Ring im Feuer des Schicksalsbergs",
+        "es": "Sauron forja el Anillo Único en los fuegos del Monte del Destino",
+        "fr": "Sauron forge l'Anneau Unique dans les feux de la Montagne du Destin",
+        "it": "Sauron forgia l'Unico Anello nei fuochi del Monte Fato",
+        "ja": "サウロンが滅びの山の火で一つの指輪を鍛える",
+        "ko": "사우론이 운명의 산의 불길 속에서 절대반지를 벼려 낸다",
+        "pt": "Sauron forja o Um Anel no fogo da Montanha da Perdição",
+        "ru": "Саурон выковывает Кольцо Всевластья в пламени Роковой горы",
+        "tr": "Sauron, Tek Yüzük'ü Hüküm Dağı'nın ateşlerinde döver",
+        "zh": "索隆在末日山的烈火中铸造至尊戒"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "After a seven-year siege of Barad-dûr, the Last Alliance defeats Sauron on the slopes of Mount Doom",
+        "de": "Nach siebenjähriger Belagerung von Barad-dûr besiegt das Letzte Bündnis Sauron am Hang des Schicksalsbergs",
+        "es": "Tras siete años de sitio a Barad-dûr, la Última Alianza vence a Sauron en las laderas del Monte del Destino",
+        "fr": "Après sept ans de siège à Barad-dûr, la Dernière Alliance bat Sauron sur les pentes de la Montagne du Destin",
+        "it": "Dopo sette anni d'assedio a Barad-dûr, l'Ultima Alleanza sconfigge Sauron sulle pendici del Monte Fato",
+        "ja": "7年に及ぶバラド＝ドゥアの包囲の末、最後の同盟が滅びの山の山腹でサウロンを破る",
+        "ko": "최후의 동맹이 7년간의 바랏두르 공성 끝에 운명의 산 비탈에서 사우론을 물리친다",
+        "pt": "Após sete anos de cerco a Barad-dûr, a Última Aliança derrota Sauron nas encostas da Montanha da Perdição",
+        "ru": "После семилетней осады Барад-дура Последний союз побеждает Саурона на склонах Роковой горы",
+        "tr": "Yedi yıllık Barad-dûr Kuşatması'nın ardından Son İttifak, Sauron'u Hüküm Dağı'nın yamaçlarında yener",
+        "zh": "巴拉督尔被围七年后，最后联盟在末日山的山坡上击败索隆"
+      }
+    },
+    {
+      "when": "TA 1636",
+      "text": {
+        "en": "The Great Plague strikes, Gondor's watch on Mordor fails and evil begins to creep back",
+        "de": "Die Große Pest wütet, Gondors Wacht über Mordor erlischt, und das Böse kehrt schleichend zurück",
+        "es": "Llega la Gran Peste, Gondor descuida la vigilancia de Mordor y el mal empieza a regresar",
+        "fr": "La Grande Peste frappe, la garde du Gondor sur le Mordor se relâche et le mal commence à y revenir",
+        "it": "Infuria la Grande Peste, la guardia di Gondor su Mordor viene meno e il male ricomincia a insinuarvisi",
+        "ja": "大悪疫が襲い、ゴンドールのモルドール監視が途絶えて、悪しきものがふたたび忍び込みはじめる",
+        "ko": "대역병이 돌아 곤도르의 모르도르 감시가 무너지고 악의 무리가 다시 스며들기 시작한다",
+        "pt": "A Grande Peste se alastra, a vigilância de Gondor sobre Mordor cessa e o mal começa a voltar aos poucos",
+        "ru": "Приходит Великая чума, Гондор перестаёт стеречь Мордор, и зло начинает понемногу возвращаться",
+        "tr": "Büyük Veba patlak verir, Gondor'un Mordor nöbeti son bulur ve kötülük sinsice geri dönmeye başlar",
+        "zh": "大瘟疫暴发，刚铎对魔多的监视就此中断，邪恶开始悄悄潜回"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "The Nazgûl re-enter Mordor and begin to rebuild its might",
+        "de": "Die Nazgûl kehren nach Mordor zurück und beginnen, seine Macht wieder aufzubauen",
+        "es": "Los Nazgûl vuelven a entrar en Mordor y empiezan a reconstruir su poderío",
+        "fr": "Les Nazgûl rentrent au Mordor et commencent à en rebâtir la puissance",
+        "it": "I Nazgûl rientrano a Mordor e cominciano a ricostruirne la potenza",
+        "ja": "ナズグルがモルドールに戻り、その勢力の再建に取りかかる",
+        "ko": "나즈굴이 모르도르에 다시 들어와 그 세력을 재건하기 시작한다",
+        "pt": "Os Nazgûl retornam a Mordor e começam a reconstruir o poderio do reino",
+        "ru": "Назгулы вновь вступают в Мордор и начинают восстанавливать его мощь",
+        "tr": "Nazgûller yeniden Mordor'a girer ve ülkenin gücünü baştan kurmaya başlar",
+        "zh": "那兹古尔重返魔多，着手重建其势力"
+      }
+    },
+    {
+      "when": "TA 2942",
+      "text": {
+        "en": "Sauron returns in secret to Mordor after letting himself be driven from Dol Guldur",
+        "de": "Sauron kehrt heimlich nach Mordor zurück, nachdem er sich aus Dol Guldur hat vertreiben lassen",
+        "es": "Sauron regresa en secreto a Mordor tras dejarse expulsar de Dol Guldur",
+        "fr": "Sauron regagne en secret le Mordor après s'être laissé chasser de Dol Guldur",
+        "it": "Sauron torna in segreto a Mordor dopo essersi lasciato scacciare da Dol Guldur",
+        "ja": "サウロンが、わざとドル・グルドゥアを追われてみせたのち、ひそかにモルドールへ帰還する",
+        "ko": "사우론이 돌 굴두르에서 일부러 쫓겨난 뒤 은밀히 모르도르로 돌아온다",
+        "pt": "Sauron volta em segredo a Mordor depois de se deixar expulsar de Dol Guldur",
+        "ru": "Саурон, позволив изгнать себя из Дол Гулдура, тайно возвращается в Мордор",
+        "tr": "Dol Guldur'dan sürülmesine göz yuman Sauron, gizlice Mordor'a döner",
+        "zh": "索隆故意让自己被逐出多古尔都，随后秘密返回魔多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The One Ring is destroyed, and Barad-dûr and the Black Gate collapse into ruin",
+        "de": "Der Eine Ring wird vernichtet, Barad-dûr und das Schwarze Tor stürzen in Trümmer",
+        "es": "El Anillo Único es destruido, y Barad-dûr y la Puerta Negra se derrumban",
+        "fr": "L'Anneau Unique est détruit ; Barad-dûr et la Porte Noire s'effondrent",
+        "it": "L'Unico Anello viene distrutto, e Barad-dûr e il Cancello Nero crollano in rovina",
+        "ja": "一つの指輪が破壊され、バラド＝ドゥアと黒門が崩れ落ちる",
+        "ko": "절대반지가 파괴되고 바랏두르와 암흑의 성문이 무너져 폐허가 된다",
+        "pt": "O Um Anel é destruído, e Barad-dûr e o Portão Negro desabam em ruínas",
+        "ru": "Кольцо Всевластья уничтожено, Барад-дур и Чёрные врата обращаются в руины",
+        "tr": "Tek Yüzük yok edilir, Barad-dûr ile Kara Kapı yıkılıp yerle bir olur",
+        "zh": "至尊戒销毁，巴拉督尔与黑门崩塌，化为废墟"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn frees Sauron's slaves and gives them the lands around the Sea of Núrnen",
+        "de": "Aragorn befreit Saurons Sklaven und gibt ihnen das Land rings um das Meer von Núrnen",
+        "es": "Aragorn libera a los esclavos de Sauron y les entrega las tierras que rodean el Mar de Núrnen",
+        "fr": "Aragorn libère les esclaves de Sauron et leur donne les terres qui entourent la Mer de Núrnen",
+        "it": "Aragorn libera gli schiavi di Sauron e dona loro le terre intorno al Mare di Núrnen",
+        "ja": "アラゴルンがサウロンの奴隷を解放し、ヌアネン湖周辺の土地を与える",
+        "ko": "아라고른이 사우론의 노예들을 해방하고 누르넨해 주변의 땅을 내준다",
+        "pt": "Aragorn liberta os escravos de Sauron e lhes dá as terras em torno do Mar de Núrnen",
+        "ru": "Арагорн освобождает рабов Саурона и отдаёт им земли вокруг моря Нурнен",
+        "tr": "Aragorn, Sauron'un kölelerini azat eder ve Núrnen Denizi'nin çevresindeki toprakları onlara verir",
+        "zh": "阿拉贡释放索隆的奴隶，并把努尔能海周围的土地赐给他们"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](elwing/1.jpg)
+![Elwing la Bianca con uccelli bianchi in volo tra le nuvole accanto a lei](elwing/1.jpg)
 
 <53>**Elwing**, nota anche come **Elwing la Bianca**, era la figlia di Dior il Bello e di sua moglie Nimloth. Era la sorella minore dei fratelli gemelli Eluréd ed Elurín. Divenne la moglie di Eärendil il Marinaio e fu la madre di Elrond ed Elros.
 

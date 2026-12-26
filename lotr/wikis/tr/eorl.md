@@ -1,4 +1,4 @@
-![](rohan/8.jpg)
+![Ovalarda uzun mızraklı, yeşil sancaklı atlılar](rohan/8.jpg)
 
 > *"Gel buraya İnsan Felaketi, gel de yeni bir ad al!"*
 >> \- Eorl, babasını öldüren yabani ata, Kralın Dönüşü, Ek A

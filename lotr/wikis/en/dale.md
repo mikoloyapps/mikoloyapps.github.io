@@ -1,4 +1,4 @@
-![](dale/1.jpg)
+![Thorin's company looks out over the ruins of Dale (film)](dale/1.jpg)
 
 > *"The bells were ringing in the dale / And men looked up with faces pale"*
 >> \- Thorin's Dwarves, singing to Bilbo at Bag End in The Hobbit

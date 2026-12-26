@@ -1,4 +1,4 @@
-![](mithril/1.jpg)
+![Elrond esamina un pezzo di mithril sotto lo sguardo del principe Durin (serie)](mithril/1.jpg)
 
 > *"Mithril! Tutti lo desideravano."*
 >> \- Gandalf alla Compagnia, a Moria, in La Compagnia dell'Anello

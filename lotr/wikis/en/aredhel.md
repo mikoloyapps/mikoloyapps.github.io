@@ -1,4 +1,4 @@
-![](aredhel/1.jpg)
+![Aredhel takes the hand of Eöl the Dark Elf in the forest of Nan Elmoth](aredhel/1.jpg)
 
 <53>**Aredhel**, also known as Aredhel Ar-Feiniel, the "White Lady of the Ñoldor", was the only daughter and third child of the Ñoldorin High-prince Fingolfin and his wife Anairë. Aredhel was the sister of Fingon, Turgon and Argon, and the mother of Maeglin.
 

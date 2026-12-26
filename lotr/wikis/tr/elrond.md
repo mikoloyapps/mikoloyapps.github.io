@@ -1,4 +1,4 @@
-![](elrond/1.jpg)
+![Elrond, Ayrıkvadi'de trol hazinesinden çıkan bir kılıcı inceliyor (film)](elrond/1.jpg)
 
 > *"Elrond'un yüzü yaşsızdı, ne yaşlı ne gençti; yine de bu yüzde hem sevinçli hem kederli pek çok şeyin anısı yazılıydı. Saçları alacakaranlığın gölgeleri kadar koyuydu ve başında gümüşten ince bir taç vardı; gözleri berrak bir akşam kadar griydi ve içlerinde yıldızların ışığına benzer bir ışık vardı. Nice kışlarla taçlanmış bir kral gibi saygıdeğer, ama gücünün doruğundaki sınanmış bir savaşçı kadar da dinç görünüyordu. Ayrıkvadi Efendisi'ydi ve hem elfler hem de insanlar arasında kudretliydi."*
 >> \- Yüzük Kardeşliği

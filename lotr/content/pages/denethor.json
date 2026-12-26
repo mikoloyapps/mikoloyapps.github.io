@@ -1,0 +1,163 @@
+{
+  "sentence": {
+    "en": "Denethor led his people over the Blue Mountains to Ossiriand and died on the hill of Amon Ereb, the only king the Green-elves ever had.",
+    "de": "Denethor führte sein Volk über die Blauen Berge nach Ossiriand und fiel auf dem Hügel Amon Ereb – der einzige König, den die Grünelben je hatten.",
+    "es": "Denethor condujo a su pueblo a Ossiriand a través de las Montañas Azules y murió en la colina de Amon Ereb; fue el único rey que tuvieron jamás los Elfos Verdes.",
+    "fr": "Denethor mena son peuple par-delà les Montagnes Bleues jusqu'en Ossiriand et mourut sur la colline d'Amon Ereb, seul roi que les Elfes Verts aient jamais eu.",
+    "it": "Denethor guidò la sua gente oltre i Monti Azzurri fino all'Ossiriand e morì sul colle di Amon Ereb: fu l'unico re che gli Elfi Verdi abbiano mai avuto.",
+    "ja": "民を率いて青の山脈を越え、オッシリアンドに至ったデネソールは、緑のエルフが戴いた唯一の王であり、アモン・エレブの丘で命を落とした。",
+    "ko": "데네소르는 백성을 이끌고 청색산맥을 넘어 옷시리안드로 갔고, 아몬 에레브 언덕에서 전사한 초록요정의 처음이자 마지막 왕이다.",
+    "pt": "Denethor conduziu seu povo pelas Montanhas Azuis até Ossiriand e morreu na colina de Amon Ereb, o único rei que os elfos verdes jamais tiveram.",
+    "ru": "Денетор привёл свой народ через Синие горы в Оссирианд и погиб на холме Амон Эреб — единственный король, который когда-либо был у зелёных эльфов.",
+    "tr": "Denethor, halkını Mavi Dağlar'ın ötesine, Ossiriand'a götürdü ve Amon Ereb tepesinde can verdi; Yeşil Elflerin gelmiş geçmiş tek kralıydı.",
+    "zh": "德内梭尔率领族人翻越蓝色山脉，来到欧西瑞安德，最终战死在阿蒙埃瑞布山丘上；绿精灵自始至终只有过他这一位国王。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "First and last King of the Laiquendi",
+        "de": "Erster und letzter König der Laiquendi",
+        "es": "Primer y último Rey de los Laiquendi",
+        "fr": "Premier et dernier Roi des Laiquendi",
+        "it": "Primo e ultimo Re dei Laiquendi",
+        "ja": "ライクウェンディの最初にして最後の王",
+        "ko": "라이퀜디의 처음이자 마지막 왕",
+        "pt": "Primeiro e último Rei dos Laiquendi",
+        "ru": "Первый и последний Король Лаиквенди",
+        "tr": "Laiquendi'nin ilk ve son Kralı",
+        "zh": "莱昆迪的首任暨末代国王"
+      },
+      "wiki": "laiquendi"
+    },
+    {
+      "label": "people",
+      "wiki": "nandor"
+    },
+    {
+      "label": "father",
+      "text": {
+        "en": "Lenwë",
+        "de": "Lenwe",
+        "es": "Lenwë",
+        "fr": "Lenwë",
+        "it": "Lenwë",
+        "ja": "レンウェ",
+        "ko": "렌웨",
+        "pt": "Lenwë",
+        "ru": "Ленвэ",
+        "tr": "Lenwë",
+        "zh": "兰威"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Ossiriand, in the east of Beleriand",
+        "de": "Ossiriand, im Osten Beleriands",
+        "es": "Ossiriand, en el este de Beleriand",
+        "fr": "Ossiriand, dans l'est du Beleriand",
+        "it": "Ossiriand, nell'est del Beleriand",
+        "ja": "ベレリアンド東部のオッシリアンド",
+        "ko": "벨레리안드 동부 옷시리안드",
+        "pt": "Ossiriand, no leste de Beleriand",
+        "ru": "Оссирианд, на востоке Белерианда",
+        "tr": "Ossiriand, Beleriand'ın doğusu",
+        "zh": "贝烈瑞安德东部的欧西瑞安德"
+      }
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "Slain on Amon Ereb in the First Battle",
+        "de": "Gefallen auf Amon Ereb, Erste Schlacht",
+        "es": "Caído en Amon Ereb en la Primera Batalla",
+        "fr": "Tué à Amon Ereb, à la Première Bataille",
+        "it": "Amon Ereb, ucciso nella Prima Battaglia",
+        "ja": "第一の合戦（アモン・エレブで戦死）",
+        "ko": "첫 번째 전투, 아몬 에레브에서 전사",
+        "pt": "Em Amon Ereb, na Primeira Batalha",
+        "ru": "Гибель на Амон Эребе в Первой битве",
+        "tr": "Birinci Savaş'ta, Amon Ereb'de düştü",
+        "zh": "第一战中阵亡于阿蒙埃瑞布"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Denethor hears of Thingol's power and leads many of the Nandor over the Blue Mountains",
+        "de": "Denethor hört von Thingols Macht und führt viele der Nandor über die Blauen Berge",
+        "es": "Denethor oye hablar del poder de Thingol y guía a muchos de los Nandor a través de las Montañas Azules",
+        "fr": "Denethor apprend la puissance de Thingol et conduit nombre de Nandor par-delà les Montagnes Bleues",
+        "it": "Denethor ha notizia della potenza di Thingol e guida molti dei Nandor oltre i Monti Azzurri",
+        "ja": "シンゴルの威勢を伝え聞いたデネソールが、多くのナンドールを率いて青の山脈を越える",
+        "ko": "싱골의 위세를 전해 들은 데네소르가 많은 난도르를 이끌고 청색산맥을 넘는다",
+        "pt": "Denethor ouve falar do poder de Thingol e conduz muitos dos Nandor através das Montanhas Azuis",
+        "ru": "Денетор узнаёт о могуществе Тингола и ведёт многих Нандор через Синие горы",
+        "tr": "Thingol'ün gücünü duyan Denethor, Nandor'un birçoğunu Mavi Dağlar'ın ötesine götürür",
+        "zh": "德内梭尔听闻辛葛势力强大，率领许多南多族精灵越过蓝色山脉"
+      }
+    },
+    {
+      "text": {
+        "en": "Denethor's people settle in Ossiriand, in the east of Beleriand, and he becomes their king",
+        "de": "Denethors Volk lässt sich in Ossiriand im Osten Beleriands nieder, und er wird sein König",
+        "es": "El pueblo de Denethor se asienta en Ossiriand, en el este de Beleriand, y él se convierte en su rey",
+        "fr": "Les siens s'établissent en Ossiriand, dans l'est du Beleriand, et Denethor devient leur roi",
+        "it": "La gente di Denethor si stabilisce nell'Ossiriand, nell'est del Beleriand, e lui ne diventa re",
+        "ja": "デネソールの民がベレリアンド東部のオッシリアンドに住みつき、デネソールがその王となる",
+        "ko": "데네소르의 백성이 벨레리안드 동부 옷시리안드에 정착하고, 그는 그들의 왕이 된다",
+        "pt": "O povo de Denethor se estabelece em Ossiriand, no leste de Beleriand, e ele se torna seu rei",
+        "ru": "Народ Денетора селится в Оссирианде, на востоке Белерианда, и Денетор становится его королём",
+        "tr": "Denethor'un halkı Beleriand'ın doğusundaki Ossiriand'a yerleşir, Denethor da kralları olur",
+        "zh": "德内梭尔的族人定居贝烈瑞安德东部的欧西瑞安德，他成为他们的国王"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth returns from Aman and looses an army on Beleriand in the First Battle",
+        "de": "Morgoth kehrt aus Aman zurück und lässt in der Ersten Schlacht ein Heer auf Beleriand los",
+        "es": "Morgoth regresa de Aman y lanza un ejército sobre Beleriand en la Primera Batalla",
+        "fr": "Morgoth revient d'Aman et lance une armée sur le Beleriand : c'est la Première Bataille",
+        "it": "Morgoth torna da Aman e scaglia un esercito contro il Beleriand nella Prima Battaglia",
+        "ja": "モルゴスがアマンから戻り、第一の合戦でベレリアンドに軍勢を放つ",
+        "ko": "아만에서 돌아온 모르고스가 첫 번째 전투를 일으켜 벨레리안드에 군대를 풀어놓는다",
+        "pt": "Morgoth retorna de Aman e lança um exército sobre Beleriand na Primeira Batalha",
+        "ru": "Моргот возвращается из Амана и в Первой битве бросает на Белерианд своё войско",
+        "tr": "Morgoth Aman'dan döner ve Birinci Savaş'ta Beleriand'ın üzerine bir ordu salar",
+        "zh": "魔苟斯从阿门洲归来，发兵进犯贝烈瑞安德，第一战爆发"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth's army drives the Green-elves back to Amon Ereb, where Denethor is slain",
+        "de": "Morgoths Heer drängt die Grünelben zum Amon Ereb zurück, wo Denethor fällt",
+        "es": "El ejército de Morgoth hace retroceder a los Elfos Verdes hasta Amon Ereb, donde cae Denethor",
+        "fr": "L'armée de Morgoth repousse les Elfes Verts jusqu'à Amon Ereb, où Denethor est tué",
+        "it": "L'esercito di Morgoth ricaccia gli Elfi Verdi fino ad Amon Ereb, dove Denethor viene ucciso",
+        "ja": "モルゴスの軍勢が緑のエルフをアモン・エレブまで追いつめ、デネソールがその地で討たれる",
+        "ko": "모르고스의 군대가 초록요정을 아몬 에레브로 몰아붙이고, 그곳에서 데네소르가 전사한다",
+        "pt": "O exército de Morgoth faz os elfos verdes recuarem até Amon Ereb, onde Denethor é morto",
+        "ru": "Войско Моргота оттесняет зелёных эльфов к Амон Эребу, где гибнет Денетор",
+        "tr": "Morgoth'un ordusu Yeşil Elfleri Amon Ereb'e kadar geriletir; Denethor orada öldürülür",
+        "zh": "魔苟斯的大军将绿精灵逼退至阿蒙埃瑞布，德内梭尔在那里阵亡"
+      }
+    },
+    {
+      "text": {
+        "en": "After Denethor's death the Green-elves withdraw and never again name a king",
+        "de": "Nach Denethors Tod ziehen sich die Grünelben zurück und ernennen nie wieder einen König",
+        "es": "Tras la muerte de Denethor, los Elfos Verdes se retiran y nunca vuelven a nombrar rey",
+        "fr": "Après la mort de Denethor, les Elfes Verts se retirent et ne se donnent plus jamais de roi",
+        "it": "Morto Denethor, gli Elfi Verdi si ritirano e non nominano mai più un re",
+        "ja": "デネソールの死後、緑のエルフは身を引き、二度と王を立てない",
+        "ko": "데네소르가 죽은 뒤 초록요정은 물러나 다시는 왕을 세우지 않는다",
+        "pt": "Após a morte de Denethor, os elfos verdes se retiram e nunca mais proclamam um rei",
+        "ru": "После гибели Денетора зелёные эльфы отступают и больше никогда не провозглашают короля",
+        "tr": "Denethor'un ölümünden sonra Yeşil Elfler kabuğuna çekilir ve bir daha kral seçmez",
+        "zh": "德内梭尔死后，绿精灵退避隐居，从此不再立王"
+      }
+    }
+  ]
+}

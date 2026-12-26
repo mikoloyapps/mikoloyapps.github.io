@@ -1,0 +1,257 @@
+{
+  "sentence": {
+    "en": "The Great Eagles of Manwë scarred Morgoth's face and fetched Frodo from Mount Doom, yet shunned the homes of Men for fear of being shot as sheep thieves.",
+    "de": "Die Großen Adler Manwes zerfurchten Morgoths Gesicht und holten Frodo vom Schicksalsberg, doch die Wohnstätten der Menschen mieden sie, aus Furcht, als Schafdiebe beschossen zu werden.",
+    "es": "Las Grandes Águilas de Manwë marcaron el rostro de Morgoth y sacaron a Frodo del Monte del Destino, pero rehuían las casas de los Hombres por miedo a que les dispararan por robar ovejas.",
+    "fr": "Les Grands Aigles de Manwë balafrèrent Morgoth au visage et tirèrent Frodon de la Montagne du Destin, mais évitaient les demeures des Hommes, de peur d'être abattus comme voleurs de moutons.",
+    "it": "Le Grandi Aquile di Manwë sfregiarono il volto di Morgoth e salvarono Frodo dal Monte Fato, ma evitavano le case degli Uomini per non farsi abbattere come ladre di pecore.",
+    "ja": "マンウェの大鷲は、モルゴスの顔に傷を刻み、滅びの山からフロドを救い出したほどの鳥でありながら、羊泥棒として射られるのを恐れて人間の住む里を避けていた。",
+    "ko": "만웨의 큰독수리는 모르고스의 얼굴에 흉터를 남기고 운명의 산에서 프로도를 구해 냈지만, 양 도둑으로 몰려 화살을 맞을까 봐 인간의 마을은 멀리했다.",
+    "pt": "As grandes águias de Manwë marcaram o rosto de Morgoth e buscaram Frodo na Montanha da Perdição, mas evitavam as moradas dos homens, temendo levar flechadas como ladras de ovelhas.",
+    "ru": "Великие орлы Манвэ изранили лицо Морготу и унесли Фродо с Роковой горы, но жилищ людей сторонились: боялись, что их примут за похитителей овец и подстрелят.",
+    "tr": "Manwë'nin Büyük Kartalları Morgoth'un yüzünü yaraladı, Frodo'yu Hüküm Dağı'ndan aldı; ama koyun hırsızı diye vurulma korkusuyla insanların yurtlarından uzak durdu.",
+    "zh": "曼威麾下的大鹰曾抓伤魔苟斯的脸，也曾从末日山接回弗罗多，却对人类的居所避而远之，生怕被当成偷羊贼射下来。"
+  },
+  "facts": [
+    {
+      "label": "serves",
+      "text": {
+        "en": "Manwë, lord of the winds",
+        "de": "Manwe, Herr der Winde",
+        "es": "Manwë, señor de los vientos",
+        "fr": "Manwë, seigneur des vents",
+        "it": "Manwë, signore dei venti",
+        "ja": "風の王マンウェ",
+        "ko": "바람의 왕 만웨",
+        "pt": "Manwë, senhor dos ventos",
+        "ru": "Манвэ, повелитель ветров",
+        "tr": "Rüzgârların efendisi Manwë",
+        "zh": "众风之主曼威"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Crissaegrim, later the Misty Mountains",
+        "de": "Crissaegrim, später das Nebelgebirge",
+        "es": "Crissaegrim; luego, Montañas Nubladas",
+        "fr": "Crissaegrim, puis les Monts Brumeux",
+        "it": "Crissaegrim, poi le Montagne Nebbiose",
+        "ja": "クリッサイグリム、のちに霧ふり山脈",
+        "ko": "크릿사에그림, 이후 안개산맥",
+        "pt": "Crissaegrim; depois, Montanhas Sombrias",
+        "ru": "Криссаэгрим, позже Мглистые горы",
+        "tr": "Crissaegrim, sonra Dumanlı Dağlar",
+        "zh": "克瑞赛格林，后为迷雾山脉"
+      }
+    },
+    {
+      "label": "leader",
+      "text": {
+        "en": "Thorondor, later Gwaihir the Windlord",
+        "de": "Thorondor, später Gwaihir der Windfürst",
+        "es": "Thorondor; más tarde, Gwaihir",
+        "fr": "Thorondor, puis Gwaihir",
+        "it": "Thorondor, poi Gwaihir Signore dei Venti",
+        "ja": "ソロンドール、のちに風早彦グワイヒア",
+        "ko": "소론도르, 이후 바람의 왕 과이히르",
+        "pt": "Thorondor; depois, Gwaihir",
+        "ru": "Торондор, позже Гваихир",
+        "tr": "Thorondor, sonra Rüzgâr Efendisi Gwaihir",
+        "zh": "梭隆多，后为风王格怀希尔"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Rescuing Frodo and Sam from Mount Doom",
+        "de": "Rettung Frodos und Sams aus Mordor",
+        "es": "Rescatar a Frodo y a Sam en Mordor",
+        "fr": "Le sauvetage de Frodon et de Sam",
+        "it": "Aver salvato Frodo e Sam dal Monte Fato",
+        "ja": "滅びの山からフロドとサムを救出",
+        "ko": "운명의 산에서 프로도와 샘 구출",
+        "pt": "O resgate de Frodo e Sam em Mordor",
+        "ru": "Спасение Фродо и Сэма с Роковой горы",
+        "tr": "Frodo ve Sam'i Hüküm Dağı'ndan kurtarmak",
+        "zh": "从末日山救出弗罗多与山姆"
+      },
+      "wiki": "mountDoom"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Speech, and strength to carry a wizard",
+        "de": "Sprachgabe und Kraft, Zauberer zu tragen",
+        "es": "Habla y fuerza para cargar con un mago",
+        "fr": "Parole, force de porter un magicien",
+        "it": "Parola e forza per portare uno Stregone",
+        "ja": "言葉を話す力、魔法使いを運ぶ強さ",
+        "ko": "말하기, 마법사를 실어 나르는 힘",
+        "pt": "Fala, e força para carregar um mago",
+        "ru": "Дар речи и сила поднять волшебника",
+        "tr": "Konuşma yetisi, büyücü taşıyacak kuvvet",
+        "zh": "通晓语言，力气足以载起巫师"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 5",
+      "text": {
+        "en": "Thorondor carries Fingon up to Maedhros, who hangs by one wrist from a cliff of Thangorodrim",
+        "de": "Thorondor trägt Fingon zu Maedhros hinauf, der an einem Handgelenk an einer Felswand von Thangorodrim hängt",
+        "es": "Thorondor lleva a Fingon hasta Maedhros, que cuelga de una muñeca en un precipicio de Thangorodrim",
+        "fr": "Thorondor porte Fingon jusqu'à Maedhros, pendu par un poignet à une paroi du Thangorodrim",
+        "it": "Thorondor porta Fingon fino a Maedhros, appeso per un polso a una rupe di Thangorodrim",
+        "ja": "ソロンドールがフィンゴンを乗せ、サンゴロドリムの絶壁に片手首で吊られたマイズロスのもとへ運ぶ",
+        "ko": "소론도르가 상고로드림 절벽에 한쪽 손목으로 매달린 마에드로스에게 핑곤을 태워 간다",
+        "pt": "Thorondor leva Fingon até Maedhros, que pende por um pulso de um penhasco de Thangorodrim",
+        "ru": "Торондор поднимает Фингона к Маэдросу, который висит на утёсе Тангородрима, прикованный за запястье",
+        "tr": "Thorondor, Fingon'u Thangorodrim'de bir uçuruma tek bileğinden asılı duran Maedhros'un yanına çıkarır",
+        "zh": "梭隆多载着芬巩飞到迈兹洛斯身边，后者被扣住一只手腕，悬吊在桑戈洛锥姆的峭壁上"
+      }
+    },
+    {
+      "when": "FA 456",
+      "text": {
+        "en": "Thorondor tears Morgoth's face and carries away the body of Fingolfin",
+        "de": "Thorondor zerkratzt Morgoth das Gesicht und trägt Fingolfins Leichnam davon",
+        "es": "Thorondor desgarra el rostro de Morgoth y se lleva el cuerpo de Fingolfin",
+        "fr": "Thorondor lacère le visage de Morgoth et emporte le corps de Fingolfin",
+        "it": "Thorondor squarcia il volto di Morgoth e porta via il corpo di Fingolfin",
+        "ja": "ソロンドールがモルゴスの顔を引き裂き、フィンゴルフィンの亡骸を運び去る",
+        "ko": "소론도르가 모르고스의 얼굴을 할퀴고 핑골핀의 시신을 실어 간다",
+        "pt": "Thorondor dilacera o rosto de Morgoth e leva embora o corpo de Fingolfin",
+        "ru": "Торондор раздирает Морготу лицо и уносит тело Финголфина",
+        "tr": "Thorondor, Morgoth'un yüzünü yırtar ve Fingolfin'in naaşını alıp götürür",
+        "zh": "梭隆多抓破魔苟斯的脸，带走芬国昐的遗体"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "The Eagles hurl Orcs from the mountain pass where the refugees of Gondolin are ambushed",
+        "de": "Die Adler stürzen Orks vom Gebirgspass, auf dem die Flüchtlinge aus Gondolin in einen Hinterhalt geraten",
+        "es": "Las Águilas despeñan a los orcos del paso de montaña donde han emboscado a los fugitivos de Gondolin",
+        "fr": "Au col où les réfugiés de Gondolin tombent dans une embuscade, les Aigles jettent les Orques dans le vide",
+        "it": "Le Aquile scagliano giù gli Orchi dal passo montano dove i profughi di Gondolin cadono in un'imboscata",
+        "ja": "ゴンドリンの落人が待ち伏せに遭った峠から、大鷲がオークを投げ落とす",
+        "ko": "곤돌린 피난민들이 매복에 걸린 고갯길에서 독수리들이 오르크를 아래로 내던진다",
+        "pt": "As águias derrubam os orcs do desfiladeiro onde os refugiados de Gondolin caem numa emboscada",
+        "ru": "Орлы сбрасывают орков с горного перевала, где беженцы из Гондолина попали в засаду",
+        "tr": "Kartallar, Gondolin mültecilerinin pusuya düşürüldüğü dağ geçidinden orkları aşağı savurur",
+        "zh": "刚多林的流亡者在山口遇伏，大鹰将奥克掀下山崖"
+      }
+    },
+    {
+      "text": {
+        "en": "Thorondor's Eagles fight beside Eärendil against the winged dragons in the War of Wrath",
+        "de": "Thorondors Adler kämpfen im Krieg des Zorns an Earendils Seite gegen die geflügelten Drachen",
+        "es": "Las Águilas de Thorondor luchan junto a Eärendil contra los dragones alados en la Guerra de la Cólera",
+        "fr": "Les Aigles de Thorondor combattent aux côtés d'Eärendil les dragons ailés lors de la Guerre de la Colère",
+        "it": "Le Aquile di Thorondor combattono al fianco di Eärendil contro i draghi alati nella Guerra d'Ira",
+        "ja": "怒りの戦いで、ソロンドール率いる大鷲がエアレンディルとともに翼ある竜と戦う",
+        "ko": "분노의 전쟁에서 소론도르의 독수리들이 에아렌딜과 함께 날개 달린 용들에 맞서 싸운다",
+        "pt": "As águias de Thorondor lutam ao lado de Eärendil contra os dragões alados na Guerra da Ira",
+        "ru": "Орлы Торондора бьются рядом с Эарендилем против крылатых драконов в Войне Гнева",
+        "tr": "Gazap Savaşı'nda Thorondor'un Kartalları, Eärendil'in yanında kanatlı ejderhalara karşı savaşır",
+        "zh": "愤怒之战中，梭隆多率大鹰与埃雅仁迪尔并肩迎战有翼的龙"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The Eagles snatch Gandalf, Bilbo and thirteen Dwarves from the tops of burning trees",
+        "de": "Die Adler holen Gandalf, Bilbo und dreizehn Zwerge aus den Wipfeln brennender Bäume",
+        "es": "Las Águilas rescatan a Gandalf, a Bilbo y a trece enanos de las copas de unos árboles en llamas",
+        "fr": "Les Aigles arrachent Gandalf, Bilbon et treize Nains à la cime d'arbres en flammes",
+        "it": "Le Aquile strappano Gandalf, Bilbo e tredici Nani dalle cime degli alberi in fiamme",
+        "ja": "大鷲が、燃える木々の梢からガンダルフとビルボと十三人のドワーフをさらうように救い出す",
+        "ko": "독수리들이 불타는 나무 꼭대기에서 간달프와 빌보, 열세 난쟁이를 낚아채 간다",
+        "pt": "As águias arrebatam Gandalf, Bilbo e treze anões do alto de árvores em chamas",
+        "ru": "Орлы подхватывают Гэндальфа, Бильбо и тринадцать гномов с верхушек горящих деревьев",
+        "tr": "Kartallar; Gandalf'ı, Bilbo'yu ve on üç cüceyi yanan ağaçların tepesinden kapıp götürür",
+        "zh": "大鹰从燃烧的树梢上抓起甘道夫、比尔博和十三个矮人，救他们脱险"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The Eagles sweep the goblins off the heights in the Battle of Five Armies",
+        "de": "In der Schlacht der Fünf Heere fegen die Adler die Orks von den Höhen",
+        "es": "Las Águilas barren a los trasgos de las alturas en la Batalla de los Cinco Ejércitos",
+        "fr": "Les Aigles balaient les Gobelins des hauteurs à la Bataille des Cinq Armées",
+        "it": "Le Aquile spazzano via i Goblin dalle alture nella Battaglia delle Cinque Armate",
+        "ja": "五軍の合戦で、大鷲が高みに陣取るゴブリンを一掃する",
+        "ko": "다섯 군대 전투에서 독수리들이 산 위쪽의 고블린들을 쓸어 낸다",
+        "pt": "As águias varrem os goblins das alturas na Batalha dos Cinco Exércitos",
+        "ru": "В Битве пяти воинств орлы сметают гоблинов с горных круч",
+        "tr": "Kartallar, Beş Ordunun Savaşı'nda goblinleri yükseklerden süpürüp atar",
+        "zh": "五军之战中，大鹰将半兽人从高处一扫而下"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gwaihir finds Gandalf a prisoner on the pinnacle of Orthanc and carries him to Rohan",
+        "de": "Gwaihir findet Gandalf als Gefangenen auf der Zinne von Orthanc und trägt ihn nach Rohan",
+        "es": "Gwaihir encuentra a Gandalf prisionero en el pináculo de Orthanc y lo lleva a Rohan",
+        "fr": "Gwaihir découvre Gandalf prisonnier sur le Pinacle d'Orthanc et l'emporte au Rohan",
+        "it": "Gwaihir trova Gandalf prigioniero sul Pinnacolo di Orthanc e lo porta a Rohan",
+        "ja": "グワイヒアがオルサンクの尖塔に囚われたガンダルフを見つけ、ローハンへ運ぶ",
+        "ko": "과이히르가 오르상크의 첨탑에 갇힌 간달프를 발견해 로한으로 태워 간다",
+        "pt": "Gwaihir encontra Gandalf prisioneiro no Pináculo de Orthanc e o leva para Rohan",
+        "ru": "Гваихир находит Гэндальфа пленником на вершине Ортханка и уносит его в Рохан",
+        "tr": "Gwaihir, Gandalf'ı Orthanc'ın Doruğu'nda tutsak bulur ve Rohan'a taşır",
+        "zh": "格怀希尔发现甘道夫被囚于欧尔桑克尖顶，将他载往洛汗"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gwaihir, Landroval and Meneldor rescue Frodo and Sam from the slopes of Mount Doom",
+        "de": "Gwaihir, Landroval und Meneldor retten Frodo und Sam von den Hängen des Schicksalsbergs",
+        "es": "Gwaihir, Landroval y Meneldor rescatan a Frodo y a Sam de las laderas del Monte del Destino",
+        "fr": "Gwaihir, Landroval et Meneldor sauvent Frodon et Sam sur les pentes de la Montagne du Destin",
+        "it": "Gwaihir, Landroval e Meneldor salvano Frodo e Sam dalle pendici del Monte Fato",
+        "ja": "グワイヒア、ランドローヴァル、メネルドールが滅びの山の山腹からフロドとサムを救い出す",
+        "ko": "과이히르와 란드로발, 메넬도르가 운명의 산 비탈에서 프로도와 샘을 구한다",
+        "pt": "Gwaihir, Landroval e Meneldor resgatam Frodo e Sam das encostas da Montanha da Perdição",
+        "ru": "Гваихир, Ландровал и Менельдор спасают Фродо и Сэма со склонов Роковой горы",
+        "tr": "Gwaihir, Landroval ve Meneldor, Frodo ile Sam'i Hüküm Dağı'nın yamaçlarından kurtarır",
+        "zh": "格怀希尔、兰德洛瓦和美尼尔多从末日山的山坡上救出弗罗多与山姆"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "The soldiers of the West",
+        "de": "Die Soldaten des Westens",
+        "es": "Los soldados del Oeste",
+        "fr": "Les soldats de l'Ouest",
+        "it": "I soldati dell'Ovest",
+        "ja": "西方の兵士たち",
+        "ko": "서부의 병사들",
+        "pt": "Os soldados do Oeste",
+        "ru": "Воины Запада",
+        "tr": "Batı'nın askerleri",
+        "zh": "西方的士兵"
+      },
+      "occasion": {
+        "en": "before the Black Gate, on 25 March TA 3019",
+        "de": "vor dem Schwarzen Tor, am 25. März 3019 D. Z.",
+        "es": "ante la Puerta Negra, el 25 de marzo de 3019 T. E.",
+        "fr": "devant la Porte Noire, le 25 mars T.A. 3019",
+        "it": "davanti al Cancello Nero, il 25 marzo 3019 T.E.",
+        "ja": "第三紀3019年3月25日、黒門の前で",
+        "ko": "암흑의 성문 앞에서, 제3시대 3019년 3월 25일",
+        "pt": "diante do Portão Negro, em 25 de março de 3019 T.E.",
+        "ru": "перед Чёрными вратами, 25 марта 3019 г. Т. Э.",
+        "tr": "Kara Kapı'nın önünde, 25 Mart Ü.Ç. 3019",
+        "zh": "第三纪元3019年3月25日，于黑门前"
+      }
+    }
+  ]
+}

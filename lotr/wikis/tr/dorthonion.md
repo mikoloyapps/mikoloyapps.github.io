@@ -1,4 +1,4 @@
-![](dorthonion/1.jpg)
+![Dorthonion'un çamlarla kaplı yaylaları ve bir gölün üzerinde yükselen kale](dorthonion/1.jpg)
 
 <53>**Dorthonion**, daha sonra **Taur-nu-Fuin** (ayrıca **Orod-na-Thôn** ve **Deldúwath** olarak da anılır), Birinci Çağ'da Beleriand'ın hemen kuzeyinde, Morgoth'un kalesi Thangorodrim'e komşu olan Ard-galen (daha sonra Anfauglith) ovalarının güneyinde yer alan bir yayla bölgesiydi.
 

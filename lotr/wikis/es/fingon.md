@@ -1,4 +1,4 @@
-![](fingon/1.jpg)
+![Fingon el Valiente con un ave de presa en la mano enguantada](fingon/1.jpg)
 
 <53>**Fingon** el "Valiente" fue un elfo noldorin, el hijo mayor de Fingolfin y hermano mayor de Turgon, Aredhel y Argon.
 

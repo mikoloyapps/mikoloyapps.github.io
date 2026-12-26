@@ -1,4 +1,4 @@
-![](urukHai/1.jpg)
+![Zırhlı Uruk-hai Miğfer Dibi'nde yağmurun altında bekliyor (film)](urukHai/1.jpg)
 
 > *"Biz dövüşçü Uruk-hai'yiz! Büyük savaşçıyı biz katlettik."*
 >> \- Uglúk, Mordor ve Moria orklarına, İki Kule'de

@@ -1,4 +1,4 @@
-![](glorfindel/1.jpg)
+![Glorfindel affronta i Cavalieri Neri al Guado del Bruinen](glorfindel/1.jpg)
 
 > *"Glorfindel era alto e dritto; i capelli erano d'oro lucente, il viso bello, giovane, impavido e pieno di gioia; gli occhi erano luminosi e penetranti, e la voce come musica; sulla sua fronte sedeva la saggezza, e nella sua mano era la forza."* 
 >> \- La Compagnia dell'Anello

@@ -1,4 +1,4 @@
-![](argonath/1.jpg)
+![Kardeşlik'in üç kayığı Anduin'de Argonath'a yaklaşıyor (film)](argonath/1.jpg)
 
 > *"İşte Argonath, Kralların Sütunları!"*
 >> \- Aragorn, Anduin üzerinde Kardeşlik'e seslenirken, Yüzük Kardeşliği

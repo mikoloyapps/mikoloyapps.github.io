@@ -1,4 +1,4 @@
-![](durinIV/1.jpg)
+![Durin IV solleva un pezzo lucente di mithril grezzo (serie)](durinIV/1.jpg)
 
 <53>**Durin IV** fu un Re del Popolo di Durin e di Khazad-dûm nella Seconda Era.
 

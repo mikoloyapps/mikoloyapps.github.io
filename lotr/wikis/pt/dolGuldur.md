@@ -1,4 +1,4 @@
-![](dolGuldur/1.jpg)
+![Dol Guldur, fortaleza em ruínas numa colina da Floresta das Trevas (filme)](dolGuldur/1.jpg)
 
 > *"Tememos que agora esteja habitada outra vez, e com um poder sete vezes maior."*
 >> \- Haldir, falando a Frodo em A Sociedade do Anel

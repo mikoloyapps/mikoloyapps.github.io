@@ -1,4 +1,4 @@
-![](gildor/1.jpg)
+![Gildor Inglorion en el bosque, de noche](gildor/1.jpg)
 
 > *"El valor se encuentra en lugares insospechados".* 
 >> \- Gildor a Frodo

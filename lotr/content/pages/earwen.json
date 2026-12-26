@@ -1,0 +1,125 @@
+{
+  "sentence": {
+    "en": "Galadriel's mother was a princess of the Teleri: Eärwen, daughter of Olwë, who stayed in the West when her husband and children joined the Revolt of the Ñoldor.",
+    "de": "Galadriels Mutter war eine Prinzessin der Teleri: Earwen, Olwes Tochter, blieb im Westen, als ihr Mann und ihre Kinder sich der Rebellion der Noldor anschlossen.",
+    "es": "La madre de Galadriel era una princesa de los Teleri: Eärwen, hija de Olwë, que se quedó en el Oeste cuando su esposo y sus hijos se unieron a la Rebelión de los Noldor.",
+    "fr": "La mère de Galadriel était une princesse des Teleri : Eärwen, fille d'Olwë, restée dans l'Ouest quand son époux et ses enfants se joignirent à la Révolte des Noldor.",
+    "it": "La madre di Galadriel era una principessa dei Teleri: Eärwen, figlia di Olwë, che rimase nell'Ovest quando il marito e i figli si unirono alla Rivolta dei Noldor.",
+    "ja": "ガラドリエルの母はテレリの王女だった。オルウェの娘エアルウェンは、夫と子らがノルドールの反乱に加わったときも、西方にとどまった。",
+    "ko": "갈라드리엘의 어머니 에아르웬은 올웨의 딸이자 텔레리의 공주로, 남편과 자식들이 놀도르의 반란에 가담했을 때 서녘에 남았다.",
+    "pt": "A mãe de Galadriel era uma princesa dos Teleri: Eärwen, filha de Olwë, que permaneceu no Oeste quando o marido e os filhos se juntaram à Revolta dos Noldor.",
+    "ru": "Мать Галадриэли была принцессой телери: Эарвен, дочь Ольвэ, осталась на Западе, когда её муж и дети примкнули к Мятежу нолдор.",
+    "tr": "Galadriel'in annesi bir Teleri prensesiydi: Olwë'nin kızı Eärwen, kocası ve çocukları Noldor'un İsyanı'na katıldığında Batı'da kaldı.",
+    "zh": "加拉德瑞尔的母亲是泰勒瑞族的公主：欧尔威之女埃雅玟。丈夫和儿女加入诺多族的反叛时，她留在了西方。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "olwe"
+    },
+    {
+      "label": "spouse",
+      "wiki": "finarfin"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Galadriel, Finrod and their brothers",
+        "de": "Galadriel, Finrod und ihre Brüder",
+        "es": "Galadriel, Finrod y sus hermanos",
+        "fr": "Galadriel, Finrod et leurs frères",
+        "it": "Galadriel, Finrod e i loro fratelli",
+        "ja": "ガラドリエル、フィンロドとその兄弟",
+        "ko": "갈라드리엘, 핀로드와 그 형제들",
+        "pt": "Galadriel, Finrod e seus irmãos",
+        "ru": "Галадриэль, Финрод и их братья",
+        "tr": "Galadriel, Finrod ve erkek kardeşleri",
+        "zh": "加拉德瑞尔、芬罗德及其兄弟"
+      },
+      "wiki": "galadriel"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Swan-maiden of Alqualondë",
+        "de": "Schwanenmaid von Alqualonde",
+        "es": "Doncella-cisne de Alqualondë",
+        "fr": "Demoiselle-cygne d'Alqualondë",
+        "it": "Fanciulla-cigno di Alqualondë",
+        "ja": "アルクウァロンデの白鳥乙女",
+        "ko": "알쿠알론데의 백조 처녀",
+        "pt": "Donzela-cisne de Alqualondë",
+        "ru": "Лебединая дева Альквалондэ",
+        "tr": "Alqualondë'nin Kuğu Kızı",
+        "zh": "澳阔泷迪的天鹅少女"
+      }
+    },
+    {
+      "label": "friend",
+      "wiki": "anaire"
+    }
+  ],
+  "moments": [
+    {
+      "when": "YT 1280",
+      "text": {
+        "en": "Eärwen, daughter of Olwë, weds Finarfin, the youngest son of Finwë",
+        "de": "Earwen, die Tochter Olwes, vermählt sich mit Finarfin, dem jüngsten Sohn Finwes",
+        "es": "Eärwen, hija de Olwë, se casa con Finarfin, el menor de los hijos varones de Finwë",
+        "fr": "Eärwen, fille d'Olwë, épouse Finarfin, le plus jeune fils de Finwë",
+        "it": "Eärwen, figlia di Olwë, sposa Finarfin, il più giovane dei figli di Finwë",
+        "ja": "オルウェの娘エアルウェンが、フィンウェの末の息子フィナルフィンと結婚する",
+        "ko": "올웨의 딸 에아르웬이 핀웨의 막내아들 피나르핀과 혼인한다",
+        "pt": "Eärwen, filha de Olwë, casa-se com Finarfin, o filho mais novo de Finwë",
+        "ru": "Эарвен, дочь Ольвэ, выходит замуж за Финарфина, младшего сына Финвэ",
+        "tr": "Olwë'nin kızı Eärwen, Finwë'nin en küçük oğlu Finarfin'le evlenir",
+        "zh": "欧尔威之女埃雅玟嫁给芬威的幼子菲纳芬"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärwen becomes the mother of Finrod, Angrod, Aegnor and Galadriel",
+        "de": "Earwen wird die Mutter von Finrod, Angrod, Aegnor und Galadriel",
+        "es": "Eärwen es madre de Finrod, Angrod, Aegnor y Galadriel",
+        "fr": "Eärwen devient la mère de Finrod, d'Angrod, d'Aegnor et de Galadriel",
+        "it": "Eärwen diventa madre di Finrod, Angrod, Aegnor e Galadriel",
+        "ja": "エアルウェンがフィンロド、アングロド、アイグノール、ガラドリエルの母となる",
+        "ko": "에아르웬이 핀로드, 앙그로드, 아에그노르, 갈라드리엘의 어머니가 된다",
+        "pt": "Eärwen torna-se mãe de Finrod, Angrod, Aegnor e Galadriel",
+        "ru": "Эарвен становится матерью Финрода, Ангрода, Аэгнора и Галадриэли",
+        "tr": "Eärwen'in çocukları Finrod, Angrod, Aegnor ve Galadriel dünyaya gelir",
+        "zh": "埃雅玟先后生下芬罗德、安格罗德、艾格诺尔和加拉德瑞尔"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärwen does not follow Finarfin into exile when the Ñoldor revolt",
+        "de": "Earwen folgt Finarfin nicht in die Verbannung, als die Noldor rebellieren",
+        "es": "Eärwen no sigue a Finarfin al exilio cuando los Noldor se rebelan",
+        "fr": "Eärwen ne suit pas Finarfin en exil lorsque les Noldor se révoltent",
+        "it": "Eärwen non segue Finarfin in esilio quando i Noldor si ribellano",
+        "ja": "ノルドールの反乱に際し、エアルウェンはフィナルフィンの流謫の旅に従わない",
+        "ko": "놀도르가 반란을 일으키자 에아르웬은 피나르핀의 망명길에 따라나서지 않는다",
+        "pt": "Eärwen não acompanha Finarfin ao exílio quando os Noldor se rebelam",
+        "ru": "Эарвен не следует за Финарфином в изгнание, когда нолдор поднимают мятеж",
+        "tr": "Noldor isyan ettiğinde Eärwen, Finarfin'in peşinden sürgüne gitmez",
+        "zh": "诺多族反叛，埃雅玟没有跟随菲纳芬踏上流亡之路"
+      }
+    },
+    {
+      "text": {
+        "en": "Grieved by the slaying of Eärwen's kin at Alqualondë, Finarfin turns back to Tirion",
+        "de": "Aus Trauer über den Mord an Earwens Verwandten in Alqualonde kehrt Finarfin nach Tirion zurück",
+        "es": "Afligido por la matanza de los parientes de Eärwen en Alqualondë, Finarfin regresa a Tirion",
+        "fr": "Affligé par le massacre des parents d'Eärwen à Alqualondë, Finarfin rebrousse chemin vers Tirion",
+        "it": "Addolorato per l'uccisione dei parenti di Eärwen ad Alqualondë, Finarfin torna indietro a Tirion",
+        "ja": "アルクウァロンデでエアルウェンの同族が殺されたことを悲しみ、フィナルフィンがティリオンへ引き返す",
+        "ko": "에아르웬의 친족이 알쿠알론데에서 살해된 것을 슬퍼한 피나르핀이 티리온으로 돌아간다",
+        "pt": "Desolado com a matança dos parentes de Eärwen em Alqualondë, Finarfin volta para Tirion",
+        "ru": "Скорбя об убитых в Альквалондэ родичах Эарвен, Финарфин поворачивает назад, в Тирион",
+        "tr": "Eärwen'in akrabalarının Alqualondë'de katledilmesinin acısıyla Finarfin, Tirion'a geri döner",
+        "zh": "埃雅玟的亲族在澳阔泷迪惨遭杀害，菲纳芬为此悲痛，折返提力安"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](smaug/1.jpg)
+![Smaug fletscht in den Hallen von Erebor die Zähne (Film)](smaug/1.jpg)
 
 > *„Ich töte, wo es mir beliebt, und keiner wagt es, sich zu widersetzen.“*
 >> \- Smaug zu Bilbo in der Schatzhalle, im „Hobbit“

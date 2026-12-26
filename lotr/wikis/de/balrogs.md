@@ -1,4 +1,4 @@
-![](moria/4.jpg)
+![Durins Fluch, der Balrog von Moria, brüllt inmitten von Feuer und Rauch (Serie)](moria/4.jpg)
 
 > *„Ich bin ein Diener des Geheimen Feuers, Gebieter über die Flamme von Anor.“*
 >> \- Gandalf zum Balrog auf der Brücke von Khazad-dûm, in „Die Gefährten“
@@ -85,7 +85,7 @@
 # In den Filmen
 ---
 
-![](durinsBane/1.jpg)
+![König Durin III. steht tief unter Khazad-dûm dem Balrog gegenüber (Serie)](durinsBane/1.jpg)
 
 #### Der gehörnte Balrog erhebt sich aus den Flammen (Film)
 

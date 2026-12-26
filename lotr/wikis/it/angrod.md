@@ -1,4 +1,4 @@
-![](angrod/1.jpg)
+![Angrod con un cavallo bianco tra erba alta e fiori](angrod/1.jpg)
 
 <53>**Angrod** era un Elfo Noldorin, il secondo figlio di Finarfin e signore dei Noldor del Dorthonion. Era il padre di Orodreth e in seguito fu nonno del famoso Gil-galad.
 

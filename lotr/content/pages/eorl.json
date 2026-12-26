@@ -1,0 +1,230 @@
+{
+  "sentence": {
+    "en": "Eorl the Young tamed the horse that killed his father, then rode it south to rescue Gondor's army and became the first King of Rohan.",
+    "de": "Eorl der Junge zähmte das Pferd, das seinen Vater getötet hatte, ritt auf ihm nach Süden, rettete Gondors Heer und wurde der erste König von Rohan.",
+    "es": "Eorl el Joven domó el caballo que había matado a su padre, cabalgó en él hacia el sur para salvar al ejército de Gondor y fue el primer Rey de Rohan.",
+    "fr": "Eorl le Jeune dompta le cheval qui avait tué son père, puis le mena vers le sud au secours de l'armée du Gondor et devint le premier Roi du Rohan.",
+    "it": "Eorl il Giovane domò il cavallo che gli aveva ucciso il padre, poi lo cavalcò verso sud per salvare l'esercito di Gondor e divenne il primo Re di Rohan.",
+    "ja": "青年王エオルは、父の命を奪った荒馬を手なずけ、その背にまたがって南へ馳せ、ゴンドールの軍勢を救って初代のローハンの王となった。",
+    "ko": "청년왕 에오를은 아버지를 죽인 말을 길들였고, 그 말을 타고 남으로 달려가 곤도르군을 구한 뒤 로한의 초대 왕이 되었다.",
+    "pt": "Eorl, o Jovem, domou o cavalo que matara seu pai e, montado nele, rumou para o sul, salvou o exército de Gondor e se tornou o primeiro Rei de Rohan.",
+    "ru": "Эорл Юный укротил коня, убившего его отца, а потом помчался на нём на юг, спас войско Гондора и стал первым королём Рохана.",
+    "tr": "Genç Eorl, babasını öldüren atı ehlileştirdi; sonra onun sırtında güneye inip Gondor'un ordusunu kurtardı ve ilk Rohan Kralı oldu.",
+    "zh": "年少的埃奥尔驯服了害死父亲的烈马，又骑着它南下，救刚铎大军于危难，成为洛汗的第一代国王。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "First King of Rohan",
+        "de": "Erster König von Rohan",
+        "es": "Primer Rey de Rohan",
+        "fr": "Premier Roi du Rohan",
+        "it": "Primo Re di Rohan",
+        "ja": "初代ローハンの王",
+        "ko": "로한의 초대 왕",
+        "pt": "Primeiro Rei de Rohan",
+        "ru": "Первый король Рохана",
+        "tr": "İlk Rohan Kralı",
+        "zh": "洛汗第一代国王"
+      },
+      "wiki": "rohan"
+    },
+    {
+      "label": "father",
+      "text": {
+        "en": "Léod, lord of the Éothéod",
+        "de": "Léod, Herr der Éothéod",
+        "es": "Léod, señor de los Éothéod",
+        "fr": "Léod, seigneur des Éothéod",
+        "it": "Léod, signore degli Éothéod",
+        "ja": "エーオセーオドの領主レオド",
+        "ko": "에오세오드의 군주 레오드",
+        "pt": "Léod, senhor dos Éothéod",
+        "ru": "Леод, правитель эотеода",
+        "tr": "Éothéod'un beyi Léod",
+        "zh": "利奥德，伊奥希奥德人的首领"
+      }
+    },
+    {
+      "label": "steed",
+      "text": {
+        "en": "Felaróf, forefather of Shadowfax",
+        "de": "Felaróf, Ahnherr Schattenfells",
+        "es": "Felaróf, antepasado de Sombragrís",
+        "fr": "Felaróf, ancêtre de Gripoil",
+        "it": "Felaróf, antenato di Ombromanto",
+        "ja": "飛蔭（とびかげ）の祖フェラロフ",
+        "ko": "샤두팍스의 조상 펠라로프",
+        "pt": "Felaróf, antepassado de Scadufax",
+        "ru": "Фелароф, предок Светозара",
+        "tr": "Gölgeyele'nin atası Felaróf",
+        "zh": "费拉罗夫，捷影的先祖"
+      },
+      "wiki": "shadowfax"
+    },
+    {
+      "label": "son",
+      "text": {
+        "en": "Brego, who completed the Golden Hall",
+        "de": "Brego, Vollender der Goldenen Halle",
+        "es": "Brego, que terminó el Castillo de Oro",
+        "fr": "Brego, qui acheva le Château d'Or",
+        "it": "Brego, che completò il Palazzo d'Oro",
+        "ja": "黄金館を完成させたブレゴ",
+        "ko": "황금궁전을 완성한 브레고",
+        "pt": "Brego, que concluiu o Palácio Dourado",
+        "ru": "Брего, достроивший Золотой чертог",
+        "tr": "Altın Konak'ı tamamlayan Brego",
+        "zh": "布雷戈，金殿的建成者"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Killed fighting Easterlings in the Wold",
+        "de": "Im Ödland gegen Ostlinge gefallen",
+        "es": "Muerto en el Páramo ante los Orientales",
+        "fr": "Tué sur le Plateau face aux Orientaux",
+        "it": "Ucciso dagli Esterling nel Wold",
+        "ja": "ローハン高原で東夷と戦い討ち死に",
+        "ko": "고원에서 동부인과 싸우다 전사",
+        "pt": "Morto no Descampado contra os orientais",
+        "ru": "Пал в бою с вастаками в Волде",
+        "tr": "Yayla'da Doğulularla savaşırken öldü",
+        "zh": "在北高原与东夷作战时阵亡"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2501",
+      "text": {
+        "en": "A wild white stallion throws Léod to his death, leaving his son Eorl fatherless at sixteen",
+        "de": "Ein wilder weißer Hengst wirft Léod ab, der dabei umkommt; sein Sohn Eorl ist mit sechzehn vaterlos",
+        "es": "Un semental blanco y salvaje derriba y mata a Léod; su hijo Eorl queda huérfano de padre a los dieciséis",
+        "fr": "Un étalon blanc sauvage jette Léod à terre et le tue, laissant son fils Eorl orphelin de père à seize ans",
+        "it": "Uno stallone bianco selvaggio disarciona e uccide Léod: il figlio Eorl resta orfano di padre a sedici anni",
+        "ja": "白い野生の雄馬がレオドを振り落として死なせ、息子エオルは十六歳で父を失う",
+        "ko": "야생 백마가 레오드를 내동댕이쳐 죽게 하고, 아들 에오를은 열여섯에 아버지를 잃는다",
+        "pt": "Um garanhão branco e selvagem derruba Léod, que morre e deixa o filho Eorl órfão de pai aos dezesseis anos",
+        "ru": "Дикий белый жеребец сбрасывает Леода, и тот погибает; его сын Эорл в шестнадцать лет остаётся без отца",
+        "tr": "Vahşi, beyaz bir aygır Léod'u sırtından atıp öldürür; oğlu Eorl on altı yaşında babasız kalır",
+        "zh": "一匹白色野公马将利奥德摔死，其子埃奥尔年仅十六岁便失去父亲"
+      }
+    },
+    {
+      "text": {
+        "en": "Eorl tracks down the stallion, names it Felaróf and rides it home without bit or bridle",
+        "de": "Eorl spürt den Hengst auf, nennt ihn Felaróf und reitet ihn ohne Zaum und Gebiss nach Hause",
+        "es": "Eorl da con el semental, lo llama Felaróf y vuelve a casa montado en él, sin bocado ni brida",
+        "fr": "Eorl retrouve l'étalon, le nomme Felaróf et le monte jusque chez lui sans mors ni bride",
+        "it": "Eorl ritrova lo stallone, lo chiama Felaróf e torna a casa in sella, senza morso né briglie",
+        "ja": "エオルが雄馬を捜し出してフェラロフと名づけ、くつわも手綱もつけずに乗って帰る",
+        "ko": "에오를이 그 종마를 찾아내 펠라로프라 이름 짓고, 재갈도 고삐도 없이 타고 돌아온다",
+        "pt": "Eorl encontra o garanhão, dá-lhe o nome de Felaróf e volta para casa montado nele, sem freio nem rédeas",
+        "ru": "Эорл выслеживает жеребца, нарекает его Феларофом и едет на нём домой без узды и удил",
+        "tr": "Eorl aygırın izini bulur, ona Felaróf adını verir ve gemsiz, dizginsiz sürerek yurduna döner",
+        "zh": "埃奥尔追踪到那匹公马，为它取名费拉罗夫，不用嚼子和辔头便骑着它回家"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Borondir brings Gondor's plea for help, and Eorl leads some 7,000 horsemen south",
+        "de": "Borondir überbringt Gondors Hilferuf, und Eorl führt rund 7000 Reiter nach Süden",
+        "es": "Borondir trae la petición de auxilio de Gondor, y Eorl conduce al sur a unos 7000 jinetes",
+        "fr": "Borondir apporte l'appel au secours du Gondor ; Eorl mène vers le sud quelque 7 000 cavaliers",
+        "it": "Borondir porta la richiesta d'aiuto di Gondor ed Eorl guida verso sud circa 7000 cavalieri",
+        "ja": "ボロンディアがゴンドールの救援要請を届け、エオルは約7000の騎兵を率いて南へ向かう",
+        "ko": "보론디르가 곤도르의 구원 요청을 전하자, 에오를이 기병 약 7,000명을 이끌고 남하한다",
+        "pt": "Borondir traz o pedido de socorro de Gondor, e Eorl parte para o sul à frente de uns 7 mil cavaleiros",
+        "ru": "Борондир привозит мольбу Гондора о помощи, и Эорл ведёт на юг около 7000 всадников",
+        "tr": "Borondir Gondor'un yardım çağrısını getirir; Eorl yedi bin kadar atlının başında güneye iner",
+        "zh": "波隆迪尔带来刚铎的求援，埃奥尔率领约七千名骑兵南下"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Eorl's riders strike the Balchoth from behind and save Gondor's army on the Field of Celebrant",
+        "de": "Eorls Reiter fallen den Balchoth in den Rücken und retten Gondors Heer auf dem Feld von Celebrant",
+        "es": "Los jinetes de Eorl atacan a los Balchoth por la espalda y salvan al ejército de Gondor en Celebrant",
+        "fr": "Les cavaliers d'Eorl prennent les Balchoth à revers et sauvent l'armée du Gondor au Champ de Celebrant",
+        "it": "I cavalieri di Eorl colpiscono i Balchoth alle spalle e salvano l'esercito di Gondor al Campo di Celebrant",
+        "ja": "エオルの騎馬軍がバルホスの背後を突き、ケレブラントの野でゴンドール軍を救う",
+        "ko": "에오를의 기병대가 발코스의 배후를 쳐 켈레브란트 평원에서 곤도르군을 구한다",
+        "pt": "Os cavaleiros de Eorl atacam os Balchoth pela retaguarda e salvam o exército de Gondor no Campo de Celebrant",
+        "ru": "Всадники Эорла обрушиваются на балхот с тыла и спасают войско Гондора на поле Келебранта",
+        "tr": "Eorl'un atlıları Balchoth'a arkadan saldırır ve Celebrant Çayırı'nda Gondor ordusunu kurtarır",
+        "zh": "埃奥尔的骑兵从背后突袭巴尔寇斯人，在凯勒布兰特原野救下刚铎大军"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "At Elendil's tomb, Cirion grants Calenardhon to the Éothéod and Eorl swears to aid Gondor",
+        "de": "An Elendils Grab überlässt Cirion den Éothéod Calenardhon, und Eorl schwört, Gondor beizustehen",
+        "es": "Ante la tumba de Elendil, Cirion cede Calenardhon a los Éothéod y Eorl jura ayudar a Gondor",
+        "fr": "Sur la tombe d'Elendil, Cirion cède le Calenardhon aux Éothéod et Eorl jure d'aider le Gondor",
+        "it": "Presso la tomba di Elendil, Cirion dona il Calenardhon agli Éothéod ed Eorl giura di aiutare Gondor",
+        "ja": "エレンディルの墓所で、キリオンがエーオセーオドにカレナルゾンを譲り、エオルはゴンドールへの援助を誓う",
+        "ko": "엘렌딜의 무덤에서 키리온은 에오세오드에 칼레나르돈을 주고, 에오를은 곤도르를 돕기로 맹세한다",
+        "pt": "Junto ao túmulo de Elendil, Cirion cede Calenardhon aos Éothéod, e Eorl jura socorrer Gondor",
+        "ru": "У гробницы Элендила Кирион дарует эотеоду Каленардон, а Эорл клянётся помогать Гондору",
+        "tr": "Elendil'in mezarı başında Cirion Calenardhon'u Éothéod'a verir, Eorl de Gondor'a yardım yemini eder",
+        "zh": "在埃兰迪尔墓前，奇瑞安将卡伦纳松赠予伊奥希奥德人，埃奥尔立誓援助刚铎"
+      }
+    },
+    {
+      "when": "TA 2545",
+      "text": {
+        "en": "Eorl falls in battle in the Wold and is laid in the first royal mound of Rohan",
+        "de": "Eorl fällt in einer Schlacht im Ödland und wird im ersten Königshügel Rohans beigesetzt",
+        "es": "Eorl cae en combate en el Páramo y recibe sepultura en el primer túmulo real de Rohan",
+        "fr": "Eorl tombe au combat sur le Plateau et est enseveli sous le premier tertre royal du Rohan",
+        "it": "Eorl cade in battaglia nel Wold ed è sepolto nel primo tumulo reale di Rohan",
+        "ja": "エオルがローハン高原の戦いで倒れ、ローハン最初の王の塚に葬られる",
+        "ko": "에오를이 고원의 전투에서 전사해 로한 최초의 왕릉에 묻힌다",
+        "pt": "Eorl tomba em combate no Descampado e é sepultado no primeiro dos túmulos reais de Rohan",
+        "ru": "Эорл гибнет в бою в Волде, и его погребают в первом королевском кургане Рохана",
+        "tr": "Eorl Yayla'da savaşırken ölür ve Rohan'ın ilk kral höyüğüne gömülür",
+        "zh": "埃奥尔在北高原战死，葬入洛汗的第一座王陵"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden honours Eorl's oath and dies on the Pelennor Fields",
+        "de": "Théoden hält Eorls Eid und fällt auf den Pelennor-Feldern",
+        "es": "Théoden hace honor al juramento de Eorl y muere en los Campos del Pelennor",
+        "fr": "Théoden honore le serment d'Eorl et meurt aux Champs du Pelennor",
+        "it": "Théoden onora il giuramento di Eorl e muore sui Campi del Pelennor",
+        "ja": "セオデンがエオルの誓いを守り、ペレンノール野で命を落とす",
+        "ko": "세오덴이 에오를의 맹세를 지키고 펠렌노르 평원에서 전사한다",
+        "pt": "Théoden honra o juramento de Eorl e morre nos Campos de Pelennor",
+        "ru": "Теоден остаётся верен клятве Эорла и гибнет на Пеленнорских полях",
+        "tr": "Théoden, Eorl'un yeminine sadık kalır ve Pelennor Çayırları'nda can verir",
+        "zh": "希奥顿践行埃奥尔的誓言，战死在佩兰诺平野"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "eorl",
+      "occasion": {
+        "en": "to the wild horse that killed his father, after tracking it down",
+        "de": "zu dem wilden Pferd, das seinen Vater tötete, als er es aufgespürt hatte",
+        "es": "al caballo salvaje que mató a su padre, tras seguirle el rastro",
+        "fr": "au cheval sauvage qui a tué son père, une fois la bête retrouvée",
+        "it": "al cavallo selvaggio che gli uccise il padre, dopo averlo rintracciato",
+        "ja": "父の命を奪った荒馬を捜し出し、その馬に向かって",
+        "ko": "아버지를 죽인 야생마를 찾아내고서, 그 말에게",
+        "pt": "ao cavalo selvagem que matara seu pai, depois de encontrá-lo",
+        "ru": "дикому коню, убившему его отца, когда Эорл выследил жеребца",
+        "tr": "babasını öldüren yabani ata, izini sürüp onu bulduğunda",
+        "zh": "追踪到害死父亲的野马后，对它所说"
+      }
+    }
+  ]
+}

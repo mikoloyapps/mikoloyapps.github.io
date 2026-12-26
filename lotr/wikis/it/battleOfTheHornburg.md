@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai salgono sulle Mura Fossato con le scale nell'assalto notturno (film)](battleOfTheHornburg/1.jpg)
 
 > *"Eppure l'alba è sempre la speranza degli Uomini."*
 >> \- Aragorn a Gamling durante la battaglia, in Le due torri

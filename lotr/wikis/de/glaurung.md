@@ -1,4 +1,4 @@
-![](glaurung/1.jpg)
+![Glaurung speit Feuer auf die Zwerge in der Schlacht der Ungezählten Tränen](glaurung/1.jpg)
 
 > *„Sei gegrüßt, Sohn Húrins. Welch glückliche Begegnung!“*
 >> \- Glaurung zu Túrin vor den Toren von Nargothrond, im „Silmarillion“
@@ -58,7 +58,7 @@
 
 ## **Tod an der Schlucht**
 
-![](turinTurambar/5.jpg)
+![Níniel blickt auf Túrin, der besinnungslos neben dem sterbenden Glaurung liegt](turinTurambar/5.jpg)
 
 #### Glaurung in der Schlucht; Túrin liegt neben seinem Schwert
 

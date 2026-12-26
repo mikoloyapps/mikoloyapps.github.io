@@ -1,4 +1,4 @@
-![](denethorII/1.jpg)
+![Denethor en la silla negra del Senescal, al pie del trono vacío (película)](denethorII/1.jpg)
 
 > *"¡Mi Boromir! Ahora te necesitamos."*
 >> \- Denethor, a Gandalf y Pippin, en El retorno del Rey
@@ -14,7 +14,7 @@
 
 <53>Denethor nació en el año 2930 de la Tercera Edad, hijo de Ecthelion II, el vigésimo quinto Senescal Regente. Su familia gobernaba Gondor desde que el Rey Eärnur cabalgó hasta Minas Morgul y desapareció, casi nueve siglos antes. Los Senescales tenían el poder de los reyes, pero se sentaban en una sencilla silla negra, al pie de un trono vacío. Denethor creció alto, valiente e instruido, con un porte más regio que el de cualquier hombre que Gondor hubiera visto en generaciones.
 
-![](gondor/12.jpg)
+![Gandalf cruza los campos hacia Minas Tirith a lomos de Sombragrís (película)](gondor/12.jpg)
 
 #### Minas Tirith, la ciudad de los Senescales
 
@@ -101,7 +101,7 @@
 # Nombres
 ---
 
-![](denethor/1.jpg)
+![Denethor de los Laiquendi, agazapado en una rama con su lanza](denethor/1.jpg)
 
 #### El primer Denethor, jefe de los Elfos Verdes
 

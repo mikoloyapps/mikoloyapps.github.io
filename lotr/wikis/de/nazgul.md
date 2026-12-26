@@ -1,4 +1,4 @@
-![](nazgul/1.jpg)
+![Die Nazgûl in Kapuzen und Mänteln, mit gezogenen Schwertern in wogendem Nebel](nazgul/1.jpg)
 
 > *„Neun gab er den sterblichen Menschen, stolzen und großen, und so umgarnte er sie. Vor langer Zeit gerieten sie unter die Herrschaft des Einen, und sie wurden Ringgeister, Schatten unter seinem großen Schatten, seine schrecklichsten Diener. Vor langer Zeit. Viele Jahre ist es her, seit die Neun umgingen. Doch wer weiß? Da der Schatten wieder wächst, mögen auch sie wieder umgehen.“*
 >> \- Gandalf erklärt Frodo die Nazgûl
@@ -18,7 +18,7 @@
 
 <53>Nur zwei der Neun wurden jemals namentlich genannt: der Hexenkönig von Angmar und Khamûl der Ostling.
 
-![](nazgul/3.jpg)
+![Ein Ringgeist mit Kapuze hebt das Schwert in der gepanzerten Hand (Film)](nazgul/3.jpg)
 
 <53>Die Neun wurden erstmals um das Jahr 2251 des Zweiten Zeitalters gesichtet und wurden bald zu Saurons wichtigsten Dienern. Trotz ihrer großen Macht und ihrer Stellung als Werkzeuge von Saurons Willen ist über ihr Treiben während des Zweiten Zeitalters nicht viel bekannt. Nach Saurons Sturz im Krieg des Letzten Bündnisses im Jahr 3441 des Zweiten Zeitalters wurden sie vorübergehend zerstreut. Zwar konnten sie keine körperliche Gestalt mehr aufrechterhalten, ebenso wenig wie Sauron nach dem Verlust des Einen Ringes, doch sowohl die Nazgûl als auch Sauron konnten fortbestehen, solange der Ring existierte.
 

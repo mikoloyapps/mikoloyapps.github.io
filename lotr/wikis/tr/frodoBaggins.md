@@ -1,4 +1,4 @@
-![](frodoBaggins/1.jpg)
+![Tek Yüzük, Sıçrayan Midilli'de Frodo'nun parmağına geçiyor (film)](frodoBaggins/1.jpg)
 
 > *"Yolu bilmesem de Yüzük'ü ben götürürüm."*
 >> \- Frodo, Elrond'un Divanı'nda

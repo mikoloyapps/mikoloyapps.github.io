@@ -1,4 +1,4 @@
-![](warOfTheLastAlliance/1.jpg)
+![The Elven ranks stand firm as Sauron's Orcs charge (film)](warOfTheLastAlliance/1.jpg)
 
 > *"I beheld the last combat on the slopes of Orodruin, where Gil-galad died"*
 >> \- Elrond, to his Council in Rivendell, in The Fellowship of the Ring
@@ -12,7 +12,7 @@
 
 ## **Sauron strikes first**
 
-![](minasMorgul/1.jpg)
+![Stone statues guard the bridge to the gate of Minas Morgul (film)](minasMorgul/1.jpg)
 
 #### Minas Ithil in later days, when it had become Minas Morgul (film)
 

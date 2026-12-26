@@ -1,4 +1,4 @@
-![](earwen/1.jpg)
+![Earwen blickt von einem grasbewachsenen Ufer am Meer zu den Sternen auf](earwen/1.jpg)
 
 <53>**Earwen** war die Tochter Olwes und hatte mehrere namentlich nicht genannte Brüder. Sie war die Frau von Finarfin und Mutter von Finrod, Angrod, Aegnor und Galadriel.
 

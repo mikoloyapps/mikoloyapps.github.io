@@ -1,4 +1,4 @@
-![](nandor/1.jpg)
+![Un Elfo dei Nandor tra gli alberi di una foresta assolata](nandor/1.jpg)
 
 <53>I **Nandor** (Quenya; singolare Nando) erano Elfi di stirpe Telerin, che abbandonarono il Grande Viaggio da Cuiviénen verso Valinor quando gli Elfi raggiunsero le Montagne Nebbiose.
 

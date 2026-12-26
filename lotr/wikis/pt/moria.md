@@ -1,4 +1,4 @@
-![](moria/1.jpg)
+![Guardas anões conduzem Elrond a Khazad-dûm, cidade ainda cheia de vida (série)](moria/1.jpg)
 
 > *"cavaram com ganância demais e fundo demais, e perturbaram aquilo de que fugiram"*
 >> \- Gandalf, à Sociedade, nos salões de Moria, em A Sociedade do Anel
@@ -34,7 +34,7 @@
 
 ## **A Ruína de Durin**
 
-![](moria/4.jpg)
+![A Ruína de Durin, o Balrog de Moria, ruge em meio a fogo e fumaça (série)](moria/4.jpg)
 
 #### O Balrog desperta nas minas mais profundas
 

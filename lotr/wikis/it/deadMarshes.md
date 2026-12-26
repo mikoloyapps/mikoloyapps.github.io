@@ -1,4 +1,4 @@
-![](deadMarshes/1.jpg)
+![Gollum guida Frodo e Sam attraverso le Paludi Morte (film)](deadMarshes/1.jpg)
 
 > *"Giacciono in tutti gli stagni, volti pallidi, giù giù nel profondo, sotto l'acqua scura."*
 >> \- Frodo a Sam durante la traversata, in Le due torri

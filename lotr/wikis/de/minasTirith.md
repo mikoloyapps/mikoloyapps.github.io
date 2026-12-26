@@ -1,4 +1,4 @@
-![](gondor/12.jpg)
+![Gandalf reitet auf Schattenfell über die Felder nach Minas Tirith (Film)](gondor/12.jpg)
 
 > *„Ich werde nicht zulassen, dass die Weiße Stadt fällt, noch dass unser Volk untergeht.“*
 >> \- Aragorn zum sterbenden Boromir in „Die Gefährten“ (Film)

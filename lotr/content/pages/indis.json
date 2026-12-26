@@ -1,0 +1,165 @@
+{
+  "sentence": {
+    "en": "Indis the Fair became the second wife of Finwë, King of the Ñoldor; his son Fëanor had little love for her, but without her there would be no Galadriel and no Elrond.",
+    "de": "Indis die Schöne wurde die zweite Frau Finwes, des Königs der Noldor; dessen Sohn Feanor brachte ihr wenig Liebe entgegen, doch ohne sie gäbe es weder Galadriel noch Elrond.",
+    "es": "Indis la Bella fue la segunda esposa de Finwë, Rey de los Noldor; Fëanor, hijo de este, le tenía poco afecto, pero sin ella no habrían existido ni Galadriel ni Elrond.",
+    "fr": "Indis la Belle fut la seconde épouse de Finwë, Roi des Noldor ; Fëanor, le fils de celui-ci, ne l'aimait guère, mais sans elle il n'y aurait ni Galadriel ni Elrond.",
+    "it": "Indis la Bella fu la seconda moglie di Finwë, Re dei Noldor; il figlio di lui, Fëanor, l'amava poco, eppure senza di lei non ci sarebbero né Galadriel né Elrond.",
+    "ja": "美しきインディスは、ノルドールの王フィンウェの二度目の妃となった。王の息子フェアノールには疎まれたが、彼女なくしてはガラドリエルもエルロンドも生まれなかった。",
+    "ko": "아름다운 인디스는 놀도르의 왕 핀웨의 두 번째 아내로, 의붓아들 페아노르에게는 사랑받지 못했지만 그녀가 없었다면 갈라드리엘도 엘론드도 없었을 것이다.",
+    "pt": "Indis, a Bela, foi a segunda esposa de Finwë, Rei dos Noldor; Fëanor, filho dele, pouco a estimava, mas sem ela não haveria Galadriel nem Elrond.",
+    "ru": "Индис Прекрасная стала второй женой Финвэ, короля нолдор; его сын Феанор её недолюбливал, но без неё не было бы ни Галадриэли, ни Элронда.",
+    "tr": "Güzel Indis, Noldor Kralı Finwë'nin ikinci eşi oldu; kralın oğlu Fëanor onu pek sevmezdi, ama Indis olmasaydı ne Galadriel olurdu ne de Elrond.",
+    "zh": "美丽的茵迪丝是诺多族之王芬威的第二位妻子；芬威之子费艾诺对她没有多少好感，但若没有她，世间便不会有加拉德瑞尔，也不会有埃尔隆德。"
+  },
+  "facts": [
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Finwë, as his second wife",
+        "de": "Finwe, als seine zweite Frau",
+        "es": "Finwë, como segunda esposa",
+        "fr": "Finwë, dont elle est la seconde épouse",
+        "it": "Finwë, di cui fu la seconda moglie",
+        "ja": "フィンウェ（二度目の妃として）",
+        "ko": "핀웨(인디스는 둘째 아내)",
+        "pt": "Finwë, de quem foi a segunda esposa",
+        "ru": "Финвэ (Индис — его вторая жена)",
+        "tr": "Finwë (Indis onun ikinci eşidir)",
+        "zh": "芬威（茵迪丝为其第二任妻子）"
+      },
+      "wiki": "finwe"
+    },
+    {
+      "label": "people",
+      "wiki": "vanyar"
+    },
+    {
+      "label": "mother",
+      "text": {
+        "en": "A sister of King Ingwë",
+        "de": "Eine Schwester König Ingwes",
+        "es": "Una hermana del rey Ingwë",
+        "fr": "Une sœur du roi Ingwë",
+        "it": "Una sorella di Re Ingwë",
+        "ja": "イングウェ王の姉妹",
+        "ko": "잉궤 왕의 누이",
+        "pt": "Uma irmã do Rei Ingwë",
+        "ru": "Сестра короля Ингвэ",
+        "tr": "Kral Ingwë'nin bir kız kardeşi",
+        "zh": "英格威王的一位姐妹"
+      },
+      "wiki": "ingwe"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Fingolfin and Finarfin",
+        "de": "Fingolfin und Finarfin",
+        "es": "Fingolfin y Finarfin",
+        "fr": "Fingolfin et Finarfin",
+        "it": "Fingolfin e Finarfin",
+        "ja": "フィンゴルフィン、フィナルフィン",
+        "ko": "핑골핀과 피나르핀",
+        "pt": "Fingolfin e Finarfin",
+        "ru": "Финголфин и Финарфин",
+        "tr": "Fingolfin ve Finarfin",
+        "zh": "芬国昐与菲纳芬"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Her great beauty and golden hair",
+        "de": "Große Schönheit und goldenes Haar",
+        "es": "Su gran belleza y sus cabellos dorados",
+        "fr": "Sa grande beauté et ses cheveux d'or",
+        "it": "La grande bellezza e i capelli d'oro",
+        "ja": "類いまれな美貌と金色の髪",
+        "ko": "빼어난 미모와 금발",
+        "pt": "Grande beleza e cabelos dourados",
+        "ru": "Дивная красота и золотые волосы",
+        "tr": "Göz alıcı güzelliği ve altın saçları",
+        "zh": "绝美的容貌与一头金发"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "YT 1185",
+      "text": {
+        "en": "Indis marries Finwë, King of the Ñoldor, after the death of his first wife Míriel",
+        "de": "Indis heiratet Finwe, den König der Noldor, nach dem Tod seiner ersten Frau Míriel",
+        "es": "Indis se casa con Finwë, Rey de los Noldor, tras la muerte de Míriel, su primera esposa",
+        "fr": "Après la mort de Míriel, sa première épouse, Finwë, Roi des Noldor, se remarie avec Indis",
+        "it": "Indis sposa Finwë, Re dei Noldor, dopo la morte della prima moglie di lui, Míriel",
+        "ja": "最初の妃ミーリエルの死後、インディスがノルドールの王フィンウェに嫁ぐ",
+        "ko": "인디스가 첫 아내 미리엘을 잃은 놀도르의 왕 핀웨와 혼인한다",
+        "pt": "Indis casa-se com Finwë, Rei dos Noldor, após a morte de Míriel, a primeira esposa dele",
+        "ru": "Индис выходит замуж за Финвэ, короля нолдор, после смерти его первой жены Мириэли",
+        "tr": "Noldor Kralı Finwë, ilk eşi Míriel'in ölümünden sonra Indis'le evlenir",
+        "zh": "诺多族之王芬威在第一位妻子弥瑞尔死后，迎娶茵迪丝"
+      }
+    },
+    {
+      "text": {
+        "en": "Indis bears Finwë two sons, Fingolfin and Finarfin, and two daughters, Findis and Irimë",
+        "de": "Indis schenkt Finwe zwei Söhne, Fingolfin und Finarfin, und zwei Töchter, Findis und Írime",
+        "es": "Indis da a Finwë dos hijos, Fingolfin y Finarfin, y dos hijas, Findis e Irimë",
+        "fr": "Indis donne à Finwë deux fils, Fingolfin et Finarfin, et deux filles, Findis et Írimë",
+        "it": "Indis dà a Finwë due figli, Fingolfin e Finarfin, e due figlie, Findis e Írimë",
+        "ja": "インディスがフィンウェとの間に息子フィンゴルフィンとフィナルフィン、娘フィンディスとイーリメをもうける",
+        "ko": "인디스가 핀웨와의 사이에서 두 아들 핑골핀과 피나르핀, 두 딸 핀디스와 이리메를 낳는다",
+        "pt": "Indis dá a Finwë dois filhos, Fingolfin e Finarfin, e duas filhas, Findis e Írimë",
+        "ru": "Индис рождает Финвэ двух сыновей, Финголфина и Финарфина, и двух дочерей, Финдис и Иримэ",
+        "tr": "Indis, Finwë'ye Fingolfin ve Finarfin adında iki oğul, Findis ve Írimë adında iki kız doğurur",
+        "zh": "茵迪丝为芬威生下两子芬国昐与菲纳芬，以及两女芬迪丝与伊瑞梅"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor spreads lies among the Ñoldor, and Fëanor mistrusts Indis's son Fingolfin",
+        "de": "Melkor streut Lügen unter den Noldor, und Feanor misstraut Indis' Sohn Fingolfin",
+        "es": "Melkor siembra mentiras entre los Noldor, y Fëanor desconfía de Fingolfin, el hijo de Indis",
+        "fr": "Melkor répand des mensonges parmi les Noldor, et Fëanor se méfie de Fingolfin, fils d'Indis",
+        "it": "Melkor sparge menzogne tra i Noldor, e Fëanor diffida di Fingolfin, figlio di Indis",
+        "ja": "メルコールがノルドールの間に嘘を広め、フェアノールはインディスの息子フィンゴルフィンに不信を抱く",
+        "ko": "멜코르가 놀도르 사이에 거짓을 퍼뜨리고, 페아노르는 인디스의 아들 핑골핀을 불신한다",
+        "pt": "Melkor espalha mentiras entre os Noldor, e Fëanor desconfia de Fingolfin, filho de Indis",
+        "ru": "Мелькор сеет ложь среди нолдор, и Феанор не доверяет Финголфину, сыну Индис",
+        "tr": "Melkor Noldor arasında yalanlar yayar, Fëanor da Indis'in oğlu Fingolfin'e güvenmez olur",
+        "zh": "米尔寇在诺多族中散布谎言，费艾诺对茵迪丝之子芬国昐心生猜疑"
+      }
+    },
+    {
+      "text": {
+        "en": "Irimë, the second daughter of Indis, goes into exile with her brother Fingolfin",
+        "de": "Írime, die zweite Tochter der Indis, geht mit ihrem Bruder Fingolfin in die Verbannung",
+        "es": "Irimë, la segunda hija de Indis, parte al exilio con su hermano Fingolfin",
+        "fr": "Írimë, seconde fille d'Indis, part en exil avec son frère Fingolfin",
+        "it": "Írimë, la seconda figlia di Indis, va in esilio con il fratello Fingolfin",
+        "ja": "インディスの次女イーリメが、兄フィンゴルフィンとともに流謫の身となる",
+        "ko": "인디스의 둘째 딸 이리메가 오빠 핑골핀과 함께 망명길에 오른다",
+        "pt": "Írimë, a segunda filha de Indis, parte para o exílio com o irmão Fingolfin",
+        "ru": "Иримэ, вторая дочь Индис, уходит в изгнание вместе с братом Финголфином",
+        "tr": "Indis'in ikinci kızı Írimë, ağabeyi Fingolfin'le birlikte sürgüne gider",
+        "zh": "茵迪丝的次女伊瑞梅随兄长芬国昐踏上流亡之路"
+      }
+    },
+    {
+      "text": {
+        "en": "After Finwë's death, Indis returns to the Vanyar with her eldest daughter Findis",
+        "de": "Nach Finwes Tod kehrt Indis mit ihrer ältesten Tochter Findis zu den Vanyar zurück",
+        "es": "Tras la muerte de Finwë, Indis regresa con los Vanyar junto a Findis, su hija mayor",
+        "fr": "Après la mort de Finwë, Indis retourne auprès des Vanyar avec Findis, sa fille aînée",
+        "it": "Dopo la morte di Finwë, Indis torna tra i Vanyar con la figlia maggiore Findis",
+        "ja": "フィンウェの死後、インディスは長女フィンディスを連れてヴァンヤールのもとへ帰る",
+        "ko": "핀웨가 죽은 뒤 인디스는 맏딸 핀디스와 함께 바냐르에게 돌아간다",
+        "pt": "Após a morte de Finwë, Indis volta para junto dos Vanyar com Findis, sua filha mais velha",
+        "ru": "После гибели Финвэ Индис возвращается к ваньяр со старшей дочерью Финдис",
+        "tr": "Finwë'nin ölümünden sonra Indis, en büyük kızı Findis'le birlikte Vanyar'ın yanına döner",
+        "zh": "芬威死后，茵迪丝带着长女芬迪丝回到凡雅族中"
+      }
+    }
+  ]
+}

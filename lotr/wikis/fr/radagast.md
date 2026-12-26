@@ -1,4 +1,4 @@
-![](radagast/1.jpg)
+![Radagast le Brun, bâton en main, dans la forêt (film)](radagast/1.jpg)
 
 > *« Je pense que c'est un très grand magicien à sa façon. C'est une âme douce qui préfère la compagnie des animaux à celle des autres. »*
 >> \- Gandalf à propos de Radagast, *« Le Hobbit : Un voyage inattendu »*

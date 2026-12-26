@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![Húrin, prigioniero di Morgoth, sul seggio di pietra del Thangorodrim](turinTurambar/2.jpg)
 
 > *"Aurë entuluva! Il giorno tornerà!"*
 >> \- Húrin, ai Troll di Gothmog nella Battaglia delle Innumerevoli Lacrime, in Il Silmarillion

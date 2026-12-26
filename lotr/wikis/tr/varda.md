@@ -1,4 +1,4 @@
-![](varda/1.jpg)
+![Beyaz bir ışık halkasının önünde, başında tacıyla Varda](varda/1.jpg)
 
 > *"Elbereth'in adı onun için daha ölümcüldü."*
 >> \- Aragorn, Fırtınabaşı'ndaki saldırının ardından hobbitlere, Yüzük Kardeşliği
@@ -28,7 +28,7 @@
 
 ## **Elfler İçin Yeni Yıldızlar**
 
-![](cuivienen/1.jpg)
+![İlk elfler Cuiviénen kıyısında, yıldızların altında](cuivienen/1.jpg)
 
 #### İlk elfler Cuiviénen'de yıldızların altında uyanıyor
 
@@ -76,7 +76,7 @@
 # Dağdaki Hanım
 ---
 
-![](valinor/2.jpg)
+![Bulutların üzerinde Valinor'un dorukları](valinor/2.jpg)
 
 #### Valinor'un bulutların üzerindeki dorukları
 

@@ -1,4 +1,4 @@
-![](fangornForest/1.jpg)
+![Due figure ammantate presso un ruscello sassoso tra i vecchi alberi di Fangorn](fangornForest/1.jpg)
 
 > *"È vecchia e piena di ricordi."*
 >> \- Legolas, ad Aragorn e Gimli al limitare della foresta, in Le due torri
@@ -99,7 +99,7 @@
 
 <53>Il cambiamento più grande riguarda la decisione di entrare in guerra. Nel film l'Entaconsulta sceglie di restarne fuori, e Pipino convince Barbalbero a portarli dalle parti di Isengard, dove l'Ent trova una distesa di ceppi e con un ruggito chiama a raccolta la sua gente. Gli Ent di Tolkien sanno dell'abbattimento degli alberi e arrivano alla decisione da soli. Il film ci guadagna una svolta improvvisa; il libro mostra creature lente che nulla può fermare, una volta che hanno deciso.
 
-![](treebeard/1.jpg)
+![Barbalbero a Isengard (film)](treebeard/1.jpg)
 
 #### Barbalbero, il più vecchio degli Ent (film)
 

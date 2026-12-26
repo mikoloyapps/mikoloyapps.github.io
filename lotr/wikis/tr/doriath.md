@@ -1,4 +1,4 @@
-![](doriath/1.jpg)
+![Doriath'ın ağaçları altında Menegroth'un köprüsü ve kapısı](doriath/1.jpg)
 
 > *"Morgoth'un tacından bir Silmaril'i elinde bana getir"*
 >> \- Thingol, Menegroth'ta Beren'e hitaben, Silmarillion
@@ -20,7 +20,7 @@
 
 <53>Kralın şehri, Esgalduin'in güney kıyısındaki kayalık bir tepeye oyulmuştu ve kapılarına tek bir taş köprüyle ulaşılıyordu. Melian ilk günlerin dinginliğinin sürmeyeceğini öngörmüştü; bu yüzden Thingol bir kale kurmak için Mavi Dağlar'daki Belegost şehrinin cücelerinden yardım istedi. Ücretlerinin bir kısmını inciyle ödedi. İncilerin en güzeli olan Nimphelos, güvercin yumurtası büyüklüğündeydi.
 
-![](beren/1.jpg)
+![Beren ile Lúthien, Menegroth'ta Kral Thingol'ün huzurunda](beren/1.jpg)
 
 #### Thingol ile Melian'ın Menegroth'taki sarayı
 

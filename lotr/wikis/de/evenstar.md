@@ -1,4 +1,4 @@
-![](evenstar/1.jpg)
+![Arwen mit dem Abendstern-Anhänger, in blasses Licht getaucht (Film)](evenstar/1.jpg)
 
 > *„trage dies nun zur Erinnerung an Elbenstein und Abendstern“*
 >> \- Arwen zu Frodo in „Die Rückkehr des Königs“

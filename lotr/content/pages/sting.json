@@ -1,0 +1,232 @@
+{
+  "sentence": {
+    "en": "Sting is the Elven dagger from Gondolin that shines when Orcs are near; three hobbits carried it, and each of them had Gollum at its point and let him live.",
+    "de": "Stich ist der elbische Dolch aus Gondolin, der leuchtet, wenn Orks nahe sind; drei Hobbits trugen ihn, und jeder von ihnen hatte Gollum vor der Klinge und ließ ihn leben.",
+    "es": "Dardo es la daga élfica de Gondolin que brilla cuando hay orcos cerca; la llevaron tres hobbits, y cada uno de ellos tuvo a Gollum ante su punta y lo dejó vivir.",
+    "fr": "Dard, la dague elfique de Gondolin, brille à l'approche des Orques ; trois Hobbits l'ont portée, et chacun a tenu Gollum à sa pointe et lui a laissé la vie.",
+    "it": "Pungolo è il pugnale elfico di Gondolin che brilla quando gli Orchi sono vicini: lo portarono tre Hobbit, e ognuno di loro si trovò Gollum sotto la punta e lo lasciò vivere.",
+    "ja": "つらぬき丸は、オークが近づくと光るゴンドリン生まれのエルフの短剣で、三人のホビットの手に渡り、その誰もがゴクリに切っ先を突きつけながら命を奪わなかった。",
+    "ko": "곤돌린에서 만든 요정 단검 스팅은 오르크가 다가오면 빛을 내며, 이 검을 지녔던 세 호빗은 저마다 골룸에게 칼끝을 겨누고도 목숨을 살려 주었다.",
+    "pt": "Ferroada é o punhal élfico de Gondolin que brilha quando há orcs por perto; três hobbits o portaram, e cada um deles teve Gollum na ponta da lâmina e o deixou viver.",
+    "ru": "Жало — эльфийский кинжал из Гондолина, что сияет, когда рядом орки; им владели три хоббита, и каждый, держа Голлума на острие, оставил его в живых.",
+    "tr": "Gondolin'den kalma elf hançeri Sting, orklar yaklaşınca parlar; onu taşıyan üç hobbitin üçü de ucunu Gollum'a çevirdi, ama canına kıymadı.",
+    "zh": "刺叮剑是来自刚多林的精灵匕首，奥克逼近时便会发光；先后有三个霍比特人佩带过它，每一个都曾将剑尖对准咕噜，又都饶了他一命。"
+  },
+  "facts": [
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "Elven smiths of Gondolin",
+        "de": "Elbische Schmiede aus Gondolin",
+        "es": "Herreros élficos de Gondolin",
+        "fr": "Forgerons elfiques de Gondolin",
+        "it": "Fabbri elfici di Gondolin",
+        "ja": "ゴンドリンのエルフの鍛冶",
+        "ko": "곤돌린의 요정 대장장이",
+        "pt": "Ferreiros élficos de Gondolin",
+        "ru": "Эльфийские кузнецы Гондолина",
+        "tr": "Gondolin'in elf demircileri",
+        "zh": "刚多林的精灵工匠"
+      },
+      "wiki": "gondolin"
+    },
+    {
+      "label": "bearers",
+      "text": {
+        "en": "Bilbo, Frodo and Sam",
+        "de": "Bilbo, Frodo und Sam",
+        "es": "Bilbo, Frodo y Sam",
+        "fr": "Bilbon, Frodon et Sam",
+        "it": "Bilbo, Frodo e Sam",
+        "ja": "ビルボ、フロド、サム",
+        "ko": "빌보, 프로도, 샘",
+        "pt": "Bilbo, Frodo e Sam",
+        "ru": "Бильбо, Фродо и Сэм",
+        "tr": "Bilbo, Frodo ve Sam",
+        "zh": "比尔博、弗罗多和山姆"
+      }
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Shines blue when Orcs are close",
+        "de": "Leuchtet blau, wenn Orks nahe sind",
+        "es": "Brilla azul cuando hay orcos cerca",
+        "fr": "Lueur bleue à l'approche des Orques",
+        "it": "Brilla di blu se gli Orchi sono vicini",
+        "ja": "オークが近づくと青く光る",
+        "ko": "오르크가 가까우면 푸르게 빛남",
+        "pt": "Brilho azul quando há orcs por perto",
+        "ru": "Синее сияние, когда рядом орки",
+        "tr": "Orklar yaklaşınca mavi mavi parlaması",
+        "zh": "奥克靠近时发出蓝光"
+      },
+      "wiki": "orcs"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The deep wound it gave Shelob",
+        "de": "Die tiefe Wunde, die er Kankra schlug",
+        "es": "La honda herida que hizo a Ella-Laraña",
+        "fr": "La profonde blessure infligée à Arachne",
+        "it": "La profonda ferita inferta a Shelob",
+        "ja": "シェロブに負わせた深手",
+        "ko": "쉴로브에게 입힌 깊은 상처",
+        "pt": "A ferida profunda que abriu em Laracna",
+        "ru": "Глубокая рана, нанесённая Шелоб",
+        "tr": "Shelob'da açtığı derin yara",
+        "zh": "重创希洛布"
+      },
+      "wiki": "shelob"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Maegnas, only in the films",
+        "de": "Maegnas (nur in den Filmen)",
+        "es": "Maegnas, solo en las películas",
+        "fr": "Maegnas, seulement dans les films",
+        "it": "Maegnas, solo nei film",
+        "ja": "マイグナス（映画のみ）",
+        "ko": "마에그나스(영화에만 등장)",
+        "pt": "Maegnas, só nos filmes",
+        "ru": "Маэгнас (только в фильмах)",
+        "tr": "Maegnas (yalnızca filmlerde)",
+        "zh": "迈格纳斯（仅见于电影）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo takes a small Elven blade from the cave of three trolls turned to stone",
+        "de": "Bilbo nimmt aus der Höhle dreier zu Stein gewordener Trolle eine kleine elbische Klinge mit",
+        "es": "Bilbo toma una pequeña hoja élfica de la cueva de tres trolls convertidos en piedra",
+        "fr": "Bilbon prend une petite lame elfique dans la caverne de trois Trolls changés en pierre",
+        "it": "Bilbo prende una piccola lama elfica dalla caverna di tre Troll trasformati in pietra",
+        "ja": "ビルボが、石と化した三人のトロルの洞窟でエルフの小さな剣を手に入れる",
+        "ko": "빌보가 돌로 변한 세 트롤의 동굴에서 작은 요정 검을 손에 넣는다",
+        "pt": "Bilbo pega uma pequena lâmina élfica na caverna de três trolls transformados em pedra",
+        "ru": "Бильбо берёт небольшой эльфийский клинок из пещеры трёх троллей, обратившихся в камень",
+        "tr": "Bilbo, taşa dönen üç trolün mağarasından küçük bir elf kılıcı alır",
+        "zh": "比尔博从三个已化为石头的食人妖的洞穴里，取走一把小小的精灵剑"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo pities Gollum under the Misty Mountains and leaps over him instead of killing him",
+        "de": "Bilbo hat unter dem Nebelgebirge Mitleid mit Gollum und springt über ihn hinweg, statt ihn zu töten",
+        "es": "Bilbo se apiada de Gollum bajo las Montañas Nubladas y salta por encima de él en vez de matarlo",
+        "fr": "Sous les Monts Brumeux, Bilbon prend Gollum en pitié et saute par-dessus lui au lieu de le tuer",
+        "it": "Sotto le Montagne Nebbiose Bilbo prova pietà per Gollum e, invece di ucciderlo, lo scavalca con un balzo",
+        "ja": "霧ふり山脈の地下で、ビルボがゴクリを哀れみ、殺さずにその頭上を跳び越える",
+        "ko": "빌보가 안개산맥 지하에서 골룸을 가엾이 여겨, 죽이지 않고 그 위로 뛰어넘는다",
+        "pt": "Sob as Montanhas Sombrias, Bilbo tem pena de Gollum e salta por cima dele em vez de matá-lo",
+        "ru": "Под Мглистыми горами Бильбо из жалости не убивает Голлума, а перепрыгивает через него",
+        "tr": "Bilbo, Dumanlı Dağlar'ın altında Gollum'a acır; onu öldürmek yerine üzerinden atlar",
+        "zh": "在迷雾山脉地底，比尔博怜悯咕噜，没有下手杀他，而是从他头顶一跃而过"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo kills a giant spider in Mirkwood and gives his sword the name Sting",
+        "de": "Bilbo tötet im Düsterwald eine Riesenspinne und gibt seinem Schwert den Namen Stich",
+        "es": "Bilbo mata a una araña gigante en el Bosque Negro y da a su espada el nombre de Dardo",
+        "fr": "Bilbon tue une araignée géante dans la Forêt Noire et donne à son épée le nom de Dard",
+        "it": "A Bosco Atro Bilbo uccide un ragno gigante e dà alla sua spada il nome di Pungolo",
+        "ja": "ビルボが闇の森で大蜘蛛を倒し、自分の剣をつらぬき丸と名づける",
+        "ko": "빌보가 어둠숲에서 거대 거미를 죽이고 자기 검에 스팅이라는 이름을 붙인다",
+        "pt": "Bilbo mata uma aranha gigante na Floresta das Trevas e dá à sua espada o nome de Ferroada",
+        "ru": "В Лихолесье Бильбо убивает гигантского паука и даёт своему мечу имя Жало",
+        "tr": "Bilbo, Kuyutorman'da dev bir örümceği öldürür ve kılıcına Sting adını verir",
+        "zh": "比尔博在黑森林杀死一只巨蜘蛛，将自己的剑命名为“刺叮剑”"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Bilbo gives Sting to Frodo in Rivendell before the Fellowship sets out",
+        "de": "Bilbo schenkt Frodo in Bruchtal das Schwert Stich, bevor die Gemeinschaft aufbricht",
+        "es": "Bilbo entrega Dardo a Frodo en Rivendel antes de la partida de la Comunidad",
+        "fr": "À Fondcombe, Bilbon donne Dard à Frodon avant le départ de la Communauté",
+        "it": "A Gran Burrone Bilbo dona Pungolo a Frodo prima della partenza della Compagnia",
+        "ja": "旅の仲間の出発を前に、ビルボが裂け谷でフロドにつらぬき丸を譲る",
+        "ko": "원정대가 떠나기 전, 빌보가 깊은골에서 프로도에게 스팅을 준다",
+        "pt": "Bilbo dá Ferroada a Frodo em Valfenda antes da partida da Sociedade",
+        "ru": "Бильбо дарит Фродо Жало в Ривенделле, перед тем как Братство отправляется в путь",
+        "tr": "Kardeşlik yola çıkmadan önce Bilbo, Ayrıkvadi'de Sting'i Frodo'ya verir",
+        "zh": "魔戒同盟启程之前，比尔博在幽谷将刺叮剑赠给弗罗多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Frodo holds Sting to Gollum's throat in the Emyn Muil, spares him and takes him as guide to Mordor",
+        "de": "In den Emyn Muil hält Frodo Gollum Stich an die Kehle, verschont ihn und nimmt ihn als Führer nach Mordor",
+        "es": "Frodo le pone Dardo en la garganta a Gollum en las Emyn Muil, lo perdona y lo toma como guía hacia Mordor",
+        "fr": "Dans l'Emyn Muil, Frodon met Dard sur la gorge de Gollum, l'épargne et le prend pour guide vers le Mordor",
+        "it": "Negli Emyn Muil Frodo tiene Pungolo alla gola di Gollum, lo risparmia e lo prende come guida per Mordor",
+        "ja": "エミン・ムイルでフロドがゴクリの喉につらぬき丸を突きつけるが、命を助け、モルドールへの案内役にする",
+        "ko": "프로도가 에뮌 무일에서 골룸의 목에 스팅을 겨누지만, 살려 주고 모르도르 길잡이로 삼는다",
+        "pt": "Em Emyn Muil, Frodo põe Ferroada na garganta de Gollum, mas o poupa e faz dele seu guia até Mordor",
+        "ru": "В Эмин Муиле Фродо приставляет Жало к горлу Голлума, но щадит его и берёт в проводники до Мордора",
+        "tr": "Frodo, Emyn Muil'de Sting'i Gollum'un boğazına dayar, canını bağışlar ve onu Mordor'a kılavuz edinir",
+        "zh": "弗罗多在埃敏穆伊用刺叮剑抵住咕噜的咽喉，饶他不死，让他做前往魔多的向导"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam holds Sting upright beneath Shelob, and she drives the point into her own body",
+        "de": "Sam hält Stich aufrecht unter Kankra, und sie treibt sich die Spitze selbst in den Leib",
+        "es": "Sam sostiene Dardo enhiesta bajo Ella-Laraña, y es ella quien se clava la punta en el cuerpo",
+        "fr": "Sam tient Dard à la verticale sous Arachne, qui s'enfonce elle-même la pointe dans le corps",
+        "it": "Sam regge Pungolo dritto sotto Shelob, che si conficca da sé la punta nel corpo",
+        "ja": "サムがシェロブの下でつらぬき丸をまっすぐ立て、シェロブは自らの体にその切っ先を突き刺す",
+        "ko": "샘이 쉴로브 밑에서 스팅을 곧추세우자, 쉴로브가 제 몸을 칼끝에 내리꽂는다",
+        "pt": "Sob Laracna, Sam mantém Ferroada erguida, e a aranha crava a ponta no próprio corpo",
+        "ru": "Сэм поднимает Жало остриём вверх под нависшей Шелоб, и она сама вонзает его в своё тело",
+        "tr": "Sam, Shelob'un altında Sting'i dik tutar; Shelob kılıcın ucunu kendi gövdesine saplar",
+        "zh": "山姆在希洛布身下竖起刺叮剑，她猛压下来，将剑尖刺进自己体内"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam stands over Gollum with Sting on the slope of Mount Doom and sends him away alive",
+        "de": "Sam steht am Hang des Schicksalsbergs mit Stich über Gollum und schickt ihn lebend fort",
+        "es": "En la ladera del Monte del Destino, Sam se alza ante Gollum con Dardo en la mano y lo manda irse con vida",
+        "fr": "Sur la pente de la Montagne du Destin, Sam tient Gollum sous la pointe de Dard et le chasse sans le tuer",
+        "it": "Sulle pendici del Monte Fato Sam sovrasta Gollum con Pungolo in pugno, ma lo manda via vivo",
+        "ja": "滅びの山の山腹で、サムがつらぬき丸を手にゴクリを見下ろすが、殺さずに追い払う",
+        "ko": "샘이 운명의 산 비탈에서 스팅을 들고 골룸을 내려다보다가 산 채로 보내 준다",
+        "pt": "Na encosta da Montanha da Perdição, Sam tem Gollum à mercê de Ferroada e o manda embora vivo",
+        "ru": "На склоне Роковой горы Сэм стоит над Голлумом с Жалом в руке и отпускает его живым",
+        "tr": "Sam, Hüküm Dağı'nın yamacında elinde Sting'le Gollum'un tepesine dikilir, ama canını almadan kovar",
+        "zh": "在末日山的山坡上，山姆手持刺叮剑俯视咕噜，放他活着离开"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "bilboBaggins",
+      "occasion": {
+        "en": "to his sword in Mirkwood, after killing a giant spider",
+        "de": "zu seinem Schwert im Düsterwald, nachdem er eine Riesenspinne getötet hat",
+        "es": "a su espada en el Bosque Negro, tras matar a una araña gigante",
+        "fr": "à son épée, dans la Forêt Noire, après avoir tué une araignée géante",
+        "it": "alla sua spada, a Bosco Atro, dopo aver ucciso un ragno gigante",
+        "ja": "闇の森で大蜘蛛を倒した後、自分の剣に",
+        "ko": "거대 거미를 죽인 뒤, 어둠숲에서 자신의 검에게",
+        "pt": "à sua espada, na Floresta das Trevas, depois de matar uma aranha gigante",
+        "ru": "своему мечу в Лихолесье, убив гигантского паука",
+        "tr": "Kuyutorman'da dev bir örümceği öldürdükten sonra kılıcına",
+        "zh": "在黑森林杀死一只巨蜘蛛后，对自己的剑说"
+      }
+    }
+  ]
+}

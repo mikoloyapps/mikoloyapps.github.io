@@ -1,0 +1,193 @@
+{
+  "sentence": {
+    "en": "The Falmari are the Teleri who reached the West: they built the swanships of Alqualondë, and many died there when Fëanor came to seize the fleet.",
+    "de": "Die Falmari sind jene Teleri, die den Westen erreichten: Sie bauten die Schwanenschiffe von Alqualonde, und viele starben dort, als Feanor kam, um die Flotte an sich zu reißen.",
+    "es": "Los Falmari son los Teleri que llegaron al Oeste: construyeron los barcos cisne de Alqualondë, y muchos murieron allí cuando Fëanor acudió a apoderarse de la flota.",
+    "fr": "Les Falmari sont les Teleri parvenus dans l'Ouest : ils construisirent les navires-cygnes d'Alqualondë, et beaucoup y périrent quand Fëanor vint s'emparer de la flotte.",
+    "it": "I Falmari sono i Teleri che raggiunsero l'Ovest: costruirono le navi cigno di Alqualondë, e molti vi morirono quando Fëanor venne a impadronirsi della flotta.",
+    "ja": "ファルマリは西方にたどり着いたテレリである。アルクウァロンデの白鳥の船を造ったが、フェアノールが船団を奪いに来たとき、多くがその地で命を落とした。",
+    "ko": "팔마리는 서녘에 이른 텔레리로, 알쿠알론데의 백조 배를 만들었으며 페아노르가 선단을 빼앗으러 왔을 때 그곳에서 많은 이가 목숨을 잃었다.",
+    "pt": "Os Falmari são os Teleri que chegaram ao Oeste: construíram os navios-cisne de Alqualondë, e muitos morreram ali quando Fëanor veio tomar a frota.",
+    "ru": "Фалмари — это телери, достигшие Запада: они построили лебединые корабли Альквалондэ, и многие из них погибли там, когда Феанор явился захватить флот.",
+    "tr": "Falmari, Teleri'nin Batı'ya ulaşan koludur: Alqualondë'nin kuğu gemilerini onlar yaptı; Fëanor filoyu ele geçirmeye geldiğinde birçoğu orada can verdi.",
+    "zh": "法尔玛瑞族是抵达西方的泰勒瑞族，他们建造了澳阔泷迪的天鹅船；费艾诺前来夺取船队时，许多族人在那里丧生。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Teleri who went into the West",
+        "de": "Teleri, die in den Westen zogen",
+        "es": "Teleri que fueron al Oeste",
+        "fr": "Teleri passés dans l'Ouest",
+        "it": "Teleri giunti nell'Ovest",
+        "ja": "西方へ渡ったテレリ",
+        "ko": "서녘으로 간 텔레리",
+        "pt": "Teleri que foram para o Oeste",
+        "ru": "Телери, ушедшие на Запад",
+        "tr": "Batı'ya giden Teleri",
+        "zh": "前往西方的泰勒瑞族"
+      },
+      "wiki": "teleri"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Tol Eressëa, later Alqualondë",
+        "de": "Tol Eressea, später Alqualonde",
+        "es": "Tol Eressëa, después Alqualondë",
+        "fr": "Tol Eressëa, puis Alqualondë",
+        "it": "Tol Eressëa, poi Alqualondë",
+        "ja": "トル・エレッセア、のちにアルクウァロンデ",
+        "ko": "톨 에렛세아, 훗날 알쿠알론데",
+        "pt": "Tol Eressëa; depois, Alqualondë",
+        "ru": "Тол Эрессеа, позже Альквалондэ",
+        "tr": "Tol Eressëa, sonra Alqualondë",
+        "zh": "托尔埃瑞西亚，后迁至澳阔泷迪"
+      }
+    },
+    {
+      "label": "ruler",
+      "wiki": "olwe"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Their ships shaped like swans",
+        "de": "Ihre Schiffe in Schwanengestalt",
+        "es": "Sus barcos con forma de cisne",
+        "fr": "Leurs navires en forme de cygne",
+        "it": "Le navi a forma di cigno",
+        "ja": "白鳥をかたどった船",
+        "ko": "백조 모양의 배",
+        "pt": "Seus navios em forma de cisne",
+        "ru": "Корабли в облике лебедей",
+        "tr": "Kuğu biçimli gemileri",
+        "zh": "形如天鹅的船只"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Sea-elves",
+        "de": "Meerelben",
+        "es": "Elfos del Mar",
+        "fr": "Elfes de la Mer",
+        "it": "Elfi del Mare",
+        "ja": "海のエルフ",
+        "ko": "바다요정",
+        "pt": "Elfos do mar",
+        "ru": "Морские эльфы",
+        "tr": "Deniz Elfleri",
+        "zh": "海洋精灵"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Elwë is lost in the forests of Beleriand, and many of the Teleri refuse to go on without him",
+        "de": "Elwe geht in den Wäldern Beleriands verloren, und viele der Teleri wollen nicht ohne ihn weiterziehen",
+        "es": "Elwë se pierde en los bosques de Beleriand, y muchos de los Teleri se niegan a seguir sin él",
+        "fr": "Elwë se perd dans les forêts du Beleriand, et nombre de Teleri refusent de poursuivre sans lui",
+        "it": "Elwë si perde nelle foreste del Beleriand e molti dei Teleri rifiutano di proseguire senza di lui",
+        "ja": "エルウェがベレリアンドの森で行方知れずとなり、テレリの多くが彼を置いて進むことを拒む",
+        "ko": "엘웨가 벨레리안드의 숲에서 실종되자 많은 텔레리가 그 없이는 더 나아가기를 거부한다",
+        "pt": "Elwë se perde nas florestas de Beleriand, e muitos dos Teleri se recusam a seguir sem ele",
+        "ru": "Эльвэ пропадает в лесах Белерианда, и многие телери отказываются идти дальше без него",
+        "tr": "Elwë, Beleriand ormanlarında kaybolur; Teleri'nin birçoğu onsuz yola devam etmeyi reddeder",
+        "zh": "埃尔威在贝烈瑞安德的森林中失踪，许多泰勒瑞族人不肯撇下他继续前行"
+      }
+    },
+    {
+      "text": {
+        "en": "Ulmo carries Olwë and his people across the sea on an island",
+        "de": "Ulmo bringt Olwe und sein Volk auf einer Insel über das Meer",
+        "es": "Ulmo lleva a Olwë y a su pueblo a través del mar sobre una isla",
+        "fr": "Ulmo fait traverser la mer à Olwë et à son peuple sur une île",
+        "it": "Ulmo trasporta Olwë e la sua gente al di là del mare su un'isola",
+        "ja": "ウルモがオルウェとその民を島に乗せ、大海を渡らせる",
+        "ko": "울모가 올웨와 그의 백성을 섬에 태워 바다 건너로 데려간다",
+        "pt": "Ulmo leva Olwë e seu povo através do mar sobre uma ilha",
+        "ru": "Улмо перевозит Ольвэ и его народ через море на острове",
+        "tr": "Ulmo, Olwë ile halkını bir adanın üzerinde denizin öte yakasına taşır",
+        "zh": "乌欧牟用一座岛屿载着欧尔威和他的族人渡过大海"
+      }
+    },
+    {
+      "text": {
+        "en": "The Sea-elves settle on Tol Eressëa in the Bay of Eldamar",
+        "de": "Die Meerelben lassen sich auf Tol Eressea in der Bucht von Eldamar nieder",
+        "es": "Los Elfos del Mar se establecen en Tol Eressëa, en la Bahía de Eldamar",
+        "fr": "Les Elfes de la Mer s'établissent à Tol Eressëa, dans la Baie d'Eldamar",
+        "it": "Gli Elfi del Mare si stabiliscono a Tol Eressëa, nella Baia di Eldamar",
+        "ja": "海のエルフがエルダマール湾のトル・エレッセアに住み着く",
+        "ko": "바다요정이 엘다마르만의 톨 에렛세아에 정착한다",
+        "pt": "Os elfos do mar se estabelecem em Tol Eressëa, na Baía de Eldamar",
+        "ru": "Морские эльфы селятся на Тол Эрессеа в заливе Эльдамар",
+        "tr": "Deniz Elfleri, Eldamar Körfezi'ndeki Tol Eressëa'ya yerleşir",
+        "zh": "海洋精灵在埃尔达玛湾的托尔埃瑞西亚定居"
+      }
+    },
+    {
+      "text": {
+        "en": "Olwë's people build the haven of Alqualondë on the shores of Aman",
+        "de": "Olwes Volk baut an der Küste von Aman den Hafen Alqualonde",
+        "es": "El pueblo de Olwë construye el puerto de Alqualondë en las costas de Aman",
+        "fr": "Le peuple d'Olwë bâtit le port d'Alqualondë sur les rivages d'Aman",
+        "it": "Il popolo di Olwë costruisce il porto di Alqualondë sulle rive di Aman",
+        "ja": "オルウェの民がアマンの岸辺にアルクウァロンデの港を築く",
+        "ko": "올웨의 백성이 아만 해안에 알쿠알론데 항구를 세운다",
+        "pt": "O povo de Olwë constrói o porto de Alqualondë no litoral de Aman",
+        "ru": "Народ Ольвэ строит гавань Альквалондэ на берегах Амана",
+        "tr": "Olwë'nin halkı, Aman kıyılarında Alqualondë limanını kurar",
+        "zh": "欧尔威的族人在阿门洲海岸建起港口澳阔泷迪"
+      }
+    },
+    {
+      "text": {
+        "en": "The Sea-elves refuse to join Fëanor's rebellion or to give him their swanships",
+        "de": "Die Meerelben schließen sich Feanors Aufstand nicht an und verweigern ihm ihre Schwanenschiffe",
+        "es": "Los Elfos del Mar se niegan a unirse a la rebelión de Fëanor y a darle sus barcos cisne",
+        "fr": "Les Elfes de la Mer refusent de se joindre à la rébellion de Fëanor et de lui céder leurs navires-cygnes",
+        "it": "Gli Elfi del Mare rifiutano di unirsi alla ribellione di Fëanor e di cedergli le navi cigno",
+        "ja": "海のエルフが、フェアノールの反乱に加わることも白鳥の船を譲ることも拒む",
+        "ko": "바다요정이 페아노르의 반역에 가담하기를 거부하고 백조 배도 내주지 않는다",
+        "pt": "Os elfos do mar se recusam a aderir à rebelião de Fëanor e a lhe ceder seus navios-cisne",
+        "ru": "Морские эльфы отказываются примкнуть к мятежу Феанора и отдать ему свои лебединые корабли",
+        "tr": "Deniz Elfleri, Fëanor'un isyanına katılmayı da ona kuğu gemilerini vermeyi de reddeder",
+        "zh": "海洋精灵拒绝加入费艾诺的反叛，也不肯把天鹅船交给他"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor's Ñoldor kill many of the Sea-elves at Alqualondë and seize their ships",
+        "de": "Feanors Noldor töten in Alqualonde viele der Meerelben und rauben ihre Schiffe",
+        "es": "Los Noldor de Fëanor matan a muchos de los Elfos del Mar en Alqualondë y se apoderan de sus barcos",
+        "fr": "Les Noldor de Fëanor tuent nombre d'Elfes de la Mer à Alqualondë et s'emparent de leurs navires",
+        "it": "I Noldor di Fëanor uccidono molti Elfi del Mare ad Alqualondë e s'impadroniscono delle loro navi",
+        "ja": "フェアノール配下のノルドールがアルクウァロンデで海のエルフを多数殺し、船を奪う",
+        "ko": "페아노르의 놀도르가 알쿠알론데에서 많은 바다요정을 죽이고 배를 빼앗는다",
+        "pt": "Os Noldor de Fëanor matam muitos dos elfos do mar em Alqualondë e tomam seus navios",
+        "ru": "Нолдор Феанора убивают многих морских эльфов в Альквалондэ и захватывают их корабли",
+        "tr": "Fëanor'un önderliğindeki Noldor, Alqualondë'de birçok Deniz Elfi'ni öldürüp gemilerine el koyar",
+        "zh": "费艾诺麾下的诺多族在澳阔泷迪杀害许多海洋精灵，夺走他们的船只"
+      }
+    },
+    {
+      "text": {
+        "en": "Sea-elves sail the host of Valinor to the War of Wrath but do not set foot in Middle-earth",
+        "de": "Meerelben fahren das Heer von Valinor zu Schiff in den Krieg des Zorns, betreten Mittelerde aber nicht",
+        "es": "Los Elfos del Mar llevan al Ejército de Valinor a la Guerra de la Cólera, sin pisar la Tierra Media",
+        "fr": "Des Elfes de la Mer transportent l'Armée de Valinor à la Guerre de la Colère sans fouler la Terre du Milieu",
+        "it": "Gli Elfi del Mare portano l'Esercito di Valinor alla Guerra d'Ira, ma non sbarcano nella Terra di Mezzo",
+        "ja": "海のエルフがヴァリノールの軍勢を怒りの戦いへ船で運ぶが、中つ国には足を踏み入れない",
+        "ko": "바다요정이 발리노르 군대를 분노의 전쟁으로 실어 나르지만 가운데땅에 발을 딛지는 않는다",
+        "pt": "Elfos do mar transportam o Exército de Valinor para a Guerra da Ira, mas não pisam na Terra-média",
+        "ru": "Морские эльфы везут воинство Валинора на Войну Гнева, но сами не ступают на берег Средиземья",
+        "tr": "Deniz Elfleri, Valinor Ordusu'nu Gazap Savaşı'na gemilerle taşır, ama Orta Dünya'ya ayak basmaz",
+        "zh": "海洋精灵驾船运送维林诺大军奔赴愤怒之战，自己却不踏上中洲的土地"
+      }
+    }
+  ]
+}

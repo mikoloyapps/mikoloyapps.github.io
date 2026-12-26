@@ -1,4 +1,4 @@
-![](oneRing/1.jpg)
+![The One Ring on Sauron's armoured finger, its inscription aglow (film)](oneRing/1.jpg)
 
 > *"One Ring to rule them all, One Ring to find them"*
 >> \- Gandalf, translating the inscription for Frodo at Bag End, in The Fellowship of the Ring
@@ -12,7 +12,7 @@
 
 ## **The forging**
 
-![](mordor/4.jpg)
+![Barad-dûr with the Eye of Sauron beside the erupting Mount Doom (film)](mordor/4.jpg)
 
 #### Mount Doom and the Dark Tower, where the Ring was made and unmade (film)
 

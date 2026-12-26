@@ -1,4 +1,4 @@
-![](gildor/1.jpg)
+![Gildor Inglorion nel bosco di notte](gildor/1.jpg)
 
 > *"Il coraggio si trova in luoghi inaspettati."* 
 >> \- Gildor a Frodo

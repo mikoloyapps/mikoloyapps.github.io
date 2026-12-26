@@ -1,4 +1,4 @@
-![](warOfWrath/1.jpg)
+![Kanatlı ejderhalar Valar ordusunun üzerine çullanıyor](warOfWrath/1.jpg)
 
 > *"elfler kötülüğün sonsuza dek sona erdiğini sandılar, oysa öyle değildi"*
 >> \- Elrond, Ayrıkvadi'deki Divan'a hitaben, Yüzük Kardeşliği
@@ -12,7 +12,7 @@
 
 ## **Deniz'in ötesinde bir yakarış**
 
-![](elwing/1.jpg)
+![Ak Elwing, yanı başında bulutların arasında uçan ak kuşlarla](elwing/1.jpg)
 
 #### Elwing, Deniz'in ak kuşları arasında
 

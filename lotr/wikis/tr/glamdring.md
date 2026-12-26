@@ -1,4 +1,4 @@
-![](glamdring/1.jpg)
+![Gandalf trol mağarasında örümcek ağı bağlamış Glamdring'i inceliyor (film)](glamdring/1.jpg)
 
 > *"Bu kılıç, Gandalf, Glamdring'di; bir zamanlar Gondolin Kralı'nın kuşandığı Düşmantokmağı."*
 >> \- Elrond, Ayrıkvadi'de Gandalf'a, Hobbit

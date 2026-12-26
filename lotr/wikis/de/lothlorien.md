@@ -1,4 +1,4 @@
-![](lothlorien/1.jpg)
+![Galadriel vor der Gemeinschaft unter den Mallornbäumen von Lothlórien](lothlorien/1.jpg)
 
 > *„Keine Bäume gibt es wie die Bäume jenes Landes.“*
 >> \- Legolas zur Gemeinschaft auf dem Weg von Moria, in „Die Gefährten“
@@ -51,7 +51,7 @@
 
 ## **Galadriel und Celeborn**
 
-![](galadriel/1.jpg)
+![Galadriel unter einer Mondsichel in Bruchtal (Film)](galadriel/1.jpg)
 
 #### Galadriel, Herrin des Goldenen Waldes (Film)
 

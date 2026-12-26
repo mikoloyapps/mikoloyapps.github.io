@@ -1,4 +1,4 @@
-![](elves/1.jpg)
+![Rivendell, the Elven refuge among the waterfalls of its hidden valley](elves/1.jpg)
 
 <53>The **Elves** were the first and eldest of the Children of Ilúvatar, considered the fairest and wisest of the earthly races of Arda. They called themselves the **Quendi**, referring to how at their creation, they were the only living things they knew of who spoke.
 

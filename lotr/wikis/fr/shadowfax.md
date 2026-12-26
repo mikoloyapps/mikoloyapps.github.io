@@ -1,4 +1,4 @@
-![](shadowfax/1.jpg)
+![Gripoil emporte Gandalf et Pippin vers Minas Tirith](shadowfax/1.jpg)
 
 > *« Ne brille-t-il pas comme l'argent, et ne court-il pas avec l'aisance d'un ruisseau rapide ? »*
 >> \- Gandalf, à Legolas, près de la Forêt de Fangorn, dans Les Deux Tours

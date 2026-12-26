@@ -1,4 +1,4 @@
-![](gondor/1.jpg)
+![Murs blancs et tours de Minas Tirith dominant les Champs du Pelennor (film)](gondor/1.jpg)
 
 <53>Le **Gondor** était le plus important royaume des Hommes en Terre du Milieu, bordé par le Rohan au nord, le Harad au sud, le cap d'Andrast et la Mer à l'ouest, et le Mordor à l'est. Sa première capitale fut Osgiliath, puis le siège du royaume fut transféré à Minas Anor en 1640 du Troisième Âge. Cette cité, rebaptisée plus tard Minas Tirith, resta la capitale du Gondor pendant tout le reste du Troisième Âge et encore au Quatrième Âge ; les autres grandes forteresses comprenaient Pelargir, Dol Amroth dans le Belfalas et Minas Ithil.
 
@@ -159,7 +159,7 @@
 
 ---
 
-![](gondor/12.jpg)
+![Gandalf chevauche Gripoil à travers les champs, vers Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith
 

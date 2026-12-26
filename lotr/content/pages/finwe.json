@@ -1,0 +1,194 @@
+{
+  "sentence": {
+    "en": "Finwë led the Ñoldor to Valinor as their first High King, then followed his banished son Fëanor into exile and became the first to be slain in the Blessed Realm.",
+    "de": "Finwe führte die Noldor als ihr erster Hochkönig nach Valinor, folgte dann seinem verbannten Sohn Feanor ins Exil und wurde als Erster im Segensreich erschlagen.",
+    "es": "Finwë, primer Rey Supremo de los Noldor, guio a su pueblo a Valinor, siguió al destierro a su hijo Fëanor y fue el primero en morir asesinado en el Reino Bendecido.",
+    "fr": "Premier Haut Roi des Noldor, Finwë les mena en Valinor, puis suivit en exil son fils banni Fëanor et fut le premier à être tué au Royaume Béni.",
+    "it": "Finwë guidò i Noldor a Valinor come loro primo Re Supremo, poi seguì in esilio il figlio Fëanor, messo al bando, e fu il primo a essere ucciso nel Reame Beato.",
+    "ja": "フィンウェは最初の上級王としてノルドールをヴァリノールへ導き、のちに追放された息子フェアノールに従って流謫の身となり、至福の国で最初に殺された者となった。",
+    "ko": "핀웨는 놀도르의 초대 대왕으로 백성을 발리노르로 이끌었고, 추방된 아들 페아노르를 따라 망명길에 올랐다가 축복의 땅에서 살해된 첫 희생자가 되었다.",
+    "pt": "Finwë conduziu os Noldor a Valinor como seu primeiro Alto Rei, depois seguiu o filho banido, Fëanor, ao exílio e foi o primeiro a ser assassinado no Reino Abençoado.",
+    "ru": "Финвэ, первый Верховный король нолдор, привёл свой народ в Валинор, а затем последовал в изгнание за сыном Феанором и стал первым, кого убили в Благословенном краю.",
+    "tr": "Noldor'u ilk Yüce Kralları olarak Valinor'a götüren Finwë, sürülen oğlu Fëanor'un ardından o da sürgüne gitti ve Kutsanmış Diyar'da öldürülen ilk kişi oldu.",
+    "zh": "芬威是诺多族的首位至高王,率领族人来到维林诺;后来他随遭放逐的儿子费艾诺离去,成为蒙福之地第一个被杀害的人。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "First High King of the Ñoldor",
+        "de": "Erster Hochkönig der Noldor",
+        "es": "Primer Rey Supremo de los Noldor",
+        "fr": "Premier Haut Roi des Noldor",
+        "it": "Primo Re Supremo dei Noldor",
+        "ja": "ノルドールの初代上級王",
+        "ko": "놀도르의 초대 대왕",
+        "pt": "Primeiro Alto Rei dos Noldor",
+        "ru": "Первый Верховный король нолдор",
+        "tr": "Noldor'un ilk Yüce Kralı",
+        "zh": "诺多族首位至高王"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Míriel Serindë, then Indis of the Vanyar",
+        "de": "Míriel Serinde, dann die Vanya Indis",
+        "es": "Míriel Serindë; luego, Indis (Vanyar)",
+        "fr": "Míriel Serindë, puis Indis des Vanyar",
+        "it": "Míriel Serindë, poi Indis dei Vanyar",
+        "ja": "ミーリエル・セリンデ、後にインディス",
+        "ko": "미리엘 세린데, 이후 바냐르의 인디스",
+        "pt": "Míriel Serindë, depois Indis dos Vanyar",
+        "ru": "Мириэль Сериндэ, затем Индис из ваньяр",
+        "tr": "Míriel Serindë, sonra Vanyar'dan Indis",
+        "zh": "弥瑞尔·塞琳迪,后为凡雅族的茵迪丝"
+      }
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Fëanor, Fingolfin and Finarfin",
+        "de": "Feanor, Fingolfin und Finarfin",
+        "es": "Fëanor, Fingolfin y Finarfin",
+        "fr": "Fëanor, Fingolfin et Finarfin",
+        "it": "Fëanor, Fingolfin e Finarfin",
+        "ja": "フェアノール、フィンゴルフィンら3人",
+        "ko": "페아노르, 핑골핀, 피나르핀",
+        "pt": "Fëanor, Fingolfin e Finarfin",
+        "ru": "Феанор, Финголфин и Финарфин",
+        "tr": "Fëanor, Fingolfin ve Finarfin",
+        "zh": "费艾诺、芬国昐、菲纳芬"
+      }
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Melkor, at the doors of Formenos",
+        "de": "Melkor, vor den Toren von Formenos",
+        "es": "Melkor, a las puertas de Formenos",
+        "fr": "Melkor, aux portes de Formenos",
+        "it": "Melkor, alle porte di Formenos",
+        "ja": "メルコール（フォルメノスの扉の前で）",
+        "ko": "멜코르, 포르메노스 문 앞에서",
+        "pt": "Melkor, às portas de Formenos",
+        "ru": "Мелькор, у дверей Форменоса",
+        "tr": "Melkor, Formenos'un kapılarında",
+        "zh": "米尔寇,于佛米诺斯门前"
+      },
+      "wiki": "morgoth"
+    },
+    {
+      "label": "friend",
+      "wiki": "thingol"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Oromë chooses Finwë, Ingwë and Elwë as ambassadors to see Valinor",
+        "de": "Orome wählt Finwe, Ingwe und Elwe als Gesandte aus, die Valinor sehen sollen",
+        "es": "Oromë elige a Finwë, Ingwë y Elwë como embajadores para que conozcan Valinor",
+        "fr": "Oromë choisit Finwë, Ingwë et Elwë comme ambassadeurs pour aller voir Valinor",
+        "it": "Oromë sceglie Finwë, Ingwë ed Elwë come ambasciatori perché vedano Valinor",
+        "ja": "オロメが、ヴァリノールを見に行く使節にフィンウェ、イングウェ、エルウェを選ぶ",
+        "ko": "오로메가 핀웨와 잉궤, 엘웨를 발리노르를 둘러볼 사절로 뽑는다",
+        "pt": "Oromë escolhe Finwë, Ingwë e Elwë como embaixadores para conhecer Valinor",
+        "ru": "Оромэ избирает Финвэ, Ингвэ и Эльвэ посланцами, которым предстоит увидеть Валинор",
+        "tr": "Oromë; Finwë, Ingwë ve Elwë'yi Valinor'u görmeye gidecek elçiler olarak seçer",
+        "zh": "欧洛米选中芬威、英格威和埃尔威为使者,前去亲眼看看维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Finwë leads the Ñoldor on the Great Journey from Middle-earth to Valinor",
+        "de": "Finwe führt die Noldor auf der Großen Wanderung von Mittelerde nach Valinor",
+        "es": "Finwë guía a los Noldor en el Gran Viaje desde la Tierra Media hasta Valinor",
+        "fr": "Finwë conduit les Noldor de la Terre du Milieu à Valinor lors du Grand Voyage",
+        "it": "Finwë guida i Noldor nel Grande Viaggio dalla Terra di Mezzo a Valinor",
+        "ja": "大いなる旅で、フィンウェがノルドールを中つ国からヴァリノールへ導く",
+        "ko": "핀웨가 대장정에서 놀도르를 이끌고 가운데땅을 떠나 발리노르로 간다",
+        "pt": "Finwë lidera os Noldor na Grande Viagem da Terra-média a Valinor",
+        "ru": "Во время Великого странствия Финвэ ведёт нолдор из Средиземья в Валинор",
+        "tr": "Finwë, Büyük Yolculuk'ta Noldor'a Orta Dünya'dan Valinor'a kadar önderlik eder",
+        "zh": "芬威率领诺多族踏上伟大旅程,从中洲前往维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Míriel, Finwë's first wife, dies shortly after the birth of their son Fëanor",
+        "de": "Míriel, Finwes erste Gemahlin, stirbt kurz nach der Geburt ihres Sohnes Feanor",
+        "es": "Míriel, la primera esposa de Finwë, muere poco después de nacer su hijo Fëanor",
+        "fr": "Míriel, première épouse de Finwë, meurt peu après la naissance de leur fils Fëanor",
+        "it": "Míriel, prima moglie di Finwë, muore poco dopo la nascita del loro figlio Fëanor",
+        "ja": "フィンウェの最初の妻ミーリエルが、息子フェアノールを産んで間もなく世を去る",
+        "ko": "핀웨의 첫 아내 미리엘이 아들 페아노르를 낳고 얼마 지나지 않아 숨을 거둔다",
+        "pt": "Míriel, a primeira esposa de Finwë, morre pouco depois do nascimento do filho do casal, Fëanor",
+        "ru": "Мириэль, первая жена Финвэ, умирает вскоре после рождения их сына Феанора",
+        "tr": "Finwë'nin ilk eşi Míriel, oğulları Fëanor'un doğumundan kısa süre sonra ölür",
+        "zh": "芬威的第一任妻子弥瑞尔生下儿子费艾诺,不久便离世"
+      }
+    },
+    {
+      "text": {
+        "en": "Finwë marries Indis of the Vanyar, who bears him four children",
+        "de": "Finwe heiratet Indis von den Vanyar, die ihm vier Kinder schenkt",
+        "es": "Finwë se casa con Indis, de los Vanyar, que le da cuatro hijos",
+        "fr": "Finwë épouse Indis des Vanyar, qui lui donne quatre enfants",
+        "it": "Finwë sposa Indis dei Vanyar, che gli dà quattro figli",
+        "ja": "フィンウェがヴァンヤールのインディスと再婚し、4人の子をもうける",
+        "ko": "핀웨가 바냐르의 인디스와 혼인하고, 둘 사이에 네 자녀가 태어난다",
+        "pt": "Finwë casa-se com Indis dos Vanyar, que lhe dá quatro filhos",
+        "ru": "Финвэ женится на Индис из ваньяр, и она рождает ему четверых детей",
+        "tr": "Finwë, Vanyar'dan Indis'le evlenir; bu evlilikten dört çocuğu olur",
+        "zh": "芬威迎娶凡雅族的茵迪丝,她为他生下四个孩子"
+      }
+    },
+    {
+      "text": {
+        "en": "Finwë follows the banished Fëanor north into exile at Formenos",
+        "de": "Finwe folgt dem verbannten Feanor nach Norden ins Exil nach Formenos",
+        "es": "Finwë sigue al desterrado Fëanor al norte, a su exilio en Formenos",
+        "fr": "Finwë suit Fëanor, banni, dans son exil au nord, à Formenos",
+        "it": "Finwë segue Fëanor, messo al bando, nell'esilio di Formenos, a nord",
+        "ja": "フィンウェが、追放されたフェアノールに従って北のフォルメノスへ移り、流謫の身となる",
+        "ko": "핀웨가 추방된 페아노르를 따라 북쪽 포르메노스로 가서 망명 생활을 한다",
+        "pt": "Finwë acompanha Fëanor, banido, ao exílio em Formenos, no norte",
+        "ru": "Финвэ уходит вслед за изгнанным Феанором на север, в Форменос, и делит с ним изгнание",
+        "tr": "Finwë, sürgün edilen Fëanor'un ardından kuzeye, Formenos'a sürgüne gider",
+        "zh": "费艾诺遭到放逐,芬威随他北上,流亡佛米诺斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor slays Finwë at the doors of Formenos while seeking the Silmarils",
+        "de": "Auf der Jagd nach den Silmaril erschlägt Melkor Finwe vor den Toren von Formenos",
+        "es": "Melkor mata a Finwë a las puertas de Formenos cuando va en busca de los Silmarils",
+        "fr": "Venu chercher les Silmarils, Melkor tue Finwë aux portes de Formenos",
+        "it": "Melkor, in cerca dei Silmaril, uccide Finwë alle porte di Formenos",
+        "ja": "シルマリルを狙うメルコールが、フォルメノスの扉の前でフィンウェを殺害する",
+        "ko": "멜코르가 실마릴들을 노리고 포르메노스에 와 문 앞에서 핀웨를 살해한다",
+        "pt": "Melkor mata Finwë às portas de Formenos quando vai em busca das Silmarils",
+        "ru": "Мелькор убивает Финвэ у дверей Форменоса, охотясь за Сильмариллами",
+        "tr": "Silmarillerin peşindeki Melkor, Finwë'yi Formenos'un kapılarında öldürür",
+        "zh": "米尔寇前来搜寻精灵宝钻,在佛米诺斯门前杀害芬威"
+      }
+    },
+    {
+      "text": {
+        "en": "The killing of Finwë sets off the Revolt of the Ñoldor",
+        "de": "Der Mord an Finwe löst die Rebellion der Noldor aus",
+        "es": "El asesinato de Finwë desencadena la Rebelión de los Noldor",
+        "fr": "Le meurtre de Finwë déclenche la Révolte des Noldor",
+        "it": "L'uccisione di Finwë scatena la Rivolta dei Noldor",
+        "ja": "フィンウェの殺害をきっかけに、ノルドールの反乱が起こる",
+        "ko": "핀웨의 피살로 놀도르의 반란이 일어난다",
+        "pt": "O assassinato de Finwë desencadeia a Revolta dos Noldor",
+        "ru": "Убийство Финвэ становится толчком к Мятежу нолдор",
+        "tr": "Finwë'nin öldürülmesi Noldor'un İsyanı'nı başlatır",
+        "zh": "芬威遇害,引发诺多族的反叛"
+      }
+    }
+  ]
+}

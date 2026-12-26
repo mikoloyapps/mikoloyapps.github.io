@@ -1,4 +1,4 @@
-![](beorn/1.jpg)
+![I Nani chiudono a forza la porta davanti a Beorn in forma di orso (film)](beorn/1.jpg)
 
 > *"È molto forte, ed è un mutapelle."*
 >> \- Gandalf a Bilbo, nei pressi della Carroccia, ne Lo Hobbit

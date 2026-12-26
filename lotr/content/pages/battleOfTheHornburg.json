@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "At the Battle of the Hornburg, Théoden's men held Helm's Deep for one night against Saruman's army; by dawn a forest stood in the valley and swallowed the fleeing Orcs.",
+    "de": "In der Schlacht um die Hornburg hielten Théodens Männer Helms Klamm eine Nacht lang gegen Sarumans Heer; im Morgengrauen stand ein Wald im Tal und verschlang die fliehenden Orks.",
+    "es": "En la Batalla de Cuernavilla, los hombres de Théoden defendieron una noche el Abismo de Helm contra el ejército de Saruman; al alba, un bosque se alzaba en el valle y se tragó a los orcos en fuga.",
+    "fr": "À la Bataille de Fort le Cor, les hommes de Théoden tinrent une nuit le Gouffre de Helm contre l'armée de Saroumane ; à l'aube, une forêt dressée dans la vallée engloutit les Orques en fuite.",
+    "it": "Nella Battaglia del Trombatorrione gli uomini di Théoden difesero per una notte il Fosso di Helm dall'armata di Saruman; all'alba nella valle sorgeva una foresta, che inghiottì gli Orchi in fuga.",
+    "ja": "角笛城の合戦では、セオデンの兵がサルマンの軍勢を相手にヘルム峡谷を一夜守り抜き、夜が明けると谷に現れていた森が、逃げるオークを呑み込んだ。",
+    "ko": "나팔산성 전투에서 세오덴의 군사들은 사루만의 대군에 맞서 하룻밤 동안 헬름협곡을 지켜 냈고, 새벽녘 골짜기에 나타난 숲이 달아나는 오르크들을 집어삼켰다.",
+    "pt": "Na Batalha do Forte da Trombeta, os homens de Théoden resistiram uma noite no Abismo de Helm ao exército de Saruman; ao amanhecer, uma floresta ocupava o vale e engoliu os orcs em fuga.",
+    "ru": "В Битве при Хорнбурге воины Теодена одну ночь удерживали Хельмову Падь против войска Сарумана; к рассвету в долине стоял лес, и он поглотил бегущих орков.",
+    "tr": "Boruşehir Savaşı'nda Théoden'in adamları, Miğfer Dibi'ni Saruman'ın ordusuna karşı bir gece boyunca savundu; şafakta vadide beliren orman, kaçan orkları yuttu.",
+    "zh": "号角堡之战中，希奥顿的将士在海尔姆深谷坚守一夜，抵挡萨茹曼的大军；到了黎明，山谷里竟立起一片森林，吞没了溃逃的奥克。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "text": {
+        "en": "March 3 to 4, TA 3019",
+        "de": "3. bis 4. März 3019 D. Z.",
+        "es": "3 y 4 de marzo de 3019 T. E.",
+        "fr": "Du 3 au 4 mars 3019 TA",
+        "it": "3-4 marzo 3019 T.E.",
+        "ja": "第三紀3019年3月3日～4日",
+        "ko": "제3시대 3019년 3월 3~4일",
+        "pt": "3 a 4 de março de 3019 T.E.",
+        "ru": "3–4 марта 3019 г. Т. Э.",
+        "tr": "3-4 Mart, Ü.Ç. 3019",
+        "zh": "第三纪元3019年3月3日至4日"
+      }
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Rohan against the army of Saruman",
+        "de": "Rohan gegen das Heer Sarumans",
+        "es": "Rohan contra el ejército de Saruman",
+        "fr": "Le Rohan contre l'armée de Saroumane",
+        "it": "Rohan contro l'esercito di Saruman",
+        "ja": "ローハン対サルマンの軍勢",
+        "ko": "로한 대 사루만의 군대",
+        "pt": "Rohan contra o exército de Saruman",
+        "ru": "Рохан против войска Сарумана",
+        "tr": "Saruman'ın ordusuna karşı Rohan",
+        "zh": "洛汗对萨茹曼的军队"
+      },
+      "wiki": "saruman"
+    },
+    {
+      "label": "size",
+      "text": {
+        "en": "About 2,000 against 10,000 or more",
+        "de": "Etwa 2.000 gegen 10.000 oder mehr",
+        "es": "Unos 2000 contra 10 000 o más",
+        "fr": "Environ 2 000 contre 10 000 ou plus",
+        "it": "Circa 2.000 contro 10.000 o più",
+        "ja": "約2000対1万以上",
+        "ko": "약 2,000명 대 1만 명 이상",
+        "pt": "Cerca de 2.000 contra 10.000 ou mais",
+        "ru": "Около 2000 против 10 000 или более",
+        "tr": "Yaklaşık 2.000'e karşı en az 10.000",
+        "zh": "约两千人对至少一万人"
+      }
+    },
+    {
+      "label": "victor",
+      "wiki": "rohan"
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Háma, captain of the king's guard",
+        "de": "Háma, Hauptmann der königlichen Wache",
+        "es": "Háma, capitán de la guardia del rey",
+        "fr": "Háma, capitaine de la garde du roi",
+        "it": "Háma, capitano della guardia del re",
+        "ja": "王の近衛隊長ハマ",
+        "ko": "근위대장 하마",
+        "pt": "Háma, capitão da guarda do rei",
+        "ru": "Хама, начальник королевской стражи",
+        "tr": "Háma, kralın muhafız komutanı",
+        "zh": "哈马，国王的近卫队长"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2758-2759",
+      "text": {
+        "en": "Helm Hammerhand is besieged in the gorge later named after him and freezes to death on his feet",
+        "de": "Helm Hammerhand wird in der später nach ihm benannten Klamm belagert und erfriert aufrecht stehend",
+        "es": "Helm Manomartillo, sitiado en la garganta que llevará su nombre, muere congelado de pie",
+        "fr": "Assiégé dans la gorge qui portera son nom, Helm Poing-de-Marteau meurt de froid, debout",
+        "it": "Helm Mandimartello è assediato nella gola che poi prenderà il suo nome e muore assiderato in piedi",
+        "ja": "槌手王ヘルムが、後にその名で呼ばれる峡谷で包囲され、立ったまま凍死する",
+        "ko": "망치손 헬름이 훗날 자기 이름이 붙을 협곡에서 포위되어 선 채로 얼어 죽는다",
+        "pt": "Helm Mão de Martelo é sitiado no desfiladeiro que depois levará seu nome e morre congelado, de pé",
+        "ru": "Хельм Молоторукий осаждён в ущелье, позже названном в его честь, и замерзает насмерть стоя",
+        "tr": "Miğfer Tokmakel, sonradan kendi adını alan boğazda kuşatılır ve ayakta donarak ölür",
+        "zh": "锤手海尔姆被围困在后来以他命名的峡谷中，最终冻死，身躯依然挺立"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden learns that the Fords of Isen are lost and turns aside to Helm's Deep",
+        "de": "Théoden erfährt, dass die Furten des Isen verloren sind, und schwenkt nach Helms Klamm ab",
+        "es": "Théoden se entera de que se han perdido los Vados del Isen y se desvía hacia el Abismo de Helm",
+        "fr": "Théoden apprend la perte des Gués de l'Isen et se détourne vers le Gouffre de Helm",
+        "it": "Théoden apprende che i Guadi dell'Isen sono perduti e devia verso il Fosso di Helm",
+        "ja": "セオデンがアイゼンの浅瀬の陥落を知り、進路を変えてヘルム峡谷へ向かう",
+        "ko": "세오덴이 아이센여울이 함락되었다는 소식을 듣고 헬름협곡으로 방향을 돌린다",
+        "pt": "Théoden fica sabendo que os Vaus do Isen caíram e desvia a marcha para o Abismo de Helm",
+        "ru": "Теоден узнаёт, что Изенские броды потеряны, и сворачивает к Хельмовой Пади",
+        "tr": "Théoden, Isen Geçitleri'nin düştüğünü öğrenir ve yolunu Miğfer Dibi'ne çevirir",
+        "zh": "希奥顿得知艾森河渡口失守，转道前往海尔姆深谷"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn and Éomer drive the attackers from the gate, and Gimli saves Éomer from two Orcs",
+        "de": "Aragorn und Éomer treiben die Angreifer vom Tor zurück, und Gimli rettet Éomer vor zwei Orks",
+        "es": "Aragorn y Éomer ahuyentan de la puerta a los atacantes, y Gimli salva a Éomer de dos orcos",
+        "fr": "Aragorn et Éomer repoussent les assaillants de la porte, et Gimli sauve Éomer de deux Orques",
+        "it": "Aragorn ed Éomer respingono gli assalitori dalla porta e Gimli salva Éomer da due Orchi",
+        "ja": "アラゴルンとエオメルが城門から敵を追い払い、ギムリが二匹のオークからエオメルを救う",
+        "ko": "아라고른과 에오메르가 성문에서 적을 몰아내고, 김리가 두 오르크로부터 에오메르를 구한다",
+        "pt": "Aragorn e Éomer repelem os atacantes do portão, e Gimli salva Éomer de dois orcs",
+        "ru": "Арагорн и Эомер отбрасывают врагов от ворот, а Гимли спасает Эомера от двух орков",
+        "tr": "Aragorn ile Éomer saldırganları kapıdan püskürtür, Gimli de Éomer'i iki orkun elinden kurtarır",
+        "zh": "阿拉贡与伊奥梅尔击退攻门的敌人，吉姆利从两个奥克手中救下伊奥梅尔"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Saruman's Orcs blow a gap in the Deeping Wall with the fire of Orthanc",
+        "de": "Sarumans Orks sprengen mit dem Feuer von Orthanc eine Bresche in den Klammwall",
+        "es": "Los orcos de Saruman abren una brecha en el Muro del Bajo con el fuego de Orthanc",
+        "fr": "Les Orques de Saroumane ouvrent une brèche dans le Mur du Gouffre avec le feu d'Orthanc",
+        "it": "Gli Orchi di Saruman aprono una breccia nelle Mura Fossato con il fuoco di Orthanc",
+        "ja": "サルマンのオークがオルサンクの火で峡谷の防壁に穴をあける",
+        "ko": "사루만의 오르크가 오르상크의 불로 협곡 성벽을 폭파해 구멍을 낸다",
+        "pt": "Os orcs de Saruman abrem uma brecha na Muralha do Abismo com o fogo de Orthanc",
+        "ru": "Орки Сарумана огнём Ортханка пробивают брешь в стене Хельмовой Пади",
+        "tr": "Saruman'ın orkları, Dip Duvarı'nı Orthanc ateşiyle patlatıp bir gedik açar",
+        "zh": "萨茹曼的奥克用欧尔桑克之火在深谷墙上炸开缺口"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden rides out at dawn with Aragorn while Helm's horn sounds from the tower",
+        "de": "Théoden reitet im Morgengrauen mit Aragorn hinaus, während vom Turm Helms Horn erschallt",
+        "es": "Théoden sale a la carga al alba con Aragorn mientras el cuerno de Helm resuena desde la torre",
+        "fr": "À l'aube, Théoden charge avec Aragorn, tandis que le cor de Helm retentit du haut de la tour",
+        "it": "All'alba Théoden esce a cavallo con Aragorn mentre dalla torre risuona il corno di Helm",
+        "ja": "塔からヘルムの角笛が鳴り響くなか、セオデンが夜明けにアラゴルンと打って出る",
+        "ko": "탑에서 헬름의 뿔나팔이 울리는 가운데 세오덴이 새벽에 아라고른과 함께 말을 달려 나간다",
+        "pt": "Théoden sai a cavalo ao amanhecer com Aragorn, enquanto a trombeta de Helm ressoa da torre",
+        "ru": "На рассвете Теоден выезжает на врага вместе с Арагорном, а с башни трубит рог Хельма",
+        "tr": "Kuleden Miğfer'in borusu yankılanırken Théoden, şafakta Aragorn'la birlikte at sırtında dışarı atılır",
+        "zh": "黎明时分，海尔姆的号角在塔楼上吹响，希奥顿与阿拉贡策马杀出"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf brings Erkenbrand and a thousand men, and the Dunlendings surrender",
+        "de": "Gandalf führt Erkenbrand und tausend Mann heran, und die Dunländer ergeben sich",
+        "es": "Gandalf llega con Erkenbrand y mil hombres, y los dunlendinos se rinden",
+        "fr": "Gandalf amène Erkenbrand et mille hommes, et les Dunlendings se rendent",
+        "it": "Gandalf arriva con Erkenbrand e mille uomini, e i Dunlandiani si arrendono",
+        "ja": "ガンダルフがエルケンブランドと千人の兵を連れて到着し、褐色人が降伏する",
+        "ko": "간달프가 에르켄브란드와 군사 천 명을 이끌고 도착하고, 던랜드인들이 항복한다",
+        "pt": "Gandalf traz Erkenbrand e mil homens, e os terrapardenses se rendem",
+        "ru": "Гэндальф приводит Эркенбранда и тысячу воинов, и дунландцы сдаются",
+        "tr": "Gandalf, Erkenbrand'ı ve bin adamı getirir, Dunlandlılar teslim olur",
+        "zh": "甘道夫带来埃肯布兰德和一千名战士，黑蛮地人投降"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Saruman's Orcs flee into the wood of Huorns, and not one of them comes out",
+        "de": "Sarumans Orks fliehen in den Wald der Huorns, und nicht einer kommt wieder heraus",
+        "es": "Los orcos de Saruman huyen al bosque de Ucornos, y ni uno solo vuelve a salir",
+        "fr": "Les Orques de Saroumane s'enfuient dans le bois des Huorns, et pas un seul n'en ressort",
+        "it": "Gli Orchi di Saruman fuggono nel bosco di Ucorni e non uno ne esce",
+        "ja": "サルマンのオークがフオルンの森に逃げ込み、一匹も出てこない",
+        "ko": "사루만의 오르크들이 후오른의 숲으로 달아나고, 단 하나도 살아 나오지 못한다",
+        "pt": "Os orcs de Saruman fogem para a floresta de Huorns, e nenhum deles sai de lá",
+        "ru": "Орки Сарумана бегут в лес хуорнов, и ни один из них не выходит оттуда",
+        "tr": "Saruman'ın orkları huornların ormanına kaçar ve içlerinden hiçbiri oradan çıkmaz",
+        "zh": "萨茹曼的奥克逃进胡奥恩的树林，再没有一个走出来"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Eleven days after the battle, Théoden leads six thousand Riders to the Pelennor Fields",
+        "de": "Elf Tage nach der Schlacht führt Théoden sechstausend Reiter auf die Pelennor-Felder",
+        "es": "Once días después de la batalla, Théoden conduce a seis mil Jinetes a los Campos del Pelennor",
+        "fr": "Onze jours après la bataille, Théoden mène six mille Cavaliers aux Champs du Pelennor",
+        "it": "Undici giorni dopo la battaglia, Théoden guida seimila Cavalieri ai Campi del Pelennor",
+        "ja": "合戦の11日後、セオデンが六千の騎士を率いてペレンノール野に至る",
+        "ko": "전투 열하루 뒤, 세오덴이 기사 6천 명을 이끌고 펠렌노르 평원에 당도한다",
+        "pt": "Onze dias após a batalha, Théoden conduz seis mil Cavaleiros aos Campos de Pelennor",
+        "ru": "Через одиннадцать дней после битвы Теоден ведёт шесть тысяч всадников на Пеленнорские поля",
+        "tr": "Savaştan on bir gün sonra Théoden, altı bin atlıyı Pelennor Çayırları'na götürür",
+        "zh": "此战过后十一天，希奥顿率领六千骠骑驰抵佩兰诺平野"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to Gamling, during the night assault on the Hornburg",
+        "de": "zu Gamling, während des nächtlichen Sturms auf die Hornburg",
+        "es": "a Gamling, durante el asalto nocturno a Cuernavilla",
+        "fr": "à Gamelin, pendant l'assaut nocturne contre Fort le Cor",
+        "it": "a Gamling, durante l'assalto notturno al Trombatorrione",
+        "ja": "ガムリングに、角笛城が夜襲を受けるさなか",
+        "ko": "나팔산성이 야습을 받던 중 감링에게",
+        "pt": "a Gamling, durante o ataque noturno ao Forte da Trombeta",
+        "ru": "Гамлингу, во время ночного штурма Хорнбурга",
+        "tr": "Gamling'e, Boruşehir'e yapılan gece saldırısı sırasında",
+        "zh": "号角堡遭夜袭期间，对加姆林"
+      }
+    }
+  ]
+}

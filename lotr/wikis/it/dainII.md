@@ -1,4 +1,4 @@
-![](dainII/1.jpg)
+![Dáin Piediferro con la corona di Erebor (film)](dainII/1.jpg)
 
 > *"Il tempo che dedico alla riflessione appartiene a me solo."*
 >> \- Dáin, al messaggero di Sauron, in La Compagnia dell'Anello

@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![Húrin als Morgoths Gefangener im steinernen Stuhl auf Thangorodrim](turinTurambar/2.jpg)
 
 > *„Aurë entuluva! Der Tag wird wiederkommen!“*
 >> \- Húrin zu den Trollen Gothmogs in der Schlacht der Ungezählten Tränen, im „Silmarillion“

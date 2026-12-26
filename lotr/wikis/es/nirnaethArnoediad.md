@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![Una hueste élfica bajo los muros de Angband](nirnaethArnoediad/1.jpg)
 
 > *"¡Aurë entuluva! ¡Se hará de nuevo el día!"*
 >> \- Húrin, a los trolls de la guardia de Gothmog, en El Silmarillion

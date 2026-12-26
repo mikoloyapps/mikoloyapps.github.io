@@ -1,4 +1,4 @@
-![](argonath/1.jpg)
+![The Fellowship's three boats approach the Argonath on the Anduin (film)](argonath/1.jpg)
 
 > *"Behold the Argonath, the Pillars of the Kings!"*
 >> \- Aragorn, to the Fellowship on the Anduin, in The Fellowship of the Ring

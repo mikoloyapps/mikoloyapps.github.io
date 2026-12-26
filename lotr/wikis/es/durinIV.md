@@ -1,4 +1,4 @@
-![](durinIV/1.jpg)
+![Durin IV sostiene en alto un trozo reluciente de mena de mithril (serie)](durinIV/1.jpg)
 
 <53>**Durin IV** fue un Rey del Pueblo de Durin y de Khazad-dûm en la Segunda Edad.
 

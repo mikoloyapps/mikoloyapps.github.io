@@ -1,4 +1,4 @@
-![](elladanAndElrohir/1.jpg)
+![Les frères jumeaux Elladan et Elrohir sous un ciel nocturne étoilé](elladanAndElrohir/1.jpg)
 
 <53>**Elladan** et **Elrohir** étaient les fils jumeaux d'Elrond le Semi-elfe et de Celebrían de Fondcombe. Ils étaient connus pour leur amitié étroite et leur coopération avec les Dúnedain du Nord, les Rôdeurs du Nord et les Hommes en général, ainsi que pour leurs exploits durant la Guerre de l'Anneau.
 

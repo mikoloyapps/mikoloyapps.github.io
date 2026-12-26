@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![미나스 티리스를 포위한 오르크에게 돌격하는 로히림](battleOfThePelennorFields/1.jpg)
 
 > *"그들을 길러 낸 그림자는 조롱하듯 흉내만 낼 뿐, 만들어 내지는 못해. 정말로 새로운 자기만의 것은 말이야."*
 >> \- 『왕의 귀환』, 키리스 웅골 탑에서 프로도가 샘에게
@@ -36,7 +36,7 @@
 
 ## **사우론의 병사들**
 
-![](battleOfAzanulbizar/1.jpg)
+![거대한 난쟁이 성문 앞, 도끼를 치켜들고 오르크에 맞서는 난쟁이](battleOfAzanulbizar/1.jpg)
 
 #### 모리아 성문 앞에서 맞붙은 난쟁이와 오르크
 
@@ -48,7 +48,7 @@
 
 ## **반지전쟁**
 
-![](battleOfTheHornburg/1.jpg)
+![야습 중 사다리로 협곡 성벽을 오르는 우루크하이 (영화)](battleOfTheHornburg/1.jpg)
 
 #### 헬름협곡의 성벽을 공격하는 우루크하이 (영화)
 

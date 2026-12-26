@@ -1,4 +1,4 @@
-![](durinVI/1.jpg)
+![Un enano con un gran martillo de guerra ante guerreros acorazados en una sala](durinVI/1.jpg)
 
 <53>**Durin VI** fue el sexto rey enano que llevó el nombre de Durin. Durante su vida gobernó al Pueblo de Durin desde la ciudad de Khazad-dûm.
 

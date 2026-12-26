@@ -1,4 +1,4 @@
-![](merry/1.jpg)
+![Merry en casque du Rohan, cape elfique et broche en forme de feuille (film)](merry/1.jpg)
 
 > *« Je ne veux pas être séparé de vous ainsi, Théoden Roi. »*
 >> \- Merry, au roi Théoden, à Dunharrow, dans Le Retour du Roi
@@ -82,7 +82,7 @@
 
 <53>Merry épousa Estella Bolger, la sœur de Fredegar, et devint Maître du Pays de Bouc en l'an 1432 du calendrier de la Comté, treize ans après la guerre. Il se fit aussi érudit. Il écrivit l'Herbier de la Comté, qui relate l'histoire de l'herbe à pipe, le sujet même qu'il avait jadis commencé à exposer à Théoden, et il étudia les calendriers ainsi que la parenté entre les vieux mots de la Comté et la langue du Rohan. Chaque année, le 2 novembre, on sonnait son cor au coucher du soleil dans le Pays de Bouc, puis venaient les feux de joie et les festins.
 
-![](gondor/1.jpg)
+![Murs blancs et tours de Minas Tirith dominant les Champs du Pelennor (film)](gondor/1.jpg)
 
 #### Minas Tirith, où Merry et Pippin trouvèrent leur dernière demeure
 

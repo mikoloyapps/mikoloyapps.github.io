@@ -1,4 +1,4 @@
-![](theoden/1.jpg)
+![Kral Théoden, Rohan ovalarına bakarken (film)](theoden/1.jpg)
 
 > *"Kasvetli bir sabah, sevinçli bir gün ve altın bir günbatımı!"*
 >> \- Théoden, Pelennor Çayırları'nda Merry'ye, Kralın Dönüşü

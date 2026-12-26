@@ -1,0 +1,245 @@
+{
+  "sentence": {
+    "en": "Gollum was once the hobbit Sméagol, who murdered his cousin for the One Ring, kept it for centuries in the dark, and at last fell with it into the fires of Mount Doom.",
+    "de": "Einst war Gollum der Hobbit Sméagol, der seinen Vetter für den Einen Ring ermordete, den Ring jahrhundertelang im Dunkeln hütete und am Ende mit ihm ins Feuer des Schicksalsbergs stürzte.",
+    "es": "Gollum fue antaño el hobbit Sméagol, que asesinó a su primo por el Anillo Único, lo guardó durante siglos en la oscuridad y cayó al fin con él en los fuegos del Monte del Destino.",
+    "fr": "Gollum, jadis le Hobbit Sméagol, assassina son cousin pour l'Anneau Unique, qu'il garda des siècles dans les ténèbres avant de tomber avec lui dans les feux de la Montagne du Destin.",
+    "it": "Un tempo Gollum era lo Hobbit Sméagol: assassinò il cugino per l'Unico Anello, lo custodì per secoli nell'oscurità e infine precipitò con esso tra le fiamme del Monte Fato.",
+    "ja": "ゴクリは、もとはスメアゴルというホビットだった。一つの指輪ほしさにいとこを殺し、何百年も暗闇で指輪を持ち続け、ついには指輪もろとも滅びの山の火の中に落ちた。",
+    "ko": "골룸은 본래 스메아골이라는 호빗으로, 절대반지 때문에 사촌을 죽이고 수백 년 동안 어둠 속에서 반지를 간직하다가 끝내 반지와 함께 운명의 산 불길 속으로 떨어졌다.",
+    "pt": "Gollum foi um dia o hobbit Sméagol, que assassinou o primo pelo Um Anel, guardou-o por séculos na escuridão e por fim caiu com ele no fogo da Montanha da Perdição.",
+    "ru": "Голлум, некогда хоббит Смеагол, убил двоюродного брата ради Кольца Всевластья, веками хранил его во тьме и в конце концов сгинул вместе с ним в огне Роковой горы.",
+    "tr": "Bir zamanlar Sméagol adlı bir hobbit olan Gollum, Tek Yüzük için kuzenini öldürdü, Yüzük'ü yüzyıllarca karanlıkta sakladı ve sonunda onunla birlikte Hüküm Dağı'nın alevlerine düştü.",
+    "zh": "咕噜原是霍比特人斯密戈，他为至尊戒谋杀了表亲，在黑暗中守着它过了几百年，最终与它一同坠入末日山的烈火。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Hobbit of the Stoor kind",
+        "de": "Hobbit vom Stamm der Starren",
+        "es": "Hobbit de la rama de los Fuertes",
+        "fr": "Hobbit, de la branche des Forts",
+        "it": "Hobbit della stirpe degli Sturoi",
+        "ja": "ストゥア族のホビット",
+        "ko": "풍채 혈통의 호빗",
+        "pt": "Hobbit do ramo dos Grados",
+        "ru": "Хоббит из струсов",
+        "tr": "Stoor soyundan bir hobbit",
+        "zh": "霍比特人（斯图尔族）"
+      },
+      "wiki": "hobbits"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Sméagol, Trahald",
+        "de": "Sméagol, Trahald",
+        "es": "Sméagol, Trahald",
+        "fr": "Sméagol, Trahald",
+        "it": "Sméagol, Trahald",
+        "ja": "スメアゴル、トラハルド",
+        "ko": "스메아골, 트라할드",
+        "pt": "Sméagol, Trahald",
+        "ru": "Смеагол, Трахальд",
+        "tr": "Sméagol, Trahald",
+        "zh": "斯密戈、特拉哈尔德"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "A cave in the Misty Mountains",
+        "de": "Eine Höhle im Nebelgebirge",
+        "es": "Una cueva en las Montañas Nubladas",
+        "fr": "Une caverne des Monts Brumeux",
+        "it": "Una grotta nelle Montagne Nebbiose",
+        "ja": "霧ふり山脈の洞窟",
+        "ko": "안개산맥의 동굴",
+        "pt": "Uma caverna nas Montanhas Sombrias",
+        "ru": "Пещера в Мглистых горах",
+        "tr": "Dumanlı Dağlar'da bir mağara",
+        "zh": "迷雾山脉的一处洞穴"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Fell into Mount Doom with the Ring",
+        "de": "Sturz mit dem Ring in den Schicksalsberg",
+        "es": "Cayó al Monte del Destino con el Anillo",
+        "fr": "Chute avec l'Anneau, Montagne du Destin",
+        "it": "Caduto nel Monte Fato con l'Anello",
+        "ja": "指輪とともに滅びの山に落下",
+        "ko": "반지와 함께 운명의 산에서 추락",
+        "pt": "Caiu na Montanha da Perdição com o Anel",
+        "ru": "Упал с Кольцом в жерло Роковой горы",
+        "tr": "Yüzük'le birlikte Hüküm Dağı'na düştü",
+        "zh": "与魔戒一同坠入末日山"
+      },
+      "wiki": "mountDoom"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Andy Serkis",
+        "de": "Andy Serkis",
+        "es": "Andy Serkis",
+        "fr": "Andy Serkis",
+        "it": "Andy Serkis",
+        "ja": "アンディ・サーキス",
+        "ko": "앤디 서키스",
+        "pt": "Andy Serkis",
+        "ru": "Энди Серкис",
+        "tr": "Andy Serkis",
+        "zh": "安迪·瑟金斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Sméagol strangles his cousin Déagol on his own birthday and takes the One Ring from him",
+        "de": "Sméagol erwürgt an seinem eigenen Geburtstag seinen Vetter Déagol und nimmt ihm den Einen Ring ab",
+        "es": "Sméagol estrangula a su primo Déagol el día de su propio cumpleaños y le arrebata el Anillo Único",
+        "fr": "Le jour de son anniversaire, Sméagol étrangle son cousin Déagol et lui prend l'Anneau Unique",
+        "it": "Sméagol strangola il cugino Déagol nel giorno del proprio compleanno e gli prende l'Unico Anello",
+        "ja": "スメアゴルが自分の誕生日にいとこのデアゴルを絞め殺し、一つの指輪を奪う",
+        "ko": "스메아골이 자신의 생일에 사촌 데아골을 목 졸라 죽이고 절대반지를 빼앗는다",
+        "pt": "Sméagol estrangula o primo Déagol no dia do próprio aniversário e toma dele o Um Anel",
+        "ru": "В свой день рождения Смеагол душит двоюродного брата Деагола и забирает у него Кольцо Всевластья",
+        "tr": "Sméagol, kendi doğum gününde kuzeni Déagol'u boğarak öldürür ve Tek Yüzük'ü elinden alır",
+        "zh": "斯密戈在自己生日当天扼死表亲狄戈，夺走至尊戒"
+      }
+    },
+    {
+      "text": {
+        "en": "Cast out by his grandmother, Sméagol hides with the Ring in a cave in the Misty Mountains",
+        "de": "Von seiner Großmutter verstoßen, verkriecht sich Sméagol mit dem Ring in einer Höhle im Nebelgebirge",
+        "es": "Expulsado por su abuela, Sméagol se esconde con el Anillo en una cueva de las Montañas Nubladas",
+        "fr": "Chassé par sa grand-mère, Sméagol se terre avec l'Anneau dans une caverne des Monts Brumeux",
+        "it": "Scacciato dalla nonna, Sméagol si nasconde con l'Anello in una grotta delle Montagne Nebbiose",
+        "ja": "祖母に追い出されたスメアゴルが、指輪を持って霧ふり山脈の洞窟に身を隠す",
+        "ko": "할머니에게 쫓겨난 스메아골이 반지를 지닌 채 안개산맥의 동굴에 숨어든다",
+        "pt": "Expulso pela avó, Sméagol se esconde com o Anel numa caverna nas Montanhas Sombrias",
+        "ru": "Изгнанный бабушкой, Смеагол укрывается с Кольцом в пещере в Мглистых горах",
+        "tr": "Büyükannesi tarafından kovulan Sméagol, Yüzük'le birlikte Dumanlı Dağlar'da bir mağaraya gizlenir",
+        "zh": "斯密戈被祖母逐出家门，带着魔戒躲进迷雾山脉的洞穴"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gollum loses the Ring, and Bilbo Baggins escapes with it after the Riddle Game",
+        "de": "Gollum verliert den Ring, und Bilbo Beutlin entkommt damit nach dem Rätselspiel",
+        "es": "Gollum pierde el Anillo, y Bilbo Bolsón escapa con él tras el Juego de los Acertijos",
+        "fr": "Gollum perd l'Anneau, que Bilbon Sacquet emporte dans sa fuite après le Jeu des Énigmes",
+        "it": "Gollum perde l'Anello, e Bilbo Baggins fugge portandolo con sé dopo il Gioco degli Indovinelli",
+        "ja": "ゴクリが指輪をなくし、ビルボ・バギンズがなぞなぞ問答の末に指輪を持って逃げる",
+        "ko": "골룸이 반지를 잃어버리고, 골목쟁이네 빌보가 수수께끼 놀이 끝에 반지를 가지고 달아난다",
+        "pt": "Gollum perde o Anel, e Bilbo Bolseiro escapa com ele depois do Jogo de Adivinhas",
+        "ru": "Голлум теряет Кольцо, а Бильбо Бэггинс после Игры в загадки ускользает, унося его с собой",
+        "tr": "Gollum Yüzük'ü kaybeder; Bilbo Baggins, Bilmece Oyunu'nun ardından Yüzük'le birlikte kaçar",
+        "zh": "咕噜丢失魔戒，比尔博·巴金斯在猜谜游戏后带着它逃脱"
+      }
+    },
+    {
+      "when": "TA 2944",
+      "text": {
+        "en": "Gollum leaves the Misty Mountains to hunt for Bilbo and the lost Ring",
+        "de": "Gollum verlässt das Nebelgebirge, um Jagd auf Bilbo und den verlorenen Ring zu machen",
+        "es": "Gollum abandona las Montañas Nubladas en busca de Bilbo y del Anillo perdido",
+        "fr": "Gollum quitte les Monts Brumeux à la recherche de Bilbon et de l'Anneau perdu",
+        "it": "Gollum lascia le Montagne Nebbiose per dare la caccia a Bilbo e all'Anello perduto",
+        "ja": "ゴクリがビルボと失われた指輪を捜しに、霧ふり山脈を出る",
+        "ko": "골룸이 빌보와 잃어버린 반지를 찾아 안개산맥을 떠난다",
+        "pt": "Gollum deixa as Montanhas Sombrias à caça de Bilbo e do Anel perdido",
+        "ru": "Голлум покидает Мглистые горы и отправляется на поиски Бильбо и утраченного Кольца",
+        "tr": "Gollum, Bilbo'nun ve kayıp Yüzük'ün peşine düşerek Dumanlı Dağlar'dan ayrılır",
+        "zh": "咕噜离开迷雾山脉，追寻比尔博和丢失的魔戒"
+      }
+    },
+    {
+      "when": "TA 3017",
+      "text": {
+        "en": "Freed after telling Sauron of the Ring under torture, Gollum is captured by Aragorn",
+        "de": "Gollum, der Sauron unter der Folter vom Ring erzählt hat, kommt frei und wird von Aragorn gefangen",
+        "es": "Libre tras hablarle del Anillo a Sauron bajo tortura, Gollum es capturado por Aragorn",
+        "fr": "Relâché après avoir, sous la torture, parlé de l'Anneau à Sauron, Gollum est capturé par Aragorn",
+        "it": "Rilasciato dopo aver parlato dell'Anello a Sauron sotto tortura, Gollum viene catturato da Aragorn",
+        "ja": "拷問されてサウロンに指輪のことを明かしたゴクリが、釈放後、アラゴルンに捕らえられる",
+        "ko": "고문 끝에 사우론에게 반지에 대해 털어놓고 풀려난 골룸이 아라고른에게 붙잡힌다",
+        "pt": "Solto após revelar a Sauron, sob tortura, o que sabe do Anel, Gollum é capturado por Aragorn",
+        "ru": "Под пыткой Голлум рассказывает Саурону о Кольце, выходит на свободу и попадает в плен к Арагорну",
+        "tr": "İşkence altında Sauron'a Yüzük'ü anlatıp serbest bırakılan Gollum, Aragorn'a yakalanır",
+        "zh": "咕噜受刑时向索隆供出魔戒之事，获释后又被阿拉贡擒获"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum swears by the Ring to help Frodo and becomes his guide to Mordor",
+        "de": "Gollum schwört beim Ring, Frodo zu helfen, und wird sein Führer nach Mordor",
+        "es": "Gollum jura por el Anillo ayudar a Frodo y se convierte en su guía hasta Mordor",
+        "fr": "Gollum jure par l'Anneau d'aider Frodon et devient son guide vers le Mordor",
+        "it": "Gollum giura sull'Anello di aiutare Frodo e diventa la sua guida verso Mordor",
+        "ja": "ゴクリが指輪にかけてフロドを助けると誓い、モルドールへの案内役となる",
+        "ko": "골룸이 반지를 걸고 프로도를 돕겠다고 맹세하고 모르도르로 가는 길잡이가 된다",
+        "pt": "Gollum jura pelo Anel ajudar Frodo e se torna seu guia até Mordor",
+        "ru": "Голлум клянётся Кольцом помогать Фродо и становится его проводником в Мордор",
+        "tr": "Gollum, Frodo'ya yardım edeceğine Yüzük üzerine yemin eder ve Mordor yolunda ona kılavuz olur",
+        "zh": "咕噜凭魔戒起誓帮助弗罗多，成为他前往魔多的向导"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum breaks his oath and leads Frodo and Sam into the lair of Shelob",
+        "de": "Gollum bricht seinen Eid und führt Frodo und Sam in Kankras Höhle",
+        "es": "Gollum rompe su juramento y conduce a Frodo y a Sam a la guarida de Ella-Laraña",
+        "fr": "Gollum trahit son serment et conduit Frodon et Sam dans l'antre d'Arachne",
+        "it": "Gollum infrange il giuramento e conduce Frodo e Sam nella tana di Shelob",
+        "ja": "ゴクリが誓いを破り、フロドとサムをシェロブの棲みかへ誘い込む",
+        "ko": "골룸이 맹세를 어기고 프로도와 샘을 쉴로브의 굴로 이끈다",
+        "pt": "Gollum quebra o juramento e conduz Frodo e Sam à toca de Laracna",
+        "ru": "Голлум нарушает клятву и заводит Фродо и Сэма в логово Шелоб",
+        "tr": "Gollum yeminini bozar, Frodo ile Sam'i Shelob'un inine götürür",
+        "zh": "咕噜背弃誓言，把弗罗多和山姆引入希洛布的巢穴"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum bites the Ring from Frodo's hand and falls with it into the fire of Mount Doom",
+        "de": "Gollum beißt Frodo den Ring von der Hand und stürzt damit ins Feuer des Schicksalsbergs",
+        "es": "Gollum le arranca a Frodo el Anillo de un mordisco y cae con él al fuego del Monte del Destino",
+        "fr": "Gollum arrache de ses dents l'Anneau à Frodon et l'emporte en tombant dans le feu de la Montagne du Destin",
+        "it": "Gollum strappa con un morso l'Anello dalla mano di Frodo e cade con esso nel fuoco del Monte Fato",
+        "ja": "ゴクリがフロドの手から指輪を食いちぎり、指輪もろとも滅びの山の火の中に落ちる",
+        "ko": "골룸이 프로도의 손에서 반지를 물어뜯어 내고 반지와 함께 운명의 산 불길 속으로 떨어진다",
+        "pt": "Gollum arranca com os dentes o Anel da mão de Frodo e cai com ele no fogo da Montanha da Perdição",
+        "ru": "Голлум откусывает Фродо палец с Кольцом и вместе с ним падает в огонь Роковой горы",
+        "tr": "Gollum, Yüzük'ü Frodo'nun elinden ısırarak koparır ve onunla birlikte Hüküm Dağı'nın ateşine düşer",
+        "zh": "咕噜从弗罗多手上咬下魔戒，随即与它一同坠入末日山的烈火"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gollum",
+      "occasion": {
+        "en": "about the One Ring",
+        "de": "über den Einen Ring",
+        "es": "sobre el Anillo Único",
+        "fr": "à propos de l'Anneau Unique",
+        "it": "a proposito dell'Unico Anello",
+        "ja": "一つの指輪について",
+        "ko": "절대반지를 두고",
+        "pt": "sobre o Um Anel",
+        "ru": "о Кольце Всевластья",
+        "tr": "Tek Yüzük hakkında",
+        "zh": "谈及至尊戒"
+      }
+    }
+  ]
+}

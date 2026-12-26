@@ -1,4 +1,4 @@
-![](isengard/1.jpg)
+![Isengard arrasada por Saruman y fosos humeantes en torno a Orthanc (película)](isengard/1.jpg)
 
 > *"Aunque Isengard sea fuerte y dura, tan fría como la piedra y desnuda como el hueso"*
 >> \- Los Ents, cantando en su marcha hacia la guerra, en Las dos torres
@@ -75,7 +75,7 @@
 
 <53>El rey Théoden llegó a caballo el 5 de marzo, recién lograda su victoria en el Abismo de Helm, y encontró escombros, agua estancada por todas partes y dos hobbits bien comidos que fumaban a la entrada. Saruman habló a los jinetes desde lo alto, confiado en el hechizo de su voz. Théoden lo rechazó, y Gandalf le rompió la vara. Entonces Gríma Lengua de Serpiente, antaño espía de Saruman en la corte de Théoden, arrojó por una ventana un pesado globo de cristal. Era el palantír, el mayor tesoro de la torre, tirado en un arrebato de mal genio.
 
-![](pippin/1.jpg)
+![Pippin y Merry, codo con codo, con sus capas élficas (película)](pippin/1.jpg)
 
 #### Merry y Pippin, a sus anchas entre las ruinas (película)
 

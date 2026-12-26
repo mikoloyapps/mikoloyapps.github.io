@@ -1,4 +1,4 @@
-![](saruman/1.jpg)
+![Saroumane élève le palantír au sommet d'Orthanc (film)](saruman/1.jpg)
 
 > *« Il était autrefois aussi grand que le voulait sa renommée. Son savoir était profond, sa pensée subtile et ses mains merveilleusement habiles ; et il avait un pouvoir sur l'esprit d'autrui. Les sages, il pouvait les persuader, et les plus humbles, il pouvait les intimider. Ce pouvoir, il le conserve certainement encore. Il n'y a pas beaucoup de gens en Terre du Milieu que je dirais en sécurité si on les laissait s'entretenir seuls avec lui, même maintenant qu'il a subi une défaite. Gandalf, Elrond et Galadriel, peut-être, maintenant que sa malfaisance a été mise à nu, mais très peu d'autres. »*
 >> \- Aragorn II Elessar, *« Les Deux Tours »*
@@ -96,13 +96,13 @@
 
 ## Héritage
 
-![](saruman/11.jpg)
+![Saroumane voit l'Œil de Sauron dans le palantír d'Orthanc (film)](saruman/11.jpg)
 
 <53>Une fois Saroumane parti d'Orthanc, le Roi Elessar entra dans la tour avec l'intention de la remettre en ordre. À l'intérieur, les hommes d'Elessar trouvèrent de nombreux trésors que Saroumane avait soutirés par ruse au Roi Théoden. Il y avait un placard secret qui ne put être découvert qu'avec l'aide de Gimli ; il contenait l'Elendilmir original, que l'on avait cru perdu à jamais lorsque Isildur avait péri aux Champs d'Iris, ainsi qu'une chaîne en or qui, supposait-on, avait autrefois porté l'Anneau Unique.
 
 ## Destin
 
-![](saruman/12.jpg)
+![Saroumane manie son bâton dans la Tour d'Orthanc (film)](saruman/12.jpg)
 
 <53>Saroumane, étant un Maia, ne mourut pas vraiment. Son esprit se sépara de son corps, tout comme celui de son maître Sauron après la Chute de Númenor. En tant qu'esprit incorporel, il aurait dû être appelé aux Salles de Mandos, mais le récit laisse entendre que le retour lui fut interdit. Tolkien a indiqué que son esprit resta nu, impuissant et errant, sans jamais revenir en Terre du Milieu :
 
@@ -127,7 +127,7 @@
 
 ---
 
-![](saruman/13.jpg)
+![Saroumane contemple son armée d'Uruk-hai en Isengard (film)](saruman/13.jpg)
 
 <53>Son rang de chef des magiciens et du Conseil Blanc (avant Gandalf) donnait à Saroumane accès à divers pouvoirs. Bien qu'il dût finalement être vaincu par Gandalf le Blanc, Saroumane était véritablement très puissant à son apogée, et il réussit à emprisonner Gandalf le Gris. Gandalf décrivait Saroumane comme un être d'un grand savoir, d'une grande ruse et d'une grande habileté. Il était capable de produire ses propres Uruk-hai et avait de nombreux espions, marchant sur deux jambes ou oiseaux, qui échappaient à toute détection. Il était extrêmement versé dans la science des Anneaux et dans la mécanique, et ses connaissances lui permirent de créer de grandes forges et des explosifs capables d'ouvrir une brèche dans les murs du Gouffre de Helm et de brûler vif un Ent. Malheureusement, sa connaissance étendue des Anneaux de Pouvoir fut justement l'une des causes de sa chute, car il s'éprit du pouvoir des anneaux, et particulièrement de celui de l'Anneau Unique.
 

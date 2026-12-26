@@ -1,4 +1,4 @@
-![](trolls/1.jpg)
+![Un Troll à côté d'un Balrog armé d'une hache noire](trolls/1.jpg)
 
 > *« Ils ont un Troll des cavernes. »*
 >> \- Boromir, à la Communauté, dans la tombe de Balin, dans La Communauté de l'Anneau (film)

@@ -1,0 +1,75 @@
+{
+  "sentence": {
+    "en": "The Silvan Elf Orophin guards the border of Lothlórien with his brothers Haldir and Rúmil, and hurries off by night to warn his people when Orcs pass by.",
+    "de": "Der Waldelb Orophin bewacht mit seinen Brüdern Haldir und Rúmil die Grenze Lothlóriens und eilt bei Nacht davon, um sein Volk zu warnen, als Orks vorüberziehen.",
+    "es": "El elfo silvano Orophin guarda la frontera de Lothlórien con sus hermanos Haldir y Rúmil, y parte a toda prisa en la noche para alertar a su pueblo cuando pasan unos orcos.",
+    "fr": "L'Elfe Sylvain Orophin garde la frontière de la Lothlórien avec ses frères Haldir et Rúmil, et court dans la nuit avertir les siens au passage des Orques.",
+    "it": "Elfo Silvano, Orophin sorveglia il confine di Lothlórien con i fratelli Haldir e Rúmil, e di notte corre ad avvertire la sua gente quando passano gli Orchi.",
+    "ja": "シルヴァン・エルフのオロフィンは、兄弟のハルディア、ルーミルとともにロスロリアンの国境を守り、オークが通り過ぎると、同胞に急を告げるため夜の森を走る。",
+    "ko": "숲요정 오로핀은 형제 할디르, 루밀과 함께 로스로리엔의 경계를 지키며, 오르크가 지나가자 동족에게 알리러 밤길을 서둘러 달려간다.",
+    "pt": "O elfo silvestre Orophin guarda a fronteira de Lothlórien com os irmãos Haldir e Rúmil e, quando orcs passam por perto, parte às pressas noite adentro para avisar seu povo.",
+    "ru": "Лесной эльф Орофин стережёт границу Лотлориэна с братьями Халдиром и Румилом, а когда мимо проходят орки, спешит в ночи предупредить свой народ.",
+    "tr": "Silvan Elfi Orophin, kardeşleri Haldir ve Rúmil'le birlikte Lothlórien sınırını korur; orklar yakından geçince de halkını uyarmak için gece vakti koşup gider.",
+    "zh": "西尔凡精灵欧洛芬与兄弟哈尔迪尔、儒米尔一同守卫洛丝罗瑞恩的边境，奥克经过时，他连夜赶回去向族人示警。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "wiki": "silvanElves"
+    },
+    {
+      "label": "home",
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Haldir and Rúmil",
+        "de": "Haldir und Rúmil",
+        "es": "Haldir y Rúmil",
+        "fr": "Haldir et Rúmil",
+        "it": "Haldir e Rúmil",
+        "ja": "ハルディアとルーミル",
+        "ko": "할디르와 루밀",
+        "pt": "Haldir e Rúmil",
+        "ru": "Халдир и Румил",
+        "tr": "Haldir ve Rúmil",
+        "zh": "哈尔迪尔和儒米尔"
+      },
+      "wiki": "haldir"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Warning the Galadhrim of Orcs",
+        "de": "Warnung der Galadhrim vor den Orks",
+        "es": "Alertar a los Galadhrim de los orcos",
+        "fr": "Avoir signalé les Orques aux Galadhrim",
+        "it": "L'allarme ai Galadhrim contro gli Orchi",
+        "ja": "ガラズリムにオークの襲来を警告",
+        "ko": "갈라드림에게 오르크의 접근을 알림",
+        "pt": "Alertar os Galadhrim sobre os orcs",
+        "ru": "Предупредил галадрим об орках",
+        "tr": "Galadhrim'i orklara karşı uyarması",
+        "zh": "向加拉兹民示警奥克来袭"
+      },
+      "wiki": "galadhrim"
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Elvish, with very little Westron",
+        "de": "Elbisch, nur sehr wenig Westron",
+        "es": "Élfico, con muy poco oestron",
+        "fr": "Elfique, avec très peu d'ouistrain",
+        "it": "Elfico, con pochissimo Ovestron",
+        "ja": "エルフ語、西方語はごくわずか",
+        "ko": "요정어, 아주 약간의 서부어",
+        "pt": "Élfico, com pouquíssimo westron",
+        "ru": "Эльфийский, вестрон — совсем немного",
+        "tr": "Elfçe, çok az da Westron",
+        "zh": "精灵语，只会极少的西部语"
+      }
+    }
+  ]
+}

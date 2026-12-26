@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![Una schiera elfica sotto le mura di Angband](nirnaethArnoediad/1.jpg)
 
 > *"Aurë entuluva! Il giorno tornerà!"*
 >> \- Húrin, ai Troll della guardia di Gothmog, in Il Silmarillion

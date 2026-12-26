@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "The Barrow-wights are evil spirits the Witch-king sent into ancient tombs; a dagger from one of their mounds later helped to bring him down.",
+    "de": "Die Grabunholde sind böse Geister, die der Hexenkönig in uralte Gräber sandte; ein Dolch aus einem ihrer Hügel half später, ihn zu Fall zu bringen.",
+    "es": "Los Tumularios son espíritus malignos que el Rey Brujo envió a unas tumbas antiguas; una daga salida de uno de sus túmulos ayudaría más tarde a derribar al propio Rey Brujo.",
+    "fr": "Les Êtres des Galgals sont des esprits mauvais envoyés par le Roi-Sorcier dans d'antiques tombeaux ; une dague issue de l'un de leurs tertres contribuera plus tard à sa chute.",
+    "it": "Gli Spettri dei Tumuli sono spiriti maligni che il Re Stregone mandò in antiche tombe; un pugnale preso da uno dei loro tumuli contribuì più tardi alla sua caduta.",
+    "ja": "塚人（つかびと）は、魔王が古い墳墓に送り込んだ悪霊である。だが、その塚の一つにあった短剣が、のちに魔王を倒す一助となる。",
+    "ko": "고분악령은 마술사왕이 고대의 무덤에 보낸 사악한 영이며, 훗날 이들의 고분에서 나온 단검 하나가 마술사왕을 쓰러뜨리는 데 한몫한다.",
+    "pt": "As Criaturas Tumulares são espíritos malignos que o Rei dos Bruxos enviou a túmulos antigos; um punhal saído de um deles ajudaria, mais tarde, a derrubá-lo.",
+    "ru": "Умертвия — злые духи, которых Король-чародей наслал в древние гробницы; кинжал из одного такого кургана позже помог сразить его самого.",
+    "tr": "Höyüklü Kişiler, Cadı Kral'ın kadim mezarlara gönderdiği kötü ruhlardır; höyüklerinden birinden çıkan bir hançer ise gün gelecek, onun devrilmesine yardım edecektir.",
+    "zh": "古冢尸妖是巫王遣入古墓的邪灵；而日后助人击倒巫王的，正有一把出自尸妖冢中的短剑。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Evil spirits haunting ancient tombs",
+        "de": "Böse Geister in uralten Gräbern",
+        "es": "Espíritus malignos de tumbas antiguas",
+        "fr": "Esprits mauvais des anciens tombeaux",
+        "it": "Spiriti maligni in antiche tombe",
+        "ja": "古い墳墓に取り憑く悪霊",
+        "ko": "고대 무덤에 깃든 악령",
+        "pt": "Espíritos malignos de túmulos antigos",
+        "ru": "Злые духи древних гробниц",
+        "tr": "Kadim mezarlara musallat kötü ruhlar",
+        "zh": "盘踞古墓的邪灵"
+      }
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Barrow-downs, east of the Old Forest",
+        "de": "Hügelgräberhöhen, östlich vom Alten Wald",
+        "es": "Quebradas de los Túmulos",
+        "fr": "Hauts des Galgals, à l'est de la Forêt",
+        "it": "Tumulilande, a est della Vecchia Foresta",
+        "ja": "塚山丘陵（古森の東）",
+        "ko": "묵은숲 동쪽의 고분구릉",
+        "pt": "Colinas dos Túmulos, a leste da Floresta",
+        "ru": "Могильники, восточнее Вековечного леса",
+        "tr": "Höyük Yaylaları, Yaşlı Orman'ın doğusu",
+        "zh": "古冢岗，老林子以东"
+      }
+    },
+    {
+      "label": "master",
+      "wiki": "witchKing"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Trapping Frodo and his companions",
+        "de": "Gefangennahme Frodos und seiner Freunde",
+        "es": "Apresar a Frodo y a sus compañeros",
+        "fr": "La capture de Frodon et ses compagnons",
+        "it": "La cattura di Frodo e dei suoi compagni",
+        "ja": "フロド一行を捕らえたこと",
+        "ko": "프로도 일행을 가둔 일",
+        "pt": "Capturar Frodo e seus companheiros",
+        "ru": "Пленение Фродо и его спутников",
+        "tr": "Frodo ile yoldaşlarını tuzağa düşürmek",
+        "zh": "困住弗罗多和同伴"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Sleep, mist and a droning spell",
+        "de": "Schlaf, Nebel und dumpfer Zaubergesang",
+        "es": "Sueño, niebla y un conjuro monótono",
+        "fr": "Sommeil, brume et incantation monotone",
+        "it": "Sonno, nebbia e una nenia incantata",
+        "ja": "眠りと霧、低く唱える呪文",
+        "ko": "잠, 안개, 웅얼대는 주문",
+        "pt": "Sono, névoa e um encantamento monótono",
+        "ru": "Сон, туман и монотонное заклинание",
+        "tr": "Uyku, sis ve tekdüze bir büyü ezgisi",
+        "zh": "催眠、迷雾与低沉的咒语"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 1409",
+      "text": {
+        "en": "The Witch-king's armies overrun the realm of Cardolan; some of its people hold out among the old tombs",
+        "de": "Die Heere des Hexenkönigs überrennen das Reich Cardolan; einige Bewohner halten sich bei den alten Gräbern",
+        "es": "Los ejércitos del Rey Brujo invaden el reino de Cardolan; parte de su gente resiste entre las viejas tumbas",
+        "fr": "Les armées du Roi-Sorcier envahissent le Cardolan ; des habitants résistent parmi les vieux tombeaux",
+        "it": "Gli eserciti del Re Stregone travolgono il regno di Cardolan; parte del popolo resiste tra le antiche tombe",
+        "ja": "魔王の軍勢がカルドランの国土を席巻し、民の一部は古い墳墓の地に立てこもる",
+        "ko": "마술사왕의 군대가 카르돌란을 휩쓸고, 일부 백성은 옛 무덤들 사이에서 버틴다",
+        "pt": "Os exércitos do Rei dos Bruxos tomam o reino de Cardolan; parte do povo resiste entre os velhos túmulos",
+        "ru": "Войска Короля-чародея захватывают Кардолан; часть его жителей держится среди древних гробниц",
+        "tr": "Cadı Kral'ın orduları Cardolan ülkesini istila eder; halkın bir kısmı eski mezarların arasında direnir",
+        "zh": "巫王的军队席卷卡多蓝王国，部分国民退守古墓之间，继续抵抗"
+      }
+    },
+    {
+      "when": "TA 1636",
+      "text": {
+        "en": "The Great Plague kills the last Dúnedain of Cardolan, and evil spirits enter the empty mounds",
+        "de": "Die Große Pest tötet die letzten Dúnedain von Cardolan, und böse Geister ziehen in die leeren Hügel ein",
+        "es": "La Gran Peste mata a los últimos Dúnedain de Cardolan, y espíritus malignos ocupan los túmulos vacíos",
+        "fr": "La Grande Peste emporte les derniers Dúnedain du Cardolan, et des esprits mauvais occupent les tertres vides",
+        "it": "La Grande Peste uccide gli ultimi Dúnedain di Cardolan, e spiriti maligni entrano nei tumuli deserti",
+        "ja": "大悪疫でカルドラン最後のドゥーネダインが死に絶え、空になった塚に悪霊が入り込む",
+        "ko": "대역병으로 카르돌란의 마지막 두네다인이 죽고, 빈 고분에 악령들이 들어온다",
+        "pt": "A Grande Peste mata os últimos Dúnedain de Cardolan, e espíritos malignos ocupam os túmulos vazios",
+        "ru": "Великая чума губит последних дунэдайн Кардолана, и в пустые курганы вселяются злые духи",
+        "tr": "Büyük Veba Cardolan'ın son Dúnedain'ini öldürür, kötü ruhlar boş höyüklere yerleşir",
+        "zh": "大瘟疫夺去卡多蓝最后一批杜内丹人的性命，邪灵潜入空荡的坟冢"
+      }
+    },
+    {
+      "when": "TA 1851",
+      "text": {
+        "en": "Dread of the wights defeats King Araval's attempt to settle Cardolan again",
+        "de": "Das Grauen vor den Unholden vereitelt König Aravals Versuch, Cardolan wieder zu besiedeln",
+        "es": "El terror a los Tumularios frustra el intento del rey Araval de repoblar Cardolan",
+        "fr": "La peur des Êtres des Galgals met en échec le roi Araval, qui tente de repeupler le Cardolan",
+        "it": "Il terrore degli Spettri vanifica il tentativo di re Araval di ripopolare Cardolan",
+        "ja": "アラヴァル王がカルドランへの再入植を試みるが、塚人への恐怖に阻まれる",
+        "ko": "고분악령에 대한 공포 탓에 카르돌란에 다시 정착하려던 아라발 왕의 시도가 좌절된다",
+        "pt": "O pavor das Criaturas Tumulares frustra a tentativa do Rei Araval de repovoar Cardolan",
+        "ru": "Страх перед умертвиями срывает попытку короля Аравала вновь заселить Кардолан",
+        "tr": "Höyüklü Kişilerin saldığı korku, Kral Araval'ın Cardolan'a yeniden yerleşme girişimini boşa çıkarır",
+        "zh": "阿拉瓦尔王试图重新移民卡多蓝，却因人们惧怕尸妖而告失败"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Witch-king visits the downs and rouses the wights while the Black Riders hunt the Ring",
+        "de": "Der Hexenkönig sucht die Höhen auf und weckt die Unholde, während die Schwarzen Reiter den Ring jagen",
+        "es": "El Rey Brujo visita las Quebradas y despierta a los Tumularios mientras los Jinetes Negros buscan el Anillo",
+        "fr": "Le Roi-Sorcier vient sur les Hauts et réveille les Êtres tandis que les Cavaliers Noirs traquent l'Anneau",
+        "it": "Il Re Stregone visita le Tumulilande e risveglia gli Spettri mentre i Cavalieri Neri cercano l’Anello",
+        "ja": "黒の乗手が指輪を捜すなか、魔王が塚山丘陵を訪れて塚人を呼び覚ます",
+        "ko": "암흑의 기사들이 반지를 쫓는 동안 마술사왕이 고분구릉을 찾아 악령들을 깨운다",
+        "pt": "O Rei dos Bruxos visita as Colinas e desperta as criaturas enquanto os Cavaleiros Negros caçam o Anel",
+        "ru": "Король-чародей посещает Могильники и пробуждает умертвий, пока Чёрные Всадники ищут Кольцо",
+        "tr": "Kara Süvariler Yüzük'ün peşindeyken Cadı Kral yaylalara gelir ve Höyüklü Kişileri harekete geçirir",
+        "zh": "黑骑手追寻魔戒之际，巫王亲临古冢岗，唤起尸妖"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "A wight captures Frodo, Sam, Merry and Pippin in the fog and lays them in its barrow",
+        "de": "Ein Grabunhold fängt Frodo, Sam, Merry und Pippin im Nebel und legt sie in sein Hügelgrab",
+        "es": "Un tumulario captura a Frodo, Sam, Merry y Pippin en la niebla y los tiende en su túmulo",
+        "fr": "Un Être des Galgals capture Frodon, Sam, Merry et Pippin dans le brouillard et les étend dans son tertre",
+        "it": "Uno Spettro cattura Frodo, Sam, Merry e Pipino nella nebbia e li distende nel suo tumulo",
+        "ja": "塚人が霧の中でフロド、サム、メリー、ピピンを捕らえ、塚の中に横たえる",
+        "ko": "고분악령이 안개 속에서 프로도, 샘, 메리, 피핀을 붙잡아 고분 안에 눕힌다",
+        "pt": "Na neblina, uma Criatura Tumular captura Frodo, Sam, Merry e Pippin e os deita em seu túmulo",
+        "ru": "Умертвие хватает в тумане Фродо, Сэма, Мерри и Пиппина и укладывает их в своём кургане",
+        "tr": "Bir Höyüklü Kişi siste Frodo, Sam, Merry ve Pippin'i yakalayıp höyüğüne yatırır",
+        "zh": "尸妖在大雾中掳走弗罗多、山姆、梅里和皮平，将他们放倒在古冢里"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Frodo hacks off the wight's hand and sings for Tom Bombadil, who banishes the spirit",
+        "de": "Frodo hackt dem Unhold die Hand ab und ruft singend Tom Bombadil herbei, der den Geist vertreibt",
+        "es": "Frodo le corta la mano al tumulario e invoca cantando a Tom Bombadil, que expulsa al espíritu",
+        "fr": "Frodon tranche la main de l'Être et appelle par son chant Tom Bombadil, qui chasse l'esprit",
+        "it": "Frodo mozza la mano dello Spettro e invoca col canto Tom Bombadil, che scaccia lo spirito",
+        "ja": "フロドが塚人の手を断ち切り、歌でトム・ボンバディルを呼ぶと、トムが悪霊を追い払う",
+        "ko": "프로도가 악령의 손을 자르고 노래로 톰 봄바딜을 부르자, 톰이 와서 악령을 쫓아낸다",
+        "pt": "Frodo decepa a mão da criatura e canta para chamar Tom Bombadil, que expulsa o espírito",
+        "ru": "Фродо отрубает умертвию руку и песней зовёт Тома Бомбадила, а тот изгоняет духа",
+        "tr": "Frodo, Höyüklü Kişi'nin elini keser ve şarkıyla Tom Bombadil'i çağırır; o da kötü ruhu kovar",
+        "zh": "弗罗多砍断尸妖的手，唱歌呼唤汤姆·邦巴迪尔，后者赶来驱走邪灵"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Tom Bombadil breaks the spell on the hoard and gives each hobbit a dagger from it",
+        "de": "Tom Bombadil bricht den Bann, der auf dem Hort liegt, und gibt jedem Hobbit einen Dolch daraus",
+        "es": "Tom Bombadil rompe el hechizo del tesoro y entrega a cada hobbit una daga sacada de él",
+        "fr": "Tom Bombadil rompt le sortilège qui pèse sur le trésor et y prend une dague pour chacun des Hobbits",
+        "it": "Tom Bombadil spezza l’incantesimo che grava sul tesoro e ne trae un pugnale per ogni Hobbit",
+        "ja": "トム・ボンバディルが塚の宝にかけられた呪いを解き、ホビットたちに短剣を一振りずつ与える",
+        "ko": "톰 봄바딜이 보물에 걸린 주문을 풀고 그 안의 단검을 호빗들에게 하나씩 준다",
+        "pt": "Tom Bombadil quebra o encanto do tesouro e dá a cada hobbit um punhal tirado dele",
+        "ru": "Том Бомбадил снимает заклятие с клада и даёт каждому хоббиту по кинжалу из него",
+        "tr": "Tom Bombadil definenin üzerindeki büyüyü bozar ve hobbitlere oradan birer hançer verir",
+        "zh": "汤姆·邦巴迪尔破除宝藏上的咒语，从中取出短剑，分给四个霍比特人每人一把"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Merry stabs the Witch-king with his dagger from the barrow, and Éowyn strikes the last blow",
+        "de": "Merry verwundet den Hexenkönig mit seinem Dolch aus dem Hügelgrab, und Éowyn führt den letzten Streich",
+        "es": "Merry hiere al Rey Brujo con la daga del túmulo, y Éowyn asesta el golpe final",
+        "fr": "Merry frappe le Roi-Sorcier de sa dague venue du tertre, et Éowyn porte le coup fatal",
+        "it": "Merry trafigge il Re Stregone con il pugnale del tumulo, ed Éowyn vibra il colpo di grazia",
+        "ja": "メリーが塚の短剣で魔王を刺し、エオウィンがとどめの一撃を加える",
+        "ko": "메리가 고분에서 얻은 단검으로 마술사왕을 찌르고, 에오윈이 최후의 일격을 가한다",
+        "pt": "Merry fere o Rei dos Bruxos com o punhal do túmulo, e Éowyn desfere o golpe final",
+        "ru": "Мерри ранит Короля-чародея кинжалом из кургана, а Эовин наносит последний удар",
+        "tr": "Merry höyükten gelen hançerini Cadı Kral'a saplar, son darbeyi Éowyn indirir",
+        "zh": "梅里用得自古冢的短剑刺中巫王，伊奥温随即挥出致命一击"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "barrowWights",
+      "occasion": {
+        "en": "over the captive hobbits, inside its mound on the Barrow-downs",
+        "de": "über den gefangenen Hobbits, in seinem Grab auf den Hügelgräberhöhen",
+        "es": "ante los hobbits cautivos, en el interior de su túmulo de las Quebradas",
+        "fr": "au-dessus des Hobbits captifs, dans son tertre des Hauts des Galgals",
+        "it": "sugli Hobbit prigionieri, dentro il suo tumulo nelle Tumulilande",
+        "ja": "捕らえたホビットたちを前に、塚山丘陵の塚の中で",
+        "ko": "고분구릉의 무덤 안에서, 사로잡힌 호빗들을 내려다보며",
+        "pt": "junto aos hobbits cativos, dentro de seu túmulo, nas Colinas dos Túmulos",
+        "ru": "над пленными хоббитами, в своём кургане в Могильниках",
+        "tr": "tutsak hobbitlerin başında, Höyük Yaylaları'ndaki höyüğünün içinde",
+        "zh": "在古冢岗的坟冢内，对着被俘的霍比特人"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](rumilOfTirion/1.jpg)
+![Rúmil schreibt mit einem Federkiel unter einem Baum im Sternenschein](rumilOfTirion/1.jpg)
 
 <53>**Rúmil** war ein kenntnisreicher Gelehrter der Noldor, der in der Stadt Tirion in Valinor lebte.
 

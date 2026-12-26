@@ -1,4 +1,4 @@
-![](celebrimbor/1.jpg)
+![Celebrimbor, con armadura, contempla una luz radiante en su mano alzada](celebrimbor/1.jpg)
 
 <53>**Celebrimbor** fue un príncipe noldorin, el último del linaje de la Casa de Fëanor, que vivió en la Tierra Media. Fue gobernante de Eregion en la Segunda Edad y maestro herrero. Se le recuerda principalmente por la creación de los Tres Anillos de Poder: Nenya, Vilya y Narya, pero también hizo la segunda Piedra de Elfo (en una versión) para Galadriel, que más tarde se la entregó a Aragorn.
 

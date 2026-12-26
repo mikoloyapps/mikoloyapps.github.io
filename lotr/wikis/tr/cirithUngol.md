@@ -1,4 +1,4 @@
-![](cirithUngol/1.jpg)
+![Gölge Dağları'nın arasındaki Cirith Ungol Kulesi (film)](cirithUngol/1.jpg)
 
 > *"Adı Cirith Ungol'du, hakkında korkunç söylentiler dolaşan bir ad."*
 >> \- Anlatıcı, Gollum'un Frodo'ya önerdiği geçit hakkında, İki Kule'de

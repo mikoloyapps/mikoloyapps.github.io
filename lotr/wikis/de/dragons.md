@@ -1,4 +1,4 @@
-![](dragons/6.jpg)
+![Smaug setzt Seestadt aus der Luft in Brand (Film)](dragons/6.jpg)
 
 > *„Ich töte, wo ich will, und niemand wagt es, sich zu widersetzen.“*
 >> \- Smaug zu Bilbo im Inneren des Einsamen Berges, in „Der Hobbit“

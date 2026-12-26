@@ -1,4 +1,4 @@
-![](bard/1.jpg)
+![Bard entre les rangs d'archers elfiques, dans les ruines de Dale (film)](bard/1.jpg)
 
 > *« Flèche ! Flèche noire ! Je t'ai gardée pour la fin. »*
 >> \- Bard, s'adressant à sa dernière flèche dans Le Hobbit

@@ -1,4 +1,4 @@
-![](nirnaethArnoediad/1.jpg)
+![Une armée elfique sous les murs d'Angband](nirnaethArnoediad/1.jpg)
 
 > *« Aurë entuluva ! Le jour reviendra ! »*
 >> \- Húrin, aux Trolls de la garde de Gothmog, dans Le Silmarillion

@@ -1,4 +1,4 @@
-![](anaire/1.jpg)
+![Anairë y su esposo Fingolfin, cogidos de la mano en Valinor](anaire/1.jpg)
 
 <53>**Anairë** fue una elfa de Valinor y la esposa de Fingolfin.
 

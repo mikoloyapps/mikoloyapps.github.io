@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "For some five centuries no army of Morgoth broke into Doriath, the forest kingdom of Thingol and Melian; then a single jewel brought two armies into its halls.",
+    "de": "Rund fünf Jahrhunderte lang drang kein Heer Morgoths in Doriath ein, das Waldkönigreich von Thingol und Melian; dann führte ein einziges Juwel zwei Heere in seine Hallen.",
+    "es": "Durante unos cinco siglos ningún ejército de Morgoth logró entrar en Doriath, el reino boscoso de Thingol y Melian; después, una sola joya llevó dos ejércitos hasta sus salones.",
+    "fr": "Pendant quelque cinq siècles, aucune armée de Morgoth ne força l'entrée de Doriath, le royaume forestier de Thingol et de Melian ; puis un seul joyau attira deux armées jusque dans ses salles.",
+    "it": "Per circa cinque secoli nessun esercito di Morgoth riuscì a penetrare nel Doriath, il regno boscoso di Thingol e Melian; poi un solo gioiello portò due eserciti nelle sue aule.",
+    "ja": "シンゴルとメリアンが治める森の王国ドリアスは、およそ五百年にわたりモルゴスの軍勢の侵入を許さなかったが、やがてただ一つの宝玉が二つの軍勢をその館に招き入れることになる。",
+    "ko": "싱골과 멜리안의 숲속 왕국 도리아스는 약 5백 년 동안 모르고스의 어떤 군대에도 뚫리지 않았으나, 보석 하나가 두 군대를 그 궁정으로 불러들였다.",
+    "pt": "Por uns cinco séculos, nenhum exército de Morgoth entrou em Doriath, o reino de Thingol e Melian na floresta; depois, uma única joia trouxe dois exércitos a seus salões.",
+    "ru": "Около пяти веков ни одно войско Моргота не могло прорваться в Дориат, лесное королевство Тингола и Мелиан, — а потом один-единственный камень привёл в его чертоги две армии.",
+    "tr": "Morgoth'un hiçbir ordusu, Thingol ile Melian'ın orman krallığı Doriath'a beş yüzyıl kadar giremedi; sonra tek bir mücevher iki orduyu salonlarına kadar getirdi.",
+    "zh": "约五百年间，魔苟斯的大军从未攻入辛葛与美丽安的森林王国多瑞亚斯；后来，仅仅一颗宝石，就把两支军队引进了它的殿堂。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Forests in the middle of Beleriand",
+        "de": "Wälder im Herzen Beleriands",
+        "es": "Bosques en el centro de Beleriand",
+        "fr": "Forêts au cœur du Beleriand",
+        "it": "Foreste nel cuore del Beleriand",
+        "ja": "ベレリアンド中央部の森林地帯",
+        "ko": "벨레리안드 중부의 숲",
+        "pt": "Florestas no centro de Beleriand",
+        "ru": "Леса в центре Белерианда",
+        "tr": "Beleriand'ın ortasındaki ormanlar",
+        "zh": "贝烈瑞安德中部的森林"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Thingol and Melian, later Dior",
+        "de": "Thingol und Melian, später Dior",
+        "es": "Thingol y Melian; más tarde, Dior",
+        "fr": "Thingol et Melian, puis Dior",
+        "it": "Thingol e Melian, poi Dior",
+        "ja": "シンゴルとメリアン、のちにディオル",
+        "ko": "싱골과 멜리안, 이후 디오르",
+        "pt": "Thingol e Melian; mais tarde, Dior",
+        "ru": "Тингол и Мелиан, позднее Диор",
+        "tr": "Thingol ile Melian, sonra Dior",
+        "zh": "辛葛与美丽安，后为迪奥"
+      },
+      "wiki": "thingol"
+    },
+    {
+      "label": "inhabitants",
+      "wiki": "sindar"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The Girdle, Melian's unseen barrier",
+        "de": "Der Gürtel, Melians unsichtbarer Wall",
+        "es": "La Cintura, barrera invisible de Melian",
+        "fr": "Ceinture de Melian, barrière invisible",
+        "it": "La Cintura, muro invisibile di Melian",
+        "ja": "メリアンの見えざる障壁「魔法帯」",
+        "ko": "보이지 않는 방벽, 멜리안의 장막",
+        "pt": "O Cinturão, barreira invisível de Melian",
+        "ru": "Завеса — незримая преграда Мелиан",
+        "tr": "Melian'ın görünmeyen engeli Kuşak",
+        "zh": "环带，美丽安布下的无形屏障"
+      },
+      "wiki": "melian"
+    },
+    {
+      "label": "fell",
+      "text": {
+        "en": "To Dwarves, then to Fëanor's sons",
+        "de": "Erst Zwerge, dann Feanors Söhne",
+        "es": "Los Enanos; luego, los hijos de Fëanor",
+        "fr": "Les Nains, puis les fils de Fëanor",
+        "it": "Prima i Nani, poi i figli di Fëanor",
+        "ja": "ドワーフ、次いでフェアノールの息子たち",
+        "ko": "난쟁이, 이후 페아노르의 아들들",
+        "pt": "Anões; depois, os filhos de Fëanor",
+        "ru": "Удар гномов, затем сыновей Феанора",
+        "tr": "Önce cüceler, sonra Fëanor'un oğulları",
+        "zh": "先亡于矮人，后亡于费艾诺众子"
+      },
+      "wiki": "sonsOfFeanor"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Elwë, later called Thingol, meets Melian in Nan Elmoth and stands spellbound for years",
+        "de": "Elwe, später Thingol genannt, begegnet Melian in Nan Elmoth und steht jahrelang wie verzaubert da",
+        "es": "Elwë, más tarde llamado Thingol, encuentra a Melian en Nan Elmoth y queda hechizado durante años",
+        "fr": "Elwë, le futur Thingol, rencontre Melian à Nan Elmoth et reste des années sous le charme",
+        "it": "Elwë, poi chiamato Thingol, incontra Melian a Nan Elmoth e resta per anni immobile nell'incanto",
+        "ja": "のちにシンゴルと呼ばれるエルウェが、ナン・エルモスでメリアンに出会い、魅せられたまま長い年月を立ち尽くす",
+        "ko": "훗날 싱골이라 불리는 엘웨가 난 엘모스에서 멜리안을 만나 여러 해 동안 홀린 듯 서 있다",
+        "pt": "Elwë, mais tarde chamado Thingol, encontra Melian em Nan Elmoth e fica anos sob seu encanto",
+        "ru": "Эльвэ, будущий Тингол, встречает Мелиан в Нан Эльмоте и на долгие годы замирает, зачарованный",
+        "tr": "Sonradan Thingol adını alan Elwë, Nan Elmoth'ta Melian'a rastlar ve yıllarca büyülenmiş halde kalakalır",
+        "zh": "埃尔威（后称辛葛）在南埃尔莫斯遇见美丽安，着迷伫立多年"
+      }
+    },
+    {
+      "text": {
+        "en": "Melian draws the Girdle around the forests after Morgoth's Orcs pour into Beleriand",
+        "de": "Melian zieht den Gürtel um die Wälder, nachdem Morgoths Orks in Beleriand eingefallen sind",
+        "es": "Melian rodea los bosques con la Cintura después de que los Orcos de Morgoth irrumpan en Beleriand",
+        "fr": "Melian entoure les forêts de sa Ceinture après le déferlement des Orques de Morgoth sur le Beleriand",
+        "it": "Melian stende la Cintura attorno alle foreste dopo che gli Orchi di Morgoth hanno invaso il Beleriand",
+        "ja": "モルゴスのオークがベレリアンドになだれ込んだのち、メリアンが森の周囲に魔法帯をめぐらす",
+        "ko": "모르고스의 오르크가 벨레리안드로 쏟아져 들어오자 멜리안이 숲 둘레에 장막을 친다",
+        "pt": "Melian cerca as florestas com o Cinturão depois que os orcs de Morgoth invadem Beleriand",
+        "ru": "Орки Моргота наводняют Белерианд, и Мелиан окружает леса Завесой",
+        "tr": "Morgoth'un orkları Beleriand'a akın edince Melian ormanların çevresine Kuşak'ı çeker",
+        "zh": "魔苟斯的奥克涌入贝烈瑞安德后，美丽安在森林四周布下环带"
+      }
+    },
+    {
+      "when": "FA 67",
+      "text": {
+        "en": "Thingol bans Quenya, the tongue of the Noldor, because they slaughtered his brother Olwë's people",
+        "de": "Thingol verbietet Quenya, die Sprache der Noldor, weil diese das Volk seines Bruders Olwe hinmetzelten",
+        "es": "Thingol prohíbe el quenya, la lengua de los Noldor, porque estos masacraron al pueblo de su hermano Olwë",
+        "fr": "Thingol bannit le quenya, langue des Noldor, car ils ont massacré le peuple de son frère Olwë",
+        "it": "Thingol bandisce il Quenya, lingua dei Noldor, colpevoli di aver massacrato la gente di suo fratello Olwë",
+        "ja": "シンゴルが、弟オルウェの民を殺戮したノルドールの言語クウェンヤの使用を禁じる",
+        "ko": "싱골이 아우 올웨의 백성을 학살한 놀도르의 언어 퀘냐를 금지한다",
+        "pt": "Thingol proíbe o quenya, a língua dos Noldor, porque eles massacraram o povo de seu irmão Olwë",
+        "ru": "Тингол запрещает квенью, язык нолдор, за резню, которую они учинили над народом его брата Ольвэ",
+        "tr": "Thingol, kardeşi Olwë'nin halkını katlettikleri için Noldor'un dili Quenya'yı yasaklar",
+        "zh": "辛葛禁用诺多族的语言昆雅语，因为他们曾屠杀他弟弟欧尔威的子民"
+      }
+    },
+    {
+      "text": {
+        "en": "Thingol demands a Silmaril from Beren as the price of Lúthien's hand",
+        "de": "Thingol verlangt von Beren einen Silmaril als Preis für Lúthiens Hand",
+        "es": "Thingol exige a Beren un Silmaril como precio por la mano de Lúthien",
+        "fr": "Thingol exige de Beren un Silmaril pour prix de la main de Lúthien",
+        "it": "Thingol esige da Beren un Silmaril come prezzo per la mano di Lúthien",
+        "ja": "シンゴルがルーシエンとの結婚の代償として、ベレンにシルマリルを要求する",
+        "ko": "싱골이 베렌에게 루시엔과 혼인하는 대가로 실마릴 하나를 요구한다",
+        "pt": "Thingol exige de Beren uma Silmaril como preço pela mão de Lúthien",
+        "ru": "Тингол требует у Берена Сильмарилл в уплату за руку Лутиэн",
+        "tr": "Thingol, Lúthien'le evlenmesinin bedeli olarak Beren'den bir Silmaril ister",
+        "zh": "辛葛向贝伦索要一颗精灵宝钻，作为迎娶露西恩的代价"
+      }
+    },
+    {
+      "text": {
+        "en": "Dwarves of Nogrod kill Thingol over the Silmaril, and the Girdle vanishes with Melian",
+        "de": "Zwerge von Nogrod töten Thingol wegen des Silmaril, und mit Melian verschwindet auch der Gürtel",
+        "es": "Los Enanos de Nogrod matan a Thingol por el Silmaril, y la Cintura desaparece con Melian",
+        "fr": "Des Nains de Nogrod tuent Thingol pour le Silmaril, et la Ceinture disparaît avec Melian",
+        "it": "Alcuni Nani di Nogrod uccidono Thingol per il Silmaril, e la Cintura svanisce con Melian",
+        "ja": "ノグロドのドワーフがシルマリルをめぐってシンゴルを殺し、メリアンが去るとともに魔法帯も消える",
+        "ko": "노그로드의 난쟁이들이 실마릴 때문에 싱골을 죽이고, 멜리안과 함께 장막도 사라진다",
+        "pt": "Anões de Nogrod matam Thingol por causa da Silmaril, e o Cinturão desaparece com Melian",
+        "ru": "Гномы Ногрода убивают Тингола из-за Сильмарилла, и вместе с Мелиан исчезает Завеса",
+        "tr": "Nogrod Cüceleri Silmaril yüzünden Thingol'ü öldürür, Melian'ın gidişiyle Kuşak da yok olur",
+        "zh": "诺格罗德的矮人为精灵宝钻杀死辛葛，环带随美丽安的离去而消失"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior, son of Beren and Lúthien, begins to restore Menegroth after an army from Nogrod plunders it",
+        "de": "Dior, Berens und Lúthiens Sohn, beginnt Menegroth wiederherzustellen, das ein Heer aus Nogrod geplündert hat",
+        "es": "Dior, hijo de Beren y Lúthien, empieza a restaurar Menegroth tras el saqueo de un ejército de Nogrod",
+        "fr": "Dior, fils de Beren et de Lúthien, entreprend de relever Menegroth, pillée par une armée de Nogrod",
+        "it": "Dior, figlio di Beren e Lúthien, comincia a risollevare Menegroth, saccheggiata da un esercito di Nogrod",
+        "ja": "ノグロドの軍勢に略奪されたメネグロスで、ベレンとルーシエンの息子ディオルが復興に着手する",
+        "ko": "노그로드 군대가 메네그로스를 약탈한 뒤, 베렌과 루시엔의 아들 디오르가 재건에 나선다",
+        "pt": "Dior, filho de Beren e Lúthien, começa a restaurar Menegroth, saqueada por um exército de Nogrod",
+        "ru": "Диор, сын Берена и Лутиэн, начинает возрождать Менегрот, разграбленный войском из Ногрода",
+        "tr": "Beren ile Lúthien'in oğlu Dior, Nogrod'dan gelen bir ordunun yağmaladığı Menegroth'u onarmaya koyulur",
+        "zh": "诺格罗德的军队洗劫明霓国斯后，贝伦与露西恩之子迪奥着手重建"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor's sons attack Menegroth in midwinter, and Dior dies in the Thousand Caves",
+        "de": "Feanors Söhne greifen Menegroth mitten im Winter an, und Dior fällt in den Tausend Grotten",
+        "es": "Los hijos de Fëanor atacan Menegroth en pleno invierno, y Dior muere en las Mil Cavernas",
+        "fr": "Les fils de Fëanor attaquent Menegroth au cœur de l'hiver, et Dior meurt dans les Mille Cavernes",
+        "it": "I figli di Fëanor assalgono Menegroth in pieno inverno, e Dior muore nelle Mille Caverne",
+        "ja": "フェアノールの息子たちが真冬にメネグロスを襲い、ディオルが千洞宮で命を落とす",
+        "ko": "페아노르의 아들들이 한겨울에 메네그로스를 공격하고, 디오르가 천의 동굴에서 죽는다",
+        "pt": "Os filhos de Fëanor atacam Menegroth em pleno inverno, e Dior morre nas Mil Cavernas",
+        "ru": "Сыновья Феанора в разгар зимы нападают на Менегрот, и Диор гибнет в Тысяче Пещер",
+        "tr": "Fëanor'un oğulları kış ortasında Menegroth'a saldırır, Dior Bin Mağara'da can verir",
+        "zh": "费艾诺众子在隆冬攻打明霓国斯，迪奥死于千石窟宫殿"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior's daughter Elwing escapes to the mouths of Sirion with the Silmaril",
+        "de": "Diors Tochter Elwing entkommt mit dem Silmaril zu den Mündungen des Sirion",
+        "es": "Elwing, hija de Dior, huye con el Silmaril a las Bocas del Sirion",
+        "fr": "Elwing, fille de Dior, s'enfuit avec le Silmaril jusqu'aux Bouches du Sirion",
+        "it": "Elwing, figlia di Dior, fugge con il Silmaril alle Bocche del Sirion",
+        "ja": "ディオルの娘エルウィングが、シルマリルを携えてシリオンの河口へ逃れる",
+        "ko": "디오르의 딸 엘윙이 실마릴을 지니고 시리온강 하구로 피신한다",
+        "pt": "Elwing, filha de Dior, foge com a Silmaril para as Fozes do Sirion",
+        "ru": "Эльвинг, дочь Диора, спасается с Сильмариллом и уходит к устьям Сириона",
+        "tr": "Dior'un kızı Elwing, Silmaril'le birlikte Sirion Ağızları'na kaçar",
+        "zh": "迪奥之女埃尔汶带着精灵宝钻逃到西瑞安河口"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "thingol",
+      "occasion": {
+        "en": "to Beren in Menegroth, when he asks to marry Lúthien",
+        "de": "zu Beren in Menegroth, als dieser um Lúthiens Hand bittet",
+        "es": "a Beren en Menegroth, cuando este pide la mano de Lúthien",
+        "fr": "à Beren, à Menegroth, lorsqu'il demande la main de Lúthien",
+        "it": "a Beren, a Menegroth, quando questi gli chiede la mano di Lúthien",
+        "ja": "ルーシエンとの結婚を願い出たベレンに、メネグロスにて",
+        "ko": "메네그로스에서 루시엔과의 혼인을 청하는 베렌에게",
+        "pt": "a Beren, em Menegroth, quando ele pede a mão de Lúthien",
+        "ru": "Берену в Менегроте, когда тот просит руки Лутиэн",
+        "tr": "Menegroth'ta, Lúthien'le evlenmek isteyen Beren'e",
+        "zh": "在明霓国斯，对前来求娶露西恩的贝伦所说"
+      }
+    }
+  ]
+}

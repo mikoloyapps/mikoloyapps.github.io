@@ -1,4 +1,4 @@
-![](dorthonion/1.jpg)
+![Gli altopiani del Dorthonion coperti di pini, con un castello sopra un lago](dorthonion/1.jpg)
 
 <53>**Dorthonion**, in seguito **Taur-nu-Fuin** (chiamata anche **Orod-na-Thôn** e **Deldúwath**), era una regione di altopiani della Prima Era situata immediatamente a nord di Beleriand e a sud delle pianure di Ard-galen (in seguito Anfauglith), che confinavano con Thangorodrim, la roccaforte di Morgoth.
 

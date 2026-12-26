@@ -1,4 +1,4 @@
-![](arPharazon/1.jpg)
+![Pharazôn penché sur un palantír lumineux (série)](arPharazon/1.jpg)
 
 > *« Mais les grands rois ne souffrent pas de refus : ils prennent ce qui leur est dû. »*
 >> \- Sauron, à Ar-Pharazôn, à Númenor, dans Le Silmarillion

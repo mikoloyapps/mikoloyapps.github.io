@@ -1,4 +1,4 @@
-![](arwen/1.jpg)
+![Arwen ile Aragorn, Ayrıkvadi'de geceleyin öpüşürken (film)](arwen/1.jpg)
 
 >*"Çünkü ben Elrond'un kızıyım. Limanlar'a gitmek üzere yola çıktığında artık onunla gitmeyeceğim: zira benim seçimim Lúthien'in seçimidir ve onun gibi ben de hem tatlıyı hem de acıyı seçtim."*
 >> \- Kralın Dönüşü
@@ -58,7 +58,7 @@
 
 <53>Arwen, Elrond ile Celebrían'ın en küçük çocuğuydu; ağabeyleri, ikiz olan Elladan ve Elrohir'di. Baba tarafından Denizci Eärendil'in (Yarımelflerin ikincisi) torunu, Gondolinli Tuor'un torununun kızıydı ve dolayısıyla kadim Hador Hanedanı'nın doğrudan soyundan geliyordu. Arwen ayrıca büyük büyükannesi Idril aracılığıyla Noldor Yüce Kralı Turgon'un da soyundandı. Anne tarafından ise Leydi Galadriel'in torunu ve Finarfin'in torununun kızıydı. Rohanlı Éomer, Leydi Arwen'in Lórienli Leydi Galadriel'den daha güzel olduğunu söylemişti, ancak Glóin oğlu Gimli farklı düşünüyordu. Arwen, hem annesi hem babası aracılığıyla kadim bir elf hanedanı olan Finwë Hanedanı'nın doğrudan soyundandı. Dahası, hikâyeleri kendisininkine benzeyen Beren ile Lúthien Tinúviel'in soyundan geliyordu. Gerçekten de Arwen'in, bütün elflerin en güzeli olan ve Bülbül (Tinúviel) diye anılan atası Lúthien'in suretinin yeniden ortaya çıkışı olduğuna inanılırdı.
 
-![](arwen/5.jpg)
+![Arwen, ormanda at sürerken (film)](arwen/5.jpg)
 
 <53>Arwen, kocası Aragorn'un çok uzak bir akrabasıydı. Aragorn'un atası olan ilk Númenor Kralı Elros Tar-Minyatur, Arwen'in babası Elrond'un kardeşiydi ve Eldar'dan biri olarak değil, bir insan olarak yaşamayı seçmişti. Bu, Aragorn'un da çok uzaktan elf soyu taşıdığı anlamına gelir. Elros, Arwen'in doğumundan yaklaşık 3240 yıl önce, İkinci Çağ'ın 442 yılında ölmüştü.
 

@@ -1,0 +1,201 @@
+{
+  "sentence": {
+    "en": "Thráin II, father of Thorin Oakenshield, led the Dwarves to war for his murdered father and died in Sauron's dungeon, having forgotten his own name.",
+    "de": "Thráin II., der Vater Thorin Eichenschilds, führte die Zwerge für seinen ermordeten Vater in den Krieg und starb in Saurons Kerker, ohne sich noch an den eigenen Namen zu erinnern.",
+    "es": "Thráin II, padre de Thorin Escudo de Roble, llevó a los Enanos a la guerra para vengar a su padre asesinado y murió en las mazmorras de Sauron, olvidado ya de su propio nombre.",
+    "fr": "Thráin II, père de Thorin Écu-de-Chêne, mena les Nains à la guerre pour venger son père assassiné et mourut dans les cachots de Sauron, ayant oublié jusqu'à son propre nom.",
+    "it": "Thráin II, padre di Thorin Scudodiquercia, guidò i Nani in guerra per vendicare il padre assassinato e morì nelle segrete di Sauron, dimentico perfino del proprio nome.",
+    "ja": "トーリン・オーケンシールドの父スライン二世は、殺された父の仇を討つべくドワーフを率いて戦ったが、ついには自分の名さえ忘れ、サウロンの地下牢で死んだ。",
+    "ko": "참나무방패 소린의 아버지 스라인 2세는 살해된 아버지의 원수를 갚고자 난쟁이들을 전쟁으로 이끌었고, 끝내 제 이름마저 잊은 채 사우론의 지하 감옥에서 숨을 거두었다.",
+    "pt": "Thráin II, pai de Thorin Escudo de Carvalho, levou os anões à guerra para vingar o pai assassinado e morreu na masmorra de Sauron, já esquecido do próprio nome.",
+    "ru": "Траин II, отец Торина Дубощита, поднял гномов на войну, чтобы отомстить за убитого отца, и умер в темнице Саурона, забыв собственное имя.",
+    "tr": "Thorin Meşekalkan'ın babası II. Thráin, öldürülen babasının öcü için cüceleri savaşa götürdü; Sauron'un zindanında, kendi adını bile unutmuş halde öldü.",
+    "zh": "瑟莱因二世是梭林·橡木盾之父，他曾率领矮人开战，为遇害的父亲复仇，最终却死在索隆的地牢里，连自己的名字都已忘记。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Durin's Folk in exile",
+        "de": "König von Durins Volk im Exil",
+        "es": "Rey del Pueblo de Durin en el exilio",
+        "fr": "Roi du Peuple de Durin en exil",
+        "it": "Re del Popolo di Durin in esilio",
+        "ja": "流浪のドゥリンの一族の王",
+        "ko": "망명 중인 두린 일족의 왕",
+        "pt": "Rei do Povo de Durin no exílio",
+        "ru": "Король народа Дурина в изгнании",
+        "tr": "Sürgündeki Durin'in Halkı'nın Kralı",
+        "zh": "流亡中的都林一族之王"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "thror"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Thorin, Frerin and Dís",
+        "de": "Thorin, Frerin und Dís",
+        "es": "Thorin, Frerin y Dís",
+        "fr": "Thorin, Frerin et Dís",
+        "it": "Thorin, Frerin e Dís",
+        "ja": "トーリン、フレリン、ディース",
+        "ko": "소린, 프레린, 디스",
+        "pt": "Thorin, Frerin e Dís",
+        "ru": "Торин, Фрерин и Дис",
+        "tr": "Thorin, Frerin ve Dís",
+        "zh": "梭林、弗雷林和迪丝"
+      },
+      "wiki": "thorinII"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Last Dwarf to bear a Ring of Power",
+        "de": "Letzter Zwerg mit einem Ring der Macht",
+        "es": "Último Enano con un Anillo de Poder",
+        "fr": "Dernier porteur nain d'Anneau de Pouvoir",
+        "it": "Ultimo Nano con un Anello del Potere",
+        "ja": "力の指輪を持った最後のドワーフ",
+        "ko": "힘의 반지를 지닌 마지막 난쟁이",
+        "pt": "Último anão a portar um Anel de Poder",
+        "ru": "Последний гном, носивший Кольцо власти",
+        "tr": "Güç Yüzüğü taşıyan son cüce",
+        "zh": "最后一位持有力量之戒的矮人"
+      }
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "In the pits of Dol Guldur, TA 2850",
+        "de": "2850 D. Z. im Kerker von Dol Guldur",
+        "es": "En los fosos de Dol Guldur, 2850 T. E.",
+        "fr": "Dans les fosses de Dol Guldur, T.A. 2850",
+        "it": "Nelle segrete di Dol Guldur, 2850 T.E.",
+        "ja": "第三紀2850年、ドル・グルドゥアの土牢",
+        "ko": "돌 굴두르 지하, 제3시대 2850년",
+        "pt": "Nas masmorras de Dol Guldur, 2850 T.E.",
+        "ru": "В темницах Дол Гулдура, 2850 г. Т. Э.",
+        "tr": "Dol Guldur zindanları, Ü.Ç. 2850",
+        "zh": "第三纪元2850年，多古尔都地牢"
+      },
+      "wiki": "dolGuldur"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Thráin flees the Lonely Mountain with his father and children when Smaug descends on it",
+        "de": "Thráin flieht mit seinem Vater und seinen Kindern vom Einsamen Berg, als Smaug dort einfällt",
+        "es": "Thráin huye de la Montaña Solitaria con su padre y sus hijos cuando Smaug se abate sobre ella",
+        "fr": "Thráin fuit la Montagne Solitaire avec son père et ses enfants quand Smaug fond sur elle",
+        "it": "Thráin fugge dalla Montagna Solitaria con il padre e i figli quando Smaug vi piomba sopra",
+        "ja": "スマウグがはなれ山に襲来し、スラインは父や子らとともに逃れる",
+        "ko": "스마우그가 외로운 산을 덮치자 스라인이 아버지와 자식들과 함께 달아난다",
+        "pt": "Thráin foge da Montanha Solitária com o pai e os filhos quando Smaug se abate sobre ela",
+        "ru": "Траин с отцом и детьми бежит из Одинокой горы, когда на неё обрушивается Смауг",
+        "tr": "Smaug Yalnız Dağ'ın üzerine çökünce Thráin, babası ve çocuklarıyla birlikte oradan kaçar",
+        "zh": "斯毛格袭击孤山，瑟莱因与父亲和儿女一同逃离"
+      }
+    },
+    {
+      "when": "TA 2790",
+      "text": {
+        "en": "Thrór leaves his Ring of Power, map and key to Thráin, then is murdered by Azog in Moria",
+        "de": "Thrór übergibt Thráin seinen Ring der Macht, Karte und Schlüssel und wird dann in Moria von Azog ermordet",
+        "es": "Thrór deja a Thráin su Anillo de Poder, el mapa y la llave, y luego Azog lo asesina en Moria",
+        "fr": "Thrór laisse à Thráin son Anneau de Pouvoir, la carte et la clef, puis est assassiné par Azog dans la Moria",
+        "it": "Thrór lascia a Thráin l'Anello del Potere, la mappa e la chiave, poi è assassinato da Azog a Moria",
+        "ja": "スロールが力の指輪と地図と鍵をスラインに託し、その後モリアでアゾグに殺される",
+        "ko": "스로르가 스라인에게 힘의 반지와 지도, 열쇠를 물려준 뒤 모리아에서 아조그에게 살해된다",
+        "pt": "Thrór deixa a Thráin seu Anel de Poder, o mapa e a chave, e depois é assassinado por Azog em Moria",
+        "ru": "Трор отдаёт Траину своё Кольцо власти, карту и ключ, а затем гибнет в Мории от руки Азога",
+        "tr": "Thrór, Güç Yüzüğü'nü, haritayı ve anahtarı Thráin'e bırakır; ardından Moria'da Azog onu öldürür",
+        "zh": "瑟罗尔将力量之戒、地图和钥匙留给瑟莱因，随后在墨瑞亚被阿佐格杀害"
+      }
+    },
+    {
+      "when": "TA 2793",
+      "text": {
+        "en": "Thráin leads the Dwarves of all the Houses to war against the Orcs to avenge Thrór",
+        "de": "Thráin führt die Zwerge aller Häuser in den Krieg gegen die Orks, um Thrór zu rächen",
+        "es": "Thráin conduce a los Enanos de todas las Casas a la guerra contra los Orcos para vengar a Thrór",
+        "fr": "Thráin mène les Nains de toutes les Maisons en guerre contre les Orques pour venger Thrór",
+        "it": "Thráin guida i Nani di tutte le Case in guerra contro gli Orchi per vendicare Thrór",
+        "ja": "スラインがスロールの仇を討つため、全氏族のドワーフを率いてオークとの戦争に乗り出す",
+        "ko": "스라인이 스로르의 원수를 갚고자 모든 가문의 난쟁이를 이끌고 오르크와 전쟁을 벌인다",
+        "pt": "Thráin conduz os anões de todas as Casas à guerra contra os orcs para vingar Thrór",
+        "ru": "Траин ведёт гномов всех родов на войну с орками, чтобы отомстить за Трора",
+        "tr": "Thráin, Thrór'un öcünü almak için bütün hanedanlardan cüceleri orklara karşı savaşa götürür",
+        "zh": "瑟莱因率领矮人各家族向奥克开战，为瑟罗尔复仇"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Thráin is wounded in the eye at Azanulbizar, where his son Frerin falls and Azog is slain",
+        "de": "Thráin wird bei Azanulbizar am Auge verwundet; sein Sohn Frerin fällt, und Azog wird erschlagen",
+        "es": "Thráin es herido en un ojo en Azanulbizar, donde cae su hijo Frerin y Azog encuentra la muerte",
+        "fr": "Thráin est blessé à l'œil à Azanulbizar, où son fils Frerin tombe et où Azog est tué",
+        "it": "Thráin è ferito a un occhio ad Azanulbizar, dove il figlio Frerin cade e Azog viene ucciso",
+        "ja": "アザヌルビザールでスラインは目に傷を負い、息子フレリンは討ち死にし、アゾグも討たれる",
+        "ko": "스라인이 아자눌비자르에서 눈을 다치고, 아들 프레린이 전사하며 아조그도 죽임을 당한다",
+        "pt": "Thráin é ferido no olho em Azanulbizar, onde seu filho Frerin tomba e Azog é morto",
+        "ru": "При Азанулбизаре Траин получает рану в глаз, его сын Фрерин гибнет, а Азог находит свою смерть",
+        "tr": "Thráin Azanulbizar'da gözünden yaralanır; oğlu Frerin savaşta düşer, Azog öldürülür",
+        "zh": "瑟莱因在阿扎努比扎伤了一只眼睛，其子弗雷林阵亡，阿佐格被杀"
+      }
+    },
+    {
+      "when": "TA 2841",
+      "text": {
+        "en": "Thráin sets out for Erebor with Balin and Dwalin, driven on by his Ring",
+        "de": "Von seinem Ring getrieben, bricht Thráin mit Balin und Dwalin zum Erebor auf",
+        "es": "Thráin parte hacia Erebor con Balin y Dwalin, empujado por su Anillo",
+        "fr": "Poussé par son Anneau, Thráin part pour Erebor avec Balin et Dwalin",
+        "it": "Thráin parte per Erebor con Balin e Dwalin, spinto dal suo Anello",
+        "ja": "指輪に駆り立てられたスラインが、バーリンとドワーリンを連れてエレボールへ旅立つ",
+        "ko": "스라인이 반지에 내몰려 발린, 드왈린과 함께 에레보르로 길을 떠난다",
+        "pt": "Thráin parte para Erebor com Balin e Dwalin, impelido por seu Anel",
+        "ru": "Траин, гонимый своим Кольцом, отправляется к Эребору с Балином и Двалином",
+        "tr": "Thráin, yüzüğünün dürtüsüyle, Balin ve Dwalin'le birlikte Erebor'a doğru yola çıkar",
+        "zh": "瑟莱因受力量之戒驱使，与巴林和德瓦林一同启程前往埃瑞博"
+      }
+    },
+    {
+      "when": "TA 2845",
+      "text": {
+        "en": "Sauron's servants seize Thráin near Mirkwood, and his Ring is taken from him in Dol Guldur",
+        "de": "Saurons Diener ergreifen Thráin nahe dem Düsterwald, und in Dol Guldur wird ihm sein Ring abgenommen",
+        "es": "Los siervos de Sauron capturan a Thráin cerca del Bosque Negro, y en Dol Guldur le arrebatan el Anillo",
+        "fr": "Les serviteurs de Sauron capturent Thráin près de la Forêt Noire ; à Dol Guldur, on lui prend son Anneau",
+        "it": "I servi di Sauron catturano Thráin presso Bosco Atro, e a Dol Guldur gli viene tolto l'Anello",
+        "ja": "スラインが闇の森の近くでサウロンの召使いに捕らえられ、ドル・グルドゥアで指輪を奪われる",
+        "ko": "스라인이 어둠숲 근처에서 사우론의 하수인들에게 붙잡혀 돌 굴두르에서 반지를 빼앗긴다",
+        "pt": "Servos de Sauron capturam Thráin perto da Floresta das Trevas, e seu Anel lhe é tirado em Dol Guldur",
+        "ru": "Слуги Саурона хватают Траина близ Лихолесья, и в Дол Гулдуре у него отбирают Кольцо",
+        "tr": "Sauron'un hizmetkârları Thráin'i Kuyutorman yakınlarında yakalar; yüzüğü Dol Guldur'da elinden alınır",
+        "zh": "索隆的爪牙在黑森林附近抓住瑟莱因，他的力量之戒在多古尔都被夺走"
+      }
+    },
+    {
+      "when": "TA 2850",
+      "text": {
+        "en": "Gandalf finds the dying Thráin in Dol Guldur and receives the map and key to Erebor",
+        "de": "Gandalf findet den sterbenden Thráin in Dol Guldur und erhält die Karte und den Schlüssel zum Erebor",
+        "es": "Gandalf encuentra a Thráin moribundo en Dol Guldur y recibe de él el mapa y la llave de Erebor",
+        "fr": "Gandalf trouve Thráin mourant à Dol Guldur et reçoit de lui la carte et la clef d'Erebor",
+        "it": "Gandalf trova Thráin morente a Dol Guldur e riceve la mappa e la chiave di Erebor",
+        "ja": "ガンダルフがドル・グルドゥアで瀕死のスラインを見つけ、エレボールの地図と鍵を受け取る",
+        "ko": "간달프가 돌 굴두르에서 죽어 가는 스라인을 발견하고 에레보르의 지도와 열쇠를 받는다",
+        "pt": "Gandalf encontra Thráin à beira da morte em Dol Guldur e recebe o mapa e a chave de Erebor",
+        "ru": "Гэндальф находит умирающего Траина в Дол Гулдуре и получает от него карту и ключ от Эребора",
+        "tr": "Gandalf, Dol Guldur'da ölmek üzere olan Thráin'i bulur, Erebor'un haritasıyla anahtarını ondan alır",
+        "zh": "甘道夫在多古尔都找到垂死的瑟莱因，从他手中接过埃瑞博的地图和钥匙"
+      }
+    }
+  ]
+}

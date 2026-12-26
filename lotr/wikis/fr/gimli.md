@@ -1,4 +1,4 @@
-![](gimli/1.jpg)
+![Gimli, fils de Glóin, avec son casque et sa barbe rousse tressée (film)](gimli/1.jpg)
 
 > *« Déloyal est celui qui dit adieu quand la route s'assombrit. »*
 >> \- Gimli, à Elrond, à Fondcombe, dans La Communauté de l'Anneau
@@ -74,7 +74,7 @@
 
 ## **Après la Guerre**
 
-![](gondor/12.jpg)
+![Gandalf chevauche Gripoil à travers les champs, vers Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith, dont la porte fut plus tard reconstruite par le peuple de Gimli (film)
 

@@ -1,0 +1,134 @@
+{
+  "sentence": {
+    "en": "Írimë, younger daughter of Finwë and Indis, was better known as Lalwen, \"laughing maiden\"; she followed her brother Fingolfin to Middle-earth, and her end is unknown.",
+    "de": "Írime, die jüngere Tochter von Finwe und Indis, war besser bekannt als Lalwen, „lachende Maid“; sie folgte ihrem Bruder Fingolfin nach Mittelerde, und ihr Ende ist unbekannt.",
+    "es": "Írimë, hija menor de Finwë e Indis, fue más conocida como Lalwen, «doncella que ríe»; siguió a su hermano Fingolfin a la Tierra Media, y se desconoce cuál fue su final.",
+    "fr": "Írimë, fille cadette de Finwë et d'Indis, était mieux connue sous le nom de Lalwen, « jeune fille rieuse » ; elle suivit son frère Fingolfin en Terre du Milieu, et l'on ignore quelle fut sa fin.",
+    "it": "Írimë, figlia minore di Finwë e Indis, era più nota come Lalwen, \"fanciulla che ride\"; seguì il fratello Fingolfin nella Terra di Mezzo, e della sua fine non si sa nulla.",
+    "ja": "フィンウェとインディスの次女イーリメは、「笑う乙女」を意味するラルウェンの名のほうでよく知られる。兄フィンゴルフィンに従って中つ国へ渡ったが、その最期は不明である。",
+    "ko": "핀웨와 인디스의 작은딸 이리메는 웃는 처녀를 뜻하는 랄웬이라는 이름으로 더 잘 알려졌으며, 오빠 핑골핀을 따라 가운데땅으로 갔으나 그 최후는 알려지지 않았다.",
+    "pt": "Írimë, a filha mais nova de Finwë e Indis, era mais conhecida como Lalwen, “donzela risonha”; seguiu o irmão Fingolfin até a Terra-média, e seu fim é desconhecido.",
+    "ru": "Иримэ, младшая дочь Финвэ и Индис, больше известна как Лальвен, «смеющаяся дева»; она ушла в Средиземье вслед за братом Финголфином, и конец её неведом.",
+    "tr": "Finwë ile Indis'in küçük kızı Írimë, daha çok Lalwen, yani \"gülen kız\" adıyla bilinirdi; ağabeyi Fingolfin'in ardından Orta Dünya'ya gitti, akıbeti ise bilinmiyor.",
+    "zh": "伊瑞梅是芬威与茵迪丝的小女儿，更为人熟知的名字是拉尔玟，意为“欢笑的少女”；她追随兄长芬国昐前往中洲，最终下落不明。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Finwë and Indis",
+        "de": "Finwe und Indis",
+        "es": "Finwë e Indis",
+        "fr": "Finwë et Indis",
+        "it": "Finwë e Indis",
+        "ja": "フィンウェとインディス",
+        "ko": "핀웨와 인디스",
+        "pt": "Finwë e Indis",
+        "ru": "Финвэ и Индис",
+        "tr": "Finwë ve Indis",
+        "zh": "芬威与茵迪丝"
+      },
+      "wiki": "finwe"
+    },
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Fingolfin, Finarfin and Findis",
+        "de": "Fingolfin, Finarfin und Findis",
+        "es": "Fingolfin, Finarfin y Findis",
+        "fr": "Fingolfin, Finarfin et Findis",
+        "it": "Fingolfin, Finarfin e Findis",
+        "ja": "フィンゴルフィン、フィンディスほか",
+        "ko": "핑골핀, 피나르핀, 핀디스",
+        "pt": "Fingolfin, Finarfin e Findis",
+        "ru": "Финголфин, Финарфин и Финдис",
+        "tr": "Fingolfin, Finarfin ve Findis",
+        "zh": "芬国昐、菲纳芬与芬迪丝"
+      },
+      "wiki": "fingolfin"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Lalwen, short for Lalwendë",
+        "de": "Lalwen, kurz für Lalwende",
+        "es": "Lalwen, forma breve de Lalwendë",
+        "fr": "Lalwen, forme abrégée de Lalwendë",
+        "it": "Lalwen, forma breve di Lalwendë",
+        "ja": "ラルウェン（ラルウェンデの短縮形）",
+        "ko": "랄웬(랄웬데의 줄임말)",
+        "pt": "Lalwen, forma abreviada de Lalwendë",
+        "ru": "Лальвен, сокращение от Лальвендэ",
+        "tr": "Lalwen, Lalwendë'nin kısa biçimi",
+        "zh": "拉尔玟，拉尔玟迪的简称"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Unknown, perhaps slain in Beleriand",
+        "de": "Unbekannt (in Beleriand gefallen?)",
+        "es": "Desconocido; quizá muerta en Beleriand",
+        "fr": "Inconnu, peut-être tuée en Beleriand",
+        "it": "Ignoto, forse uccisa nel Beleriand",
+        "ja": "不明、ベレリアンドで討たれたか",
+        "ko": "불명, 벨레리안드에서 전사 추정",
+        "pt": "Desconhecido; talvez morta em Beleriand",
+        "ru": "Неизвестна; возможно, пала в Белерианде",
+        "tr": "Meçhul, belki Beleriand'da öldürüldü",
+        "zh": "不详，或在贝烈瑞安德遇害"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Írimë is born in the Noontide of Valinor as the third child of Finwë and Indis",
+        "de": "Írime wird zur Zeit des Mittags von Valinor als drittes Kind von Finwe und Indis geboren",
+        "es": "Írimë, tercera hija de Finwë e Indis, nace en el Mediodía de Valinor",
+        "fr": "Írimë, troisième enfant de Finwë et d'Indis, naît au Midi de Valinor",
+        "it": "Írimë, terzogenita di Finwë e Indis, nasce nel Meriggio di Valinor",
+        "ja": "ヴァリノールの真昼、イーリメがフィンウェとインディスの第三子として生まれる",
+        "ko": "발리노르의 전성기에 이리메가 핀웨와 인디스의 셋째로 태어난다",
+        "pt": "Írimë, terceira criança de Finwë e Indis, nasce no Apogeu de Valinor",
+        "ru": "В Полдень Валинора рождается Иримэ, третье дитя Финвэ и Индис",
+        "tr": "Írimë, Valinor'un Öğle Vakti'nde Finwë ile Indis'in üçüncü çocuğu olarak doğar",
+        "zh": "伊瑞梅生于维林诺的全盛时期，是芬威与茵迪丝的第三个孩子"
+      }
+    },
+    {
+      "text": {
+        "en": "Írimë joins the Rebellion of the Ñoldor and leaves Valinor for exile",
+        "de": "Írime schließt sich der Rebellion der Noldor an und verlässt Valinor, um in die Verbannung zu gehen",
+        "es": "Írimë se une a la Rebelión de los Noldor y deja Valinor camino del exilio",
+        "fr": "Írimë se joint à la Rébellion des Noldor et quitte Valinor pour l'exil",
+        "it": "Írimë si unisce alla Ribellione dei Noldor e lascia Valinor per l'esilio",
+        "ja": "イーリメがノルドールの反乱に加わり、ヴァリノールを去って流謫の身となる",
+        "ko": "이리메가 놀도르의 반란에 가담해 발리노르를 떠나 망명길에 오른다",
+        "pt": "Írimë adere à Rebelião dos Noldor e deixa Valinor rumo ao exílio",
+        "ru": "Иримэ примыкает к Мятежу нолдор и уходит из Валинора в изгнание",
+        "tr": "Írimë, Noldor'un İsyanı'na katılır ve Valinor'dan ayrılıp sürgüne gider",
+        "zh": "伊瑞梅加入诺多族的反叛，离开维林诺，踏上流亡之路"
+      }
+    },
+    {
+      "text": {
+        "en": "Írimë reaches Middle-earth with the host of her brother Fingolfin",
+        "de": "Írime erreicht Mittelerde mit dem Heer ihres Bruders Fingolfin",
+        "es": "Írimë llega a la Tierra Media con la hueste de su hermano Fingolfin",
+        "fr": "Írimë atteint la Terre du Milieu avec l'armée de son frère Fingolfin",
+        "it": "Írimë raggiunge la Terra di Mezzo con la schiera del fratello Fingolfin",
+        "ja": "イーリメが兄フィンゴルフィンの軍勢とともに中つ国にたどり着く",
+        "ko": "이리메가 오빠 핑골핀의 무리와 함께 가운데땅에 이른다",
+        "pt": "Írimë chega à Terra-média com a hoste do irmão Fingolfin",
+        "ru": "Иримэ достигает Средиземья с войском своего брата Финголфина",
+        "tr": "Írimë, ağabeyi Fingolfin'in ordusuyla birlikte Orta Dünya'ya ulaşır",
+        "zh": "伊瑞梅随兄长芬国昐的大军抵达中洲"
+      }
+    }
+  ]
+}

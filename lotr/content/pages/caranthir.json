@@ -1,0 +1,197 @@
+{
+  "sentence": {
+    "en": "Caranthir, the harshest of Fëanor's seven sons, grew rich on trade with the Dwarves and saved Haleth's people from the Orcs, only to see her turn down his offer of land.",
+    "de": "Caranthir, der schroffste der sieben Söhne Feanors, wurde durch den Handel mit den Zwergen reich und rettete Haleths Volk vor den Orks – doch das Land, das er ihr bot, schlug sie aus.",
+    "es": "Caranthir, el más áspero de los siete hijos de Fëanor, se enriqueció comerciando con los Enanos y salvó de los Orcos al pueblo de Haleth, pero ella rechazó las tierras que le ofrecía.",
+    "fr": "Caranthir, le plus dur des sept fils de Fëanor, s'enrichit en commerçant avec les Nains et sauva des Orques le peuple de Haleth, mais celle-ci refusa les terres qu'il lui offrait.",
+    "it": "Caranthir, il più aspro dei sette figli di Fëanor, si arricchì commerciando con i Nani e salvò dagli Orchi la gente di Haleth, ma lei rifiutò le terre che le offriva.",
+    "ja": "フェアノールの七人の息子のうち最も気性の激しいカランシアは、ドワーフとの交易で富を築き、ハレスの民をオークから救ったが、土地を与えようという申し出は彼女に断られた。",
+    "ko": "페아노르의 일곱 아들 중 가장 가혹한 카란시르는 난쟁이와의 교역으로 부를 쌓고 할레스의 백성을 오르크에게서 구했지만, 땅을 주겠다는 제안은 할레스에게 거절당했다.",
+    "pt": "Caranthir, o mais ríspido dos sete filhos de Fëanor, enriqueceu no comércio com os anões e salvou dos orcs o povo de Haleth, mas ela recusou as terras que ele lhe ofereceu.",
+    "ru": "Карантир, самый суровый из семи сыновей Феанора, разбогател на торговле с гномами и спас от орков народ Халет, но та отвергла предложенные им земли.",
+    "tr": "Fëanor'un yedi oğlunun en serti olan Caranthir, cücelerle ticaretten zengin oldu; Haleth'in halkını orklardan kurtardı, ama önerdiği toprakları Haleth geri çevirdi.",
+    "zh": "卡兰希尔是费艾诺七子中最严厉的一个，他靠与矮人通商致富，也曾从奥克手中救下哈烈斯的族人，赠地的提议却遭她谢绝。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "feanor"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Thargelion, by Lake Helevorn",
+        "de": "Thargelion, am Helevorn-See",
+        "es": "Thargelion, junto al Lago Helevorn",
+        "fr": "Thargelion, près du Lac Helevorn",
+        "it": "Thargelion, presso il Lago Helevorn",
+        "ja": "ヘレヴォルン湖畔のサルゲリオン",
+        "ko": "헬레보른호수 옆 사르겔리온",
+        "pt": "Thargelion, junto ao Lago Helevorn",
+        "ru": "Таргелион, у озера Хелеворн",
+        "tr": "Helevorn Gölü kıyısındaki Thargelion",
+        "zh": "沙盖理安，赫列沃恩湖畔"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Wealth from trade with the Dwarves",
+        "de": "Reichtum durch Handel mit den Zwergen",
+        "es": "Riqueza del comercio con los Enanos",
+        "fr": "Fortune née du commerce avec les Nains",
+        "it": "Le ricchezze del commercio con i Nani",
+        "ja": "ドワーフとの交易で得た富",
+        "ko": "난쟁이와의 교역으로 쌓은 부",
+        "pt": "Riqueza do comércio com os anões",
+        "ru": "Богатство от торговли с гномами",
+        "tr": "Cücelerle ticaretten gelen serveti",
+        "zh": "与矮人通商所得的财富"
+      },
+      "wiki": "dwarves"
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "In the Second Kinslaying, in Menegroth",
+        "de": "Beim Zweiten Sippenmord in Menegroth",
+        "es": "En la Segunda Matanza de los Hermanos",
+        "fr": "Second Massacre Fratricide, à Menegroth",
+        "it": "Nel Secondo Fratricidio, a Menegroth",
+        "ja": "第二の同族殺害のとき、メネグロスで",
+        "ko": "제2차 동족살해 때 메네그로스에서",
+        "pt": "No Segundo Fratricídio, em Menegroth",
+        "ru": "Второе братоубийство, Менегрот",
+        "tr": "İkinci Akraba Kıyımı, Menegroth",
+        "zh": "第二次亲族残杀，于明霓国斯"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Carnistir (\"Red-face\"), Morifinwë",
+        "de": "Carnistir („Rotgesicht“), Morifinwe",
+        "es": "Carnistir (\"Cara Roja\"), Morifinwë",
+        "fr": "Carnistir (« Visage rouge »), Morifinwë",
+        "it": "Carnistir (\"Faccia rossa\"), Morifinwë",
+        "ja": "カルニスティア（赤ら顔）、モリフィンウェ",
+        "ko": "카르니스티르(붉은 얼굴), 모리핀웨",
+        "pt": "Carnistir (“Rosto Vermelho”), Morifinwë",
+        "ru": "Карнистир («Краснолицый»), Морифинвэ",
+        "tr": "Carnistir (\"Kızıl Yüz\"), Morifinwë",
+        "zh": "卡尼斯提尔（“红脸”）、墨瑞芬威"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Caranthir and his brothers swear to win back the Silmarils that Morgoth stole from their father",
+        "de": "Caranthir und seine Brüder schwören, die Silmaril zurückzugewinnen, die Morgoth ihrem Vater geraubt hat",
+        "es": "Caranthir y sus hermanos juran recuperar los Silmarils que Morgoth robó a su padre",
+        "fr": "Caranthir et ses frères jurent de reprendre les Silmarils que Morgoth a volés à leur père",
+        "it": "Caranthir e i fratelli giurano di riprendersi i Silmaril che Morgoth ha rubato al padre",
+        "ja": "カランシアと兄弟たちが、モルゴスが父から奪ったシルマリルを取り戻すと誓う",
+        "ko": "카란시르와 형제들이 모르고스가 아버지에게서 훔친 실마릴들을 되찾겠다고 맹세한다",
+        "pt": "Caranthir e os irmãos juram recuperar as Silmarils que Morgoth roubou de seu pai",
+        "ru": "Карантир и его братья клянутся вернуть Сильмариллы, которые Моргот похитил у их отца",
+        "tr": "Caranthir ve kardeşleri, Morgoth'un babalarından çaldığı Silmarilleri geri almaya ant içer",
+        "zh": "卡兰希尔与兄弟们立誓，要夺回魔苟斯从他们父亲那里盗走的精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Caranthir settles by Lake Helevorn and grows rich on the trade of the Dwarf-Road",
+        "de": "Caranthir lässt sich am Helevorn-See nieder und wird durch den Handel auf der Zwergenstraße reich",
+        "es": "Caranthir se asienta junto al Lago Helevorn y se enriquece con el comercio del Camino de los Enanos",
+        "fr": "Caranthir s'établit près du Lac Helevorn et s'enrichit grâce au commerce de la Route des Nains",
+        "it": "Caranthir si stabilisce presso il Lago Helevorn e si arricchisce con i commerci della Strada dei Nani",
+        "ja": "カランシアがヘレヴォルン湖のほとりに住み着き、ドワーフ道の交易で富を得る",
+        "ko": "카란시르가 헬레보른호수 옆에 정착해 난쟁이길의 교역으로 부를 쌓는다",
+        "pt": "Caranthir instala-se junto ao Lago Helevorn e enriquece com o comércio da Estrada dos Anões",
+        "ru": "Карантир поселяется у озера Хелеворн и богатеет на торговле по Гномьему тракту",
+        "tr": "Caranthir, Helevorn Gölü kıyısına yerleşir ve Cüce Yolu'ndaki ticaretle zenginleşir",
+        "zh": "卡兰希尔定居赫列沃恩湖畔，靠矮人路上的贸易致富"
+      }
+    },
+    {
+      "when": "FA 375",
+      "text": {
+        "en": "Caranthir rescues Haleth and her people, the Haladin, from an Orc siege",
+        "de": "Caranthir rettet Haleth und ihr Volk, die Haladin, aus einer Belagerung durch Orks",
+        "es": "Caranthir rescata a Haleth y a su pueblo, los Haladin, del asedio de los Orcos",
+        "fr": "Caranthir délivre Haleth et son peuple, les Haladin, assiégés par les Orques",
+        "it": "Caranthir salva Haleth e la sua gente, gli Haladin, dall'assedio degli Orchi",
+        "ja": "カランシアが、オークに包囲されたハレスとその民ハラディンを救い出す",
+        "ko": "카란시르가 오르크에게 포위된 할레스와 그 백성 할라딘을 구한다",
+        "pt": "Caranthir salva Haleth e seu povo, os Haladin, de um cerco de orcs",
+        "ru": "Карантир спасает Халет и её народ, халадинов, осаждённых орками",
+        "tr": "Caranthir, Haleth'i ve halkı Haladin'i ork kuşatmasından kurtarır",
+        "zh": "卡兰希尔击退围攻的奥克，救出哈烈斯和她的族人哈拉丁人"
+      }
+    },
+    {
+      "when": "FA 375",
+      "text": {
+        "en": "Haleth thanks Caranthir but refuses the land he offers her people in the North",
+        "de": "Haleth dankt Caranthir, lehnt aber das Land ab, das er ihrem Volk im Norden anbietet",
+        "es": "Haleth da las gracias a Caranthir, pero rechaza las tierras que este ofrece a su pueblo en el Norte",
+        "fr": "Haleth remercie Caranthir mais refuse les terres qu'il offre à son peuple dans le Nord",
+        "it": "Haleth ringrazia Caranthir, ma rifiuta le terre che lui offre al suo popolo nel Nord",
+        "ja": "ハレスがカランシアに感謝しつつも、北方の地を民に与えるという申し出を断る",
+        "ko": "할레스가 카란시르에게 감사하면서도 북부에 백성이 살 땅을 주겠다는 제안은 거절한다",
+        "pt": "Haleth agradece a Caranthir, mas recusa as terras que ele oferece a seu povo no norte",
+        "ru": "Халет благодарит Карантира, но отказывается от земель, которые он предлагает её народу на севере",
+        "tr": "Haleth, Caranthir'e teşekkür eder, ama halkına kuzeyde önerdiği toprakları kabul etmez",
+        "zh": "哈烈斯向卡兰希尔致谢，但谢绝他要赠给她族人的北方土地"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Caranthir flees Thargelion after the Dagor Bragollach and heads south with Amrod and Amras",
+        "de": "Nach der Dagor Bragollach flieht Caranthir aus Thargelion und zieht mit Amrod und Amras nach Süden",
+        "es": "Caranthir huye de Thargelion tras la Dagor Bragollach y marcha al sur con Amrod y Amras",
+        "fr": "Après la Dagor Bragollach, Caranthir fuit Thargelion et gagne le sud avec Amrod et Amras",
+        "it": "Dopo la Dagor Bragollach Caranthir fugge dal Thargelion e si dirige a sud con Amrod e Amras",
+        "ja": "ダゴール・ブラゴルラハの後、カランシアがサルゲリオンを逃れ、アムロド、アムラスと南へ向かう",
+        "ko": "카란시르가 다고르 브라골라크 뒤 사르겔리온에서 달아나 암로드, 암라스와 함께 남쪽으로 향한다",
+        "pt": "Caranthir foge de Thargelion após a Dagor Bragollach e segue para o sul com Amrod e Amras",
+        "ru": "После Дагор Браголлах Карантир бежит из Таргелиона и уходит на юг с Амродом и Амрасом",
+        "tr": "Caranthir, Dagor Bragollach'tan sonra Thargelion'dan kaçar; Amrod ve Amras'la güneye yönelir",
+        "zh": "达戈·布拉戈拉赫之后，卡兰希尔逃离沙盖理安，与阿姆罗德和阿姆拉斯一同南下"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "The sons of Ulfang break their oath to Caranthir in the Nírnaeth Arnoediad",
+        "de": "In der Nirnaeth Arnoediad brechen die Söhne Ulfangs den Eid, den sie Caranthir geschworen haben",
+        "es": "Los hijos de Ulfang rompen su juramento a Caranthir en la Nirnaeth Arnoediad",
+        "fr": "Les fils d'Ulfang trahissent leur serment envers Caranthir lors de la Nírnaeth Arnoediad",
+        "it": "Nella Nírnaeth Arnoediad i figli di Ulfang infrangono il giuramento fatto a Caranthir",
+        "ja": "ウルファングの息子たちがニアナイス・アルノイディアドでカランシアへの誓いを破る",
+        "ko": "울팡의 아들들이 니르나에스 아르노에디아드에서 카란시르에게 한 맹세를 저버린다",
+        "pt": "Na Nirnaeth Arnoediad, os filhos de Ulfang quebram o juramento feito a Caranthir",
+        "ru": "В Нирнаэт Арноэдиад сыновья Ульфанга нарушают клятву, данную Карантиру",
+        "tr": "Ulfang'ın oğulları, Caranthir'e ettikleri yemini Nírnaeth Arnoediad'da bozar",
+        "zh": "乌尔方的儿子们在尼尔耐斯·阿诺迪亚德之战中背弃对卡兰希尔的誓言"
+      }
+    },
+    {
+      "text": {
+        "en": "Caranthir falls with Celegorm and Curufin in the attack on Dior's halls in Menegroth",
+        "de": "Caranthir fällt mit Celegorm und Curufin beim Angriff auf Diors Hallen in Menegroth",
+        "es": "Caranthir cae junto a Celegorm y Curufin en el ataque a las estancias de Dior en Menegroth",
+        "fr": "Caranthir tombe avec Celegorm et Curufin dans l'assaut contre les salles de Dior à Menegroth",
+        "it": "Caranthir cade con Celegorm e Curufin nell'assalto alle aule di Dior a Menegroth",
+        "ja": "カランシアがケレゴルム、クルフィンとともに、メネグロスのディオルの宮殿を襲って討ち死にする",
+        "ko": "카란시르가 메네그로스의 디오르 궁정을 공격하다 켈레고름, 쿠루핀과 함께 전사한다",
+        "pt": "Caranthir tomba com Celegorm e Curufin no ataque aos salões de Dior em Menegroth",
+        "ru": "Карантир гибнет вместе с Келегормом и Куруфином при нападении на чертоги Диора в Менегроте",
+        "tr": "Caranthir, Dior'un Menegroth'taki salonlarına yapılan saldırıda Celegorm ve Curufin'le birlikte ölür",
+        "zh": "卡兰希尔与凯勒巩、库茹芬进攻迪奥在明霓国斯的殿堂，三人一同战死"
+      }
+    }
+  ]
+}

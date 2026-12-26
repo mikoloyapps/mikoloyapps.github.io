@@ -1,4 +1,4 @@
-![](maedhros/1.jpg)
+![Maedhros en armure, maniant l'épée de la main gauche](maedhros/1.jpg)
 
 <53>**Maedhros**, également appelé **Maedhros le Grand**, était l'un des princes des Noldor, l'aîné des sept fils de Fëanor et le chef de la Maison de Fëanor après la mort de son père en Terre du Milieu.
 

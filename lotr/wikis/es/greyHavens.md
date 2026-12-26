@@ -1,4 +1,4 @@
-![](greyHavens/1.jpg)
+![Un barco élfico a vela frente a las torres blancas de los Puertos Grises](greyHavens/1.jpg)
 
 > *"No os diré: no lloréis; pues no todas las lágrimas son malas."*
 >> \- Gandalf, a Sam, Merry y Pippin en el muelle, en El retorno del Rey

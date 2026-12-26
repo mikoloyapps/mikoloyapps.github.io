@@ -1,4 +1,4 @@
-![](thror/1.jpg)
+![Le roi Thrór sur son trône, à Erebor (film)](thror/1.jpg)
 
 <53>**Thrór** était Roi du Peuple de Durin, fils de Dáin Ier et frère de Frór et Grór, connu pour avoir régné sur Erebor dans la Montagne Solitaire. Il était le père de Thráin II, dont le fils était Thorin II Écu-de-Chêne.
 

@@ -1,0 +1,214 @@
+{
+  "sentence": {
+    "en": "Maeglin built the last gate of hidden Gondolin, then told Morgoth where the city lay in return for his freedom and the hand of Idril, the king's daughter.",
+    "de": "Maeglin baute das letzte Tor des verborgenen Gondolin und verriet Morgoth dann die Lage der Stadt – für seine Freiheit und die Hand Idrils, der Tochter des Königs.",
+    "es": "Maeglin construyó la última puerta de la oculta Gondolin y luego reveló a Morgoth dónde estaba la ciudad a cambio de su libertad y de la mano de Idril, la hija del rey.",
+    "fr": "Maeglin bâtit la dernière porte de Gondolin la cachée, puis révéla à Morgoth où se trouvait la cité, en échange de sa liberté et de la main d'Idril, la fille du roi.",
+    "it": "Maeglin costruì l'ultima porta della nascosta Gondolin, poi rivelò a Morgoth dove sorgeva la città in cambio della libertà e della mano di Idril, la figlia del re.",
+    "ja": "マイグリンは隠された都ゴンドリンの最後の門を築きながら、のちに自らの自由と王の娘イドリルを得る見返りに、都のありかをモルゴスに明かした。",
+    "ko": "마에글린은 숨은 도시 곤돌린의 마지막 관문을 세웠으나, 자유와 왕의 딸 이드릴을 얻는 대가로 모르고스에게 도시의 위치를 알려 주었다.",
+    "pt": "Maeglin construiu o último portão da oculta Gondolin e depois revelou a Morgoth onde ficava a cidade, em troca da liberdade e da mão de Idril, a filha do rei.",
+    "ru": "Маэглин построил последние врата потаённого Гондолина, а потом выдал Морготу, где находится город, в обмен на свободу и руку Идриль, дочери короля.",
+    "tr": "Maeglin, gizli Gondolin'in son kapısını yaptı; sonra da özgürlüğü ve kralın kızı Idril karşılığında şehrin yerini Morgoth'a söyledi.",
+    "zh": "迈格林为隐匿之城刚多林建造了最后一道城门，后来却向魔苟斯供出城的所在，以换取自由，并得到国王之女伊缀尔为妻。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Betraying Gondolin to Morgoth",
+        "de": "Verrat Gondolins an Morgoth",
+        "es": "Entregar Gondolin a Morgoth",
+        "fr": "Avoir livré Gondolin à Morgoth",
+        "it": "Aver consegnato Gondolin a Morgoth",
+        "ja": "モルゴスにゴンドリンを売ったこと",
+        "ko": "모르고스에게 곤돌린을 팔아넘김",
+        "pt": "Entregar Gondolin a Morgoth",
+        "ru": "Выдал Гондолин Морготу",
+        "tr": "Gondolin'i Morgoth'a ele vermesi",
+        "zh": "向魔苟斯出卖刚多林"
+      },
+      "wiki": "gondolin"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Eöl the Dark Elf and Aredhel",
+        "de": "Eol der Dunkelelb und Aredhel",
+        "es": "Eöl, el Elfo Oscuro, y Aredhel",
+        "fr": "Eöl l'Elfe Sombre et Aredhel",
+        "it": "Eöl l'Elfo Scuro e Aredhel",
+        "ja": "エオル（暗闇のエルフ）とアレゼル",
+        "ko": "어둠의 요정 에올과 아레델",
+        "pt": "Eöl, o elfo escuro, e Aredhel",
+        "ru": "Тёмный эльф Эол и Арэдель",
+        "tr": "Kara Elf Eöl ve Aredhel",
+        "zh": "黑暗精灵埃欧尔与阿瑞蒂尔"
+      },
+      "wiki": "eol"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Tuor, who threw him from the city wall",
+        "de": "Tuor, der ihn von der Stadtmauer warf",
+        "es": "Tuor, que lo arrojó desde la muralla",
+        "fr": "Tuor, qui le jeta du haut des remparts",
+        "it": "Tuor, che lo gettò dalle mura",
+        "ja": "城壁から彼を投げ落としたトゥオル",
+        "ko": "그를 성벽에서 던진 투오르",
+        "pt": "Tuor, que o jogou da muralha da cidade",
+        "ru": "Туор, сбросивший его с городской стены",
+        "tr": "Onu şehir surlarından atan Tuor",
+        "zh": "图奥，将他抛下城墙的人"
+      },
+      "wiki": "tuor"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Anguirel, stolen from his father",
+        "de": "Anguirel, seinem Vater gestohlen",
+        "es": "Anguirel, robada a su padre",
+        "fr": "Anguirel, volée à son père",
+        "it": "Anguirel, rubata al padre",
+        "ja": "父から盗んだアングイレル",
+        "ko": "아버지에게서 훔친 앙구이렐",
+        "pt": "Anguirel, roubada do pai",
+        "ru": "Ангуирель, украденный у отца",
+        "tr": "Babasından çaldığı Anguirel",
+        "zh": "安格微瑞尔，从父亲处偷来"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Lómion, Child of the Twilight",
+        "de": "Lómion, Kind der Dämmerung",
+        "es": "Lómion, Hijo del Crepúsculo",
+        "fr": "Lómion, Enfant du Crépuscule",
+        "it": "Lómion, Figlio del Crepuscolo",
+        "ja": "ローミオン（たそがれの子）",
+        "ko": "로미온(황혼의 아이)",
+        "pt": "Lómion, Filho do Crepúsculo",
+        "ru": "Ломион, Дитя Сумерек",
+        "tr": "Lómion, Alacakaranlığın Çocuğu",
+        "zh": "罗米安，意为暮光之子"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 320",
+      "text": {
+        "en": "Maeglin is born in Nan Elmoth, and his mother Aredhel secretly names him Lómion",
+        "de": "Maeglin wird in Nan Elmoth geboren, und seine Mutter Aredhel nennt ihn heimlich Lómion",
+        "es": "Maeglin nace en Nan Elmoth, y su madre, Aredhel, le da en secreto el nombre de Lómion",
+        "fr": "Maeglin naît à Nan Elmoth, et sa mère Aredhel le nomme en secret Lómion",
+        "it": "Maeglin nasce a Nan Elmoth, e la madre Aredhel gli dà in segreto il nome di Lómion",
+        "ja": "マイグリンがナン・エルモスで生まれ、母アレゼルはひそかに彼をローミオンと名づける",
+        "ko": "마에글린이 난 엘모스에서 태어나고, 어머니 아레델은 남몰래 로미온이라 이름 짓는다",
+        "pt": "Maeglin nasce em Nan Elmoth, e sua mãe, Aredhel, dá-lhe em segredo o nome de Lómion",
+        "ru": "В Нан Эльмоте рождается Маэглин, и его мать Арэдель втайне нарекает его Ломионом",
+        "tr": "Maeglin, Nan Elmoth'ta doğar; annesi Aredhel ona gizlice Lómion adını verir",
+        "zh": "迈格林在南埃尔莫斯出生，母亲阿瑞蒂尔暗自为他取名罗米安"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Maeglin flees to Gondolin with his mother, taking his father's sword Anguirel",
+        "de": "Maeglin flieht mit seiner Mutter nach Gondolin und nimmt Anguirel, das Schwert seines Vaters, mit",
+        "es": "Maeglin huye a Gondolin con su madre y se lleva Anguirel, la espada de su padre",
+        "fr": "Maeglin s'enfuit à Gondolin avec sa mère, emportant Anguirel, l'épée de son père",
+        "it": "Maeglin fugge a Gondolin con la madre, portando con sé Anguirel, la spada del padre",
+        "ja": "マイグリンが父の剣アングイレルを持ち出し、母とともにゴンドリンへ逃れる",
+        "ko": "마에글린이 아버지의 검 앙구이렐을 가지고 어머니와 함께 곤돌린으로 달아난다",
+        "pt": "Maeglin foge para Gondolin com a mãe, levando Anguirel, a espada do pai",
+        "ru": "Маэглин бежит с матерью в Гондолин, забрав отцовский меч Ангуирель",
+        "tr": "Maeglin, babasının kılıcı Anguirel'i alıp annesiyle birlikte Gondolin'e kaçar",
+        "zh": "迈格林带上父亲的剑安格微瑞尔，随母亲逃往刚多林"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Eöl aims a poisoned dart at Maeglin but kills Aredhel, and is cast from the city walls",
+        "de": "Eol zielt mit vergiftetem Wurfspieß auf Maeglin, tötet aber Aredhel und wird von der Stadtmauer gestürzt",
+        "es": "Eöl lanza un dardo envenenado a Maeglin, pero mata a Aredhel y es despeñado desde los muros de la ciudad",
+        "fr": "Eöl vise Maeglin d'un dard empoisonné mais tue Aredhel ; il est précipité du haut des remparts",
+        "it": "Eöl scaglia un dardo avvelenato contro Maeglin ma uccide Aredhel, e viene gettato dalle mura della città",
+        "ja": "エオルがマイグリンを狙った毒の投げ矢でアレゼルを死なせ、都の城壁から投げ落とされる",
+        "ko": "에올이 마에글린에게 독 묻은 투창을 던지지만 아레델이 맞아 죽고, 에올은 성벽 아래로 던져진다",
+        "pt": "Eöl lança um dardo envenenado contra Maeglin, mas mata Aredhel e é atirado das muralhas da cidade",
+        "ru": "Эол метит в Маэглина отравленным дротиком, но убивает Арэдель, и его сбрасывают с городской стены",
+        "tr": "Eöl'ün Maeglin'e attığı zehirli kargı Aredhel'i öldürür; Eöl şehrin surlarından atılır",
+        "zh": "埃欧尔向迈格林掷出毒标枪，却害死了阿瑞蒂尔，自己被抛下城墙处死"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Maeglin refuses to stay behind as regent and follows Turgon to the Nirnaeth Arnoediad",
+        "de": "Maeglin weigert sich, als Regent zurückzubleiben, und folgt Turgon in die Nirnaeth Arnoediad",
+        "es": "Maeglin se niega a quedarse como regente y sigue a Turgon a la Nirnaeth Arnoediad",
+        "fr": "Maeglin refuse de rester en arrière comme régent et suit Turgon à la Nirnaeth Arnoediad",
+        "it": "Maeglin rifiuta di restare in città come reggente e segue Turgon alla Nirnaeth Arnoediad",
+        "ja": "マイグリンが摂政として残ることを拒み、トゥアゴンに従ってニルナイス・アルノイディアドに赴く",
+        "ko": "마에글린이 섭정으로 남기를 거부하고 투르곤을 따라 니르나에스 아르노에디아드에 출전한다",
+        "pt": "Maeglin se recusa a ficar para trás como regente e segue Turgon à Nirnaeth Arnoediad",
+        "ru": "Маэглин отказывается остаться наместником и идёт за Тургоном на Нирнаэт Арноэдиад",
+        "tr": "Maeglin, naip olarak geride kalmayı reddeder ve Turgon'un ardından Nirnaeth Arnoediad'a gider",
+        "zh": "迈格林不肯留守摄政，追随图尔巩参加尼尔耐斯·阿诺迪亚德"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Tuor brings Ulmo's warning, but Maeglin argues against him and Turgon stays in Gondolin",
+        "de": "Tuor überbringt Ulmos Warnung, doch Maeglin spricht dagegen, und Turgon bleibt in Gondolin",
+        "es": "Tuor trae la advertencia de Ulmo, pero Maeglin se opone a él y Turgon se queda en Gondolin",
+        "fr": "Tuor apporte l'avertissement d'Ulmo, mais Maeglin s'y oppose et Turgon reste à Gondolin",
+        "it": "Tuor porta l'avvertimento di Ulmo, ma Maeglin vi si oppone e Turgon resta a Gondolin",
+        "ja": "トゥオルがウルモの警告を伝えるが、マイグリンが反対し、トゥアゴンはゴンドリンにとどまる",
+        "ko": "투오르가 울모의 경고를 전하지만 마에글린이 반대하고, 투르곤은 곤돌린에 남는다",
+        "pt": "Tuor traz o aviso de Ulmo, mas Maeglin se opõe a ele, e Turgon permanece em Gondolin",
+        "ru": "Туор приносит предостережение Улмо, но Маэглин возражает ему, и Тургон остаётся в Гондолине",
+        "tr": "Tuor, Ulmo'nun uyarısını getirir ama Maeglin ona karşı çıkar, Turgon da Gondolin'de kalır",
+        "zh": "图奥带来乌欧牟的警告，迈格林却极力反对，图尔巩最终留在刚多林"
+      }
+    },
+    {
+      "when": "FA 509",
+      "text": {
+        "en": "Orcs capture Maeglin, and he betrays Gondolin to Morgoth in Angband",
+        "de": "Orks nehmen Maeglin gefangen, und in Angband verrät er Gondolin an Morgoth",
+        "es": "Los Orcos capturan a Maeglin, que traiciona a Gondolin ante Morgoth en Angband",
+        "fr": "Des Orques capturent Maeglin qui, à Angband, livre Gondolin à Morgoth",
+        "it": "Gli Orchi catturano Maeglin, che ad Angband tradisce Gondolin e la consegna a Morgoth",
+        "ja": "オークに捕らえられたマイグリンが、アングバンドでモルゴスにゴンドリンを売り渡す",
+        "ko": "마에글린이 오르크에게 붙잡혀 앙반드에서 모르고스에게 곤돌린을 팔아넘긴다",
+        "pt": "Orcs capturam Maeglin, e em Angband ele trai Gondolin, entregando-a a Morgoth",
+        "ru": "Орки захватывают Маэглина, и в Ангбанде он выдаёт Гондолин Морготу",
+        "tr": "Orklar Maeglin'i yakalar, o da Angband'da Gondolin'i Morgoth'a ele verir",
+        "zh": "迈格林被奥克俘虏，在安格班向魔苟斯出卖刚多林"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Maeglin tries to seize Idril as Gondolin falls, and Tuor throws him from the wall",
+        "de": "Beim Fall Gondolins versucht Maeglin, Idril zu ergreifen, und Tuor wirft ihn von der Mauer",
+        "es": "Maeglin intenta apoderarse de Idril durante la caída de Gondolin, y Tuor lo arroja desde la muralla",
+        "fr": "Maeglin tente de s'emparer d'Idril pendant la chute de Gondolin, et Tuor le jette du haut des remparts",
+        "it": "Mentre Gondolin cade, Maeglin tenta di rapire Idril, e Tuor lo getta dalle mura",
+        "ja": "ゴンドリン陥落のさなか、マイグリンがイドリルを奪おうとし、トゥオルに城壁から投げ落とされる",
+        "ko": "곤돌린이 함락될 때 마에글린이 이드릴을 붙잡으려 하자 투오르가 그를 성벽에서 던진다",
+        "pt": "Maeglin tenta se apoderar de Idril durante a queda de Gondolin, e Tuor o lança da muralha",
+        "ru": "При падении Гондолина Маэглин пытается схватить Идриль, и Туор сбрасывает его со стены",
+        "tr": "Gondolin düşerken Maeglin, Idril'i ele geçirmeye kalkışır; Tuor onu surlardan aşağı atar",
+        "zh": "刚多林陷落之际，迈格林企图掳走伊缀尔，被图奥抛下城墙"
+      }
+    }
+  ]
+}

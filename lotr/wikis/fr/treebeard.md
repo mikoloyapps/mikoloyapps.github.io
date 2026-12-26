@@ -1,4 +1,4 @@
-![](treebeard/1.jpg)
+![Sylvebarbe en Isengard (film)](treebeard/1.jpg)
 
 > *« Personne ne se soucie des bois comme je m'en soucie, pas même les Elfes de nos jours. »*
 >> \- Sylvebarbe, à Merry et Pippin, en Forêt de Fangorn, dans Les Deux Tours
@@ -71,7 +71,7 @@
 
 <53>Sylvebarbe mesure au moins quatorze pieds de haut ; il a la tête allongée, presque pas de cou et sept orteils à chaque pied. Une barbe grise lui pend du visage, faite de brindilles à la racine et de mousse aux extrémités. Ce qui couvre son corps de vert et de gris est-il vêtement ou écorce ? Les Hobbits ne sauraient le dire. Ce que Pippin n'oubliera jamais, ce sont les yeux, bruns avec un reflet vert, où une immense réserve de mémoire repose sous une surface tout éveillée à l'instant présent.
 
-![](treebeard/7.jpg)
+![Sylvebarbe, un Hobbit dans ses branches (film)](treebeard/7.jpg)
 
 #### Les yeux profonds et la barbe moussue de Sylvebarbe
 

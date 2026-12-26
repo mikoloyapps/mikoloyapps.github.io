@@ -1,4 +1,4 @@
-![](deagol/1.jpg)
+![Déagol starrt auf den Einen Ring in seiner schlammigen Hand (Film)](deagol/1.jpg)
 
 <53>**Déagol**, auch bekannt als **Nahald**, war ein Starren-Hobbit von den Schwertelfeldern. Déagol war der Cousin und beste Freund von Sméagol, bis er den Ring entdeckte.
 

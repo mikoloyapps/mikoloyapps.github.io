@@ -1,4 +1,4 @@
-![](angband/1.jpg)
+![Angband, forteresse de Morgoth, sous les pics embrasés du Thangorodrim](angband/1.jpg)
 
 > *« les Elfes crurent que le mal était à jamais terminé, et il n'en était rien »*
 >> \- Elrond, devant son Conseil à Fondcombe, à propos de la chute de Thangorodrim, dans La Communauté de l'Anneau
@@ -73,7 +73,7 @@
 
 ## **Les captifs**
 
-![](turinTurambar/2.jpg)
+![Húrin sur le siège de pierre du Thangorodrim, captif de Morgoth](turinTurambar/2.jpg)
 
 #### Húrin sur son siège de pierre, très haut sur Thangorodrim
 

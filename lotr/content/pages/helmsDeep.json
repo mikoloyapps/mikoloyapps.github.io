@@ -1,0 +1,219 @@
+{
+  "sentence": {
+    "en": "Helm's Deep is the gorge in the White Mountains where Rohan twice took refuge: once its king froze to death on his feet, and once a forest came overnight to its aid.",
+    "de": "Helms Klamm ist die Schlucht im Weißen Gebirge, in der Rohan zweimal Zuflucht fand: Einmal erfror sein König im Stehen, einmal kam ihm über Nacht ein Wald zu Hilfe.",
+    "es": "El Abismo de Helm es la garganta de las Montañas Blancas donde Rohan se refugió dos veces: en una, su rey murió congelado en pie; en la otra, un bosque acudió de noche en su auxilio.",
+    "fr": "Le Gouffre de Helm est la gorge des Montagnes Blanches où le Rohan se réfugia deux fois : la première, son roi mourut de froid debout ; la seconde, une forêt vint en une nuit à son secours.",
+    "it": "Il Fosso di Helm è la gola delle Montagne Bianche dove Rohan trovò rifugio due volte: la prima il suo re morì assiderato in piedi, la seconda una foresta giunse nella notte in suo aiuto.",
+    "ja": "ヘルム峡谷は、ローハンの民が二度にわたって逃げ込んだ白の山脈の谷である。一度は王が立ったまま凍え死に、一度は一夜にして現れた森が救いの手となった。",
+    "ko": "헬름협곡은 로한이 두 번 피난처로 삼은 백색산맥의 골짜기로, 한 번은 왕이 선 채로 얼어 죽었고 한 번은 하룻밤 새 숲이 찾아와 도왔다.",
+    "pt": "O Abismo de Helm é a garganta nas Montanhas Brancas onde Rohan se refugiou duas vezes: numa, seu rei morreu congelado de pé; noutra, uma floresta veio em seu auxílio da noite para o dia.",
+    "ru": "Хельмова Падь — ущелье в Белых горах, где Рохан дважды искал спасения: в первый раз его король замёрз насмерть стоя, а во второй на помощь за одну ночь пришёл лес.",
+    "tr": "Miğfer Dibi, Rohan'ın iki kez sığındığı, Ak Dağlar'daki boğazdır; birinde kralı ayakta donarak öldü, birinde ise bir gecede gelen bir orman yardımına yetişti.",
+    "zh": "海尔姆深谷是白色山脉中的一道峡谷，洛汗人曾两度在此避难：一次，他们的国王站立着冻死；另一次，一座森林一夜之间赶来相助。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "White Mountains, in the west of Rohan",
+        "de": "Weißes Gebirge, im Westen Rohans",
+        "es": "Montañas Blancas, en el oeste de Rohan",
+        "fr": "Montagnes Blanches, ouest du Rohan",
+        "it": "Montagne Bianche, nell'ovest di Rohan",
+        "ja": "ローハン西部、白の山脈",
+        "ko": "로한 서부의 백색산맥",
+        "pt": "Montanhas Brancas, no oeste de Rohan",
+        "ru": "Белые горы, запад Рохана",
+        "tr": "Ak Dağlar, Rohan'ın batısı",
+        "zh": "白色山脉，洛汗西部"
+      },
+      "wiki": "rohan"
+    },
+    {
+      "label": "famousFor",
+      "wiki": "battleOfTheHornburg"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Named after Helm Hammerhand",
+        "de": "Benannt nach Helm Hammerhand",
+        "es": "Nombre tomado de Helm Manomartillo",
+        "fr": "Nommé d'après Helm Poing-de-Marteau",
+        "it": "Dal nome di Helm Mandimartello",
+        "ja": "槌手王ヘルムにちなむ名",
+        "ko": "망치손 헬름의 이름에서 유래",
+        "pt": "Homenagem a Helm Mão de Martelo",
+        "ru": "Названа в честь Хельма Молоторукого",
+        "tr": "Miğfer Tokmakel'in adı",
+        "zh": "得名于锤手海尔姆"
+      },
+      "wiki": "helmHammerhand"
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Gondor, which raised the Hornburg",
+        "de": "Gondor, Erbauer der Hornburg",
+        "es": "Gondor, que levantó Cuernavilla",
+        "fr": "Le Gondor, bâtisseur de Fort le Cor",
+        "it": "Gondor, che eresse il Trombatorrione",
+        "ja": "ゴンドール（角笛城を築く）",
+        "ko": "나팔산성을 세운 곤도르",
+        "pt": "Gondor, que ergueu o Forte da Trombeta",
+        "ru": "Гондор, построивший Хорнбург",
+        "tr": "Boruşehir'i inşa eden Gondor",
+        "zh": "刚铎（号角堡的建造者）"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Aglarond, \"glittering caves\"",
+        "de": "Aglarond, „Glitzernde Höhlen“",
+        "es": "Aglarond, \"cavernas centelleantes\"",
+        "fr": "Aglarond, « cavernes étincelantes »",
+        "it": "Aglarond, \"caverne scintillanti\"",
+        "ja": "アグラロンド（「燦光洞」）",
+        "ko": "아글라론드, \"찬란한 동굴\"",
+        "pt": "Aglarond, “cavernas cintilantes”",
+        "ru": "Агларонд, «блистающие пещеры»",
+        "tr": "Aglarond, \"pırıltılı mağaralar\"",
+        "zh": "阿格拉隆德，意为“晶辉洞”"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Cirion of Gondor grants the land to Eorl the Young, and the fort at the gorge passes to the Riders",
+        "de": "Cirion von Gondor überlässt Eorl dem Jungen das Land, und die Festung an der Klamm geht an die Reiter über",
+        "es": "Cirion de Gondor cede la tierra a Eorl el Joven y el fuerte de la garganta pasa a los Jinetes",
+        "fr": "Cirion du Gondor cède le pays à Eorl le Jeune, et le fort de la gorge passe aux Cavaliers",
+        "it": "Cirion di Gondor dona la terra a Eorl il Giovane, e il forte presso la gola passa ai Cavalieri",
+        "ja": "ゴンドールのキリオンが青年王エオルに国土を与え、峡谷の砦もローハンの乗手に引き継がれる",
+        "ko": "곤도르의 키리온이 청년왕 에오를에게 땅을 내주고, 협곡의 요새는 로한 기사들에게 넘어간다",
+        "pt": "Cirion de Gondor concede a terra a Eorl, o Jovem, e o forte da garganta passa aos Cavaleiros",
+        "ru": "Кирион из Гондора дарует эти земли Эорлу Юному, и крепость у ущелья переходит к всадникам",
+        "tr": "Gondorlu Cirion bu toprakları Genç Eorl'e verir, boğazdaki kale de Süvarilerin eline geçer",
+        "zh": "刚铎的奇瑞安将土地赠予年少的埃奥尔，峡谷的要塞也转归洛汗骑手"
+      }
+    },
+    {
+      "when": "TA 2758",
+      "text": {
+        "en": "Wulf invades with an army of Dunlendings and drives King Helm into the Hornburg",
+        "de": "Wulf fällt mit einem Heer von Dunländern ein und drängt König Helm in die Hornburg zurück",
+        "es": "Wulf lanza una invasión con un ejército de dunlendinos y empuja al rey Helm a Cuernavilla",
+        "fr": "Wulf envahit le pays avec une armée de Dunlendings et accule le roi Helm dans Fort le Cor",
+        "it": "Wulf invade Rohan con un esercito di Dunlandiani e costringe re Helm a rifugiarsi nel Trombatorrione",
+        "ja": "ウルフが褐色人の軍勢を率いて侵攻し、ヘルム王を角笛城に追い込む",
+        "ko": "울프가 던랜드인 군대를 이끌고 침공해 헬름 왕을 나팔산성으로 몰아넣는다",
+        "pt": "Wulf invade Rohan com um exército de terrapardenses e encurrala o Rei Helm no Forte da Trombeta",
+        "ru": "Вульф вторгается с войском дунландцев и вынуждает короля Хельма укрыться в Хорнбурге",
+        "tr": "Wulf, Dunlandlılardan oluşan bir orduyla ülkeyi istila eder, Kral Miğfer'i Boruşehir'e çekilmeye zorlar",
+        "zh": "伍尔夫率黑蛮地人大军入侵，将海尔姆王逼入号角堡"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "Helm goes out alone at night and freezes to death standing on Helm's Dike",
+        "de": "Helm zieht nachts allein hinaus und erfriert stehend auf Helms Deich",
+        "es": "Helm sale solo de noche y muere congelado, en pie sobre la Empalizada de Helm",
+        "fr": "Sorti seul dans la nuit, Helm meurt de froid, debout sur le Fossé de Helm",
+        "it": "Helm esce da solo di notte e muore assiderato, in piedi sulla Diga di Helm",
+        "ja": "ヘルムが夜に一人で打って出て、ヘルムの堤防の上で立ったまま凍死する",
+        "ko": "헬름이 밤에 홀로 나갔다가 헬름제방 위에 선 채로 얼어 죽는다",
+        "pt": "Helm sai sozinho à noite e morre congelado, de pé, no Dique de Helm",
+        "ru": "Хельм в одиночку выходит в ночь и замерзает насмерть, стоя на Хельмовом валу",
+        "tr": "Miğfer gece tek başına dışarı çıkar ve Miğfer Seddi'nin üzerinde ayakta donarak ölür",
+        "zh": "海尔姆深夜独自出堡，冻死在海尔姆护墙上，至死挺立"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Saruman's Orcs blow a hole in the Deeping Wall and pour into the gorge",
+        "de": "Sarumans Orks sprengen ein Loch in den Klammwall und strömen in die Schlucht",
+        "es": "Los orcos de Saruman abren una brecha en el Muro del Bajo con una explosión e irrumpen en la garganta",
+        "fr": "Les Orques de Saroumane font sauter un pan du Mur du Gouffre et déferlent dans la gorge",
+        "it": "Gli Orchi di Saruman aprono con un'esplosione una breccia nelle Mura Fossato e dilagano nella gola",
+        "ja": "サルマンのオークが峡谷の防壁を爆破して穴をあけ、谷になだれ込む",
+        "ko": "사루만의 오르크들이 협곡 성벽을 폭파해 구멍을 내고 협곡 안으로 쏟아져 들어온다",
+        "pt": "Com uma explosão, os orcs de Saruman abrem um rombo na Muralha do Abismo e invadem a garganta",
+        "ru": "Орки Сарумана взрывом пробивают брешь в стене Хельмовой Пади и врываются в ущелье",
+        "tr": "Saruman'ın orkları Dip Duvarı'nı patlatıp gedik açar ve boğaza akın eder",
+        "zh": "萨茹曼的奥克在深谷墙上炸开缺口，涌入峡谷"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden rides out at daybreak with Aragorn at his side while Helm's horn rings from the tower",
+        "de": "Théoden reitet bei Tagesanbruch mit Aragorn an seiner Seite aus, während Helms Horn vom Turm erschallt",
+        "es": "Théoden sale a caballo al alba con Aragorn a su lado mientras el cuerno de Helm resuena desde la torre",
+        "fr": "À l'aube, Théoden charge avec Aragorn à ses côtés, tandis que le cor de Helm retentit depuis la tour",
+        "it": "All'alba Théoden esce alla carica con Aragorn al fianco, mentre dalla torre risuona il corno di Helm",
+        "ja": "塔からヘルムの角笛が鳴り響くなか、セオデンがアラゴルンと並んで夜明けに出撃する",
+        "ko": "탑에서 헬름의 뿔나팔이 울리는 가운데 세오덴이 새벽에 아라고른과 나란히 출격한다",
+        "pt": "Théoden sai a cavalo ao raiar do dia com Aragorn a seu lado, enquanto a trombeta de Helm ressoa da torre",
+        "ru": "На рассвете Теоден выезжает на врага бок о бок с Арагорном, а с башни гремит рог Хельма",
+        "tr": "Gün ağarırken Théoden, yanında Aragorn'la hücuma çıkar; Miğfer'in borusu kuleden çınlar",
+        "zh": "希奥顿在破晓时分策马出击，阿拉贡与他并肩，海尔姆的号角声从塔楼上响起"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Saruman's Orcs flee into the forest of Huorns that came overnight, and not one is seen again",
+        "de": "Sarumans Orks fliehen in den Wald der Huorns, der über Nacht kam, und keiner wird je wieder gesehen",
+        "es": "Los orcos de Saruman huyen al bosque de ucornos llegado en la noche, y no se vuelve a ver a ninguno",
+        "fr": "Les Orques de Saroumane fuient dans la forêt de Huorns venue pendant la nuit ; aucun ne reparaît",
+        "it": "Gli Orchi di Saruman fuggono nella foresta di Ucorni giunta nella notte, e nessuno viene più rivisto",
+        "ja": "サルマンのオークが一夜のうちに現れたフオルンの森へ逃げ込み、一人残らず姿を消す",
+        "ko": "사루만의 오르크들이 밤새 나타난 후오른 숲으로 달아나고, 다시는 하나도 보이지 않는다",
+        "pt": "Os orcs de Saruman fogem para a floresta de Huorns surgida durante a noite, e nenhum volta a ser visto",
+        "ru": "Орки Сарумана бегут в лес хуорнов, пришедший за ночь, и больше ни одного из них никто не видит",
+        "tr": "Saruman'ın orkları, bir gecede gelen Huorn ormanına kaçar ve hiçbiri bir daha görülmez",
+        "zh": "萨茹曼的奥克逃进一夜之间到来的胡奥恩森林，从此无一再现踪影"
+      }
+    },
+    {
+      "text": {
+        "en": "Gimli leads Dwarves from Erebor to the gorge and becomes Lord of the Glittering Caves",
+        "de": "Gimli führt Zwerge aus Erebor zur Klamm und wird Herr der Glitzernden Höhlen",
+        "es": "Gimli lleva enanos de Erebor a la garganta y se convierte en Señor de las Cavernas Centelleantes",
+        "fr": "Gimli mène des Nains d'Erebor à la gorge et devient Seigneur des Cavernes Étincelantes",
+        "it": "Gimli guida alcuni Nani da Erebor alla gola e diventa Signore delle Caverne Scintillanti",
+        "ja": "ギムリがエレボールのドワーフを率いて峡谷に移り、燦光洞の領主となる",
+        "ko": "김리가 에레보르의 난쟁이들을 이끌고 협곡으로 와 찬란한 동굴의 영주가 된다",
+        "pt": "Gimli leva anões de Erebor para a garganta e se torna Senhor das Cavernas Cintilantes",
+        "ru": "Гимли приводит в ущелье гномов из Эребора и становится Владыкой Блистающих пещер",
+        "tr": "Gimli, Erebor'dan cüceleri boğaza getirir ve Pırıltılı Mağaralar'ın Efendisi olur",
+        "zh": "吉姆利率领埃瑞博的矮人来到峡谷，成为晶辉洞领主"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gimli",
+      "occasion": {
+        "en": "to Legolas on the Deeping Wall, before the battle",
+        "de": "zu Legolas auf dem Klammwall, vor der Schlacht",
+        "es": "a Legolas en el Muro del Bajo, antes de la batalla",
+        "fr": "à Legolas, sur le Mur du Gouffre, avant la bataille",
+        "it": "a Legolas, sulle Mura Fossato, prima della battaglia",
+        "ja": "合戦を前に、峡谷の防壁の上でレゴラスに",
+        "ko": "전투를 앞두고 협곡 성벽 위에서 레골라스에게",
+        "pt": "a Legolas, na Muralha do Abismo, antes da batalha",
+        "ru": "Леголасу на стене Хельмовой Пади, перед битвой",
+        "tr": "Legolas'a, Dip Duvarı'nın üzerinde, savaştan önce",
+        "zh": "战斗开始前，在深谷墙上对莱戈拉斯说"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](theoden/1.jpg)
+![El rey Théoden contempla las llanuras de Rohan (película)](theoden/1.jpg)
 
 > *"¡Una mañana sombría, y un día feliz, y un ocaso de oro!"*
 >> \- Théoden, a Merry en los Campos del Pelennor, en El retorno del Rey

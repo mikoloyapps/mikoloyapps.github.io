@@ -1,4 +1,4 @@
-![](sonsOfFeanor/2.jpg)
+![Die sieben Söhne Feanors zu Pferd auf einer grasbewachsenen Ebene](sonsOfFeanor/2.jpg)
 
 <53>Die sieben **Söhne Feanors**, des großen Königs der Noldor, führten ihr Volk aus Valinor heraus, um über Königreiche im Nordosten Beleriands zu herrschen:
 

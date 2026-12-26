@@ -1,4 +1,4 @@
-![](sonsOfFeanor/2.jpg)
+![The seven Sons of Fëanor on horseback on a grassy plain](sonsOfFeanor/2.jpg)
 
 <53>The seven **Sons of Fëanor**, the great Ñoldorin King, led their people from Valinor to rule over kingdoms in the Northeast of Beleriand:
 

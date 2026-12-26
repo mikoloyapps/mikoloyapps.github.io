@@ -1,4 +1,4 @@
-![](turinTurambar/5.jpg)
+![Túrin lies senseless beside the dying Glaurung as Níniel looks on](turinTurambar/5.jpg)
 
 > *"Master of doom by doom mastered!"*
 >> \- Niënor, to the unconscious Túrin, in The Silmarillion
@@ -14,7 +14,7 @@
 
 <53>Túrin was born in FA 464 in Dor-lómin, a cold northern land ruled by his father Húrin. From his mother Morwen he had his dark hair, his pride and his silence. His small sister Urwen was the merry one, and everyone called her Lalaith, which means laughter. A plague sent from Angband, Morgoth's fortress, killed her when she was three. Túrin caught it too, and recovered in a house where the name Lalaith was no longer to be spoken.
 
-![](turinTurambar/2.jpg)
+![Húrin in the stone chair on Thangorodrim, captive of Morgoth](turinTurambar/2.jpg)
 
 #### Húrin in the stone chair on Thangorodrim
 

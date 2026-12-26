@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai scale the Deeping Wall on ladders during the night assault (film)](battleOfTheHornburg/1.jpg)
 
 > *"Yet dawn is ever the hope of men."*
 >> \- Aragorn, to Gamling during the battle, in The Two Towers

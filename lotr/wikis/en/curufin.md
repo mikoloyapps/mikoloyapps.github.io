@@ -1,4 +1,4 @@
-![](curufin/1.jpg)
+![Curufin the Crafty, fifth son of Fëanor, in silver armour](curufin/1.jpg)
 
 <53>**Curufin**, also called **Curufin the Crafty**, was a Ñoldorin prince and the fifth of the seven Sons of Fëanor and Nerdanel. Curufin was the father of Celebrimbor, master Jewel-smith of Eregion who would later forge the three Elvish Rings of Power.
 

@@ -1,4 +1,4 @@
-![](numenor/1.jpg)
+![La capitale di Númenor vista dall'alto (serie)](numenor/1.jpg)
 
 > *"guardiamo verso Númenor che fu, e più oltre verso la Casa degli Elfi che è"*
 >> \- Faramir, a Frodo e Sam a Henneth Annûn, in Le due torri

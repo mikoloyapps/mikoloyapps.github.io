@@ -1,4 +1,4 @@
-![](thorinII/1.jpg)
+![Thorin Écu-de-Chêne en manteau à col de fourrure sous la neige battante (film)](thorinII/1.jpg)
 
 > *« Si nous étions plus nombreux à préférer la nourriture, la bonne humeur et les chansons à l'or entassé, le monde serait plus joyeux. Mais, triste ou joyeux, je dois maintenant le quitter. Adieu. »*
 >> \- *Le Hobbit*, Le Voyage de retour
@@ -48,7 +48,7 @@
 
 ---
 
-![](thorinII/6.jpg)
+![Thorin tient contre sa poitrine une pierre dorée et rayonnante](thorinII/6.jpg)
 
 <53>Thorin était vif d'esprit, fier, brave, intelligent, vindicatif et un brin têtu. Il était raffiné et noble, mais avait tendance à traiter ses alliés en égaux. Beaucoup le respectaient dans toute la Terre du Milieu.
 

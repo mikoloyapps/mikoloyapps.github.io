@@ -1,0 +1,232 @@
+{
+  "sentence": {
+    "en": "Made for the king of Gondolin and lost when his city fell, Glamdring turned up in a trolls' cave over six thousand years later, and Gandalf raised it against a Balrog.",
+    "de": "Für den König von Gondolin geschmiedet und beim Fall seiner Stadt verschollen, tauchte Glamdring über sechstausend Jahre später in einer Trollhöhle auf, und Gandalf erhob es gegen einen Balrog.",
+    "es": "Forjada para el rey de Gondolin y perdida al caer su ciudad, Glamdring apareció en una cueva de trolls más de seis mil años después, y Gandalf la alzó contra un Balrog.",
+    "fr": "Forgée pour le roi de Gondolin et perdue à la chute de sa cité, Glamdring reparut plus de six mille ans après dans une caverne de Trolls, et Gandalf la brandit contre un Balrog.",
+    "it": "Forgiata per il Re di Gondolin e perduta alla caduta della città, Glamdring riapparve oltre seimila anni dopo in una caverna di Troll, e Gandalf la levò contro un Balrog.",
+    "ja": "ゴンドリンの王のために鍛えられ、都の陥落とともに失われたグラムドリング。六千年以上のちにトロルの洞穴で見つかり、ガンダルフがバルログに向けて振りかざした。",
+    "ko": "곤돌린의 왕을 위해 만들어져 도시의 함락과 함께 사라진 글람드링은 6천여 년 뒤 트롤의 동굴에서 발견되었고, 간달프는 이 검을 들고 발로그에 맞섰다.",
+    "pt": "Feita para o rei de Gondolin e perdida na queda da cidade, Glamdring reapareceu numa caverna de trolls mais de seis mil anos depois, e Gandalf a ergueu contra um Balrog.",
+    "ru": "Выкованный для короля Гондолина и пропавший с гибелью города, Гламдринг спустя шесть с лишним тысяч лет нашёлся в пещере троллей, и Гэндальф поднял его против балрога.",
+    "tr": "Gondolin Kralı için dövülen, şehir düşünce kaybolan Glamdring, altı bin yılı aşkın bir süre sonra trollerin mağarasında ortaya çıktı ve Gandalf onu bir Balrog'a karşı kaldırdı.",
+    "zh": "格拉姆德凛为刚多林国王而铸，城破时失落，六千多年后在食人妖的洞穴中重现，又由甘道夫举起，迎战炎魔。"
+  },
+  "facts": [
+    {
+      "label": "bearers",
+      "text": {
+        "en": "King Turgon, then Gandalf",
+        "de": "König Turgon, dann Gandalf",
+        "es": "El rey Turgon, después Gandalf",
+        "fr": "Le roi Turgon, puis Gandalf",
+        "it": "Re Turgon, poi Gandalf",
+        "ja": "トゥアゴン王、のちにガンダルフ",
+        "ko": "투르곤 왕, 이후 간달프",
+        "pt": "Rei Turgon, depois Gandalf",
+        "ru": "Король Тургон, затем Гэндальф",
+        "tr": "Kral Turgon, ardından Gandalf",
+        "zh": "图尔巩王，后为甘道夫"
+      },
+      "wiki": "gandalf"
+    },
+    {
+      "label": "madeBy",
+      "text": {
+        "en": "The Elven-smiths of Gondolin",
+        "de": "Die Elbenschmiede von Gondolin",
+        "es": "Los herreros elfos de Gondolin",
+        "fr": "Les forgerons elfes de Gondolin",
+        "it": "Fabbri elfici di Gondolin",
+        "ja": "ゴンドリンのエルフの金銀細工師",
+        "ko": "곤돌린의 요정 장인",
+        "pt": "Ferreiros élficos de Gondolin",
+        "ru": "Эльфийские кузнецы Гондолина",
+        "tr": "Gondolin'in Elf Demircileri",
+        "zh": "刚多林的精灵工匠"
+      },
+      "wiki": "gondolin"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Foe-hammer; Beater to the goblins",
+        "de": "Feindhammer; bei den Orks Schläger",
+        "es": "Martillo de Enemigos, Demoledora",
+        "fr": "Marteau à Ennemis ; Cogneuse (Gobelins)",
+        "it": "Battinemici; Battitrice per i Goblin",
+        "ja": "敵くだき、なぐり丸（ゴブリンの呼び名）",
+        "ko": "적을 치는 망치, 두들기개(고블린)",
+        "pt": "Martelo do Inimigo; Batedora (goblins)",
+        "ru": "Молотящий врагов; у гоблинов — Колотун",
+        "tr": "Düşmantokmağı; goblinlere göre Döven",
+        "zh": "克敌之锤；半兽人称之为“打剑”"
+      }
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Shines when Orcs are near",
+        "de": "Leuchtet, wenn Orks in der Nähe sind",
+        "es": "Brilla cuando hay orcos cerca",
+        "fr": "Brille quand des Orques sont proches",
+        "it": "Brilla quando gli Orchi sono vicini",
+        "ja": "オークが近づくと光る",
+        "ko": "오르크가 가까이 오면 빛남",
+        "pt": "Brilha quando há orcs por perto",
+        "ru": "Светится, когда рядом орки",
+        "tr": "Orklar yakındayken parlar",
+        "zh": "奥克靠近时会发光"
+      },
+      "wiki": "orcs"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Shattering the Balrog's sword in Moria",
+        "de": "Zerschlagen des Balrogschwerts in Moria",
+        "es": "Quebrar la espada del Balrog en Moria",
+        "fr": "Bris de l'épée du Balrog dans la Moria",
+        "it": "La spada del Balrog spezzata a Moria",
+        "ja": "モリアでバルログの剣を砕いたこと",
+        "ko": "모리아에서 발로그의 검을 부숨",
+        "pt": "Estilhaçar a espada do Balrog em Moria",
+        "ru": "Разбил меч балрога в Мории",
+        "tr": "Moria'da Balrog'un kılıcını kırması",
+        "zh": "在墨瑞亚击碎炎魔之剑"
+      },
+      "wiki": "durinsBane"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The smiths of Gondolin forge Glamdring and its companion Orcrist for the war against the Orcs",
+        "de": "Die Schmiede von Gondolin fertigen Glamdring und sein Gegenstück Orcrist für den Krieg gegen die Orks",
+        "es": "Los herreros de Gondolin forjan Glamdring y su compañera Orcrist para la guerra contra los Orcos",
+        "fr": "Les forgerons de Gondolin façonnent Glamdring et sa compagne Orcrist pour la guerre contre les Orques",
+        "it": "I fabbri di Gondolin forgiano Glamdring e la compagna Orcrist per la guerra contro gli Orchi",
+        "ja": "ゴンドリンの鍛冶たちが、オークとの戦いのために、グラムドリングと対の剣オルクリストを鍛える",
+        "ko": "곤돌린의 장인들이 오르크와의 전쟁에 쓸 글람드링과 그 짝 오르크리스트를 벼린다",
+        "pt": "Os ferreiros de Gondolin forjam Glamdring e sua companheira Orcrist para a guerra contra os orcs",
+        "ru": "Кузнецы Гондолина куют Гламдринг и парный ему Оркрист для войны с орками",
+        "tr": "Gondolin'in demircileri, orklara karşı savaş için Glamdring'i ve eşi Orcrist'i döver",
+        "zh": "刚多林的工匠为对抗奥克的战争铸造格拉姆德凛及与它相配的奥克锐斯特"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Morgoth's army destroys Gondolin, King Turgon dies and all trace of his sword is lost",
+        "de": "Morgoths Heer zerstört Gondolin, König Turgon fällt, und von seinem Schwert verliert sich jede Spur",
+        "es": "El ejército de Morgoth destruye Gondolin, el rey Turgon muere y se pierde todo rastro de su espada",
+        "fr": "L'armée de Morgoth détruit Gondolin, le roi Turgon périt et l'on perd toute trace de son épée",
+        "it": "L'esercito di Morgoth distrugge Gondolin, re Turgon muore e della sua spada si perde ogni traccia",
+        "ja": "モルゴスの軍勢がゴンドリンを滅ぼし、トゥアゴン王は命を落として、その剣も行方知れずとなる",
+        "ko": "모르고스의 군대가 곤돌린을 무너뜨리고, 투르곤 왕이 죽으며 그의 검도 자취를 감춘다",
+        "pt": "O exército de Morgoth destrói Gondolin, o Rei Turgon morre e perde-se todo vestígio de sua espada",
+        "ru": "Войско Моргота разрушает Гондолин, король Тургон гибнет, и след его меча теряется",
+        "tr": "Morgoth'un ordusu Gondolin'i yerle bir eder, Kral Turgon ölür ve kılıcının izi tümüyle kaybolur",
+        "zh": "魔苟斯的大军摧毁刚多林，图尔巩王战死，他的佩剑从此下落不明"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gandalf finds Glamdring in the cave of three trolls, and Thorin takes Orcrist",
+        "de": "Gandalf findet Glamdring in der Höhle dreier Trolle, und Thorin nimmt Orcrist an sich",
+        "es": "Gandalf encuentra Glamdring en la cueva de tres trolls, y Thorin se queda con Orcrist",
+        "fr": "Gandalf trouve Glamdring dans la caverne de trois Trolls, et Thorin prend Orcrist",
+        "it": "Gandalf trova Glamdring nella caverna di tre Troll e Thorin prende Orcrist",
+        "ja": "ガンダルフが三人のトロルの洞穴でグラムドリングを見つけ、トーリンはオルクリストを取る",
+        "ko": "간달프가 세 트롤의 동굴에서 글람드링을 발견하고, 소린은 오르크리스트를 갖는다",
+        "pt": "Gandalf encontra Glamdring na caverna de três trolls, e Thorin fica com Orcrist",
+        "ru": "Гэндальф находит Гламдринг в пещере трёх троллей, а Торин берёт себе Оркрист",
+        "tr": "Gandalf üç trolün mağarasında Glamdring'i bulur, Orcrist'i ise Thorin alır",
+        "zh": "甘道夫在三个食人妖的洞穴中找到格拉姆德凛，梭林则取走奥克锐斯特"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Elrond reads the runes in Rivendell and tells Gandalf which king once wore the sword",
+        "de": "Elrond liest in Bruchtal die Runen und sagt Gandalf, welcher König das Schwert einst trug",
+        "es": "Elrond lee las runas en Rivendel y revela a Gandalf qué rey ciñó antaño la espada",
+        "fr": "À Fondcombe, Elrond déchiffre les runes et révèle à Gandalf quel roi portait jadis l'épée",
+        "it": "A Gran Burrone Elrond legge le rune e rivela a Gandalf quale re portò un tempo la spada",
+        "ja": "エルロンドが裂け谷でルーン文字を読み、かつてこの剣を帯びた王の名をガンダルフに教える",
+        "ko": "엘론드가 깊은골에서 룬 문자를 읽고 간달프에게 어느 왕이 찼던 검인지 알려 준다",
+        "pt": "Elrond lê as runas em Valfenda e conta a Gandalf que rei outrora portou a espada",
+        "ru": "В Ривенделле Элронд читает руны и рассказывает Гэндальфу, какой король некогда носил этот меч",
+        "tr": "Elrond Ayrıkvadi'de rünleri okur ve Gandalf'a kılıcı bir zamanlar hangi kralın kuşandığını söyler",
+        "zh": "埃尔隆德在幽谷读出剑上的如尼文，告诉甘道夫此剑曾是哪位国王的佩剑"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gandalf kills the Great Goblin with Glamdring and frees Bilbo and the Dwarves",
+        "de": "Gandalf erschlägt mit Glamdring den Großork und befreit Bilbo und die Zwerge",
+        "es": "Gandalf mata al Gran Trasgo con Glamdring y libera a Bilbo y a los enanos",
+        "fr": "Gandalf tue le Grand Gobelin avec Glamdring et délivre Bilbon et les Nains",
+        "it": "Gandalf uccide il Grande Goblin con Glamdring e libera Bilbo e i Nani",
+        "ja": "ガンダルフがグラムドリングで大ゴブリンを討ち、ビルボとドワーフたちを救い出す",
+        "ko": "간달프가 글람드링으로 고블린 대왕을 죽이고 빌보와 난쟁이들을 구해 낸다",
+        "pt": "Gandalf mata o Grande Goblin com Glamdring e liberta Bilbo e os anões",
+        "ru": "Гэндальф убивает Гламдрингом Верховного гоблина и освобождает Бильбо и гномов",
+        "tr": "Gandalf Büyük Goblin'i Glamdring'le öldürür, Bilbo'yu ve cüceleri kurtarır",
+        "zh": "甘道夫用格拉姆德凛斩杀大半兽人，救出比尔博和众矮人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Glamdring breaks the Balrog's sword of flame on the Bridge of Khazad-dûm",
+        "de": "Glamdring zerschlägt auf der Brücke von Khazad-dûm das Flammenschwert des Balrogs",
+        "es": "Glamdring quiebra la espada llameante del Balrog en el Puente de Khazad-dûm",
+        "fr": "Glamdring brise l'épée de flammes du Balrog sur le Pont de Khazad-dûm",
+        "it": "Glamdring spezza la spada fiammeggiante del Balrog sul Ponte di Khazad-dûm",
+        "ja": "カザド＝ドゥムの橋で、グラムドリングがバルログの炎の剣を砕く",
+        "ko": "글람드링이 크하잣둠의 다리에서 발로그의 불타는 검을 부러뜨린다",
+        "pt": "Glamdring parte a espada de fogo do Balrog na Ponte de Khazad-dûm",
+        "ru": "Гламдринг разбивает огненный меч балрога на мосту Кхазад-дума",
+        "tr": "Glamdring, Khazad-dûm Köprüsü'nde Balrog'un alevden kılıcını kırar",
+        "zh": "格拉姆德凛在卡扎督姆桥上击碎炎魔的火焰之剑"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf gives up Glamdring at the doors of Théoden's hall but keeps his staff",
+        "de": "Vor den Toren von Théodens Halle gibt Gandalf Glamdring ab, behält aber seinen Stab",
+        "es": "Ante las puertas del palacio de Théoden, Gandalf entrega Glamdring, pero conserva la vara",
+        "fr": "Gandalf dépose Glamdring aux portes de la salle de Théoden, mais garde son bâton",
+        "it": "Gandalf consegna Glamdring alle porte del palazzo di Théoden, ma tiene con sé il bastone",
+        "ja": "ガンダルフがセオデンの館の扉口でグラムドリングを預けるが、杖は手放さない",
+        "ko": "간달프가 세오덴의 궁전 문 앞에서 글람드링을 맡기지만 지팡이는 내놓지 않는다",
+        "pt": "Gandalf entrega Glamdring às portas do palácio de Théoden, mas conserva o cajado",
+        "ru": "Гэндальф оставляет Гламдринг у дверей чертога Теодена, но с посохом не расстаётся",
+        "tr": "Gandalf, Théoden'in salonunun kapısında Glamdring'i teslim eder ama asasını bırakmaz",
+        "zh": "甘道夫在希奥顿的宫殿门前交出格拉姆德凛，却留下了手杖"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "elrond",
+      "occasion": {
+        "en": "to Gandalf in Rivendell, after reading the runes on the sword",
+        "de": "zu Gandalf in Bruchtal, nach dem Lesen der Runen auf dem Schwert",
+        "es": "a Gandalf en Rivendel, tras leer las runas de la espada",
+        "fr": "à Gandalf, à Fondcombe, après avoir lu les runes de l'épée",
+        "it": "a Gandalf, a Gran Burrone, dopo aver letto le rune sulla spada",
+        "ja": "裂け谷で剣のルーン文字を読み解いたのち、ガンダルフに",
+        "ko": "깊은골에서 검의 룬 문자를 읽은 뒤 간달프에게",
+        "pt": "a Gandalf, em Valfenda, depois de ler as runas da espada",
+        "ru": "Гэндальфу в Ривенделле, прочитав руны на мече",
+        "tr": "Ayrıkvadi'de Gandalf'a, kılıcın üzerindeki rünleri okuduktan sonra",
+        "zh": "在幽谷读过剑上的如尼文后，对甘道夫"
+      }
+    }
+  ]
+}

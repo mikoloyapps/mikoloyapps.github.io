@@ -1,4 +1,4 @@
-![](cirithUngol/1.jpg)
+![The Tower of Cirith Ungol among the Mountains of Shadow (film)](cirithUngol/1.jpg)
 
 > *"Its name was Cirith Ungol, a name of dreadful rumour."*
 >> \- The narrator, on the pass Gollum offers to Frodo, in The Two Towers

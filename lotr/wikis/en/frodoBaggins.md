@@ -1,4 +1,4 @@
-![](frodoBaggins/1.jpg)
+![The One Ring falls onto Frodo's finger at The Prancing Pony (film)](frodoBaggins/1.jpg)
 
 > *"I will take the Ring, though I do not know the way."*
 >> \- Frodo, at the Council of Elrond

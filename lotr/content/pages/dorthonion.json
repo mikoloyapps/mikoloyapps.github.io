@@ -1,0 +1,180 @@
+{
+  "sentence": {
+    "en": "Dorthonion was a highland of great pine forests north of Beleriand, until Morgoth overran it and it became Taur-nu-Fuin, the Forest under Night.",
+    "de": "Dorthonion war ein Hochland mit weiten Kiefernwäldern nördlich von Beleriand, bis Morgoth es überrannte und es zu Taur-nu-Fuin wurde, dem Wald unter der Nacht.",
+    "es": "Dorthonion era una tierra alta de grandes pinares al norte de Beleriand, hasta que Morgoth la invadió y se convirtió en Taur-nu-Fuin, el Bosque bajo la Noche.",
+    "fr": "Hautes terres couvertes de grandes pinèdes au nord du Beleriand, le Dorthonion fut envahi par Morgoth et devint Taur-nu-Fuin, la Forêt sous la Nuit.",
+    "it": "Il Dorthonion era un altopiano di grandi pinete a nord del Beleriand, finché Morgoth non lo invase e divenne Taur-nu-Fuin, la Foresta sotto la Notte.",
+    "ja": "ドルソニオンは、ベレリアンドの北に広がる大いなる松林の高地であったが、やがてモルゴスに攻め落とされ、タウア＝ヌ＝フイン、すなわち夜闇の森と化した。",
+    "ko": "도르소니온은 벨레리안드 북쪽에 펼쳐진 울창한 소나무숲 고원이었으나, 모르고스에게 짓밟힌 뒤 타우르누푸인, 곧 밤그늘의 숲이 되었다.",
+    "pt": "Dorthonion era um planalto de vastos pinheirais ao norte de Beleriand, até que Morgoth o tomou e ele se tornou Taur-nu-Fuin, a Floresta sob a Noite.",
+    "ru": "Дортонион — нагорье с бескрайними сосновыми лесами к северу от Белерианда; когда его захватил Моргот, оно превратилось в Таур-ну-Фуин, Лес под Покровом Ночи.",
+    "tr": "Dorthonion, Beleriand'ın kuzeyinde büyük çam ormanlarıyla kaplı bir yaylaydı; ta ki Morgoth burayı ele geçirip Taur-nu-Fuin'e, Gece Altındaki Orman'a dönüştürene dek.",
+    "zh": "多松尼安是贝烈瑞安德以北一片松林莽莽的高地，后来魔苟斯大举侵占，这里便成了陶尔-努-浮阴，即“暗夜笼罩的森林”。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Highlands just north of Beleriand",
+        "de": "Hochland gleich nördlich von Beleriand",
+        "es": "Tierras altas al norte de Beleriand",
+        "fr": "Hautes terres au nord du Beleriand",
+        "it": "Altopiano appena a nord del Beleriand",
+        "ja": "ベレリアンドのすぐ北に広がる高地",
+        "ko": "벨레리안드 바로 북쪽의 고원",
+        "pt": "Terras altas logo ao norte de Beleriand",
+        "ru": "Нагорье сразу к северу от Белерианда",
+        "tr": "Beleriand'ın hemen kuzeyindeki yaylalar",
+        "zh": "紧邻贝烈瑞安德北面的高地"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Angrod and his brother Aegnor",
+        "de": "Angrod und sein Bruder Aegnor",
+        "es": "Angrod y su hermano Aegnor",
+        "fr": "Angrod et son frère Aegnor",
+        "it": "Angrod e suo fratello Aegnor",
+        "ja": "アングロドと弟アイグノール",
+        "ko": "앙그로드와 동생 아에그노르",
+        "pt": "Angrod e seu irmão Aegnor",
+        "ru": "Ангрод и его брат Аэгнор",
+        "tr": "Angrod ve kardeşi Aegnor",
+        "zh": "安格罗德与弟弟艾格诺尔"
+      },
+      "wiki": "angrod"
+    },
+    {
+      "label": "fell",
+      "when": "FA 455"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Taur-nu-Fuin, the Forest under Night",
+        "de": "Taur-nu-Fuin, der Wald unter der Nacht",
+        "es": "Taur-nu-Fuin, el Bosque bajo la Noche",
+        "fr": "Taur-nu-Fuin, la Forêt sous la Nuit",
+        "it": "Taur-nu-Fuin, la Foresta sotto la Notte",
+        "ja": "タウア＝ヌ＝フイン、夜闇の森",
+        "ko": "타우르누푸인(밤그늘의 숲)",
+        "pt": "Taur-nu-Fuin, a Floresta sob a Noite",
+        "ru": "Таур-ну-Фуин, Лес под Покровом Ночи",
+        "tr": "Taur-nu-Fuin, Gece Altındaki Orman",
+        "zh": "陶尔-努-浮阴，暗夜笼罩的森林"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Destroyed, save for the isle Tol Fuin",
+        "de": "Zerstört bis auf die Insel Tol Fuin",
+        "es": "Destruida, salvo la isla de Tol Fuin",
+        "fr": "Détruit, hormis l’île de Tol Fuin",
+        "it": "Distrutto, salvo l'isola di Tol Fuin",
+        "ja": "トル・フインの島を残して消滅",
+        "ko": "톨 푸인섬만 남기고 파괴됨",
+        "pt": "Destruído, exceto a ilha de Tol Fuin",
+        "ru": "Уничтожен, уцелел лишь остров Тол Фуин",
+        "tr": "Tol Fuin adası dışında yok oldu",
+        "zh": "毁灭，仅余托尔浮阴岛"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Angrod and Aegnor, sons of Finarfin, rule the pine-clad highlands of Dorthonion",
+        "de": "Angrod und Aegnor, Finarfins Söhne, herrschen über das kiefernbestandene Hochland von Dorthonion",
+        "es": "Angrod y Aegnor, hijos de Finarfin, gobiernan Dorthonion, tierra alta cubierta de pinos",
+        "fr": "Angrod et Aegnor, fils de Finarfin, règnent sur les hautes terres du Dorthonion, couvertes de pins",
+        "it": "Angrod e Aegnor, figli di Finarfin, governano gli altopiani del Dorthonion, coperti di pini",
+        "ja": "フィナルフィンの息子アングロドとアイグノールが、松に覆われたドルソニオンの高地を治める",
+        "ko": "피나르핀의 아들 앙그로드와 아에그노르가 소나무 우거진 고원 도르소니온을 다스린다",
+        "pt": "Angrod e Aegnor, filhos de Finarfin, governam o planalto de Dorthonion, coberto de pinheiros",
+        "ru": "Ангрод и Аэгнор, сыновья Финарфина, правят поросшим соснами нагорьем Дортонион",
+        "tr": "Finarfin'in oğulları Angrod ve Aegnor, çamlarla kaplı Dorthonion yaylalarını yönetir",
+        "zh": "菲纳芬之子安格罗德与艾格诺尔统治松林覆盖的多松尼安高地"
+      }
+    },
+    {
+      "text": {
+        "en": "Boromir of the House of Bëor receives Ladros, the northeastern slopes of Dorthonion, as a fief",
+        "de": "Boromir aus dem Haus Beors erhält Ladros, die Nordosthänge Dorthonions, zum Lehen",
+        "es": "Boromir, de la Casa de Bëor, recibe en feudo Ladros, las laderas del nordeste de Dorthonion",
+        "fr": "Boromir, de la Maison de Bëor, reçoit en fief le Ladros, sur les pentes nord-est du Dorthonion",
+        "it": "Boromir della Casa di Bëor riceve in feudo il Ladros, le pendici nordorientali del Dorthonion",
+        "ja": "ベオル家のボロミアが、ドルソニオンの北東斜面にあたるラドロスを封土として授かる",
+        "ko": "베오르 가문의 보로미르가 도르소니온 북동쪽 비탈 라드로스를 영지로 받는다",
+        "pt": "Boromir, da Casa de Bëor, recebe como feudo Ladros, as encostas a nordeste de Dorthonion",
+        "ru": "Боромир из Дома Беора получает в ленное владение Ладрос — северо-восточные склоны Дортониона",
+        "tr": "Bëor Hanedanı'ndan Boromir, Dorthonion'un kuzeydoğu yamaçları olan Ladros'u tımar olarak alır",
+        "zh": "贝奥家族的波洛米尔获封拉德洛斯，即多松尼安东北部的山坡地带"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Morgoth overruns Dorthonion in the Dagor Bragollach, and it becomes Taur-nu-Fuin",
+        "de": "Morgoth überrennt Dorthonion in der Dagor Bragollach, und es wird zu Taur-nu-Fuin",
+        "es": "Morgoth invade Dorthonion en la Dagor Bragollach, y la región se convierte en Taur-nu-Fuin",
+        "fr": "Morgoth envahit le Dorthonion lors de la Dagor Bragollach, et le pays devient Taur-nu-Fuin",
+        "it": "Morgoth invade il Dorthonion nella Dagor Bragollach, e l'altopiano diventa Taur-nu-Fuin",
+        "ja": "ダゴール・ブラゴルラハでモルゴスがドルソニオンを制圧し、この地はタウア＝ヌ＝フインとなる",
+        "ko": "모르고스가 다고르 브라골라크에서 도르소니온을 휩쓸고, 그 땅은 타우르누푸인이 된다",
+        "pt": "Morgoth toma Dorthonion na Dagor Bragollach, e a região se transforma em Taur-nu-Fuin",
+        "ru": "Моргот захватывает Дортонион в Дагор Браголлах, и край превращается в Таур-ну-Фуин",
+        "tr": "Morgoth, Dagor Bragollach'ta Dorthonion'u istila eder ve burası Taur-nu-Fuin'e dönüşür",
+        "zh": "魔苟斯在达戈·布拉戈拉赫中攻占多松尼安，此地沦为陶尔-努-浮阴"
+      }
+    },
+    {
+      "when": "FA 460",
+      "text": {
+        "en": "Orcs sent by Sauron slay Barahir and his outlaws at Tarn Aeluin; only his son Beren survives",
+        "de": "Von Sauron gesandte Orks töten Barahir und seine Geächteten am Tarn Aeluin; nur sein Sohn Beren überlebt",
+        "es": "Orcos de Sauron matan a Barahir y a sus proscritos en Tarn Aeluin; solo sobrevive su hijo Beren",
+        "fr": "Des Orques envoyés par Sauron tuent Barahir et ses proscrits à Tarn Aeluin ; seul son fils Beren survit",
+        "it": "Orchi inviati da Sauron uccidono Barahir e i suoi fuorilegge a Tarn Aeluin; si salva solo il figlio Beren",
+        "ja": "サウロンの放ったオークがタルン・アイルインでバラヒアと仲間の無法者を殺し、息子ベレンだけが生き残る",
+        "ko": "사우론이 보낸 오르크가 아엘루인 호수에서 바라히르와 무법자들을 죽이고, 아들 베렌만 살아남는다",
+        "pt": "Orcs enviados por Sauron matam Barahir e seus proscritos em Tarn Aeluin; só seu filho Beren sobrevive",
+        "ru": "Посланные Сауроном орки убивают Барахира и его изгоев у Тарн Аэлуин; выживает лишь его сын Берен",
+        "tr": "Sauron'un yolladığı orklar Tarn Aeluin'de Barahir'i ve kaçak yoldaşlarını öldürür; yalnız oğlu Beren kurtulur",
+        "zh": "索隆派出的奥克在艾露因湖畔杀害巴拉希尔及其亡命同伴，唯有其子贝伦幸存"
+      }
+    },
+    {
+      "text": {
+        "en": "Beren leaves the wilderness of Dorthonion for Doriath, where he meets Lúthien",
+        "de": "Beren verlässt die Wildnis Dorthonions und geht nach Doriath, wo er Lúthien begegnet",
+        "es": "Beren deja las tierras salvajes de Dorthonion y llega a Doriath, donde conoce a Lúthien",
+        "fr": "Beren quitte les solitudes du Dorthonion pour le Doriath, où il rencontre Lúthien",
+        "it": "Beren lascia le terre selvagge del Dorthonion per il Doriath, dove incontra Lúthien",
+        "ja": "ベレンがドルソニオンの荒野を去ってドリアスに向かい、その地でルーシエンと出会う",
+        "ko": "베렌이 도르소니온의 황야를 떠나 도리아스로 가고, 그곳에서 루시엔을 만난다",
+        "pt": "Beren deixa os ermos de Dorthonion e parte para Doriath, onde conhece Lúthien",
+        "ru": "Берен покидает глушь Дортониона и уходит в Дориат, где встречает Лутиэн",
+        "tr": "Beren, Dorthonion'un yaban ellerini bırakıp Doriath'a gider ve orada Lúthien'le karşılaşır",
+        "zh": "贝伦离开多松尼安的荒野，前往多瑞亚斯，在那里遇见露西恩"
+      }
+    },
+    {
+      "text": {
+        "en": "The War of Wrath destroys Dorthonion, and only its highest points remain as the island Tol Fuin",
+        "de": "Der Krieg des Zorns zerstört Dorthonion; nur die höchsten Gipfel bleiben als Insel Tol Fuin bestehen",
+        "es": "La Guerra de la Cólera destruye Dorthonion; solo sus cumbres más altas perduran como la isla de Tol Fuin",
+        "fr": "La Guerre de la Colère détruit le Dorthonion, dont seuls les sommets subsistent : l’île de Tol Fuin",
+        "it": "La Guerra d'Ira distrugge il Dorthonion: ne restano solo le cime più alte, l'isola di Tol Fuin",
+        "ja": "怒りの戦いでドルソニオンは滅び、最も高い部分だけがトル・フインの島となって残る",
+        "ko": "분노의 전쟁으로 도르소니온이 파괴되고, 가장 높은 곳만 톨 푸인섬으로 남는다",
+        "pt": "A Guerra da Ira destrói Dorthonion, e só seus pontos mais altos restam, formando a ilha de Tol Fuin",
+        "ru": "Война Гнева уничтожает Дортонион; от него остаются лишь высочайшие вершины — остров Тол Фуин",
+        "tr": "Gazap Savaşı Dorthonion'u yok eder; geriye yalnızca en yüksek yerleri, Tol Fuin adası olarak kalır",
+        "zh": "多松尼安毁于愤怒之战，只有最高处留存下来，成为托尔浮阴岛"
+      }
+    }
+  ]
+}

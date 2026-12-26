@@ -1,4 +1,4 @@
-![](irime/1.jpg)
+![Un addio mentre i Noldor lasciano Valinor](irime/1.jpg)
 
 <53>**Írimë** era un'Elfa Noldorin, la figlia minore di Finwë, Re Supremo dei Noldor, e di Indis; sorella di Fingolfin, Finarfin e Findis, e sorellastra di Fëanor.
 

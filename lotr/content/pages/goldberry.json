@@ -1,0 +1,215 @@
+{
+  "sentence": {
+    "en": "Goldberry, the River-daughter, left the Withywindle as Tom Bombadil's bride, and it is she who first tells Frodo that her husband is master of the land but owns none of it.",
+    "de": "Goldbeere, die Flusstochter, verließ die Weidenwinde als Tom Bombadils Braut; von ihr erfährt Frodo zuerst, dass ihr Mann Herr des Landes ist, aber nichts davon besitzt.",
+    "es": "Baya de Oro, la Hija del Río, dejó el Tornasauce para casarse con Tom Bombadil, y es ella quien primero le cuenta a Frodo que su esposo es amo de la tierra, pero que nada de ella le pertenece.",
+    "fr": "Baie d'Or, Fille de la Rivière, quitta le Tournesaules pour épouser Tom Bombadil ; c'est elle qui, la première, dit à Frodon que son mari est maître du pays mais n'en possède rien.",
+    "it": "Baccador, la Figlia del Fiume, lasciò il Sinuosalice come sposa di Tom Bombadil, ed è lei la prima a dire a Frodo che il marito è signore della terra ma non ne possiede nulla.",
+    "ja": "川の娘ゴールドベリは枝垂川（しだれがわ）を離れてトム・ボンバディルの花嫁となった。夫はこの地の主だが何ひとつ所有してはいないと、フロドに最初に教えるのも彼女である。",
+    "ko": "강의 딸 금딸기는 버들강을 떠나 톰 봄바딜의 신부가 되었으며, 남편이 땅의 주인이지만 땅을 소유하지는 않는다고 프로도에게 처음 일러 준 이도 그녀다.",
+    "pt": "Fruta d'Ouro, a Filha do Rio, deixou o Voltavime como noiva de Tom Bombadil, e é ela quem primeiro conta a Frodo que o marido é o senhor daquela terra, mas não o dono dela.",
+    "ru": "Золотинка, Речная Дочь, покинула Ветлянку, став женой Тома Бомбадила, и именно она первой говорит Фродо, что её муж здесь хозяин, но землёй не владеет.",
+    "tr": "Nehir Kızı Altınyemiş, Tom Bombadil'e gelin olup Söğütlüdere'den ayrılmıştır; kocasının bu toprakların efendisi olduğunu ama hiçbirine sahip olmadığını Frodo'ya ilk söyleyen de odur.",
+    "zh": "河之女金莓离开柳条河，嫁给汤姆·邦巴迪尔为妻；也正是她最先告诉弗罗多，她的丈夫是这片土地的主人，却不拥有其中一草一木。"
+  },
+  "facts": [
+    {
+      "label": "spouse",
+      "wiki": "tomBombadil"
+    },
+    {
+      "label": "race",
+      "text": {
+        "en": "Unknown, perhaps a river spirit",
+        "de": "Unbekannt, vielleicht ein Flussgeist",
+        "es": "Desconocida; quizá un espíritu del río",
+        "fr": "Inconnue, peut-être esprit de rivière",
+        "it": "Ignota, forse uno spirito del fiume",
+        "ja": "不明（川の精か）",
+        "ko": "불명, 강의 정령일 수도 있음",
+        "pt": "Desconhecida, talvez um espírito do rio",
+        "ru": "Неизвестна; возможно, речной дух",
+        "tr": "Bilinmiyor, belki bir nehir ruhu",
+        "zh": "不详，或为河中精魂"
+      }
+    },
+    {
+      "label": "mother",
+      "text": {
+        "en": "The River-woman of the Withywindle",
+        "de": "Die Flussfrau der Weidenwinde",
+        "es": "La Mujer del Río, en el Tornasauce",
+        "fr": "La Femme de la Rivière (Tournesaules)",
+        "it": "La Donna del Fiume, nel Sinuosalice",
+        "ja": "枝垂川の川の女",
+        "ko": "버들강에 사는 강의 여인",
+        "pt": "A Mulher do Rio, do Voltavime",
+        "ru": "Речная Женщина с Ветлянки",
+        "tr": "Söğütlüdere'nin Nehir Kadını",
+        "zh": "柳条河的河婆"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "A house by the Old Forest",
+        "de": "Ein Haus am Alten Wald",
+        "es": "Una casa junto al Bosque Viejo",
+        "fr": "Une maison près de la Vieille Forêt",
+        "it": "Una casa presso la Vecchia Foresta",
+        "ja": "古森のそばの家",
+        "ko": "묵은숲 곁의 집",
+        "pt": "Uma casa junto à Floresta Velha",
+        "ru": "Дом у Вековечного леса",
+        "tr": "Yaşlı Orman'ın yanı başında bir ev",
+        "zh": "老林子边的一栋房子"
+      }
+    },
+    {
+      "label": "firstSeen",
+      "text": {
+        "en": "Tolkien's Tom Bombadil poem of 1934",
+        "de": "Tolkiens Tom-Bombadil-Gedicht von 1934",
+        "es": "Poema de Tolkien sobre Bombadil (1934)",
+        "fr": "Poème de Tolkien sur Tom Bombadil, 1934",
+        "it": "Poesia di Tolkien su Tom Bombadil, 1934",
+        "ja": "1934年のトム・ボンバディルの詩",
+        "ko": "톨킨의 1934년 톰 봄바딜 시",
+        "pt": "Poema de Tolkien sobre Bombadil, de 1934",
+        "ru": "Стихи Толкина о Томе Бомбадиле (1934)",
+        "tr": "Tolkien'in 1934'teki Tom Bombadil şiiri",
+        "zh": "托尔金1934年的汤姆·邦巴迪尔诗作"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Goldberry grabs Tom Bombadil by the beard and drags him under the water lilies",
+        "de": "Goldbeere packt Tom Bombadil am Bart und zieht ihn unter die Seerosen",
+        "es": "Baya de Oro agarra a Tom Bombadil por la barba y lo arrastra bajo los nenúfares",
+        "fr": "Baie d'Or attrape Tom Bombadil par la barbe et l'entraîne sous les nénuphars",
+        "it": "Baccador afferra Tom Bombadil per la barba e lo trascina sott’acqua, sotto le ninfee",
+        "ja": "ゴールドベリがトム・ボンバディルのひげをつかみ、睡蓮の下へ引きずり込む",
+        "ko": "금딸기가 톰 봄바딜의 수염을 움켜쥐고 수련 아래로 끌어당긴다",
+        "pt": "Fruta d'Ouro agarra Tom Bombadil pela barba e o arrasta para debaixo dos nenúfares",
+        "ru": "Золотинка хватает Тома Бомбадила за бороду и утаскивает под кувшинки",
+        "tr": "Altınyemiş, Tom Bombadil'i sakalından yakalayıp nilüferlerin altına, suya çeker",
+        "zh": "金莓揪住汤姆·邦巴迪尔的胡子，把他拽到睡莲底下"
+      }
+    },
+    {
+      "text": {
+        "en": "Tom finds Goldberry singing in the rushes, takes her home and marries her",
+        "de": "Tom findet Goldbeere singend in den Binsen, nimmt sie mit nach Hause und heiratet sie",
+        "es": "Tom encuentra a Baya de Oro cantando entre los juncos, se la lleva a casa y se casa con ella",
+        "fr": "Tom trouve Baie d'Or chantant parmi les joncs, l'emmène chez lui et l'épouse",
+        "it": "Tom trova Baccador che canta fra i giunchi, la porta a casa e la sposa",
+        "ja": "トムが藺草の中で歌うゴールドベリを見つけ、家に連れ帰って妻に迎える",
+        "ko": "톰이 골풀 사이에서 노래하는 금딸기를 찾아내 집으로 데려가 결혼한다",
+        "pt": "Tom encontra Fruta d'Ouro cantando entre os juncos, leva-a para casa e se casa com ela",
+        "ru": "Том находит Золотинку, поющую в камышах, уводит её к себе домой и берёт в жёны",
+        "tr": "Tom, Altınyemiş'i sazların arasında şarkı söylerken bulur, evine götürür ve onunla evlenir",
+        "zh": "汤姆发现金莓在灯芯草丛中歌唱，便带她回家，娶她为妻"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Tom, fetching lilies for Goldberry, frees Merry and Pippin from Old Man Willow",
+        "de": "Tom holt Seerosen für Goldbeere und befreit dabei Merry und Pippin vom Alten Weidenmann",
+        "es": "Tom, que ha ido por nenúfares para Baya de Oro, libera a Merry y a Pippin del Viejo Hombre-Sauce",
+        "fr": "Venu cueillir des nénuphars pour Baie d'Or, Tom délivre Merry et Pippin du Vieil Homme-Saule",
+        "it": "Andato a cogliere ninfee per Baccador, Tom libera Merry e Pipino dal Vecchio Uomo Salice",
+        "ja": "ゴールドベリのために睡蓮を摘みに来たトムが、メリーとピピンを柳じじいから救い出す",
+        "ko": "금딸기에게 줄 수련을 따러 나온 톰이 버드나무 영감에게서 메리와 피핀을 구한다",
+        "pt": "Ao buscar nenúfares para Fruta d'Ouro, Tom liberta Merry e Pippin do Velho Salgueiro-homem",
+        "ru": "Том, отправившись за кувшинками для Золотинки, вызволяет Мерри и Пиппина из плена Старого Вяза",
+        "tr": "Altınyemiş'e nilüfer toplamaya çıkan Tom, Merry ile Pippin'i İhtiyar Söğüt Adam'dan kurtarır",
+        "zh": "汤姆为金莓采睡莲，途中从柳树老头那里救出梅里和皮平"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Goldberry tells Frodo that Tom is master of the land but does not own it",
+        "de": "Goldbeere sagt Frodo, dass Tom der Herr des Landes ist, es ihm aber nicht gehört",
+        "es": "Baya de Oro le dice a Frodo que Tom es el amo de la tierra, pero que esta no le pertenece",
+        "fr": "Baie d'Or dit à Frodon que Tom est le maître du pays, mais que celui-ci ne lui appartient pas",
+        "it": "Baccador dice a Frodo che Tom è signore della terra, ma che la terra non gli appartiene",
+        "ja": "トムはこの地の主だが所有者ではないと、ゴールドベリがフロドに語る",
+        "ko": "금딸기가 프로도에게 톰은 땅의 주인이지만 땅을 소유하지는 않는다고 말한다",
+        "pt": "Fruta d'Ouro diz a Frodo que Tom é o senhor da terra, mas não é dono dela",
+        "ru": "Золотинка говорит Фродо, что Том здесь хозяин, но земля ему не принадлежит",
+        "tr": "Altınyemiş, Frodo'ya Tom'un toprağın efendisi olduğunu ama ona sahip olmadığını söyler",
+        "zh": "金莓告诉弗罗多，汤姆是这片土地的主人，却并不拥有它"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Goldberry sings a rain-song on her washing day while the hobbits stay indoors",
+        "de": "Goldbeere singt an ihrem Waschtag ein Regenlied, während die Hobbits im Haus bleiben",
+        "es": "Baya de Oro entona una canción de lluvia en su día de colada mientras los hobbits se quedan en casa",
+        "fr": "Au jour de sa lessive, Baie d'Or chante une chanson de pluie tandis que les Hobbits restent à l'abri",
+        "it": "Baccador intona un canto della pioggia nel suo giorno di bucato, mentre gli Hobbit restano in casa",
+        "ja": "ホビットたちが家にこもって過ごすなか、ゴールドベリが洗濯の日に雨の歌を歌う",
+        "ko": "금딸기가 빨래하는 날을 맞아 비의 노래를 부르고, 호빗들은 집 안에 머문다",
+        "pt": "Fruta d'Ouro entoa uma canção da chuva em seu dia de lavagem, enquanto os hobbits ficam em casa",
+        "ru": "У Золотинки день стирки: она поёт песню дождя, а хоббиты сидят дома",
+        "tr": "Altınyemiş yıkama gününde bir yağmur şarkısı söyler, hobbitler evden çıkmaz",
+        "zh": "金莓在洗涤日唱起雨之歌，霍比特人留在屋里避雨"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Goldberry dances on the hilltop and bids the four hobbits farewell",
+        "de": "Goldbeere tanzt auf der Hügelkuppe und nimmt Abschied von den vier Hobbits",
+        "es": "Baya de Oro danza en lo alto de la colina y se despide de los cuatro hobbits",
+        "fr": "Baie d'Or danse au sommet de la colline et fait ses adieux aux quatre Hobbits",
+        "it": "Baccador danza in cima alla collina e dice addio ai quattro Hobbit",
+        "ja": "ゴールドベリが丘の頂で踊り、四人のホビットに別れを告げる",
+        "ko": "금딸기가 언덕 위에서 춤추며 네 호빗에게 작별 인사를 한다",
+        "pt": "Fruta d'Ouro dança no alto da colina e se despede dos quatro hobbits",
+        "ru": "Золотинка танцует на вершине холма и прощается с четырьмя хоббитами",
+        "tr": "Altınyemiş tepenin doruğunda dans eder ve dört hobbitle vedalaşır",
+        "zh": "金莓在山顶起舞，与四个霍比特人道别"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Tom picks a brooch with blue stones from the barrow's treasure for Goldberry",
+        "de": "Tom wählt aus dem Schatz des Hügelgrabs eine Brosche mit blauen Steinen für Goldbeere aus",
+        "es": "Tom escoge para Baya de Oro un broche de piedras azules del tesoro del túmulo",
+        "fr": "Tom choisit pour Baie d'Or, dans le trésor du tertre, une broche ornée de pierres bleues",
+        "it": "Tom sceglie per Baccador, dal tesoro del tumulo, una spilla con pietre azzurre",
+        "ja": "トムが塚の宝の中から、ゴールドベリのために青い石のブローチを選ぶ",
+        "ko": "톰이 고분의 보물 가운데 푸른 보석이 박힌 브로치를 금딸기에게 주려고 고른다",
+        "pt": "Tom escolhe para Fruta d'Ouro um broche de pedras azuis do tesouro do túmulo",
+        "ru": "Том выбирает для Золотинки из сокровищ кургана брошь с синими камнями",
+        "tr": "Tom, höyükteki defineden Altınyemiş için mavi taşlı bir broş seçer",
+        "zh": "汤姆从古冢的宝藏中为金莓挑出一枚镶蓝宝石的胸针"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "goldberry",
+      "occasion": {
+        "en": "to Frodo, taking his hand on his first evening in Tom Bombadil's house",
+        "de": "zu Frodo, dessen Hand sie ergreift, am ersten Abend in Tom Bombadils Haus",
+        "es": "a Frodo, tomándole la mano la primera noche en casa de Tom Bombadil",
+        "fr": "à Frodon, en lui prenant la main, le premier soir chez Tom Bombadil",
+        "it": "a Frodo, prendendolo per mano, la prima sera in casa di Tom Bombadil",
+        "ja": "フロドに、その手を取りながら、トム・ボンバディルの家での最初の晩に",
+        "ko": "프로도에게, 톰 봄바딜의 집에서 맞은 첫 저녁에 그의 손을 잡으며",
+        "pt": "a Frodo, tomando-lhe a mão na primeira noite dele na casa de Tom Bombadil",
+        "ru": "обращаясь к Фродо и взяв его за руку, в первый вечер в доме Тома Бомбадила",
+        "tr": "Frodo'ya, Tom Bombadil'in evindeki ilk akşamında elini tutarken",
+        "zh": "初到汤姆·邦巴迪尔家的那晚，牵起弗罗多的手对他说"
+      }
+    }
+  ]
+}

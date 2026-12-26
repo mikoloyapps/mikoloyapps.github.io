@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![魔苟斯的囚徒胡林，坐在桑戈洛锥姆的石椅上](turinTurambar/2.jpg)
 
 > *“Aurë entuluva！白昼必将再临！”*
 >> \- 胡林，泪雨之战中对勾斯魔格的食人妖所言，见《精灵宝钻》

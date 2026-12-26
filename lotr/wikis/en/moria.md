@@ -1,4 +1,4 @@
-![](moria/1.jpg)
+![Elrond is led by Dwarf guards into the living city of Khazad-dûm (series)](moria/1.jpg)
 
 > *"they delved too greedily and too deep, and disturbed that from which they fled"*
 >> \- Gandalf, to the Fellowship in the halls of Moria, in The Fellowship of the Ring
@@ -34,7 +34,7 @@
 
 ## **Durin's Bane**
 
-![](moria/4.jpg)
+![Durin's Bane, the Balrog of Moria, roars amid fire and smoke (series)](moria/4.jpg)
 
 #### The Balrog wakes in the deepest mines
 

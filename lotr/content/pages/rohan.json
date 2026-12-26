@@ -1,0 +1,233 @@
+{
+  "sentence": {
+    "en": "Rohan is the grassland kingdom that Gondor gave to the horsemen who had saved its army, and five centuries later their oath brings six thousand riders to Minas Tirith.",
+    "de": "Rohan ist das Königreich im Grasland, das Gondor jenem Reitervolk überließ, das sein Heer gerettet hatte; fünf Jahrhunderte später führt dessen Eid sechstausend Reiter nach Minas Tirith.",
+    "es": "Rohan es el reino de praderas que Gondor dio a los jinetes que habían salvado a su ejército; cinco siglos después, su juramento lleva a seis mil de los suyos a Minas Tirith.",
+    "fr": "Royaume de prairies, le Rohan fut donné par le Gondor aux cavaliers qui avaient sauvé son armée ; cinq siècles plus tard, leur serment conduit six mille des leurs à Minas Tirith.",
+    "it": "Rohan è il regno di praterie che Gondor donò agli uomini a cavallo che ne avevano salvato l'esercito; cinque secoli dopo, il loro giuramento conduce seimila cavalieri a Minas Tirith.",
+    "ja": "ローハンは、自軍の窮地を救った騎馬の民にゴンドールが与えた草原の王国であり、その五世紀後、彼らの誓いが六千の騎士をミナス・ティリスへ駆けつけさせる。",
+    "ko": "로한은 곤도르가 자국 군대를 구해 준 기마인들에게 내준 초원의 왕국으로, 5백 년 뒤 그들의 맹세는 6천 기사를 미나스 티리스로 이끈다.",
+    "pt": "Rohan é o reino de pradarias que Gondor deu ao povo a cavalo que salvara seu exército; cinco séculos depois, o juramento desse povo leva seis mil cavaleiros a Minas Tirith.",
+    "ru": "Рохан — степное королевство на землях, которые Гондор отдал всадникам, спасшим его войско; пять веков спустя их клятва приводит к Минас Тириту шесть тысяч конников.",
+    "tr": "Rohan, Gondor'un, ordusunu kurtaran atlılara verdiği otlaklar krallığıdır; o atlıların yemini beş yüzyıl sonra altı bin süvariyi Minas Tirith'e getirir.",
+    "zh": "洛汗是一个草原王国，刚铎将这片土地赠给了曾拯救其大军的骑马民族；五个世纪后，他们的誓言让六千骑兵驰援米那斯提力斯。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "North of the White Mountains",
+        "de": "Nördlich des Weißen Gebirges",
+        "es": "Al norte de las Montañas Blancas",
+        "fr": "Au nord des Montagnes Blanches",
+        "it": "A nord delle Montagne Bianche",
+        "ja": "白の山脈の北",
+        "ko": "백색산맥 북쪽",
+        "pt": "Ao norte das Montanhas Brancas",
+        "ru": "К северу от Белых гор",
+        "tr": "Ak Dağlar'ın kuzeyi",
+        "zh": "白色山脉以北"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "The Rohirrim, a people of horsemen",
+        "de": "Die Rohirrim, ein Reitervolk",
+        "es": "Los Rohirrim, un pueblo de jinetes",
+        "fr": "Les Rohirrim, peuple de cavaliers",
+        "it": "Rohirrim, popolo di cavalieri",
+        "ja": "騎馬の民ロヒアリム",
+        "ko": "기마 민족 로히림",
+        "pt": "Os Rohirrim, um povo de cavaleiros",
+        "ru": "Рохиррим, народ всадников",
+        "tr": "Atlı bir halk olan Rohirrim",
+        "zh": "洛希尔人，马背上的民族"
+      }
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Eorl the Young, its first king",
+        "de": "Eorl der Junge, der erste König",
+        "es": "Eorl el Joven, su primer rey",
+        "fr": "Eorl le Jeune, son premier roi",
+        "it": "Eorl il Giovane, suo primo re",
+        "ja": "青年王エオル（初代の王）",
+        "ko": "초대 왕인 청년왕 에오를",
+        "pt": "Eorl, o Jovem, seu primeiro rei",
+        "ru": "Эорл Юный, первый король",
+        "tr": "Genç Eorl, ilk kralı",
+        "zh": "年少的埃奥尔，首任国王"
+      }
+    },
+    {
+      "label": "founded",
+      "when": "TA 2510"
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Théoden in the War of the Ring",
+        "de": "Théoden im Ringkrieg",
+        "es": "Théoden, en la Guerra del Anillo",
+        "fr": "Théoden, pendant la Guerre de l'Anneau",
+        "it": "Théoden, nella Guerra dell'Anello",
+        "ja": "セオデン（指輪戦争当時）",
+        "ko": "반지전쟁 당시 세오덴",
+        "pt": "Théoden, na Guerra do Anel",
+        "ru": "Теоден — во время Войны Кольца",
+        "tr": "Yüzük Savaşı'nda Théoden",
+        "zh": "希奥顿（魔戒大战时期）"
+      },
+      "wiki": "theoden"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Eorl the Young rides south and saves Gondor's trapped army at the Field of Celebrant",
+        "de": "Eorl der Junge reitet nach Süden und rettet Gondors eingeschlossenes Heer auf dem Feld von Celebrant",
+        "es": "Eorl el Joven cabalga al sur y salva al ejército de Gondor, acorralado en el Campo de Celebrant",
+        "fr": "Eorl le Jeune accourt du nord et sauve l'armée du Gondor, prise au piège au Champ de Celebrant",
+        "it": "Eorl il Giovane cavalca verso sud e salva l'esercito di Gondor, in trappola al Campo di Celebrant",
+        "ja": "青年王エオルが南へ馬を駆り、ケレブラントの野で窮地に陥ったゴンドール軍を救う",
+        "ko": "청년왕 에오를이 남쪽으로 달려와 켈레브란트 평원에서 포위된 곤도르군을 구한다",
+        "pt": "Eorl, o Jovem, cavalga para o sul e salva o exército de Gondor, encurralado no Campo de Celebrant",
+        "ru": "Эорл Юный скачет на юг и спасает окружённое войско Гондора на поле Келебранта",
+        "tr": "Genç Eorl güneye at sürer ve Gondor'un kıstırılmış ordusunu Celebrant Çayırı'nda kurtarır",
+        "zh": "年少的埃奥尔策马南下，在凯勒布兰特原野救出受困的刚铎军队"
+      }
+    },
+    {
+      "when": "TA 2510",
+      "text": {
+        "en": "Cirion gives Eorl the province of Calenardhon, and Eorl swears to help Gondor in need",
+        "de": "Cirion überlässt Eorl die Provinz Calenardhon, und Eorl schwört, Gondor in der Not beizustehen",
+        "es": "Cirion entrega a Eorl la provincia de Calenardhon, y Eorl jura socorrer a Gondor cuando lo necesite",
+        "fr": "Cirion donne à Eorl la province du Calenardhon, et Eorl jure de secourir le Gondor en cas de besoin",
+        "it": "Cirion dona a Eorl la provincia del Calenardhon, ed Eorl giura di soccorrere Gondor nel bisogno",
+        "ja": "キリオンがエオルにカレナルゾン地方を与え、エオルは危急の際のゴンドール救援を誓う",
+        "ko": "키리온이 에오를에게 칼레나르돈 지방을 내주고, 에오를은 곤도르가 위급할 때 돕겠다고 맹세한다",
+        "pt": "Cirion dá a Eorl a província de Calenardhon, e Eorl jura socorrer Gondor em caso de necessidade",
+        "ru": "Кирион дарует Эорлу область Каленардон, а Эорл клянётся помогать Гондору в беде",
+        "tr": "Cirion, Calenardhon eyaletini Eorl'a verir; Eorl da dara düştüğünde Gondor'a yardım etmeye ant içer",
+        "zh": "奇瑞安将卡伦纳松省赠予埃奥尔，埃奥尔立誓在刚铎危难之时出兵相助"
+      }
+    },
+    {
+      "when": "TA 2754",
+      "text": {
+        "en": "King Helm kills the rich lord Freca with his fist, and Freca's son Wulf flees",
+        "de": "König Helm erschlägt den reichen Herrn Freca mit der Faust, und Frecas Sohn Wulf flieht",
+        "es": "El rey Helm mata de un puñetazo al rico señor Freca, y Wulf, hijo de este, huye",
+        "fr": "Le roi Helm tue d'un coup de poing Freca, un riche seigneur, dont le fils Wulf prend la fuite",
+        "it": "Re Helm uccide con un pugno il ricco signore Freca, e Wulf, figlio di Freca, si dà alla fuga",
+        "ja": "ヘルム王が富裕な領主フレカを拳で殴り殺し、フレカの息子ウルフは逃亡する",
+        "ko": "헬름 왕이 부유한 영주 프레카를 주먹으로 때려죽이고, 프레카의 아들 울프는 달아난다",
+        "pt": "O Rei Helm mata com um soco o rico senhor Freca, cujo filho, Wulf, foge",
+        "ru": "Король Хельм ударом кулака убивает богатого вельможу Фреку, а сын Фреки Вульф спасается бегством",
+        "tr": "Kral Miğfer, zengin bey Freca'yı yumruğuyla öldürür; Freca'nın oğlu Wulf kaçar",
+        "zh": "海尔姆王一拳打死富有的领主弗雷卡，弗雷卡之子伍尔夫出逃"
+      }
+    },
+    {
+      "when": "TA 2758",
+      "text": {
+        "en": "Wulf seizes Edoras and shuts Helm up in the Hornburg for a winter of snow and famine",
+        "de": "Wulf besetzt Edoras und schließt Helm einen Winter voll Schnee und Hunger lang in der Hornburg ein",
+        "es": "Wulf toma Edoras y encierra a Helm en Cuernavilla durante un invierno de nieve y hambre",
+        "fr": "Wulf s'empare d'Edoras et bloque Helm à Fort le Cor durant un hiver de neige et de famine",
+        "it": "Wulf prende Edoras e costringe Helm nel Trombatorrione per un inverno di neve e di fame",
+        "ja": "ウルフがエドラスを奪い、雪と飢えの冬のあいだヘルムを角笛城に封じ込める",
+        "ko": "울프가 에도라스를 점령하고, 헬름은 눈과 굶주림의 겨울 내내 나팔산성에 갇힌다",
+        "pt": "Wulf toma Edoras e encurrala Helm no Forte da Trombeta durante um inverno de neve e fome",
+        "ru": "Вульф захватывает Эдорас и запирает Хельма в Хорнбурге на всю снежную и голодную зиму",
+        "tr": "Wulf, Edoras'ı ele geçirir ve Miğfer'i kar ve kıtlıkla geçen bir kış boyunca Boruşehir'e hapseder",
+        "zh": "伍尔夫夺取埃多拉斯，将海尔姆困在号角堡，整个冬天大雪与饥荒交加"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "After Helm freezes to death, his nephew Fréaláf surprises Wulf in Meduseld and wins the kingdom back",
+        "de": "Nachdem Helm erfroren ist, überrumpelt sein Neffe Fréaláf Wulf in Meduseld und gewinnt das Reich zurück",
+        "es": "Tras morir Helm congelado, su sobrino Fréaláf sorprende a Wulf en Meduseld y recupera el reino",
+        "fr": "Helm mort de froid, son neveu Fréaláf surprend Wulf à Meduseld et reconquiert le royaume",
+        "it": "Morto Helm assiderato, il nipote Fréaláf sorprende Wulf a Meduseld e riconquista il regno",
+        "ja": "ヘルムの凍死後、甥のフレアラフがメドゥセルドでウルフを急襲し、王国を奪い返す",
+        "ko": "헬름이 얼어 죽은 뒤, 조카 프레알라프가 메두셀드에서 울프를 기습해 왕국을 되찾는다",
+        "pt": "Depois que Helm morre congelado, seu sobrinho Fréaláf surpreende Wulf em Meduseld e retoma o reino",
+        "ru": "Хельм замерзает насмерть; его племянник Фреалаф застаёт Вульфа врасплох в Медусельде и отбивает королевство",
+        "tr": "Miğfer donarak ölünce yeğeni Fréaláf, Wulf'u Meduseld'de gafil avlar ve krallığı geri alır",
+        "zh": "海尔姆冻死后，他的外甥弗雷亚拉夫在美杜塞尔德突袭伍尔夫，夺回王国"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden shakes off Wormtongue's whispers and defeats Saruman's army at the Hornburg",
+        "de": "Théoden befreit sich von Schlangenzunges Einflüsterungen und schlägt Sarumans Heer an der Hornburg",
+        "es": "Théoden se libra de los susurros de Lengua de Serpiente y derrota al ejército de Saruman en Cuernavilla",
+        "fr": "Théoden s'arrache aux insinuations de Langue de Serpent et défait l'armée de Saroumane à Fort le Cor",
+        "it": "Théoden si libera dei sussurri di Vermilinguo e sconfigge l'esercito di Saruman al Trombatorrione",
+        "ja": "セオデンが蛇の舌のささやきを振り払い、角笛城でサルマンの軍勢を打ち破る",
+        "ko": "세오덴이 뱀혓바닥의 속삭임을 떨쳐 내고 나팔산성에서 사루만의 군대를 무찌른다",
+        "pt": "Théoden se livra dos sussurros de Língua de Cobra e derrota o exército de Saruman no Forte da Trombeta",
+        "ru": "Теоден освобождается от наветов Гнилоуста и разбивает войско Сарумана у Хорнбурга",
+        "tr": "Théoden, Solucandil'in fısıltılarından silkinir ve Saruman'ın ordusunu Boruşehir'de yener",
+        "zh": "希奥顿摆脱佞舌的谗言，在号角堡击败萨茹曼的军队"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden falls on the Pelennor Fields, and Éowyn slays the Witch-king with Merry's help",
+        "de": "Théoden fällt auf den Pelennor-Feldern, und Éowyn erschlägt mit Merrys Hilfe den Hexenkönig",
+        "es": "Théoden cae en los Campos del Pelennor, y Éowyn mata al Rey Brujo con ayuda de Merry",
+        "fr": "Théoden tombe aux Champs du Pelennor, et Éowyn tue le Roi-Sorcier avec l'aide de Merry",
+        "it": "Théoden cade sui Campi del Pelennor, ed Éowyn uccide il Re Stregone con l'aiuto di Merry",
+        "ja": "セオデンがペレンノール野で倒れ、エオウィンがメリーの助けを得て魔王を討ち取る",
+        "ko": "세오덴이 펠렌노르 평원에서 전사하고, 에오윈이 메리의 도움으로 마술사왕을 죽인다",
+        "pt": "Théoden tomba nos Campos de Pelennor, e Éowyn mata o Rei dos Bruxos com a ajuda de Merry",
+        "ru": "Теоден гибнет на Пеленнорских полях, а Эовин с помощью Мерри убивает Короля-чародея",
+        "tr": "Théoden, Pelennor Çayırları'nda can verir; Éowyn, Merry'nin yardımıyla Cadı Kral'ı öldürür",
+        "zh": "希奥顿在佩兰诺平野阵亡，伊奥温在梅里的协助下斩杀巫王"
+      }
+    },
+    {
+      "text": {
+        "en": "King Aragorn confirms Cirion's gift of the land, and Éomer swears the Oath of Eorl anew",
+        "de": "König Aragorn bestätigt Cirions Landschenkung, und Éomer schwört Eorls Eid aufs Neue",
+        "es": "El rey Aragorn confirma la donación de las tierras hecha por Cirion, y Éomer renueva el Juramento de Eorl",
+        "fr": "Le roi Aragorn confirme le don des terres fait par Cirion, et Éomer renouvelle le Serment d'Eorl",
+        "it": "Re Aragorn conferma il dono della terra fatto da Cirion, ed Éomer rinnova il Giuramento di Eorl",
+        "ja": "アラゴルン王がキリオンによる国土の贈与を改めて認め、エオメルがエオルの誓いを新たに立てる",
+        "ko": "아라고른 왕이 키리온의 땅 증여를 재확인하고, 에오메르가 에오를의 맹세를 새로이 한다",
+        "pt": "O Rei Aragorn confirma a doação das terras feita por Cirion, e Éomer renova o Juramento de Eorl",
+        "ru": "Король Арагорн подтверждает дарование земель Кирионом, и Эомер вновь приносит Клятву Эорла",
+        "tr": "Kral Aragorn, Cirion'un toprak armağanını onaylar; Éomer de Eorl'un Yemini'ni yeniden eder",
+        "zh": "阿拉贡王确认奇瑞安当年的赠地，伊奥梅尔重立埃奥尔之誓"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "aragorn",
+      "occasion": {
+        "en": "to his companions, near the burial mounds before Edoras",
+        "de": "zu seinen Gefährten, bei den Hügelgräbern vor Edoras",
+        "es": "a sus compañeros, junto a los túmulos que hay ante Edoras",
+        "fr": "à ses compagnons, près des tertres funéraires, devant Edoras",
+        "it": "ai compagni, presso i tumuli davanti a Edoras",
+        "ja": "連れの者たちへ、エドラスの手前の塚山のほとりで",
+        "ko": "에도라스 앞 고분들 근처에서 일행에게",
+        "pt": "a seus companheiros, perto dos túmulos diante de Edoras",
+        "ru": "своим спутникам, у курганов перед Эдорасом",
+        "tr": "yol arkadaşlarına, Edoras'ın önündeki mezar höyüklerinin yakınında",
+        "zh": "在埃多拉斯前的坟冢附近，对同伴们说"
+      }
+    }
+  ]
+}

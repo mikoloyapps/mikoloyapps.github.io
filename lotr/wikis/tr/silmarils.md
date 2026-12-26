@@ -1,4 +1,4 @@
-![](silmarils/1.jpg)
+![İki Ağaç'ın ışığıyla parlayan üç Silmaril](silmarils/1.jpg)
 
 > *"...onları kırmak zorunda kalırsam, kendi yüreğimi de kırarım..."*
 >> \- Fëanor, Valar'a, Silmarillion'da
@@ -75,7 +75,7 @@
 
 <53>Gazap Savaşı Morgoth'un gücünü kırdı ve bütün bunların yaşandığı topraklar olan Beleriand'ın büyük bölümünü sulara gömdü. Valar'ın ordusuna önderlik eden Eönwë, öteki iki Silmaril'i taçtan aldı. Kardeşlerden hayatta kalan son ikisi, Maedhros ile Maglor, onları istedi; Eönwë ise işledikleri suçların bu hakkı ortadan kaldırdığı yanıtını verdi. Maglor yargıya boyun eğmek istiyordu. Maedhros ise Valar hayır dese bile yeminin onları bağlayacağını savundu; böylece gece nöbetçileri öldürüp birer mücevher aldılar.
 
-![](maglor/1.jpg)
+![Maglor, deniz kıyısında arp çalıp yitirdiği Silmaril'e ağıt yakarken](maglor/1.jpg)
 
 #### Maglor, deniz kıyısında arpıyla
 

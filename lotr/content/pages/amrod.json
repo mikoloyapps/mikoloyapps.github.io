@@ -1,0 +1,166 @@
+{
+  "sentence": {
+    "en": "Amrod and his twin Amras were Fëanor's youngest sons; their mother begged to keep at least one of them in Valinor, and both died at the Havens of Sirion over a Silmaril.",
+    "de": "Amrod und sein Zwilling Amras waren Feanors jüngste Söhne; ihre Mutter flehte, wenigstens einen in Valinor behalten zu dürfen, doch beide starben an den Häfen des Sirion im Kampf um einen Silmaril.",
+    "es": "Amrod y su gemelo Amras eran los hijos menores de Fëanor; su madre rogó conservar al menos a uno en Valinor, y ambos murieron en los Puertos del Sirion por un Silmaril.",
+    "fr": "Amrod et son jumeau Amras étaient les plus jeunes fils de Fëanor ; leur mère supplia qu'on lui en laissât au moins un en Valinor, et tous deux périrent aux Havres du Sirion pour un Silmaril.",
+    "it": "Amrod e il gemello Amras erano i figli più giovani di Fëanor; la madre implorò di poterne tenere almeno uno a Valinor, ed entrambi morirono ai Porti del Sirion per un Silmaril.",
+    "ja": "アムロドと双子のアムラスはフェアノールの末の息子たちで、母はせめて一人をヴァリノールに残してほしいと懇願したが、二人ともシルマリルをめぐってシリオンの港で命を落とした。",
+    "ko": "암로드와 쌍둥이 암라스는 페아노르의 막내아들들로, 어머니가 둘 중 하나만이라도 발리노르에 남겨 달라고 애원했으나 둘 다 실마릴 때문에 시리온 항구에서 목숨을 잃었다.",
+    "pt": "Amrod e seu gêmeo Amras eram os caçulas de Fëanor; a mãe implorou para manter ao menos um deles em Valinor, e ambos morreram nos Portos do Sirion por uma Silmaril.",
+    "ru": "Амрод и его близнец Амрас — младшие сыновья Феанора; мать молила оставить ей в Валиноре хотя бы одного из них, но оба погибли в Гаванях Сириона из-за Сильмарилла.",
+    "tr": "Amrod ile ikizi Amras, Fëanor'un en küçük oğullarıydı; anneleri hiç değilse birinin Valinor'da kalması için yalvardı, ama ikisi de bir Silmaril uğruna Sirion Limanları'nda öldü.",
+    "zh": "阿姆罗德与孪生兄弟阿姆拉斯是费艾诺最小的儿子；母亲曾恳求至少把其中一个留在维林诺，两人最终却为了一颗精灵宝钻，双双死在西瑞安港。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "feanor"
+    },
+    {
+      "label": "mother",
+      "wiki": "nerdanel"
+    },
+    {
+      "label": "brother",
+      "text": {
+        "en": "Amras, his twin",
+        "de": "Amras, sein Zwilling",
+        "es": "Amras, su gemelo",
+        "fr": "Amras, son jumeau",
+        "it": "Amras, suo gemello",
+        "ja": "双子のアムラス",
+        "ko": "쌍둥이 형제 암라스",
+        "pt": "Amras, seu gêmeo",
+        "ru": "Амрас, его близнец",
+        "tr": "İkizi Amras",
+        "zh": "孪生兄弟阿姆拉斯"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Estolad in East Beleriand",
+        "de": "Estolad in Ost-Beleriand",
+        "es": "Estolad, en Beleriand Oriental",
+        "fr": "Estolad, dans le Beleriand Oriental",
+        "it": "Estolad, nel Beleriand Orientale",
+        "ja": "東ベレリアンドのエストラド",
+        "ko": "동벨레리안드의 에스톨라드",
+        "pt": "Estolad, em Beleriand Oriental",
+        "ru": "Эстолад в Восточном Белерианде",
+        "tr": "Doğu Beleriand'daki Estolad",
+        "zh": "东贝烈瑞安德的埃斯托拉德"
+      }
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "FA 538, at the Havens of Sirion",
+        "de": "538 E. Z., an den Häfen des Sirion",
+        "es": "538 P. E., en los Puertos del Sirion",
+        "fr": "P.A. 538, aux Havres du Sirion",
+        "it": "538 P.E., ai Porti del Sirion",
+        "ja": "第一紀538年、シリオンの港",
+        "ko": "제1시대 538년, 시리온 항구",
+        "pt": "538 P.E., nos Portos do Sirion",
+        "ru": "538 г. П. Э., в Гаванях Сириона",
+        "tr": "B.Ç. 538, Sirion Limanları",
+        "zh": "第一纪元538年，西瑞安港"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Amrod and his twin brother Amras are born in Valinor during the Years of the Trees",
+        "de": "Amrod und sein Zwillingsbruder Amras werden in den Jahren der Bäume in Valinor geboren",
+        "es": "Amrod y su hermano gemelo Amras nacen en Valinor durante los Años de los Árboles",
+        "fr": "Amrod et son frère jumeau Amras naissent en Valinor pendant les Années des Arbres",
+        "it": "Amrod e il gemello Amras nascono a Valinor durante gli Anni degli Alberi",
+        "ja": "二つの木の時代、アムロドと双子の兄弟アムラスがヴァリノールに生まれる",
+        "ko": "나무의 시대에 암로드와 쌍둥이 형제 암라스가 발리노르에서 태어난다",
+        "pt": "Amrod e seu irmão gêmeo Amras nascem em Valinor durante os Anos das Árvores",
+        "ru": "Амрод и его брат-близнец Амрас рождаются в Валиноре в Годы Древ",
+        "tr": "Amrod ile ikiz kardeşi Amras, Ağaçların Yılları'nda Valinor'da doğar",
+        "zh": "双树纪元期间，阿姆罗德与孪生兄弟阿姆拉斯在维林诺出生"
+      }
+    },
+    {
+      "text": {
+        "en": "Amrod and his brothers swear the Oath of Fëanor to win back the Silmarils",
+        "de": "Amrod und seine Brüder schwören Feanors Eid, die Silmaril zurückzugewinnen",
+        "es": "Amrod y sus hermanos pronuncian el Juramento de Fëanor para recuperar los Silmarils",
+        "fr": "Amrod et ses frères prêtent le Serment de Fëanor pour reconquérir les Silmarils",
+        "it": "Amrod e i suoi fratelli pronunciano il Giuramento di Fëanor per riconquistare i Silmaril",
+        "ja": "アムロドと兄弟たちが、シルマリルの奪還を期してフェアノールの誓言を立てる",
+        "ko": "암로드와 형제들이 실마릴들을 되찾겠다는 페아노르의 맹세를 한다",
+        "pt": "Amrod e seus irmãos prestam o Juramento de Fëanor para reconquistar as Silmarils",
+        "ru": "Амрод и его братья приносят Клятву Феанора, обещая отвоевать Сильмариллы",
+        "tr": "Amrod ile kardeşleri, Silmarilleri geri almak için Fëanor'un Yemini'ni eder",
+        "zh": "阿姆罗德与兄弟们立下费艾诺的誓言，决意夺回精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel begs Fëanor to leave her at least one of the twins, but he refuses",
+        "de": "Nerdanel fleht Feanor an, ihr wenigstens einen der Zwillinge zu lassen, doch er weigert sich",
+        "es": "Nerdanel ruega a Fëanor que le deje al menos a uno de los gemelos, pero él se niega",
+        "fr": "Nerdanel supplie Fëanor de lui laisser au moins l'un des jumeaux, mais il refuse",
+        "it": "Nerdanel supplica Fëanor di lasciarle almeno uno dei gemelli, ma lui rifiuta",
+        "ja": "ネアダネルが双子のせめて一人は残してほしいとフェアノールに懇願するが、拒まれる",
+        "ko": "네르다넬이 쌍둥이 중 하나라도 남겨 달라고 애원하지만 페아노르는 거절한다",
+        "pt": "Nerdanel implora a Fëanor que lhe deixe ao menos um dos gêmeos, mas ele se nega",
+        "ru": "Нерданель молит Феанора оставить ей хотя бы одного из близнецов, но он отказывает",
+        "tr": "Nerdanel, ikizlerden hiç değilse birini kendisine bırakması için Fëanor'a yalvarır, ama Fëanor reddeder",
+        "zh": "诺丹妮尔恳求费艾诺至少给她留下双胞胎中的一个，遭到拒绝"
+      }
+    },
+    {
+      "text": {
+        "en": "Amrod and his six brothers rescue Fëanor from the Balrogs in the Dagor-nuin-Giliath",
+        "de": "Amrod und seine sechs Brüder retten Feanor in der Dagor-nuin-Giliath vor den Balrogs",
+        "es": "Amrod y sus seis hermanos rescatan a Fëanor de los Balrogs en la Dagor-nuin-Giliath",
+        "fr": "Amrod et ses six frères arrachent Fëanor aux Balrogs lors de la Dagor-nuin-Giliath",
+        "it": "Amrod e i suoi sei fratelli salvano Fëanor dai Balrog nella Dagor-nuin-Giliath",
+        "ja": "アムロドと六人の兄弟が、ダゴール＝ヌイン＝ギリアスでフェアノールをバルログから救い出す",
+        "ko": "암로드와 여섯 형제가 다고르누인길리아스에서 발로그들로부터 페아노르를 구해 낸다",
+        "pt": "Amrod e seus seis irmãos resgatam Fëanor dos Balrogs na Dagor-nuin-Giliath",
+        "ru": "Амрод и шестеро его братьев спасают Феанора от балрогов в Дагор-нуин-Гилиат",
+        "tr": "Amrod ile altı kardeşi, Dagor-nuin-Giliath'ta Fëanor'u Balrogların elinden kurtarır",
+        "zh": "达戈-努因-吉利亚斯中，阿姆罗德与六个兄弟从炎魔手中救出费艾诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Amrod and Amras hold the lands of Estolad in East Beleriand",
+        "de": "Amrod und Amras halten die Lande von Estolad in Ost-Beleriand",
+        "es": "Amrod y Amras dominan las tierras de Estolad, en Beleriand Oriental",
+        "fr": "Amrod et Amras tiennent les terres d'Estolad, dans le Beleriand Oriental",
+        "it": "Amrod e Amras governano le terre di Estolad, nel Beleriand Orientale",
+        "ja": "アムロドとアムラスが、東ベレリアンドのエストラドの地を領有する",
+        "ko": "암로드와 암라스가 동벨레리안드의 에스톨라드 땅을 다스린다",
+        "pt": "Amrod e Amras dominam as terras de Estolad, em Beleriand Oriental",
+        "ru": "Амрод и Амрас владеют землями Эстолада в Восточном Белерианде",
+        "tr": "Amrod ile Amras, Doğu Beleriand'daki Estolad topraklarını elinde tutar",
+        "zh": "阿姆罗德与阿姆拉斯据守东贝烈瑞安德的埃斯托拉德一带"
+      }
+    },
+    {
+      "when": "FA 538",
+      "text": {
+        "en": "Amrod and Amras die in the Third Kinslaying at the Havens of Sirion",
+        "de": "Amrod und Amras kommen beim Dritten Sippenmord an den Häfen des Sirion um",
+        "es": "Amrod y Amras mueren en la Tercera Matanza de los Hermanos, en los Puertos del Sirion",
+        "fr": "Amrod et Amras meurent lors du Troisième Massacre Fratricide, aux Havres du Sirion",
+        "it": "Amrod e Amras muoiono nel Terzo Fratricidio, ai Porti del Sirion",
+        "ja": "アムロドとアムラスが、シリオンの港における第三の同族殺害で命を落とす",
+        "ko": "암로드와 암라스가 시리온 항구에서 벌어진 제3차 동족살해 때 목숨을 잃는다",
+        "pt": "Amrod e Amras morrem no Terceiro Fratricídio, nos Portos do Sirion",
+        "ru": "Амрод и Амрас гибнут в Третьем братоубийстве в Гаванях Сириона",
+        "tr": "Amrod ile Amras, Sirion Limanları'ndaki Üçüncü Akraba Kıyımı'nda ölür",
+        "zh": "阿姆罗德与阿姆拉斯在西瑞安港死于第三次亲族残杀"
+      }
+    }
+  ]
+}

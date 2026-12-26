@@ -1,4 +1,4 @@
-![](helmsDeep/1.jpg)
+![Yalnız bir atlı vadinin öte yanındaki Boruşehir'e bakıyor (film)](helmsDeep/1.jpg)
 
 > *"Buranın kayası iyi. Bu toprakların kemikleri sağlam."*
 >> \- Gimli, Dip Duvarı'nda Legolas'a, İki Kule

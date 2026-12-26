@@ -1,4 +1,4 @@
-![](greyHavens/1.jpg)
+![Una nave elfica a vele spiegate al largo delle torri bianche dei Porti Grigi](greyHavens/1.jpg)
 
 > *"Non dirò: non piangete; perché non tutte le lacrime sono un male."*
 >> \- Gandalf a Sam, Merry e Pipino sul molo, in Il ritorno del re

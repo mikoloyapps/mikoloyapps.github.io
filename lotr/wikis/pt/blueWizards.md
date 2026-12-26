@@ -1,4 +1,4 @@
-![](blueWizards/1.jpg)
+![Os dois Magos Azuis caminham com seus cajados à beira de um lago de montanha](blueWizards/1.jpg)
 
 > *"A tarefa deles era frustrar os planos de Sauron: levar ajuda às poucas tribos de homens que haviam se rebelado contra a adoração a Melkor, incitar a rebelião... e, após a primeira queda dele, procurar seu esconderijo (no que falharam) e causar dissensão e desordem no Leste sombrio... Eles devem ter tido uma influência muito grande na história da Segunda Era e da Terceira Era ao enfraquecer e desorganizar as forças do Leste... que, de outra forma, tanto na Segunda Era quanto na Terceira Era, teriam... superado o Oeste em número."*
 >> \- J.R.R. Tolkien

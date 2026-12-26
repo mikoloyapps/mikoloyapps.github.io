@@ -1,4 +1,4 @@
-![](merry/1.jpg)
+![Merry con yelmo de Rohan, capa élfica y broche en forma de hoja (película)](merry/1.jpg)
 
 > *"No quiero separarme así de vos, rey Théoden."*
 >> \- Merry, al rey Théoden en el Sagrario, en El retorno del Rey
@@ -82,7 +82,7 @@
 
 <53>Merry se casó con Estella Bolger, hermana de Fredegar, y se convirtió en Señor de los Gamos en el año 1432 del calendario de la Comarca, trece años después de la guerra. También se hizo erudito. Escribió Herbario de la Comarca, donde se narra la historia de la hierba para pipa, el mismo tema que un día había empezado a explicarle a Théoden, y estudió los calendarios y el parentesco entre las viejas palabras de la Comarca y la lengua de Rohan. Cada año, el 2 de noviembre, se tocaba su cuerno en los Gamos a la puesta del sol, y después había hogueras y banquetes.
 
-![](gondor/1.jpg)
+![Muros y torres blancos de Minas Tirith sobre los Campos del Pelennor (película)](gondor/1.jpg)
 
 #### Minas Tirith, donde Merry y Pippin hallaron su última morada
 

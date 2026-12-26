@@ -1,0 +1,246 @@
+{
+  "sentence": {
+    "en": "Mirkwood is the great forest where Sauron hid for most of two thousand years, while the Wood-elves of King Thranduil went on hunting and feasting in its north.",
+    "de": "Der Düsterwald ist der große Wald, in dem sich Sauron den größten Teil zweier Jahrtausende verbarg, während im Norden die Waldelben König Thranduils weiter jagten und Feste feierten.",
+    "es": "El Bosque Negro es la gran floresta donde Sauron se ocultó la mayor parte de dos milenios, mientras los Elfos del Bosque del rey Thranduil seguían con sus cacerías y festines en el norte.",
+    "fr": "La Forêt Noire est la grande forêt où Sauron se cacha durant la majeure partie de deux millénaires, tandis qu'au nord les Elfes des Bois du roi Thranduil continuaient de chasser et de festoyer.",
+    "it": "Bosco Atro è la grande foresta dove Sauron si nascose per buona parte di due millenni, mentre nel nord gli Elfi dei Boschi di re Thranduil continuavano a cacciare e a banchettare.",
+    "ja": "闇の森は、二千年の大半にわたってサウロンが身を潜めた大森林である。その間も北部では、スランドゥイル王の治める森のエルフが狩りと宴の日々を送り続けた。",
+    "ko": "어둠숲은 사우론이 2천 년 세월의 대부분을 숨어 지낸 큰 숲으로, 그동안에도 북쪽에서는 스란두일 왕의 숲요정들이 사냥과 잔치를 이어 갔다.",
+    "pt": "A Floresta das Trevas é a grande mata onde Sauron se escondeu por boa parte de dois mil anos, enquanto, no norte, os elfos da floresta do Rei Thranduil seguiam com suas caçadas e banquetes.",
+    "ru": "Лихолесье — огромный лес, где Саурон скрывался большую часть двух тысячелетий, пока на севере лесные эльфы короля Трандуила продолжали охотиться и пировать.",
+    "tr": "Kuyutorman, Sauron'un iki bin yılın büyük bölümünde gizlendiği engin ormandır; kuzeyinde ise Kral Thranduil'in Orman Elfleri avlanıp şölenler kurmayı sürdürdü.",
+    "zh": "黑森林是一片辽阔的森林，两千年间，索隆大半时候都藏身于此，而在森林北部，瑟兰杜伊王治下的森林精灵依旧狩猎宴饮。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Rhovanion, east of the Misty Mountains",
+        "de": "Rhovanion, östlich des Nebelgebirges",
+        "es": "Rhovanion, tras las Montañas Nubladas",
+        "fr": "Rhovanion, à l'est des Monts Brumeux",
+        "it": "Rhovanion, a est delle Montagne Nebbiose",
+        "ja": "霧ふり山脈の東、ロヴァニオン",
+        "ko": "안개산맥 동쪽의 로바니온",
+        "pt": "Rhovanion, além das Montanhas Sombrias",
+        "ru": "Рованион, к востоку от Мглистых гор",
+        "tr": "Rhovanion, Dumanlı Dağlar'ın doğusu",
+        "zh": "罗瓦尼安，迷雾山脉以东"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Greenwood the Great, Eryn Lasgalen",
+        "de": "Großer Grünwald, Eryn Lasgalen",
+        "es": "Gran Bosque Verde, Eryn Lasgalen",
+        "fr": "Vert-Bois-le-Grand, Eryn Lasgalen",
+        "it": "Boscoverde il Grande, Eryn Lasgalen",
+        "ja": "緑森大森林、エリン・ラスガレン",
+        "ko": "초록큰숲, 에륀 라스갈렌",
+        "pt": "Grande Floresta Verde, Eryn Lasgalen",
+        "ru": "Великое Зеленолесье, Эрин Ласгален",
+        "tr": "Büyük Yeşilorman, Eryn Lasgalen",
+        "zh": "大绿林、埃林拉斯嘉兰"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Thranduil, in the north",
+        "de": "Thranduil, im Norden",
+        "es": "Thranduil, en el norte",
+        "fr": "Thranduil, dans le nord",
+        "it": "Thranduil, nel nord",
+        "ja": "スランドゥイル（北部）",
+        "ko": "스란두일(북부)",
+        "pt": "Thranduil, no norte",
+        "ru": "Трандуил (на севере)",
+        "tr": "Thranduil (kuzeyde)",
+        "zh": "瑟兰杜伊（北部）"
+      },
+      "wiki": "thranduil"
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Wood-elves, Woodmen, giant spiders",
+        "de": "Waldelben, Waldmenschen, Riesenspinnen",
+        "es": "Elfos y Hombres del Bosque, arañas",
+        "fr": "Elfes et Hommes des Bois, araignées",
+        "it": "Elfi e Uomini dei Boschi, ragni giganti",
+        "ja": "森のエルフ、森人、大蜘蛛",
+        "ko": "숲요정, 숲사람, 거대 거미",
+        "pt": "Elfos e homens da floresta, aranhas",
+        "ru": "Лесные эльфы, лесные жители, пауки",
+        "tr": "Elfler, Orman Adamları, dev örümcekler",
+        "zh": "森林精灵、林中人、巨蜘蛛"
+      },
+      "wiki": "silvanElves"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Dol Guldur, Sauron's hidden fortress",
+        "de": "Dol Guldur, Saurons geheime Festung",
+        "es": "Dol Guldur, fortaleza oculta de Sauron",
+        "fr": "Dol Guldur, forteresse cachée de Sauron",
+        "it": "Dol Guldur, fortezza segreta di Sauron",
+        "ja": "サウロンの隠れ砦ドル・グルドゥア",
+        "ko": "사우론의 숨은 요새 돌 굴두르",
+        "pt": "Dol Guldur, fortaleza oculta de Sauron",
+        "ru": "Дол Гулдур, тайная крепость Саурона",
+        "tr": "Dol Guldur, Sauron'un gizli kalesi",
+        "zh": "索隆的隐秘要塞多古尔都"
+      },
+      "wiki": "dolGuldur"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Oropher, a lord of the Sindar, comes to Greenwood the Great and becomes king of its Wood-elves",
+        "de": "Oropher, ein Fürst der Sindar, kommt in den Großen Grünwald und wird König der dortigen Waldelben",
+        "es": "Oropher, un señor de los Sindar, llega al Gran Bosque Verde y se convierte en rey de sus Elfos del Bosque",
+        "fr": "Oropher, un seigneur des Sindar, arrive à Vert-Bois-le-Grand et devient roi de ses Elfes des Bois",
+        "it": "Oropher, un signore dei Sindar, giunge a Boscoverde il Grande e vi diventa re degli Elfi dei Boschi",
+        "ja": "シンダールの貴人オロフェアが緑森大森林に来て、その地の森のエルフの王となる",
+        "ko": "신다르 영주 오로페르가 초록큰숲에 와서 숲요정의 왕이 된다",
+        "pt": "Oropher, um senhor dos Sindar, chega à Grande Floresta Verde e se torna rei de seus elfos da floresta",
+        "ru": "Орофер, владыка из синдар, приходит в Великое Зеленолесье и становится королём лесных эльфов",
+        "tr": "Sindar beylerinden Oropher, Büyük Yeşilorman'a gelir ve buradaki Orman Elflerinin kralı olur",
+        "zh": "辛达族领主欧洛斐尔来到大绿林，成为当地森林精灵的王"
+      }
+    },
+    {
+      "text": {
+        "en": "Around TA 1050 a darkness settles on the southern woods, and Men begin to speak of Mirkwood",
+        "de": "Um 1050 D. Z. legt sich ein Dunkel über den Süden des Waldes, und Menschen sprechen erstmals vom Düsterwald",
+        "es": "Hacia 1050 T. E., una sombra cae sobre el sur del bosque y los Hombres empiezan a hablar del Bosque Negro",
+        "fr": "Vers T.A. 1050, les ténèbres gagnent le sud des bois, et les Hommes se mettent à parler de Forêt Noire",
+        "it": "Verso il 1050 T.E. l'oscurità cala sui boschi del sud e gli Uomini cominciano a parlare di Bosco Atro",
+        "ja": "第三紀1050年頃、森の南部に暗闇が垂れこめ、人間が「闇の森」の名を口にし始める",
+        "ko": "제3시대 1050년경 숲 남쪽에 어둠이 내리고, 인간들이 이곳을 어둠숲이라 부르기 시작한다",
+        "pt": "Por volta de 1050 T.E., uma sombra cai sobre o sul da mata, e os homens passam a falar em Floresta das Trevas",
+        "ru": "Около 1050 г. Т. Э. на юг леса ложится тьма, и люди начинают называть его Лихолесьем",
+        "tr": "Ü.Ç. 1050 dolaylarında ormanın güneyine bir karanlık çöker; insanlar Kuyutorman adını kullanmaya başlar",
+        "zh": "第三纪元1050年前后，黑暗笼罩森林南部，人类开始称这里为黑森林"
+      }
+    },
+    {
+      "when": "TA 2063",
+      "text": {
+        "en": "Gandalf goes to Dol Guldur to learn who rules there, but its lord slips away into the East",
+        "de": "Gandalf geht nach Dol Guldur, um zu erfahren, wer dort herrscht, doch der Burgherr entweicht in den Osten",
+        "es": "Gandalf va a Dol Guldur para averiguar quién manda allí, pero su señor se escabulle hacia el Este",
+        "fr": "Gandalf se rend à Dol Guldur pour savoir qui y règne, mais le maître des lieux s'esquive vers l'Est",
+        "it": "Gandalf va a Dol Guldur per scoprire chi vi regna, ma il suo signore si dilegua verso Est",
+        "ja": "ガンダルフがドル・グルドゥアの主の正体を探りに赴くが、主は東方へ逃れ去る",
+        "ko": "간달프가 돌 굴두르의 주인을 알아내러 가지만, 그 주인은 동쪽으로 자취를 감춘다",
+        "pt": "Gandalf vai a Dol Guldur descobrir quem ali governa, mas o senhor do lugar escapole para o Leste",
+        "ru": "Гэндальф идёт в Дол Гулдур узнать, кто там правит, но хозяин крепости ускользает на Восток",
+        "tr": "Gandalf, kimin hüküm sürdüğünü öğrenmek için Dol Guldur'a gider, ama kalenin efendisi gizlice Doğu'ya kaçar",
+        "zh": "甘道夫前往多古尔都，探查盘踞者的身份，对方却悄然遁入东方"
+      }
+    },
+    {
+      "when": "TA 2850",
+      "text": {
+        "en": "Gandalf finds the dying Thráin in Dol Guldur and learns that the Necromancer is Sauron",
+        "de": "Gandalf findet in Dol Guldur den sterbenden Thráin und erfährt, dass der Nekromant Sauron ist",
+        "es": "Gandalf encuentra a Thráin moribundo en Dol Guldur y descubre que el Nigromante es Sauron",
+        "fr": "À Dol Guldur, Gandalf trouve Thráin mourant et apprend que le Nécromancien n'est autre que Sauron",
+        "it": "Gandalf trova Thráin morente a Dol Guldur e scopre che il Negromante è Sauron",
+        "ja": "ガンダルフがドル・グルドゥアで瀕死のスラインを見つけ、死人占い師の正体がサウロンだと知る",
+        "ko": "간달프가 돌 굴두르에서 죽어 가는 스라인을 발견하고 강령술사가 사우론임을 알게 된다",
+        "pt": "Gandalf encontra Thráin agonizante em Dol Guldur e descobre que o Necromante é Sauron",
+        "ru": "В Дол Гулдуре Гэндальф находит умирающего Траина и узнаёт, что Некромант — это Саурон",
+        "tr": "Gandalf, Dol Guldur'da ölmek üzere olan Thráin'i bulur ve Ölüçağıran'ın Sauron olduğunu öğrenir",
+        "zh": "甘道夫在多古尔都发现垂死的瑟莱因，并得知死灵法师就是索隆"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo saves the Dwarves from giant spiders and smuggles them out of Thranduil's halls in barrels",
+        "de": "Bilbo rettet die Zwerge vor Riesenspinnen und schmuggelt sie in Fässern aus Thranduils Hallen",
+        "es": "Bilbo salva a los enanos de arañas gigantes y los saca ocultos en barriles de las Estancias de Thranduil",
+        "fr": "Bilbon sauve les Nains des araignées géantes et les fait évader des Salles de Thranduil dans des tonneaux",
+        "it": "Bilbo salva i Nani dai ragni giganti e li fa evadere dalle Aule di Thranduil dentro dei barili",
+        "ja": "ビルボがドワーフを大蜘蛛から救い、樽に隠してスランドゥイルの館から脱出させる",
+        "ko": "빌보가 난쟁이들을 거대 거미에게서 구하고, 통에 숨겨 스란두일의 궁정에서 빼낸다",
+        "pt": "Bilbo salva os anões das aranhas gigantes e os tira às escondidas dos Salões de Thranduil em barris",
+        "ru": "Бильбо спасает гномов от гигантских пауков и тайком сплавляет их в бочках из чертогов Трандуила",
+        "tr": "Bilbo cüceleri dev örümceklerden kurtarır, sonra da fıçılar içinde Thranduil'in Salonları'ndan kaçırır",
+        "zh": "比尔博从巨蜘蛛口中救下矮人，又把他们藏进木桶，偷运出瑟兰杜伊的殿堂"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The White Council drives Sauron from Dol Guldur, but he has prepared his retreat to Mordor",
+        "de": "Der Weiße Rat vertreibt Sauron aus Dol Guldur, doch der hat seinen Rückzug nach Mordor bereits vorbereitet",
+        "es": "El Concilio Blanco expulsa a Sauron de Dol Guldur, pero él ya tiene preparada su retirada a Mordor",
+        "fr": "Le Conseil Blanc chasse Sauron de Dol Guldur, mais celui-ci a préparé sa retraite vers le Mordor",
+        "it": "Il Bianco Consiglio scaccia Sauron da Dol Guldur, ma lui ha già preparato la ritirata a Mordor",
+        "ja": "白の会議がサウロンをドル・グルドゥアから追うが、サウロンはすでにモルドールへ退く備えを整えている",
+        "ko": "백색회의가 사우론을 돌 굴두르에서 몰아내지만, 그는 이미 모르도르로 퇴각할 준비를 해 둔 뒤다",
+        "pt": "O Conselho Branco expulsa Sauron de Dol Guldur, mas ele já tem preparada a retirada para Mordor",
+        "ru": "Белый Совет изгоняет Саурона из Дол Гулдура, но тот заранее подготовил отход в Мордор",
+        "tr": "Ak Divan Sauron'u Dol Guldur'dan sürer, ama o Mordor'a çekilmek için hazırlığını çoktan yapmıştır",
+        "zh": "白道会将索隆逐出多古尔都，但他早已备好退往魔多的后路"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Thranduil throws back the forces of Dol Guldur while large parts of the forest burn",
+        "de": "Thranduil schlägt die Streitmacht aus Dol Guldur zurück, während weite Teile des Waldes brennen",
+        "es": "Thranduil rechaza a las fuerzas de Dol Guldur mientras arden grandes zonas del bosque",
+        "fr": "Thranduil repousse les forces de Dol Guldur tandis que brûlent de vastes pans de la forêt",
+        "it": "Thranduil respinge le forze di Dol Guldur mentre vaste zone della foresta bruciano",
+        "ja": "森の広い範囲が燃えるなか、スランドゥイルがドル・グルドゥアの軍勢を撃退する",
+        "ko": "숲의 넓은 지역이 불타는 가운데 스란두일이 돌 굴두르의 군대를 격퇴한다",
+        "pt": "Thranduil rechaça as forças de Dol Guldur enquanto grandes trechos da floresta ardem",
+        "ru": "Трандуил отбрасывает войска Дол Гулдура, пока огромные участки леса охвачены огнём",
+        "tr": "Ormanın büyük bölümleri yanarken Thranduil, Dol Guldur'un kuvvetlerini geri püskürtür",
+        "zh": "瑟兰杜伊击退多古尔都的大军，森林却有大片陷入火海"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Celeborn and Thranduil meet in the middle of the forest and rename it Eryn Lasgalen",
+        "de": "Celeborn und Thranduil treffen sich in der Mitte des Waldes und benennen ihn in Eryn Lasgalen um",
+        "es": "Celeborn y Thranduil se encuentran en mitad del bosque y le dan el nuevo nombre de Eryn Lasgalen",
+        "fr": "Celeborn et Thranduil se rencontrent au cœur de la forêt et la rebaptisent Eryn Lasgalen",
+        "it": "Celeborn e Thranduil si incontrano nel cuore della foresta e la ribattezzano Eryn Lasgalen",
+        "ja": "ケレボルンとスランドゥイルが森の中央で会い、森をエリン・ラスガレンと改名する",
+        "ko": "켈레보른과 스란두일이 숲 한가운데서 만나 숲의 이름을 에륀 라스갈렌으로 바꾼다",
+        "pt": "Celeborn e Thranduil se encontram no meio da floresta e lhe dão o novo nome de Eryn Lasgalen",
+        "ru": "Келеборн и Трандуил встречаются посреди леса и дают ему новое имя — Эрин Ласгален",
+        "tr": "Celeborn ile Thranduil ormanın ortasında buluşup ona yeni adını verir: Eryn Lasgalen",
+        "zh": "凯勒博恩与瑟兰杜伊在森林中央会面，将森林更名为埃林拉斯嘉兰"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Bilbo at the edge of Mirkwood, when he asks if they must really go through",
+        "de": "zu Bilbo am Rand des Düsterwalds, als er fragt, ob sie wirklich hindurchmüssen",
+        "es": "a Bilbo al borde del Bosque Negro, cuando pregunta si de veras hay que cruzarlo",
+        "fr": "à Bilbon, qui demande à l'orée de la Forêt Noire s'il faut vraiment traverser",
+        "it": "a Bilbo ai margini di Bosco Atro, quando chiede se devono proprio attraversarlo",
+        "ja": "本当に通り抜けねばならないのかと問うビルボに、闇の森の外れで",
+        "ko": "어둠숲 어귀에서, 정말 지나가야 하느냐고 묻는 빌보에게",
+        "pt": "a Bilbo, que, na orla da Floresta das Trevas, pergunta se têm mesmo de cruzá-la",
+        "ru": "на опушке Лихолесья, в ответ на вопрос Бильбо, неужели нужно идти через лес",
+        "tr": "ormandan geçmek sahiden şart mı diye soran Bilbo'ya, Kuyutorman'ın kıyısında",
+        "zh": "在黑森林边缘，比尔博问是否真的非穿过去不可时，对他说"
+      }
+    }
+  ]
+}

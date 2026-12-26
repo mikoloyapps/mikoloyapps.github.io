@@ -1,4 +1,4 @@
-![](elwing/1.jpg)
+![Elwing la Blanca, con aves blancas que vuelan a su lado entre las nubes](elwing/1.jpg)
 
 <53>**Elwing**, también conocida como **Elwing la Blanca**, era hija de Dior el Hermoso y de su esposa Nimloth. Era la hermana menor de los gemelos Eluréd y Elurín. Se convirtió en la esposa de Eärendil el Marinero y fue la madre de Elrond y Elros.
 

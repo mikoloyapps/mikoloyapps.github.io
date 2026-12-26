@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![Morgoth'un tutsağı Húrin, Thangorodrim'deki taş koltukta](turinTurambar/2.jpg)
 
 > *"Aurë entuluva! Gün yeniden doğacak!"*
 >> \- Húrin, Sayısız Gözyaşı Savaşı'nda Gothmog'un trollerine, Silmarillion

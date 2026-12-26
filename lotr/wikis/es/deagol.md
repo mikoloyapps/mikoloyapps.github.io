@@ -1,4 +1,4 @@
-![](deagol/1.jpg)
+![Déagol contempla el Anillo Único en su mano embarrada (película)](deagol/1.jpg)
 
 <53>**Déagol**, también conocido como **Nahald**, fue un hobbit de la estirpe de los Fuertes, de los Campos Gladios. Déagol fue primo y mejor amigo de Sméagol hasta que descubrió el Anillo.
 

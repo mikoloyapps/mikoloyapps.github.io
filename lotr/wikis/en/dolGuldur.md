@@ -1,4 +1,4 @@
-![](dolGuldur/1.jpg)
+![The ruined fortress of Dol Guldur on its hill in Mirkwood (film)](dolGuldur/1.jpg)
 
 > *"We fear that now it is inhabited again, and with power sevenfold."*
 >> \- Haldir, speaking to Frodo in The Fellowship of the Ring

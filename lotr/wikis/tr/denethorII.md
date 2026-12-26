@@ -1,4 +1,4 @@
-![](denethorII/1.jpg)
+![Denethor, boş tahtın aşağısındaki siyah Vekilharç koltuğunda (film)](denethorII/1.jpg)
 
 > *"Boromir'im benim! Şimdi sana ihtiyacımız var."*
 >> \- Denethor, Gandalf ile Pippin'e, Kralın Dönüşü
@@ -14,7 +14,7 @@
 
 <53>Denethor, yirmi beşinci Hükümran Vekilharç II. Ecthelion'un oğlu olarak Üçüncü Çağ'ın 2930 yılında doğdu. Ailesi, Kral Eärnur'un atını Minas Morgul'a sürüp ortadan kaybolmasından beri, yani dokuz yüzyıla yakın bir süredir Gondor'u yönetiyordu. Vekilharçlar kralların gücünü ellerinde tutar, ama boş bir tahtın aşağısındaki sade, kara bir koltukta otururlardı. Denethor uzun boylu, cesur ve bilgili bir adam olarak yetişti; duruşunda Gondor'un kuşaklardır görmediği bir krallık havası vardı.
 
-![](gondor/12.jpg)
+![Gandalf, Gölgeyele'yi kırlardan Minas Tirith'e doğru sürüyor (film)](gondor/12.jpg)
 
 #### Vekilharçların şehri Minas Tirith
 
@@ -101,7 +101,7 @@
 # Adlar
 ---
 
-![](denethor/1.jpg)
+![Laiquendi'den Denethor, elinde mızrağıyla bir dalın üzerinde çömelmiş](denethor/1.jpg)
 
 #### İlk Denethor, Yeşil Elflerin önderi
 

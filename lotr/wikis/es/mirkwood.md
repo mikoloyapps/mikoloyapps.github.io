@@ -1,4 +1,4 @@
-![](mirkwood/1.jpg)
+![Arañas gigantes acechan en sus telas, entre árboles del Bosque Negro (película)](mirkwood/1.jpg)
 
 > *"No hay senderos seguros en esta parte del mundo."*
 >> \- Gandalf a Bilbo, en la linde del bosque, en El hobbit

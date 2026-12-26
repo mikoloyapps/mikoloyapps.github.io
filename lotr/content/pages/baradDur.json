@@ -1,0 +1,219 @@
+{
+  "sentence": {
+    "en": "Barad-dûr, Sauron's Dark Tower in Mordor, was finished with the power of the One Ring: armies could level its walls, but its foundations held as long as the Ring did.",
+    "de": "Barad-dûr, Saurons Dunkler Turm in Mordor, wurde mit der Macht des Einen Rings vollendet: Heere konnten seine Mauern schleifen, doch seine Grundfesten hielten, solange der Ring bestand.",
+    "es": "Barad-dûr, la Torre Oscura de Sauron en Mordor, se terminó con el poder del Anillo Único: los ejércitos podían arrasar sus muros, pero los cimientos resistirían mientras existiera el Anillo.",
+    "fr": "Barad-dûr, la Tour Sombre de Sauron au Mordor, fut achevée grâce au pouvoir de l'Anneau Unique : des armées pouvaient raser ses murs, mais ses fondations tiendraient tant que durerait l'Anneau.",
+    "it": "Barad-dûr, la Torre Oscura di Sauron a Mordor, fu completata con il potere dell'Unico Anello: gli eserciti potevano abbatterne le mura, ma le fondamenta ressero finché durò l'Anello.",
+    "ja": "モルドールにそびえるサウロンの暗黒の塔バラド＝ドゥアは、一つの指輪の力で完成した。軍勢が城壁を打ち壊すことはできても、その土台は指輪があるかぎり揺るがなかった。",
+    "ko": "모르도르에 솟은 사우론의 암흑의 탑 바랏두르는 절대반지의 힘으로 완성되어, 군대가 성벽은 허물 수 있어도 반지가 있는 한 그 토대는 무너지지 않았다.",
+    "pt": "Barad-dûr, a Torre Escura de Sauron em Mordor, foi concluída com o poder do Um Anel: exércitos podiam arrasar suas muralhas, mas os alicerces resistiriam enquanto o Anel existisse.",
+    "ru": "Барад-дур, Тёмная башня Саурона в Мордоре, был достроен силой Кольца Всевластья: войска могли сровнять с землёй его стены, но основание стояло, пока существовало Кольцо.",
+    "tr": "Sauron'un Mordor'daki Karanlık Kulesi Barad-dûr, Tek Yüzük'ün gücüyle tamamlandı; ordular duvarlarını yerle bir edebilirdi, ama temelleri Yüzük var oldukça ayakta kaldı.",
+    "zh": "巴拉督尔是索隆在魔多的邪黑塔，借至尊戒之力建成：大军可以夷平它的高墙，但只要魔戒尚存，它的根基就不会毁灭。"
+  },
+  "facts": [
+    {
+      "label": "ruler",
+      "wiki": "sauron"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "On a spur of the Ash Mountains, Mordor",
+        "de": "Ausläufer des Aschengebirges, Mordor",
+        "es": "Espolón de las Montañas de Ceniza",
+        "fr": "Éperon des Montagnes de Cendre, Mordor",
+        "it": "Su uno sperone dei Monti Cenere, Mordor",
+        "ja": "モルドール、灰の山脈の支脈",
+        "ko": "모르도르 잿빛산맥의 지맥 위",
+        "pt": "Esporão das Montanhas de Cinza, Mordor",
+        "ru": "Отрог Пепельных гор, Мордор",
+        "tr": "Mordor, Kül Dağları'nın bir çıkıntısı",
+        "zh": "魔多，灰烬山脉的一处支脉上"
+      },
+      "wiki": "mordor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Lugbúrz, in the Black Speech",
+        "de": "Lugbúrz, in der Schwarzen Sprache",
+        "es": "Lugbúrz, en Lengua Negra",
+        "fr": "Lugbúrz, en Noir Parler",
+        "it": "Lugbúrz, in Linguaggio Nero",
+        "ja": "ルグブルズ（暗黒語）",
+        "ko": "루그부르즈(암흑어)",
+        "pt": "Lugbúrz, na Língua Negra",
+        "ru": "Лугбурз (на Чёрном наречии)",
+        "tr": "Lugbúrz (Kara Lisan)",
+        "zh": "路格布尔兹（黑语）"
+      }
+    },
+    {
+      "label": "founded",
+      "text": {
+        "en": "Begun about SA 1000, done about SA 1600",
+        "de": "Baubeginn um 1000, fertig um 1600 Z. Z.",
+        "es": "Hacia 1000 S. E.; acabada hacia 1600",
+        "fr": "De S.A. 1000 à S.A. 1600 environ",
+        "it": "Dal 1000 S.E. circa al 1600 S.E. circa",
+        "ja": "第二紀1000年頃着工、1600年頃完成",
+        "ko": "제2시대 1000년경~1600년경",
+        "pt": "Obras de c. 1000 S.E. a c. 1600 S.E.",
+        "ru": "Строился ок. 1000–1600 гг. В. Э.",
+        "tr": "İ.Ç. 1000 civarı (bitişi 1600 civarı)",
+        "zh": "约第二纪元1000年动工，1600年建成"
+      }
+    },
+    {
+      "label": "destroyed",
+      "when": "TA 3019"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Sauron chooses Mordor as his stronghold and begins to build the Dark Tower",
+        "de": "Sauron wählt Mordor zu seinem Bollwerk und beginnt mit dem Bau des Dunklen Turms",
+        "es": "Sauron elige Mordor como fortaleza y empieza a construir la Torre Oscura",
+        "fr": "Sauron choisit le Mordor pour place forte et entreprend de bâtir la Tour Sombre",
+        "it": "Sauron sceglie Mordor come roccaforte e comincia a costruire la Torre Oscura",
+        "ja": "サウロンがモルドールを拠点に選び、暗黒の塔の建設に着手する",
+        "ko": "사우론이 모르도르를 근거지로 삼고 암흑의 탑을 쌓기 시작한다",
+        "pt": "Sauron escolhe Mordor como seu reduto e começa a erguer a Torre Escura",
+        "ru": "Саурон избирает Мордор своим оплотом и начинает строить Тёмную башню",
+        "tr": "Sauron, kalesi olarak Mordor'u seçer ve Karanlık Kule'yi inşa etmeye başlar",
+        "zh": "索隆选定魔多作为据点，开始修建邪黑塔"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron forges the One Ring and completes Barad-dûr with its strength",
+        "de": "Sauron schmiedet den Einen Ring und vollendet mit dessen Kraft Barad-dûr",
+        "es": "Sauron forja el Anillo Único y con su poder termina Barad-dûr",
+        "fr": "Sauron forge l'Anneau Unique et achève Barad-dûr grâce à sa puissance",
+        "it": "Sauron forgia l'Unico Anello e con il suo potere completa Barad-dûr",
+        "ja": "サウロンが一つの指輪を鍛え、その力でバラド＝ドゥアを完成させる",
+        "ko": "사우론이 절대반지를 벼리고 그 힘으로 바랏두르를 완성한다",
+        "pt": "Sauron forja o Um Anel e, com a força dele, conclui Barad-dûr",
+        "ru": "Саурон куёт Кольцо Всевластья и его силой завершает Барад-дур",
+        "tr": "Sauron Tek Yüzük'ü döver ve Barad-dûr'u onun gücüyle tamamlar",
+        "zh": "索隆铸成至尊戒，并借其力量建成巴拉督尔"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "The Last Alliance wins on Dagorlad and lays siege to Barad-dûr",
+        "de": "Das Letzte Bündnis siegt auf Dagorlad und belagert Barad-dûr",
+        "es": "La Última Alianza vence en Dagorlad y pone sitio a Barad-dûr",
+        "fr": "La Dernière Alliance l'emporte à Dagorlad et met le siège devant Barad-dûr",
+        "it": "L'Ultima Alleanza vince a Dagorlad e cinge d'assedio Barad-dûr",
+        "ja": "最後の同盟がダゴルラドの戦いに勝利し、バラド＝ドゥアを包囲する",
+        "ko": "최후의 동맹이 다고를라드에서 승리하고 바랏두르를 포위한다",
+        "pt": "A Última Aliança vence em Dagorlad e sitia Barad-dûr",
+        "ru": "Последний союз побеждает на Дагорладе и осаждает Барад-дур",
+        "tr": "Son İttifak, Dagorlad'da zafer kazanır ve Barad-dûr'u kuşatır",
+        "zh": "最后联盟在达戈拉德得胜，随即围攻巴拉督尔"
+      }
+    },
+    {
+      "when": "SA 3440",
+      "text": {
+        "en": "A stone hurled from the tower kills Anárion, Elendil's younger son",
+        "de": "Ein vom Turm geschleuderter Stein tötet Anárion, Elendils jüngeren Sohn",
+        "es": "Una piedra lanzada desde la torre mata a Anárion, el hijo menor de Elendil",
+        "fr": "Une pierre lancée de la tour tue Anárion, fils cadet d'Elendil",
+        "it": "Una pietra scagliata dalla torre uccide Anárion, figlio minore di Elendil",
+        "ja": "塔から放たれた石が、エレンディルの次男アナーリオンの命を奪う",
+        "ko": "탑에서 날아온 돌에 엘렌딜의 작은아들 아나리온이 목숨을 잃는다",
+        "pt": "Uma pedra lançada da torre mata Anárion, o filho mais novo de Elendil",
+        "ru": "Камень, брошенный с башни, убивает Анариона, младшего сына Элендила",
+        "tr": "Kuleden fırlatılan bir taş, Elendil'in küçük oğlu Anárion'u öldürür",
+        "zh": "塔上掷下的一块石头砸死了埃兰迪尔的次子阿纳瑞安"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Sauron is overthrown and the victors level his tower, but its foundations remain",
+        "de": "Sauron wird gestürzt, und die Sieger schleifen seinen Turm, doch die Grundfesten bleiben",
+        "es": "Sauron es derrotado y los vencedores arrasan su torre, pero los cimientos perduran",
+        "fr": "Sauron est renversé et les vainqueurs rasent sa tour, mais les fondations demeurent",
+        "it": "Sauron è sconfitto e i vincitori radono al suolo la sua torre, ma le fondamenta restano",
+        "ja": "サウロンが倒され、勝者たちが塔を打ち壊すが、土台は残る",
+        "ko": "사우론이 쓰러지고 승자들이 탑을 허물지만 토대는 남는다",
+        "pt": "Sauron é derrotado e os vencedores arrasam sua torre, mas os alicerces permanecem",
+        "ru": "Саурон повержен, победители сравнивают его башню с землёй, но основание остаётся",
+        "tr": "Sauron devrilir, galipler kulesini yerle bir eder, ama temelleri kalır",
+        "zh": "索隆被推翻，胜利者将他的高塔夷为平地，塔基却依然留存"
+      }
+    },
+    {
+      "when": "TA 2951",
+      "text": {
+        "en": "Sauron declares himself openly in Mordor and begins to rebuild Barad-dûr",
+        "de": "Sauron gibt sich in Mordor offen zu erkennen und beginnt, Barad-dûr wieder aufzubauen",
+        "es": "Sauron se da a conocer abiertamente en Mordor y empieza a reconstruir Barad-dûr",
+        "fr": "Sauron se déclare ouvertement au Mordor et commence à rebâtir Barad-dûr",
+        "it": "Sauron si rivela apertamente a Mordor e comincia a ricostruire Barad-dûr",
+        "ja": "サウロンがモルドールで公然と名乗りを上げ、バラド＝ドゥアの再建を始める",
+        "ko": "사우론이 모르도르에서 공공연히 정체를 드러내고 바랏두르를 다시 세우기 시작한다",
+        "pt": "Sauron se declara abertamente em Mordor e começa a reconstruir Barad-dûr",
+        "ru": "Саурон открыто объявляет о себе в Мордоре и начинает отстраивать Барад-дур",
+        "tr": "Sauron, Mordor'da kendini açıkça ilan eder ve Barad-dûr'u yeniden inşa etmeye başlar",
+        "zh": "索隆在魔多公开现身，开始重建巴拉督尔"
+      }
+    },
+    {
+      "when": "TA 3017",
+      "text": {
+        "en": "Sauron releases Gollum, who has let out the names Baggins and Shire under torture",
+        "de": "Sauron lässt Gollum frei, der unter der Folter die Namen Beutlin und Auenland preisgegeben hat",
+        "es": "Sauron suelta a Gollum, que bajo tortura ha revelado los nombres de Bolsón y la Comarca",
+        "fr": "Sauron relâche Gollum, qui a livré sous la torture les noms de Sacquet et de Comté",
+        "it": "Sauron libera Gollum, che sotto tortura si è lasciato sfuggire i nomi Baggins e Contea",
+        "ja": "サウロンが、拷問の末に「バギンズ」と「ホビット庄」の名を吐いたゴクリを解き放つ",
+        "ko": "고문 끝에 골목쟁이네와 샤이어라는 이름을 실토한 골룸을 사우론이 풀어 준다",
+        "pt": "Sauron solta Gollum, que, sob tortura, deixou escapar os nomes Bolseiro e Condado",
+        "ru": "Саурон отпускает Голлума, который под пыткой выдал слова «Бэггинс» и «Шир»",
+        "tr": "Sauron, işkence altında Baggins ve Shire adlarını ağzından kaçıran Gollum'u serbest bırakır",
+        "zh": "索隆释放咕噜，后者已在酷刑下吐露“巴金斯”和“夏尔”这两个名字"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The One Ring perishes in Mount Doom, and Sam watches the Dark Tower collapse",
+        "de": "Der Eine Ring vergeht im Schicksalsberg, und Sam sieht den Dunklen Turm einstürzen",
+        "es": "El Anillo Único perece en el Monte del Destino y Sam ve derrumbarse la Torre Oscura",
+        "fr": "L'Anneau Unique périt dans la Montagne du Destin, et Sam voit s'effondrer la Tour Sombre",
+        "it": "L'Unico Anello va distrutto a Monte Fato e Sam vede crollare la Torre Oscura",
+        "ja": "一つの指輪が滅びの山で消滅し、サムが暗黒の塔の崩壊を目にする",
+        "ko": "절대반지가 운명의 산에서 소멸하고, 샘이 암흑의 탑이 무너지는 광경을 지켜본다",
+        "pt": "O Um Anel é destruído na Montanha da Perdição, e Sam vê a Torre Escura desabar",
+        "ru": "Кольцо Всевластья гибнет в Роковой горе, и Сэм видит, как рушится Тёмная башня",
+        "tr": "Tek Yüzük Hüküm Dağı'nda yok olur, Sam Karanlık Kule'nin çöküşünü izler",
+        "zh": "至尊戒在末日山中毁灭，山姆目睹邪黑塔崩塌"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "when Frodo looks out from Amon Hen with the Ring on his finger",
+        "de": "als Frodo mit dem Ring am Finger vom Amon Hen in die Ferne blickt",
+        "es": "cuando Frodo mira desde Amon Hen con el Anillo en el dedo",
+        "fr": "quand Frodon regarde au loin depuis Amon Hen, l'Anneau au doigt",
+        "it": "quando Frodo guarda lontano da Amon Hen con l'Anello al dito",
+        "ja": "指輪をはめたフロドがアモン・ヘンから見渡したとき",
+        "ko": "반지를 낀 프로도가 아몬 헨에서 먼 곳을 바라볼 때",
+        "pt": "quando Frodo olha ao longe do alto de Amon Hen, com o Anel no dedo",
+        "ru": "когда Фродо с Кольцом на пальце смотрит вдаль с Амон Хена",
+        "tr": "Frodo, parmağında Yüzük'le Amon Hen'den etrafa bakarken",
+        "zh": "弗罗多手戴魔戒，从阿蒙汉向外眺望时"
+      }
+    }
+  ]
+}

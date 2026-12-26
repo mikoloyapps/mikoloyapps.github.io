@@ -1,4 +1,4 @@
-![](tomBombadil/7.jpg)
+![Baya de Oro tira de la barba a Tom Bombadil y lo mete en el agua](tomBombadil/7.jpg)
 
 > *"¡Reíd y alegraos! Soy Baya de Oro, hija del Río."*
 >> \- Baya de Oro, a Frodo en La Comunidad del Anillo

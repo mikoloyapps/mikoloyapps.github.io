@@ -1,4 +1,4 @@
-![](urukHai/1.jpg)
+![Gepanzerte Uruk-hai stehen vor Helms Klamm im Regen (Film)](urukHai/1.jpg)
 
 > *„Wir sind die kämpfenden Uruk-hai! Wir haben den großen Krieger erschlagen.“*
 >> \- Uglúk zu den Orks aus Mordor und Moria, in „Die zwei Türme“

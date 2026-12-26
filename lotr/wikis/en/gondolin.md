@@ -1,4 +1,4 @@
-![](gondolin/1.jpg)
+![The white walls of Gondolin before the Encircling Mountains](gondolin/1.jpg)
 
 > *"Love not too well the work of thy hands..."*
 >> \- Ulmo, to Turgon before he leaves Nevrast, in The Silmarillion

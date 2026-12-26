@@ -1,4 +1,4 @@
-![](beorn/1.jpg)
+![Los enanos cierran a empujones la puerta ante Beorn en forma de oso (película)](beorn/1.jpg)
 
 > *"Es muy fuerte, y es un cambiapieles."*
 >> \- Gandalf, a Bilbo, cerca de la Carroca, en El hobbit

@@ -1,4 +1,4 @@
-![](gondolin/1.jpg)
+![Le bianche mura di Gondolin davanti ai Monti Cerchianti](gondolin/1.jpg)
 
 > *"Non amare troppo l'opera delle tue mani..."*
 >> \- Ulmo, a Turgon prima che questi lasci Nevrast, ne Il Silmarillion

@@ -1,0 +1,190 @@
+{
+  "sentence": {
+    "en": "The Teleri were the largest clan of the Elves and the last to reach Aman, singers and shipbuilders whose swan ships the Ñoldor took by the sword.",
+    "de": "Die Teleri waren der größte Stamm der Elben und erreichten Aman als letzte: Sänger und Schiffbauer, deren Schwanenschiffe die Noldor mit dem Schwert an sich brachten.",
+    "es": "Los Teleri, el clan más numeroso de los Elfos y el último en llegar a Aman, fueron cantores y constructores de barcos cuyas naves en forma de cisne tomaron los Noldor por la espada.",
+    "fr": "Chanteurs et bâtisseurs de navires, les Teleri formaient le plus grand clan des Elfes et furent les derniers à atteindre Aman ; les Noldor s'emparèrent de leurs nefs-cygnes par l'épée.",
+    "it": "I Teleri furono la schiera più numerosa degli Elfi e l'ultima a giungere ad Aman: cantori e costruttori di navi, a cui i Noldor strapparono con la spada le navi-cigno.",
+    "ja": "テレリはエルフの最大の氏族で、最後にアマンへたどり着いた。歌と船造りに秀でた民であったが、その白鳥の船はノルドールに剣をもって奪われた。",
+    "ko": "텔레리는 요정 가운데 가장 큰 무리이자 아만에 가장 늦게 닿은 이들로, 노래와 배 짓기에 능했으나 그 백조 배들을 놀도르의 칼에 빼앗겼다.",
+    "pt": "Os Teleri foram o maior clã dos elfos e o último a chegar a Aman, cantores e construtores de barcos cujos navios-cisne os Noldor tomaram pela espada.",
+    "ru": "Телери — самый многочисленный из эльфийских родов, последним достигший Амана; певцы и корабелы, чьи корабли-лебеди нолдор отняли мечом.",
+    "tr": "Elflerin en kalabalık ve Aman'a en son ulaşan boyu olan Teleri, şarkıcı ve gemi ustası bir halktı; kuğu gemilerini Noldor kılıç zoruyla ellerinden aldı.",
+    "zh": "泰勒瑞族是精灵中人数最多的一支，也最晚抵达阿门洲；他们善歌唱、精造船，诺多族却用刀剑夺走了他们的天鹅船。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Fair voices, love of the sea, swan ships",
+        "de": "Gesang, Liebe zum Meer, Schwanenschiffe",
+        "es": "Bellas voces, amor al mar, naves cisne",
+        "fr": "Voix pures, amour de la mer, nefs-cygnes",
+        "it": "Belle voci, amore del mare, navi-cigno",
+        "ja": "美しい声、海への愛、白鳥の船",
+        "ko": "고운 목소리, 바다 사랑, 백조 배",
+        "pt": "Belas vozes, amor ao mar, navios-cisne",
+        "ru": "Дивное пение, тяга к морю, суда-лебеди",
+        "tr": "Güzel sesler, deniz aşkı, kuğu gemileri",
+        "zh": "歌喉优美，热爱大海，天鹅船"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Alqualondë, the Swan Harbour, in Aman",
+        "de": "Alqualonde, der Schwanenhafen, in Aman",
+        "es": "Alqualondë, Puerto de los Cisnes (Aman)",
+        "fr": "Alqualondë, le Port des Cygnes, en Aman",
+        "it": "Alqualondë, il Porto dei Cigni, ad Aman",
+        "ja": "アマンの白鳥港アルクウァロンデ",
+        "ko": "아만의 백조항구 알쿠알론데",
+        "pt": "Alqualondë, o Porto dos Cisnes, em Aman",
+        "ru": "Альквалондэ, Лебединая Гавань (Аман)",
+        "tr": "Aman'daki Kuğu Limanı Alqualondë",
+        "zh": "阿门洲的天鹅港澳阔泷迪"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Olwë, younger brother of Elwë",
+        "de": "Olwe, jüngerer Bruder Elwes",
+        "es": "Olwë, hermano menor de Elwë",
+        "fr": "Olwë, frère cadet d'Elwë",
+        "it": "Olwë, fratello minore di Elwë",
+        "ja": "エルウェの弟オルウェ",
+        "ko": "엘웨의 아우 올웨",
+        "pt": "Olwë, irmão mais novo de Elwë",
+        "ru": "Ольвэ, младший брат Эльвэ",
+        "tr": "Elwë'nin küçük kardeşi Olwë",
+        "zh": "欧尔威，埃尔威之弟"
+      },
+      "wiki": "olwe"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Lindar (\"Singers\"), Nelyar",
+        "de": "Lindar („Sänger“), Nelyar",
+        "es": "Lindar («Cantores»), Nelyar",
+        "fr": "Lindar (« Chanteurs »), Nelyar",
+        "it": "Lindar (\"Cantori\"), Nelyar",
+        "ja": "リンダール（「歌い手」）、ネルヤール",
+        "ko": "린다르(노래하는 이들), 넬랴르",
+        "pt": "Lindar (“Cantores”), Nelyar",
+        "ru": "Линдар («Певцы»), нельяр",
+        "tr": "Lindar (\"Şarkıcılar\"), Nelyar",
+        "zh": "林达（“歌者”）、奈利雅"
+      }
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Telerin, or Lindalambë",
+        "de": "Telerin oder Lindalambe",
+        "es": "Telerin, o lindalambë",
+        "fr": "Telerin, ou lindalambë",
+        "it": "Telerin, o Lindalambë",
+        "ja": "テレリ語（リンダランベ）",
+        "ko": "텔레린 또는 린달람베",
+        "pt": "Telerin, ou lindalambë",
+        "ru": "Телерин, или линдаламбэ",
+        "tr": "Telerin ya da Lindalambë",
+        "zh": "泰勒瑞语，又称林达语"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Teleri fall behind the other clans as they search for their lost king Elwë",
+        "de": "Die Teleri bleiben hinter den anderen Stämmen zurück, weil sie nach ihrem verschollenen König Elwe suchen",
+        "es": "Los Teleri quedan rezagados de los otros clanes mientras buscan a Elwë, su rey perdido",
+        "fr": "Les Teleri se laissent distancer par les autres clans en cherchant leur roi disparu, Elwë",
+        "it": "I Teleri restano indietro rispetto alle altre schiere mentre cercano Elwë, il loro re scomparso",
+        "ja": "行方知れずの王エルウェを捜すうち、テレリはほかの氏族に後れを取る",
+        "ko": "텔레리가 사라진 왕 엘웨를 찾느라 다른 무리보다 뒤처진다",
+        "pt": "Os Teleri ficam para trás dos outros clãs enquanto procuram Elwë, seu rei perdido",
+        "ru": "Телери отстают от других родов, разыскивая своего пропавшего короля Эльвэ",
+        "tr": "Teleri, kayıp kralları Elwë'yi ararken öteki boyların gerisinde kalır",
+        "zh": "泰勒瑞族四处寻找失踪的王埃尔威，落在了其他宗族后面"
+      }
+    },
+    {
+      "text": {
+        "en": "The Maia Ossë befriends the waiting Teleri and persuades many to stay in Middle-earth",
+        "de": "Der Maia Osse freundet sich mit den wartenden Teleri an und überredet viele, in Mittelerde zu bleiben",
+        "es": "El Maia Ossë traba amistad con los Teleri que esperan y convence a muchos de quedarse en la Tierra Media",
+        "fr": "Le Maia Ossë se prend d'amitié pour les Teleri en attente et en décide beaucoup à rester en Terre du Milieu",
+        "it": "Il Maia Ossë stringe amicizia con i Teleri in attesa e convince molti a restare nella Terra di Mezzo",
+        "ja": "マイアのオッセが待ち続けるテレリと親しくなり、多くの者を説いて中つ国にとどまらせる",
+        "ko": "마이아 옷세가 기다리던 텔레리와 친구가 되어 많은 이를 가운데땅에 남도록 설득한다",
+        "pt": "O Maia Ossë faz amizade com os Teleri que aguardam e convence muitos a ficar na Terra-média",
+        "ru": "Майа Оссэ заводит дружбу с ожидающими телери и уговаривает многих остаться в Средиземье",
+        "tr": "Maia Ossë, bekleyen Teleri'yle dost olur ve birçoğunu Orta Dünya'da kalmaya ikna eder",
+        "zh": "迈雅欧西与等候中的泰勒瑞族结下友谊，并说服许多人留在中洲"
+      }
+    },
+    {
+      "text": {
+        "en": "Ulmo anchors the island of Tol Eressëa in the Bay of Eldamar, and the Teleri live there",
+        "de": "Ulmo verankert die Insel Tol Eressea in der Bucht von Eldamar, und die Teleri leben dort",
+        "es": "Ulmo ancla la isla de Tol Eressëa en la Bahía de Eldamar, y los Teleri habitan en ella",
+        "fr": "Ulmo ancre l'île de Tol Eressëa dans la Baie d'Eldamar, et les Teleri s'y établissent",
+        "it": "Ulmo àncora l'isola di Tol Eressëa nella Baia di Eldamar, e i Teleri vi si stabiliscono",
+        "ja": "ウルモがトル・エレッセアの島をエルダマール湾に繋ぎ留め、テレリがそこに住む",
+        "ko": "울모가 톨 에렛세아섬을 엘다마르만에 고정하고, 텔레리가 그곳에 산다",
+        "pt": "Ulmo ancora a ilha de Tol Eressëa na Baía de Eldamar, e os Teleri passam a viver ali",
+        "ru": "Улмо закрепляет остров Тол Эрессеа в заливе Эльдамар, и телери поселяются на нём",
+        "tr": "Ulmo, Tol Eressëa adasını Eldamar Körfezi'ne demirler; Teleri de orada yaşar",
+        "zh": "乌欧牟将托尔埃瑞西亚岛固定在埃尔达玛湾，泰勒瑞族在岛上定居"
+      }
+    },
+    {
+      "text": {
+        "en": "The Teleri learn to build ships and leave Tol Eressëa for the shores of Aman",
+        "de": "Die Teleri erlernen den Schiffbau und verlassen Tol Eressea, um an die Küste Amans zu gelangen",
+        "es": "Los Teleri aprenden a construir barcos y dejan Tol Eressëa por las costas de Aman",
+        "fr": "Les Teleri apprennent à construire des navires et quittent Tol Eressëa pour les rivages d'Aman",
+        "it": "I Teleri imparano a costruire navi e lasciano Tol Eressëa per le rive di Aman",
+        "ja": "テレリが船造りを学び、トル・エレッセアを離れてアマンの岸辺へ渡る",
+        "ko": "텔레리가 배 짓는 법을 배워 톨 에렛세아를 떠나 아만 해안으로 간다",
+        "pt": "Os Teleri aprendem a construir navios e trocam Tol Eressëa pelas praias de Aman",
+        "ru": "Телери учатся строить корабли и покидают Тол Эрессеа, отплывая к берегам Амана",
+        "tr": "Teleri gemi yapmayı öğrenir ve Tol Eressëa'dan ayrılıp Aman kıyılarına geçer",
+        "zh": "泰勒瑞族学会造船，离开托尔埃瑞西亚，前往阿门洲海岸"
+      }
+    },
+    {
+      "text": {
+        "en": "The Ñoldor seize the swan ships at Alqualondë and slay many Teleri in the First Kinslaying",
+        "de": "Die Noldor rauben in Alqualonde die Schwanenschiffe und erschlagen im Ersten Sippenmord viele Teleri",
+        "es": "Los Noldor toman las naves de Alqualondë y matan a muchos Teleri en la Primera Matanza de los Hermanos",
+        "fr": "Au Premier Massacre Fratricide, les Noldor prennent les nefs-cygnes à Alqualondë et tuent de nombreux Teleri",
+        "it": "I Noldor s'impadroniscono delle navi-cigno ad Alqualondë e uccidono molti Teleri nel Primo Fratricidio",
+        "ja": "ノルドールがアルクウァロンデで白鳥の船を奪い、第一の同族殺害で多くのテレリを殺す",
+        "ko": "제1차 동족살해에서 놀도르가 알쿠알론데의 백조 배들을 빼앗고 수많은 텔레리를 죽인다",
+        "pt": "Os Noldor tomam os navios-cisne em Alqualondë e matam muitos Teleri no Primeiro Fratricídio",
+        "ru": "Нолдор захватывают корабли-лебеди в Альквалондэ и убивают множество телери в Первом братоубийстве",
+        "tr": "Noldor, Birinci Akraba Kıyımı'nda Alqualondë'deki kuğu gemilerine el koyar, pek çok Teleri'yi öldürür",
+        "zh": "诺多族在澳阔泷迪强夺天鹅船，杀害众多泰勒瑞族精灵，是为第一次亲族残杀"
+      }
+    },
+    {
+      "text": {
+        "en": "The Teleri forgive the Ñoldor for the Kinslaying, and the two kindreds are at peace again",
+        "de": "Die Teleri vergeben den Noldor den Sippenmord, und zwischen beiden Völkern herrscht wieder Frieden",
+        "es": "Los Teleri perdonan a los Noldor la Matanza de los Hermanos, y vuelve la paz entre los dos linajes",
+        "fr": "Les Teleri pardonnent aux Noldor le Massacre Fratricide, et la paix revient entre les deux peuples",
+        "it": "I Teleri perdonano ai Noldor il Fratricidio e tra le due stirpi torna la pace",
+        "ja": "テレリが同族殺害の罪を犯したノルドールを赦し、両族の間に再び平和が戻る",
+        "ko": "텔레리가 동족살해를 저지른 놀도르를 용서하고, 두 종족은 다시 화평을 누린다",
+        "pt": "Os Teleri perdoam aos Noldor o Fratricídio, e os dois povos voltam a viver em paz",
+        "ru": "Телери прощают нолдор Братоубийство, и между двумя народами вновь воцаряется мир",
+        "tr": "Teleri, Akraba Kıyımı için Noldor'u bağışlar ve iki halk yeniden barışır",
+        "zh": "泰勒瑞族宽恕了诺多族亲族残杀的罪行，两族重归于好"
+      }
+    }
+  ]
+}

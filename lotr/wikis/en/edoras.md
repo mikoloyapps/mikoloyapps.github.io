@@ -1,4 +1,4 @@
-![](edoras/1.jpg)
+![Edoras and the Golden Hall below the White Mountains](edoras/1.jpg)
 
 > *"The light of it shines far over the land."*
 >> \- Legolas, to Gandalf, Aragorn and Gimli, in The Two Towers

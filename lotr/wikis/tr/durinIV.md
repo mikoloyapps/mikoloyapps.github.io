@@ -1,4 +1,4 @@
-![](durinIV/1.jpg)
+![IV. Durin, parıldayan bir mithril cevheri parçasını havaya kaldırıyor (dizi)](durinIV/1.jpg)
 
 <53>**IV. Durin**, İkinci Çağ'da Durin'in Halkı'nın ve Khazad-dûm'un Kralı'ydı.
 

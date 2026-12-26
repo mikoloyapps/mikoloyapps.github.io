@@ -1,4 +1,4 @@
-![](irime/1.jpg)
+![Uma despedida na partida dos Noldor de Valinor](irime/1.jpg)
 
 <53>**Írimë** foi uma elfa noldorin, a filha mais nova de Finwë, Alto Rei dos Noldor, e de Indis; irmã de Fingolfin, Finarfin e Findis, e meia-irmã de Fëanor.
 

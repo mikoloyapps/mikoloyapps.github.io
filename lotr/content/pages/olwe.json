@@ -1,0 +1,210 @@
+{
+  "sentence": {
+    "en": "Thingol's younger brother Olwë ruled the Teleri at Alqualondë, and when he refused Fëanor the Swanships, Elves killed Elves for them.",
+    "de": "Thingols jüngerer Bruder Olwe herrschte in Alqualonde über die Teleri, und als er Feanor die Schwanenschiffe verweigerte, erschlugen Elben um dieser Schiffe willen andere Elben.",
+    "es": "Olwë, hermano menor de Thingol, gobernaba a los Teleri en Alqualondë y, cuando negó a Fëanor los barcos cisne, los Elfos mataron a otros Elfos por ellos.",
+    "fr": "Olwë, frère cadet de Thingol, régnait sur les Teleri à Alqualondë ; quand il refusa les navires-cygnes à Fëanor, des Elfes tuèrent d'autres Elfes pour s'en emparer.",
+    "it": "Olwë, fratello minore di Thingol, regnava sui Teleri ad Alqualondë: quando negò a Fëanor le navi cigno, gli Elfi uccisero altri Elfi per averle.",
+    "ja": "シンゴルの弟オルウェはアルクウァロンデでテレリを治めたが、フェアノールに白鳥の船を渡すことを拒んだとき、その船をめぐってエルフがエルフを殺した。",
+    "ko": "싱골의 아우 올웨는 알쿠알론데에서 텔레리를 다스렸고, 그가 페아노르에게 백조 배를 내주지 않자 요정이 배를 두고 요정을 죽이는 일이 벌어졌다.",
+    "pt": "Olwë, irmão mais novo de Thingol, governava os Teleri em Alqualondë e, quando negou a Fëanor os navios-cisne, elfos mataram elfos por causa deles.",
+    "ru": "Ольвэ, младший брат Тингола, правил телери в Альквалондэ, и, когда он отказался отдать Феанору лебединые корабли, эльфы стали убивать из-за них эльфов.",
+    "tr": "Thingol'ün küçük kardeşi Olwë, Alqualondë'de Teleri'ye hükmediyordu; kuğu gemilerini Fëanor'a vermeyi reddedince elfler bu gemiler uğruna elfleri öldürdü.",
+    "zh": "辛葛的弟弟欧尔威在澳阔泷迪统治泰勒瑞族；他拒绝把天鹅船交给费艾诺，精灵便为了这些船自相残杀。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of the Teleri, Lord of Alqualondë",
+        "de": "König der Teleri, Herr von Alqualonde",
+        "es": "Rey de los Teleri, Señor de Alqualondë",
+        "fr": "Roi des Teleri, Seigneur d'Alqualondë",
+        "it": "Re dei Teleri, Signore di Alqualondë",
+        "ja": "テレリの王、アルクウァロンデの領主",
+        "ko": "텔레리의 왕, 알쿠알론데의 영주",
+        "pt": "Rei dos Teleri, Senhor de Alqualondë",
+        "ru": "Король телери, Владыка Альквалондэ",
+        "tr": "Teleri'nin Kralı, Alqualondë Efendisi",
+        "zh": "泰勒瑞族之王、澳阔泷迪领主"
+      },
+      "wiki": "teleri"
+    },
+    {
+      "label": "brother",
+      "wiki": "thingol"
+    },
+    {
+      "label": "daughter",
+      "text": {
+        "en": "Eärwen, mother of Galadriel",
+        "de": "Earwen, Galadriels Mutter",
+        "es": "Eärwen, madre de Galadriel",
+        "fr": "Eärwen, mère de Galadriel",
+        "it": "Eärwen, madre di Galadriel",
+        "ja": "ガラドリエルの母エアルウェン",
+        "ko": "갈라드리엘의 어머니 에아르웬",
+        "pt": "Eärwen, mãe de Galadriel",
+        "ru": "Эарвен, мать Галадриэли",
+        "tr": "Galadriel'in annesi Eärwen",
+        "zh": "埃雅玟，加拉德瑞尔之母"
+      },
+      "wiki": "earwen"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Refusing Fëanor the Swanships",
+        "de": "Die Feanor verweigerten Schwanenschiffe",
+        "es": "Negar a Fëanor los barcos cisne",
+        "fr": "Avoir refusé les navires-cygnes à Fëanor",
+        "it": "Il rifiuto delle navi cigno a Fëanor",
+        "ja": "フェアノールに白鳥の船を渡さなかったこと",
+        "ko": "페아노르의 백조 배 요구를 거절",
+        "pt": "Negar a Fëanor os navios-cisne",
+        "ru": "Отказ дать Феанору лебединые корабли",
+        "tr": "Fëanor'a kuğu gemilerini vermeyişi",
+        "zh": "拒绝把天鹅船交给费艾诺"
+      },
+      "wiki": "feanor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Volwë, by some of the Teleri",
+        "de": "Volwe, bei einigen der Teleri",
+        "es": "Volwë, entre algunos de los Teleri",
+        "fr": "Volwë, chez certains Teleri",
+        "it": "Volwë, per alcuni dei Teleri",
+        "ja": "ヴォルウェ（一部のテレリの呼び名）",
+        "ko": "볼웨(일부 텔레리의 호칭)",
+        "pt": "Volwë, entre alguns dos Teleri",
+        "ru": "Вольвэ — у некоторых телери",
+        "tr": "Volwë (bazı Teleri arasında)",
+        "zh": "沃尔威（部分泰勒瑞族的叫法）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Olwë and his brother Elwë lead the Teleri west from Cuiviénen",
+        "de": "Olwe und sein Bruder Elwe führen die Teleri von Cuiviénen nach Westen",
+        "es": "Olwë y su hermano Elwë guían a los Teleri hacia el oeste desde Cuiviénen",
+        "fr": "Olwë et son frère Elwë mènent les Teleri vers l'Ouest depuis Cuiviénen",
+        "it": "Olwë e suo fratello Elwë guidano i Teleri da Cuiviénen verso ovest",
+        "ja": "オルウェと兄エルウェが、テレリを率いてクイヴィエーネンから西へ向かう",
+        "ko": "올웨와 형 엘웨가 텔레리를 이끌고 쿠이비에넨에서 서쪽으로 떠난다",
+        "pt": "Olwë e seu irmão Elwë conduzem os Teleri de Cuiviénen rumo ao oeste",
+        "ru": "Ольвэ и его брат Эльвэ ведут телери от Куивиэнен на запад",
+        "tr": "Olwë ile ağabeyi Elwë, Teleri'yi Cuiviénen'den batıya götürür",
+        "zh": "欧尔威与哥哥埃尔威率领泰勒瑞族离开奎维耶能，向西迁徙"
+      }
+    },
+    {
+      "text": {
+        "en": "Elwë disappears in Beleriand, and his people search for him for years",
+        "de": "Elwe verschwindet in Beleriand, und sein Volk sucht jahrelang nach ihm",
+        "es": "Elwë desaparece en Beleriand, y su pueblo lo busca durante años",
+        "fr": "Elwë disparaît au Beleriand, et son peuple le cherche pendant des années",
+        "it": "Elwë scompare nel Beleriand, e la sua gente lo cerca per anni",
+        "ja": "エルウェがベレリアンドで姿を消し、民は何年も彼を捜し続ける",
+        "ko": "엘웨가 벨레리안드에서 사라지고, 백성들이 여러 해 동안 그를 찾아다닌다",
+        "pt": "Elwë desaparece em Beleriand, e seu povo o procura durante anos",
+        "ru": "Эльвэ исчезает в Белерианде, и соплеменники долгие годы ищут его",
+        "tr": "Elwë Beleriand'da kaybolur, halkı yıllarca onu arar",
+        "zh": "埃尔威在贝烈瑞安德失踪，族人多年四处寻找他"
+      }
+    },
+    {
+      "text": {
+        "en": "Olwë grows impatient and leads the greater part of the Teleri to Valinor at Ulmo's urging",
+        "de": "Olwe wird ungeduldig und führt auf Ulmos Drängen den größeren Teil der Teleri nach Valinor",
+        "es": "Olwë se impacienta y, a instancias de Ulmo, conduce a la mayor parte de los Teleri a Valinor",
+        "fr": "Olwë s'impatiente et, pressé par Ulmo, conduit la plus grande partie des Teleri à Valinor",
+        "it": "Olwë perde la pazienza e, esortato da Ulmo, guida la maggior parte dei Teleri a Valinor",
+        "ja": "しびれを切らしたオルウェが、ウルモに促されてテレリの大半をヴァリノールへ導く",
+        "ko": "기다리다 지친 올웨가 울모의 권유로 텔레리 대다수를 이끌고 발리노르로 간다",
+        "pt": "Olwë se impacienta e, instado por Ulmo, conduz a maior parte dos Teleri a Valinor",
+        "ru": "Ольвэ теряет терпение и по настоянию Улмо уводит большую часть телери в Валинор",
+        "tr": "Sabrı tükenen Olwë, Ulmo'nun teşvikiyle Teleri'nin büyük bölümünü Valinor'a götürür",
+        "zh": "欧尔威渐渐失去耐心，在乌欧牟的敦促下率领大部分泰勒瑞族前往维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Olwë becomes Lord of Alqualondë when the Teleri leave Tol Eressëa for Eldamar",
+        "de": "Olwe wird Herr von Alqualonde, als die Teleri Tol Eressea verlassen und nach Eldamar ziehen",
+        "es": "Olwë se convierte en Señor de Alqualondë cuando los Teleri dejan Tol Eressëa por Eldamar",
+        "fr": "Olwë devient Seigneur d'Alqualondë quand les Teleri quittent Tol Eressëa pour Eldamar",
+        "it": "Olwë diventa Signore di Alqualondë quando i Teleri lasciano Tol Eressëa per Eldamar",
+        "ja": "テレリがトル・エレッセアからエルダマールへ移り、オルウェがアルクウァロンデの領主となる",
+        "ko": "텔레리가 톨 에렛세아를 떠나 엘다마르로 옮기고, 올웨는 알쿠알론데의 영주가 된다",
+        "pt": "Olwë torna-se Senhor de Alqualondë quando os Teleri trocam Tol Eressëa por Eldamar",
+        "ru": "Ольвэ становится Владыкой Альквалондэ, когда телери перебираются с Тол Эрессеа в Эльдамар",
+        "tr": "Teleri Tol Eressëa'dan Eldamar'a geçince Olwë, Alqualondë Efendisi olur",
+        "zh": "泰勒瑞族离开托尔埃瑞西亚，迁往埃尔达玛，欧尔威成为澳阔泷迪领主"
+      }
+    },
+    {
+      "text": {
+        "en": "Olwë's daughter Eärwen marries Finarfin, son of Finwë",
+        "de": "Olwes Tochter Earwen heiratet Finwes Sohn Finarfin",
+        "es": "Eärwen, hija de Olwë, se casa con Finarfin, hijo de Finwë",
+        "fr": "Eärwen, fille d'Olwë, épouse Finarfin, fils de Finwë",
+        "it": "Eärwen, figlia di Olwë, sposa Finarfin, figlio di Finwë",
+        "ja": "オルウェの娘エアルウェンが、フィンウェの息子フィナルフィンと結婚する",
+        "ko": "올웨의 딸 에아르웬이 핀웨의 아들 피나르핀과 혼인한다",
+        "pt": "Eärwen, filha de Olwë, casa-se com Finarfin, filho de Finwë",
+        "ru": "Дочь Ольвэ Эарвен выходит замуж за Финарфина, сына Финвэ",
+        "tr": "Olwë'nin kızı Eärwen, Finwë oğlu Finarfin'le evlenir",
+        "zh": "欧尔威的女儿埃雅玟嫁给芬威之子菲纳芬"
+      }
+    },
+    {
+      "text": {
+        "en": "Olwë refuses Fëanor the Swanships and tries as a friend to hold him back from folly",
+        "de": "Olwe verweigert Feanor die Schwanenschiffe und sucht ihn als Freund von seiner Torheit abzuhalten",
+        "es": "Olwë niega a Fëanor los barcos cisne e intenta, como amigo, apartarlo de su locura",
+        "fr": "Olwë refuse les navires-cygnes à Fëanor et tente, en ami, de le détourner de sa folie",
+        "it": "Olwë nega a Fëanor le navi cigno e tenta, da amico, di trattenerlo dalla follia",
+        "ja": "オルウェがフェアノールに白鳥の船を渡すことを拒み、友として愚行を思いとどまらせようとする",
+        "ko": "올웨가 페아노르에게 백조 배를 내주지 않고, 친구로서 그의 어리석은 행동을 말리려 한다",
+        "pt": "Olwë nega a Fëanor os navios-cisne e tenta, como amigo, demovê-lo da loucura",
+        "ru": "Ольвэ отказывает Феанору в лебединых кораблях и по-дружески пытается удержать его от безрассудства",
+        "tr": "Olwë, kuğu gemilerini Fëanor'a vermez ve onu bir dost olarak bu çılgınlıktan döndürmeye çalışır",
+        "zh": "欧尔威拒绝把天鹅船交给费艾诺，并以朋友的身份劝他莫做蠢事"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor's people seize the ships by force and slay many of the Teleri at the havens",
+        "de": "Feanors Volk bringt die Schiffe mit Gewalt an sich und erschlägt viele Teleri an den Anfurten",
+        "es": "La gente de Fëanor toma los barcos por la fuerza y mata a muchos de los Teleri en los puertos",
+        "fr": "Les gens de Fëanor prennent les navires de force et tuent nombre de Teleri aux havres",
+        "it": "La gente di Fëanor si impadronisce delle navi con la forza e uccide molti dei Teleri nei porti",
+        "ja": "フェアノールの民が力ずくで船を奪い、港で多くのテレリを殺す",
+        "ko": "페아노르의 무리가 배를 강탈하고 항구에서 수많은 텔레리를 죽인다",
+        "pt": "O povo de Fëanor toma os navios à força e mata muitos dos Teleri nos portos",
+        "ru": "Народ Феанора силой захватывает корабли и убивает многих телери в гаванях",
+        "tr": "Fëanor'un halkı gemilere zorla el koyar ve limanlarda Teleri'den pek çok kişiyi öldürür",
+        "zh": "费艾诺的部众强行夺船，在港口杀害许多泰勒瑞族精灵"
+      }
+    },
+    {
+      "text": {
+        "en": "The Teleri agree to sail the ships for the war on Morgoth, but very few are willing to fight",
+        "de": "Die Teleri willigen ein, die Schiffe für den Krieg gegen Morgoth zu steuern, doch kaum einer will kämpfen",
+        "es": "Los Teleri acceden a tripular los barcos en la guerra contra Morgoth, pero muy pocos aceptan luchar",
+        "fr": "Les Teleri acceptent de conduire les navires pour la guerre contre Morgoth, mais très peu veulent se battre",
+        "it": "I Teleri accettano di condurre le navi per la guerra a Morgoth, ma pochissimi sono disposti a combattere",
+        "ja": "テレリがモルゴスとの戦いに船を出すことに同意するが、自ら戦おうとする者はごくわずかである",
+        "ko": "텔레리가 모르고스와의 전쟁에 배를 몰아 주기로 하지만, 싸우려는 이는 극소수뿐이다",
+        "pt": "Os Teleri aceitam conduzir os navios para a guerra contra Morgoth, mas pouquíssimos se dispõem a lutar",
+        "ru": "Телери соглашаются вести корабли на войну с Морготом, но сражаться готовы лишь очень немногие",
+        "tr": "Teleri, Morgoth'a karşı savaş için gemileri kullanmayı kabul eder, ama pek azı savaşmaya gönüllüdür",
+        "zh": "泰勒瑞族同意为讨伐魔苟斯的战争驾船，但愿意参战的寥寥无几"
+      }
+    }
+  ]
+}

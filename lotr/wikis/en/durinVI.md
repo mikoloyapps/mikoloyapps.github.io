@@ -1,4 +1,4 @@
-![](durinVI/1.jpg)
+![A Dwarf with a great war hammer before armoured warriors in a stone hall](durinVI/1.jpg)
 
 <53>**Durin VI** was the sixth Dwarven king to bear the name of Durin. In his lifetime he ruled Durin's Folk from the city of Khazad-dûm.
 

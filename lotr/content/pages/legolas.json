@@ -1,0 +1,270 @@
+{
+  "sentence": {
+    "en": "Legolas, the Elvenking's son, brought a bow and keen eyes to the Fellowship, and at the end he took a Dwarf with him over the Sea.",
+    "de": "Legolas, der Sohn des Elbenkönigs, brachte einen Bogen und scharfe Augen in die Gemeinschaft mit, und am Ende nahm er einen Zwerg mit übers Meer.",
+    "es": "Legolas, hijo del Rey Elfo, aportó a la Comunidad un arco y una vista aguda, y al final se llevó consigo a un enano al otro lado del Mar.",
+    "fr": "Fils du Roi des Elfes, Legolas mit son arc et ses yeux perçants au service de la Communauté et, à la fin, emmena un Nain avec lui par-delà la Mer.",
+    "it": "Legolas, figlio del Re degli Elfi, portò alla Compagnia un arco e una vista acuta, e alla fine condusse con sé un Nano al di là del Mare.",
+    "ja": "エルフ王の息子レゴラスは、弓と鋭い目をもって旅の仲間に加わり、最後には一人のドワーフを伴って大海を渡っていった。",
+    "ko": "요정왕의 아들 레골라스는 활과 밝은 눈으로 원정대에 힘을 보탰고, 마지막에는 난쟁이 하나를 데리고 바다 너머로 떠났다.",
+    "pt": "Legolas, filho do Rei Élfico, trouxe à Sociedade um arco e olhos aguçados e, no fim, levou consigo um anão para o outro lado do Mar.",
+    "ru": "Леголас, сын Короля эльфов, принёс в Братство свой лук и зоркий глаз, а в конце пути взял с собой за Море гнома.",
+    "tr": "Elf Kralı'nın oğlu Legolas, Kardeşlik'e yayını ve keskin gözlerini kattı; sonunda da yanına bir cüce alıp Deniz'in ötesine gitti.",
+    "zh": "精灵王之子莱戈拉斯带着一把弓和一双锐利的眼睛加入魔戒同盟，最终又带着一个矮人一同渡过大海。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "thranduil"
+    },
+    {
+      "label": "home",
+      "wiki": "mirkwood"
+    },
+    {
+      "label": "friend",
+      "text": {
+        "en": "Gimli the Dwarf",
+        "de": "Der Zwerg Gimli",
+        "es": "Gimli el Enano",
+        "fr": "Gimli le Nain",
+        "it": "Gimli il Nano",
+        "ja": "ドワーフのギムリ",
+        "ko": "난쟁이 김리",
+        "pt": "Gimli, o anão",
+        "ru": "Гном Гимли",
+        "tr": "Cüce Gimli",
+        "zh": "矮人吉姆利"
+      },
+      "wiki": "gimli"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Longbow of the Galadhrim, a white knife",
+        "de": "Langbogen der Galadhrim, weißes Messer",
+        "es": "Arco de los Galadhrim, cuchillo blanco",
+        "fr": "Grand arc des Galadhrim, couteau blanc",
+        "it": "Arco lungo dei Galadhrim, pugnale bianco",
+        "ja": "ガラズリムの長弓、白い短剣",
+        "ko": "갈라드림의 장궁, 흰 단검",
+        "pt": "Arco longo dos Galadhrim e faca branca",
+        "ru": "Длинный лук галадрим, белый нож",
+        "tr": "Galadhrim uzun yayı ve beyaz bir bıçak",
+        "zh": "加拉兹民的长弓，一把白刀"
+      },
+      "wiki": "galadhrim"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Orlando Bloom",
+        "de": "Orlando Bloom",
+        "es": "Orlando Bloom",
+        "fr": "Orlando Bloom",
+        "it": "Orlando Bloom",
+        "ja": "オーランド・ブルーム",
+        "ko": "올랜도 블룸",
+        "pt": "Orlando Bloom",
+        "ru": "Орландо Блум",
+        "tr": "Orlando Bloom",
+        "zh": "奥兰多·布鲁姆"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Legolas brings news of Gollum's escape to the Council of Elrond in Rivendell",
+        "de": "Legolas bringt die Nachricht von Gollums Flucht zum Rat von Elrond nach Bruchtal",
+        "es": "Legolas lleva al Concilio de Elrond, en Rivendel, la noticia de la fuga de Gollum",
+        "fr": "Legolas annonce l'évasion de Gollum au Conseil d'Elrond, à Fondcombe",
+        "it": "Al Consiglio di Elrond, a Gran Burrone, Legolas porta la notizia della fuga di Gollum",
+        "ja": "レゴラスが裂け谷のエルロンドの会議に、ゴクリ脱走の知らせをもたらす",
+        "ko": "레골라스가 깊은골에서 열린 엘론드의 회의에 골룸의 탈출 소식을 전한다",
+        "pt": "Legolas leva ao Conselho de Elrond, em Valfenda, a notícia da fuga de Gollum",
+        "ru": "Леголас приносит на Совет Элронда в Ривенделле весть о побеге Голлума",
+        "tr": "Legolas, Gollum'un kaçtığı haberini Ayrıkvadi'ye, Elrond'un Divanı'na getirir",
+        "zh": "莱戈拉斯来到幽谷，在埃尔隆德的会议上带来咕噜逃脱的消息"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Legolas is chosen to represent the Elves in the Fellowship of the Ring",
+        "de": "Legolas wird ausgewählt, in der Gemeinschaft des Ringes die Elben zu vertreten",
+        "es": "Legolas es elegido para representar a los Elfos en la Comunidad del Anillo",
+        "fr": "Legolas est choisi pour représenter les Elfes au sein de la Communauté de l'Anneau",
+        "it": "Legolas è scelto per rappresentare gli Elfi nella Compagnia dell'Anello",
+        "ja": "レゴラスがエルフの代表として旅の仲間に選ばれる",
+        "ko": "레골라스가 요정을 대표하는 반지 원정대원으로 뽑힌다",
+        "pt": "Legolas é escolhido para representar os elfos na Sociedade do Anel",
+        "ru": "Леголаса избирают представлять эльфов в Братстве Кольца",
+        "tr": "Legolas, Yüzük Kardeşliği'nde elfleri temsil etmek üzere seçilir",
+        "zh": "莱戈拉斯入选魔戒同盟，代表精灵一族"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Legolas and Gimli become friends after the Dwarf's gentle words to Galadriel in Lothlórien",
+        "de": "In Lothlórien werden Legolas und Gimli Freunde, nachdem der Zwerg sanfte Worte an Galadriel gerichtet hat",
+        "es": "Legolas y Gimli se hacen amigos en Lothlórien tras las gentiles palabras del enano a Galadriel",
+        "fr": "Legolas et Gimli se lient d'amitié en Lothlórien, après les douces paroles du Nain à Galadriel",
+        "it": "A Lothlórien Legolas e Gimli diventano amici dopo le parole gentili del Nano a Galadriel",
+        "ja": "ロスロリアンでドワーフのギムリがガラドリエルに優しい言葉をかけたのち、レゴラスは彼と友になる",
+        "ko": "로스로리엔에서 난쟁이 김리가 갈라드리엘에게 다정한 말을 건넨 뒤, 레골라스가 그와 벗이 된다",
+        "pt": "Legolas e Gimli ficam amigos após as palavras gentis do anão a Galadriel em Lothlórien",
+        "ru": "Леголас и Гимли становятся друзьями после учтивых слов гнома, обращённых к Галадриэли в Лотлориэне",
+        "tr": "Gimli'nin Lothlórien'de Galadriel'e söylediği nazik sözlerin ardından Legolas ile cüce dost olur",
+        "zh": "在洛丝罗瑞恩，吉姆利对加拉德瑞尔温言以对，此后莱戈拉斯与这个矮人结为朋友"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Legolas shoots a Nazgûl's flying steed out of the dark sky above the Anduin",
+        "de": "Legolas schießt über dem Anduin das fliegende Reittier eines Nazgûl vom dunklen Himmel",
+        "es": "Legolas abate de un flechazo a la montura alada de un Nazgûl en el cielo oscuro sobre el Anduin",
+        "fr": "D'une flèche, Legolas abat dans le ciel noir, au-dessus de l'Anduin, la monture ailée d'un Nazgûl",
+        "it": "Legolas abbatte con una freccia la cavalcatura alata di un Nazgûl nel cielo buio sopra l'Anduin",
+        "ja": "レゴラスがアンドゥインの上の暗い空から、ナズグルの空飛ぶ乗騎を射落とす",
+        "ko": "레골라스가 안두인강 위 어두운 하늘에서 나즈굴이 탄 날짐승을 쏘아 떨어뜨린다",
+        "pt": "Legolas abate a flechadas, no céu escuro sobre o Anduin, a montaria alada de um Nazgûl",
+        "ru": "Леголас сбивает выстрелом из лука крылатую тварь назгула в тёмном небе над Андуином",
+        "tr": "Legolas, Anduin üzerindeki karanlık gökte bir Nazgûl'ün uçan bineğini vurup düşürür",
+        "zh": "莱戈拉斯在安都因河上张弓，从漆黑的夜空中射落那兹古尔的飞行坐骑"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Legolas loses the Orc-slaying contest at the Hornburg to Gimli by 41 to 42",
+        "de": "Legolas verliert an der Hornburg den Wettstreit im Orktöten mit 41 zu 42 gegen Gimli",
+        "es": "Legolas pierde ante Gimli, por 41 a 42, la competición de matar orcos en Cuernavilla",
+        "fr": "Au Fort le Cor, Legolas perd contre Gimli le concours du plus grand nombre d'Orques tués, 41 à 42",
+        "it": "Al Trombatorrione Legolas perde contro Gimli la gara a chi uccide più Orchi, 41 a 42",
+        "ja": "角笛城でのオーク討ち取り競争で、レゴラスが41対42でギムリに敗れる",
+        "ko": "레골라스가 나팔산성의 오르크 죽이기 시합에서 41 대 42로 김리에게 진다",
+        "pt": "Legolas perde para Gimli, por 41 a 42, a disputa de quem mata mais orcs no Forte da Trombeta",
+        "ru": "В Хорнбурге Леголас проигрывает Гимли состязание в истреблении орков со счётом 41:42",
+        "tr": "Legolas, Boruşehir'deki ork öldürme yarışını Gimli'ye 41'e karşı 42 ile kaybeder",
+        "zh": "莱戈拉斯在号角堡与吉姆利比赛斩杀奥克，以41比42落败"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Legolas hears the gulls at Pelargir, and a longing for the Sea wakes in him",
+        "de": "Legolas hört in Pelargir die Möwen, und in ihm erwacht die Sehnsucht nach dem Meer",
+        "es": "Legolas oye las gaviotas en Pelargir, y en él despierta el anhelo del Mar",
+        "fr": "Legolas entend les mouettes à Pelargir, et le désir de la Mer s'éveille en lui",
+        "it": "A Pelargir Legolas ode i gabbiani e in lui si desta la nostalgia del Mare",
+        "ja": "ペラルギアでカモメの声を聞いたレゴラスの胸に、大海への憧れが目覚める",
+        "ko": "레골라스가 펠라르기르에서 갈매기 울음을 듣고 바다를 향한 그리움에 눈뜬다",
+        "pt": "Legolas ouve as gaivotas em Pelargir, e desperta nele o anseio pelo Mar",
+        "ru": "В Пеларгире Леголас слышит крики чаек, и в нём пробуждается тоска по Морю",
+        "tr": "Legolas, Pelargir'de martıların sesini duyar ve içinde Deniz özlemi uyanır",
+        "zh": "莱戈拉斯在佩拉基尔听见海鸥鸣叫，心中对大海的渴望就此苏醒"
+      }
+    },
+    {
+      "text": {
+        "en": "Legolas settles in Ithilien with Elves of Mirkwood to heal its war-torn woods",
+        "de": "Mit Elben aus dem Düsterwald lässt sich Legolas in Ithilien nieder, um dessen versehrte Wälder zu heilen",
+        "es": "Legolas se instala en Ithilien con elfos del Bosque Negro para sanar sus bosques asolados por la guerra",
+        "fr": "Avec des Elfes de la Forêt Noire, Legolas s'établit en Ithilien pour en guérir les bois ravagés par la guerre",
+        "it": "Legolas si stabilisce nell'Ithilien con Elfi di Bosco Atro per risanarne i boschi devastati dalla guerra",
+        "ja": "レゴラスが闇の森のエルフとともにイシリアンに移り住み、戦で荒れた森を癒す",
+        "ko": "레골라스가 어둠숲 요정들과 이실리엔에 정착해 전쟁으로 황폐해진 숲을 되살린다",
+        "pt": "Legolas se fixa em Ithilien com elfos da Floresta das Trevas para curar os bosques feridos pela guerra",
+        "ru": "Леголас поселяется в Итилиэне с эльфами Лихолесья, чтобы исцелить израненные войной леса",
+        "tr": "Legolas, savaşın yaraladığı ormanları iyileştirmek için Kuyutorman elfleriyle Ithilien'e yerleşir",
+        "zh": "莱戈拉斯与黑森林的一些精灵定居伊希利恩，医治饱受战火摧残的林地"
+      }
+    },
+    {
+      "when": "FO 120",
+      "text": {
+        "en": "After Aragorn's death Legolas builds a ship and sails over the Sea with Gimli",
+        "de": "Nach Aragorns Tod baut Legolas ein Schiff und segelt mit Gimli übers Meer",
+        "es": "Tras la muerte de Aragorn, Legolas construye un barco y navega con Gimli al otro lado del Mar",
+        "fr": "Après la mort d'Aragorn, Legolas construit un navire et fait voile avec Gimli par-delà la Mer",
+        "it": "Morto Aragorn, Legolas costruisce una nave e fa vela con Gimli oltre il Mare",
+        "ja": "アラゴルンの死後、レゴラスが船を造り、ギムリとともに大海を渡る",
+        "ko": "아라고른이 죽은 뒤 레골라스가 배를 지어 김리와 함께 바다를 건너간다",
+        "pt": "Após a morte de Aragorn, Legolas constrói um navio e atravessa o Mar com Gimli",
+        "ru": "После смерти Арагорна Леголас строит корабль и уплывает за Море вместе с Гимли",
+        "tr": "Aragorn'un ölümünden sonra Legolas bir gemi yapar ve Gimli'yle Deniz'in ötesine yelken açar",
+        "zh": "阿拉贡去世后，莱戈拉斯造了一艘船，与吉姆利一同渡海远去"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "legolas",
+      "occasion": {
+        "en": "to Frodo, on the Anduin after leaving Lothlórien",
+        "de": "zu Frodo, auf dem Anduin nach dem Aufbruch aus Lothlórien",
+        "es": "a Frodo, en el Anduin, tras dejar Lothlórien",
+        "fr": "à Frodon, sur l'Anduin, après le départ de la Lothlórien",
+        "it": "a Frodo, sull'Anduin dopo la partenza da Lothlórien",
+        "ja": "フロドに、ロスロリアンを発ったのちアンドゥインで",
+        "ko": "로스로리엔을 떠난 뒤 안두인강에서 프로도에게",
+        "pt": "a Frodo, no Anduin, depois de deixarem Lothlórien",
+        "ru": "Фродо, на Андуине после ухода из Лотлориэна",
+        "tr": "Frodo'ya, Lothlórien'den ayrıldıktan sonra Anduin üzerinde",
+        "zh": "对弗罗多，离开洛丝罗瑞恩后，在安都因河上"
+      }
+    },
+    {
+      "speaker": "galadriel",
+      "occasion": {
+        "en": "a message to Legolas, delivered by Gandalf in Fangorn",
+        "de": "eine Botschaft an Legolas, von Gandalf in Fangorn überbracht",
+        "es": "mensaje para Legolas, transmitido por Gandalf en Fangorn",
+        "fr": "message à Legolas, transmis par Gandalf dans la forêt de Fangorn",
+        "it": "messaggio per Legolas, riferito da Gandalf nella foresta di Fangorn",
+        "ja": "レゴラスへの伝言、ファンゴルンでガンダルフが伝える",
+        "ko": "레골라스에게 보낸 전갈, 팡고른에서 간달프가 전함",
+        "pt": "mensagem a Legolas, transmitida por Gandalf em Fangorn",
+        "ru": "послание Леголасу, переданное Гэндальфом в Фангорне",
+        "tr": "Legolas'a, Fangorn'da Gandalf'ın ilettiği mesajda",
+        "zh": "给莱戈拉斯的口信，由甘道夫在范贡森林转达"
+      }
+    },
+    {
+      "speaker": "legolas",
+      "occasion": {
+        "en": "looking back as he rides with Gimli in the Grey Company",
+        "de": "beim Blick zurück, als er mit Gimli in der Grauen Schar reitet",
+        "es": "mirando atrás mientras cabalga con Gimli en la Compañía Gris",
+        "fr": "se retournant, alors qu'il chevauche avec Gimli dans la Compagnie Grise",
+        "it": "voltandosi indietro mentre cavalca con Gimli nella Grigia Compagnia",
+        "ja": "ギムリと灰色の一行に加わって馬を進め、後ろを振り返りながら",
+        "ko": "회색부대에서 김리와 말을 타고 가다 뒤돌아보며",
+        "pt": "olhando para trás enquanto cavalga com Gimli na Companhia Cinzenta",
+        "ru": "оглядываясь назад, верхом вместе с Гимли в рядах Серой Дружины",
+        "tr": "Gri Bölük'te Gimli'yle at sürerken arkasına bakıp",
+        "zh": "与吉姆利同骑，随灰衣劲旅行进，回头望去时"
+      }
+    },
+    {
+      "speaker": "legolas",
+      "occasion": {
+        "en": "sung to Merry and Pippin at the Houses of Healing in Minas Tirith",
+        "de": "gesungen für Merry und Pippin bei den Häusern der Heilung in Minas Tirith",
+        "es": "cantado a Merry y Pippin en las Casas de Curación de Minas Tirith",
+        "fr": "chanté à Merry et Pippin aux Maisons de Guérison, à Minas Tirith",
+        "it": "cantato a Merry e Pipino alle Case di Guarigione di Minas Tirith",
+        "ja": "メリーとピピンに歌って、ミナス・ティリスの療病院で",
+        "ko": "미나스 티리스 치유의 집에서 메리와 피핀에게 노래로",
+        "pt": "cantado para Merry e Pippin nas Casas de Cura, em Minas Tirith",
+        "ru": "песня, спетая Мерри и Пиппину в Палатах Врачевания в Минас Тирите",
+        "tr": "Minas Tirith'teki Şifa Evleri'nde Merry ile Pippin'e söylediği şarkıda",
+        "zh": "在米那斯提力斯的诊疗院，唱给梅里和皮平听"
+      }
+    }
+  ]
+}

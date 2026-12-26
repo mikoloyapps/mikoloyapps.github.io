@@ -1,4 +1,4 @@
-![](greyHavens/1.jpg)
+![An Elven ship under sail off the white towers of the Grey Havens](greyHavens/1.jpg)
 
 > *"I will not say: do not weep; for not all tears are an evil."*
 >> \- Gandalf, to Sam, Merry and Pippin on the quay, in The Return of the King

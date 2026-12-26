@@ -1,4 +1,4 @@
-![](celebrimbor/1.jpg)
+![Celebrimbor en armure, contemplant une lumière éclatante dans sa main levée](celebrimbor/1.jpg)
 
 <53>**Celebrimbor** était un prince noldorin et le dernier de la lignée de la Maison de Fëanor, qui vécut en Terre du Milieu. Il gouverna l'Eregion au Second Âge et fut un maître forgeron. On se souvient principalement de lui pour la création des Trois Anneaux de Pouvoir : Nenya, Vilya et Narya, mais il forgea également la seconde Pierre Elfique (dans l'une des versions) pour Galadriel, qui la donna par la suite à Aragorn.
 

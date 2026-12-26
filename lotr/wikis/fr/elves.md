@@ -1,4 +1,4 @@
-![](elves/1.jpg)
+![Fondcombe, refuge des Elfes parmi les cascades de sa vallée cachée](elves/1.jpg)
 
 <53>Les **Elfes** étaient les premiers et les plus âgés des Enfants d'Ilúvatar, considérés comme la plus belle et la plus sage des races terrestres d'Arda. Ils s'appelaient eux-mêmes les **Quendi**, car, à leur création, ils étaient les seuls êtres vivants doués de parole qu'ils connaissaient.
 

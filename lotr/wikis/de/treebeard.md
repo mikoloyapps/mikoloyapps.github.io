@@ -1,4 +1,4 @@
-![](treebeard/1.jpg)
+![Baumbart in Isengart (Film)](treebeard/1.jpg)
 
 > *„Keinem liegen die Wälder so am Herzen wie mir, heutzutage nicht einmal den Elben.“*
 >> \- Baumbart zu Merry und Pippin im Fangorn-Wald, in „Die zwei Türme“
@@ -71,7 +71,7 @@
 
 <53>Baumbart ist mindestens vierzehn Fuß groß, mit einem langen Kopf, fast ohne Hals und mit sieben Zehen an jedem Fuß. Von seinem Gesicht hängt ein grauer Bart herab, an den Wurzeln zweigartig und an den Spitzen moosig. Ob das, was seinen Körper grün und grau bedeckt, Kleidung oder Rinde ist, können die Hobbits nicht erkennen. Was Pippin nie vergisst, sind die Augen, braun mit einem grünen Schimmer: Unter einer Oberfläche, die ganz wach für den Augenblick ist, liegt in ihnen ein unermesslicher Schatz an Erinnerungen.
 
-![](treebeard/7.jpg)
+![Baumbart mit einem Hobbit in seinen Zweigen (Film)](treebeard/7.jpg)
 
 #### Baumbarts tiefe Augen und sein moosiger Bart
 

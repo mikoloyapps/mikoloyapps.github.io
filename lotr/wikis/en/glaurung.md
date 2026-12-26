@@ -1,4 +1,4 @@
-![](glaurung/1.jpg)
+![Glaurung breathes fire on the Dwarves in the Battle of Unnumbered Tears](glaurung/1.jpg)
 
 > *"Hail, son of Húrin. Well met!"*
 >> \- Glaurung, to Túrin before the doors of Nargothrond, in The Silmarillion
@@ -58,7 +58,7 @@
 
 ## **Death at the Ravine**
 
-![](turinTurambar/5.jpg)
+![Túrin lies senseless beside the dying Glaurung as Níniel looks on](turinTurambar/5.jpg)
 
 #### Glaurung in the gorge, with Túrin lying beside his sword
 

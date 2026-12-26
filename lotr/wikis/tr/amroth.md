@@ -1,4 +1,4 @@
-![](amroth/1.jpg)
+![Amroth ile Nimrodel, oymalı bir korkuluğun başında](amroth/1.jpg)
 
 <53>**Amroth**, Lothlórien'in elf krallarından biriydi.
 
@@ -27,7 +27,7 @@
 
 <53>Ancak yolculukları sırasında bir şekilde birbirlerinden ayrı düştüler. Amroth, Nimrodel'i aradı ama arayışı sonuçsuz kalınca güneye, Ayıran Denizler'e doğru yoluna devam etti.
 
-![](amroth/0.jpg)
+![Amroth, yıldızların altında, kıyıda Nimrodel'i beklerken](amroth/0.jpg)
 
 ## Akıbeti
 

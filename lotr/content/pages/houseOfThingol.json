@@ -1,0 +1,200 @@
+{
+  "sentence": {
+    "en": "The House of Thingol sprang from an Elf and a Maia, ruled Doriath for nearly four millennia and passed its blood to both Arwen and Aragorn.",
+    "de": "Das Haus Thingols ging aus einem Elben und einer Maia hervor, herrschte fast vier Jahrtausende lang über Doriath und gab sein Blut an Arwen wie an Aragorn weiter.",
+    "es": "La Casa de Thingol nació de la unión de un elfo y una Maia, gobernó Doriath durante casi cuatro milenios y legó su sangre tanto a Arwen como a Aragorn.",
+    "fr": "Née d'un Elfe et d'une Maia, la Maison de Thingol régna sur le Doriath pendant près de quatre millénaires et transmit son sang à Arwen comme à Aragorn.",
+    "it": "Nata dall'unione di un Elfo e di una Maia, la Casa di Thingol regnò sul Doriath per quasi quattro millenni e trasmise il proprio sangue sia ad Arwen sia ad Aragorn.",
+    "ja": "エルフとマイアの結びつきから生まれたシンゴル家は、四千年近くにわたってドリアスを治め、その血をアルウェンとアラゴルンの双方に伝えた。",
+    "ko": "요정과 마이아의 결합에서 비롯된 싱골 가문은 4천 년 가까이 도리아스를 다스렸고, 아르웬과 아라고른 모두에게 그 피를 물려주었다.",
+    "pt": "A Casa de Thingol nasceu da união de um elfo com uma Maia, governou Doriath por quase quatro milênios e legou seu sangue tanto a Arwen quanto a Aragorn.",
+    "ru": "Дом Тингола пошёл от эльфа и майа, правил Дориатом почти четыре тысячи лет и передал свою кровь и Арвен, и Арагорну.",
+    "tr": "Bir elf ile bir Maia'dan doğan Thingol Hanedanı, Doriath'ı dört bin yıla yakın yönetti ve kanını hem Arwen'e hem Aragorn'a aktardı.",
+    "zh": "辛葛家族源自一位精灵与一位迈雅的结合，统治多瑞亚斯近四千年，并将血脉同时传给了阿尔玟与阿拉贡。"
+  },
+  "facts": [
+    {
+      "label": "realm",
+      "text": {
+        "en": "Doriath in Beleriand",
+        "de": "Doriath in Beleriand",
+        "es": "Doriath, en Beleriand",
+        "fr": "Doriath, au Beleriand",
+        "it": "Doriath, nel Beleriand",
+        "ja": "ベレリアンドのドリアス",
+        "ko": "벨레리안드의 도리아스",
+        "pt": "Doriath, em Beleriand",
+        "ru": "Дориат в Белерианде",
+        "tr": "Beleriand'daki Doriath",
+        "zh": "贝烈瑞安德的多瑞亚斯"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "sindar"
+    },
+    {
+      "label": "heir",
+      "text": {
+        "en": "Dior, son of Beren and Lúthien",
+        "de": "Dior, Sohn von Beren und Lúthien",
+        "es": "Dior, hijo de Beren y Lúthien",
+        "fr": "Dior, fils de Beren et Lúthien",
+        "it": "Dior, figlio di Beren e Lúthien",
+        "ja": "ベレンとルーシエンの息子ディオル",
+        "ko": "베렌과 루시엔의 아들 디오르",
+        "pt": "Dior, filho de Beren e Lúthien",
+        "ru": "Диор, сын Берена и Лутиэн",
+        "tr": "Beren ile Lúthien'in oğlu Dior",
+        "zh": "迪奥，贝伦与露西恩之子"
+      },
+      "wiki": "dior"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The first union of Elves and Men",
+        "de": "Der erste Bund von Elben und Menschen",
+        "es": "La primera unión de Elfos y Hombres",
+        "fr": "La première union entre Elfes et Hommes",
+        "it": "La prima unione tra Elfi e Uomini",
+        "ja": "エルフと人間の最初の結びつき",
+        "ko": "요정과 인간의 첫 결합",
+        "pt": "A primeira união entre elfos e homens",
+        "ru": "Первый союз эльфов и людей",
+        "tr": "Elflerle insanların ilk birleşmesi",
+        "zh": "精灵与人类的首次联姻"
+      },
+      "wiki": "luthien"
+    },
+    {
+      "label": "fell",
+      "text": {
+        "en": "In the Second Kinslaying, FA 506",
+        "de": "Im Zweiten Sippenmord, 506 E. Z.",
+        "es": "2.ª Matanza de los Hermanos, 506 P. E.",
+        "fr": "Second Massacre Fratricide, P.A. 506",
+        "it": "Nel Secondo Fratricidio, 506 P.E.",
+        "ja": "第一紀506年、第二の同族殺害",
+        "ko": "제1시대 506년 제2차 동족살해",
+        "pt": "No Segundo Fratricídio, 506 P.E.",
+        "ru": "Второе братоубийство, 506 г. П. Э.",
+        "tr": "İkinci Akraba Kıyımı, B.Ç. 506",
+        "zh": "第一纪元506年，第二次亲族残杀"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "YT 1130",
+      "text": {
+        "en": "Elwë strays from his people in Nan Elmoth, meets Melian the Maia and falls into a trance",
+        "de": "Elwe kommt in Nan Elmoth von seinem Volk ab, begegnet Melian der Maia und verfällt in Trance",
+        "es": "Elwë se aleja de los suyos en Nan Elmoth, encuentra a Melian la Maia y cae en trance",
+        "fr": "Elwë s'écarte des siens à Nan Elmoth, y rencontre Melian la Maia et tombe sous le charme, comme en transe",
+        "it": "Elwë si allontana dalla sua gente nel Nan Elmoth, incontra Melian la Maia e resta preda di un incanto",
+        "ja": "エルウェがナン・エルモスで民とはぐれ、マイアのメリアンに出会って忘我の境に陥る",
+        "ko": "엘웨가 난 엘모스에서 백성과 떨어져 헤매다 마이아 멜리안을 만나 황홀경에 빠진다",
+        "pt": "Elwë afasta-se de seu povo em Nan Elmoth, encontra Melian, a Maia, e cai em transe",
+        "ru": "Эльвэ отстаёт от своего народа в Нан Эльмоте, встречает майа Мелиан и впадает в забытьё",
+        "tr": "Elwë, Nan Elmoth'ta halkından ayrı düşer, Maia Melian'la karşılaşır ve büyülenip kendinden geçer",
+        "zh": "埃尔威在南埃尔莫斯与族人走散，遇见迈雅美丽安，陷入恍惚迷醉"
+      }
+    },
+    {
+      "when": "YT 1152",
+      "text": {
+        "en": "Elwë, awake again, begins his rule over the Sindar of Doriath as Elu Thingol",
+        "de": "Elwe, wieder erwacht, beginnt als Elu Thingol seine Herrschaft über die Sindar von Doriath",
+        "es": "Elwë, ya despierto, comienza a reinar sobre los Sindar de Doriath con el nombre de Elu Thingol",
+        "fr": "Elwë, sorti de sa transe, commence son règne sur les Sindar du Doriath sous le nom d'Elu Thingol",
+        "it": "Elwë, ridestatosi, comincia a regnare sui Sindar del Doriath con il nome di Elu Thingol",
+        "ja": "目覚めたエルウェが、エル・シンゴルとしてドリアスのシンダールを治めはじめる",
+        "ko": "깨어난 엘웨가 엘루 싱골이라는 이름으로 도리아스의 신다르를 다스리기 시작한다",
+        "pt": "Elwë, novamente desperto, começa a reinar sobre os Sindar de Doriath como Elu Thingol",
+        "ru": "Очнувшись, Эльвэ начинает править синдар Дориата под именем Элу Тингола",
+        "tr": "Yeniden uyanan Elwë, Elu Thingol adıyla Doriath'taki Sindar üzerinde hüküm sürmeye başlar",
+        "zh": "埃尔威苏醒，以埃路·辛葛之名开始统治多瑞亚斯的辛达族"
+      }
+    },
+    {
+      "when": "YT 1200",
+      "text": {
+        "en": "Lúthien, daughter of Thingol and Melian, is born in Neldoreth",
+        "de": "Lúthien, die Tochter Thingols und Melians, wird in Neldoreth geboren",
+        "es": "Lúthien, hija de Thingol y Melian, nace en Neldoreth",
+        "fr": "Lúthien, fille de Thingol et de Melian, naît à Neldoreth",
+        "it": "Lúthien, figlia di Thingol e Melian, nasce nel Neldoreth",
+        "ja": "シンゴルとメリアンの娘ルーシエンが、ネルドレスで生まれる",
+        "ko": "싱골과 멜리안의 딸 루시엔이 넬도레스에서 태어난다",
+        "pt": "Lúthien, filha de Thingol e Melian, nasce em Neldoreth",
+        "ru": "В Нелдорете рождается Лутиэн, дочь Тингола и Мелиан",
+        "tr": "Thingol ile Melian'ın kızı Lúthien, Neldoreth'te doğar",
+        "zh": "辛葛与美丽安之女露西恩在尼尔多瑞斯出生"
+      }
+    },
+    {
+      "when": "FA 466",
+      "text": {
+        "en": "Beren and Lúthien win a Silmaril from the crown of Morgoth",
+        "de": "Beren und Lúthien gewinnen einen Silmaril aus Morgoths Krone",
+        "es": "Beren y Lúthien arrebatan un Silmaril de la corona de Morgoth",
+        "fr": "Beren et Lúthien arrachent un Silmaril à la couronne de Morgoth",
+        "it": "Beren e Lúthien strappano un Silmaril alla corona di Morgoth",
+        "ja": "ベレンとルーシエンが、モルゴスの王冠からシルマリルを一つ奪い取る",
+        "ko": "베렌과 루시엔이 모르고스의 왕관에서 실마릴 하나를 손에 넣는다",
+        "pt": "Beren e Lúthien conquistam uma Silmaril da coroa de Morgoth",
+        "ru": "Берен и Лутиэн добывают Сильмарилл из короны Моргота",
+        "tr": "Beren ile Lúthien, Morgoth'un tacından bir Silmaril ele geçirir",
+        "zh": "贝伦与露西恩从魔苟斯的王冠上夺得一颗精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Dwarves of Nogrod kill Thingol in Menegroth out of desire for the Silmaril",
+        "de": "Zwerge von Nogrod erschlagen Thingol in Menegroth aus Gier nach dem Silmaril",
+        "es": "Unos enanos de Nogrod matan a Thingol en Menegroth, movidos por la codicia del Silmaril",
+        "fr": "Des Nains de Nogrod, qui convoitent le Silmaril, tuent Thingol à Menegroth",
+        "it": "A Menegroth alcuni Nani di Nogrod uccidono Thingol per brama del Silmaril",
+        "ja": "ノグロドのドワーフが、シルマリル欲しさにメネグロスでシンゴルを殺害する",
+        "ko": "노그로드의 난쟁이들이 실마릴을 탐내 메네그로스에서 싱골을 살해한다",
+        "pt": "Anões de Nogrod matam Thingol em Menegroth, movidos pela cobiça da Silmaril",
+        "ru": "Гномы Ногрода, возжелав Сильмарилл, убивают Тингола в Менегроте",
+        "tr": "Silmaril'e göz diken Nogrod Cüceleri, Thingol'ü Menegroth'ta öldürür",
+        "zh": "诺格罗德的矮人觊觎精灵宝钻，在明霓国斯杀害辛葛"
+      }
+    },
+    {
+      "when": "FA 506",
+      "text": {
+        "en": "King Dior dies when the sons of Fëanor attack Doriath, but his daughter Elwing escapes",
+        "de": "König Dior stirbt, als Feanors Söhne Doriath angreifen, doch seine Tochter Elwing entkommt",
+        "es": "El rey Dior muere cuando los Hijos de Fëanor atacan Doriath, pero su hija Elwing logra escapar",
+        "fr": "Le roi Dior meurt quand les Fils de Fëanor attaquent le Doriath, mais sa fille Elwing en réchappe",
+        "it": "Re Dior muore quando i Figli di Fëanor attaccano il Doriath, ma sua figlia Elwing riesce a fuggire",
+        "ja": "フェアノールの息子たちがドリアスを襲い、ディオル王は命を落とすが、娘エルウィングは逃れる",
+        "ko": "페아노르의 아들들이 도리아스를 습격하여 디오르 왕이 죽지만, 딸 엘윙은 탈출한다",
+        "pt": "O Rei Dior morre quando os filhos de Fëanor atacam Doriath, mas sua filha Elwing escapa",
+        "ru": "Король Диор гибнет, когда сыновья Феанора нападают на Дориат, но его дочь Эльвинг спасается",
+        "tr": "Fëanor'un Oğulları Doriath'a saldırınca Kral Dior ölür, ama kızı Elwing kaçıp kurtulur",
+        "zh": "费艾诺众子攻打多瑞亚斯，国王迪奥遇害，女儿埃尔汶逃出生天"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn marries Arwen and reunites the lines of the brothers Elros and Elrond",
+        "de": "Aragorn heiratet Arwen und vereint die Linien der Brüder Elros und Elrond wieder",
+        "es": "Aragorn se casa con Arwen y vuelve a unir los linajes de los hermanos Elros y Elrond",
+        "fr": "Aragorn épouse Arwen et réunit les lignées des deux frères, Elros et Elrond",
+        "it": "Aragorn sposa Arwen e riunisce le stirpi dei fratelli Elros ed Elrond",
+        "ja": "アラゴルンがアルウェンと結婚し、兄弟エルロスとエルロンドの血筋を再び一つにする",
+        "ko": "아라고른이 아르웬과 결혼하여 형제인 엘로스와 엘론드의 혈통을 다시 하나로 잇는다",
+        "pt": "Aragorn casa-se com Arwen e reúne as linhagens dos irmãos Elros e Elrond",
+        "ru": "Арагорн женится на Арвен и вновь соединяет роды братьев Элроса и Элронда",
+        "tr": "Aragorn, Arwen'le evlenir ve Elros ile Elrond kardeşlerin soylarını yeniden birleştirir",
+        "zh": "阿拉贡迎娶阿尔玟，埃尔洛斯与埃尔隆德兄弟二人的血脉重新合一"
+      }
+    }
+  ]
+}

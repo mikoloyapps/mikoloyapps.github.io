@@ -1,4 +1,4 @@
-![](battleOfFiveArmies/1.jpg)
+![Azog incita il suo esercito di Orchi in marcia verso Erebor (film)](battleOfFiveArmies/1.jpg)
 
 > *"Arrivano le Aquile!"*
 >> \- Bilbo Baggins ai difensori di Collecorvo, in Lo Hobbit

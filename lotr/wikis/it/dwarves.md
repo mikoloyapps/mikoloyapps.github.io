@@ -1,4 +1,4 @@
-![](dwarves/1.jpg)
+![Thorin Scudodiquercia e i Nani della sua Compagnia (film)](dwarves/1.jpg)
 
 > *"Lontan sui monti fumidi e gelati In antri fondi, oscuri, desolati"*
 >> \- La Compagnia di Thorin, cantando nella dimora di Bilbo, Casa Baggins, in Lo Hobbit
@@ -58,7 +58,7 @@
 
 <53>Nel 1980 della Terza Era i minatori di Khazad-dûm, inseguendo il mithril sempre più in profondità, risvegliarono un Balrog, un demone di fuoco e ombra che si teneva nascosto laggiù dalla caduta di Morgoth. Il Balrog uccise re Durin VI, poi suo figlio, e il popolo fuggì. Thráin I fondò un nuovo regno a Erebor, la Montagna Solitaria. Le ricchezze del regno divennero celebri sotto il suo discendente Thrór, finché nel 2770 della Terza Era il drago Smaug non venne a prendersele.
 
-![](battleOfAzanulbizar/1.jpg)
+![Un Nano con l'ascia levata sfida gli Orchi davanti a un grande cancello nanico](battleOfAzanulbizar/1.jpg)
 
 #### Battaglia di Azanulbizar davanti ai cancelli di Moria
 

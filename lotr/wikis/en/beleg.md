@@ -1,4 +1,4 @@
-![](beleg/1.jpg)
+![Beleg Strongbow draws his bow in the woods, a squirrel on his arm](beleg/1.jpg)
 
 <53>**Beleg**, also known as **Beleg Cúthalion** or **Beleg Strongbow** for his good bowmanship, was a Sindarin Elf who served in the army of King Elu Thingol of Doriath as Chief Marchwarden - and was a predominant companion of Túrin Turambar.
 

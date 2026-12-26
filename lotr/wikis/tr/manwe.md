@@ -1,4 +1,4 @@
-![](valinor/2.jpg)
+![Bulutların üzerinde Valinor'un dorukları](valinor/2.jpg)
 
 > *"Pahalıya mal olmuş sayılacak o şarkılar, yine de bedeline değmiş olacak."*
 >> \- Manwë, habercisine Fëanor'un verdiği yanıtı duyunca, Silmarillion'da

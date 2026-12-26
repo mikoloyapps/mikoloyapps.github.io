@@ -1,4 +1,4 @@
-![](moria/4.jpg)
+![El Daño de Durin, el Balrog de Moria, ruge entre fuego y humo (serie)](moria/4.jpg)
 
 > *"Soy un servidor del Fuego Secreto, que es dueño de la llama de Anor."*
 >> \- Gandalf, al Balrog en el Puente de Khazad-dûm, en La Comunidad del Anillo
@@ -85,7 +85,7 @@
 # En las películas
 ---
 
-![](durinsBane/1.jpg)
+![El rey Durin III hace frente al Balrog en lo más hondo de Khazad-dûm (serie)](durinsBane/1.jpg)
 
 #### El Balrog astado surge de entre las llamas (película)
 

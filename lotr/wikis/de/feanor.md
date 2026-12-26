@@ -1,4 +1,4 @@
-![](feanor/1.jpg)
+![Feanor, über seinen Händen die drei leuchtenden Silmaril](feanor/1.jpg)
 
 <53>**Feanor** war ein Noldorin-Elb, der zweite König der Noldor, und gehörte zu der Elbensippe, die aus Valinor im Land Aman fortzog, wo sie bei den Valar gelebt hatte.
 

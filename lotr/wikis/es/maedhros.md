@@ -1,4 +1,4 @@
-![](maedhros/1.jpg)
+![Maedhros con armadura, blandiendo la espada con la mano izquierda](maedhros/1.jpg)
 
 <53>**Maedhros**, también llamado **Maedhros el Alto**, fue uno de los príncipes de los Noldor, el mayor de los siete Hijos de Fëanor y cabeza de la Casa de Fëanor tras la muerte de su padre en la Tierra Media.
 

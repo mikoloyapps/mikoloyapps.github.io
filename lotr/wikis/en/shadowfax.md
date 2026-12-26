@@ -1,4 +1,4 @@
-![](shadowfax/1.jpg)
+![Shadowfax carries Gandalf and Pippin towards Minas Tirith](shadowfax/1.jpg)
 
 > *"Does he not shine like silver, and run as smoothly as a swift stream?"*
 >> \- Gandalf, to Legolas near Fangorn Forest, in The Two Towers

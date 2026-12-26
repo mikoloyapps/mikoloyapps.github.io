@@ -1,4 +1,4 @@
-![](eomer/1.jpg)
+![Éomer before helmeted Riders of Rohan and their green banner (film)](eomer/1.jpg)
 
 > *"Oaths you have taken, now fulfill them all, to lord and land!"*
 >> \- Éomer, to the Riders at Edoras, in The Return of the King (film)
@@ -38,7 +38,7 @@
 
 <53>In the night siege of the Hornburg, Orcs and wild men of Dunland carried great tree trunks against the gate. Éomer and Aragorn slipped out by a small side door with a handful of swordsmen and swept them from the causeway. As they turned back, Orcs who had been shamming dead sprang up and pulled Éomer to the ground. Gimli, who had followed unnoticed, killed two of them with his axe. The Dwarf had saved the man who had offered to behead him four days earlier.
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai scale the Deeping Wall on ladders during the night assault (film)](battleOfTheHornburg/1.jpg)
 
 #### The Hornburg under siege in the rain (film)
 

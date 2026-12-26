@@ -1,4 +1,4 @@
-![](battleOfAzanulbizar/1.jpg)
+![Hache levée, un Nain défie les Orques devant une grande porte naine](battleOfAzanulbizar/1.jpg)
 
 > *« Si c'est là une victoire, alors nos mains sont trop petites pour la tenir. »*
 >> \- Les Nains, à Thráin après la bataille, dans Le Retour du Roi, Appendice A

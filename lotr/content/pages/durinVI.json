@@ -1,0 +1,115 @@
+{
+  "sentence": {
+    "en": "Durin VI was king in Khazad-dûm when his miners, digging for mithril, woke the Balrog that killed him and emptied the oldest city of his people.",
+    "de": "Durin VI. war König in Khazad-dûm, als seine Bergleute beim Schürfen nach Mithril den Balrog weckten, der ihn tötete und die älteste Stadt seines Volkes veröden ließ.",
+    "es": "Durin VI reinaba en Khazad-dûm cuando sus mineros, que excavaban en busca de mithril, despertaron al Balrog que le dio muerte y dejó desierta la ciudad más antigua de su pueblo.",
+    "fr": "Durin VI régnait à Khazad-dûm quand ses mineurs, en quête de mithril, réveillèrent le Balrog qui allait le tuer et vider de ses habitants la plus ancienne cité de son peuple.",
+    "it": "Durin VI era re a Khazad-dûm quando i suoi minatori, scavando in cerca di mithril, svegliarono il Balrog che lo uccise e svuotò la più antica città del suo popolo.",
+    "ja": "ドゥリン六世がカザド＝ドゥムの王であったとき、ミスリルを求めて掘り進む坑夫たちがバルログを目覚めさせ、王はその手にかかり、一族最古の都からは住む者が絶えた。",
+    "ko": "두린 6세가 크하잣둠의 왕이던 시절, 미스릴을 캐던 광부들이 발로그를 깨웠고, 그 발로그는 왕을 죽이고 일족의 가장 오래된 도시를 텅 비게 했다.",
+    "pt": "Durin VI era rei em Khazad-dûm quando seus mineiros, escavando em busca de mithril, despertaram o Balrog que o matou e deixou deserta a mais antiga cidade de seu povo.",
+    "ru": "Дурин VI правил в Кхазад-думе, когда его рудокопы, добывая мифрил, разбудили балрога: тот убил короля, и древнейший город его народа опустел.",
+    "tr": "VI. Durin Khazad-dûm'da kralken, mithril arayan madencileri bir Balrog'u uyandırdı; Balrog onu öldürdü ve halkının en eski şehrini ıssız bıraktı.",
+    "zh": "都林六世在卡扎督姆为王时，手下矿工为开采秘银惊醒了炎魔；他死于炎魔之手，族人最古老的城市也就此人去城空。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Durin's Folk in Khazad-dûm",
+        "de": "König von Durins Volk in Khazad-dûm",
+        "es": "Rey del Pueblo de Durin en Khazad-dûm",
+        "fr": "Roi du Peuple de Durin à Khazad-dûm",
+        "it": "Re del Popolo di Durin a Khazad-dûm",
+        "ja": "カザド＝ドゥムのドゥリンの一族の王",
+        "ko": "크하잣둠 두린 일족의 왕",
+        "pt": "Rei do Povo de Durin em Khazad-dûm",
+        "ru": "Король народа Дурина в Кхазад-думе",
+        "tr": "Khazad-dûm'da Durin'in Halkı'nın Kralı",
+        "zh": "卡扎督姆的都林一族之王"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "killedBy",
+      "wiki": "durinsBane"
+    },
+    {
+      "label": "died",
+      "when": "TA 1980"
+    },
+    {
+      "label": "son",
+      "wiki": "nainI"
+    },
+    {
+      "label": "born",
+      "when": "TA 1731"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Durin VI inherits the Ring of Power that his forefathers have borne since Durin III",
+        "de": "Durin VI. erbt den Ring der Macht, den seine Vorväter seit Durin III. getragen haben",
+        "es": "Durin VI hereda el Anillo de Poder que sus antepasados han llevado desde Durin III",
+        "fr": "Durin VI hérite de l’Anneau de Pouvoir que ses ancêtres portent depuis Durin III",
+        "it": "Durin VI eredita l'Anello del Potere che i suoi avi portano dai tempi di Durin III",
+        "ja": "ドゥリン六世が、ドゥリン三世以来父祖の帯びてきた力の指輪を受け継ぐ",
+        "ko": "두린 6세가 두린 3세 이래 선조들이 지녀 온 힘의 반지를 물려받는다",
+        "pt": "Durin VI herda o Anel de Poder que seus antepassados portam desde Durin III",
+        "ru": "Дурин VI наследует Кольцо власти, которое его предки носили со времён Дурина III",
+        "tr": "VI. Durin, atalarının III. Durin'den beri taşıdığı Güç Yüzüğü'nü miras alır",
+        "zh": "都林六世继承力量之戒，此戒自都林三世起由历代先祖持有"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "Dwarves mining for mithril in Khazad-dûm wake a sleeping Balrog",
+        "de": "Zwerge wecken beim Schürfen nach Mithril in Khazad-dûm einen schlafenden Balrog",
+        "es": "Los Enanos que extraen mithril en Khazad-dûm despiertan a un Balrog dormido",
+        "fr": "Des Nains qui extraient le mithril à Khazad-dûm réveillent un Balrog endormi",
+        "it": "I Nani che estraggono mithril a Khazad-dûm svegliano un Balrog addormentato",
+        "ja": "カザド＝ドゥムでミスリルを掘るドワーフが、眠っていたバルログを目覚めさせる",
+        "ko": "크하잣둠에서 미스릴을 캐던 난쟁이들이 잠자던 발로그를 깨운다",
+        "pt": "Anões que escavam em busca de mithril em Khazad-dûm despertam um Balrog adormecido",
+        "ru": "Добывая мифрил в Кхазад-думе, гномы пробуждают спящего балрога",
+        "tr": "Khazad-dûm'da mithril çıkaran cüceler, uykudaki bir Balrog'u uyandırır",
+        "zh": "矮人在卡扎督姆开采秘银，惊醒一只沉睡的炎魔"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "The Balrog kills King Durin VI in his own city",
+        "de": "Der Balrog tötet König Durin VI. in dessen eigener Stadt",
+        "es": "El Balrog mata al rey Durin VI en su propia ciudad",
+        "fr": "Le Balrog tue le roi Durin VI dans sa propre cité",
+        "it": "Il Balrog uccide re Durin VI nella sua stessa città",
+        "ja": "バルログが、ドゥリン六世をその王自身の都で殺す",
+        "ko": "두린 6세 왕이 자신의 도시에서 발로그에게 목숨을 잃는다",
+        "pt": "O Balrog mata o rei Durin VI em sua própria cidade",
+        "ru": "Балрог убивает короля Дурина VI в его собственном городе",
+        "tr": "Balrog, Kral VI. Durin'i kendi şehrinde öldürür",
+        "zh": "炎魔在卡扎督姆城中杀死国王都林六世"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "The Balrog kills Durin's son Náin I, and the surviving Dwarves flee Khazad-dûm",
+        "de": "Der Balrog tötet Durins Sohn Náin I., und die überlebenden Zwerge fliehen aus Khazad-dûm",
+        "es": "El Balrog mata a Náin I, hijo de Durin, y los Enanos supervivientes huyen de Khazad-dûm",
+        "fr": "Le Balrog tue Náin I, fils de Durin, et les Nains survivants fuient Khazad-dûm",
+        "it": "Il Balrog uccide Náin I, figlio di Durin, e i Nani superstiti fuggono da Khazad-dûm",
+        "ja": "バルログがドゥリンの息子ナイン一世を殺し、生き残ったドワーフはカザド＝ドゥムを逃れる",
+        "ko": "발로그가 두린의 아들 나인 1세마저 죽이고, 살아남은 난쟁이들은 크하잣둠을 떠나 달아난다",
+        "pt": "O Balrog mata Náin I, filho de Durin, e os anões sobreviventes fogem de Khazad-dûm",
+        "ru": "Балрог убивает Наина I, сына Дурина, и уцелевшие гномы бегут из Кхазад-дума",
+        "tr": "Balrog, Durin'in oğlu I. Náin'i öldürür; sağ kalan cüceler Khazad-dûm'dan kaçar",
+        "zh": "炎魔杀死都林之子纳因一世，幸存的矮人逃离卡扎督姆"
+      }
+    }
+  ]
+}

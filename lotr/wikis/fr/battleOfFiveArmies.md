@@ -1,4 +1,4 @@
-![](battleOfFiveArmies/1.jpg)
+![Azog rallie son armée d'Orques en marche vers Erebor (film)](battleOfFiveArmies/1.jpg)
 
 > *« Les Aigles arrivent ! »*
 >> \- Bilbon Sacquet, aux défenseurs de la Colline aux Corbeaux, dans Le Hobbit

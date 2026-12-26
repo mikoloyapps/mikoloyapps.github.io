@@ -1,4 +1,4 @@
-![](shadowfax/1.jpg)
+![Ombromanto porta Gandalf e Pipino verso Minas Tirith](shadowfax/1.jpg)
 
 > *"Non brilla forse come l'argento, e non corre fluido come un rapido torrente?"*
 >> \- Gandalf a Legolas, nei pressi della Foresta di Fangorn, in Le due torri

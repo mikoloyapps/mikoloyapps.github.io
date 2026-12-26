@@ -1,4 +1,4 @@
-![](isengard/1.jpg)
+![L'Isengard dévasté par Saroumane, des fosses fumantes autour d'Orthanc (film)](isengard/1.jpg)
 
 > *« Bien que l'Isengard soit fort et dur, froid comme la pierre et nu comme l'os »*
 >> \- Les Ents, chantant en marche vers la guerre, dans Les Deux Tours
@@ -75,7 +75,7 @@
 
 <53>Le Roi Théoden arriva à cheval le 5 mars, tout juste victorieux au Gouffre de Helm, et trouva des décombres, une vaste inondation et deux Hobbits bien repus qui fumaient à la porte. Saroumane s'adressa d'en haut aux cavaliers, comptant sur le sortilège de sa voix. Théoden le repoussa, et Gandalf lui brisa son bâton. Puis Gríma Langue de Serpent, jadis l'espion de Saroumane à la cour de Théoden, lança d'une fenêtre un lourd globe de cristal. C'était le palantír, le plus grand trésor de la tour, jeté dans un accès de colère.
 
-![](pippin/1.jpg)
+![Pippin et Merry côte à côte dans leurs capes elfiques (film)](pippin/1.jpg)
 
 #### Merry et Pippin à leur aise parmi les ruines (film)
 

@@ -1,4 +1,4 @@
-![](saruman/1.jpg)
+![Saruman hält auf der Spitze des Orthanc den Palantír empor (Film)](saruman/1.jpg)
 
 > *„Einst war er so groß, wie sein Ruf ihn machte. Sein Wissen war tief, sein Denken scharfsinnig, und seine Hände waren wunderbar geschickt; und er hatte Macht über die Gemüter anderer. Die Weisen konnte er überreden, und die kleineren Leute konnte er einschüchtern. Diese Macht besitzt er gewiss noch immer. Es gibt nicht viele in Mittelerde, von denen ich sagen würde, dass sie sicher wären, wenn man sie allein mit ihm sprechen ließe, selbst jetzt, da er eine Niederlage erlitten hat. Gandalf, Elrond und Galadriel vielleicht, nun, da seine Bosheit offenbar geworden ist, aber nur sehr wenige andere.“*
 >> \- Aragorn II. Elessar, *„Die zwei Türme“*
@@ -96,13 +96,13 @@
 
 ## Vermächtnis
 
-![](saruman/11.jpg)
+![Saruman sieht im Palantír von Orthanc das Auge Saurons (Film)](saruman/11.jpg)
 
 <53>Nach Sarumans Abzug aus Orthanc betrat König Elessar den Turm in der Absicht, ihn neu zu ordnen. Darin fanden Elessars Männer viele Schätze, die Saruman König Théoden abgeschwindelt hatte. Es gab eine geheime Kammer, die nur mit Gimlis Hilfe gefunden werden konnte; sie enthielt den ursprünglichen Elendilmir, den man für immer verloren geglaubt hatte, seit Isildur auf den Schwertelfeldern umgekommen war, sowie eine goldene Kette, an der vermutlich einst der Eine Ring gehangen hatte.
 
 ## Schicksal
 
-![](saruman/12.jpg)
+![Saruman schwingt im Turm von Orthanc seinen Stab (Film)](saruman/12.jpg)
 
 <53>Da Saruman ein Maia war, starb er nicht wirklich. Sein Geist trennte sich von seinem Körper, ganz ähnlich wie der seines Herrn Sauron nach dem Untergang von Númenor. Als körperloser Geist hätte er in die Hallen von Mandos gerufen werden sollen, doch die Erzählung deutet an, dass ihm die Rückkehr verwehrt wurde. Tolkien gab zu verstehen, dass sein Geist nackt, machtlos und umherirrend zurückblieb und nie mehr nach Mittelerde zurückkehren sollte:
 
@@ -127,7 +127,7 @@
 
 ---
 
-![](saruman/13.jpg)
+![Saruman blickt in Isengart über sein Heer von Uruk-hai (Film)](saruman/13.jpg)
 
 <53>Sarumans Stellung als Oberhaupt der Zauberer und Vorsitzender des Weißen Rates (vor Gandalf) verschaffte ihm Zugang zu vielfältigen Kräften. Obwohl er schließlich von Gandalf dem Weißen besiegt werden sollte, war Saruman auf dem Höhepunkt seiner Macht wahrhaft gewaltig, und es gelang ihm, Gandalf den Grauen gefangen zu setzen. Gandalf beschrieb Saruman als jemanden von großem Wissen, großer Schläue und großem Geschick. Er war imstande, seine eigenen Uruk-hai zu züchten, und hatte viele Spione, ob auf zwei Beinen oder in Gestalt von Vögeln, die unentdeckt blieben. Er war äußerst bewandert in Ringkunde und Mechanik, und sein Wissen ermöglichte es ihm, große Schmieden zu errichten und Sprengstoffe herzustellen, die Breschen in die Mauern von Helms Klamm schlagen und einen Ent verbrennen konnten. Unglücklicherweise war gerade Sarumans umfassendes Wissen über die Ringe der Macht einer der Gründe für seinen Untergang, da er der Macht der Ringe und insbesondere der des Einen Ringes verfiel.
 

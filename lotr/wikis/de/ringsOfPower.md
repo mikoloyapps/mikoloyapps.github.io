@@ -1,4 +1,4 @@
-![](ringsOfPower/1.jpg)
+![Die Drei Ringe der Elben (Serie)](ringsOfPower/1.jpg)
 
 > *„Ein Ring, sie zu knechten, sie alle zu finden“*
 >> \- Gandalf, der Frodo in Beutelsend den Ringvers vorträgt, in „Die Gefährten“

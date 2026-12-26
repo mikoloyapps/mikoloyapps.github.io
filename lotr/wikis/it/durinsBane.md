@@ -1,4 +1,4 @@
-![](durinsBane/1.jpg)
+![Re Durin III affronta il Balrog nelle profondità di Khazad-dûm (serie)](durinsBane/1.jpg)
 
 > *"A nulla ti servirà il fuoco oscuro, fiamma di Udûn."*
 >> \- Gandalf al Balrog, sul Ponte di Khazad-dûm, ne La Compagnia dell'Anello

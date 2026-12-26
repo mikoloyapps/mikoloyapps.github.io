@@ -1,4 +1,4 @@
-![](silvanElves/1.jpg)
+![Ein Waldelb kauert wachsam im Unterholz des Waldes](silvanElves/1.jpg)
 
 <53>Die **Waldelben**, auf Sindarin **Tawarwaith** (auch **Elben des Waldes**, **Elben des Waldlandes** oder **Ostelben** genannt), waren eine Untergruppe der Nandor und stammten letztlich von den Teleri ab. Als Úmanyar begannen sie wie die Sindar die Große Wanderung, vollendeten sie jedoch nicht. Im Dritten Zeitalter lebten die meisten verbliebenen Waldelben entweder in Lothlórien oder im Waldlandreich.
 
@@ -14,7 +14,7 @@
 
 <53>Die Waldelben gingen aus den Nandor hervor und stammten von den Anhängern Lenwes ab, die von der Landschaft östlich des Nebelgebirges fasziniert waren und vor dem Versuch zurückschreckten, das Gebirge zu überqueren. So gaben sie die Große Wanderung auf und blieben stattdessen in den weiten Wäldern, wo sie zu einem verstreuten Volk wurden.
 
-![](silvanElves/2.jpg)
+![Ein Waldelb mit grüner Gesichtsbemalung und einem gewundenen Stab](silvanElves/2.jpg)
 
 <53>Über die Wanderungen der Nandor ist wenig bekannt, außer dass sie sich im Laufe vieler Jahrhunderte über die Täler des Anduin ausbreiteten. Einige folgten dem Großen Strom nach Süden und ließen sich schließlich an den Mündungen des Anduin nieder oder wandten sich stattdessen wieder nach Norden, nach Eriador, wo Denethor schließlich so viele wie möglich um sich sammelte und mit ihnen über die Blauen Berge nach Beleriand zog. Diese wurden später als die Grünelben von Ossiriand bekannt und von Thingol als lange verlorene Verwandte willkommen geheißen.
 

@@ -1,4 +1,4 @@
-![](tomBombadil/7.jpg)
+![Baie d'Or entraîne Tom Bombadil dans l'eau en le tirant par la barbe](tomBombadil/7.jpg)
 
 > *« Riez et réjouissez-vous ! Je suis Baie d'Or, fille de la Rivière. »*
 >> \- Baie d'Or, à Frodon, dans La Communauté de l'Anneau

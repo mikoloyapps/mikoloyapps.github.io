@@ -1,0 +1,222 @@
+{
+  "sentence": {
+    "en": "Gondolin, Turgon's white city behind the mountains, stayed hidden from Morgoth for almost four hundred years, until the king's own nephew gave it away.",
+    "de": "Gondolin, Turgons weiße Stadt hinter den Bergen, blieb Morgoth fast vierhundert Jahre lang verborgen, bis der eigene Neffe des Königs sie verriet.",
+    "es": "Gondolin, la ciudad blanca de Turgon tras las montañas, permaneció oculta a Morgoth durante casi cuatrocientos años, hasta que el propio sobrino del rey la delató.",
+    "fr": "Gondolin, la cité blanche de Turgon derrière les montagnes, resta cachée à Morgoth pendant près de quatre cents ans, avant d'être livrée par le propre neveu du roi.",
+    "it": "Gondolin, la bianca città di Turgon dietro i monti, rimase celata a Morgoth per quasi quattrocento anni, fin quando a svelarne il segreto fu proprio il nipote del re.",
+    "ja": "山々の奥に隠されたトゥアゴンの白い都ゴンドリンは、400年近くモルゴスの目を逃れていたが、ついに王自身の甥によってその所在を明かされた。",
+    "ko": "산맥 뒤에 숨은 투르곤의 백색도시 곤돌린은 거의 사백 년 동안 모르고스의 눈을 피했으나, 끝내 다름 아닌 왕의 조카가 그 위치를 누설하고 말았다.",
+    "pt": "Gondolin, a cidade branca de Turgon atrás das montanhas, permaneceu oculta de Morgoth por quase quatrocentos anos, até ser traída pelo próprio sobrinho do rei.",
+    "ru": "Гондолин, белый город Тургона за стеной гор, почти четыреста лет оставался скрыт от Моргота, пока его не выдал родной племянник короля.",
+    "tr": "Turgon'un dağlar ardındaki ak şehri Gondolin, neredeyse dört yüz yıl Morgoth'tan saklı kaldı; ta ki kralın öz yeğeni onu ele verene dek.",
+    "zh": "刚多林是图尔巩建在群山背后的白城，瞒过魔苟斯将近四百年，最终却被国王的亲外甥出卖。"
+  },
+  "facts": [
+    {
+      "label": "ruler",
+      "wiki": "turgon"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Tumladen, in the Encircling Mountains",
+        "de": "Tumladen, in den Umzingelnden Bergen",
+        "es": "Tumladen, en las Montañas Circundantes",
+        "fr": "Tumladen (Montagnes Encerclantes)",
+        "it": "Tumladen, nei Monti Cerchianti",
+        "ja": "環状山脈の中のトゥムラデン",
+        "ko": "에워두른산맥 안의 툼라덴",
+        "pt": "Tumladen, nas Montanhas Circundantes",
+        "ru": "Тумладен, в кольце Окружных гор",
+        "tr": "Çevreleyen Dağlar'ın içindeki Tumladen",
+        "zh": "环抱山脉中的图姆拉登"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Noldor and Sindar",
+        "de": "Noldor und Sindar",
+        "es": "Noldor y Sindar",
+        "fr": "Noldor et Sindar",
+        "it": "Noldor e Sindar",
+        "ja": "ノルドールとシンダール",
+        "ko": "놀도르와 신다르",
+        "pt": "Noldor e Sindar",
+        "ru": "Нолдор и синдар",
+        "tr": "Noldor ve Sindar",
+        "zh": "诺多族与辛达族"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "founded",
+      "when": "FA 116"
+    },
+    {
+      "label": "fell",
+      "when": "FA 510"
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 53",
+      "text": {
+        "en": "Ulmo shows Turgon the way to a valley locked inside the mountains",
+        "de": "Ulmo weist Turgon den Weg in ein Tal, das ringsum von Bergen eingeschlossen ist",
+        "es": "Ulmo muestra a Turgon el camino a un valle encerrado entre montañas",
+        "fr": "Ulmo indique à Turgon le chemin d'une vallée enclose au cœur des montagnes",
+        "it": "Ulmo indica a Turgon la via per una valle chiusa tra i monti",
+        "ja": "ウルモが、山々に閉ざされた谷への道をトゥアゴンに示す",
+        "ko": "울모가 투르곤에게 산맥에 에워싸인 골짜기로 가는 길을 알려 준다",
+        "pt": "Ulmo mostra a Turgon o caminho para um vale encerrado entre as montanhas",
+        "ru": "Улмо указывает Тургону путь в долину, запертую среди гор",
+        "tr": "Ulmo, Turgon'a dört yanı dağlarla kapalı bir vadinin yolunu gösterir",
+        "zh": "乌欧牟指引图尔巩找到一座群山封锁的山谷"
+      }
+    },
+    {
+      "when": "FA 116",
+      "text": {
+        "en": "Turgon's people slip out of Nevrast in secret and move into the finished city",
+        "de": "Turgons Volk verlässt heimlich Nevrast und zieht in die vollendete Stadt ein",
+        "es": "El pueblo de Turgon abandona Nevrast en secreto y se instala en la ciudad ya terminada",
+        "fr": "Le peuple de Turgon quitte Nevrast en secret et s'installe dans la cité achevée",
+        "it": "Il popolo di Turgon lascia in segreto il Nevrast e si trasferisce nella città ormai compiuta",
+        "ja": "トゥアゴンの民がひそかにネヴラストを離れ、完成した都に移り住む",
+        "ko": "투르곤의 백성이 네브라스트를 몰래 빠져나와 완공된 도시로 옮겨 간다",
+        "pt": "O povo de Turgon deixa Nevrast em segredo e se muda para a cidade já concluída",
+        "ru": "Народ Тургона тайно покидает Невраст и переселяется в достроенный город",
+        "tr": "Turgon'un halkı Nevrast'tan gizlice ayrılır ve tamamlanan şehre yerleşir",
+        "zh": "图尔巩的子民悄然离开奈芙拉斯特，迁入落成的城市"
+      }
+    },
+    {
+      "when": "FA 400",
+      "text": {
+        "en": "Eöl hurls a javelin at his son Maeglin, kills his wife Aredhel instead and is thrown from the cliff",
+        "de": "Eol wirft einen Speer nach seinem Sohn Maeglin, tötet aber seine Frau Aredhel und wird vom Fels gestürzt",
+        "es": "Eöl arroja una jabalina a su hijo Maeglin, pero mata a su esposa Aredhel y es despeñado por el precipicio",
+        "fr": "Eöl lance un javelot sur son fils Maeglin, mais tue sa femme Aredhel et finit précipité de la falaise",
+        "it": "Eöl scaglia un giavellotto al figlio Maeglin, ma uccide la moglie Aredhel ed è gettato dalla rupe",
+        "ja": "エオルが息子マイグリンに投げ槍を放つが、妻アレゼルを死なせ、断崖から投げ落とされる",
+        "ko": "에올이 아들 마에글린에게 던진 투창에 아내 아레델이 죽고, 에올은 벼랑 아래로 내던져진다",
+        "pt": "Eöl lança um dardo contra o filho, Maeglin, mas mata a esposa, Aredhel, e é atirado do penhasco",
+        "ru": "Эол мечет дротик в сына, Маэглина, но убивает жену, Арэдель, и его сбрасывают со скалы",
+        "tr": "Eöl, oğlu Maeglin'e fırlattığı kargıyla karısı Aredhel'i öldürür ve uçurumdan aşağı atılır",
+        "zh": "埃欧尔向儿子迈格林掷出标枪，却误杀妻子阿瑞蒂尔，随后被抛下悬崖"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Húrin and Huor hold off the enemy while Turgon's army escapes from the Nirnaeth Arnoediad",
+        "de": "Húrin und Huor halten den Feind auf, während Turgons Heer aus der Nirnaeth Arnoediad entkommt",
+        "es": "Húrin y Huor contienen al enemigo mientras el ejército de Turgon escapa de la Nirnaeth Arnoediad",
+        "fr": "Húrin et Huor contiennent l'ennemi tandis que l'armée de Turgon s'échappe de la Nirnaeth Arnoediad",
+        "it": "Húrin e Huor trattengono il nemico mentre l'esercito di Turgon scampa alla Nirnaeth Arnoediad",
+        "ja": "フーリンとフオルが敵を食い止め、トゥアゴンの軍勢がニルナイス・アルノイディアドから撤退する",
+        "ko": "후린과 후오르가 적을 막는 사이 투르곤의 군대가 니르나에스 아르노에디아드에서 빠져나간다",
+        "pt": "Húrin e Huor contêm o inimigo enquanto o exército de Turgon escapa da Nirnaeth Arnoediad",
+        "ru": "Хурин и Хуор сдерживают врага, пока войско Тургона уходит с поля Нирнаэт Арноэдиад",
+        "tr": "Turgon'un ordusu Nirnaeth Arnoediad'dan kaçıp kurtulurken Húrin ile Huor düşmanı durdurur",
+        "zh": "尼尔耐斯·阿诺迪亚德之战中，胡林与胡奥挡住敌军，掩护图尔巩的军队撤离"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Tuor brings Ulmo's warning, but Turgon refuses to abandon his city",
+        "de": "Tuor überbringt Ulmos Warnung, doch Turgon weigert sich, seine Stadt aufzugeben",
+        "es": "Tuor trae la advertencia de Ulmo, pero Turgon se niega a abandonar su ciudad",
+        "fr": "Tuor apporte l'avertissement d'Ulmo, mais Turgon refuse d'abandonner sa cité",
+        "it": "Tuor porta l'avvertimento di Ulmo, ma Turgon rifiuta di abbandonare la sua città",
+        "ja": "トゥオルがウルモの警告を伝えるが、トゥアゴンは都を捨てることを拒む",
+        "ko": "투오르가 울모의 경고를 전하지만 투르곤은 자신의 도시를 버리기를 거부한다",
+        "pt": "Tuor traz o aviso de Ulmo, mas Turgon se recusa a abandonar sua cidade",
+        "ru": "Туор приносит предостережение Улмо, но Тургон отказывается покинуть свой город",
+        "tr": "Tuor, Ulmo'nun uyarısını getirir ama Turgon şehrini terk etmeyi reddeder",
+        "zh": "图奥带来乌欧牟的警告，图尔巩却不肯舍弃自己的城市"
+      }
+    },
+    {
+      "when": "FA 509",
+      "text": {
+        "en": "Maeglin is caught by Orcs and buys his life by telling Morgoth where the city lies",
+        "de": "Maeglin fällt Orks in die Hände und erkauft sich sein Leben, indem er Morgoth die Lage der Stadt verrät",
+        "es": "Maeglin cae en manos de los orcos y salva la vida revelando a Morgoth dónde está la ciudad",
+        "fr": "Capturé par des Orques, Maeglin achète sa vie en révélant à Morgoth où se trouve la cité",
+        "it": "Maeglin è catturato dagli Orchi e si salva la vita rivelando a Morgoth dove si trova la città",
+        "ja": "マイグリンがオークに捕らえられ、都の場所をモルゴスに教えて命をあがなう",
+        "ko": "마에글린이 오르크에게 붙잡혀 모르고스에게 도시의 위치를 알려 주고 목숨을 건진다",
+        "pt": "Maeglin é capturado por orcs e compra a própria vida revelando a Morgoth onde fica a cidade",
+        "ru": "Маэглин попадает в плен к оркам и покупает себе жизнь, выдав Морготу, где стоит город",
+        "tr": "Orklara yakalanan Maeglin, şehrin yerini Morgoth'a söyleyerek canını kurtarır",
+        "zh": "迈格林被奥克俘获，向魔苟斯供出城市的位置，换取活命"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Balrogs, dragons and Orcs storm the city at midsummer, and Turgon dies in his tower",
+        "de": "Balrogs, Drachen und Orks stürmen die Stadt zu Mittsommer, und Turgon stirbt in seinem Turm",
+        "es": "Balrogs, dragones y orcos asaltan la ciudad en el solsticio de verano, y Turgon muere en su torre",
+        "fr": "Balrogs, dragons et Orques donnent l'assaut à la cité au solstice d'été, et Turgon meurt dans sa tour",
+        "it": "Balrog, Draghi e Orchi assaltano la città a mezza estate, e Turgon muore nella sua torre",
+        "ja": "夏至の頃、バルログ、竜、オークが都を襲い、トゥアゴンは自らの塔で最期を遂げる",
+        "ko": "한여름에 발로그와 용과 오르크가 도시를 습격하고, 투르곤은 자신의 탑에서 죽음을 맞는다",
+        "pt": "Balrogs, dragões e orcs assaltam a cidade no solstício de verão, e Turgon morre em sua torre",
+        "ru": "Балроги, драконы и орки штурмуют город в середине лета, и Тургон гибнет в своей башне",
+        "tr": "Balroglar, ejderhalar ve orklar yaz ortasında şehri basar, Turgon kulesinde ölür",
+        "zh": "炎魔、龙与奥克在仲夏时节攻入城中，图尔巩死于自己的塔楼"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Tuor and Idril lead the survivors out through a tunnel that Maeglin never knew of",
+        "de": "Tuor und Idril führen die Überlebenden durch einen Tunnel hinaus, von dem Maeglin nie erfahren hat",
+        "es": "Tuor e Idril sacan a los supervivientes por un túnel del que Maeglin nunca supo nada",
+        "fr": "Tuor et Idril font sortir les survivants par un tunnel dont Maeglin n'a jamais rien su",
+        "it": "Tuor e Idril guidano in salvo i superstiti per una galleria di cui Maeglin non ha mai saputo nulla",
+        "ja": "トゥオルとイドリルが、マイグリンの知らなかった抜け穴を通って生存者を脱出させる",
+        "ko": "투오르와 이드릴이 마에글린은 끝내 몰랐던 땅굴로 생존자들을 이끌고 빠져나간다",
+        "pt": "Tuor e Idril guiam os sobreviventes para fora da cidade por um túnel que Maeglin desconhecia",
+        "ru": "Туор и Идриль выводят уцелевших через подземный ход, о котором Маэглин так и не узнал",
+        "tr": "Tuor ile Idril, sağ kalanları Maeglin'in hiç bilmediği bir tünelden dışarı çıkarır",
+        "zh": "图奥与伊缀尔率领幸存者，从迈格林始终不知情的地道逃出城外"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": {
+        "en": "Ulmo",
+        "de": "Ulmo",
+        "es": "Ulmo",
+        "fr": "Ulmo",
+        "it": "Ulmo",
+        "ja": "ウルモ",
+        "ko": "울모",
+        "pt": "Ulmo",
+        "ru": "Ульмо",
+        "tr": "Ulmo",
+        "zh": "乌欧牟"
+      },
+      "occasion": {
+        "en": "to Turgon, before he leaves Nevrast for his hidden city",
+        "de": "zu Turgon, bevor dieser Nevrast verlässt und in seine verborgene Stadt zieht",
+        "es": "a Turgon, antes de que deje Nevrast por su ciudad escondida",
+        "fr": "à Turgon, avant son départ de Nevrast pour sa cité cachée",
+        "it": "a Turgon, prima che lasci il Nevrast per la sua città nascosta",
+        "ja": "隠れ都市へ移るためネヴラストを去る前のトゥアゴンに",
+        "ko": "네브라스트를 떠나 은둔의 도시로 가기 전의 투르곤에게",
+        "pt": "a Turgon, antes que ele deixe Nevrast rumo à sua cidade oculta",
+        "ru": "Тургону, перед его уходом из Невраста в сокрытый город",
+        "tr": "Turgon'a, saklı şehrine gitmek üzere Nevrast'tan ayrılmadan önce",
+        "zh": "对图尔巩说，在他离开奈芙拉斯特、前往隐匿之城之前"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](durinVI/1.jpg)
+![Nain au grand marteau de guerre face à des guerriers en armure, salle de pierre](durinVI/1.jpg)
 
 <53>**Durin VI** fut le sixième roi nain à porter le nom de Durin. De son vivant, il régna sur le Peuple de Durin depuis la cité de Khazad-dûm.
 

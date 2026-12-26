@@ -1,4 +1,4 @@
-![](smaug/1.jpg)
+![Smaug mostra os dentes nos salões de Erebor (filme)](smaug/1.jpg)
 
 > *"Mato onde quero e ninguém ousa resistir."*
 >> \- Smaug, para Bilbo, no salão do tesouro, em O Hobbit

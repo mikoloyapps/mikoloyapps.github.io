@@ -1,4 +1,4 @@
-![](avari/1.jpg)
+![An Avarin Elf with bow and quiver crouches in a dark forest](avari/1.jpg)
 
 <53>The **Avari** were a branch of the Elven race in Middle-earth, the group of Moriquendi ('Elves of Darkness') who never journeyed to Aman, and their descendants. They were also known as **Avamanyar** (Quenya for 'Those who would not go to Aman'), as opposed to the Amanyar, 'Those of Aman', and Úmanyar, 'Not of Aman'.
 

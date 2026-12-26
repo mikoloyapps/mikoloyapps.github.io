@@ -1,4 +1,4 @@
-![](treebeard/1.jpg)
+![Bárbol en Isengard (película)](treebeard/1.jpg)
 
 > *"Nadie cuida de los bosques como yo, hoy ni siquiera los Elfos."*
 >> \- Bárbol, a Merry y Pippin en el Bosque de Fangorn, en Las dos torres
@@ -71,7 +71,7 @@
 
 <53>Bárbol mide al menos catorce pies de altura y tiene la cabeza alargada, casi nada de cuello y siete dedos en cada pie. De la cara le cuelga una barba gris, ramosa en la raíz y musgosa en las puntas. Los hobbits no aciertan a saber si lo que le cubre el cuerpo, verde y gris, es ropa o corteza. Lo que Pippin no olvida nunca son los ojos, castaños con un destello verde, en los que una inmensa reserva de memoria yace bajo una superficie despierta al momento presente.
 
-![](treebeard/7.jpg)
+![Bárbol con un hobbit entre las ramas (película)](treebeard/7.jpg)
 
 #### Los ojos profundos y la barba musgosa de Bárbol
 

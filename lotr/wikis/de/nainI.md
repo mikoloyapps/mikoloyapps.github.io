@@ -1,4 +1,4 @@
-![](nainI/0.jpg)
+![Ein Zwergenkönig erhebt an der Spitze seines Heeres die Axt](nainI/0.jpg)
 
 <53>**Náin I.** war der Sohn von Durin VI. und folgte seinem Vater als König von Khazad-dûm nach.
 

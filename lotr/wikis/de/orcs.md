@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Die Rohirrim stürmen gegen die Orks an, die Minas Tirith belagern](battleOfThePelennorFields/1.jpg)
 
 > *„Der Schatten, der sie hervorbrachte, kann nur nachäffen, er kann nichts erschaffen: nichts wirklich Neues, Eigenes.“*
 >> \- Frodo zu Sam im Turm von Cirith Ungol, in „Die Rückkehr des Königs“
@@ -36,7 +36,7 @@
 
 ## **Saurons Soldaten**
 
-![](battleOfAzanulbizar/1.jpg)
+![Ein Zwerg mit erhobener Axt trotzt den Orks vor einem großen Zwergentor](battleOfAzanulbizar/1.jpg)
 
 #### Zwerge und Orks prallen vor den Toren Morias aufeinander
 
@@ -48,7 +48,7 @@
 
 ## **Der Ringkrieg**
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai erklimmen beim nächtlichen Angriff den Klammwall auf Leitern (Film)](battleOfTheHornburg/1.jpg)
 
 #### Die Uruk-hai stürmen den Wall in Helms Klamm (Film)
 

@@ -1,4 +1,4 @@
-![](mistyMountains/1.jpg)
+![Um passo nas alturas das Montanhas Sombrias (filme)](mistyMountains/1.jpg)
 
 > *"Para além das montanhas sombrias e frias, / Rumo a fundas masmorras e cavernas antigas"*
 >> \- Os anões de Thorin, cantando na casa de Bilbo em Bolsão, em O Hobbit

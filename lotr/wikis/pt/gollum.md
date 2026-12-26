@@ -1,4 +1,4 @@
-![](gollum/1.jpg)
+![Gollum com um sorriso matreiro, de soslaio, em sua caverna escura (filme)](gollum/1.jpg)
 
 > *"Meu precioso!"*
 >> \- Gollum, referindo-se ao Anel

@@ -1,4 +1,4 @@
-![](arPharazon/1.jpg)
+![Pharazôn debruçado sobre uma palantír reluzente (série)](arPharazon/1.jpg)
 
 > *"Mas os grandes reis não toleram recusas: tomam o que lhes é devido."*
 >> \- Sauron, a Ar-Pharazôn, em Númenor, em O Silmarillion

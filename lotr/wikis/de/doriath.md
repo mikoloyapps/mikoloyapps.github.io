@@ -1,4 +1,4 @@
-![](doriath/1.jpg)
+![Die Brücke und das Tor von Menegroth unter den Bäumen Doriaths](doriath/1.jpg)
 
 > *„Bring mir in deiner Hand einen Silmaril aus Morgoths Krone“*
 >> \- Thingol zu Beren in Menegroth, im „Silmarillion“
@@ -20,7 +20,7 @@
 
 <53>Die Stadt des Königs war am Südufer des Esgalduin in einen Felshügel gehauen, und eine einzige steinerne Brücke führte zu ihren Toren. Melian hatte vorausgesehen, dass die Ruhe der frühen Tage nicht von Dauer sein würde, und so bat Thingol die Zwerge von Belegost, einer Stadt in den Blauen Bergen, ihm beim Bau einer Festung zu helfen. Er bezahlte sie zum Teil mit Perlen. Die schönste, Nimphelos, war so groß wie ein Taubenei.
 
-![](beren/1.jpg)
+![Beren und Lúthien vor König Thingol in Menegroth](beren/1.jpg)
 
 #### Der Hof von Thingol und Melian in Menegroth
 

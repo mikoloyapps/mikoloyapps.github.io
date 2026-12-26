@@ -1,4 +1,4 @@
-![](olwe/1.jpg)
+![Olwë, Re dei Teleri, incoronato di perle in riva al Mare](olwe/1.jpg)
 
 <53>**Olwë** era un Elfo dei Teleri di Aman. Quando lui e i suoi congiunti raggiunsero Aman, scelsero di rimanervi, sia a Tol Eressëa sia ad Alqualondë, separati dal resto degli Elfi di Aman. Olwë divenne Signore di Alqualondë e Re dei Teleri.
 

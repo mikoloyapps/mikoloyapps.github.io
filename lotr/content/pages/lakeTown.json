@@ -1,0 +1,218 @@
+{
+  "sentence": {
+    "en": "Lake-town was a trading town of Men, built on piles in the Long Lake, until Smaug burned it in one night and fell dead upon its ruins.",
+    "de": "Seestadt war eine Handelsstadt der Menschen, auf Pfählen im Langen See erbaut, bis Smaug sie in einer einzigen Nacht niederbrannte und tot auf ihre Trümmer stürzte.",
+    "es": "La Ciudad del Lago fue una villa mercantil de Hombres, construida sobre pilotes en el Lago Largo, hasta que Smaug la incendió en una sola noche y cayó muerto sobre sus ruinas.",
+    "fr": "Lacville était une ville marchande des Hommes, bâtie sur pilotis dans le Long Lac, jusqu'à ce que Smaug l'incendie en une nuit et s'abatte, mort, sur ses ruines.",
+    "it": "Pontelagolungo era una città mercantile di Uomini, costruita su palafitte nel Lago Lungo, finché Smaug non la bruciò in una sola notte e cadde morto sulle sue rovine.",
+    "ja": "湖の町は、たての湖に打ち込んだ杭の上に築かれた人間の交易の町だった。だが一夜にしてスマウグに焼き払われ、その竜もまた町の残骸の上に落ちて死んだ。",
+    "ko": "호수마을은 긴호수에 말뚝을 박아 세운 인간의 교역 도시였으나, 하룻밤 사이 스마우그의 불길에 타 버렸고 스마우그 또한 그 폐허 위에 떨어져 죽었다.",
+    "pt": "A Cidade do Lago era um centro mercantil dos homens, erguido sobre estacas no Lago Comprido, até que Smaug a incendiou numa só noite e caiu morto sobre suas ruínas.",
+    "ru": "Озёрный город, торговый город людей, стоял на сваях в водах Долгого озера, пока Смауг за одну ночь не сжёг его и сам не рухнул замертво на руины.",
+    "tr": "Göl Kasabası, insanların Uzun Göl'de kazıklar üzerine kurduğu bir ticaret kasabasıydı; ta ki Smaug onu bir gecede yakıp kendi de yıkıntılarının üzerine ölü düşene dek.",
+    "zh": "长湖镇是人类的贸易城镇，靠木桩架在长湖之上，直到斯毛格一夜之间将它焚毁，自己也坠死在废墟上。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Long Lake, south of the Lonely Mountain",
+        "de": "Langer See, südlich vom Einsamen Berg",
+        "es": "Lago Largo, sur de la Montaña Solitaria",
+        "fr": "Long Lac, sud de la Montagne Solitaire",
+        "it": "Lago Lungo, a sud della Montagna",
+        "ja": "たての湖（はなれ山の南）",
+        "ko": "외로운 산 남쪽의 긴호수",
+        "pt": "Lago Comprido, sul da Montanha Solitária",
+        "ru": "Долгое озеро, к югу от Одинокой горы",
+        "tr": "Uzun Göl, Yalnız Dağ'ın güneyi",
+        "zh": "长湖，孤山以南"
+      },
+      "wiki": "erebor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The place where Bard shot Smaug",
+        "de": "Ort, an dem Bard Smaug erschoss",
+        "es": "Lugar donde Bardo abatió a Smaug",
+        "fr": "Le lieu où Bard abattit Smaug",
+        "it": "Il luogo dove Bard abbatté Smaug",
+        "ja": "バルドがスマウグを射落とした地",
+        "ko": "바르드가 스마우그를 쏜 곳",
+        "pt": "Lugar onde Bard abateu Smaug",
+        "ru": "Место, где Бард сразил Смауга",
+        "tr": "Bard'ın Smaug'u vurduğu yer",
+        "zh": "巴德射落斯毛格之地"
+      },
+      "wiki": "smaug"
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "A Master elected by the townspeople",
+        "de": "Ein von den Bürgern gewählter Herr",
+        "es": "Un Amo elegido por los habitantes",
+        "fr": "Un Maître élu par les habitants",
+        "it": "Un Padrone eletto dai cittadini",
+        "ja": "町民に選ばれる統領",
+        "ko": "주민들이 선출한 주인",
+        "pt": "Um Mestre eleito pelos habitantes",
+        "ru": "Хозяин, избираемый горожанами",
+        "tr": "Kasabalıların seçtiği bir Efendi",
+        "zh": "由镇民选出的镇长"
+      }
+    },
+    {
+      "label": "destroyed",
+      "when": "TA 2941"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Esgaroth",
+        "de": "Esgaroth",
+        "es": "Esgaroth",
+        "fr": "Esgaroth",
+        "it": "Esgaroth",
+        "ja": "エスガロス",
+        "ko": "에스가로스",
+        "pt": "Esgaroth",
+        "ru": "Эсгарот",
+        "tr": "Esgaroth",
+        "zh": "埃斯加洛斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug lays Dale waste, and the wife and child of its lord Girion escape down the river",
+        "de": "Smaug verwüstet Thal; Frau und Kind des Fürsten Girion entkommen flussabwärts",
+        "es": "Smaug arrasa Valle, y la esposa y el hijo de Girion, su señor, huyen río abajo",
+        "fr": "Smaug ravage Dale ; la femme et l'enfant de Girion, seigneur de la ville, s'enfuient par la rivière",
+        "it": "Smaug devasta Dale; la moglie e il figlio di Girion, signore della città, fuggono scendendo il fiume",
+        "ja": "スマウグが谷間の国を荒らし、領主ギリオンの妻子が川を下って逃れる",
+        "ko": "스마우그가 너른골을 폐허로 만들고, 영주 기리온의 아내와 아이가 강을 따라 탈출한다",
+        "pt": "Smaug devasta Valle, e a mulher e o filho de Girion, senhor da cidade, fogem rio abaixo",
+        "ru": "Смауг опустошает Дейл; жена и ребёнок его правителя Гириона спасаются, уплыв вниз по реке",
+        "tr": "Smaug, Dale'i yakıp yıkar; Dale beyi Girion'un karısı ile çocuğu nehirden aşağı kaçar",
+        "zh": "斯毛格将河谷城夷为荒墟，城主吉瑞安的妻儿沿河逃生"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin climbs out of a barrel and gives his name and title to the guards at the bridge",
+        "de": "Thorin klettert aus einem Fass und nennt den Wachen an der Brücke seinen Namen und Titel",
+        "es": "Thorin sale de un barril y declara su nombre y su título ante los guardias del puente",
+        "fr": "Thorin sort d'un tonneau et décline son nom et son titre aux gardes du pont",
+        "it": "Thorin esce da un barile e dichiara nome e titolo alle guardie del ponte",
+        "ja": "トーリンが樽から這い出し、橋の番兵に名前と称号を告げる",
+        "ko": "소린이 통에서 기어 나와 다리의 경비병들에게 이름과 칭호를 밝힌다",
+        "pt": "Thorin sai de um barril e declara seu nome e título aos guardas da ponte",
+        "ru": "Торин выбирается из бочки и называет стражникам у моста своё имя и титул",
+        "tr": "Thorin bir fıçıdan çıkar, köprüdeki muhafızlara adını ve unvanını söyler",
+        "zh": "梭林从木桶里爬出来，向守桥的卫兵报上姓名和头衔"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Smaug sets Lake-town on fire from the air and shatters the Great House with his tail",
+        "de": "Smaug setzt Seestadt aus der Luft in Brand und zertrümmert mit dem Schwanz das Große Haus",
+        "es": "Smaug incendia la Ciudad del Lago desde el aire y destroza la Gran Casa con la cola",
+        "fr": "Smaug incendie Lacville du haut des airs et fracasse la Grande Maison d'un coup de queue",
+        "it": "Smaug incendia Pontelagolungo dall’alto e schianta la Grande Casa con un colpo di coda",
+        "ja": "スマウグが空から湖の町に火を放ち、尾で大屋敷を打ち砕く",
+        "ko": "스마우그가 하늘에서 호수마을에 불을 지르고 꼬리로 대저택을 박살 낸다",
+        "pt": "Do ar, Smaug incendeia a Cidade do Lago e despedaça a Grande Casa com a cauda",
+        "ru": "Смауг с воздуха поджигает Озёрный город и разносит хвостом Большой дом",
+        "tr": "Smaug, Göl Kasabası'nı havadan ateşe verir ve kuyruğuyla Büyük Konak'ı paramparça eder",
+        "zh": "斯毛格从空中喷火点燃长湖镇，又用尾巴扫塌大宅"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard shoots his black arrow into the bare patch on Smaug's breast, and the dragon crashes onto the town",
+        "de": "Bard schießt seinen Schwarzen Pfeil in die bloße Stelle an Smaugs Brust, und der Drache stürzt auf die Stadt",
+        "es": "Bardo clava su Flecha Negra en el hueco desnudo del pecho de Smaug, y el dragón se desploma sobre la ciudad",
+        "fr": "Bard tire sa flèche noire dans la partie nue du poitrail de Smaug, et le dragon s'écrase sur la ville",
+        "it": "Bard scocca la Freccia Nera nel punto scoperto del petto di Smaug, e il drago precipita sulla città",
+        "ja": "バルドがスマウグの胸のむき出しの一点に黒い矢を射込み、竜は町の上に墜落する",
+        "ko": "바르드가 스마우그 가슴의 맨살에 검은 화살을 쏘아 맞히고, 용은 마을 위로 추락한다",
+        "pt": "Bard crava sua flecha negra no ponto desprotegido do peito de Smaug, e o dragão desaba sobre a cidade",
+        "ru": "Бард пускает Чёрную стрелу в незащищённое место на груди Смауга, и дракон рушится на город",
+        "tr": "Bard, Kara Ok'u Smaug'un göğsündeki çıplak noktaya saplar ve ejderha kasabanın üzerine çakılır",
+        "zh": "巴德将黑箭射入斯毛格胸前没有鳞甲护住的地方，巨龙轰然坠落在镇上"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard and the Elvenking ask Thorin for a share of the hoard to help the homeless Lake-people",
+        "de": "Bard und der Elbenkönig bitten Thorin um einen Teil des Hortes, um den obdachlosen Seemenschen zu helfen",
+        "es": "Bardo y el Rey Elfo piden a Thorin parte del tesoro para ayudar a la gente del Lago que quedó sin hogar",
+        "fr": "Bard et le Roi des Elfes demandent à Thorin une part du trésor pour secourir les gens du Lac sans abri",
+        "it": "Bard e il Re degli Elfi chiedono a Thorin parte del tesoro per soccorrere gli Uomini del Lago senza tetto",
+        "ja": "バルドとエルフ王が、家を失った湖の人を助けるため、トーリンに宝の分け前を求める",
+        "ko": "바르드와 요정왕이 집 잃은 호수사람들을 돕고자 소린에게 보물을 나누어 달라고 요구한다",
+        "pt": "Bard e o Rei Élfico pedem a Thorin parte do tesouro para ajudar o povo desabrigado do Lago",
+        "ru": "Бард и Король эльфов просят у Торина долю сокровищ для оставшихся без крова озёрных людей",
+        "tr": "Bard ile Elf Kralı, evsiz kalan Göl İnsanları'na yardım için Thorin'den definenin bir payını ister",
+        "zh": "巴德和精灵王要求梭林分出部分宝藏，救助无家可归的长湖人"
+      }
+    },
+    {
+      "text": {
+        "en": "The Lake-men build a larger and more beautiful town farther north, away from Smaug's bones",
+        "de": "Die Seemenschen bauen weiter nördlich, fern von Smaugs Gebeinen, eine größere und schönere Stadt",
+        "es": "Los Hombres del Lago construyen más al norte una ciudad mayor y más hermosa, lejos de los huesos de Smaug",
+        "fr": "Les Hommes du Lac bâtissent plus au nord une ville plus grande et plus belle, loin des ossements de Smaug",
+        "it": "Gli Uomini del Lago costruiscono più a nord una città più grande e bella, lontano dalle ossa di Smaug",
+        "ja": "湖の人が、スマウグの骨を避けてさらに北に、より大きく美しい町を築く",
+        "ko": "호수사람들이 스마우그의 유골을 피해 더 북쪽에 더 크고 아름다운 마을을 세운다",
+        "pt": "Os homens do Lago constroem uma cidade maior e mais bela mais ao norte, longe dos ossos de Smaug",
+        "ru": "Озёрные люди строят севернее новый город, больше и красивее прежнего, подальше от костей Смауга",
+        "tr": "Göl İnsanları, Smaug'un kemiklerinden uzağa, daha kuzeye, daha büyük ve daha güzel bir kasaba kurar",
+        "zh": "长湖人避开斯毛格的骸骨，在更北边建起一座更大、更美的城镇"
+      }
+    },
+    {
+      "when": "TA 2944",
+      "text": {
+        "en": "Bard rebuilds Dale and rules there as king, and many Lake-men move to his city",
+        "de": "Bard baut Thal wieder auf und herrscht dort als König, und viele Seemenschen ziehen in seine Stadt",
+        "es": "Bardo reconstruye Valle y reina allí, y muchos Hombres del Lago se trasladan a su ciudad",
+        "fr": "Bard reconstruit Dale et y règne en roi ; de nombreux Hommes du Lac s'installent dans sa cité",
+        "it": "Bard ricostruisce Dale e ne diventa re, e molti Uomini del Lago si trasferiscono nella sua città",
+        "ja": "バルドが谷間の国を再建して王となり、多くの湖の人がその都に移り住む",
+        "ko": "바르드가 너른골을 재건해 왕으로 다스리고, 많은 호수사람이 그의 도시로 이주한다",
+        "pt": "Bard reconstrói Valle e ali governa como rei, e muitos homens do Lago se mudam para sua cidade",
+        "ru": "Бард отстраивает Дейл и правит там как король, и многие озёрные люди перебираются в его город",
+        "tr": "Bard, Dale'i yeniden kurar ve orada kral olarak hüküm sürer; birçok Göl İnsanı onun şehrine taşınır",
+        "zh": "巴德重建河谷城并在那里称王，许多长湖人迁入他的城市"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "bard",
+      "occasion": {
+        "en": "reciting the old prophecy in Lake-town",
+        "de": "beim Aufsagen der alten Prophezeiung in Seestadt",
+        "es": "recitando la antigua profecía en la Ciudad del Lago",
+        "fr": "récitant l'ancienne prophétie à Lacville",
+        "it": "recitando l’antica profezia a Pontelagolungo",
+        "ja": "湖の町で古い予言を唱えて",
+        "ko": "호수마을에서 옛 예언을 읊으며",
+        "pt": "recitando a antiga profecia na Cidade do Lago",
+        "ru": "произнося старинное пророчество в Озёрном городе",
+        "tr": "Göl Kasabası'nda eski kehaneti okurken",
+        "zh": "在长湖镇吟诵古老的预言"
+      }
+    }
+  ]
+}

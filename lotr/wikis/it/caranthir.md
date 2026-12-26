@@ -1,4 +1,4 @@
-![](caranthir/1.jpg)
+![Caranthir lo Scuro, quarto figlio di Fëanor, davanti ad abeti innevati](caranthir/1.jpg)
 
 <53>**Caranthir**, noto anche come Caranthir lo Scuro, era il quarto figlio di Fëanor e il più duro e il più incline all'ira dei sette fratelli.
 

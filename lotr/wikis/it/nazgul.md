@@ -1,4 +1,4 @@
-![](nazgul/1.jpg)
+![I Nazgûl, incappucciati e ammantati, a spade sguainate tra vortici di nebbia](nazgul/1.jpg)
 
 > *"Nove ne diede agli Uomini Mortali, superbi e grandi, e così li prese in trappola. Molto tempo fa caddero sotto il dominio dell'Unico, e divennero Spettri dell'Anello, ombre sotto la sua grande Ombra, i suoi servitori più terribili. Molto tempo fa. Sono passati molti anni da quando i Nove si aggiravano per il mondo. Ma chi può dirlo? Ora che l'Ombra cresce ancora una volta, anch'essi potrebbero tornare a camminare."*
 >> \- Gandalf spiega a Frodo chi sono i Nazgûl
@@ -18,7 +18,7 @@
 
 <53>Solo a due dei Nove fu mai dato un nome: il Re Stregone di Angmar e Khamûl l'Esterling.
 
-![](nazgul/3.jpg)
+![Uno Spettro dell'Anello incappucciato leva la spada nella mano corazzata (film)](nazgul/3.jpg)
 
 <53>I Nove furono avvistati per la prima volta intorno al 2251 della Seconda Era, e presto divennero i principali servitori di Sauron. Nonostante il loro grande potere e il loro ruolo di strumenti della volontà di Sauron, non si sa molto delle loro attività durante la Seconda Era. Furono temporaneamente dispersi dopo la caduta di Sauron nel 3441 S.E., nella Guerra dell'Ultima Alleanza. Sebbene non fossero più in grado di mantenere una forma fisica, proprio come Sauron dopo la perdita dell'Unico Anello, sia i Nazgûl sia Sauron poterono perdurare finché l'Anello continuava a esistere.
 

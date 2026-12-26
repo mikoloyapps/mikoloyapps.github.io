@@ -1,0 +1,269 @@
+{
+  "sentence": {
+    "en": "The Nazgûl were once nine great lords of Men; the rings Sauron gave them made them invisible and bound them to his will, until the One Ring was destroyed.",
+    "de": "Die Nazgûl waren einst neun große Herren der Menschen; die Ringe, die Sauron ihnen gab, machten sie unsichtbar und banden sie an seinen Willen, bis der Eine Ring vernichtet wurde.",
+    "es": "Los Nazgûl fueron nueve grandes señores de los Hombres; los anillos que Sauron les dio los hicieron invisibles y los ataron a su voluntad hasta la destrucción del Anillo Único.",
+    "fr": "Les Nazgûl furent jadis neuf grands seigneurs des Hommes ; les anneaux donnés par Sauron les rendirent invisibles et les plièrent à sa volonté, jusqu'à la destruction de l'Anneau Unique.",
+    "it": "I Nazgûl erano un tempo nove grandi signori degli Uomini: gli anelli avuti da Sauron li resero invisibili e li legarono al suo volere, finché l'Unico Anello non fu distrutto.",
+    "ja": "ナズグルは、もとは九人の偉大な人間の君主であった。サウロンに与えられた指輪によって姿が見えなくなり、一つの指輪が滅びるまで、その意志に縛られた。",
+    "ko": "나즈굴은 본디 아홉 명의 위대한 인간 군주였으나, 사우론이 준 반지 때문에 눈에 보이지 않게 되었고 절대반지가 파괴될 때까지 그의 뜻에 매여 있었다.",
+    "pt": "Os Nazgûl foram outrora nove grandes senhores dos homens; os anéis que Sauron lhes deu os tornaram invisíveis e os prenderam à vontade dele, até a destruição do Um Anel.",
+    "ru": "Назгулы некогда были девятью великими владыками людей; кольца, дарованные Сауроном, сделали их невидимыми и подчинили его воле — до самой гибели Кольца Всевластья.",
+    "tr": "Nazgûller bir zamanlar insanların dokuz büyük beyiydi; Sauron'un verdiği yüzükler onları görünmez kıldı ve Tek Yüzük yok edilene dek onun iradesine bağladı.",
+    "zh": "那兹古尔原是九位显赫的人类君主，索隆赠予的戒指使他们隐去形体，受制于他的意志，直到至尊戒被毁。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Nine lords of Men, snared by rings",
+        "de": "Neun Menschenfürsten im Bann der Ringe",
+        "es": "Nueve señores humanos, presa de anillos",
+        "fr": "Neuf seigneurs humains liés aux anneaux",
+        "it": "Nove signori umani irretiti dagli anelli",
+        "ja": "指輪の罠に落ちた九人の人間の君主",
+        "ko": "반지의 덫에 걸린 아홉 인간 군주",
+        "pt": "Nove senhores humanos, presos por anéis",
+        "ru": "Девять владык людей, пленники колец",
+        "tr": "Yüzüklerin ağına düşen dokuz insan beyi",
+        "zh": "九位人类君主，因戒指而沦陷"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Black Riders, Ringwraiths, the Nine",
+        "de": "Schwarze Reiter, Ringgeister, die Neun",
+        "es": "Jinetes Negros, Espectros del Anillo",
+        "fr": "Cavaliers Noirs, Spectres, les Neuf",
+        "it": "Cavalieri Neri, Spettri dell'Anello",
+        "ja": "黒の乗手、指輪の幽鬼、九人",
+        "ko": "암흑의 기사, 반지악령, 아홉",
+        "pt": "Cavaleiros Negros, Espectros, os Nove",
+        "ru": "Чёрные Всадники, призраки Кольца",
+        "tr": "Kara Süvariler, Yüzüktayfları, Dokuzlar",
+        "zh": "黑骑手、戒灵、九戒灵"
+      }
+    },
+    {
+      "label": "leader",
+      "wiki": "witchKing"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Minas Morgul, later also Dol Guldur",
+        "de": "Minas Morgul, später auch Dol Guldur",
+        "es": "Minas Morgul; luego también Dol Guldur",
+        "fr": "Minas Morgul, puis aussi Dol Guldur",
+        "it": "Minas Morgul, poi anche Dol Guldur",
+        "ja": "ミナス・モルグル、のちドル・グルドゥアも",
+        "ko": "미나스 모르굴, 이후 돌 굴두르도",
+        "pt": "Minas Morgul; depois, também Dol Guldur",
+        "ru": "Минас Моргул, позднее также Дол Гулдур",
+        "tr": "Minas Morgul, sonraları Dol Guldur da",
+        "zh": "米那斯魔古尔，后来还有多古尔都"
+      },
+      "wiki": "minasMorgul"
+    },
+    {
+      "label": "destroyed",
+      "when": "TA 3019"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Around SA 2251 nine lords of Men, enslaved by their rings, first appear as Sauron's servants",
+        "de": "Um 2251 Z. Z. treten neun Menschenfürsten, von ihren Ringen versklavt, erstmals als Saurons Diener auf",
+        "es": "Hacia 2251 S. E., nueve señores de los Hombres, esclavos de sus anillos, aparecen como siervos de Sauron",
+        "fr": "Vers S.A. 2251, neuf seigneurs humains, esclaves de leurs anneaux, apparaissent comme serviteurs de Sauron",
+        "it": "Verso il 2251 S.E. compaiono al servizio di Sauron nove signori degli Uomini, schiavi dei loro anelli",
+        "ja": "第二紀2251年頃、指輪の奴隷となった九人の人間の君主が、サウロンの召使として初めて現れる",
+        "ko": "제2시대 2251년경 반지의 노예가 된 인간 군주 아홉이 사우론의 부하로 처음 나타난다",
+        "pt": "Por volta de 2251 S.E., nove senhores dos homens, escravizados por seus anéis, surgem como servos de Sauron",
+        "ru": "Около 2251 г. В. Э. девять владык людей, рабы своих колец, впервые появляются как слуги Саурона",
+        "tr": "İ.Ç. 2251 dolaylarında yüzüklerine köle olmuş dokuz insan beyi, Sauron'un hizmetinde ilk kez görülür",
+        "zh": "第二纪元2251年前后，九位被戒指奴役的人类君主首次以索隆仆从的身份现身"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Sauron falls to the Last Alliance, and the Nazgûl are scattered without bodily form",
+        "de": "Sauron unterliegt dem Letzten Bündnis, und die Nazgûl werden zerstreut, ohne leibliche Gestalt",
+        "es": "Sauron cae ante la Última Alianza, y los Nazgûl se dispersan, privados de forma corpórea",
+        "fr": "Sauron tombe devant la Dernière Alliance, et les Nazgûl, privés de forme corporelle, sont dispersés",
+        "it": "Sauron cade per mano dell'Ultima Alleanza, e i Nazgûl si disperdono, privi di forma corporea",
+        "ja": "サウロンが最後の同盟に敗れ、ナズグルは肉体を失って散り散りになる",
+        "ko": "사우론이 최후의 동맹에 패해 쓰러지고, 나즈굴은 형체를 잃은 채 흩어진다",
+        "pt": "Sauron cai diante da Última Aliança, e os Nazgûl se dispersam, sem forma corpórea",
+        "ru": "Саурон повержен Последним союзом, и назгулы, лишившись телесного облика, рассеиваются",
+        "tr": "Sauron, Son İttifak'a yenilir; Nazgûller bedenlerini yitirip dağılır",
+        "zh": "索隆败于最后联盟，那兹古尔失去形体，四散飘零"
+      }
+    },
+    {
+      "when": "TA 2002",
+      "text": {
+        "en": "The Nazgûl take Minas Ithil after a two-year siege, and it becomes Minas Morgul",
+        "de": "Nach zweijähriger Belagerung nehmen die Nazgûl Minas Ithil ein, das zu Minas Morgul wird",
+        "es": "Los Nazgûl toman Minas Ithil tras dos años de asedio, y la ciudad se convierte en Minas Morgul",
+        "fr": "Les Nazgûl prennent Minas Ithil après deux ans de siège, et la cité devient Minas Morgul",
+        "it": "I Nazgûl prendono Minas Ithil dopo due anni d'assedio, e la città diventa Minas Morgul",
+        "ja": "ナズグルが二年に及ぶ包囲の末にミナス・イシルを奪い、そこはミナス・モルグルとなる",
+        "ko": "나즈굴이 2년의 포위 끝에 미나스 이실을 함락하고, 그곳은 미나스 모르굴이 된다",
+        "pt": "Os Nazgûl tomam Minas Ithil após um cerco de dois anos, e a cidade se torna Minas Morgul",
+        "ru": "После двухлетней осады назгулы берут Минас Итиль, и он становится Минас Моргулом",
+        "tr": "Nazgûller iki yıllık kuşatmanın ardından Minas Ithil'i alır ve şehir Minas Morgul'a dönüşür",
+        "zh": "那兹古尔围城两年，攻陷米那斯伊希尔，此城从此成为米那斯魔古尔"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Sauron sends all nine Nazgûl out to find the Shire and seize the One Ring",
+        "de": "Sauron sendet alle neun Nazgûl aus, das Auenland zu finden und den Einen Ring an sich zu bringen",
+        "es": "Sauron envía a los nueve Nazgûl a encontrar la Comarca y apoderarse del Anillo Único",
+        "fr": "Sauron envoie les neuf Nazgûl trouver la Comté et s'emparer de l'Anneau Unique",
+        "it": "Sauron manda tutti e nove i Nazgûl a cercare la Contea e a impadronirsi dell'Unico Anello",
+        "ja": "サウロンが九人のナズグルをすべて送り出し、ホビット庄を探して一つの指輪を奪うよう命じる",
+        "ko": "사우론이 샤이어를 찾아 절대반지를 빼앗으라고 아홉 나즈굴을 모두 내보낸다",
+        "pt": "Sauron envia todos os nove Nazgûl para encontrar o Condado e se apoderar do Um Anel",
+        "ru": "Саурон посылает всех девятерых назгулов найти Шир и захватить Кольцо Всевластья",
+        "tr": "Sauron, Shire'ı bulup Tek Yüzük'ü ele geçirmeleri için dokuz Nazgûl'ün hepsini yollar",
+        "zh": "索隆派出全部九个那兹古尔，寻找夏尔，夺取至尊戒"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Witch-king stabs Frodo with a Morgul-knife at Weathertop",
+        "de": "Der Hexenkönig verwundet Frodo auf der Wetterspitze mit einem Morgul-Messer",
+        "es": "El Rey Brujo hiere a Frodo con un Puñal de Morgul en la Cima de los Vientos",
+        "fr": "Le Roi-Sorcier frappe Frodon d'un Poignard de Morgul au Mont Venteux",
+        "it": "Il Re Stregone trafigge Frodo con un Pugnale Morgul a Colle Vento",
+        "ja": "魔王が風見が丘でフロドをモルグルの短剣で刺す",
+        "ko": "마술사왕이 바람마루에서 프로도를 모르굴 칼로 찌른다",
+        "pt": "O Rei dos Bruxos apunhala Frodo com uma Faca de Morgul no Topo do Vento",
+        "ru": "Король-чародей ранит Фродо моргульским ножом на Заверти",
+        "tr": "Cadı Kral, Fırtınabaşı'nda Frodo'ya Morgul Bıçağı'nı saplar",
+        "zh": "巫王在风云顶用魔古尔刀刺伤弗罗多"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The flood at the Ford of Bruinen sweeps the Nine away and kills their horses",
+        "de": "Die Flut an der Bruinenfurt reißt die Neun fort und tötet ihre Pferde",
+        "es": "La crecida en el Vado del Bruinen arrastra a los Nueve y mata a sus caballos",
+        "fr": "Au Gué de Bruinen, la crue emporte les Neuf et tue leurs chevaux",
+        "it": "La piena al Guado del Bruinen travolge i Nove e uccide i loro cavalli",
+        "ja": "ブルイネンの浅瀬の大水が九人を押し流し、その馬の命を奪う",
+        "ko": "브루이넨여울에서 홍수가 아홉 나즈굴을 휩쓸어 가고, 그들의 말은 모두 죽는다",
+        "pt": "A enchente no Vau do Bruinen arrasta os Nove e mata seus cavalos",
+        "ru": "Поток у Бруиненского брода уносит Девятерых и губит их коней",
+        "tr": "Bruinen Geçidi'nde kabaran sular Dokuzları sürükleyip götürür, atlarını öldürür",
+        "zh": "布茹伊能渡口洪水奔涌，卷走九戒灵，淹死他们的坐骑"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éowyn slays the Witch-king on the Pelennor Fields with the help of Merry",
+        "de": "Éowyn erschlägt mit Merrys Hilfe den Hexenkönig auf den Pelennor-Feldern",
+        "es": "Éowyn mata al Rey Brujo en los Campos del Pelennor con la ayuda de Merry",
+        "fr": "Éowyn tue le Roi-Sorcier aux Champs du Pelennor avec l'aide de Merry",
+        "it": "Éowyn uccide il Re Stregone sui Campi del Pelennor con l'aiuto di Merry",
+        "ja": "エオウィンがメリーの助けを得て、ペレンノール野で魔王を討ち果たす",
+        "ko": "에오윈이 메리의 도움으로 펠렌노르 평원에서 마술사왕을 죽인다",
+        "pt": "Éowyn mata o Rei dos Bruxos nos Campos de Pelennor com a ajuda de Merry",
+        "ru": "Эовин с помощью Мерри убивает Короля-чародея на Пеленнорских полях",
+        "tr": "Éowyn, Pelennor Çayırları'nda Merry'nin yardımıyla Cadı Kral'ı öldürür",
+        "zh": "伊奥温在梅里的帮助下，于佩兰诺平野斩杀巫王"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The One Ring falls into the fire of Mount Doom, and the last eight Nazgûl perish",
+        "de": "Der Eine Ring fällt ins Feuer des Schicksalsbergs, und die letzten acht Nazgûl vergehen",
+        "es": "El Anillo Único cae en el fuego del Monte del Destino, y perecen los ocho últimos Nazgûl",
+        "fr": "L'Anneau Unique tombe dans le feu de la Montagne du Destin, et les huit derniers Nazgûl périssent",
+        "it": "L'Unico Anello cade nel fuoco del Monte Fato, e gli ultimi otto Nazgûl periscono",
+        "ja": "一つの指輪が滅びの山の火の中に落ち、残る八人のナズグルも滅びる",
+        "ko": "절대반지가 운명의 산 불길 속에 떨어지고, 마지막 남은 여덟 나즈굴이 소멸한다",
+        "pt": "O Um Anel cai no fogo da Montanha da Perdição, e os oito últimos Nazgûl perecem",
+        "ru": "Кольцо Всевластья падает в огонь Роковой горы, и последние восемь назгулов гибнут",
+        "tr": "Tek Yüzük, Hüküm Dağı'nın ateşine düşer ve son sekiz Nazgûl yok olur",
+        "zh": "至尊戒坠入末日山的烈火，最后八个那兹古尔随之灭亡"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Frodo, at Bag End in the Shire",
+        "de": "zu Frodo, in Beutelsend im Auenland",
+        "es": "a Frodo, en Bolsón Cerrado, en la Comarca",
+        "fr": "à Frodon, à Cul-de-Sac, dans la Comté",
+        "it": "a Frodo, a Casa Baggins, nella Contea",
+        "ja": "フロドに、ホビット庄の袋小路屋敷で",
+        "ko": "샤이어의 골목쟁이집에서 프로도에게",
+        "pt": "a Frodo, em Bolsão, no Condado",
+        "ru": "к Фродо, в Бэг-Энде, в Шире",
+        "tr": "Frodo'ya, Shire'daki Çıkın Çıkmazı'nda",
+        "zh": "在夏尔的袋底洞对弗罗多说"
+      }
+    },
+    {
+      "speaker": "nazgul",
+      "occasion": {
+        "en": "to Frodo, across the Ford of Bruinen",
+        "de": "zu Frodo, über die Bruinenfurt hinweg",
+        "es": "a Frodo, desde el otro lado del Vado del Bruinen",
+        "fr": "à Frodon, par-delà le Gué de Bruinen",
+        "it": "a Frodo, da una riva all'altra del Guado del Bruinen",
+        "ja": "フロドに、ブルイネンの浅瀬を隔てて",
+        "ko": "브루이넨여울 건너편의 프로도에게",
+        "pt": "a Frodo, do outro lado do Vau do Bruinen",
+        "ru": "к Фродо, через Бруиненский брод",
+        "tr": "Frodo'ya, Bruinen Geçidi'nin karşı yakasından",
+        "zh": "隔着布茹伊能渡口对弗罗多说"
+      }
+    },
+    {
+      "speaker": "witchKing",
+      "occasion": {
+        "en": "to Éowyn, over the fallen Théoden on the Pelennor Fields",
+        "de": "zu Éowyn, über dem gefallenen Théoden auf den Pelennor-Feldern",
+        "es": "a Éowyn, ante Théoden caído, en los Campos del Pelennor",
+        "fr": "à Éowyn, au-dessus de Théoden tombé aux Champs du Pelennor",
+        "it": "a Éowyn, davanti a Théoden caduto, sui Campi del Pelennor",
+        "ja": "エオウィンに、ペレンノール野で倒れたセオデンを前に",
+        "ko": "펠렌노르 평원, 쓰러진 세오덴을 앞에 두고 에오윈에게",
+        "pt": "a Éowyn, junto a Théoden caído, nos Campos de Pelennor",
+        "ru": "к Эовин, над поверженным Теоденом на Пеленнорских полях",
+        "tr": "Éowyn'e, Pelennor Çayırları'nda, yere düşmüş Théoden'in başında",
+        "zh": "在佩兰诺平野上，当着倒下的希奥顿对伊奥温说"
+      }
+    },
+    {
+      "speaker": "witchKing",
+      "occasion": {
+        "en": "to Éowyn, just before she reveals that she is a woman",
+        "de": "zu Éowyn, kurz bevor sie sich als Frau zu erkennen gibt",
+        "es": "a Éowyn, justo antes de que ella revele que es una mujer",
+        "fr": "à Éowyn, juste avant qu'elle ne révèle qu'elle est une femme",
+        "it": "a Éowyn, un attimo prima che lei riveli di essere una donna",
+        "ja": "エオウィンに、彼女が女であることを明かす直前",
+        "ko": "에오윈이 여자임을 밝히기 직전, 그녀에게",
+        "pt": "a Éowyn, pouco antes de ela revelar que é mulher",
+        "ru": "к Эовин, за миг до того, как она открывает, что она женщина",
+        "tr": "Éowyn'e, kadın olduğunu açıklamasından hemen önce",
+        "zh": "在伊奥温表明自己是女子之前对她说"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](elladanAndElrohir/1.jpg)
+![The twin brothers Elladan and Elrohir beneath a starry night sky](elladanAndElrohir/1.jpg)
 
 <53>**Elladan** and **Elrohir** were the twin sons of Elrond the Half-elven and Celebrían of Rivendell, and were noted for their close friendship and cooperation with the Dúnedain of the North, Rangers of the North, and Men in general, and for their deeds during the War of the Ring.
 

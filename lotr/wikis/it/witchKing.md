@@ -1,4 +1,4 @@
-![](witchKing/1.jpg)
+![Il Re Stregone leva la spada fiammeggiante in sella alla bestia alata (film)](witchKing/1.jpg)
 
 > *"Su di essa sedeva una forma ammantata di nero, enorme e minacciosa. Portava una corona d'acciaio, ma tra il bordo di questa e la veste nulla si vedeva, tranne un letale bagliore d'occhi: il Signore dei Nazgûl... ora era tornato, portando rovina, mutando la speranza in disperazione e la vittoria in morte. Brandiva una grande mazza nera."*
 >> \- Il ritorno del re
@@ -46,7 +46,7 @@
 
 <53>A quel punto, l'unica resistenza contro le sue forze era il Regno di Arthedain. Gli eserciti del Re Stregone lo invasero e arrivarono vicini a distruggerlo, ma re Araphor, con l'aiuto degli Elfi di Lindon e di Gran Burrone, riuscì a difendere la capitale, Fornost Erain, e a respingere gli invasori.
 
-![](witchKing/6.jpg)
+![Il Re Stregone tra le fiamme, le mani posate su una spada rilucente](witchKing/6.jpg)
 
 <53>Scese una pace precaria, ma l'immortale Signore dei Nazgûl poteva condurre la sua guerra nel corso di centinaia di anni. Dopo che l'ultimo Dúnadan superstite di Cardolan morì nel 1636 T.E., inviò sui Tumulilande degli spiriti maligni, gli Spettri dei Tumuli, per impedire la rinascita di quel regno. Infine, nel 1974 T.E., il Re Stregone ottenne la vittoria nel nord, quando le sue forze conquistarono Fornost Erain. Con la sua caduta crollò l'ultimo bastione del vecchio Regno del Nord e, sebbene Arvedui Ultimo Re avesse tentato di fuggire attraverso l'estremo nord, annegò nella Baia Ghiacciata di Forochel e le ultime vestigia del regno di Arnor si estinsero.
 

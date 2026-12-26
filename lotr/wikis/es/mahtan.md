@@ -1,4 +1,4 @@
-![](mahtan/1.jpg)
+![Círdan y Mahtan, dos de los pocos elfos con barba](mahtan/1.jpg)
 
 <53>**Mahtan** fue un renombrado metalúrgico noldorin de Aman y el padre de Nerdanel, la esposa de Fëanor.
 

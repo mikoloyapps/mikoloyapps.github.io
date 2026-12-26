@@ -1,0 +1,222 @@
+{
+  "sentence": {
+    "en": "Bard the Bowman of Lake-town killed the dragon Smaug with his last arrow, then rebuilt Dale, the city his forefather Girion had lost, and became its king.",
+    "de": "Bard der Bogenschütze aus Seestadt tötete den Drachen Smaug mit seinem letzten Pfeil, baute dann Thal wieder auf, die verlorene Stadt seines Ahnherrn Girion, und wurde dort König.",
+    "es": "Bardo el Arquero, de la Ciudad del Lago, mató al dragón Smaug con su última flecha; después reconstruyó Valle, la ciudad que había perdido su antepasado Girion, y fue su rey.",
+    "fr": "Bard l'Archer, de Lacville, abattit le dragon Smaug de sa dernière flèche, puis rebâtit Dale, la cité perdue par son aïeul Girion, et en devint le roi.",
+    "it": "Bard l'Arciere, di Pontelagolungo, uccise il drago Smaug con la sua ultima freccia, poi ricostruì Dale, la città perduta dal suo antenato Girion, e ne divenne re.",
+    "ja": "湖の町の弓の名手バルドは、最後の一矢で竜スマウグを討ち、父祖ギリオンが失った都、谷間の国を再建してその王となった。",
+    "ko": "호수마을의 궁수 바르드는 마지막 화살로 용 스마우그를 쓰러뜨린 뒤, 선조 기리온이 잃은 도시 너른골을 재건하고 그곳의 왕이 되었다.",
+    "pt": "Bard, o Arqueiro, da Cidade do Lago, matou o dragão Smaug com sua última flecha; depois reconstruiu Valle, a cidade perdida por seu antepassado Girion, e dela se tornou rei.",
+    "ru": "Бард Лучник из Озёрного города последней стрелой сразил дракона Смауга, а затем отстроил Дейл — город, потерянный его предком Гирионом, — и стал его королём.",
+    "tr": "Göl Kasabası'ndan Okçu Bard, ejderha Smaug'u son okuyla öldürdü; ardından atası Girion'un yitirdiği Dale şehrini yeniden kurup kralı oldu.",
+    "zh": "长湖镇的弓箭手巴德用最后一支箭射杀了恶龙斯毛格，随后重建先祖吉瑞安失去的河谷城，成为那里的国王。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Dale",
+        "de": "König von Thal",
+        "es": "Rey de Valle",
+        "fr": "Roi de Dale",
+        "it": "Re di Dale",
+        "ja": "谷間の国の王",
+        "ko": "너른골의 왕",
+        "pt": "Rei de Valle",
+        "ru": "Король Дейла",
+        "tr": "Dale Kralı",
+        "zh": "河谷城之王"
+      },
+      "wiki": "dale"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Descendant of Girion, last lord of Dale",
+        "de": "Spross von Thals letztem Fürsten Girion",
+        "es": "Linaje de Girion, último Señor de Valle",
+        "fr": "Issu de Girion, dernier Seigneur de Dale",
+        "it": "Stirpe di Girion, ultimo Signore di Dale",
+        "ja": "谷間の国最後の領主ギリオンの子孫",
+        "ko": "너른골의 마지막 영주 기리온의 후손",
+        "pt": "Descendente de Girion, Senhor de Valle",
+        "ru": "Потомок последнего владыки Дейла Гириона",
+        "tr": "Son Dale Efendisi Girion'un soyundan",
+        "zh": "河谷城末代领主吉瑞安的后裔"
+      }
+    },
+    {
+      "label": "home",
+      "wiki": "lakeTown"
+    },
+    {
+      "label": "reigned",
+      "when": "TA 2944-2977"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Luke Evans",
+        "de": "Luke Evans",
+        "es": "Luke Evans",
+        "fr": "Luke Evans",
+        "it": "Luke Evans",
+        "ja": "ルーク・エヴァンス",
+        "ko": "루크 에반스",
+        "pt": "Luke Evans",
+        "ru": "Люк Эванс",
+        "tr": "Luke Evans",
+        "zh": "卢克·埃文斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug destroys Dale, and the wife and child of its lord Girion flee down the Running River",
+        "de": "Smaug zerstört Thal, und Frau und Kind des Fürsten Girion fliehen den Eilend hinab",
+        "es": "Smaug destruye Valle, y la esposa y el hijo de su señor, Girion, huyen Río Rápido abajo",
+        "fr": "Smaug détruit Dale ; la femme et l'enfant du Seigneur Girion fuient en descendant la Rivière Courante",
+        "it": "Smaug distrugge Dale; moglie e figlio del Signore Girion fuggono scendendo il Fiume Fluente",
+        "ja": "スマウグが谷間の国を滅ぼし、領主ギリオンの妻と子が早瀬川を下って逃れる",
+        "ko": "스마우그가 너른골을 파괴하고, 영주 기리온의 아내와 아이가 달리는강을 따라 피신한다",
+        "pt": "Smaug destrói Valle, e a mulher e o filho de Girion, senhor da cidade, fogem descendo o Rio Corrente",
+        "ru": "Смауг разоряет Дейл, а жена и ребёнок Гириона, владыки города, бегут вниз по Быстротечной",
+        "tr": "Smaug Dale'i yıkar; Dale Efendisi Girion'un karısı ile çocuğu Akan Nehir boyunca aşağı kaçar",
+        "zh": "斯毛格摧毁河谷城，领主吉瑞安的妻儿沿奔流河而下，逃出生天"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard kills Smaug above burning Lake-town with the black arrow of his forefathers",
+        "de": "Bard tötet Smaug über dem brennenden Seestadt mit dem Schwarzen Pfeil seiner Vorväter",
+        "es": "Bardo mata a Smaug sobre la Ciudad del Lago en llamas con la Flecha Negra de sus antepasados",
+        "fr": "Bard abat Smaug au-dessus de Lacville en flammes avec la Flèche Noire de ses ancêtres",
+        "it": "Bard uccide Smaug sopra Pontelagolungo in fiamme con la Freccia Nera dei suoi avi",
+        "ja": "バルドが父祖伝来の黒い矢で、燃える湖の町の上を飛ぶスマウグを討ち取る",
+        "ko": "바르드가 불타는 호수마을 위의 스마우그를 조상 대대로 내려온 검은 화살로 죽인다",
+        "pt": "Bard mata Smaug sobre a Cidade do Lago em chamas com a Flecha Negra de seus antepassados",
+        "ru": "Бард убивает Смауга над горящим Озёрным городом Чёрной стрелой, доставшейся ему от предков",
+        "tr": "Bard, alevler içindeki Göl Kasabası'nın üzerinde Smaug'u atalarından kalma Kara Ok'la öldürür",
+        "zh": "巴德在燃烧的长湖镇上空，用祖传的黑箭射杀斯毛格"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard besieges the Lonely Mountain after Thorin refuses to share the dragon's treasure",
+        "de": "Bard belagert den Einsamen Berg, nachdem Thorin sich geweigert hat, den Drachenschatz zu teilen",
+        "es": "Bardo sitia la Montaña Solitaria cuando Thorin se niega a compartir el tesoro del dragón",
+        "fr": "Bard assiège la Montagne Solitaire après le refus de Thorin de partager le trésor du dragon",
+        "it": "Bard assedia la Montagna Solitaria dopo che Thorin rifiuta di spartire il tesoro del drago",
+        "ja": "トーリンが竜の宝を分けることを拒み、バルドがはなれ山を包囲する",
+        "ko": "소린이 용의 보물을 나누기를 거부하자 바르드가 외로운 산을 포위한다",
+        "pt": "Bard sitia a Montanha Solitária depois que Thorin se recusa a dividir o tesouro do dragão",
+        "ru": "Бард осаждает Одинокую гору, после того как Торин отказывается делиться сокровищами дракона",
+        "tr": "Thorin ejderhanın hazinesini paylaşmayı reddedince Bard Yalnız Dağ'ı kuşatır",
+        "zh": "梭林拒绝分出恶龙的财宝，巴德率众围困孤山"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo creeps into the camp by night and hands Bard the Arkenstone to bargain with",
+        "de": "Bilbo schleicht nachts ins Lager und übergibt Bard den Arkenstein als Faustpfand für die Verhandlungen",
+        "es": "Bilbo se cuela de noche en el campamento y entrega a Bardo la Piedra del Arca para que negocie con ella",
+        "fr": "Bilbon se glisse de nuit dans le camp et remet à Bard l'Arkenstone comme monnaie d'échange",
+        "it": "Bilbo s'introduce di notte nell'accampamento e consegna a Bard l'Arkengemma come merce di scambio",
+        "ja": "ビルボが夜陰に紛れて陣営に忍び込み、取引の材料としてバルドにアーケン石を渡す",
+        "ko": "빌보가 밤에 진영으로 숨어들어 바르드에게 협상에 쓰라며 아르켄스톤을 건넨다",
+        "pt": "Bilbo se esgueira à noite até o acampamento e entrega a Bard a Pedra Arken como moeda de troca",
+        "ru": "Бильбо ночью пробирается в лагерь и отдаёт Барду Аркенстон, чтобы тому было чем торговаться",
+        "tr": "Bilbo gece gizlice kampa girer ve pazarlıkta kullanması için Arkentaşı'nı Bard'a verir",
+        "zh": "比尔博趁夜潜入营地，把阿肯宝石交给巴德作为谈判的筹码"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard fights beside Elves and Dwarves against goblins and Wargs in the Battle of Five Armies",
+        "de": "In der Schlacht der Fünf Heere kämpft Bard an der Seite von Elben und Zwergen gegen Orks und Warge",
+        "es": "Bardo lucha junto a elfos y enanos contra trasgos y huargos en la Batalla de los Cinco Ejércitos",
+        "fr": "Bard combat Gobelins et Wargs aux côtés des Elfes et des Nains à la Bataille des Cinq Armées",
+        "it": "Bard combatte al fianco di Elfi e Nani contro Goblin e Mannari nella Battaglia delle Cinque Armate",
+        "ja": "五軍の合戦で、バルドがエルフやドワーフと共にゴブリンとワーグを相手に戦う",
+        "ko": "바르드가 다섯 군대 전투에서 요정, 난쟁이와 함께 고블린과 와르그들에 맞서 싸운다",
+        "pt": "Bard luta ao lado de elfos e anões contra goblins e wargs na Batalha dos Cinco Exércitos",
+        "ru": "Бард сражается бок о бок с эльфами и гномами против гоблинов и варгов в Битве пяти воинств",
+        "tr": "Bard, Beş Ordunun Savaşı'nda elfler ve cücelerle omuz omuza goblinlere ve warglara karşı savaşır",
+        "zh": "五军之战中，巴德与精灵和矮人并肩迎战半兽人和座狼"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bard lays the Arkenstone on the breast of the dead Thorin at his burial",
+        "de": "Bard legt dem toten Thorin bei der Bestattung den Arkenstein auf die Brust",
+        "es": "En el entierro de Thorin, Bardo deposita la Piedra del Arca sobre el pecho del difunto",
+        "fr": "Lors des funérailles de Thorin, Bard dépose l'Arkenstone sur la poitrine du défunt",
+        "it": "Alla sepoltura di Thorin, Bard gli depone sul petto l'Arkengemma",
+        "ja": "バルドが、埋葬されるトーリンの亡骸の胸にアーケン石を置く",
+        "ko": "바르드가 장례에서 죽은 소린의 가슴에 아르켄스톤을 올려놓는다",
+        "pt": "No sepultamento de Thorin, Bard deposita a Pedra Arken sobre o peito do morto",
+        "ru": "Бард кладёт Аркенстон на грудь погибшего Торина при погребении",
+        "tr": "Bard, toprağa verilen Thorin'in göğsüne Arkentaşı'nı bırakır",
+        "zh": "梭林下葬时，巴德将阿肯宝石放在他的胸前"
+      }
+    },
+    {
+      "when": "TA 2944",
+      "text": {
+        "en": "Bard rebuilds the city of Dale and takes the title of king",
+        "de": "Bard baut die Stadt Thal wieder auf und nimmt den Königstitel an",
+        "es": "Bardo reconstruye la ciudad de Valle y toma el título de rey",
+        "fr": "Bard rebâtit la cité de Dale et prend le titre de roi",
+        "it": "Bard ricostruisce la città di Dale e assume il titolo di re",
+        "ja": "バルドが谷間の国の都を再建し、王を名乗る",
+        "ko": "바르드가 도시 너른골을 재건하고 왕위에 오른다",
+        "pt": "Bard reconstrói a cidade de Valle e assume o título de rei",
+        "ru": "Бард отстраивает город Дейл и принимает королевский титул",
+        "tr": "Bard, Dale şehrini yeniden kurar ve kral unvanını alır",
+        "zh": "巴德重建河谷城，并加冕称王"
+      }
+    },
+    {
+      "when": "TA 2977",
+      "text": {
+        "en": "Bain follows his father Bard as King of Dale",
+        "de": "Bain folgt seinem Vater Bard als König von Thal nach",
+        "es": "Bain sucede a su padre, Bardo, como rey de Valle",
+        "fr": "Bain succède à son père Bard comme roi de Dale",
+        "it": "Bain succede al padre Bard come Re di Dale",
+        "ja": "バインが父バルドの跡を継ぎ、谷間の国の王となる",
+        "ko": "바인이 아버지 바르드의 뒤를 이어 너른골의 왕이 된다",
+        "pt": "Bain sucede ao pai, Bard, como Rei de Valle",
+        "ru": "Баин наследует своему отцу Барду и становится королём Дейла",
+        "tr": "Bain, babası Bard'ın ardından Dale Kralı olur",
+        "zh": "巴因继承父亲巴德之位，成为河谷城之王"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "bard",
+      "occasion": {
+        "en": "as Smaug swoops low over burning Lake-town, just before the fatal shot",
+        "de": "als Smaug tief über das brennende Seestadt fegt, kurz vor dem tödlichen Schuss",
+        "es": "al abatirse Smaug sobre la Ciudad del Lago en llamas, justo antes del tiro fatal",
+        "fr": "alors que Smaug plonge au ras de Lacville en flammes, juste avant le tir fatal",
+        "it": "mentre Smaug cala su Pontelagolungo in fiamme, un attimo prima del tiro fatale",
+        "ja": "燃える湖の町にスマウグが低く舞い降りる中、とどめの一矢を放つ直前に",
+        "ko": "스마우그가 불타는 호수마을을 낮게 덮칠 때, 필살의 한 발 직전에",
+        "pt": "com Smaug em rasante sobre a Cidade do Lago em chamas, logo antes do tiro fatal",
+        "ru": "за миг до рокового выстрела, когда Смауг снижается над горящим Озёрным городом",
+        "tr": "Smaug yanan Göl Kasabası'nın üzerine alçalırken, ölümcül atıştan hemen önce",
+        "zh": "斯毛格低空掠过燃烧的长湖镇，致命一箭即将离弦之际"
+      }
+    }
+  ]
+}

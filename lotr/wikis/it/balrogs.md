@@ -1,4 +1,4 @@
-![](moria/4.jpg)
+![Il Flagello di Durin, il Balrog di Moria, ruggisce tra fuoco e fumo (serie)](moria/4.jpg)
 
 > *"Sono un servitore del Fuoco Segreto, e reggo la fiamma di Anor."*
 >> \- Gandalf, al Balrog sul Ponte di Khazad-dûm, in La Compagnia dell'Anello
@@ -85,7 +85,7 @@
 # Nei film
 ---
 
-![](durinsBane/1.jpg)
+![Re Durin III affronta il Balrog nelle profondità di Khazad-dûm (serie)](durinsBane/1.jpg)
 
 #### Il Balrog cornuto sorge dalle fiamme (film)
 

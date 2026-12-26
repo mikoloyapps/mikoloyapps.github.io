@@ -1,4 +1,4 @@
-![](nazgul/1.jpg)
+![The Nazgûl, hooded and cloaked, with swords drawn amid swirling mist](nazgul/1.jpg)
 
 > *"Nine he gave to Mortal Men, proud and great, and so ensnared them. Long ago they fell under the dominion of the One, and they became Ringwraiths, shadows under his great Shadow, his most terrible servants. Long ago. It is many a year since the Nine walked abroad. Yet who knows? As the Shadow grows once more, they too may walk again."*
 >> \- Gandalf explaining the Nazgûl to Frodo
@@ -18,7 +18,7 @@
 
 <53>Only two of the Nine were ever named: the Witch-king of Angmar and Khamûl the Easterling.
 
-![](nazgul/3.jpg)
+![A hooded Ringwraith raises his sword in an armoured hand (film)](nazgul/3.jpg)
 
 <53>The Nine were first observed around 2251 of the Second Age, and soon became Sauron's primary servants. Despite their great power and position as instruments of Sauron's will, not much is known of their activities during the Second Age. They were temporarily dispersed after Sauron's downfall in SA 3441 in the War of the Last Alliance. Though no longer able to maintain physical form, just as Sauron was after losing the One Ring, both the Nazgûl and Sauron were able to endure as long as the Ring survived.
 

@@ -1,4 +1,4 @@
-![](bree/1.jpg)
+![Los hobbits entran en Bree en una noche oscura y lluviosa (película)](bree/1.jpg)
 
 > *"Pero con el Este y el Oeste nunca se sabe, como decimos en Bree"*
 >> \- Cebadilla Mantecona, a Frodo en la sala común de El Poney Pisador, en La Comunidad del Anillo

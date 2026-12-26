@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![Húrin na cadeira de pedra em Thangorodrim, cativo de Morgoth](turinTurambar/2.jpg)
 
 > *"Aurë entuluva! O dia há de voltar!"*
 >> \- Húrin, aos trolls de Gothmog na Batalha das Lágrimas Incontáveis, em O Silmarillion

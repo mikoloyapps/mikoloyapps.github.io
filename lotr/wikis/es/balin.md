@@ -1,4 +1,4 @@
-![](balin/1.jpg)
+![Balin, hijo de Fundin (película)](balin/1.jpg)
 
 > *"BALIN HIJO DE FUNDIN SEÑOR DE MORIA"*
 >> \- Gandalf, al leer a la Comunidad las runas de la tumba, en La Comunidad del Anillo

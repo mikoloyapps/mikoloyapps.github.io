@@ -1,4 +1,4 @@
-![](ulmo/1.jpg)
+![Ulmo emerge dal mare con il tridente mentre si frange una grande onda](ulmo/1.jpg)
 
 > *"Non amare troppo l'opera delle tue mani …"*
 >> \- Ulmo, a Turgon, ne Il Silmarillion

@@ -1,4 +1,4 @@
-![](helmHammerhand/1.jpg)
+![Helm Hammerhand in Rüstung und gehörntem Helm, hinter ihm Krieger](helmHammerhand/1.jpg)
 
 <53>**Helm Hammerhand** war der neunte König von Rohan und der letzte aus der ersten Linie seiner Könige. Seine Herrschaft war vom Krieg mit den Dunländern überschattet, die versuchten, die Herrschaft über Rohan an sich zu reißen.
 

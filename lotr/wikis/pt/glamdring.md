@@ -1,4 +1,4 @@
-![](glamdring/1.jpg)
+![Gandalf examina Glamdring, coberta de teias, na caverna dos trolls (filme)](glamdring/1.jpg)
 
 > *"Esta, Gandalf, era Glamdring, Martelo do Inimigo, que outrora o rei de Gondolin usou."*
 >> \- Elrond, a Gandalf, em Valfenda, em O Hobbit

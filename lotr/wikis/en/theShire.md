@@ -1,4 +1,4 @@
-![](theShire/1.jpg)
+![The Hill at Hobbiton, with Bag End beneath the tree at the top (film set)](theShire/1.jpg)
 
 > *"I should like to save the Shire, if I could"*
 >> \- Frodo, to Gandalf at Bag End, in The Fellowship of the Ring

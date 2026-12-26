@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Un Nazgûl ailé vole entre Barad-dûr et la Montagne du Destin en feu](mordor/1.jpg)
 
 > *« Je n'accomplirai pas cet acte. L'Anneau est à moi ! »*
 >> \- Frodon, à Sam, aux Crevasses du Destin, dans Le Retour du Roi
@@ -12,7 +12,7 @@
 
 ## **La forge de l'Anneau**
 
-![](oneRing/1.jpg)
+![L'Anneau Unique au doigt cuirassé de Sauron, inscription embrasée (film)](oneRing/1.jpg)
 
 #### L'Anneau Unique et ses lettres de feu (film)
 
@@ -56,7 +56,7 @@
 
 <53>À l'intérieur, au bord du feu, Frodon revendiqua l'Anneau et le passa à son doigt. Jamais Sauron n'avait imaginé que quelqu'un pût vouloir le détruire. Il vit alors son erreur, oublia ses armées à la Porte Noire et lança les Nazgûl, ses Spectres de l'Anneau, à toute allure vers la montagne. Gollum fut plus rapide : d'un coup de dents, il arracha l'Anneau de la main de Frodon, et le doigt avec, dansa de joie et posa le pied dans le vide.
 
-![](gandalf/22.jpg)
+![Un Aigle vient chercher Frodon et Sam sur les pentes de la Montagne du Destin](gandalf/22.jpg)
 
 #### Un Aigle vient chercher Frodon et Sam au milieu de la lave
 

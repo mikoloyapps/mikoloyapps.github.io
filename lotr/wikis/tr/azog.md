@@ -1,4 +1,4 @@
-![](azog/1.jpg)
+![Yara izleriyle kaplı Soluk Ork Azog, kararan göğün altında (film)](azog/1.jpg)
 
 > *"Ben yazdım! Onu ben öldürdüm! Efendi benim!"*
 >> \- Azog, Moria'nın kapısında cüce Nár'a, Yüzüklerin Efendisi, Ek A

@@ -1,4 +1,4 @@
-![](fellbeast/1.jpg)
+![Frodo ante un Nazgûl sobre su bestia alada en las ruinas de Osgiliath (película)](fellbeast/1.jpg)
 
 <53>El término "**Bestia alada**" (en inglés, "fellbeast") se refiere a las criaturas voladoras que montaron los Nazgûl tras perder sus caballos en el Vado del Bruinen, en El Señor de los Anillos.
 

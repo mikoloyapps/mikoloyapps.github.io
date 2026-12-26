@@ -1,0 +1,211 @@
+{
+  "sentence": {
+    "en": "Wraiths have faded or died yet linger in the world: nine Men became Sauron's Ringwraiths, and a Morgul-knife nearly made a wraith of Frodo.",
+    "de": "Geister sind verblasst oder gestorben und weilen doch noch in der Welt: Neun Menschen wurden zu Saurons Ringgeistern, und ein Morgul-Messer machte beinahe auch Frodo zum Geist.",
+    "es": "Los espectros se han desvanecido o han muerto, pero siguen en el mundo: nueve Hombres acabaron como Espectros del Anillo de Sauron, y un Puñal de Morgul estuvo a punto de hacer de Frodo un espectro.",
+    "fr": "Estompés ou morts, les Spectres s'attardent pourtant en ce monde : neuf Hommes devinrent les Spectres de l'Anneau, asservis à Sauron, et un Poignard de Morgul faillit faire de Frodon un Spectre.",
+    "it": "Gli Spettri sono svaniti o morti, eppure restano nel mondo: nove Uomini divennero gli Spettri dell'Anello di Sauron, e un Pugnale Morgul per poco non rese Spettro anche Frodo.",
+    "ja": "幽鬼とは、衰え薄れ、あるいは死してなおこの世にとどまる者であり、九人の人間がサウロンに仕える指輪の幽鬼となり、フロドもモルグルの短剣によって危うく幽鬼と化すところだった。",
+    "ko": "악령은 스러지거나 죽고도 세상을 떠나지 못한 존재로, 아홉 인간이 사우론의 반지악령이 되었고 프로도도 모르굴 칼에 찔려 하마터면 악령이 될 뻔했다.",
+    "pt": "Espectros são seres que definharam ou morreram, mas permanecem no mundo: nove homens tornaram-se os Espectros do Anel de Sauron, e uma Faca de Morgul quase fez de Frodo um espectro.",
+    "ru": "Призраки истаяли или умерли, но не покинули мир: девять людей стали призраками Кольца, слугами Саурона, а моргульский нож едва не превратил в призрака и Фродо.",
+    "tr": "Tayflar, solup gitmiş ya da ölmüş olsalar da dünyadan kopamayanlardır: Dokuz insan Sauron'un Yüzüktayflarına dönüştü, bir Morgul Bıçağı da Frodo'yu az kalsın tayfa çeviriyordu.",
+    "zh": "幽灵或已褪隐，或已死去，却仍在世间徘徊：九个人类沦为索隆的戒灵，弗罗多也险些因一把魔古尔刀变成幽灵。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Dark sorcery, or death in dishonour",
+        "de": "Dunkle Zauberei oder ehrloser Tod",
+        "es": "Magia oscura o muerte sin honor",
+        "fr": "Magie noire ou mort dans le déshonneur",
+        "it": "Magia oscura o morte nel disonore",
+        "ja": "黒い魔術、または不名誉な死",
+        "ko": "어둠의 마법 또는 불명예스러운 죽음",
+        "pt": "Magia negra ou morte em desonra",
+        "ru": "Тёмное колдовство или бесславная смерть",
+        "tr": "Kara büyü ya da onursuz bir ölüm",
+        "zh": "黑暗妖术，或含耻而死"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The nine Ringwraiths",
+        "de": "Die neun Ringgeister",
+        "es": "Los nueve Espectros del Anillo",
+        "fr": "Les neuf Spectres de l'Anneau",
+        "it": "I nove Spettri dell'Anello",
+        "ja": "九人の指輪の幽鬼",
+        "ko": "아홉 반지악령",
+        "pt": "Os nove Espectros do Anel",
+        "ru": "Девять призраков Кольца",
+        "tr": "Dokuz Yüzüktayfı",
+        "zh": "九个戒灵"
+      },
+      "wiki": "nazgul"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Morgul-knife, which makes new wraiths",
+        "de": "Morgul-Messer, das neue Geister schafft",
+        "es": "Puñal de Morgul, que crea espectros",
+        "fr": "Poignard de Morgul, faiseur de Spectres",
+        "it": "Pugnale Morgul, che crea nuovi Spettri",
+        "ja": "新たな幽鬼を生むモルグルの短剣",
+        "ko": "새 악령을 만드는 모르굴 칼",
+        "pt": "Faca de Morgul, que cria novos espectros",
+        "ru": "Моргульский нож, создающий призраков",
+        "tr": "Yeni tayflar yaratan Morgul Bıçağı",
+        "zh": "魔古尔刀，能造出新的幽灵"
+      },
+      "wiki": "morgulKnife"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Minas Morgul and Dunharrow",
+        "de": "Minas Morgul und Dunharg",
+        "es": "Minas Morgul y el Sagrario",
+        "fr": "Minas Morgul et Dunharrow",
+        "it": "Minas Morgul e Dunclivo",
+        "ja": "ミナス・モルグルと馬鍬砦",
+        "ko": "미나스 모르굴과 검산오름",
+        "pt": "Minas Morgul e Templo da Colina",
+        "ru": "Минас Моргул и Дунхарроу",
+        "tr": "Minas Morgul ve Dunharrow",
+        "zh": "米那斯魔古尔与黑蛮祠"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 460",
+      "text": {
+        "en": "Gorlim's wraith appears to Beren and confesses that he betrayed his comrades",
+        "de": "Gorlims Geist erscheint Beren und gesteht ihm, dass er seine Gefährten verraten hat",
+        "es": "El espectro de Gorlim se aparece a Beren y le confiesa que traicionó a sus compañeros",
+        "fr": "Le Spectre de Gorlim apparaît à Beren et lui avoue avoir trahi ses compagnons",
+        "it": "Lo Spettro di Gorlim appare a Beren e confessa di aver tradito i compagni",
+        "ja": "ゴルリムの幽鬼がベレンの前に現れ、仲間を裏切ったことを打ち明ける",
+        "ko": "고를림의 악령이 베렌에게 나타나 동료들을 배반했다고 고백한다",
+        "pt": "O espectro de Gorlim aparece a Beren e confessa ter traído os companheiros",
+        "ru": "Призрак Горлима является Берену и признаётся, что предал своих товарищей",
+        "tr": "Gorlim'in tayfı Beren'e görünür ve yoldaşlarına ihanet ettiğini itiraf eder",
+        "zh": "戈利姆的幽灵向贝伦现身，坦承自己出卖了同伴"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron corrupts nine powerful Men by giving each of them a Ring of Power",
+        "de": "Sauron verdirbt neun mächtige Menschen, indem er jedem von ihnen einen Ring der Macht gibt",
+        "es": "Sauron corrompe a nueve Hombres poderosos entregando a cada uno un Anillo de Poder",
+        "fr": "Sauron corrompt neuf Hommes puissants en donnant à chacun un Anneau de Pouvoir",
+        "it": "Sauron corrompe nove Uomini potenti donando a ciascuno un Anello del Potere",
+        "ja": "サウロンが力ある九人の人間に力の指輪を一つずつ与え、堕落させる",
+        "ko": "사우론이 강력한 인간 아홉에게 힘의 반지를 하나씩 주어 타락시킨다",
+        "pt": "Sauron corrompe nove homens poderosos dando a cada um deles um Anel de Poder",
+        "ru": "Саурон совращает девятерых могущественных людей, дав каждому по Кольцу власти",
+        "tr": "Sauron, dokuz kudretli insana birer Güç Yüzüğü vererek onları yoldan çıkarır",
+        "zh": "索隆赠给九个强大的人类每人一枚力量之戒，借此腐化他们"
+      }
+    },
+    {
+      "text": {
+        "en": "The nine Men fade into darkness and become Ringwraiths enslaved to Sauron",
+        "de": "Die neun Menschen schwinden ins Dunkel und werden als Ringgeister zu Sklaven Saurons",
+        "es": "Los nueve Hombres se desvanecen en la oscuridad y se convierten en Espectros del Anillo, esclavos de Sauron",
+        "fr": "Les neuf Hommes s'effacent dans les ténèbres et deviennent les Spectres de l'Anneau, esclaves de Sauron",
+        "it": "I nove Uomini svaniscono nell'oscurità e diventano Spettri dell'Anello, schiavi di Sauron",
+        "ja": "九人の人間が闇の中へと薄れゆき、サウロンに隷属する指輪の幽鬼となる",
+        "ko": "아홉 인간이 어둠 속으로 스러져 사우론에게 예속된 반지악령이 된다",
+        "pt": "Os nove homens desvanecem na escuridão e tornam-se Espectros do Anel, escravos de Sauron",
+        "ru": "Девять людей истаивают во тьме и становятся призраками Кольца, рабами Саурона",
+        "tr": "Dokuz insan solup karanlığa karışır ve Sauron'un kölesi olan Yüzüktayflarına dönüşür",
+        "zh": "那九个人类褪隐于黑暗之中，成为受索隆奴役的戒灵"
+      }
+    },
+    {
+      "when": "TA 2759",
+      "text": {
+        "en": "Helm Hammerhand dies, and men say that his wraith walks among the foes of Rohan",
+        "de": "Helm Hammerhand stirbt, und es heißt, sein Geist gehe unter den Feinden Rohans um",
+        "es": "Muere Helm Manomartillo, y se cuenta que su espectro camina entre los enemigos de Rohan",
+        "fr": "Helm Poing-de-Marteau meurt, et l'on dit que son Spectre rôde parmi les ennemis du Rohan",
+        "it": "Helm Mandimartello muore, e si dice che il suo Spettro si aggiri tra i nemici di Rohan",
+        "ja": "槌手王ヘルムが死に、その幽鬼がローハンの敵の間を歩き回ると噂される",
+        "ko": "망치손 헬름이 죽고, 그의 악령이 로한의 적들 사이를 떠돈다는 말이 퍼진다",
+        "pt": "Helm Mão de Martelo morre, e diz-se que seu espectro caminha entre os inimigos de Rohan",
+        "ru": "Хельм Молоторукий умирает, и люди говорят, что его призрак бродит среди врагов Рохана",
+        "tr": "Miğfer Tokmakel ölür; tayfının Rohan'ın düşmanları arasında dolaştığı söylenir",
+        "zh": "锤手海尔姆去世，人们传说他的幽灵仍在洛汗的敌人当中游走"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Witch-king stabs Frodo with a Morgul-knife that could turn him into a wraith",
+        "de": "Der Hexenkönig verwundet Frodo mit einem Morgul-Messer, das ihn in einen Geist verwandeln könnte",
+        "es": "El Rey Brujo hiere a Frodo con un Puñal de Morgul que podría convertirlo en espectro",
+        "fr": "Le Roi-Sorcier frappe Frodon d'un Poignard de Morgul qui pourrait faire de lui un Spectre",
+        "it": "Il Re Stregone trafigge Frodo con un Pugnale Morgul che potrebbe trasformarlo in uno Spettro",
+        "ja": "魔王が、人を幽鬼に変える力をもつモルグルの短剣でフロドを刺す",
+        "ko": "마술사왕이 모르굴 칼로 프로도를 찔러 악령이 될 위험에 빠뜨린다",
+        "pt": "O Rei dos Bruxos fere Frodo com uma Faca de Morgul capaz de transformá-lo em espectro",
+        "ru": "Король-чародей ранит Фродо моргульским ножом, способным превратить его в призрака",
+        "tr": "Cadı Kral Frodo'ya, onu tayfa dönüştürebilecek bir Morgul Bıçağı saplar",
+        "zh": "巫王用魔古尔刀刺伤弗罗多，这一刀足以把他变成幽灵"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Elrond heals Frodo in Rivendell before he can fade into a wraith",
+        "de": "Elrond heilt Frodo in Bruchtal, bevor er zum Geist verblassen kann",
+        "es": "Elrond cura a Frodo en Rivendel antes de que se desvanezca y se convierta en espectro",
+        "fr": "Elrond guérit Frodon à Fondcombe avant qu'il ne s'efface et ne devienne un Spectre",
+        "it": "Elrond guarisce Frodo a Gran Burrone prima che svanisca e diventi uno Spettro",
+        "ja": "フロドが薄れて幽鬼と化す前に、エルロンドが裂け谷でその傷を癒やす",
+        "ko": "엘론드가 깊은골에서 프로도를 치유해 악령으로 스러지는 것을 막는다",
+        "pt": "Elrond cura Frodo em Valfenda antes que ele se desvaneça e se torne um espectro",
+        "ru": "Элронд исцеляет Фродо в Ривенделле, не дав ему истаять и стать призраком",
+        "tr": "Elrond, Frodo'yu solup bir tayfa dönüşmeden önce Ayrıkvadi'de iyileştirir",
+        "zh": "埃尔隆德在幽谷治好弗罗多，使他免于褪隐成幽灵"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn releases the Dead Men of Dunharrow from their oath at Pelargir",
+        "de": "Aragorn entbindet die Toten von Dunharg in Pelargir von ihrem Eid",
+        "es": "Aragorn libera de su juramento a los Hombres Muertos del Sagrario en Pelargir",
+        "fr": "À Pelargir, Aragorn délie les Hommes Morts de Dunharrow de leur serment",
+        "it": "A Pelargir Aragorn scioglie gli Uomini Morti di Dunclivo dal loro giuramento",
+        "ja": "アラゴルンがペラルギアで馬鍬砦の死者を誓言から解き放つ",
+        "ko": "아라고른이 펠라르기르에서 검산오름의 사자들을 맹세에서 풀어 준다",
+        "pt": "Em Pelargir, Aragorn liberta os Homens Mortos do Templo da Colina de seu juramento",
+        "ru": "Арагорн в Пеларгире освобождает Мёртвых из Дунхарроу от их клятвы",
+        "tr": "Aragorn, Dunharrow'un Ölü İnsanları'nı Pelargir'de yeminlerinden azat eder",
+        "zh": "阿拉贡在佩拉基尔解除黑蛮祠的亡者所负的誓言"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The One Ring is destroyed, and the eight remaining Ringwraiths perish with it",
+        "de": "Der Eine Ring wird vernichtet, und mit ihm vergehen die acht verbliebenen Ringgeister",
+        "es": "El Anillo Único es destruido, y con él perecen los ocho Espectros del Anillo que quedaban",
+        "fr": "L'Anneau Unique est détruit, et les huit derniers Spectres de l'Anneau périssent avec lui",
+        "it": "L'Unico Anello è distrutto, e con esso periscono gli otto Spettri dell'Anello rimasti",
+        "ja": "一つの指輪が滅び、残る八人の指輪の幽鬼もともに消滅する",
+        "ko": "절대반지가 파괴되고, 남아 있던 여덟 반지악령도 함께 소멸한다",
+        "pt": "O Um Anel é destruído, e com ele perecem os oito Espectros do Anel restantes",
+        "ru": "Кольцо Всевластья уничтожено, и вместе с ним гибнут восемь оставшихся призраков Кольца",
+        "tr": "Tek Yüzük yok edilir; geriye kalan sekiz Yüzüktayfı da onunla birlikte son bulur",
+        "zh": "至尊戒被毁，余下的八个戒灵随之覆灭"
+      }
+    }
+  ]
+}

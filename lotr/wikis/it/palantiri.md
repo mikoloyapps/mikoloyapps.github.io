@@ -1,4 +1,4 @@
-![](pippin/5.jpg)
+![Saruman protende la mano sul palantír in cui arde l'Occhio di Sauron (film)](pippin/5.jpg)
 
 > *"Le Pietre Veggenti non mentono..."*
 >> \- Gandalf, ai Capitani dell'Ovest in Il ritorno del re
@@ -49,7 +49,7 @@
 
 <53>Una Pietra può mostrare luoghi lontani e anche scene di un lontano passato. Muri e montagne non la ostacolano, l'oscurità invece sì, perché la Pietra non porta luce propria. Le Pietre minori devono essere collocate nel verso giusto, e ogni lato guarda in una sola direzione: chi vuole vedere l'est deve quindi sedersi a ovest. Una volontà forte può avvicinare un singolo dettaglio, ma lo sforzo è estenuante.
 
-![](saruman/1.jpg)
+![Saruman solleva il palantír in cima a Orthanc (film)](saruman/1.jpg)
 
 #### Saruman con il palantír di Orthanc (film)
 
@@ -66,7 +66,7 @@
 
 <53>Il 5 marzo 3019 della Terza Era Vermilinguo, il servo di Saruman, scagliò la Pietra dalla torre. Mancò sia Gandalf sia Saruman, e Aragorn sospettò che il lanciatore non avesse saputo decidere quale dei due odiasse di più. Pipino la raccolse e da quel momento non riuscì a pensare ad altro. Nell'accampamento ai piedi di Dol Baran, mentre Gandalf dormiva, la scambiò con un comune sasso, si chinò su di essa e trovò Sauron. Quando gli fu chiesto chi fosse, rispose soltanto di essere uno Hobbit.
 
-![](pippin/1.jpg)
+![Pipino e Merry fianco a fianco nei loro manti elfici (film)](pippin/1.jpg)
 
 #### Merry e Pipino a Isengard, dove Pipino trova la Pietra (film)
 

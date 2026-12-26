@@ -1,4 +1,4 @@
-![](thror/1.jpg)
+![König Thrór auf seinem Thron in Erebor (Film)](thror/1.jpg)
 
 <53>**Thrór** war König von Durins Volk, der Sohn von Dáin I. und Bruder von Frór und Grór, bekannt für seine Herrschaft über Erebor im Einsamen Berg. Er war der Vater von Thráin II., dessen Sohn Thorin II. Eichenschild war.
 

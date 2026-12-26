@@ -1,4 +1,4 @@
-![](glamdring/1.jpg)
+![Gandalf mustert in der Trollhöhle das spinnwebenverhangene Glamdring (Film)](glamdring/1.jpg)
 
 > *„Dies, Gandalf, war Glamdring, der Feindhammer, den einst der König von Gondolin trug.“*
 >> \- Elrond zu Gandalf in Bruchtal, im „Hobbit“

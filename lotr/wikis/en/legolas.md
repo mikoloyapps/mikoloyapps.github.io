@@ -1,4 +1,4 @@
-![](legolas/1.jpg)
+![Legolas draws his bow in battle (film)](legolas/1.jpg)
 
 > *"Nay, time does not tarry ever, but change and growth is not in all things and places alike. For the Elves the world moves, and it moves both very swift and very slow."*
 >> \- Legolas, speaking to Frodo in The Fellowship of the Ring

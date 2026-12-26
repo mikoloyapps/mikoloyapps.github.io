@@ -1,4 +1,4 @@
-![](maedhros/1.jpg)
+![Maedhros in Rüstung, das Schwert mit der Linken führend](maedhros/1.jpg)
 
 <53>**Maedhros**, auch **Maedhros der Lange** genannt, war einer der Prinzen der Noldor, der älteste der sieben Söhne Feanors und nach dem Tod seines Vaters in Mittelerde das Oberhaupt des Hauses Feanors.
 

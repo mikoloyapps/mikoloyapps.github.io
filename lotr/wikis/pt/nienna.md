@@ -1,4 +1,4 @@
-![](nienna/1.jpg)
+![Nienna, a Vala da compaixão e do luto, em lágrimas](nienna/1.jpg)
 
 <53>**Nienna** era uma Ainu, membro dos Aratar e Vala responsável pela misericórdia e pelo pesar espalhados por Arda. Era irmã de Mandos e Irmo e não tinha esposo. Sua parte na Música dos Ainur foi de profunda tristeza, e por meio dela o pesar entrou no mundo em seu princípio. Ela tinha domínio sobre os Salões de Nienna, que ficavam na borda ocidental de Valinor, voltados para o mar.
 

@@ -1,0 +1,215 @@
+{
+  "sentence": {
+    "en": "Isildur cut the One Ring from Sauron's hand and refused to destroy it; two years later it slipped from his finger in the Anduin, and Orcs shot him dead.",
+    "de": "Isildur schnitt Sauron den Einen Ring von der Hand und weigerte sich, ihn zu vernichten; zwei Jahre später glitt der Ring ihm im Anduin vom Finger, und Orks erschossen ihn.",
+    "es": "Isildur cortó el Anillo Único de la mano de Sauron y se negó a destruirlo; dos años después se le escurrió del dedo en el Anduin, y los Orcos lo mataron a flechazos.",
+    "fr": "Isildur trancha le doigt de Sauron, prit l'Anneau Unique et refusa de le détruire ; deux ans plus tard, l'Anneau glissa de son doigt dans l'Anduin, et des Orques l'abattirent de leurs flèches.",
+    "it": "Isildur tagliò l'Unico Anello dalla mano di Sauron e rifiutò di distruggerlo; due anni dopo l'Anello gli scivolò dal dito nell'Anduin, e gli Orchi lo uccisero con le loro frecce.",
+    "ja": "イシルドゥアはサウロンの手から一つの指輪を切り取ったが、破壊することを拒んだ。二年後、指輪はアンドゥインで彼の指から抜け落ち、彼はオークの矢に射られて命を落とした。",
+    "ko": "이실두르는 사우론의 손에서 절대반지를 잘라 냈으나 파괴하기를 거부했고, 2년 뒤 안두인강에서 반지가 손가락을 빠져나가자 오르크의 화살에 목숨을 잃었다.",
+    "pt": "Isildur cortou o Um Anel da mão de Sauron e se recusou a destruí-lo; dois anos depois, o Anel lhe escapou do dedo no Anduin, e orcs o mataram a flechadas.",
+    "ru": "Исилдур отсёк Кольцо Всевластья с руки Саурона, но отказался его уничтожить; два года спустя оно соскользнуло с его пальца в водах Андуина, и Исилдура сразили стрелы орков.",
+    "tr": "Isildur, Tek Yüzük'ü Sauron'un elinden kesip aldı, ama yok etmeye yanaşmadı; iki yıl sonra Yüzük Anduin'de parmağından kaydı ve Isildur orkların oklarıyla can verdi.",
+    "zh": "伊熙尔杜从索隆手上斩下至尊戒，却不肯将它销毁；两年后，戒指在安都因河中从他指间滑落，他随即被奥克乱箭射死。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "High King of Arnor and Gondor",
+        "de": "Hochkönig von Arnor und Gondor",
+        "es": "Rey Supremo de Arnor y Gondor",
+        "fr": "Haut Roi d'Arnor et du Gondor",
+        "it": "Re Supremo di Arnor e Gondor",
+        "ja": "アルノールとゴンドールの上級王",
+        "ko": "아르노르와 곤도르의 대왕",
+        "pt": "Alto Rei de Arnor e Gondor",
+        "ru": "Верховный король Арнора и Гондора",
+        "tr": "Arnor ve Gondor'un Yüce Kralı",
+        "zh": "阿尔诺与刚铎的至高王"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "elendil"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Minas Ithil, later Minas Morgul",
+        "de": "Minas Ithil, später Minas Morgul",
+        "es": "Minas Ithil, más tarde Minas Morgul",
+        "fr": "Minas Ithil, future Minas Morgul",
+        "it": "Minas Ithil, poi Minas Morgul",
+        "ja": "ミナス・イシル（後のミナス・モルグル）",
+        "ko": "미나스 이실(훗날 미나스 모르굴)",
+        "pt": "Minas Ithil, a futura Minas Morgul",
+        "ru": "Минас Итиль, позднее Минас Моргул",
+        "tr": "Minas Ithil (sonradan Minas Morgul)",
+        "zh": "米那斯伊希尔，即后来的米那斯魔古尔"
+      },
+      "wiki": "minasMorgul"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Orcs near the Gladden Fields",
+        "de": "Orks nahe den Schwertelfeldern",
+        "es": "Orcos, cerca de los Campos Gladios",
+        "fr": "Des Orques, près des Champs d'Iris",
+        "it": "Orchi, presso i Campi Iridati",
+        "ja": "あやめ野付近のオーク",
+        "ko": "창포벌판 부근의 오르크",
+        "pt": "Orcs, perto dos Campos de Lis",
+        "ru": "Орки близ Ирисной низины",
+        "tr": "Ferah Çayırlar yakınındaki orklar",
+        "zh": "金鸢尾沼地附近的奥克"
+      },
+      "wiki": "orcs"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Harry Sinclair, Maxim Baldry",
+        "de": "Harry Sinclair, Maxim Baldry",
+        "es": "Harry Sinclair, Maxim Baldry",
+        "fr": "Harry Sinclair, Maxim Baldry",
+        "it": "Harry Sinclair, Maxim Baldry",
+        "ja": "H・シンクレア、M・ボールドリー",
+        "ko": "해리 싱클레어, 맥심 볼드리",
+        "pt": "Harry Sinclair, Maxim Baldry",
+        "ru": "Гарри Синклер, Максим Болдри",
+        "tr": "Harry Sinclair, Maxim Baldry",
+        "zh": "哈里·辛克莱、马克西姆·鲍德里"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Isildur steals a fruit of the White Tree Nimloth in Númenor and is gravely wounded",
+        "de": "Isildur stiehlt in Númenor eine Frucht des Weißen Baumes Nimloth und wird schwer verwundet",
+        "es": "Isildur roba en Númenor un fruto de Nimloth, el Árbol Blanco, y resulta gravemente herido",
+        "fr": "À Númenor, Isildur dérobe un fruit de Nimloth, l'Arbre Blanc, et reçoit de graves blessures",
+        "it": "Isildur ruba un frutto dell'Albero Bianco Nimloth a Númenor e resta gravemente ferito",
+        "ja": "イシルドゥアがヌーメノールで白の木ニムロスの実を盗み出し、深手を負う",
+        "ko": "이실두르가 누메노르에서 백색성수 님로스의 열매를 훔쳐 내고 중상을 입는다",
+        "pt": "Em Númenor, Isildur rouba um fruto de Nimloth, a Árvore Branca, e é gravemente ferido",
+        "ru": "Исилдур похищает в Нуменоре плод Белого Древа Нимлот и получает тяжёлые раны",
+        "tr": "Isildur, Númenor'da Ak Ağaç Nimloth'un bir meyvesini çalar ve ağır yaralanır",
+        "zh": "伊熙尔杜在努门诺尔盗取白树宁洛丝的一枚果实，身受重伤"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Númenor sinks beneath the sea, and Isildur escapes to Middle-earth with three ships",
+        "de": "Númenor versinkt im Meer, und Isildur entkommt mit drei Schiffen nach Mittelerde",
+        "es": "Númenor se hunde bajo el mar, e Isildur escapa a la Tierra Media con tres barcos",
+        "fr": "Númenor s'abîme dans la mer, et Isildur s'enfuit en Terre du Milieu avec trois navires",
+        "it": "Númenor sprofonda nel mare, e Isildur si mette in salvo nella Terra di Mezzo con tre navi",
+        "ja": "ヌーメノールが海に没し、イシルドゥアは三隻の船で中つ国へ逃れる",
+        "ko": "누메노르가 바다 밑으로 가라앉고, 이실두르는 배 세 척을 이끌고 가운데땅으로 탈출한다",
+        "pt": "Númenor afunda no mar, e Isildur escapa para a Terra-média com três navios",
+        "ru": "Нуменор уходит на дно моря, а Исилдур спасается в Средиземье с тремя кораблями",
+        "tr": "Númenor denize gömülür, Isildur üç gemiyle Orta Dünya'ya kaçar",
+        "zh": "努门诺尔沉入大海，伊熙尔杜率三艘船逃往中洲"
+      }
+    },
+    {
+      "when": "SA 3320",
+      "text": {
+        "en": "Isildur and his brother Anárion found Gondor and rule it together",
+        "de": "Isildur und sein Bruder Anárion gründen Gondor und herrschen gemeinsam darüber",
+        "es": "Isildur y su hermano Anárion fundan Gondor y lo gobiernan juntos",
+        "fr": "Isildur et son frère Anárion fondent le Gondor et le gouvernent ensemble",
+        "it": "Isildur e il fratello Anárion fondano Gondor e vi regnano insieme",
+        "ja": "イシルドゥアと弟アナーリオンがゴンドールを建国し、共に治める",
+        "ko": "이실두르와 동생 아나리온이 곤도르를 세우고 함께 다스린다",
+        "pt": "Isildur e o irmão Anárion fundam Gondor e governam juntos o reino",
+        "ru": "Исилдур и его брат Анарион основывают Гондор и правят им вместе",
+        "tr": "Isildur ile kardeşi Anárion, Gondor'u kurar ve birlikte yönetir",
+        "zh": "伊熙尔杜与弟弟阿纳瑞安建立刚铎，共同统治"
+      }
+    },
+    {
+      "when": "SA 3429",
+      "text": {
+        "en": "Sauron captures Minas Ithil, and Isildur escapes with a seedling of the White Tree",
+        "de": "Sauron erobert Minas Ithil, und Isildur entkommt mit einem Schössling des Weißen Baumes",
+        "es": "Sauron toma Minas Ithil, e Isildur escapa con un vástago del Árbol Blanco",
+        "fr": "Sauron s'empare de Minas Ithil, et Isildur s'échappe avec un jeune plant de l'Arbre Blanc",
+        "it": "Sauron conquista Minas Ithil, e Isildur fugge con un virgulto dell'Albero Bianco",
+        "ja": "サウロンがミナス・イシルを奪い、イシルドゥアは白の木の若木を携えて逃れる",
+        "ko": "사우론이 미나스 이실을 점령하고, 이실두르는 백색성수의 묘목을 가지고 탈출한다",
+        "pt": "Sauron toma Minas Ithil, e Isildur escapa com uma muda da Árvore Branca",
+        "ru": "Саурон захватывает Минас Итиль, а Исилдур спасается, унося с собой саженец Белого Древа",
+        "tr": "Sauron Minas Ithil'i ele geçirir, Isildur Ak Ağaç'ın bir fidanıyla kaçar",
+        "zh": "索隆攻占米那斯伊希尔，伊熙尔杜带着一株白树幼苗逃脱"
+      }
+    },
+    {
+      "text": {
+        "en": "Isildur curses the Men of the Mountains for breaking their oath to fight Sauron",
+        "de": "Isildur verflucht die Menschen der Berge, weil sie ihren Eid brechen, gegen Sauron zu kämpfen",
+        "es": "Isildur maldice a los Hombres de las Montañas por romper su juramento de luchar contra Sauron",
+        "fr": "Isildur maudit les Hommes des Montagnes, qui ont trahi leur serment de combattre Sauron",
+        "it": "Isildur maledice gli Uomini delle Montagne, che hanno infranto il giuramento di combattere Sauron",
+        "ja": "イシルドゥアが、サウロンと戦う誓いを破った山の人間に呪いをかける",
+        "ko": "이실두르가 사우론과 싸우겠다는 맹세를 어긴 산사람들을 저주한다",
+        "pt": "Isildur amaldiçoa os homens das Montanhas por quebrarem o juramento de lutar contra Sauron",
+        "ru": "Исилдур проклинает людей гор за то, что они нарушили клятву сражаться с Сауроном",
+        "tr": "Isildur, Sauron'a karşı savaşma yeminini bozan Dağ İnsanları'nı lanetler",
+        "zh": "山中人类背弃对抗索隆的誓言，伊熙尔杜对他们降下诅咒"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Isildur cuts the One Ring from Sauron's hand with the broken sword Narsil and keeps it",
+        "de": "Isildur schneidet Sauron mit dem zerbrochenen Schwert Narsil den Einen Ring von der Hand und behält ihn",
+        "es": "Isildur corta el Anillo Único de la mano de Sauron con Narsil, la espada quebrada, y se lo queda",
+        "fr": "Avec Narsil, l'épée brisée, Isildur tranche le doigt de Sauron, prend l'Anneau Unique et le garde",
+        "it": "Con Narsil, la spada spezzata, Isildur taglia l'Unico Anello dalla mano di Sauron e lo tiene per sé",
+        "ja": "イシルドゥアが折れた剣ナルシルでサウロンの手から一つの指輪を切り取り、わがものとする",
+        "ko": "이실두르가 부러진 검 나르실로 사우론의 손에서 절대반지를 잘라 내어 자신이 차지한다",
+        "pt": "Com Narsil, a espada partida, Isildur corta o Um Anel da mão de Sauron e fica com ele",
+        "ru": "Сломанным мечом Нарсил Исилдур отсекает Кольцо Всевластья с руки Саурона и оставляет его себе",
+        "tr": "Isildur, kırık kılıç Narsil'le Tek Yüzük'ü Sauron'un elinden keser ve kendine saklar",
+        "zh": "伊熙尔杜用断剑纳熙尔从索隆手上斩下至尊戒，并据为己有"
+      }
+    },
+    {
+      "when": "TA 2",
+      "text": {
+        "en": "The Ring slips from Isildur's finger in the Anduin, and Orcs kill him with arrows",
+        "de": "Der Ring gleitet Isildur im Anduin vom Finger, und Orks töten ihn mit Pfeilen",
+        "es": "El Anillo se escurre del dedo de Isildur en el Anduin, y los Orcos lo matan a flechazos",
+        "fr": "L'Anneau glisse du doigt d'Isildur dans l'Anduin, et des Orques le tuent à coups de flèches",
+        "it": "L'Anello scivola dal dito di Isildur nell'Anduin, e gli Orchi lo uccidono a colpi di freccia",
+        "ja": "アンドゥインで指輪がイシルドゥアの指から抜け落ち、彼はオークの矢に射られて死ぬ",
+        "ko": "안두인강에서 반지가 이실두르의 손가락을 빠져나가고, 오르크들이 활을 쏘아 그를 죽인다",
+        "pt": "O Anel escapa do dedo de Isildur no Anduin, e orcs o matam a flechadas",
+        "ru": "Кольцо соскальзывает с пальца Исилдура в Андуине, и он гибнет от стрел орков",
+        "tr": "Yüzük, Anduin'de Isildur'un parmağından kayar ve orklar Isildur'u oklarla öldürür",
+        "zh": "魔戒在安都因河中从伊熙尔杜指间滑落，奥克放箭将他射杀"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn, Isildur's heir, becomes king and reunites Arnor and Gondor",
+        "de": "Aragorn, Isildurs Erbe, wird König und vereint Arnor und Gondor wieder",
+        "es": "Aragorn, heredero de Isildur, es coronado rey y reunifica Arnor y Gondor",
+        "fr": "Aragorn, héritier d'Isildur, devient roi et réunit l'Arnor et le Gondor",
+        "it": "Aragorn, erede di Isildur, diventa re e riunisce Arnor e Gondor",
+        "ja": "イシルドゥアの世継アラゴルンが王となり、アルノールとゴンドールを再び統一する",
+        "ko": "이실두르의 후계자 아라고른이 왕위에 올라 아르노르와 곤도르를 재통합한다",
+        "pt": "Aragorn, herdeiro de Isildur, torna-se rei e reunifica Arnor e Gondor",
+        "ru": "Арагорн, наследник Исилдура, становится королём и воссоединяет Арнор и Гондор",
+        "tr": "Isildur'un vârisi Aragorn kral olur ve Arnor ile Gondor'u yeniden birleştirir",
+        "zh": "伊熙尔杜的继承人阿拉贡登基为王，重新统一阿尔诺与刚铎"
+      }
+    }
+  ]
+}

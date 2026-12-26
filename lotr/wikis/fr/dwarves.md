@@ -1,4 +1,4 @@
-![](dwarves/1.jpg)
+![Thorin Écu-de-Chêne et les Nains de sa Compagnie (film)](dwarves/1.jpg)
 
 > *« Loin au-delà des montagnes froides et embrumées Vers des cachots profonds et d'antiques cavernes »*
 >> \- La compagnie de Thorin, chantant chez Bilbon à Cul-de-Sac, dans Le Hobbit
@@ -58,7 +58,7 @@
 
 <53>En 1980 du Troisième Âge, les mineurs de Khazad-dûm, qui suivaient le mithril toujours plus profond, réveillèrent un Balrog, un démon de feu et d'ombre caché là depuis la chute de Morgoth. Il tua le roi Durin VI, puis son fils, et le peuple s'enfuit. Thráin Ier fonda un nouveau royaume à Erebor, la Montagne Solitaire. Les richesses de ce royaume devinrent célèbres sous Thrór, son descendant, jusqu'à ce que le dragon Smaug vînt s'en emparer en 2770 du Troisième Âge.
 
-![](battleOfAzanulbizar/1.jpg)
+![Hache levée, un Nain défie les Orques devant une grande porte naine](battleOfAzanulbizar/1.jpg)
 
 #### La Bataille d'Azanulbizar devant les portes de la Moria
 

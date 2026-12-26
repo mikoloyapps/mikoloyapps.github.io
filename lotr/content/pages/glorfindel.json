@@ -1,0 +1,248 @@
+{
+  "sentence": {
+    "en": "Glorfindel died killing a Balrog in the flight from Gondolin; sent back from the dead, he lent Frodo his white horse to outrun the Nazgûl.",
+    "de": "Glorfindel starb auf der Flucht aus Gondolin, als er einen Balrog erschlug; von den Toten zurückgesandt, lieh er Frodo sein weißes Pferd, auf dem dieser den Nazgûl entkam.",
+    "es": "Glorfindel murió matando a un Balrog en la huida de Gondolin; devuelto de entre los muertos, prestó a Frodo su caballo blanco para que dejara atrás a los Nazgûl.",
+    "fr": "Glorfindel mourut en tuant un Balrog lors de la fuite de Gondolin ; renvoyé d'entre les morts, il prêta à Frodon son cheval blanc pour distancer les Nazgûl.",
+    "it": "Glorfindel morì uccidendo un Balrog durante la fuga da Gondolin; rimandato indietro dalla morte, prestò a Frodo il suo cavallo bianco per sfuggire ai Nazgûl.",
+    "ja": "ゴンドリンからの脱出行でバルログと相討ちになったグロールフィンデルは、死者のうちから送り返され、ナズグルを振り切れるようフロドに自らの白馬を貸した。",
+    "ko": "글로르핀델은 곤돌린을 탈출하던 중 발로그를 죽이고 목숨을 잃었으나, 죽음에서 돌려보내진 뒤 프로도가 나즈굴을 따돌리도록 자신의 백마를 내주었다.",
+    "pt": "Glorfindel morreu ao matar um Balrog na fuga de Gondolin; enviado de volta dos mortos, emprestou a Frodo seu cavalo branco para que deixasse os Nazgûl para trás.",
+    "ru": "Глорфиндель погиб, сразив балрога при бегстве из Гондолина, но был возвращён из мёртвых и дал Фродо своего белого коня, чтобы тот ускакал от назгулов.",
+    "tr": "Gondolin'den kaçış sırasında bir Balrog'u öldürürken can veren Glorfindel, ölümden geri gönderildi ve Nazgûlleri geride bıraksın diye beyaz atını Frodo'ya ödünç verdi.",
+    "zh": "格罗芬德尔在逃离刚多林途中与炎魔同归于尽；他死而复返，后来将自己的白马借给弗罗多，助他甩开那兹古尔。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Lord of the House of the Golden Flower",
+        "de": "Herr des Hauses der Goldenen Blume",
+        "es": "Señor de la Casa de la Flor Dorada",
+        "fr": "Seigneur de la Maison de la Fleur d'Or",
+        "it": "Signore della Casa del Fiore d'Oro",
+        "ja": "金華家の当主",
+        "ko": "황금꽃 가문의 영주",
+        "pt": "Senhor da Casa da Flor Dourada",
+        "ru": "Глава Дома Золотого Цветка",
+        "tr": "Altın Çiçek Hanesi'nin Beyi",
+        "zh": "金花家族领主"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "A Balrog that pulled him down with it",
+        "de": "Ein Balrog, der ihn mit sich hinabriss",
+        "es": "Un Balrog que lo arrastró en su caída",
+        "fr": "Un Balrog qui l'entraîna dans sa chute",
+        "it": "Un Balrog che lo trascinò giù con sé",
+        "ja": "彼を道連れに引き落としたバルログ",
+        "ko": "자신을 끌고 함께 추락한 발로그",
+        "pt": "Um Balrog que o arrastou na queda",
+        "ru": "Балрог, увлёкший его за собой",
+        "tr": "Düşerken onu da çeken bir Balrog",
+        "zh": "将他一同拽落的炎魔"
+      },
+      "wiki": "balrogs"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Gondolin, later Rivendell",
+        "de": "Gondolin, später Bruchtal",
+        "es": "Gondolin, más tarde Rivendel",
+        "fr": "Gondolin, puis Fondcombe",
+        "it": "Gondolin, poi Gran Burrone",
+        "ja": "ゴンドリン、のちに裂け谷",
+        "ko": "곤돌린, 이후 깊은골",
+        "pt": "Gondolin, depois Valfenda",
+        "ru": "Гондолин, позднее Ривенделл",
+        "tr": "Gondolin, sonra Ayrıkvadi",
+        "zh": "刚多林，后居幽谷"
+      },
+      "wiki": "rivendell"
+    },
+    {
+      "label": "steed",
+      "text": {
+        "en": "Asfaloth, a white horse",
+        "de": "Asfaloth, ein weißes Pferd",
+        "es": "Asfaloth, un caballo blanco",
+        "fr": "Asfaloth, un cheval blanc",
+        "it": "Asfaloth, un cavallo bianco",
+        "ja": "白馬アスファロス",
+        "ko": "백마 아스팔로스",
+        "pt": "Asfaloth, um cavalo branco",
+        "ru": "Асфалот, белый конь",
+        "tr": "Asfaloth, beyaz bir at",
+        "zh": "白马阿斯法洛斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Glorfindel follows Turgon to Gondolin and becomes Lord of the House of the Golden Flower",
+        "de": "Glorfindel folgt Turgon nach Gondolin und wird Herr des Hauses der Goldenen Blume",
+        "es": "Glorfindel sigue a Turgon a Gondolin y llega a ser Señor de la Casa de la Flor Dorada",
+        "fr": "Glorfindel suit Turgon à Gondolin et devient Seigneur de la Maison de la Fleur d'Or",
+        "it": "Glorfindel segue Turgon a Gondolin e diventa Signore della Casa del Fiore d'Oro",
+        "ja": "グロールフィンデルがトゥアゴンに従ってゴンドリンへ移り、金華家の当主となる",
+        "ko": "글로르핀델이 투르곤을 따라 곤돌린으로 가 황금꽃 가문의 영주가 된다",
+        "pt": "Glorfindel segue Turgon até Gondolin e torna-se Senhor da Casa da Flor Dourada",
+        "ru": "Глорфиндель уходит за Тургоном в Гондолин и становится главой Дома Золотого Цветка",
+        "tr": "Glorfindel, Turgon'un peşinden Gondolin'e gider ve Altın Çiçek Hanesi'nin Beyi olur",
+        "zh": "格罗芬德尔追随图尔巩前往刚多林，成为金花家族领主"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Glorfindel falls to his death with a Balrog while guarding the refugees of Gondolin",
+        "de": "Glorfindel stürzt mit einem Balrog in den Tod, als er die Flüchtlinge aus Gondolin schützt",
+        "es": "Glorfindel se despeña con un Balrog y muere mientras protege a los fugitivos de Gondolin",
+        "fr": "Glorfindel fait une chute mortelle avec un Balrog en protégeant les réfugiés de Gondolin",
+        "it": "Glorfindel precipita con un Balrog e muore proteggendo i profughi di Gondolin",
+        "ja": "グロールフィンデルがゴンドリンの避難民を守り、バルログとともに転落して死ぬ",
+        "ko": "글로르핀델이 곤돌린의 피난민을 지키다 발로그와 함께 추락해 죽는다",
+        "pt": "Glorfindel despenca para a morte com um Balrog ao proteger os refugiados de Gondolin",
+        "ru": "Защищая беженцев из Гондолина, Глорфиндель срывается в пропасть вместе с балрогом и гибнет",
+        "tr": "Glorfindel, Gondolin'den kaçanları korurken bir Balrog'la birlikte düşerek ölür",
+        "zh": "格罗芬德尔为保护刚多林的难民，与炎魔一同坠落身亡"
+      }
+    },
+    {
+      "when": "SA 1600",
+      "text": {
+        "en": "Manwë sends the re-embodied Glorfindel back to Middle-earth as an emissary of the Valar",
+        "de": "Manwe sendet den wiederverkörperten Glorfindel als Abgesandten der Valar nach Mittelerde zurück",
+        "es": "Manwë envía a Glorfindel, de nuevo encarnado, a la Tierra Media como emisario de los Valar",
+        "fr": "Manwë renvoie Glorfindel, réincarné, en Terre du Milieu comme émissaire des Valar",
+        "it": "Manwë rimanda Glorfindel, di nuovo incarnato, nella Terra di Mezzo come emissario dei Valar",
+        "ja": "マンウェが、肉体を得てよみがえったグロールフィンデルをヴァラールの使者として中つ国へ送り返す",
+        "ko": "만웨가 육신을 되찾은 글로르핀델을 발라들의 사자로 가운데땅에 돌려보낸다",
+        "pt": "Manwë envia Glorfindel, reencarnado, de volta à Terra-média como emissário dos Valar",
+        "ru": "Манвэ отправляет Глорфинделя, вновь обретшего тело, назад в Средиземье как посланца валар",
+        "tr": "Manwë, yeniden bedene kavuşan Glorfindel'i Valar'ın elçisi olarak Orta Dünya'ya geri gönderir",
+        "zh": "曼威将重获肉身的格罗芬德尔派回中洲，担任维拉的使者"
+      }
+    },
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "After the Battle of Fornost Glorfindel foretells that no man will slay the Witch-king",
+        "de": "Nach der Schlacht von Fornost weissagt Glorfindel, dass kein Mann den Hexenkönig töten wird",
+        "es": "Tras la Batalla de Fornost, Glorfindel predice que ningún hombre matará al Rey Brujo",
+        "fr": "Après la Bataille de Fornost, Glorfindel prédit qu'aucun homme ne tuera le Roi-Sorcier",
+        "it": "Dopo la Battaglia di Fornost Glorfindel predice che nessun uomo ucciderà il Re Stregone",
+        "ja": "フォルノストの合戦の後、グロールフィンデルが、魔王は人間の男には討たれないと予言する",
+        "ko": "포르노스트 전투 후 글로르핀델이 어떤 인간도 마술사왕을 죽이지 못하리라 예언한다",
+        "pt": "Após a Batalha de Fornost, Glorfindel prevê que nenhum homem matará o Rei dos Bruxos",
+        "ru": "После Битвы при Форносте Глорфиндель предрекает, что ни один муж не сразит Короля-чародея",
+        "tr": "Fornost Savaşı'nın ardından Glorfindel, Cadı Kral'ı hiçbir erkeğin öldürmeyeceği kehanetinde bulunur",
+        "zh": "佛诺斯特之战后，格罗芬德尔预言巫王不会死于男人之手"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Glorfindel sets Frodo on his white horse Asfaloth, which outruns the Nazgûl to the Ford of Bruinen",
+        "de": "Glorfindel setzt Frodo auf sein weißes Pferd Asfaloth, das den Nazgûl bis zur Bruinenfurt davonläuft",
+        "es": "Glorfindel monta a Frodo en su blanco Asfaloth, que gana a los Nazgûl la carrera hasta el Vado del Bruinen",
+        "fr": "Glorfindel met Frodon sur Asfaloth, son cheval blanc, qui devance les Nazgûl jusqu'au Gué de Bruinen",
+        "it": "Glorfindel fa montare Frodo sul suo cavallo bianco Asfaloth, che distanzia i Nazgûl fino al Guado del Bruinen",
+        "ja": "グロールフィンデルがフロドを白馬アスファロスに乗せ、馬はナズグルを振り切ってブルイネンの浅瀬に着く",
+        "ko": "글로르핀델이 프로도를 백마 아스팔로스에 태우고, 말은 나즈굴을 따돌리고 브루이넨여울에 이른다",
+        "pt": "Glorfindel põe Frodo em seu cavalo branco, Asfaloth, que vence os Nazgûl na corrida até o Vau do Bruinen",
+        "ru": "Глорфиндель сажает Фродо на своего белого коня Асфалота, и тот уносит его от назгулов к Бруиненскому броду",
+        "tr": "Glorfindel, Frodo'yu beyaz atı Asfaloth'a bindirir; at, Bruinen Geçidi'ne dek Nazgûlleri geride bırakır",
+        "zh": "格罗芬德尔让弗罗多骑上白马阿斯法洛斯，白马甩开那兹古尔，直奔布茹伊能渡口"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "At the Council of Elrond Glorfindel suggests casting the One Ring into the Sea",
+        "de": "Beim Rat von Elrond schlägt Glorfindel vor, den Einen Ring ins Meer zu werfen",
+        "es": "En el Concilio de Elrond, Glorfindel propone arrojar el Anillo Único al Mar",
+        "fr": "Au Conseil d'Elrond, Glorfindel propose de jeter l'Anneau Unique dans la Mer",
+        "it": "Al Consiglio di Elrond Glorfindel propone di gettare l'Unico Anello nel Mare",
+        "ja": "エルロンドの会議で、グロールフィンデルが一つの指輪を大海に投じることを提案する",
+        "ko": "엘론드의 회의에서 글로르핀델이 절대반지를 바다에 던지자고 제안한다",
+        "pt": "No Conselho de Elrond, Glorfindel sugere lançar o Um Anel ao Mar",
+        "ru": "На Совете Элронда Глорфиндель предлагает бросить Кольцо Всевластья в Море",
+        "tr": "Elrond'un Divanı'nda Glorfindel, Tek Yüzük'ün Deniz'e atılmasını önerir",
+        "zh": "在埃尔隆德的会议上，格罗芬德尔提议将至尊戒投入大海"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Glorfindel witnesses the wedding of Aragorn and Arwen",
+        "de": "Glorfindel ist bei der Hochzeit von Aragorn und Arwen zugegen",
+        "es": "Glorfindel asiste a la boda de Aragorn y Arwen",
+        "fr": "Glorfindel assiste au mariage d'Aragorn et d'Arwen",
+        "it": "Glorfindel assiste alle nozze di Aragorn e Arwen",
+        "ja": "グロールフィンデルがアラゴルンとアルウェンの婚礼に立ち会う",
+        "ko": "글로르핀델이 아라고른과 아르웬의 결혼식을 지켜본다",
+        "pt": "Glorfindel assiste ao casamento de Aragorn e Arwen",
+        "ru": "Глорфиндель присутствует на свадьбе Арагорна и Арвен",
+        "tr": "Glorfindel, Aragorn ile Arwen'in düğününe tanıklık eder",
+        "zh": "格罗芬德尔见证阿拉贡与阿尔玟的婚礼"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "at the feast in Rivendell, as Frodo looks at the guests at Elrond's table",
+        "de": "beim Festmahl in Bruchtal, als Frodo die Gäste an Elronds Tafel betrachtet",
+        "es": "en el banquete de Rivendel, al mirar Frodo a los invitados a la mesa de Elrond",
+        "fr": "au festin de Fondcombe, quand Frodon regarde les convives à la table d'Elrond",
+        "it": "alla festa a Gran Burrone, mentre Frodo guarda gli ospiti al tavolo di Elrond",
+        "ja": "裂け谷の宴で、フロドがエルロンドの食卓の客たちを眺める場面",
+        "ko": "깊은골 연회에서 프로도가 엘론드의 식탁에 앉은 손님들을 바라볼 때",
+        "pt": "no banquete em Valfenda, enquanto Frodo observa os convivas à mesa de Elrond",
+        "ru": "на пиру в Ривенделле, когда Фродо разглядывает гостей за столом Элронда",
+        "tr": "Ayrıkvadi'deki şölende, Frodo Elrond'un sofrasındaki konuklara bakarken",
+        "zh": "幽谷宴会上，弗罗多望着埃尔隆德席间的宾客时"
+      }
+    },
+    {
+      "speaker": "glorfindel",
+      "occasion": {
+        "en": "to Eärnur, after the Battle of Fornost",
+        "de": "zu Earnur, nach der Schlacht von Fornost",
+        "es": "a Eärnur, tras la Batalla de Fornost",
+        "fr": "à Eärnur, après la Bataille de Fornost",
+        "it": "a Eärnur, dopo la Battaglia di Fornost",
+        "ja": "フォルノストの合戦の後、エアルヌアに",
+        "ko": "포르노스트 전투 후 에아르누르에게",
+        "pt": "a Eärnur, após a Batalha de Fornost",
+        "ru": "Эарнуру, после Битвы при Форносте",
+        "tr": "Fornost Savaşı'ndan sonra Eärnur'a",
+        "zh": "佛诺斯特之战后，对埃雅努尔"
+      }
+    },
+    {
+      "occasion": {
+        "en": "on the East Road, as Glorfindel finds Frodo and his companions",
+        "de": "auf der Oststraße, als Glorfindel Frodo und seine Gefährten findet",
+        "es": "en el Camino del Este, cuando Glorfindel encuentra a Frodo y sus compañeros",
+        "fr": "sur la Route de l'Est, quand Glorfindel trouve Frodon et ses compagnons",
+        "it": "sulla Via Est, quando Glorfindel trova Frodo e i suoi compagni",
+        "ja": "東街道で、フロドと仲間たちを見つけたときに",
+        "ko": "동부대로에서 프로도와 동료들을 찾아냈을 때",
+        "pt": "na Estrada Leste, quando Glorfindel encontra Frodo e seus companheiros",
+        "ru": "на Восточном тракте, когда Глорфиндель находит Фродо и его спутников",
+        "tr": "Doğu Yolu'nda, Glorfindel Frodo ile yoldaşlarını bulduğunda",
+        "zh": "在东大道上，格罗芬德尔找到弗罗多一行时"
+      }
+    }
+  ]
+}

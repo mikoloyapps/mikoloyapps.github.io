@@ -1,4 +1,4 @@
-![](dragons/6.jpg)
+![Smaug sets Lake-town ablaze from the air (film)](dragons/6.jpg)
 
 > *"I kill where I wish and none dare resist."*
 >> \- Smaug, to Bilbo inside the Lonely Mountain, in The Hobbit

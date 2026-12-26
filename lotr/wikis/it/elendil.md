@@ -1,4 +1,4 @@
-![](elendil/1.jpg)
+![Uno degli Argonath, i giganteschi re di pietra che dominano l'Anduin (film)](elendil/1.jpg)
 
 > *"Dal Grande Mare sono giunto nella Terra di Mezzo."*
 >> \- Elendil, allo sbarco nella Terra di Mezzo, in Il ritorno del re

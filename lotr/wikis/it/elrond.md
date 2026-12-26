@@ -1,4 +1,4 @@
-![](elrond/1.jpg)
+![Elrond esamina una spada del tesoro dei Troll a Gran Burrone (film)](elrond/1.jpg)
 
 > *"Il volto di Elrond non aveva età, non era né vecchio né giovane, per quanto vi fosse scritta la memoria di molte cose sia liete che dolorose. I suoi capelli erano scuri come le ombre del crepuscolo, e su di essi era posto un cerchio d'argento; i suoi occhi erano grigi come una limpida sera, e in essi vi era una luce simile alla luce delle stelle. Venerabile sembrava, come un re incoronato di molti inverni, eppure vigoroso come un guerriero esperto nella pienezza delle sue forze. Era il Signore di Gran Burrone e possente sia tra gli Elfi che tra gli Uomini."*
 >> \- La Compagnia dell'Anello

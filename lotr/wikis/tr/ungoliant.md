@@ -1,4 +1,4 @@
-![](ungoliant/1.jpg)
+![Ungoliant, parlayan Silmarilleri havaya kaldıran Morgoth'un tepesinde dikiliyor](ungoliant/1.jpg)
 
 > *"İştahın her ne isterse vereceğim sana. Evet, hem de iki elimle."*
 >> \- Melkor, Avathar'da Ungoliant'a, Silmarillion

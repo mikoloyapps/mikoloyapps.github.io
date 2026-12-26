@@ -1,4 +1,4 @@
-![](mordor/1.jpg)
+![Barad-dûr ile alevler içindeki Hüküm Dağı arasında uçan kanatlı bir Nazgûl](mordor/1.jpg)
 
 <53>**Mordor**, Orta Dünya'nın güneydoğusunda, Gondor'un, Ithilien'in ve Ulu Nehir Anduin'in doğusunda yer alan kara, volkanik bir ovaydı. Sauron, üç yanını çevreleyen dağ sıraları düşmanlarına karşı doğal bir kale oluşturduğu için Mordor'u kendine ülke olarak seçmişti.
 
@@ -8,13 +8,13 @@
 
 <53>Mordor, kabaca dikdörtgen biçiminde dizilmiş büyük dağ sıralarıyla üç yandan korunuyordu: kuzeyde Kül Dağları ("Ered Lithui"), batıda ve güneyde Ephel Dúath ("Gölge Dağları"). Mordor'un kuzeybatı köşesindeki derin Udûn vadisi, büyük orduların geçebileceği az sayıdaki girişten biriydi. Bu girişi Mordor'un Kara Kapı'sı koruyordu. Kara Kapı'nın önünde Dagorlad, yani Savaş Ovası uzanıyordu. Sauron'un ana kalesi Barad-dûr, Ered Lithui'nin bir kolunun ucunda yer alıyordu. Barad-dûr'un güneybatısında kurak Gorgoroth Platosu ile Hüküm Dağı, doğusunda ise Lithlad ovası uzanıyordu. Mordor'un coğrafyası, her cepheden saldıran düşmanlara karşı savunma için mükemmeldi; çünkü tırmanılması neredeyse imkânsız dağlar Mordor'u üç yandan korurken, Gorgoroth ile Núrn'ün engebeli, sarp arazisi içeri girmeyi başaran her orduyu büyük ölçüde yavaşlatırdı.
 
-![](mordor/2.jpg)
+![Mordor'un kırmızıyla vurgulandığı Orta Dünya haritası](mordor/2.jpg)
 
 <53>Mordor'un kuru ve kavrulmuş coğrafyası, ovalarda konaklayan her ordu için de son derece elverişsizdi ve (aylarca yetecek erzakı yoksa) onu birkaç gün içinde geri çekilmeye zorlardı. Orduların batıdan, Ephel Dúath üzerinden Mordor'a geçebileceği diğer yollar yalnızca Morgul Geçidi ile Cirith Ungol Geçidi'ydi. Isildur başlangıçta Minas Ithil şehrini, her iki geçidin batı ucunu Mordor'dan gelebilecek tehditlere karşı korumak için inşa etmişti; ancak Üçüncü Çağ'da şehrin nüfusu azaldı ve şehir Nazgûllerin eline geçti. Yüzüktayflarının yurdu oldu, adı Minas Morgul olarak değiştirildi ve o günden sonra, Yüzük Savaşı'nın sonuna dek, batısındaki Gondor'la sürekli savaş hâlinde olan büyük bir kötülük kalesi olarak kaldı. Morgul'un gözetiminden kurtulan birinin bile Mordor'a girebilmek için Shelob'un inini ve Cirith Ungol Kulesi'ni aşması gerekirdi. Bunu yalnızca (Gollum'un kılavuzluğundaki) Frodo Baggins ile Samwise Gamgee başarabildi; ama onlar da devasa ve korkunç örümcek Shelob'un pususuna düşmekten, Frodo ise Cirith Ungol Kulesi'ne tutsak götürülmekten kurtulamadı.
 
 <53>Mordor'un Núrn denen güney kesimi biraz daha verimliydi ve bir iç deniz olan Núrnen Denizi'ni besleyecek kadar su alıyordu. Núrn'ün bir ölçüde verimli olmasının sebebi, Hüküm Dağı'ndan savrulan küllerin toprağını besin açısından zenginleştirmesi ve böylece kuru tarıma olanak sağlamasıydı.
 
-![](mordor/3.jpg)
+![Gorgoroth Platosu'nu, Núrn'u ve Núrnen Denizi'ni gösteren Mordor haritası](mordor/3.jpg)
 
 <53>Mordor'un batısında, Osgiliath şehri ve Ulu Nehir Anduin'le birlikte dar Ithilien toprakları yer alırken, tam doğusunda Rhûn, güneydoğusunda ise Khand bulunuyordu.
 
@@ -48,7 +48,7 @@
 
 ---
 
-![](mordor/4.jpg)
+![Püsküren Hüküm Dağı'nın yanında, Sauron'un Gözü'yle Barad-dûr (film)](mordor/4.jpg)
 
 #### Hüküm Dağı ve Karanlık Kule
 

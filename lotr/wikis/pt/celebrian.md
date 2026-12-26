@@ -1,4 +1,4 @@
-![](celebrian/1.jpg)
+![Celebrían, filha de Celeborn e Galadriel, num bosque ensolarado](celebrian/1.jpg)
 
 <53>**Celebrían** foi uma nobre elfa, filha de Celeborn e Galadriel, esposa de Elrond e mãe de Elladan, Elrohir e Arwen.
 

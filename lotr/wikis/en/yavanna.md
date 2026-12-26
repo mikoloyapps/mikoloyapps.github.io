@@ -1,4 +1,4 @@
-![](ents/2.jpg)
+![Yavanna among the trees she brought into the world](ents/2.jpg)
 
 > *"Would that the trees might speak on behalf of all things that have roots..."*
 >> \- Yavanna, to Manwë in Valinor, in The Silmarillion

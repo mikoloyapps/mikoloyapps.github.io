@@ -1,4 +1,4 @@
-![](dragons/6.jpg)
+![Do alto, Smaug incendeia a Cidade do Lago (filme)](dragons/6.jpg)
 
 > *"Eu mato onde quero e ninguém ousa resistir."*
 >> \- Smaug, a Bilbo, dentro da Montanha Solitária, em O Hobbit

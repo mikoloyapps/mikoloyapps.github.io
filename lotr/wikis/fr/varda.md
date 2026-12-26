@@ -1,4 +1,4 @@
-![](varda/1.jpg)
+![Varda, couronnée, devant un cercle de lumière blanche](varda/1.jpg)
 
 > *« Plus mortel lui fut le nom d'Elbereth. »*
 >> \- Aragorn, aux Hobbits après l'attaque du Mont Venteux, dans La Communauté de l'Anneau
@@ -28,7 +28,7 @@
 
 ## **De nouvelles étoiles pour les Elfes**
 
-![](cuivienen/1.jpg)
+![Les premiers Elfes sous les étoiles, sur le rivage de Cuiviénen](cuivienen/1.jpg)
 
 #### Les premiers Elfes s'éveillent sous les étoiles à Cuiviénen
 
@@ -76,7 +76,7 @@
 # La Dame sur la montagne
 ---
 
-![](valinor/2.jpg)
+![Les hauteurs de Valinor au-dessus des nuages](valinor/2.jpg)
 
 #### Les hauteurs de Valinor au-dessus des nuages
 

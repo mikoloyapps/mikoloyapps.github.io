@@ -1,4 +1,4 @@
-![](rohan/8.jpg)
+![Riders with long spears and green banners on the plains](rohan/8.jpg)
 
 > *"Come hither, Mansbane, and get a new name!"*
 >> \- Eorl, to the wild horse that killed his father, in The Return of the King, Appendix A

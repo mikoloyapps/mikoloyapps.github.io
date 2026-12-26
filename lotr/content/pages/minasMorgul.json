@@ -1,0 +1,208 @@
+{
+  "sentence": {
+    "en": "Minas Morgul was Isildur's Tower of the Moon until the Ringwraiths took it, kept its walls standing and let them rot from within for a thousand years.",
+    "de": "Minas Morgul war Isildurs Turm des Mondes, bis die Ringgeister ihn eroberten, seine Mauern erhielten und ihn tausend Jahre lang von innen verrotten ließen.",
+    "es": "Minas Morgul fue la Torre de la Luna de Isildur hasta que los Espectros del Anillo la tomaron, conservaron en pie sus muros y los dejaron pudrirse por dentro durante mil años.",
+    "fr": "Minas Morgul fut la Tour de la Lune d'Isildur, jusqu'au jour où les Spectres de l'Anneau la prirent, gardèrent ses murs debout et les laissèrent pourrir de l'intérieur mille ans durant.",
+    "it": "Minas Morgul era la Torre della Luna di Isildur, finché gli Spettri dell'Anello non la presero, ne lasciarono in piedi le mura e per mille anni la fecero marcire dall'interno.",
+    "ja": "ミナス・モルグルはもとイシルドゥアの月の塔だったが、指輪の幽鬼がこれを奪い、城壁を残したまま、千年にわたって内側から朽ちるにまかせた。",
+    "ko": "반지악령들은 이실두르가 세운 달의 탑을 빼앗아 미나스 모르굴로 만들고, 성벽은 그대로 둔 채 천 년 동안 속부터 썩어 가게 했다.",
+    "pt": "Minas Morgul era a Torre da Lua de Isildur até que os Espectros do Anel a tomaram, mantiveram suas muralhas de pé e a deixaram apodrecer por dentro durante mil anos.",
+    "ru": "Минас Моргул был Башней Луны Исилдура, пока его не захватили призраки Кольца: стены они сохранили, но тысячу лет давали им гнить изнутри.",
+    "tr": "Minas Morgul, Isildur'un Ay Kulesi'ydi; ta ki Yüzüktayfları onu ele geçirip surlarını ayakta tutarak bin yıl boyunca içten içe çürümeye bırakana dek.",
+    "zh": "米那斯魔古尔原是伊熙尔杜的月亮之塔，后来落入戒灵之手；他们让城墙依旧矗立，却任这座城从内部腐朽了一千年。"
+  },
+  "facts": [
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Minas Ithil, the Tower of the Moon",
+        "de": "Minas Ithil, der Turm des Mondes",
+        "es": "Minas Ithil, la Torre de la Luna",
+        "fr": "Minas Ithil, la Tour de la Lune",
+        "it": "Minas Ithil, la Torre della Luna",
+        "ja": "月の塔ミナス・イシル",
+        "ko": "미나스 이실, 달의 탑",
+        "pt": "Minas Ithil, a Torre da Lua",
+        "ru": "Минас Итиль, Башня Луны",
+        "tr": "Minas Ithil, Ay Kulesi",
+        "zh": "米那斯伊希尔，月亮之塔"
+      }
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "A valley on the western edge of Mordor",
+        "de": "Ein Tal am Westrand Mordors",
+        "es": "Un valle en el borde oeste de Mordor",
+        "fr": "Vallée à la lisière ouest du Mordor",
+        "it": "Una valle al confine ovest di Mordor",
+        "ja": "モルドール西端の谷",
+        "ko": "모르도르 서쪽 변경의 골짜기",
+        "pt": "Um vale na borda ocidental de Mordor",
+        "ru": "Долина на западной окраине Мордора",
+        "tr": "Mordor'un batı ucunda bir vadi",
+        "zh": "魔多西缘的一处山谷"
+      },
+      "wiki": "mordor"
+    },
+    {
+      "label": "founder",
+      "wiki": "isildur"
+    },
+    {
+      "label": "fell",
+      "when": "TA 2002"
+    },
+    {
+      "label": "ruler",
+      "wiki": "witchKing"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Isildur builds Minas Ithil on the border of Mordor and brings a White Tree and a palantír there",
+        "de": "Isildur baut Minas Ithil an der Grenze Mordors und bringt einen Weißen Baum und einen Palantír dorthin",
+        "es": "Isildur construye Minas Ithil en la frontera de Mordor y lleva allí un Árbol Blanco y un palantír",
+        "fr": "Isildur bâtit Minas Ithil à la frontière du Mordor et y apporte un Arbre Blanc et un palantír",
+        "it": "Isildur costruisce Minas Ithil al confine di Mordor e vi porta un Albero Bianco e un palantír",
+        "ja": "イシルドゥアがモルドールの境にミナス・イシルを築き、白の木とパランティーアをもたらす",
+        "ko": "이실두르가 모르도르 접경에 미나스 이실을 세우고 백색성수와 팔란티르를 들여온다",
+        "pt": "Isildur constrói Minas Ithil na fronteira de Mordor e leva para lá uma Árvore Branca e uma palantír",
+        "ru": "Исилдур строит Минас Итиль на границе Мордора и привозит туда Белое Древо и палантир",
+        "tr": "Isildur, Mordor sınırında Minas Ithil'i kurar; oraya bir Ak Ağaç ile bir palantír getirir",
+        "zh": "伊熙尔杜在魔多边境建造米那斯伊希尔，并将一棵白树和一颗帕蓝提尔带到城中"
+      }
+    },
+    {
+      "when": "SA 3429",
+      "text": {
+        "en": "Sauron takes Minas Ithil and burns the White Tree, but Isildur escapes with a seedling",
+        "de": "Sauron erobert Minas Ithil und verbrennt den Weißen Baum, doch Isildur entkommt mit einem Schössling",
+        "es": "Sauron toma Minas Ithil y quema el Árbol Blanco, pero Isildur escapa con un retoño",
+        "fr": "Sauron prend Minas Ithil et brûle l'Arbre Blanc, mais Isildur s'échappe avec un jeune plant",
+        "it": "Sauron prende Minas Ithil e brucia l'Albero Bianco, ma Isildur fugge con un virgulto",
+        "ja": "サウロンがミナス・イシルを奪って白の木を焼くが、イシルドゥアは苗木を携えて逃れる",
+        "ko": "사우론이 미나스 이실을 빼앗고 백색성수를 태우지만, 이실두르는 묘목을 들고 탈출한다",
+        "pt": "Sauron toma Minas Ithil e queima a Árvore Branca, mas Isildur escapa com uma muda",
+        "ru": "Саурон берёт Минас Итиль и сжигает Белое Древо, но Исилдур спасается, унося саженец",
+        "tr": "Sauron Minas Ithil'i alıp Ak Ağaç'ı yakar, ama Isildur bir fidanla kaçmayı başarır",
+        "zh": "索隆攻占米那斯伊希尔，烧毁白树，伊熙尔杜却带着一株树苗逃脱"
+      }
+    },
+    {
+      "when": "TA 2002",
+      "text": {
+        "en": "The Nazgûl capture Minas Ithil after a siege of two years",
+        "de": "Die Nazgûl nehmen Minas Ithil nach zweijähriger Belagerung ein",
+        "es": "Los Nazgûl toman Minas Ithil tras dos años de asedio",
+        "fr": "Les Nazgûl s'emparent de Minas Ithil après deux ans de siège",
+        "it": "I Nazgûl conquistano Minas Ithil dopo due anni d'assedio",
+        "ja": "ナズグルが二年の包囲の末にミナス・イシルを攻め落とす",
+        "ko": "나즈굴이 두 해에 걸친 포위 끝에 미나스 이실을 함락한다",
+        "pt": "Os Nazgûl capturam Minas Ithil após um cerco de dois anos",
+        "ru": "Назгулы захватывают Минас Итиль после двухлетней осады",
+        "tr": "Nazgûller iki yıllık bir kuşatmanın ardından Minas Ithil'i ele geçirir",
+        "zh": "那兹古尔围城两年，攻陷米那斯伊希尔"
+      }
+    },
+    {
+      "when": "TA 2050",
+      "text": {
+        "en": "King Eärnur rides to the gate of Minas Morgul to fight the Witch-king and is never seen again",
+        "de": "König Earnur reitet zum Kampf mit dem Hexenkönig vor das Tor von Minas Morgul und wird nie mehr gesehen",
+        "es": "El rey Eärnur cabalga hasta la puerta de Minas Morgul para luchar con el Rey Brujo y no se le vuelve a ver",
+        "fr": "Le roi Eärnur chevauche vers la porte de Minas Morgul pour affronter le Roi-Sorcier et disparaît à jamais",
+        "it": "Re Eärnur cavalca fino alla porta di Minas Morgul per affrontare il Re Stregone e nessuno lo rivede mai più",
+        "ja": "エアルヌア王が魔王と戦うためミナス・モルグルの門へ馬を進め、そのまま消息を絶つ",
+        "ko": "에아르누르 왕이 마술사왕과 싸우러 미나스 모르굴 성문으로 말을 달려 간 뒤 영영 자취를 감춘다",
+        "pt": "O Rei Eärnur cavalga até o portão de Minas Morgul para enfrentar o Rei dos Bruxos e nunca mais é visto",
+        "ru": "Король Эарнур едет к вратам Минас Моргула на бой с Королём-чародеем и пропадает навсегда",
+        "tr": "Kral Eärnur, Cadı Kral'la dövüşmek için Minas Morgul'un kapısına at sürer ve bir daha görülmez",
+        "zh": "国王埃雅努尔策马来到米那斯魔古尔城门前，要与巫王决斗，从此下落不明"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam catches Frodo as Minas Morgul draws him toward its bridge",
+        "de": "Sam hält Frodo fest, als Minas Morgul ihn zur Brücke hinzieht",
+        "es": "Sam sujeta a Frodo cuando Minas Morgul lo atrae hacia su puente",
+        "fr": "Sam retient Frodon, que Minas Morgul attire vers son pont",
+        "it": "Sam afferra Frodo mentre Minas Morgul lo attira verso il suo ponte",
+        "ja": "ミナス・モルグルの橋へ引き寄せられるフロドを、サムがつかまえる",
+        "ko": "미나스 모르굴의 힘에 이끌려 다리로 향하는 프로도를 샘이 붙잡는다",
+        "pt": "Sam segura Frodo quando Minas Morgul o atrai para a ponte",
+        "ru": "Сэм удерживает Фродо, когда Минас Моргул влечёт его к своему мосту",
+        "tr": "Minas Morgul Frodo'yu köprüsüne doğru çekerken Sam onu yakalar",
+        "zh": "米那斯魔古尔引着弗罗多走向城前的桥，山姆一把拉住了他"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Witch-king leads his army out of the gate to besiege Minas Tirith",
+        "de": "Der Hexenkönig führt sein Heer aus dem Tor, um Minas Tirith zu belagern",
+        "es": "El Rey Brujo sale por la puerta al frente de su ejército para sitiar Minas Tirith",
+        "fr": "Le Roi-Sorcier franchit la porte à la tête de son armée pour assiéger Minas Tirith",
+        "it": "Il Re Stregone esce dalla porta alla testa del suo esercito per assediare Minas Tirith",
+        "ja": "魔王が軍勢を率いて門を出て、ミナス・ティリスの包囲に向かう",
+        "ko": "마술사왕이 미나스 티리스를 포위하러 군대를 이끌고 성문을 나선다",
+        "pt": "O Rei dos Bruxos sai pelo portão à frente de seu exército para sitiar Minas Tirith",
+        "ru": "Король-чародей выводит войско из ворот, чтобы осадить Минас Тирит",
+        "tr": "Cadı Kral, Minas Tirith'i kuşatmak üzere ordusunun başında kapıdan çıkar",
+        "zh": "巫王率大军出城，前去围攻米那斯提力斯"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn and Gandalf find the city dark, break its bridge and burn the foul meadows",
+        "de": "Aragorn und Gandalf finden die Stadt dunkel vor, zerstören ihre Brücke und verbrennen die fauligen Wiesen",
+        "es": "Aragorn y Gandalf hallan la ciudad a oscuras, rompen su puente y queman los prados inmundos",
+        "fr": "Aragorn et Gandalf trouvent la cité plongée dans le noir, brisent son pont et brûlent les prés fétides",
+        "it": "Aragorn e Gandalf trovano la città buia, ne abbattono il ponte e danno fuoco ai prati immondi",
+        "ja": "明かりの消えた都に着いたアラゴルンとガンダルフが、橋を壊し、忌まわしい草地を焼き払う",
+        "ko": "아라고른과 간달프가 어둠에 잠긴 도시에 이르러 다리를 부수고 역겨운 풀밭을 불태운다",
+        "pt": "Aragorn e Gandalf encontram a cidade às escuras, destroem a ponte e queimam os campos pestilentos",
+        "ru": "Арагорн и Гэндальф находят город тёмным, разрушают его мост и сжигают зловонные луга",
+        "tr": "Aragorn ile Gandalf şehri karanlığa gömülmüş bulur, köprüsünü yıkar ve iğrenç çayırları yakar",
+        "zh": "阿拉贡和甘道夫发现城中一片漆黑，便毁掉桥梁，烧尽污秽的草地"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "King Aragorn gives Ithilien to Faramir and orders Isildur's old city razed",
+        "de": "König Aragorn gibt Faramir Ithilien und befiehlt, Isildurs alte Stadt zu schleifen",
+        "es": "El rey Aragorn entrega Ithilien a Faramir y ordena arrasar la antigua ciudad de Isildur",
+        "fr": "Le roi Aragorn donne l'Ithilien à Faramir et ordonne de raser l'ancienne cité d'Isildur",
+        "it": "Re Aragorn affida l'Ithilien a Faramir e ordina di radere al suolo l'antica città di Isildur",
+        "ja": "アラゴルン王がイシリアンをファラミアに与え、イシルドゥアの古い都の取り壊しを命じる",
+        "ko": "아라고른 왕이 파라미르에게 이실리엔을 주고 이실두르의 옛 도시를 허물라고 명한다",
+        "pt": "O Rei Aragorn dá Ithilien a Faramir e manda arrasar a antiga cidade de Isildur",
+        "ru": "Король Арагорн отдаёт Итилиэн Фарамиру и велит сровнять с землёй старый город Исилдура",
+        "tr": "Kral Aragorn Ithilien'i Faramir'e verir ve Isildur'un eski şehrinin yerle bir edilmesini buyurur",
+        "zh": "国王阿拉贡将伊希利恩封给法拉米尔，并下令夷平伊熙尔杜的旧城"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "as Frodo first sees the city",
+        "de": "als Frodo die Stadt zum ersten Mal erblickt",
+        "es": "cuando Frodo ve la ciudad por primera vez",
+        "fr": "lorsque Frodon découvre la cité",
+        "it": "quando Frodo vede per la prima volta la città",
+        "ja": "フロドが初めてこの都を目にしたとき",
+        "ko": "프로도가 도시를 처음 보는 순간",
+        "pt": "quando Frodo vê a cidade pela primeira vez",
+        "ru": "когда Фродо впервые видит город",
+        "tr": "Frodo şehri ilk kez görürken",
+        "zh": "在弗罗多初次望见这座城时"
+      }
+    }
+  ]
+}

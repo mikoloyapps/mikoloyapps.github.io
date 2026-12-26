@@ -1,4 +1,4 @@
-![](denethor/1.jpg)
+![Denethor von den Laiquendi kauert mit seinem Speer auf einem Ast](denethor/1.jpg)
 
 <53>**Denethor** war ein Elb der Nandor und der Sohn Lenwes. Er lebte während der Jahre der Bäume und war der erste und letzte König der Laiquendi von Ossiriand.
 

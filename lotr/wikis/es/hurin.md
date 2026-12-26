@@ -1,4 +1,4 @@
-![](turinTurambar/2.jpg)
+![Húrin en la silla de piedra de Thangorodrim, cautivo de Morgoth](turinTurambar/2.jpg)
 
 > *"¡Aurë entuluva! ¡El día llegará de nuevo!"*
 >> \- Húrin, a los trolls de Gothmog en la Batalla de las Lágrimas Innumerables, en El Silmarillion

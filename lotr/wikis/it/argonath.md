@@ -1,4 +1,4 @@
-![](argonath/1.jpg)
+![Le tre barche della Compagnia si avvicinano agli Argonath sull'Anduin (film)](argonath/1.jpg)
 
 > *"Ecco gli Argonath, i Pilastri dei Re!"*
 >> \- Aragorn alla Compagnia, sull'Anduin, in La Compagnia dell'Anello

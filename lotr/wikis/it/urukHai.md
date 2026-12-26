@@ -1,4 +1,4 @@
-![](urukHai/1.jpg)
+![Uruk-hai in armatura sotto la pioggia al Fosso di Helm (film)](urukHai/1.jpg)
 
 > *"Noi siamo gli Uruk-hai combattenti! Abbiamo ucciso il grande guerriero."*
 >> \- Uglúk, agli Orchi di Mordor e di Moria, in Le due torri

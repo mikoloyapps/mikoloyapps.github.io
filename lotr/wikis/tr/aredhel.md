@@ -1,4 +1,4 @@
-![](aredhel/1.jpg)
+![Aredhel, Nan Elmoth ormanında Kara Elf Eöl'ün elini tutarken](aredhel/1.jpg)
 
 <53>**Aredhel**, diğer adıyla "Noldor'un Ak Hanımı" Aredhel Ar-Feiniel, Noldorin Yüce Prens Fingolfin ile eşi Anairë'nin tek kızı ve üçüncü çocuğuydu. Aredhel; Fingon, Turgon ve Argon'un kız kardeşi, Maeglin'in ise annesiydi.
 

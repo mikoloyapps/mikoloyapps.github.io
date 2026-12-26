@@ -1,4 +1,4 @@
-![](silvanElves/1.jpg)
+![Elfo silvano agazapado y alerta entre la maleza del bosque](silvanElves/1.jpg)
 
 <53>Los **Elfos Silvanos**, o **Tawarwaith** en sindarin (también llamados **Elfos del Bosque** o **Elfos del Este**), eran un subgrupo de los Nandor, de ascendencia telerin en último término. Como Úmanyar, al igual que los Sindar, comenzaron el Gran Viaje pero no lo completaron. En la Tercera Edad, la mayoría de los Elfos Silvanos que quedaban vivían en Lothlórien o en el Reino del Bosque.
 
@@ -14,7 +14,7 @@
 
 <53>Los Elfos Silvanos eran de origen nandorin: descendían de los seguidores de Lenwë, a quienes fascinaba el paisaje que se extendía al este de las Montañas Nubladas y atemorizaba la idea de intentar cruzarlas. Abandonaron, pues, el Gran Viaje y prefirieron quedarse en los vastos bosques, donde se convirtieron en un pueblo disperso.
 
-![](silvanElves/2.jpg)
+![Elfo del Bosque con la cara pintada de verde y un bastón retorcido](silvanElves/2.jpg)
 
 <53>Se sabe poco sobre las andanzas de los Nandor, salvo que se extendieron por los Valles del Anduin a lo largo de muchos siglos. Algunos siguieron el Río Grande hacia el sur y acabaron asentándose en las Bocas del Anduin, o bien volvieron de nuevo hacia el norte y entraron en Eriador, donde con el tiempo Denethor reunió a cuantos pudo y cruzó las Montañas Azules hacia Beleriand. Estos fueron conocidos más tarde como los Elfos Verdes de Ossiriand, y Thingol los acogió como a parientes perdidos mucho tiempo atrás.
 

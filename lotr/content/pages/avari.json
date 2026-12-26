@@ -1,0 +1,164 @@
+{
+  "sentence": {
+    "en": "When Oromë called the Elves to Valinor, the Avari refused to go; they stayed in the forests of Middle-earth and were named the Unwilling.",
+    "de": "Als Orome die Elben nach Valinor rief, verweigerten sich die Avari: Sie blieben in den Wäldern Mittelerdes und hießen fortan die Widerstrebenden.",
+    "es": "Cuando Oromë llamó a los Elfos a Valinor, los Avari se negaron a partir: se quedaron en los bosques de la Tierra Media y recibieron el nombre de los Renuentes.",
+    "fr": "Quand Oromë appela les Elfes à Valinor, les Avari refusèrent de partir ; restés dans les forêts de la Terre du Milieu, ils furent nommés les Réfractaires.",
+    "it": "Quando Oromë chiamò gli Elfi a Valinor, gli Avari rifiutarono di partire: rimasero nelle foreste della Terra di Mezzo e furono detti i Riluttanti.",
+    "ja": "オロメがエルフをヴァリノールへ召し出したとき、アヴァリはこれを拒んで中つ国の森にとどまり、「応ぜざる者」と呼ばれるようになった。",
+    "ko": "오로메가 요정들을 발리노르로 불렀을 때 아바리는 이를 거절하고 가운데땅의 숲에 남아 거부한 이들이라 불리게 되었다.",
+    "pt": "Quando Oromë chamou os elfos para Valinor, os Avari recusaram-se a partir: ficaram nas florestas da Terra-média e receberam o nome de Relutantes.",
+    "ru": "Когда Оромэ призвал эльфов в Валинор, авари отказались идти: они остались в лесах Средиземья и получили имя Непожелавшие.",
+    "tr": "Oromë elfleri Valinor'a çağırdığında Avari bu çağrıyı geri çevirdi; Orta Dünya'nın ormanlarında kaldılar ve Gönülsüzler diye anıldılar.",
+    "zh": "欧洛米召唤精灵前往维林诺时，阿瓦瑞拒绝动身；他们留在中洲的森林里，从此被称为“不情愿者”。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Refusing the summons to Valinor",
+        "de": "Weigerung, nach Valinor zu ziehen",
+        "es": "Rechazar la llamada a Valinor",
+        "fr": "Refus de l'appel de Valinor",
+        "it": "Il rifiuto della chiamata a Valinor",
+        "ja": "ヴァリノールへの召し出しを拒んだこと",
+        "ko": "발리노르로 오라는 부름을 거부함",
+        "pt": "Recusa ao chamado para Valinor",
+        "ru": "Отказ от призыва в Валинор",
+        "tr": "Valinor çağrısını reddetmeleri",
+        "zh": "拒绝前往维林诺的召唤"
+      },
+      "wiki": "valinor"
+    },
+    {
+      "label": "race",
+      "wiki": "elves"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Tatyar and Nelyar of Cuiviénen",
+        "de": "Tatyar und Nelyar von Cuiviénen",
+        "es": "Tatyar y Nelyar de Cuiviénen",
+        "fr": "Tatyar et Nelyar de Cuiviénen",
+        "it": "Tatyar e Nelyar di Cuiviénen",
+        "ja": "クイヴィエーネンのタトヤールとネルヤール",
+        "ko": "쿠이비에넨의 타탸르와 넬랴르",
+        "pt": "Tatyar e Nelyar de Cuiviénen",
+        "ru": "Татьяр и нельяр с берегов Куивиэнен",
+        "tr": "Cuiviénen'deki Tatyar ve Nelyar",
+        "zh": "奎维耶能的塔提雅与奈利雅"
+      },
+      "wiki": "cuivienen"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The forests of Middle-earth",
+        "de": "Die Wälder Mittelerdes",
+        "es": "Los bosques de la Tierra Media",
+        "fr": "Les forêts de la Terre du Milieu",
+        "it": "Le foreste della Terra di Mezzo",
+        "ja": "中つ国の森",
+        "ko": "가운데땅의 숲",
+        "pt": "Florestas da Terra-média",
+        "ru": "Леса Средиземья",
+        "tr": "Orta Dünya ormanları",
+        "zh": "中洲的森林"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "The Unwilling, Avamanyar",
+        "de": "Die Widerstrebenden, Avamanyar",
+        "es": "Los Renuentes, Avamanyar",
+        "fr": "Les Réfractaires, Avamanyar",
+        "it": "I Riluttanti, Avamanyar",
+        "ja": "応ぜざる者、アヴァマンヤール",
+        "ko": "거부한 이들, 아바마냐르",
+        "pt": "Os Relutantes, Avamanyar",
+        "ru": "Непожелавшие, аваманьяр",
+        "tr": "Gönülsüzler, Avamanyar",
+        "zh": "不情愿者、阿瓦曼雅"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Oromë finds the Elves at Cuiviénen and invites them to come with him to Valinor",
+        "de": "Orome findet die Elben bei Cuiviénen und lädt sie ein, mit ihm nach Valinor zu kommen",
+        "es": "Oromë encuentra a los Elfos en Cuiviénen y los invita a acompañarlo a Valinor",
+        "fr": "Oromë découvre les Elfes à Cuiviénen et les invite à le suivre à Valinor",
+        "it": "Oromë trova gli Elfi a Cuiviénen e li invita a seguirlo a Valinor",
+        "ja": "オロメがクイヴィエーネンでエルフを見いだし、ともにヴァリノールへ来るよう招く",
+        "ko": "오로메가 쿠이비에넨에서 요정들을 발견하고 함께 발리노르로 가자고 청한다",
+        "pt": "Oromë encontra os elfos em Cuiviénen e os convida a acompanhá-lo até Valinor",
+        "ru": "Оромэ находит эльфов у вод Куивиэнен и зовёт их с собой в Валинор",
+        "tr": "Oromë, Cuiviénen'de elfleri bulur ve onları kendisiyle Valinor'a gelmeye davet eder",
+        "zh": "欧洛米在奎维耶能发现精灵，邀请他们随自己前往维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Half of the second clan, the Tatyar, and part of the third, the Nelyar, refuse and become the Avari",
+        "de": "Die Hälfte des zweiten Stammes (Tatyar) und ein Teil des dritten (Nelyar) weigern sich und werden zu Avari",
+        "es": "La mitad del segundo clan, los Tatyar, y parte del tercero, los Nelyar, rehúsan y pasan a ser los Avari",
+        "fr": "La moitié du deuxième clan (Tatyar) et une partie du troisième (Nelyar) refusent et deviennent les Avari",
+        "it": "Metà del secondo clan, i Tatyar, e parte del terzo, i Nelyar, rifiutano e diventano gli Avari",
+        "ja": "第二の氏族タトヤールの半数と第三の氏族ネルヤールの一部が招きを拒み、アヴァリとなる",
+        "ko": "둘째 무리 타탸르의 절반과 셋째 무리 넬랴르의 일부가 부름을 거부하고 아바리가 된다",
+        "pt": "Metade do segundo clã, os Tatyar, e parte do terceiro, os Nelyar, recusam o convite e tornam-se os Avari",
+        "ru": "Половина второго рода, татьяр, и часть третьего, нельяр, отвечают отказом и становятся авари",
+        "tr": "İkinci boy Tatyar'ın yarısı ile üçüncü boy Nelyar'ın bir kısmı çağrıyı reddeder ve Avari adını alır",
+        "zh": "第二支族塔提雅的半数与第三支族奈利雅的一部分拒绝西行，成为阿瓦瑞"
+      }
+    },
+    {
+      "text": {
+        "en": "The Avari spread gradually throughout the wide lands of Middle-earth",
+        "de": "Die Avari breiten sich nach und nach in den weiten Landen Mittelerdes aus",
+        "es": "Los Avari se extienden poco a poco por las vastas regiones de la Tierra Media",
+        "fr": "Les Avari se dispersent peu à peu à travers les vastes contrées de la Terre du Milieu",
+        "it": "Gli Avari si diffondono a poco a poco nelle vaste contrade della Terra di Mezzo",
+        "ja": "アヴァリが中つ国の広大な地に少しずつ広がっていく",
+        "ko": "아바리가 가운데땅의 드넓은 대지 곳곳으로 서서히 퍼져 나간다",
+        "pt": "Os Avari espalham-se pouco a pouco pelas vastidões da Terra-média",
+        "ru": "Авари постепенно расселяются по обширным землям Средиземья",
+        "tr": "Avari, Orta Dünya'nın engin topraklarına yavaş yavaş yayılır",
+        "zh": "阿瓦瑞逐渐散布到中洲的广袤大地上"
+      }
+    },
+    {
+      "text": {
+        "en": "In the east of Middle-earth, the first Men meet the Avari, who befriend and teach them",
+        "de": "Im Osten Mittelerdes begegnen die ersten Menschen den Avari, die ihre Freunde und Lehrer werden",
+        "es": "En el este de la Tierra Media, los primeros Hombres conocen a los Avari, que se hacen sus amigos y maestros",
+        "fr": "Dans l'est de la Terre du Milieu, les premiers Hommes trouvent chez les Avari des amis et des maîtres",
+        "it": "Nell'est della Terra di Mezzo i primi Uomini incontrano gli Avari, che ne diventano amici e maestri",
+        "ja": "中つ国の東方で、最初の人間がアヴァリに出会い、親しく交わって教えを受ける",
+        "ko": "가운데땅 동부에서 최초의 인간들이 아바리를 만나 우정을 맺고 가르침을 받는다",
+        "pt": "No leste da Terra-média, os primeiros homens encontram os Avari, que se tornam seus amigos e mestres",
+        "ru": "На востоке Средиземья первые люди встречают авари, и те становятся их друзьями и наставниками",
+        "tr": "Orta Dünya'nın doğusunda ilk insanlar Avari'yle karşılaşır; Avari onlarla dost olur, onları eğitir",
+        "zh": "最早的人类在中洲东部遇见阿瓦瑞，阿瓦瑞与他们结友，并传授他们知识"
+      }
+    },
+    {
+      "text": {
+        "en": "Some of the Avari merge with the Nandor and Sindar in Eriador and the Vale of Anduin",
+        "de": "In Eriador und im Tal des Anduin verschmelzen einige der Avari mit den Nandor und Sindar",
+        "es": "Algunos de los Avari se mezclan con los Nandor y los Sindar en Eriador y el Valle del Anduin",
+        "fr": "Une partie des Avari se mêle aux Nandor et aux Sindar en Eriador et dans la Vallée de l'Anduin",
+        "it": "Alcuni degli Avari si fondono con i Nandor e i Sindar nell'Eriador e nella Valle dell'Anduin",
+        "ja": "アヴァリの一部が、エリアドールとアンドゥインの谷間でナンドールやシンダールと混じり合う",
+        "ko": "일부 아바리가 에리아도르와 안두인골짜기에서 난도르와 신다르에 섞여 든다",
+        "pt": "Alguns dos Avari misturam-se aos Nandor e aos Sindar em Eriador e no Vale do Anduin",
+        "ru": "Часть авари смешивается с нандор и синдар в Эриадоре и долине Андуина",
+        "tr": "Avari'nin bir kısmı, Eriador'da ve Anduin Vadisi'nde Nandor ve Sindar'la kaynaşır",
+        "zh": "部分阿瓦瑞在埃利阿多和安都因河谷与南多族、辛达族融合"
+      }
+    }
+  ]
+}

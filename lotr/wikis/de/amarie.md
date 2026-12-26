@@ -1,4 +1,4 @@
-![](amarie/1.jpg)
+![Amarie von den Vanyar vor den Bergen von Aman](amarie/1.jpg)
 
 <53>**Amarie** war eine Vanyar-Elbin aus Valinor in Aman.
 

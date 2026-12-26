@@ -1,4 +1,4 @@
-![](warOfTheLastAlliance/1.jpg)
+![Sauron'un orkları hücum ederken elf safları dimdik duruyor (film)](warOfTheLastAlliance/1.jpg)
 
 > *"Orodruin'in yamaçlarındaki son cengi, Gil-galad'ın öldüğü o cengi gördüm"*
 >> \- Elrond, Ayrıkvadi'de topladığı Divan'a hitaben, Yüzük Kardeşliği
@@ -12,7 +12,7 @@
 
 ## **İlk darbe Sauron'dan**
 
-![](minasMorgul/1.jpg)
+![Minas Morgul'un kapısına giden köprüyü taş heykeller bekliyor (film)](minasMorgul/1.jpg)
 
 #### Minas Ithil'in sonraki günleri, Minas Morgul'a dönüşmüş hâliyle (film)
 

@@ -1,4 +1,4 @@
-![](warOfTheRing/1.jpg)
+![Las huestes de Sauron ante las murallas de Minas Tirith (película)](warOfTheRing/1.jpg)
 
 > *"la gran batalla de nuestro tiempo, en la que muchas cosas habrán de desaparecer."*
 >> \- Palabras de Théoden en el Sagrario, en El retorno del Rey

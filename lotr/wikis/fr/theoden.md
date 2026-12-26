@@ -1,4 +1,4 @@
-![](theoden/1.jpg)
+![Le roi Théoden contemple les plaines du Rohan (film)](theoden/1.jpg)
 
 > *« Un matin sinistre, un jour heureux et un coucher de soleil doré ! »*
 >> \- Théoden, à Merry, sur les Champs du Pelennor, dans Le Retour du Roi

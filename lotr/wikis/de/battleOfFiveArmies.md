@@ -1,4 +1,4 @@
-![](battleOfFiveArmies/1.jpg)
+![Azog schart auf dem Marsch nach Erebor sein Orkheer um sich (Film)](battleOfFiveArmies/1.jpg)
 
 > *„Die Adler kommen!“*
 >> \- Bilbo Beutlin zu den Verteidigern auf dem Rabenberg, in „Der Hobbit“

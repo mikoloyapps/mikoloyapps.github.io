@@ -1,4 +1,4 @@
-![](khamul/1.jpg)
+![Khamûl a caballo, espada en mano, ante una fortaleza con antorchas bajo la luna](khamul/1.jpg)
 
 > *"Comarca... Bolsón..."*
 >> \- Khamûl, al granjero Maggot (película)

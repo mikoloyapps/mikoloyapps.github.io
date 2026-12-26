@@ -1,4 +1,4 @@
-![](merry/1.jpg)
+![Merry con l'elmo di Rohan, il manto elfico e la spilla a foglia (film)](merry/1.jpg)
 
 > *"Non voglio separarmi da voi in questo modo, Re Théoden."*
 >> \- Merry, a Re Théoden a Dunclivo, ne Il ritorno del re
@@ -82,7 +82,7 @@
 
 <53>Merry sposò Estella Bolger, sorella di Fredegario, e divenne Padrone della Terra di Buck nell'anno 1432 del calendario della Contea, tredici anni dopo la guerra. Si fece anche studioso. Scrisse l'Erbario della Contea, che narra la storia dell'erba pipa, proprio l'argomento che un tempo aveva cominciato a esporre a Théoden, e studiò i calendari e la parentela fra le antiche parole della Contea e la lingua di Rohan. Ogni anno, il 2 novembre, nella Terra di Buck si suonava il suo corno al tramonto, e seguivano falò e banchetti.
 
-![](gondor/1.jpg)
+![Le mura e le torri bianche di Minas Tirith sopra i Campi del Pelennor (film)](gondor/1.jpg)
 
 #### Minas Tirith, dove Merry e Pipino trovarono l'ultimo riposo
 

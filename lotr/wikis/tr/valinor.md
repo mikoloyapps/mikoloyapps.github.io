@@ -1,4 +1,4 @@
-![](valinor/1.jpg)
+![Altın kubbeli bir limanın önünde beyaz bir elf gemisi](valinor/1.jpg)
 
 > *"Beyaz kıyılar ve ötesinde, hızla doğan güneşin altında uzak, yeşil bir ülke."*
 >> \- Gandalf, Minas Tirith'te Pippin'e, Kralın Dönüşü (film)
@@ -10,7 +10,7 @@
 # Coğrafya
 ---
 
-![](valinor/2.jpg)
+![Bulutların üzerinde Valinor'un dorukları](valinor/2.jpg)
 
 #### Bulutların üzerinde Valinor'un dorukları
 

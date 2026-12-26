@@ -1,0 +1,231 @@
+{
+  "sentence": {
+    "en": "The Evenstar is Arwen's white jewel: the films hang it on Aragorn as a pledge of love, but in the book she gives it to Frodo, who cannot heal from the war.",
+    "de": "Der Abendstern ist Arwens weißes Juwel: In den Filmen trägt ihn Aragorn als Liebespfand, im Buch aber schenkt sie ihn Frodo, der vom Krieg nicht mehr genesen kann.",
+    "es": "La Estrella de la Tarde es la joya blanca de Arwen: en las películas la lleva Aragorn como prenda de amor, pero en el libro ella se la da a Frodo, que no logra sanar de la guerra.",
+    "fr": "L'Étoile du Soir est le joyau blanc d'Arwen : les films en font un gage d'amour au cou d'Aragorn, mais dans le livre, elle l'offre à Frodon, qui ne peut guérir de la guerre.",
+    "it": "La Stella del Vespro è il gioiello bianco di Arwen: nei film Aragorn lo porta al collo come pegno d'amore, ma nel libro lei lo dona a Frodo, che non riesce a guarire dalla guerra.",
+    "ja": "夕星はアルウェンの白い宝石。映画では愛の誓いとしてアラゴルンの胸を飾るが、原作のアルウェンはこれを、戦いの傷が癒えぬフロドに贈る。",
+    "ko": "저녁별은 아르웬의 흰 보석으로, 영화에서는 사랑의 징표로 아라고른의 목에 걸리지만 책에서는 아르웬이 전쟁의 상처가 낫지 않는 프로도에게 준다.",
+    "pt": "A Estrela Vespertina é a joia branca de Arwen: os filmes a põem no pescoço de Aragorn como penhor de amor, mas no livro ela a entrega a Frodo, que não consegue se curar da guerra.",
+    "ru": "Вечерняя Звезда — белый самоцвет Арвен: в фильмах его как залог любви носит Арагорн, а в книге она дарит его Фродо, который не может исцелиться после войны.",
+    "tr": "Akşamyıldızı, Arwen'in ak mücevheridir: Filmlerde bir aşk nişanesi olarak Aragorn'un boynunda asılıdır, kitapta ise Arwen onu savaşın yaralarını saramayan Frodo'ya verir.",
+    "zh": "暮星是阿尔玟的白宝石：电影让阿拉贡戴上它，作为爱的信物；而在书中，她把它送给了无法从战争创伤中痊愈的弗罗多。"
+  },
+  "facts": [
+    {
+      "label": "bearers",
+      "text": {
+        "en": "Arwen, then Frodo; Aragorn in the films",
+        "de": "Arwen, dann Frodo; im Film Aragorn",
+        "es": "Arwen, luego Frodo; en el cine, Aragorn",
+        "fr": "Arwen, puis Frodon ; Aragorn (films)",
+        "it": "Arwen, poi Frodo; nei film Aragorn",
+        "ja": "アルウェン→フロド（映画はアラゴルン）",
+        "ko": "아르웬 다음 프로도, 영화는 아라고른",
+        "pt": "Arwen, depois Frodo; Aragorn nos filmes",
+        "ru": "Арвен, затем Фродо; в фильмах — Арагорн",
+        "tr": "Arwen, sonra Frodo; filmlerde Aragorn",
+        "zh": "阿尔玟，后为弗罗多；电影中为阿拉贡"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Takes its name from Arwen Undómiel",
+        "de": "Nach Arwen Undómiel benannt",
+        "es": "Toma su nombre de Arwen Undómiel",
+        "fr": "Tire son nom d'Arwen Undómiel",
+        "it": "Prende nome da Arwen Undómiel",
+        "ja": "アルウェン・ウンドミエルにちなむ名",
+        "ko": "아르웬 운도미엘의 이름에서 유래",
+        "pt": "Seu nome vem de Arwen Undómiel",
+        "ru": "Названа в честь Арвен Ундомиэль",
+        "tr": "Adını Arwen Undómiel'den alır",
+        "zh": "得名于阿尔玟·乌多米尔"
+      },
+      "wiki": "arwen"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "None that Tolkien ever names",
+        "de": "Keine, die Tolkien je nennt",
+        "es": "Ninguno que Tolkien mencione",
+        "fr": "Aucun que Tolkien ait jamais nommé",
+        "it": "Nessuno mai menzionato da Tolkien",
+        "ja": "トールキンは何も語っていない",
+        "ko": "톨킨이 언급한 능력은 없음",
+        "pt": "Nenhum que Tolkien mencione",
+        "ru": "Толкин никаких не называет",
+        "tr": "Tolkien'in andığı hiçbir gücü yok",
+        "zh": "托尔金从未提及任何力量"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Shatters in the extended third film",
+        "de": "Zerbricht im dritten Film (Langfassung)",
+        "es": "Se quiebra en la 3.ª película extendida",
+        "fr": "Se brise (3e film, version longue)",
+        "it": "In pezzi nel terzo film, versione estesa",
+        "ja": "映画第三部エクステンデッド版で砕ける",
+        "ko": "영화 3편 확장판에서 산산조각 남",
+        "pt": "Estilhaça-se no terceiro filme estendido",
+        "ru": "Разбита в расширенной версии 3-го фильма",
+        "tr": "Uzatılmış üçüncü filmde parçalanır",
+        "zh": "在第三部电影加长版中碎裂"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 241",
+      "text": {
+        "en": "Arwen, later called the Evenstar of her people, is born to Elrond and Celebrían",
+        "de": "Arwen, später der Abendstern ihres Volkes genannt, wird als Tochter von Elrond und Celebrían geboren",
+        "es": "Nace Arwen, hija de Elrond y Celebrían, llamada más tarde la Estrella de la Tarde de su pueblo",
+        "fr": "Arwen, que son peuple nommera l'Étoile du Soir, naît d'Elrond et de Celebrían",
+        "it": "Da Elrond e Celebrían nasce Arwen, poi chiamata Stella del Vespro del suo popolo",
+        "ja": "のちに民の夕星と呼ばれるアルウェンが、エルロンドとケレブリアンの間に生まれる",
+        "ko": "훗날 자기 백성의 저녁별이라 불릴 아르웬이 엘론드와 켈레브리안의 딸로 태어난다",
+        "pt": "Nasce Arwen, filha de Elrond e Celebrían, mais tarde chamada a Estrela Vespertina de seu povo",
+        "ru": "У Элронда и Келебриан рождается Арвен, которую позже назовут Вечерней Звездой её народа",
+        "tr": "Sonradan halkının Akşamyıldızı diye anılacak olan Arwen, Elrond ile Celebrían'ın kızı olarak doğar",
+        "zh": "埃尔隆德与凯勒布莉安之女阿尔玟出生，她日后被称为族人的暮星"
+      }
+    },
+    {
+      "when": "TA 2951",
+      "text": {
+        "en": "Aragorn first sees Arwen under the trees and thinks he has strayed into a dream of Lúthien",
+        "de": "Aragorn sieht Arwen zum ersten Mal unter den Bäumen und glaubt sich in einen Traum von Lúthien verirrt",
+        "es": "Aragorn ve por primera vez a Arwen bajo los árboles y cree haberse extraviado en un sueño de Lúthien",
+        "fr": "Aragorn voit Arwen pour la première fois sous les arbres et croit s'être égaré dans un rêve de Lúthien",
+        "it": "Aragorn vede per la prima volta Arwen sotto gli alberi e crede di essersi smarrito in un sogno di Lúthien",
+        "ja": "アラゴルンが木々の下でアルウェンを初めて目にし、ルーシエンの夢に迷い込んだかと思う",
+        "ko": "아라고른이 나무 아래에서 아르웬을 처음 보고 루시엔의 꿈속에 들어온 줄로 여긴다",
+        "pt": "Aragorn vê Arwen pela primeira vez sob as árvores e julga ter-se perdido num sonho com Lúthien",
+        "ru": "Арагорн впервые видит Арвен среди деревьев и думает, что забрёл в сон о Лутиэн",
+        "tr": "Aragorn Arwen'i ilk kez ağaçların altında görür ve bir Lúthien düşüne daldığını sanır",
+        "zh": "阿拉贡在树下初见阿尔玟，以为自己误入了有露西恩的梦境"
+      }
+    },
+    {
+      "when": "TA 2980",
+      "text": {
+        "en": "Arwen and Aragorn pledge themselves to each other on the hill of Cerin Amroth in Lothlórien",
+        "de": "Arwen und Aragorn geloben einander auf dem Hügel Cerin Amroth in Lothlórien die Treue",
+        "es": "Arwen y Aragorn se prometen en la colina de Cerin Amroth, en Lothlórien",
+        "fr": "Arwen et Aragorn se promettent l'un à l'autre sur la colline de Cerin Amroth, en Lothlórien",
+        "it": "Arwen e Aragorn si promettono l'uno all'altra sul colle di Cerin Amroth, a Lothlórien",
+        "ja": "ロスロリアンのケリン・アムロスの丘で、アルウェンとアラゴルンが互いに愛を誓い合う",
+        "ko": "아르웬과 아라고른이 로스로리엔의 케린 암로스 언덕에서 서로 사랑을 맹세한다",
+        "pt": "Arwen e Aragorn se prometem um ao outro na colina de Cerin Amroth, em Lothlórien",
+        "ru": "Арвен и Арагорн обручаются на холме Керин Амрот в Лотлориэне",
+        "tr": "Arwen ile Aragorn, Lothlórien'deki Cerin Amroth tepesinde birbirlerine söz verir",
+        "zh": "阿尔玟与阿拉贡在洛丝罗瑞恩的凯林阿姆洛斯山丘上互许终身"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Arwen hangs her white gem round Frodo's neck by the fountain in Minas Tirith",
+        "de": "Am Brunnen in Minas Tirith hängt Arwen Frodo ihren weißen Edelstein um den Hals",
+        "es": "Arwen cuelga su gema blanca del cuello de Frodo junto a la fuente de Minas Tirith",
+        "fr": "Arwen passe sa gemme blanche au cou de Frodon près de la fontaine, à Minas Tirith",
+        "it": "Arwen mette al collo di Frodo la sua gemma bianca presso la fontana di Minas Tirith",
+        "ja": "アルウェンがミナス・ティリスの噴水のそばで、自分の白い宝石をフロドの首にかける",
+        "ko": "아르웬이 미나스 티리스의 분수 곁에서 자신의 흰 보석을 프로도의 목에 걸어 준다",
+        "pt": "Arwen põe sua gema branca no pescoço de Frodo, junto à fonte em Minas Tirith",
+        "ru": "У фонтана в Минас Тирите Арвен надевает на шею Фродо свой белый самоцвет",
+        "tr": "Arwen, Minas Tirith'teki çeşmenin başında ak mücevherini Frodo'nun boynuna takar",
+        "zh": "在米那斯提力斯的喷泉旁，阿尔玟将自己的白宝石挂在弗罗多颈间"
+      }
+    },
+    {
+      "when": "TA 3020",
+      "text": {
+        "en": "Farmer Cotton finds Frodo half dreaming in bed with the white gem clenched in his hand",
+        "de": "Bauer Hüttinger findet Frodo halb träumend im Bett, den weißen Edelstein mit der Hand umklammert",
+        "es": "El granjero Coto encuentra a Frodo en cama, medio en sueños, con la gema blanca apretada en la mano",
+        "fr": "Le père Chaumine trouve Frodon au lit, à demi rêvant, la gemme blanche serrée dans la main",
+        "it": "Il fattore Cotton trova Frodo a letto, quasi in sogno, con la gemma bianca stretta nella mano",
+        "ja": "寝床で白い宝石を握りしめ、夢うつつでいるフロドを、お百姓のコトンが見つける",
+        "ko": "초막골네 농부가 흰 보석을 손에 꼭 쥔 채 침대에서 비몽사몽인 프로도를 발견한다",
+        "pt": "O Fazendeiro Villa encontra Frodo na cama, meio em sonho, com a gema branca apertada na mão",
+        "ru": "Фермер Коттон застаёт Фродо в постели в полузабытьи, с белым самоцветом, зажатым в руке",
+        "tr": "Çiftçi Cotton, Frodo'yu yatağında yarı düşte, ak mücevheri avucunda sımsıkı tutarken bulur",
+        "zh": "农夫科顿发现弗罗多半梦半醒地躺在床上，手里紧攥着那颗白宝石"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Frodo sails from the Grey Havens to the Undying Lands in Arwen's place",
+        "de": "Frodo segelt an Arwens Stelle von den Grauen Anfurten zu den Unsterblichen Landen",
+        "es": "Frodo zarpa de los Puertos Grises hacia las Tierras Imperecederas en lugar de Arwen",
+        "fr": "Frodon s'embarque aux Havres Gris pour les Terres Immortelles à la place d'Arwen",
+        "it": "Frodo salpa dai Porti Grigi verso le Terre Imperiture al posto di Arwen",
+        "ja": "フロドがアルウェンの代わりに、灰色港から不死の国へ船出する",
+        "ko": "프로도가 아르웬을 대신해 회색항구에서 배를 타고 불사의 땅으로 떠난다",
+        "pt": "Frodo zarpa dos Portos Cinzentos para as Terras Imortais no lugar de Arwen",
+        "ru": "Фродо отплывает из Серых Гаваней в Бессмертные земли вместо Арвен",
+        "tr": "Frodo, Arwen'in yerine Gri Limanlar'dan Ölümsüz Topraklar'a yelken açar",
+        "zh": "弗罗多代替阿尔玟，从灰港启航前往不死之地"
+      }
+    },
+    {
+      "when": "FO 121",
+      "text": {
+        "en": "Arwen lies down to die on Cerin Amroth after the death of Aragorn",
+        "de": "Nach Aragorns Tod legt sich Arwen auf Cerin Amroth zum Sterben nieder",
+        "es": "Arwen se tiende a morir en Cerin Amroth tras la muerte de Aragorn",
+        "fr": "Après la mort d'Aragorn, Arwen s'étend sur Cerin Amroth pour y mourir",
+        "it": "Dopo la morte di Aragorn, Arwen si distende a morire su Cerin Amroth",
+        "ja": "アラゴルンの死後、アルウェンがケリン・アムロスに身を横たえて死を迎える",
+        "ko": "아라고른이 죽은 뒤 아르웬이 케린 암로스에 몸을 누이고 숨을 거둔다",
+        "pt": "Após a morte de Aragorn, Arwen se deita para morrer em Cerin Amroth",
+        "ru": "После смерти Арагорна Арвен ложится умирать на холме Керин Амрот",
+        "tr": "Aragorn'un ölümünden sonra Arwen, Cerin Amroth'ta ölüme yatar",
+        "zh": "阿拉贡死后，阿尔玟在凯林阿姆洛斯躺下，静待死亡"
+      }
+    },
+    {
+      "when": "2001",
+      "text": {
+        "en": "In the first film Arwen gives her pendant to Aragorn on a bridge in Rivendell",
+        "de": "Im ersten Film schenkt Arwen Aragorn auf einer Brücke in Bruchtal ihren Anhänger",
+        "es": "En la primera película, Arwen entrega su colgante a Aragorn en un puente de Rivendel",
+        "fr": "Dans le premier film, Arwen donne son pendentif à Aragorn sur un pont de Fondcombe",
+        "it": "Nel primo film Arwen dona il suo ciondolo ad Aragorn su un ponte di Gran Burrone",
+        "ja": "映画第一部で、アルウェンが裂け谷の橋の上でアラゴルンにペンダントを贈る",
+        "ko": "영화 1편에서 아르웬이 깊은골의 다리 위에서 아라고른에게 펜던트를 준다",
+        "pt": "No primeiro filme, Arwen dá seu pingente a Aragorn numa ponte em Valfenda",
+        "ru": "В первом фильме Арвен дарит свой кулон Арагорну на мосту в Ривенделле",
+        "tr": "İlk filmde Arwen, Ayrıkvadi'deki bir köprüde kolyesini Aragorn'a verir",
+        "zh": "在第一部电影中，阿尔玟于幽谷的一座桥上将吊坠赠予阿拉贡"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "arwen",
+      "occasion": {
+        "en": "to Frodo, beside the fountain in Minas Tirith, giving him her white gem",
+        "de": "zu Frodo am Brunnen in Minas Tirith, als sie ihm ihren weißen Edelstein gibt",
+        "es": "a Frodo, junto a la fuente de Minas Tirith, al darle su gema blanca",
+        "fr": "à Frodon, près de la fontaine de Minas Tirith, en lui donnant sa gemme blanche",
+        "it": "a Frodo, presso la fontana di Minas Tirith, donandogli la sua gemma bianca",
+        "ja": "ミナス・ティリスの噴水のそばで、白い宝石を贈りながらフロドに",
+        "ko": "미나스 티리스의 분수 곁에서 프로도에게 흰 보석을 주며",
+        "pt": "a Frodo, junto à fonte em Minas Tirith, ao lhe dar sua gema branca",
+        "ru": "обращаясь к Фродо у фонтана в Минас Тирите и даря ему свой белый самоцвет",
+        "tr": "Frodo'ya, Minas Tirith'teki çeşmenin başında ak mücevherini verirken",
+        "zh": "在米那斯提力斯的喷泉旁，赠予弗罗多白宝石时对他"
+      }
+    }
+  ]
+}

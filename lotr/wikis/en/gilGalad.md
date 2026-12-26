@@ -1,4 +1,4 @@
-![](gilGalad/1.jpg)
+![High King Gil-galad in golden robes with his spear Aeglos (series)](gilGalad/1.jpg)
 
 <53>**Gil-galad**, born Artanáro, was a Ñoldorin Elf and son to Orodreth. He was the last High King of the Ñoldor in Middle-earth, and bore many titles, including High King of the Elves of the West, King of the Eldar, King of Lindon, Lord of the High Elves, and the Lord of Eriador.
 

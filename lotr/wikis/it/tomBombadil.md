@@ -1,4 +1,4 @@
-![](tomBombadil/1.jpg)
+![Tom Bombadil nelle terre aride del Rhûn (serie)](tomBombadil/1.jpg)
 
 > *"Tom ricorda la prima goccia di pioggia e la prima ghianda."*
 >> \- Tom Bombadil, a Frodo e ai suoi amici nella propria casa, in La Compagnia dell'Anello
@@ -73,7 +73,7 @@
 
 ## **Cappello, barba e stivali gialli**
 
-![](tomBombadil/7.jpg)
+![Baccador tira Tom Bombadil in acqua per la barba](tomBombadil/7.jpg)
 
 #### Tom con la giacca azzurra e gli stivali gialli
 

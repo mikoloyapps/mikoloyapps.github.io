@@ -1,0 +1,248 @@
+{
+  "sentence": {
+    "en": "Pippin, the youngest of the Nine Walkers, steals a look into a seeing-stone and misleads Sauron, then saves Faramir from the fire and kills a troll at the Black Gate.",
+    "de": "Pippin, der jüngste der Neun Wanderer, blickt heimlich in einen Sehenden Stein und führt Sauron in die Irre, rettet dann Faramir vor dem Feuer und tötet vor dem Schwarzen Tor einen Troll.",
+    "es": "Pippin, el más joven de los Nueve Caminantes, mira a hurtadillas en una piedra vidente y despista a Sauron; después salva a Faramir del fuego y mata a un troll ante la Puerta Negra.",
+    "fr": "Pippin, benjamin des Neuf Marcheurs, jette un regard furtif dans une pierre de vision et induit Sauron en erreur, puis arrache Faramir aux flammes et tue un Troll devant la Porte Noire.",
+    "it": "Pipino, il più giovane dei Nove Viandanti, sbircia di nascosto in una pietra veggente e trae in inganno Sauron, poi salva Faramir dal fuoco e uccide un Troll al Cancello Nero.",
+    "ja": "九人の徒歩の者のうち最年少のピピンは、見る石を盗み見てサウロンを惑わせ、のちにファラミアを火から救い、黒門でトロルを倒す。",
+    "ko": "아홉 도보자 가운데 가장 어린 피핀은 천리안의 돌을 몰래 들여다보아 사우론을 오판하게 만들고, 뒤이어 파라미르를 불길에서 구하고 암흑의 성문에서 트롤을 쓰러뜨린다.",
+    "pt": "Pippin, o mais jovem dos Nove Andantes, espia às escondidas uma pedra vidente e induz Sauron ao erro; depois, salva Faramir do fogo e mata um troll no Portão Negro.",
+    "ru": "Пиппин, самый юный из Девяти Путников, тайком заглядывает в видящий камень и вводит Саурона в заблуждение, а потом спасает Фарамира из огня и убивает тролля у Чёрных врат.",
+    "tr": "Dokuz Yaya'nın en genci Pippin, bir görü taşına gizlice bakıp Sauron'u yanıltır; sonra Faramir'i ateşten kurtarır ve Kara Kapı'da bir trol öldürür.",
+    "zh": "皮平是九行者中最年轻的一个，他偷看真知晶石，误导了索隆，后来又从火中救下法拉米尔，并在黑门前杀死一个食人妖。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Hobbit of the Took clan",
+        "de": "Hobbit aus der Sippe der Tuks",
+        "es": "Hobbit del clan Tuk",
+        "fr": "Hobbit du clan des Touque",
+        "it": "Hobbit della famiglia Tuc",
+        "ja": "トゥック一族のホビット",
+        "ko": "툭 집안의 호빗",
+        "pt": "Hobbit do clã Tûk",
+        "ru": "Хоббит из рода Туков",
+        "tr": "Took sülalesinden hobbit",
+        "zh": "霍比特人，图克家族"
+      },
+      "wiki": "hobbits"
+    },
+    {
+      "label": "friend",
+      "text": {
+        "en": "Merry, his first cousin",
+        "de": "Merry, sein Vetter ersten Grades",
+        "es": "Merry, su primo hermano",
+        "fr": "Merry, son cousin germain",
+        "it": "Merry, suo cugino di primo grado",
+        "ja": "いとこのメリー",
+        "ko": "고종사촌 메리",
+        "pt": "Merry, seu primo-irmão",
+        "ru": "Мерри, его двоюродный брат",
+        "tr": "Merry, halasının oğlu",
+        "zh": "表兄梅里"
+      },
+      "wiki": "merry"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Thain of the Shire",
+        "de": "Thain des Auenlands",
+        "es": "Thain de la Comarca",
+        "fr": "Thain de la Comté",
+        "it": "Conte della Contea",
+        "ja": "ホビット庄のセイン",
+        "ko": "샤이어의 사인",
+        "pt": "Thain do Condado",
+        "ru": "Тан Шира",
+        "tr": "Shire Thain'i",
+        "zh": "夏尔长官"
+      },
+      "wiki": "theShire"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Diamond of Long Cleeve",
+        "de": "Diamond von Langcleeve",
+        "es": "Diamante de Cañada Larga",
+        "fr": "Diamond de Long Cleeve",
+        "it": "Diamante di Lungo Clivo",
+        "ja": "ロング・クリーヴのダイヤモンド",
+        "ko": "긴벼랑의 다이아몬드",
+        "pt": "Diamantina de Frincha Longa",
+        "ru": "Даймонд из Лонг-Клива",
+        "tr": "Long Cleeveli Diamond",
+        "zh": "长崖的黛蒙德"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Billy Boyd",
+        "de": "Billy Boyd",
+        "es": "Billy Boyd",
+        "fr": "Billy Boyd",
+        "it": "Billy Boyd",
+        "ja": "ビリー・ボイド",
+        "ko": "빌리 보이드",
+        "pt": "Billy Boyd",
+        "ru": "Билли Бойд",
+        "tr": "Billy Boyd",
+        "zh": "比利·博伊德"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Pippin leaves the Shire with Frodo, already knowing that his friend carries the Ring",
+        "de": "Pippin verlässt mit Frodo das Auenland und weiß bereits, dass sein Freund den Ring trägt",
+        "es": "Pippin deja la Comarca con Frodo, sabiendo ya que su amigo lleva el Anillo",
+        "fr": "Pippin quitte la Comté avec Frodon, sachant déjà que son ami porte l'Anneau",
+        "it": "Pipino lascia la Contea con Frodo e sa già che l'amico porta con sé l'Anello",
+        "ja": "ピピンがフロドとともにホビット庄を発つが、友が指輪を持つことはすでに知っている",
+        "ko": "프로도가 반지를 지닌 것을 이미 아는 피핀이 친구와 함께 샤이어를 떠난다",
+        "pt": "Pippin deixa o Condado com Frodo, já sabendo que o amigo carrega o Anel",
+        "ru": "Пиппин покидает Шир вместе с Фродо, уже зная, что его друг несёт Кольцо",
+        "tr": "Dostunun Yüzük'ü taşıdığını çoktan öğrenmiş olan Pippin, Frodo'yla birlikte Shire'dan ayrılır",
+        "zh": "皮平随弗罗多离开夏尔，此时他已知道好友身怀魔戒"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Boromir falls defending Merry and Pippin, and Orcs drag the two hobbits across Rohan",
+        "de": "Boromir fällt, als er Merry und Pippin verteidigt, und Orks verschleppen die beiden Hobbits quer durch Rohan",
+        "es": "Boromir cae defendiendo a Merry y a Pippin, y los orcos arrastran a los dos hobbits a través de Rohan",
+        "fr": "Boromir tombe en défendant Merry et Pippin, et des Orques entraînent les deux Hobbits à travers le Rohan",
+        "it": "Boromir cade difendendo Merry e Pipino, e gli Orchi trascinano i due Hobbit attraverso Rohan",
+        "ja": "ボロミアがメリーとピピンを守って倒れ、オークが二人のホビットを引き立ててローハンを横切る",
+        "ko": "보로미르가 메리와 피핀을 지키다 쓰러지고, 오르크가 두 호빗을 끌고 로한을 가로지른다",
+        "pt": "Boromir tomba defendendo Merry e Pippin, e orcs arrastam os dois hobbits através de Rohan",
+        "ru": "Боромир гибнет, защищая Мерри и Пиппина, и орки тащат обоих хоббитов через Рохан",
+        "tr": "Boromir, Merry ile Pippin'i savunurken can verir; orklar iki hobbiti Rohan boyunca sürükler",
+        "zh": "波洛米尔为保护梅里和皮平而战死，奥克押着两个霍比特人穿越洛汗"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin looks into the palantír of Orthanc, and Sauron takes him for the halfling he is hunting",
+        "de": "Pippin blickt in den Palantír von Orthanc, und Sauron hält ihn für den Halbling, den er jagt",
+        "es": "Pippin mira en el palantír de Orthanc y Sauron lo toma por el mediano al que persigue",
+        "fr": "Pippin regarde dans le palantír d'Orthanc, et Sauron le prend pour le Semi-homme qu'il traque",
+        "it": "Pipino guarda nel palantír di Orthanc e Sauron lo scambia per il Mezzuomo a cui dà la caccia",
+        "ja": "ピピンがオルサンクのパランティーアをのぞき、サウロンは彼を自分の追う小さい人だと思いこむ",
+        "ko": "피핀이 오르상크의 팔란티르를 들여다보고, 사우론은 그를 자신이 찾던 반인족으로 착각한다",
+        "pt": "Pippin olha na palantír de Orthanc, e Sauron o toma pelo Pequeno que está caçando",
+        "ru": "Пиппин смотрит в палантир Ортханка, и Саурон принимает его за полурослика, которого разыскивает",
+        "tr": "Pippin, Orthanc'ın palantírine bakar; Sauron onu peşinde olduğu buçukluk sanır",
+        "zh": "皮平窥看欧尔桑克的帕蓝提尔，索隆误以为他就是自己搜寻的那个半身人"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin lays his sword at Denethor's feet and enters the service of Gondor",
+        "de": "Pippin legt Denethor sein Schwert zu Füßen und tritt in den Dienst Gondors",
+        "es": "Pippin deposita su espada a los pies de Denethor y entra al servicio de Gondor",
+        "fr": "Pippin dépose son épée aux pieds de Denethor et entre au service du Gondor",
+        "it": "Pipino depone la spada ai piedi di Denethor ed entra al servizio di Gondor",
+        "ja": "ピピンがデネソールの足もとに剣を置き、ゴンドールに仕える身となる",
+        "ko": "피핀이 데네소르의 발치에 칼을 내려놓고 곤도르를 섬기게 된다",
+        "pt": "Pippin depõe a espada aos pés de Denethor e entra a serviço de Gondor",
+        "ru": "Пиппин кладёт свой меч к ногам Денетора и поступает на службу Гондору",
+        "tr": "Pippin, kılıcını Denethor'un ayaklarının dibine bırakır ve Gondor'un hizmetine girer",
+        "zh": "皮平将剑献于德内梭尔脚前，宣誓为刚铎效力"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin fetches Gandalf through the burning city and so saves Faramir from the pyre",
+        "de": "Pippin holt Gandalf durch die brennende Stadt herbei und rettet so Faramir vor dem Scheiterhaufen",
+        "es": "Pippin corre en busca de Gandalf por la ciudad en llamas y así salva a Faramir de la pira",
+        "fr": "Pippin traverse la cité en flammes pour aller chercher Gandalf, et sauve ainsi Faramir du bûcher",
+        "it": "Pipino corre a chiamare Gandalf attraverso la città in fiamme e salva così Faramir dal rogo",
+        "ja": "ピピンが燃えさかる都を抜けてガンダルフを呼びに行き、ファラミアを火葬の薪から救う",
+        "ko": "피핀이 불타는 도성을 뚫고 간달프를 데려와 파라미르를 장작더미에서 구한다",
+        "pt": "Pippin atravessa a cidade em chamas para buscar Gandalf e assim salva Faramir da pira",
+        "ru": "Пиппин приводит Гэндальфа через горящий город и тем спасает Фарамира от костра",
+        "tr": "Pippin yanan şehri aşıp Gandalf'ı getirir ve böylece Faramir'i ateşte yanmaktan kurtarır",
+        "zh": "皮平穿过燃烧的城市找来甘道夫，使法拉米尔免于葬身火葬堆"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin kills a troll-chief before the Black Gate and saves the guardsman Beregond",
+        "de": "Pippin tötet vor dem Schwarzen Tor einen Trollhäuptling und rettet den Wachsoldaten Beregond",
+        "es": "Pippin mata a un jefe troll ante la Puerta Negra y salva al guardia Beregond",
+        "fr": "Pippin tue un chef troll devant la Porte Noire et sauve le garde Beregond",
+        "it": "Pipino uccide un capo dei Troll davanti al Cancello Nero e salva la guardia Beregond",
+        "ja": "ピピンが黒門の前でトロルの首領を討ち、近衛兵ベレゴンドの命を救う",
+        "ko": "피핀이 암흑의 성문 앞에서 트롤 대장을 죽이고 경비병 베레곤드를 구한다",
+        "pt": "Pippin mata um chefe troll diante do Portão Negro e salva o guarda Beregond",
+        "ru": "Пиппин убивает вожака троллей у Чёрных врат и спасает стражника Берегонда",
+        "tr": "Pippin, Kara Kapı'nın önünde bir trol reisini öldürür ve muhafız Beregond'u kurtarır",
+        "zh": "皮平在黑门前杀死一个食人妖头领，救下卫士贝瑞刚德"
+      }
+    },
+    {
+      "when": "FO 13",
+      "text": {
+        "en": "Pippin becomes Thain of the Shire, and King Aragorn makes him a counsellor of the North-kingdom",
+        "de": "Pippin wird Thain des Auenlands, und König Aragorn ernennt ihn zum Ratgeber des Nördlichen Königreichs",
+        "es": "Pippin se convierte en Thain de la Comarca, y el rey Aragorn lo nombra consejero del Reino del Norte",
+        "fr": "Pippin devient Thain de la Comté, et le roi Aragorn le nomme conseiller du Royaume du Nord",
+        "it": "Pipino diventa Conte della Contea e Re Aragorn lo nomina consigliere del Regno del Nord",
+        "ja": "ピピンがホビット庄のセインとなり、アラゴルン王から北方王国の顧問官に任じられる",
+        "ko": "피핀이 샤이어의 사인이 되고, 아라고른 왕은 그를 북왕국의 고문으로 삼는다",
+        "pt": "Pippin torna-se Thain do Condado, e o Rei Aragorn o nomeia conselheiro do Reino do Norte",
+        "ru": "Пиппин становится Таном Шира, и король Арагорн назначает его советником Северного королевства",
+        "tr": "Pippin Shire Thain'i olur; Kral Aragorn onu Kuzey Krallığı'nın danışmanları arasına alır",
+        "zh": "皮平成为夏尔长官，阿拉贡王任命他为北方王国的顾问"
+      }
+    },
+    {
+      "when": "FO 63",
+      "text": {
+        "en": "Pippin hands on his office and rides south with Merry, never to return to the Shire",
+        "de": "Pippin übergibt sein Amt, reitet mit Merry nach Süden und kehrt nie mehr ins Auenland zurück",
+        "es": "Pippin cede su cargo y cabalga hacia el sur con Merry, para no regresar jamás a la Comarca",
+        "fr": "Pippin transmet sa charge et part à cheval vers le sud avec Merry, sans jamais revenir dans la Comté",
+        "it": "Pipino cede la carica e cavalca verso sud con Merry, per non tornare mai più nella Contea",
+        "ja": "ピピンが職を譲り、メリーとともに南へ馬を進め、二度とホビット庄に戻らない",
+        "ko": "피핀이 직위를 물려주고 메리와 함께 말을 타고 남쪽으로 떠나 다시는 샤이어로 돌아오지 않는다",
+        "pt": "Pippin passa o cargo adiante e cavalga para o sul com Merry, para nunca mais voltar ao Condado",
+        "ru": "Пиппин передаёт должность преемнику и уезжает с Мерри на юг, чтобы никогда не вернуться в Шир",
+        "tr": "Pippin görevini devreder ve bir daha Shire'a dönmemek üzere Merry'yle güneye at sürer",
+        "zh": "皮平交卸职务，与梅里一同骑马南下，再也没有回到夏尔"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "pippin",
+      "occasion": {
+        "en": "to Beregond in Minas Tirith, after a Nazgûl has cried out high above the city",
+        "de": "zu Beregond in Minas Tirith, nach dem Schrei eines Nazgûl hoch über der Stadt",
+        "es": "a Beregond en Minas Tirith, tras el grito de un Nazgûl en el cielo de la ciudad",
+        "fr": "à Beregond, à Minas Tirith, après le cri d'un Nazgûl haut au-dessus de la cité",
+        "it": "a Beregond, a Minas Tirith, dopo il grido di un Nazgûl alto sulla città",
+        "ja": "ベレゴンドに、ミナス・ティリスの上空高くナズグルの叫びが響いたあとで",
+        "ko": "나즈굴이 도성 상공에서 울부짖은 뒤, 미나스 티리스에서 베레곤드에게",
+        "pt": "a Beregond, em Minas Tirith, após o grito de um Nazgûl muito acima da cidade",
+        "ru": "Берегонду в Минас Тирите, после крика назгула высоко над городом",
+        "tr": "Beregond'a, Minas Tirith'te, şehrin göklerinde bir Nazgûl haykırdıktan sonra",
+        "zh": "对贝瑞刚德，于米那斯提力斯，一声那兹古尔的尖啸划过高空之后"
+      }
+    }
+  ]
+}

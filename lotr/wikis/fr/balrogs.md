@@ -1,4 +1,4 @@
-![](moria/4.jpg)
+![Le Fléau de Durin, Balrog de la Moria, rugit dans le feu et la fumée (série)](moria/4.jpg)
 
 > *« Je suis un serviteur du Feu Secret, qui détient la flamme d'Anor. »*
 >> \- Gandalf, au Balrog sur le Pont de Khazad-dûm, dans La Communauté de l'Anneau
@@ -85,7 +85,7 @@
 # Dans les films
 ---
 
-![](durinsBane/1.jpg)
+![Le roi Durin III affronte le Balrog dans les profondeurs de Khazad-dûm (série)](durinsBane/1.jpg)
 
 #### Le Balrog cornu surgit des flammes (film)
 

@@ -1,4 +1,4 @@
-![](aragorn/9.jpg)
+![Aragorn, Legolas y Gimli ante una hueste armada en la noche](aragorn/9.jpg)
 
 > *"Forjarán otra vez la espada rota, el descoronado será de nuevo rey."*
 >> \- Gandalf, en su carta a Frodo en Bree, en La Comunidad del Anillo
@@ -36,7 +36,7 @@
 
 ## **Forjada de nuevo**
 
-![](rivendell/1.jpg)
+![La Comunidad parte de Rivendel por el puente de piedra (película)](rivendell/1.jpg)
 
 #### Rivendel, donde los herreros elfos forjaron de nuevo la espada (película)
 

@@ -1,4 +1,4 @@
-![](thorinII/1.jpg)
+![Thorin Scudodiquercia nella tormenta, col cappotto dal collo di pelliccia (film)](thorinII/1.jpg)
 
 > *"Se un maggior numero di noi stimasse il cibo, l'allegria e il canto più dell'oro accumulato, questo sarebbe un mondo più lieto. Ma, triste o lieto, ora devo lasciarlo. Addio."*
 >> \- *Lo Hobbit*, Il viaggio di ritorno
@@ -48,7 +48,7 @@
 
 ---
 
-![](thorinII/6.jpg)
+![Thorin stringe al petto una pietra dorata e splendente](thorinII/6.jpg)
 
 <53>Thorin era sveglio, fiero, coraggioso, intelligente, vendicativo e un po' testardo. Era raffinato e nobile, ma tendeva a trattare i suoi alleati come pari. Era rispettato da molti in tutta la Terra di Mezzo.
 

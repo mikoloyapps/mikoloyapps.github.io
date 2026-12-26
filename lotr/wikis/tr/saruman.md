@@ -1,4 +1,4 @@
-![](saruman/1.jpg)
+![Saruman, Orthanc'ın tepesinde palantíri havaya kaldırıyor (film)](saruman/1.jpg)
 
 > *"Bir zamanlar şöhretinin hakkını verecek kadar büyüktü. Bilgisi derin, düşüncesi ince, elleri fevkalade hünerliydi; üstelik başkalarının zihinleri üzerinde bir gücü vardı. Bilgeleri ikna edebilir, daha küçük kişileri yıldırabilirdi. Bu gücünü hâlâ koruduğu kesin. Orta Dünya'da onunla baş başa konuşmaya bırakılsa, bir yenilgiye uğramış olduğu şu anda bile, güvende olur diyebileceğim pek fazla kişi yok. Kötülüğü artık gözler önüne serildiğine göre belki Gandalf, Elrond ve Galadriel; ama onların dışında çok az kişi."*
 >> \- II. Aragorn Elessar, *İki Kule*
@@ -96,13 +96,13 @@
 
 ## Mirası
 
-![](saruman/11.jpg)
+![Saruman, Orthanc'ın palantírinde Sauron'un Gözü'nü görüyor (film)](saruman/11.jpg)
 
 <53>Saruman Orthanc'tan ayrıldıktan sonra Kral Elessar, kuleyi yeniden düzene sokmak amacıyla içeri girdi. Elessar'ın adamları içeride, Saruman'ın Kral Théoden'i dolandırarak elde ettiği pek çok hazine buldu. Ancak Gimli'nin yardımıyla bulunabilen gizli bir dolap da vardı; içinde, Isildur Ferah Çayırlar'da can verdiğinde sonsuza dek yitirildiği sanılan özgün Elendilmir ile bir zamanlar Tek Yüzük'ü taşıdığı varsayılan altın bir zincir bulunuyordu.
 
 ## Akıbeti
 
-![](saruman/12.jpg)
+![Saruman, Orthanc Kulesi'nde asasını kullanıyor (film)](saruman/12.jpg)
 
 <53>Bir Maia olduğu için Saruman gerçek anlamda ölmedi. Ruhu, tıpkı Númenor'un Çöküşü'nden sonra efendisi Sauron'unki gibi bedeninden ayrıldı. Bedensiz bir ruh olarak Mandos'un Salonları'na çağrılması gerekirdi, ama anlatı, dönüşünün engellendiğini ima eder. Tolkien, ruhunun çıplak, güçsüz ve başıboş kaldığını, bir daha da Orta Dünya'ya dönmediğini belirtmiştir:
 
@@ -127,7 +127,7 @@
 
 ---
 
-![](saruman/13.jpg)
+![Saruman, Isengard'da Uruk-hai ordusunu seyrediyor (film)](saruman/13.jpg)
 
 <53>Saruman'ın büyücülerin başı ve (Gandalf'tan önce) Ak Divan'ın önderi olması, ona çeşitli güçlere erişme olanağı verdi. Sonunda Ak Gandalf'a yenilecek olsa da Saruman, gücünün doruğundayken gerçekten çok kudretliydi ve Gri Gandalf'ı hapsetmeyi başarmıştı. Gandalf onu büyük bilgi, kurnazlık ve hüner sahibi biri olarak tanımlamıştı. Kendi Uruk-hai'sini yetiştirebiliyordu; kimi iki ayak üzerinde yürüyen, kimi kuş olan, yakayı ele vermeyen pek çok casusu vardı. Yüzük ilminde ve mekanikte son derece bilgiliydi; bu bilgi ona büyük demirhaneler kurma, Miğfer Dibi'nin surlarında gedik açabilecek ve bir enti yakarak öldürebilecek patlayıcılar yapma olanağı verdi. Ne yazık ki Saruman'ın Güç Yüzükleri hakkındaki kapsamlı bilgisi, çöküşüne yol açan nedenlerden biriydi; çünkü yüzüklerin, özellikle de Tek Yüzük'ün gücüne tutuldu.
 

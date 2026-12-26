@@ -1,0 +1,199 @@
+{
+  "sentence": {
+    "en": "The House of Fingolfin crossed the ice of the Helcaraxë into exile, gave the Ñoldor their High Kings in Beleriand, and lived on in Elrond and Elros, first King of Númenor.",
+    "de": "Das Haus Fingolfins zog über das Eis der Helcaraxe ins Exil, gab den Noldor in Beleriand ihre Hochkönige und lebte fort in Elrond und in Elros, dem ersten König von Númenor.",
+    "es": "La Casa de Fingolfin cruzó los hielos del Helcaraxë rumbo al exilio, dio a los Noldor sus Reyes Supremos en Beleriand y pervivió en Elrond y en Elros, primer Rey de Númenor.",
+    "fr": "La Maison de Fingolfin gagna l'exil par les glaces de l'Helcaraxë, donna aux Noldor leurs Hauts Rois au Beleriand et survécut en Elrond et en Elros, premier Roi de Númenor.",
+    "it": "La Casa di Fingolfin andò in esilio attraverso i ghiacci dell'Helcaraxë, diede ai Noldor i loro Re Supremi nel Beleriand e sopravvisse in Elrond e in Elros, primo Re di Númenor.",
+    "ja": "フィンゴルフィン家は、ヘルカラクセの氷原を越えて流謫の身となり、ベレリアンドのノルドールに代々の上級王を出し、その血はエルロンドと、ヌーメノールの初代の王エルロスに受け継がれた。",
+    "ko": "핑골핀 가문은 헬카락세의 얼음을 건너 망명길에 올라 벨레리안드에서 놀도르의 대왕들을 배출했고, 엘론드와 누메노르의 초대 왕 엘로스를 통해 그 혈통을 이어 갔다.",
+    "pt": "A Casa de Fingolfin atravessou o gelo do Helcaraxë rumo ao exílio, deu aos Noldor seus Altos Reis em Beleriand e sobreviveu em Elrond e em Elros, primeiro Rei de Númenor.",
+    "ru": "Дом Финголфина ушёл в изгнание через льды Хелкараксэ, дал нолдор Верховных королей в Белерианде и продолжился в Элронде и Элросе, первом короле Нуменора.",
+    "tr": "Helcaraxë'nin buzlarını aşıp sürgüne giden Fingolfin Hanedanı, Beleriand'da Noldor'a Yüce Krallarını verdi; soyu Elrond ile ilk Númenor Kralı Elros'ta yaşadı.",
+    "zh": "芬国昐家族踏过赫尔卡拉克西的坚冰，走上流亡之路，在贝烈瑞安德为诺多族献上数位至高王，血脉又经由埃尔隆德与努门诺尔首位国王埃尔洛斯延续下去。"
+  },
+  "facts": [
+    {
+      "label": "founder",
+      "wiki": "fingolfin"
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Hithlum, Nevrast and Gondolin",
+        "de": "Hithlum, Nevrast und Gondolin",
+        "es": "Hithlum, Nevrast y Gondolin",
+        "fr": "Hithlum, Nevrast et Gondolin",
+        "it": "Hithlum, Nevrast e Gondolin",
+        "ja": "ヒスルム、ネヴラスト、ゴンドリン",
+        "ko": "히슬룸, 네브라스트, 곤돌린",
+        "pt": "Hithlum, Nevrast e Gondolin",
+        "ru": "Хитлум, Невраст и Гондолин",
+        "tr": "Hithlum, Nevrast ve Gondolin",
+        "zh": "希斯路姆、奈芙拉斯特与刚多林"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Fingolfin, then Fingon, then Turgon",
+        "de": "Fingolfin, dann Fingon, dann Turgon",
+        "es": "Fingolfin, luego Fingon, luego Turgon",
+        "fr": "Fingolfin, puis Fingon, puis Turgon",
+        "it": "Fingolfin, poi Fingon, poi Turgon",
+        "ja": "フィンゴルフィン、フィンゴン、トゥアゴン",
+        "ko": "핑골핀, 이후 핑곤, 투르곤",
+        "pt": "Fingolfin, depois Fingon, depois Turgon",
+        "ru": "Финголфин, затем Фингон, затем Тургон",
+        "tr": "Sırasıyla Fingolfin, Fingon, Turgon",
+        "zh": "芬国昐，其后为芬巩、图尔巩"
+      }
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Tirion, in the Years of the Trees",
+        "de": "Tirion, in den Jahren der Bäume",
+        "es": "Tirion, en los Años de los Árboles",
+        "fr": "Tirion, durant les Années des Arbres",
+        "it": "Tirion, negli Anni degli Alberi",
+        "ja": "二つの木の時代のティリオン",
+        "ko": "나무의 시대의 티리온",
+        "pt": "Tirion, nos Anos das Árvores",
+        "ru": "Тирион, Годы Древ",
+        "tr": "Ağaçların Yılları'nda Tirion",
+        "zh": "双树纪元的提力安"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Fingolfin, son of Finwë, marries Anairë and founds his own royal house in Tirion",
+        "de": "Fingolfin, Finwes Sohn, heiratet Anaire und gründet in Tirion sein eigenes Königshaus",
+        "es": "Fingolfin, hijo de Finwë, se casa con Anairë y funda su propia casa real en Tirion",
+        "fr": "Fingolfin, fils de Finwë, épouse Anairë et fonde sa propre maison royale à Tirion",
+        "it": "Fingolfin, figlio di Finwë, sposa Anairë e fonda a Tirion una propria casa reale",
+        "ja": "フィンウェの息子フィンゴルフィンがアナイレを妻に迎え、ティリオンに自らの王家を興す",
+        "ko": "핀웨의 아들 핑골핀이 아나이레와 결혼하고 티리온에서 자신의 왕가를 세운다",
+        "pt": "Fingolfin, filho de Finwë, casa-se com Anairë e funda sua própria casa real em Tirion",
+        "ru": "Финголфин, сын Финвэ, женится на Анайрэ и основывает в Тирионе собственный королевский дом",
+        "tr": "Finwë oğlu Fingolfin, Anairë'yle evlenir ve Tirion'da kendi kraliyet hanedanını kurar",
+        "zh": "芬威之子芬国昐娶阿奈瑞为妻，在提力安建立自己的王室家族"
+      }
+    },
+    {
+      "text": {
+        "en": "Fingolfin leads his people into exile across the Helcaraxë, where Turgon's wife Elenwë perishes",
+        "de": "Fingolfin führt sein Volk über die Helcaraxe ins Exil; Turgons Frau Elenwe kommt dabei um",
+        "es": "Fingolfin conduce a su pueblo al exilio a través del Helcaraxë, donde perece Elenwë, esposa de Turgon",
+        "fr": "Fingolfin mène son peuple en exil à travers l'Helcaraxë, où périt Elenwë, l'épouse de Turgon",
+        "it": "Fingolfin guida il suo popolo in esilio attraverso l'Helcaraxë, dove perisce Elenwë, moglie di Turgon",
+        "ja": "フィンゴルフィンが民を率いて流謫の途につき、ヘルカラクセを渡るさなかにトゥアゴンの妻エレンウェが落命する",
+        "ko": "핑골핀이 백성을 이끌고 헬카락세를 건너 망명하던 중 투르곤의 아내 엘렌웨가 목숨을 잃는다",
+        "pt": "Fingolfin conduz seu povo ao exílio pelo Helcaraxë, onde perece Elenwë, esposa de Turgon",
+        "ru": "Финголфин ведёт свой народ в изгнание через Хелкараксэ, где гибнет Эленвэ, жена Тургона",
+        "tr": "Fingolfin halkını Helcaraxë üzerinden sürgüne götürür; Turgon'un eşi Elenwë bu geçişte can verir",
+        "zh": "芬国昐率领族人越过赫尔卡拉克西，踏上流亡之路，图尔巩之妻埃兰薇在途中丧生"
+      }
+    },
+    {
+      "text": {
+        "en": "After Fingon rescues Maedhros from Thangorodrim, the kingship of the Ñoldor passes to Fingolfin",
+        "de": "Nachdem Fingon Maedhros vom Thangorodrim gerettet hat, geht die Königswürde der Noldor an Fingolfin über",
+        "es": "Fingon rescata a Maedhros de Thangorodrim y, tras ello, la realeza de los Noldor pasa a Fingolfin",
+        "fr": "Fingon ayant sauvé Maedhros du Thangorodrim, la royauté des Noldor passe à Fingolfin",
+        "it": "Dopo che Fingon ha salvato Maedhros dal Thangorodrim, la sovranità sui Noldor passa a Fingolfin",
+        "ja": "フィンゴンがマイズロスをサンゴロドリムから救い出した後、ノルドールの王権がフィンゴルフィンに移る",
+        "ko": "핑곤이 상고로드림에서 마에드로스를 구출한 뒤 놀도르의 왕권이 핑골핀에게 넘어간다",
+        "pt": "Depois que Fingon resgata Maedhros de Thangorodrim, a realeza dos Noldor passa a Fingolfin",
+        "ru": "Фингон спасает Маэдроса с Тангородрима, после чего власть над нолдор переходит к Финголфину",
+        "tr": "Fingon, Maedhros'u Thangorodrim'den kurtarır; ardından Noldor'un krallığı Fingolfin'e geçer",
+        "zh": "芬巩从桑戈洛锥姆救出迈兹洛斯，此后诺多族的王权转归芬国昐"
+      }
+    },
+    {
+      "text": {
+        "en": "In the Dagor Bragollach, Fingolfin dies in single combat with Morgoth, and his son Fingon becomes king",
+        "de": "In der Dagor Bragollach fällt Fingolfin im Zweikampf mit Morgoth, und sein Sohn Fingon wird König",
+        "es": "En la Dagor Bragollach, Fingolfin muere en combate singular con Morgoth y su hijo Fingon pasa a ser rey",
+        "fr": "À la Dagor Bragollach, Fingolfin meurt en combat singulier contre Morgoth ; son fils Fingon devient roi",
+        "it": "Nella Dagor Bragollach Fingolfin muore in duello con Morgoth e suo figlio Fingon diventa re",
+        "ja": "ダゴール・ブラゴルラハでフィンゴルフィンがモルゴスとの一騎討ちに斃れ、息子フィンゴンが王となる",
+        "ko": "다고르 브라골라크에서 핑골핀이 모르고스와 일대일로 싸우다 죽고, 아들 핑곤이 왕위에 오른다",
+        "pt": "Na Dagor Bragollach, Fingolfin morre em combate singular com Morgoth, e seu filho Fingon torna-se rei",
+        "ru": "В Дагор Браголлах Финголфин гибнет в поединке с Морготом, и королём становится его сын Фингон",
+        "tr": "Fingolfin, Dagor Bragollach'ta Morgoth'la teke tek dövüşürken ölür; yerine oğlu Fingon kral olur",
+        "zh": "达戈·布拉戈拉赫期间，芬国昐与魔苟斯单独决斗，战死沙场，其子芬巩继位为王"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Fingon dies in the Nírnaeth Arnoediad, and his brother Turgon inherits the High Kingship",
+        "de": "Fingon fällt in der Nirnaeth Arnoediad, und sein Bruder Turgon erbt die Hochkönigswürde",
+        "es": "Fingon muere en la Nirnaeth Arnoediad y su hermano Turgon hereda la dignidad de Rey Supremo",
+        "fr": "Fingon meurt à la Nírnaeth Arnoediad, et son frère Turgon hérite du titre de Haut Roi",
+        "it": "Fingon muore nella Nírnaeth Arnoediad e il fratello Turgon eredita il titolo di Re Supremo",
+        "ja": "ニアナイス・アルノイディアドでフィンゴンが討ち死にし、弟トゥアゴンが上級王位を継ぐ",
+        "ko": "핑곤이 니르나에스 아르노에디아드에서 전사하고, 아우 투르곤이 대왕의 자리를 물려받는다",
+        "pt": "Fingon morre na Nirnaeth Arnoediad, e seu irmão Turgon herda o título de Alto Rei",
+        "ru": "Фингон гибнет в Нирнаэт Арноэдиад, и титул Верховного короля наследует его брат Тургон",
+        "tr": "Fingon, Nírnaeth Arnoediad'da ölür; Yüce Krallık kardeşi Turgon'a kalır",
+        "zh": "芬巩在尼尔耐斯·阿诺迪亚德中阵亡，弟弟图尔巩继承至高王之位"
+      }
+    },
+    {
+      "when": "FA 502",
+      "text": {
+        "en": "Tuor weds Turgon's daughter Idril in Gondolin, the second union of Elves and Men",
+        "de": "Tuor heiratet in Gondolin Turgons Tochter Idril: der zweite Bund zwischen Elben und Menschen",
+        "es": "Tuor se casa en Gondolin con Idril, hija de Turgon: es la segunda unión de Elfos y Hombres",
+        "fr": "Tuor épouse à Gondolin Idril, fille de Turgon : c'est la deuxième union entre Elfes et Hommes",
+        "it": "A Gondolin Tuor sposa Idril, figlia di Turgon: è la seconda unione tra Elfi e Uomini",
+        "ja": "トゥオルがゴンドリンでトゥアゴンの娘イドリルと結婚し、エルフと人間の二度目の結びつきが生まれる",
+        "ko": "곤돌린에서 투오르가 투르곤의 딸 이드릴과 결혼하여 요정과 인간의 두 번째 결합을 이룬다",
+        "pt": "Tuor desposa Idril, filha de Turgon, em Gondolin, na segunda união entre elfos e homens",
+        "ru": "Туор женится в Гондолине на Идрили, дочери Тургона: это второй союз эльфов и людей",
+        "tr": "Tuor, Gondolin'de Turgon'un kızı Idril'le evlenir; bu, elflerle insanların ikinci birleşmesidir",
+        "zh": "图奥在刚多林与图尔巩之女伊缀尔成婚，这是精灵与人类的第二次联姻"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Turgon dies in the fall of Gondolin, and Gil-galad becomes High King of the Ñoldor",
+        "de": "Turgon stirbt beim Fall von Gondolin, und Gil-galad wird Hochkönig der Noldor",
+        "es": "Turgon muere en la Caída de Gondolin y Gil-galad se convierte en Rey Supremo de los Noldor",
+        "fr": "Turgon meurt dans la chute de Gondolin, et Gil-galad devient Haut Roi des Noldor",
+        "it": "Turgon muore nella Caduta di Gondolin e Gil-galad diventa Re Supremo dei Noldor",
+        "ja": "ゴンドリンの陥落でトゥアゴンが死に、ギル＝ガラドがノルドールの上級王となる",
+        "ko": "곤돌린의 몰락으로 투르곤이 죽고, 길갈라드가 놀도르의 대왕이 된다",
+        "pt": "Turgon morre na Queda de Gondolin, e Gil-galad torna-se Alto Rei dos Noldor",
+        "ru": "Тургон гибнет при падении Гондолина, и Верховным королём нолдор становится Гил-галад",
+        "tr": "Turgon, Gondolin'in Düşüşü'nde ölür; Gil-galad, Noldor'un Yüce Kralı olur",
+        "zh": "图尔巩在刚多林的陷落中身亡，吉尔-加拉德成为诺多族至高王"
+      }
+    },
+    {
+      "when": "SA 32",
+      "text": {
+        "en": "Elros, great-grandson of Turgon, becomes the first King of Númenor",
+        "de": "Elros, Turgons Urenkel, wird der erste König von Númenor",
+        "es": "Elros, bisnieto de Turgon, se convierte en el primer Rey de Númenor",
+        "fr": "Elros, arrière-petit-fils de Turgon, devient le premier Roi de Númenor",
+        "it": "Elros, pronipote di Turgon, diventa il primo Re di Númenor",
+        "ja": "トゥアゴンの曾孫エルロスが、ヌーメノールの初代の王となる",
+        "ko": "투르곤의 증손자 엘로스가 누메노르의 초대 왕이 된다",
+        "pt": "Elros, bisneto de Turgon, torna-se o primeiro Rei de Númenor",
+        "ru": "Элрос, правнук Тургона, становится первым королём Нуменора",
+        "tr": "Turgon'un torununun oğlu Elros, ilk Númenor Kralı olur",
+        "zh": "图尔巩的曾外孙埃尔洛斯成为努门诺尔首位国王"
+      }
+    }
+  ]
+}

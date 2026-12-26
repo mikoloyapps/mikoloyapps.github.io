@@ -1,4 +1,4 @@
-![](wraiths/0.jpg)
+![Les Spectres de l'Anneau tels que les voit celui qui porte l'Anneau](wraiths/0.jpg)
 
 <53>Un **spectre** est une personne qui s'est estompée ou a été tuée, mais qui continue de vivre par l'effet d'une sombre sorcellerie (nécromancie ou lame de Morgul), ou quelqu'un qui est mort dans les ténèbres ou dans un grave déshonneur (ces derniers étant comparables à la notion de fantômes dans la culture populaire).
 

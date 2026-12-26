@@ -1,0 +1,334 @@
+{
+  "sentence": {
+    "en": "Sam Gamgee, Frodo's gardener, was sent on the road as a punishment for eavesdropping; in the end he carried his master up the slopes of Mount Doom.",
+    "de": "Sam Gamdschie, Frodos Gärtner, wurde zur Strafe fürs Lauschen mit auf die Reise geschickt; am Ende trug er seinen Herrn die Hänge des Schicksalsbergs hinauf.",
+    "es": "Sam Gamyi, el jardinero de Frodo, tuvo que ponerse en camino como castigo por escuchar a escondidas; al final llevó a su amo a cuestas por las laderas del Monte del Destino.",
+    "fr": "Sam Gamegie, jardinier de Frodon, dut prendre la route, puni pour avoir écouté en cachette ; à la fin, il porta son maître sur les pentes de la Montagne du Destin.",
+    "it": "Sam Gamgee, il giardiniere di Frodo, fu spedito in viaggio per castigo, perché aveva origliato; alla fine portò in spalla il suo padrone su per le pendici del Monte Fato.",
+    "ja": "フロドの庭師サム・ギャムジーは、盗み聞きの罰として旅に出されたが、最後には旦那を背負って滅びの山の斜面を登った。",
+    "ko": "프로도의 정원사 감지네 샘은 엿들은 벌로 길을 떠나게 되었지만, 마지막에는 주인을 업고 운명의 산 비탈을 올랐다.",
+    "pt": "Sam Gamgi, jardineiro de Frodo, foi mandado à estrada como castigo por escutar às escondidas; no fim, carregou seu mestre pelas encostas da Montanha da Perdição.",
+    "ru": "Сэма Гэмджи, садовника Фродо, отправили в путь в наказание за подслушивание, а в конце он на себе нёс хозяина вверх по склонам Роковой горы.",
+    "tr": "Frodo'nun bahçıvanı Sam Gamgee, gizlice kulak misafiri olmanın cezası olarak yola gönderildi; sonunda efendisini Hüküm Dağı'nın yamaçlarından yukarı taşıdı.",
+    "zh": "弗罗多的园丁山姆·甘姆吉因为偷听受罚，被打发上路；到了最后，是他背着自家主人登上末日山的山坡。"
+  },
+  "facts": [
+    {
+      "label": "master",
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Bagshot Row, later Bag End",
+        "de": "Beutelhaldenweg, später Beutelsend",
+        "es": "Bolsón de Tirada, luego Bolsón Cerrado",
+        "fr": "Trous-du-Talus, puis Cul-de-Sac",
+        "it": "Via Saccoforino, poi Casa Baggins",
+        "ja": "袋枝路、のちに袋小路屋敷",
+        "ko": "골목아랫길, 이후 골목쟁이집",
+        "pt": "Rua do Bolsinho, depois Bolsão",
+        "ru": "Бэгшот-Роу, позже Бэг-Энд",
+        "tr": "Bagshot Sokağı, sonra Çıkın Çıkmazı",
+        "zh": "袋下路，后迁居袋底洞"
+      },
+      "wiki": "theShire"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Rosie Cotton, mother of his 13 children",
+        "de": "Rosie Hüttinger, Mutter seiner 13 Kinder",
+        "es": "Rosita Coto, madre de sus 13 hijos",
+        "fr": "Rosie Chaumine, mère de ses 13 enfants",
+        "it": "Rosie Cotton, madre dei suoi 13 figli",
+        "ja": "ロージー・コトン（13人の子の母）",
+        "ko": "초막골네 로지, 열세 자녀의 어머니",
+        "pt": "Rosinha Villa, mãe de seus 13 filhos",
+        "ru": "Рози Коттон, мать его 13 детей",
+        "tr": "Rosie Cotton, 13 çocuğunun annesi",
+        "zh": "罗茜·科顿，他13个孩子的母亲"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Sailed West as the last Ring-bearer",
+        "de": "Fuhr als letzter Ringträger nach Westen",
+        "es": "Último Portador en zarpar al Oeste",
+        "fr": "Dernier Porteur de l'Anneau parti en mer",
+        "it": "Ultimo Portatore a salpare per l'Ovest",
+        "ja": "最後の指輪所持者として西方へ船出",
+        "ko": "마지막 반지의 사자로 서녘으로 떠남",
+        "pt": "Foi ao Oeste, último Portador do Anel",
+        "ru": "Уплыл на Запад последним из Хранителей",
+        "tr": "Batı'ya yelken açan son Yüzük Taşıyıcısı",
+        "zh": "最后一位西渡的持戒人"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Sean Astin",
+        "de": "Sean Astin",
+        "es": "Sean Astin",
+        "fr": "Sean Astin",
+        "it": "Sean Astin",
+        "ja": "ショーン・アスティン",
+        "ko": "숀 애스틴",
+        "pt": "Sean Astin",
+        "ru": "Шон Эстин",
+        "tr": "Sean Astin",
+        "zh": "西恩·奥斯汀"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gandalf catches Sam eavesdropping and makes him Frodo's companion on the road to Rivendell",
+        "de": "Gandalf ertappt Sam beim Lauschen und bestimmt ihn zu Frodos Begleiter auf dem Weg nach Bruchtal",
+        "es": "Gandalf sorprende a Sam escuchando a escondidas y lo hace compañero de Frodo en el camino a Rivendel",
+        "fr": "Gandalf surprend Sam aux écoutes et en fait le compagnon de route de Frodon jusqu'à Fondcombe",
+        "it": "Gandalf sorprende Sam a origliare e ne fa il compagno di viaggio di Frodo fino a Gran Burrone",
+        "ja": "ガンダルフが盗み聞きしていたサムを捕まえ、裂け谷へ向かうフロドの供を命じる",
+        "ko": "간달프가 엿듣던 샘을 붙잡아 깊은골로 가는 프로도의 길동무로 삼는다",
+        "pt": "Gandalf pega Sam escutando às escondidas e faz dele o companheiro de Frodo na viagem a Valfenda",
+        "ru": "Гэндальф ловит Сэма за подслушиванием и велит ему сопровождать Фродо в Ривенделл",
+        "tr": "Gandalf, Sam'i kulak misafiri olurken yakalar ve onu Ayrıkvadi yolunda Frodo'ya yoldaş eder",
+        "zh": "甘道夫逮住偷听的山姆，让他陪弗罗多一同前往幽谷"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Galadriel gives Sam a small box of soil from her orchard and a mallorn seed",
+        "de": "Galadriel schenkt Sam ein Kästchen mit Erde aus ihrem Obstgarten und einen Mallornsamen",
+        "es": "Galadriel regala a Sam una cajita con tierra de su huerto y una semilla de mallorn",
+        "fr": "Galadriel offre à Sam une petite boîte de terre de son verger et une graine de mallorn",
+        "it": "Galadriel dona a Sam una scatoletta di terra del suo frutteto e un seme di mallorn",
+        "ja": "ガラドリエルがサムに、自らの果樹園の土とマルローンの種を収めた小箱を贈る",
+        "ko": "갈라드리엘이 샘에게 자기 과수원의 흙과 말로른 씨앗이 든 작은 상자를 준다",
+        "pt": "Galadriel dá a Sam uma caixinha com terra de seu pomar e uma semente de mallorn",
+        "ru": "Галадриэль дарит Сэму маленькую шкатулку с землёй из своего сада и семечко мэллорна",
+        "tr": "Galadriel, Sam'e kendi meyve bahçesinin toprağıyla dolu küçük bir kutu ve bir mallorn tohumu verir",
+        "zh": "加拉德瑞尔赠给山姆一只小盒，里面装着她果园的泥土和一颗瑁珑树种子"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam believes that Shelob has killed Frodo and takes the Ring to finish the quest alone",
+        "de": "Sam glaubt, Kankra habe Frodo getötet, und nimmt den Ring, um die Fahrt allein zu vollenden",
+        "es": "Sam cree que Ella-Laraña ha matado a Frodo y toma el Anillo para terminar la Misión él solo",
+        "fr": "Croyant Frodon tué par Arachne, Sam prend l'Anneau pour achever seul la Quête",
+        "it": "Credendo che Shelob abbia ucciso Frodo, Sam prende l'Anello per portare a termine la Cerca da solo",
+        "ja": "フロドがシェロブに殺されたと思い込んだサムが、一人で遠征を成し遂げようと指輪を引き継ぐ",
+        "ko": "프로도가 쉴로브에게 죽었다고 믿은 샘이 홀로 원정을 마치려고 반지를 거둔다",
+        "pt": "Sam acredita que Laracna matou Frodo e pega o Anel para concluir a Busca sozinho",
+        "ru": "Сэм думает, что Шелоб убила Фродо, и берёт Кольцо, чтобы в одиночку завершить Поход",
+        "tr": "Shelob'un Frodo'yu öldürdüğünü sanan Sam, görevi tek başına tamamlamak için Yüzük'ü alır",
+        "zh": "山姆以为希洛布杀死了弗罗多，便取走魔戒，准备独自完成任务"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam rescues Frodo from the Tower of Cirith Ungol and gives the Ring back to him",
+        "de": "Sam befreit Frodo aus dem Turm von Cirith Ungol und gibt ihm den Ring zurück",
+        "es": "Sam rescata a Frodo de la Torre de Cirith Ungol y le devuelve el Anillo",
+        "fr": "Sam délivre Frodon de la Tour de Cirith Ungol et lui rend l'Anneau",
+        "it": "Sam libera Frodo dalla Torre di Cirith Ungol e gli restituisce l'Anello",
+        "ja": "サムがキリス・ウンゴルの塔からフロドを救い出し、指輪を返す",
+        "ko": "샘이 키리스 웅골 탑에서 프로도를 구해 내고 반지를 돌려준다",
+        "pt": "Sam resgata Frodo da Torre de Cirith Ungol e lhe devolve o Anel",
+        "ru": "Сэм вызволяет Фродо из башни Кирит Унгола и возвращает ему Кольцо",
+        "tr": "Sam, Frodo'yu Cirith Ungol Kulesi'nden kurtarır ve Yüzük'ü ona geri verir",
+        "zh": "山姆从奇立斯乌苟之塔救出弗罗多，并把魔戒交还给他"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sam carries the exhausted Frodo up the slopes of Mount Doom on the day the Ring is destroyed",
+        "de": "Sam trägt den erschöpften Frodo am Tag der Vernichtung des Ringes die Hänge des Schicksalsbergs hinauf",
+        "es": "Sam carga con Frodo, exhausto, por las laderas del Monte del Destino el día en que se destruye el Anillo",
+        "fr": "Sam porte Frodon, épuisé, sur les pentes de la Montagne du Destin le jour où l'Anneau est détruit",
+        "it": "Sam porta Frodo, stremato, su per le pendici del Monte Fato il giorno in cui l'Anello viene distrutto",
+        "ja": "指輪が滅びるその日、サムが力尽きたフロドを背負って滅びの山の斜面を登る",
+        "ko": "반지가 파괴되는 날, 샘이 기진맥진한 프로도를 업고 운명의 산 비탈을 오른다",
+        "pt": "Sam carrega Frodo, exausto, pelas encostas da Montanha da Perdição no dia em que o Anel é destruído",
+        "ru": "В день уничтожения Кольца Сэм несёт обессиленного Фродо вверх по склонам Роковой горы",
+        "tr": "Sam, Yüzük'ün yok edildiği gün bitkin düşen Frodo'yu Hüküm Dağı'nın yamaçlarından yukarı taşır",
+        "zh": "魔戒销毁当天，山姆背着精疲力竭的弗罗多登上末日山的山坡"
+      }
+    },
+    {
+      "when": "TA 3020",
+      "text": {
+        "en": "Sam marries Rosie Cotton after helping to free the Shire from the Ruffians",
+        "de": "Sam heiratet Rosie Hüttinger, nachdem er geholfen hat, das Auenland von den Strolchen zu befreien",
+        "es": "Sam se casa con Rosita Coto tras ayudar a liberar la Comarca de los Bandidos",
+        "fr": "Sam épouse Rosie Chaumine après avoir aidé à libérer la Comté des bandits",
+        "it": "Dopo aver contribuito a liberare la Contea dai Furfanti, Sam sposa Rosie Cotton",
+        "ja": "サムが、ならず者からのホビット庄解放に力を貸したのち、ロージー・コトンと結婚する",
+        "ko": "샘이 불한당에게서 샤이어를 해방하는 데 힘을 보탠 뒤 초막골네 로지와 결혼한다",
+        "pt": "Sam se casa com Rosinha Villa depois de ajudar a libertar o Condado dos rufiões",
+        "ru": "Сэм помогает освободить Шир от громил, а затем женится на Рози Коттон",
+        "tr": "Sam, Shire'ın Haydutlardan kurtarılmasına yardım ettikten sonra Rosie Cotton'la evlenir",
+        "zh": "山姆协助夏尔摆脱恶棍的控制，随后与罗茜·科顿成婚"
+      }
+    },
+    {
+      "when": "FO 6",
+      "text": {
+        "en": "Sam is elected Mayor of the Shire for the first of seven terms in a row",
+        "de": "Sam wird zum ersten von sieben Malen in Folge zum Bürgermeister des Auenlandes gewählt",
+        "es": "Sam es elegido Alcalde de la Comarca para el primero de sus siete mandatos consecutivos",
+        "fr": "Sam est élu Maire de la Comté pour le premier de sept mandats consécutifs",
+        "it": "Sam è eletto Sindaco della Contea per il primo di sette mandati consecutivi",
+        "ja": "サムがホビット庄の庄長に選ばれ、連続7期にわたる任期の1期目に就く",
+        "ko": "샘이 샤이어 시장으로 선출되어, 일곱 번 연이어 맡을 임기 가운데 첫 임기를 시작한다",
+        "pt": "Sam é eleito Prefeito do Condado para o primeiro de sete mandatos consecutivos",
+        "ru": "Сэма избирают мэром Шира — на первый из семи сроков подряд",
+        "tr": "Sam, art arda yedi dönem kalacağı göreve ilk kez seçilerek Shire Belediye Başkanı olur",
+        "zh": "山姆当选夏尔市长，开始连续七届任期中的第一届"
+      }
+    },
+    {
+      "when": "FO 61",
+      "text": {
+        "en": "After Rosie's death Sam leaves the Shire and, by tradition, sails west to join Frodo",
+        "de": "Nach Rosies Tod verlässt Sam das Auenland und segelt der Überlieferung nach gen Westen, zu Frodo",
+        "es": "Tras la muerte de Rosita, Sam deja la Comarca y, según la tradición, zarpa al Oeste para reunirse con Frodo",
+        "fr": "Après la mort de Rosie, Sam quitte la Comté et, selon la tradition, vogue vers l'Ouest rejoindre Frodon",
+        "it": "Morta Rosie, Sam lascia la Contea e, secondo la tradizione, salpa verso l'Ovest per raggiungere Frodo",
+        "ja": "ロージーの死後、サムがホビット庄を去り、言い伝えによれば、フロドを追って西方へ船出する",
+        "ko": "로지가 죽은 뒤 샘이 샤이어를 떠나고, 전승에 따르면 배를 타고 서녘의 프로도 곁으로 간다",
+        "pt": "Após a morte de Rosinha, Sam deixa o Condado e, segundo a tradição, navega para o Oeste ao encontro de Frodo",
+        "ru": "После смерти Рози Сэм покидает Шир и, по преданию, уплывает на Запад, к Фродо",
+        "tr": "Rosie ölünce Sam, Shire'dan ayrılır ve rivayete göre Frodo'ya kavuşmak için Batı'ya yelken açar",
+        "zh": "罗茜·科顿去世后，山姆离开夏尔，相传他渡海西去，与弗罗多重聚"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "samwiseGamgee",
+      "occasion": {
+        "en": "to Frodo, the morning after their night with Gildor in the Woody End",
+        "de": "zu Frodo, am Morgen nach ihrer Nacht mit Gildor im Waldende",
+        "es": "a Frodo, la mañana siguiente a su noche con Gildor en el Bosque Cerrado",
+        "fr": "à Frodon, au lendemain de leur nuit avec Gildor au Bout des Bois",
+        "it": "a Frodo, il mattino dopo la notte trascorsa con Gildor a Terminalbosco",
+        "ja": "フロドに、末つ森でギルドールと過ごした夜の翌朝",
+        "ko": "끝숲에서 길도르와 밤을 보낸 이튿날 아침, 프로도에게",
+        "pt": "a Frodo, na manhã seguinte à noite passada com Gildor na Ponta do Bosque",
+        "ru": "в разговоре с Фродо, наутро после ночёвки с Гилдором в Лесном Углу",
+        "tr": "Frodo'ya, Orman Ucu'nda Gildor'la geçirdikleri gecenin sabahında",
+        "zh": "对弗罗多，在林尾地与吉尔多共度一夜后的清晨"
+      }
+    },
+    {
+      "speaker": "samwiseGamgee",
+      "occasion": {
+        "en": "to Frodo, on the Stairs of Cirith Ungol",
+        "de": "zu Frodo, auf den Treppen von Cirith Ungol",
+        "es": "a Frodo, en las Escaleras de Cirith Ungol",
+        "fr": "à Frodon, dans les Escaliers de Cirith Ungol",
+        "it": "a Frodo, sulle Scale di Cirith Ungol",
+        "ja": "フロドに、キリス・ウンゴルの階段で",
+        "ko": "키리스 웅골의 계단에서 프로도에게",
+        "pt": "a Frodo, nas Escadarias de Cirith Ungol",
+        "ru": "в разговоре с Фродо на лестницах Кирит Унгола",
+        "tr": "Frodo'ya, Cirith Ungol Merdivenleri'nde",
+        "zh": "对弗罗多，在奇立斯乌苟的阶梯上"
+      }
+    },
+    {
+      "speaker": {
+        "en": "J.R.R. Tolkien",
+        "de": "J.R.R. Tolkien",
+        "es": "J.R.R. Tolkien",
+        "fr": "J.R.R. Tolkien",
+        "it": "J.R.R. Tolkien",
+        "ja": "J.R.R.トールキン",
+        "ko": "J.R.R. 톨킨",
+        "pt": "J.R.R. Tolkien",
+        "ru": "Дж. Р. Р. Толкин",
+        "tr": "J.R.R. Tolkien",
+        "zh": "J.R.R.托尔金"
+      },
+      "occasion": {
+        "en": "on where Sam's surname came from",
+        "de": "über die Herkunft von Sams Nachnamen",
+        "es": "sobre el origen del apellido de Sam",
+        "fr": "sur l'origine du nom de famille de Sam",
+        "it": "sull'origine del cognome di Sam",
+        "ja": "サムの姓の由来について",
+        "ko": "샘의 성씨 유래에 대해",
+        "pt": "sobre a origem do sobrenome de Sam",
+        "ru": "о происхождении фамилии Сэма",
+        "tr": "Sam'in soyadının nereden geldiği üzerine",
+        "zh": "谈山姆姓氏的由来"
+      }
+    },
+    {
+      "speaker": {
+        "en": "J.R.R. Tolkien",
+        "de": "J.R.R. Tolkien",
+        "es": "J.R.R. Tolkien",
+        "fr": "J.R.R. Tolkien",
+        "it": "J.R.R. Tolkien",
+        "ja": "J.R.R.トールキン",
+        "ko": "J.R.R. 톨킨",
+        "pt": "J.R.R. Tolkien",
+        "ru": "Дж. Р. Р. Толкин",
+        "tr": "J.R.R. Tolkien",
+        "zh": "J.R.R.托尔金"
+      },
+      "occasion": {
+        "en": "to a real-life namesake of the hobbit, 18 March 1956",
+        "de": "an einen wirklichen Namensvetter des Hobbits, 18. März 1956",
+        "es": "a un tocayo real del hobbit, 18 de marzo de 1956",
+        "fr": "à un homonyme bien réel du Hobbit, le 18 mars 1956",
+        "it": "a un omonimo dello Hobbit in carne e ossa, 18 marzo 1956",
+        "ja": "このホビットと同名の実在の人物に、1956年3月18日",
+        "ko": "이 호빗과 이름이 같은 실존 인물에게, 1956년 3월 18일",
+        "pt": "a um homônimo do hobbit na vida real, 18 de março de 1956",
+        "ru": "реальному тёзке хоббита, 18 марта 1956 года",
+        "tr": "hobbitin gerçek hayattaki bir adaşına, 18 Mart 1956",
+        "zh": "致现实中一位与这个霍比特人同名的人，1956年3月18日"
+      }
+    },
+    {
+      "speaker": {
+        "en": "J.R.R. Tolkien",
+        "de": "J.R.R. Tolkien",
+        "es": "J.R.R. Tolkien",
+        "fr": "J.R.R. Tolkien",
+        "it": "J.R.R. Tolkien",
+        "ja": "J.R.R.トールキン",
+        "ko": "J.R.R. 톨킨",
+        "pt": "J.R.R. Tolkien",
+        "ru": "Дж. Р. Р. Толкин",
+        "tr": "J.R.R. Tolkien",
+        "zh": "J.R.R.托尔金"
+      },
+      "occasion": {
+        "en": "in his journal, after hearing from a real Sam Gamgee",
+        "de": "in seinem Tagebuch, nach dem Brief eines echten Sam Gamdschie",
+        "es": "en su diario, tras tener noticias de un Sam Gamyi de carne y hueso",
+        "fr": "dans son journal, après qu'un vrai Sam Gamegie lui eut écrit",
+        "it": "nel suo diario, dopo che un vero Sam Gamgee gli aveva scritto",
+        "ja": "実在のサム・ギャムジーから便りを受けたのち、日記に",
+        "ko": "현실의 ‘감지네 샘’에게서 연락을 받은 뒤, 일기에서",
+        "pt": "em seu diário, após receber notícias de um Sam Gamgi de verdade",
+        "ru": "в дневнике, получив письмо от настоящего Сэма Гэмджи",
+        "tr": "günlüğünde, gerçek bir Sam Gamgee'den haber aldıktan sonra",
+        "zh": "写于日记，在收到现实中一位山姆·甘姆吉的来信之后"
+      }
+    }
+  ]
+}

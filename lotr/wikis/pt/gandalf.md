@@ -1,4 +1,4 @@
-![](gandalf/1.jpg)
+![Gandalf, o Cinzento, com seu chapéu pontudo e seu cajado de madeira](gandalf/1.jpg)
 
 <53>**Gandalf, o Cinzento**, mais tarde conhecido como **Gandalf, o Branco**, e originalmente chamado de **Olórin**, foi um Istar (mago), enviado à Terra-média na Terceira Era para combater a ameaça de Sauron. Ele se juntou a Thorin II Escudo de Carvalho e à sua companhia para retomar de Smaug a Montanha Solitária, ajudou a formar a Sociedade do Anel para destruir o Um Anel e liderou os Povos Livres na campanha final da Guerra do Anel.
 
@@ -69,7 +69,7 @@
 
 ## *Liderando a companhia*
 
-![](gandalf/0.jpg)
+![Gandalf, o Cinzento, observa sob a aba larga do chapéu (filme)](gandalf/0.jpg)
 
 <53>Sentindo que um hobbit deveria participar, Gandalf lembrou-se de Bilbo Bolseiro. A princípio encontrou apenas Holman Mão Verde, pois Bilbo havia saído por ocasião do ano-novo élfico, algo que convenceu Gandalf de que Bilbo era a pessoa certa para o trabalho. Ele visitou Bilbo mais tarde, trazendo consigo os parentes de Thorin. No final, Gandalf convenceu o relutante Bolseiro a se tornar um ladrão a serviço de Thorin. Gandalf então acompanhou Thorin e Companhia a Valfenda. Durante a jornada, Gandalf foi fundamental para salvar a vida dos viajantes em várias calamidades. Ele os salvou de um trio de trolls de pedra e, mais tarde, obteve a lendária espada Glamdring do tesouro desses trolls; Gandalf a portou a partir de então.
 
@@ -235,7 +235,7 @@
 
 <53>No entanto, foi o próprio Sauron quem se tornou vítima da armadilha de Gandalf. Sem que ninguém soubesse, Frodo e Sam haviam conseguido escalar a Montanha da Perdição e, no momento em que começava a Batalha do Portão Negro, Frodo estava diante das Fendas da Perdição. Mas o poder e a sedução do Anel finalmente venceram sua vontade, e ele pôs o Anel no dedo, reivindicando-o para si. Imediatamente os Nazgûl foram convocados por seu senhor, que, aterrorizado, percebeu seu erro: os inimigos pretendiam destruir o seu Anel.
 
-![](gandalf/22.jpg)
+![Uma águia vem buscar Frodo e Sam nas encostas da Montanha da Perdição](gandalf/22.jpg)
 
 #### Gandalf, com Gwaihir, resgata Frodo e Sam
 
@@ -286,7 +286,7 @@
 
 ---
 
-![](gandalf/25.jpg)
+![Gandalf, o Cinzento, fuma seu cachimbo de haste longa (filme)](gandalf/25.jpg)
 
 <53>Gandalf é frequentemente descrito em O Senhor dos Anéis como alguém que se irrita com facilidade e com igual facilidade ri. Sua profunda sabedoria e compaixão derivavam claramente da paciência que aprendera em Valinor, assim como seu cuidado por todas as criaturas de boa vontade devia vir de seu forte senso de piedade para com os fracos. Tanto sua paciência quanto seu senso de piedade se revelaram repetidas vezes, estendendo-se até mesmo aos servos de seus inimigos.
 

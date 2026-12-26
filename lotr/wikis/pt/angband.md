@@ -1,4 +1,4 @@
-![](angband/1.jpg)
+![Angband, fortaleza de Morgoth, sob os picos flamejantes de Thangorodrim](angband/1.jpg)
 
 > *"os elfos julgaram que o mal estava terminado para sempre, e não era verdade"*
 >> \- Elrond, a seu Conselho em Valfenda, sobre a queda de Thangorodrim, em A Sociedade do Anel
@@ -73,7 +73,7 @@
 
 ## **Os cativos**
 
-![](turinTurambar/2.jpg)
+![Húrin na cadeira de pedra em Thangorodrim, cativo de Morgoth](turinTurambar/2.jpg)
 
 #### Húrin em sua cadeira de pedra, no alto de Thangorodrim
 

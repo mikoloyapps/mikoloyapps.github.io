@@ -1,0 +1,197 @@
+{
+  "sentence": {
+    "en": "Nerdanel the Wise, a sculptor of lifelike statues, bore Fëanor seven sons and refused to follow him when he left Valinor for Middle-earth.",
+    "de": "Nerdanel die Weise, Bildhauerin lebensechter Statuen, gebar Feanor sieben Söhne und weigerte sich, ihm zu folgen, als er Valinor verließ und nach Mittelerde zog.",
+    "es": "Nerdanel la Sabia, escultora de estatuas que parecían vivas, dio siete hijos a Fëanor y se negó a seguirlo cuando él dejó Valinor para ir a la Tierra Media.",
+    "fr": "Nerdanel la Sage, qui sculptait des statues criantes de vie, donna sept fils à Fëanor et refusa de le suivre quand il quitta Valinor pour la Terre du Milieu.",
+    "it": "Nerdanel la Saggia, scultrice di statue che parevano vive, diede a Fëanor sette figli e rifiutò di seguirlo quando egli lasciò Valinor per la Terra di Mezzo.",
+    "ja": "生けるがごとき像を刻んだ彫刻家、賢きネアダネルは、フェアノールとの間に七人の息子をもうけたが、中つ国を目指してヴァリノールを去る夫に従うことは拒んだ。",
+    "ko": "살아 있는 듯한 조각상을 빚은 지혜로운 네르다넬은 페아노르에게 일곱 아들을 낳아 주었으나, 발리노르를 떠나 가운데땅으로 향하는 그를 따르기를 거부했다.",
+    "pt": "Nerdanel, a Sábia, escultora de estátuas que pareciam vivas, deu sete filhos a Fëanor e se recusou a segui-lo quando ele trocou Valinor pela Terra-média.",
+    "ru": "Нерданель Мудрая, ваявшая статуи, неотличимые от живых, родила Феанору семерых сыновей, но отказалась последовать за ним, когда он ушёл из Валинора в Средиземье.",
+    "tr": "Canlı gibi duran heykellerin ustası Bilge Nerdanel, Fëanor'a yedi oğul verdi; ama o Valinor'dan ayrılıp Orta Dünya'ya giderken peşinden gitmeyi reddetti.",
+    "zh": "睿智的诺丹妮尔是一位雕塑家，所塑之像栩栩如生；她为费艾诺生下七个儿子，却在他离开维林诺前往中洲时拒绝同行。"
+  },
+  "facts": [
+    {
+      "label": "spouse",
+      "wiki": "feanor"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Seven, from Maedhros to Amras",
+        "de": "Sieben, von Maedhros bis Amras",
+        "es": "Siete, de Maedhros a Amras",
+        "fr": "Sept, de Maedhros à Amras",
+        "it": "Sette, da Maedhros ad Amras",
+        "ja": "マイズロスからアムラスまでの七人",
+        "ko": "마에드로스부터 암라스까지 일곱 명",
+        "pt": "Sete, de Maedhros a Amras",
+        "ru": "Семеро, от Маэдроса до Амраса",
+        "tr": "Maedhros'tan Amras'a yedi kardeş",
+        "zh": "七子，从迈兹洛斯到阿姆拉斯"
+      },
+      "wiki": "sonsOfFeanor"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Deceptively lifelike statues",
+        "de": "Täuschend lebensechte Statuen",
+        "es": "Estatuas que se dirían vivas",
+        "fr": "Des statues qu'on croirait vivantes",
+        "it": "Statue così vere da ingannare l'occhio",
+        "ja": "本物と見まがうばかりの彫像",
+        "ko": "진짜로 착각할 만큼 생생한 조각상",
+        "pt": "Estátuas que pareciam vivas",
+        "ru": "Статуи, неотличимые от живых",
+        "tr": "Görenin canlı sandığı heykeller",
+        "zh": "足以乱真的雕像"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "mahtan"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Stayed in Aman, free of the Doom",
+        "de": "In Aman geblieben, frei vom Fluch",
+        "es": "Se quedó en Aman, libre de la Maldición",
+        "fr": "Restée en Aman, hors de la Malédiction",
+        "it": "Rimase in Aman, libera dalla Condanna",
+        "ja": "アマンに残り、呪いを免れる",
+        "ko": "아만에 남아 만도스의 심판을 면함",
+        "pt": "Ficou em Aman, livre da Condenação",
+        "ru": "Осталась в Амане, Рок её не коснулся",
+        "tr": "Aman'da kaldı, Hüküm'den etkilenmedi",
+        "zh": "留在阿门洲，未受厄运牵累"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Nerdanel marries Fëanor, the eldest son of King Finwë",
+        "de": "Nerdanel heiratet Feanor, den ältesten Sohn König Finwes",
+        "es": "Nerdanel se casa con Fëanor, el hijo mayor del rey Finwë",
+        "fr": "Nerdanel épouse Fëanor, fils aîné du roi Finwë",
+        "it": "Nerdanel sposa Fëanor, il figlio maggiore di re Finwë",
+        "ja": "ネアダネルがフィンウェ王の長子フェアノールと結婚する",
+        "ko": "네르다넬이 핀웨 왕의 맏아들 페아노르와 혼인한다",
+        "pt": "Nerdanel casa-se com Fëanor, o filho mais velho do Rei Finwë",
+        "ru": "Нерданель выходит замуж за Феанора, старшего сына короля Финвэ",
+        "tr": "Nerdanel, Kral Finwë'nin en büyük oğlu Fëanor'la evlenir",
+        "zh": "诺丹妮尔与芬威王的长子费艾诺成婚"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel's father Mahtan teaches Fëanor to make things in metal and in stone",
+        "de": "Nerdanels Vater Mahtan lehrt Feanor die Arbeit in Metall und Stein",
+        "es": "Mahtan, padre de Nerdanel, enseña a Fëanor a trabajar el metal y la piedra",
+        "fr": "Mahtan, père de Nerdanel, enseigne à Fëanor le travail du métal et de la pierre",
+        "it": "Mahtan, padre di Nerdanel, insegna a Fëanor a creare oggetti in metallo e in pietra",
+        "ja": "ネアダネルの父マハタンが、フェアノールに金属と石の細工を教える",
+        "ko": "네르다넬의 아버지 마흐탄이 페아노르에게 금속과 돌로 물건을 만드는 기술을 가르친다",
+        "pt": "Mahtan, pai de Nerdanel, ensina Fëanor a trabalhar o metal e a pedra",
+        "ru": "Махтан, отец Нерданели, учит Феанора работать с металлом и камнем",
+        "tr": "Nerdanel'in babası Mahtan, Fëanor'a metalden ve taştan eserler yapmayı öğretir",
+        "zh": "诺丹妮尔的父亲玛赫坦教导费艾诺用金属和石头制作器物"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel bears Fëanor seven sons, the youngest of them Amrod and Amras",
+        "de": "Nerdanel schenkt Feanor sieben Söhne, die jüngsten sind Amrod und Amras",
+        "es": "Nerdanel da a Fëanor siete hijos, de los que Amrod y Amras son los menores",
+        "fr": "Nerdanel donne sept fils à Fëanor, dont les plus jeunes sont Amrod et Amras",
+        "it": "Nerdanel dà a Fëanor sette figli, i più giovani dei quali sono Amrod e Amras",
+        "ja": "ネアダネルがフェアノールとの間に、末のアムロドとアムラスまで七人の息子をもうける",
+        "ko": "네르다넬이 페아노르에게 일곱 아들을 낳아 주며, 그중 막내가 암로드와 암라스다",
+        "pt": "Nerdanel dá sete filhos a Fëanor, dos quais Amrod e Amras são os mais novos",
+        "ru": "Нерданель рожает Феанору семерых сыновей, младшие из которых — Амрод и Амрас",
+        "tr": "Nerdanel, Fëanor'a yedi oğul verir; en küçükleri Amrod ile Amras'tır",
+        "zh": "诺丹妮尔为费艾诺生下七个儿子，最小的是阿姆罗德和阿姆拉斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel tempers Fëanor's pride and is for a time the only one able to influence him",
+        "de": "Nerdanel zügelt Feanors Stolz und kann eine Zeit lang als Einzige auf ihn einwirken",
+        "es": "Nerdanel templa el orgullo de Fëanor y es durante un tiempo la única capaz de influir en él",
+        "fr": "Nerdanel tempère l'orgueil de Fëanor et reste un temps la seule à avoir de l'influence sur lui",
+        "it": "Nerdanel tempera l'orgoglio di Fëanor ed è per un certo tempo la sola a poter influire su di lui",
+        "ja": "ネアダネルがフェアノールの驕りを和らげ、一時は彼を動かせるただ一人の者となる",
+        "ko": "네르다넬이 페아노르의 오만을 다스리며, 한동안 그를 움직일 수 있는 유일한 이가 된다",
+        "pt": "Nerdanel modera o orgulho de Fëanor e, por algum tempo, é a única capaz de influenciá-lo",
+        "ru": "Нерданель смиряет гордыню Феанора, и какое-то время лишь она одна способна на него влиять",
+        "tr": "Nerdanel, Fëanor'un gururunu yumuşatır ve bir süre ona söz geçirebilen tek kişi olur",
+        "zh": "诺丹妮尔缓和了费艾诺的骄傲，一度是唯一能左右他的人"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel begs Fëanor to leave Amrod and Amras with her, but he accuses her of siding with the Valar",
+        "de": "Nerdanel fleht Feanor an, ihr Amrod und Amras zu lassen, doch er wirft ihr vor, zu den Valar zu halten",
+        "es": "Nerdanel ruega a Fëanor que le deje a Amrod y Amras, pero él la acusa de ponerse del lado de los Valar",
+        "fr": "Nerdanel supplie Fëanor de lui laisser Amrod et Amras, mais il l'accuse d'être du côté des Valar",
+        "it": "Nerdanel supplica Fëanor di lasciarle Amrod e Amras, ma lui la accusa di parteggiare per i Valar",
+        "ja": "ネアダネルはアムロドとアムラスを手元に残すよう乞うが、フェアノールはヴァラールの味方だと彼女を責める",
+        "ko": "네르다넬이 암로드와 암라스를 두고 가라고 애원하지만, 페아노르는 그녀가 발라들 편이라고 비난한다",
+        "pt": "Nerdanel implora a Fëanor que lhe deixe Amrod e Amras, mas ele a acusa de tomar o partido dos Valar",
+        "ru": "Нерданель умоляет Феанора оставить ей Амрода и Амраса, но он обвиняет её в том, что она заодно с валар",
+        "tr": "Nerdanel, Amrod ile Amras'ı yanında bıraksın diye Fëanor'a yalvarır, ama Valar'dan yana olmakla suçlanır",
+        "zh": "诺丹妮尔恳求费艾诺把阿姆罗德和阿姆拉斯留给她，他却指责她偏向维拉"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel warns Fëanor at their parting that he will not keep all of their sons",
+        "de": "Beim Abschied warnt Nerdanel Feanor, dass er nicht alle ihre Söhne behalten wird",
+        "es": "Nerdanel advierte a Fëanor al despedirse de que no conservará a todos sus hijos",
+        "fr": "Au moment des adieux, Nerdanel avertit Fëanor qu'il ne gardera pas tous leurs fils",
+        "it": "Al momento dell'addio Nerdanel avverte Fëanor che non conserverà tutti i loro figli",
+        "ja": "別れに際し、ネアダネルがフェアノールに、息子たち全員を失わずにはいられまいと警告する",
+        "ko": "네르다넬이 헤어지는 자리에서 페아노르에게 아들들을 모두 지키지는 못하리라고 경고한다",
+        "pt": "Na despedida, Nerdanel avisa Fëanor de que ele não conservará todos os filhos",
+        "ru": "При расставании Нерданель предупреждает Феанора, что всех их сыновей ему не сберечь",
+        "tr": "Nerdanel, ayrılırlarken Fëanor'u oğullarının hepsini elinde tutamayacağı konusunda uyarır",
+        "zh": "诺丹妮尔在离别时警告费艾诺，他们的儿子他不会个个都保得住"
+      }
+    },
+    {
+      "text": {
+        "en": "Nerdanel stays behind in Aman when Fëanor and their seven sons leave for Middle-earth",
+        "de": "Nerdanel bleibt in Aman zurück, als Feanor und die sieben Söhne nach Mittelerde aufbrechen",
+        "es": "Nerdanel se queda en Aman cuando Fëanor y los siete hijos de ambos parten hacia la Tierra Media",
+        "fr": "Nerdanel reste en Aman quand Fëanor et leurs sept fils partent pour la Terre du Milieu",
+        "it": "Nerdanel resta in Aman quando Fëanor e i loro sette figli partono per la Terra di Mezzo",
+        "ja": "フェアノールと七人の息子が中つ国へ旅立ち、ネアダネルはアマンに残る",
+        "ko": "페아노르와 일곱 아들이 가운데땅으로 떠날 때 네르다넬은 아만에 남는다",
+        "pt": "Nerdanel fica em Aman quando Fëanor e os sete filhos do casal partem para a Terra-média",
+        "ru": "Нерданель остаётся в Амане, когда Феанор и семеро их сыновей уходят в Средиземье",
+        "tr": "Fëanor ile yedi oğlu Orta Dünya'ya doğru yola çıkarken Nerdanel Aman'da kalır",
+        "zh": "费艾诺与七个儿子动身前往中洲，诺丹妮尔独自留在阿门洲"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Nerdanel's grandson Celebrimbor, who forged the three Elven Rings, dies in the fall of Eregion",
+        "de": "Nerdanels Enkel Celebrimbor, der Schmied der drei Elbenringe, stirbt beim Untergang Eregions",
+        "es": "Celebrimbor, nieto de Nerdanel y forjador de los tres Anillos de los Elfos, muere en la caída de Eregion",
+        "fr": "Celebrimbor, petit-fils de Nerdanel et forgeron des trois Anneaux Elfiques, meurt à la chute de l'Eregion",
+        "it": "Celebrimbor, nipote di Nerdanel e artefice dei tre Anelli degli Elfi, muore nella caduta dell'Eregion",
+        "ja": "三つのエルフの指輪を鍛えたネアダネルの孫ケレブリンボールが、エレギオンの陥落で命を落とす",
+        "ko": "네르다넬의 손자이자 세 요정 반지를 만든 켈레브림보르가 에레기온이 함락될 때 죽는다",
+        "pt": "Celebrimbor, neto de Nerdanel e forjador dos três Anéis Élficos, morre na queda de Eregion",
+        "ru": "Внук Нерданели Келебримбор, выковавший три Кольца эльфов, погибает при падении Эрегиона",
+        "tr": "Nerdanel'in torunu, Üç Elf Yüzüğü'nü döven Celebrimbor, Eregion'un düşüşünde ölür",
+        "zh": "诺丹妮尔的孙子、三枚精灵戒指的铸造者凯勒布林博，在埃瑞吉安陷落时丧生"
+      }
+    }
+  ]
+}

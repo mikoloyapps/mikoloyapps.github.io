@@ -1,0 +1,124 @@
+{
+  "sentence": {
+    "en": "Elenwë was the only Vanya known to go into exile with the Noldor; she died on the ice of the Helcaraxë, but her golden hair lived on in her daughter Idril.",
+    "de": "Elenwe war die einzige bekannte Vanya, die mit den Noldor in die Verbannung ging; sie starb im Eis der Helcaraxe, doch ihr goldenes Haar lebte in ihrer Tochter Idril fort.",
+    "es": "Elenwë fue la única Vanya de quien se sabe que partió al exilio con los Noldor; murió en los hielos del Helcaraxë, pero su cabello dorado pervivió en su hija Idril.",
+    "fr": "Seule Vanya connue pour avoir suivi les Noldor en exil, Elenwë périt sur les glaces de la Helcaraxë, mais sa chevelure d'or revécut chez sa fille Idril.",
+    "it": "Elenwë fu l'unica dei Vanyar di cui si sappia che seguì i Noldor in esilio; morì tra i ghiacci dell'Helcaraxë, ma i suoi capelli d'oro rivissero nella figlia Idril.",
+    "ja": "エレンウェは、ノルドールの流謫（るたく）の旅に加わったことが知られる、ただ一人のヴァンヤ。ヘルカラクセの氷原に命を落としたが、その金髪は娘イドリルに受け継がれた。",
+    "ko": "엘렌웨는 놀도르의 망명길에 동행했다고 알려진 유일한 바냐로, 헬카락세의 얼음 위에서 목숨을 잃었지만 그 금발은 딸 이드릴에게 이어졌다.",
+    "pt": "Elenwë foi a única Vanya de que se sabe ter partido para o exílio com os Noldor; morreu no gelo do Helcaraxë, mas seus cabelos dourados sobreviveram na filha, Idril.",
+    "ru": "Эленвэ — единственная из ваньяр, о ком известно, что она ушла в изгнание с нолдор; она погибла во льдах Хелкараксэ, но её золотые волосы унаследовала дочь Идриль.",
+    "tr": "Elenwë, Noldor'la birlikte sürgüne gittiği bilinen tek Vanya'ydı; Helcaraxë'nin buzlarında can verdi, ama altın saçları kızı Idril'de yaşamaya devam etti.",
+    "zh": "埃兰薇是已知唯一随诺多族踏上流亡之路的凡雅族人；她葬身于赫尔卡拉克西的坚冰之间，一头金发却在女儿伊缀尔身上延续了下来。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "wiki": "vanyar"
+    },
+    {
+      "label": "spouse",
+      "wiki": "turgon"
+    },
+    {
+      "label": "daughter",
+      "wiki": "idril"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Died crossing the Helcaraxë",
+        "de": "Tod beim Überqueren der Helcaraxe",
+        "es": "Murió al cruzar el Helcaraxë",
+        "fr": "Morte en traversant la Helcaraxë",
+        "it": "Morta nella traversata dell'Helcaraxë",
+        "ja": "ヘルカラクセを渡る途中で死去",
+        "ko": "헬카락세를 건너다 사망",
+        "pt": "Morta na travessia do Helcaraxë",
+        "ru": "Погибла при переходе через Хелкараксэ",
+        "tr": "Helcaraxë'yi geçerken öldü",
+        "zh": "在横渡赫尔卡拉克西途中丧生"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Only Vanya known to join the exile",
+        "de": "Einzige bekannte Vanya im Exil",
+        "es": "Única Vanya conocida en el exilio",
+        "fr": "Seule Vanya connue parmi les Exilés",
+        "it": "Unica Vanya nota tra gli Esuli",
+        "ja": "流謫に加わったと知られる唯一のヴァンヤ",
+        "ko": "망명에 동참했다고 알려진 유일한 바냐",
+        "pt": "Única Vanya conhecida entre os Exilados",
+        "ru": "Единственная известная ванья-изгнанница",
+        "tr": "Sürgüne katıldığı bilinen tek Vanya",
+        "zh": "已知唯一加入流亡的凡雅族人"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Elenwë gives birth to Idril, who inherits the golden hair of the Vanyar",
+        "de": "Elenwe bringt Idril zur Welt, die das goldene Haar der Vanyar erbt",
+        "es": "Elenwë da a luz a Idril, que hereda el cabello dorado de los Vanyar",
+        "fr": "Elenwë donne naissance à Idril, qui hérite des cheveux d'or des Vanyar",
+        "it": "Elenwë dà alla luce Idril, che eredita i capelli d'oro dei Vanyar",
+        "ja": "エレンウェが、ヴァンヤールの金髪を受け継ぐ娘イドリルを産む",
+        "ko": "엘렌웨가 바냐르의 금발을 물려받은 딸 이드릴을 낳는다",
+        "pt": "Elenwë dá à luz Idril, que herda os cabelos dourados dos Vanyar",
+        "ru": "У Эленвэ рождается Идриль, унаследовавшая золотые волосы ваньяр",
+        "tr": "Elenwë, Vanyar'ın altın saçlarını miras alan Idril'i dünyaya getirir",
+        "zh": "埃兰薇生下伊缀尔，女儿继承了凡雅族的金发"
+      }
+    },
+    {
+      "text": {
+        "en": "Elenwë leaves Valinor with her husband Turgon and the exiled Noldor",
+        "de": "Elenwe verlässt Valinor mit ihrem Gemahl Turgon und den verbannten Noldor",
+        "es": "Elenwë abandona Valinor con su esposo Turgon y los Noldor exiliados",
+        "fr": "Elenwë quitte Valinor avec son époux Turgon et les Noldor en exil",
+        "it": "Elenwë lascia Valinor con il marito Turgon e i Noldor in esilio",
+        "ja": "エレンウェが、夫トゥアゴンや流謫のノルドールとともにヴァリノールを去る",
+        "ko": "엘렌웨가 남편 투르곤과 망명길에 오른 놀도르를 따라 발리노르를 떠난다",
+        "pt": "Elenwë deixa Valinor com o marido, Turgon, e os Noldor exilados",
+        "ru": "Эленвэ покидает Валинор вместе с мужем Тургоном и нолдор-изгнанниками",
+        "tr": "Elenwë, kocası Turgon ve sürgüne giden Noldor'la birlikte Valinor'dan ayrılır",
+        "zh": "埃兰薇随丈夫图尔巩与流亡的诺多族一同离开维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Elenwë dies crossing the ice of the Helcaraxë, and Turgon almost perishes trying to rescue her",
+        "de": "Elenwe stirbt beim Zug über das Eis der Helcaraxe; Turgon kommt beim Versuch, sie zu retten, fast um",
+        "es": "Elenwë muere al cruzar los hielos del Helcaraxë, y Turgon casi perece al intentar rescatarla",
+        "fr": "Elenwë meurt en traversant les glaces de la Helcaraxë ; Turgon manque de périr en voulant la sauver",
+        "it": "Elenwë muore attraversando i ghiacci dell'Helcaraxë, e Turgon rischia di perire nel tentativo di salvarla",
+        "ja": "エレンウェがヘルカラクセの氷原を渡る途中で命を落とし、救おうとしたトゥアゴンも危うく死にかける",
+        "ko": "엘렌웨가 헬카락세의 얼음을 건너다 죽고, 투르곤도 아내를 구하려다 목숨을 잃을 뻔한다",
+        "pt": "Elenwë morre na travessia do gelo do Helcaraxë, e Turgon quase perece ao tentar salvá-la",
+        "ru": "Эленвэ гибнет при переходе через льды Хелкараксэ; Тургон, пытаясь её спасти, едва не погибает сам",
+        "tr": "Elenwë, Helcaraxë'nin buzlarını aşarken ölür; onu kurtarmaya çalışan Turgon da ölümden döner",
+        "zh": "埃兰薇在横渡赫尔卡拉克西的坚冰时丧生，图尔巩为救她险些丢了性命"
+      }
+    },
+    {
+      "when": "FA 503",
+      "text": {
+        "en": "Elenwë's grandson Eärendil is born in Gondolin to Idril and Tuor",
+        "de": "Elenwes Enkel Earendil kommt in Gondolin als Sohn von Idril und Tuor zur Welt",
+        "es": "Nace en Gondolin Eärendil, nieto de Elenwë e hijo de Idril y Tuor",
+        "fr": "Eärendil, petit-fils d'Elenwë, naît à Gondolin d'Idril et de Tuor",
+        "it": "A Gondolin nasce Eärendil, figlio di Idril e Tuor e nipote di Elenwë",
+        "ja": "エレンウェの孫エアレンディルが、イドリルとトゥオルの子としてゴンドリンに生まれる",
+        "ko": "엘렌웨의 손자 에아렌딜이 곤돌린에서 이드릴과 투오르의 아들로 태어난다",
+        "pt": "Eärendil, neto de Elenwë, nasce em Gondolin, filho de Idril e Tuor",
+        "ru": "В Гондолине у Идрили и Туора рождается Эарендиль, внук Эленвэ",
+        "tr": "Elenwë'nin torunu Eärendil, Idril ile Tuor'un oğlu olarak Gondolin'de doğar",
+        "zh": "埃兰薇的外孙埃雅仁迪尔在刚多林出生，父母是图奥与伊缀尔"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](dwarves/1.jpg)
+![Thorin Oakenshield and the Dwarves of his company (film)](dwarves/1.jpg)
 
 > *"Far over the misty mountains cold To dungeons deep and caverns old"*
 >> \- Thorin's company, singing in Bilbo's house at Bag End, in The Hobbit
@@ -58,7 +58,7 @@
 
 <53>In TA 1980 the miners of Khazad-dûm, following the mithril ever deeper, woke a Balrog, a demon of fire and shadow that had hidden there since the fall of Morgoth. It killed King Durin VI, then his son, and the people fled. Thráin I founded a new kingdom at Erebor, the Lonely Mountain. Its wealth became famous under his descendant Thrór, until the dragon Smaug came for it in TA 2770.
 
-![](battleOfAzanulbizar/1.jpg)
+![A Dwarf with raised axe defies the Orcs before a great Dwarven gate](battleOfAzanulbizar/1.jpg)
 
 #### The Battle of Azanulbizar before the gates of Moria
 

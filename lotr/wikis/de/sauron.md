@@ -1,4 +1,4 @@
-![](sauron/1.jpg)
+![Sauron schreitet aus den Flammen, gekrönt und mit dem Streitkolben in der Hand](sauron/1.jpg)
 
 > *„Nun wuchsen Saurons Begierde und Hochmut, bis er keine Grenzen mehr kannte, und er beschloss, sich zum Herrn aller Dinge in Mittelerde zu machen und die Elben zu vernichten und, wenn möglich, den Untergang von Númenor herbeizuführen. Er duldete weder Freiheit noch Nebenbuhlerschaft und nannte sich Herr der Erde. Eine Maske konnte er noch tragen, sodass er, wenn er wollte, die Augen der Menschen täuschen konnte und ihnen weise und schön erschien. Doch er herrschte lieber durch Gewalt und Furcht, wo sie etwas ausrichten konnten; und jene, die seinen Schatten sich über die Welt ausbreiten sahen, nannten ihn den Dunklen Herrscher und gaben ihm den Namen Feind; und er sammelte wieder unter seiner Herrschaft all die üblen Wesen aus den Tagen Morgoths, die noch auf Erden oder darunter geblieben waren, und die Orks standen unter seinem Befehl und vermehrten sich wie die Fliegen.“*
 >> \- Das Silmarillion
@@ -14,13 +14,13 @@
 
 ## **Jahre der Lampen**
 
-![](sauron/18.jpg)
+![Saurons Helm in Nahaufnahme (Film)](sauron/18.jpg)
 
 <53>Saurons ursprünglicher Name war **Mairon**. Er war der mächtigste Maia des Vala Aule, des Schmieds, lernte von ihm viel über die Schmiedekunst und das Handwerk, wurde selbst ein großer Handwerker und war „mächtig im Wissen“ von Aules Volk. Er gehörte zu den mächtigsten Maiar.
 
 <53>In dieser Zeit war Mairon so, wie Eru ihn geschaffen hatte: gut und unverdorben. Seine größte Tugend war seine Liebe zu Ordnung und Vollkommenheit sowie seine Abneigung gegen jede Verschwendung. Doch eben dies sollte auch zur Ursache seines Falls werden, denn Mairon erkannte in Melkor den Willen und die Macht, die ihm helfen würden, seine eigenen Ziele schneller zu erreichen, als wenn er sie allein verfolgte. Während Melkor jedoch Mittelerde selbst entweder beherrschen oder zerstören wollte, war es Mairons Wunsch, über Geist und Willen seiner Geschöpfe zu gebieten, und zwar zu deren eigenem Besten, wie er meinte. Um seine wunderbaren Pläne zu verwirklichen, trachtete Mairon danach, die ihm angeborene Macht zu mehren, und diese Macht wurde mit der Zeit zum Selbstzweck. So geriet er in Melkors Netz, trat in dessen Gefolge ein und wurde bald sein wichtigster (wenn auch eigennütziger) Handlanger.
 
-![](sauron/0.jpg)
+![Sauron, der Dunkle Herrscher, mit Stachelhelm und schwarzer Rüstung (Film)](sauron/0.jpg)
 
 <53>Nachdem er sich mit Morgoth verbündet hatte, wahrte Mairon nach außen hin die Treue zu den Valar, gab jedoch heimlich Nachrichten über ihr Tun an Morgoth weiter. Erst als Morgoth seine Festungen in Mittelerde errichtet hatte, verließ Mairon Valinor und bekannte sich offen zu ihm, wodurch er zum erklärten Feind der Valar wurde.
 
@@ -196,7 +196,7 @@
 
 ---
 
-![](sauron/17.jpg)
+![Das Auge Saurons, von Flammen umlodert, auf der Spitze von Barad-dûr (Film)](sauron/17.jpg)
 
 <53>Das Symbol Saurons war das Auge Saurons, besonders nachdem er sich in Dol Guldur im Düsterwald wieder erhoben hatte. Im „Herrn der Ringe“ wird es auch das Große Auge, das Auge von Barad-dûr, das Rote Auge, das Lidlose Auge und das Böse Auge genannt. Es verkörpert eindeutig das scheinbar allsehende und allwissende Wesen des Dunklen Herrschers, das seinem eitlen Glauben an die eigene Allmacht als Gottkönig entspringt.
 

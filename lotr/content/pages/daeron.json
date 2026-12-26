@@ -1,0 +1,180 @@
+{
+  "sentence": {
+    "en": "Daeron, minstrel of Doriath, devised the runes later used in Moria and Erebor, and twice betrayed Lúthien, whom he loved, to her father Thingol.",
+    "de": "Daeron, der Spielmann von Doriath, ersann die Runen, die später in Moria und Erebor in Gebrauch waren, und verriet Lúthien, die er liebte, zweimal an ihren Vater Thingol.",
+    "es": "Daeron, trovador de Doriath, ideó las runas que más tarde se usaron en Moria y Erebor, y dos veces delató a Lúthien, a quien amaba, ante su padre, Thingol.",
+    "fr": "Daeron, ménestrel de Doriath, inventa les runes plus tard en usage dans la Moria et à Erebor, et trahit par deux fois Lúthien, qu'il aimait, en la dénonçant à son père, Thingol.",
+    "it": "Menestrello del Doriath, Daeron ideò le rune poi usate a Moria e a Erebor; amava Lúthien, eppure per due volte la tradì, riferendo ogni cosa al padre di lei, Thingol.",
+    "ja": "ドリアスの伶人ダイロンは、のちにモリアやエレボールで用いられるルーン文字を考案したが、愛するルーシエンを二度までも裏切り、その父シンゴルに密告した。",
+    "ko": "도리아스의 음유시인 다에론은 훗날 모리아와 에레보르에서 쓰인 룬 문자를 고안했고, 사랑하는 루시엔을 그녀의 아버지 싱골에게 두 번이나 고해바쳤다.",
+    "pt": "Daeron, menestrel de Doriath, criou as runas mais tarde usadas em Moria e Erebor e traiu duas vezes Lúthien, a quem amava, delatando-a ao pai, Thingol.",
+    "ru": "Даэрон, менестрель Дориата, создал руны, которыми позже писали в Мории и Эреборе, и дважды выдал Лутиэн, которую любил, её отцу Тинголу.",
+    "tr": "Doriath'ın ozanı Daeron, sonradan Moria ile Erebor'da kullanılan rünleri tasarladı; sevdiği Lúthien'i ise iki kez babası Thingol'e ele verdi.",
+    "zh": "多瑞亚斯的吟游诗人戴隆创制了后来通行于墨瑞亚和埃瑞博的如尼文，他深爱露西恩，却两度向她的父亲辛葛告密，出卖了她。"
+  },
+  "facts": [
+    {
+      "label": "people",
+      "wiki": "sindar"
+    },
+    {
+      "label": "serves",
+      "text": {
+        "en": "King Thingol, as minstrel and loremaster",
+        "de": "König Thingol (Spielmann und Gelehrter)",
+        "es": "Rey Thingol, como trovador y sabio",
+        "fr": "Roi Thingol, comme ménestrel et érudit",
+        "it": "Re Thingol, come menestrello e sapiente",
+        "ja": "シンゴル王（伶人・伝承の大家として）",
+        "ko": "싱골 왕(음유시인 겸 전승학자)",
+        "pt": "Rei Thingol, como menestrel e erudito",
+        "ru": "Король Тингол; служил бардом и мудрецом",
+        "tr": "Kral Thingol (ozanı ve irfan üstadı)",
+        "zh": "辛葛王，任吟游诗人兼博学士"
+      },
+      "wiki": "thingol"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Greatest Elven minstrel east of the Sea",
+        "de": "Größter Elbensänger östlich des Meeres",
+        "es": "Mayor trovador elfo al este del Mar",
+        "fr": "Plus grand barde elfe à l'est de la Mer",
+        "it": "Sommo menestrello elfico a est del Mare",
+        "ja": "大海の東で最も優れたエルフの伶人",
+        "ko": "바다 동쪽 최고의 요정 음유시인",
+        "pt": "Maior menestrel élfico a leste do Mar",
+        "ru": "Лучший эльф-менестрель восточнее Моря",
+        "tr": "Deniz'in doğusundaki en büyük elf ozanı",
+        "zh": "大海以东最伟大的精灵吟游诗人"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Doriath",
+        "de": "Doriath",
+        "es": "Doriath",
+        "fr": "Doriath",
+        "it": "Doriath",
+        "ja": "ドリアス",
+        "ko": "도리아스",
+        "pt": "Doriath",
+        "ru": "Дориат",
+        "tr": "Doriath",
+        "zh": "多瑞亚斯"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Lost in the East, lamenting Lúthien",
+        "de": "Im Osten verschollen, klagt um Lúthien",
+        "es": "Perdido en el Este, llorando a Lúthien",
+        "fr": "Perdu dans l'Est, pleurant Lúthien",
+        "it": "Disperso a Est, piangendo Lúthien",
+        "ja": "ルーシエンを嘆きつつ東方で消息を絶つ",
+        "ko": "루시엔을 애도하며 동쪽에서 실종",
+        "pt": "Perdido no Leste, a lamentar Lúthien",
+        "ru": "Сгинул на Востоке, оплакивая Лутиэн",
+        "tr": "Lúthien'e ağıt yakarak Doğu'da kayboldu",
+        "zh": "流落东方，哀悼露西恩"
+      },
+      "wiki": "luthien"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Daeron devises the Cirth, the runes that the Dwarves later spread through Middle-earth",
+        "de": "Daeron ersinnt die Cirth, jene Runen, die später die Zwerge in Mittelerde verbreiten",
+        "es": "Daeron idea las Cirth, las runas que los Enanos difundirán más tarde por la Tierra Media",
+        "fr": "Daeron invente les Cirth, runes que les Nains répandront plus tard à travers la Terre du Milieu",
+        "it": "Daeron idea le Cirth, le rune che i Nani diffonderanno poi nella Terra di Mezzo",
+        "ja": "ダイロンが、のちにドワーフの手で中つ国に広まるルーン文字キアスを考案する",
+        "ko": "다에론이 훗날 난쟁이들이 가운데땅 곳곳에 퍼뜨릴 룬 문자 키르스를 고안한다",
+        "pt": "Daeron cria as Cirth, as runas que os anões mais tarde difundem pela Terra-média",
+        "ru": "Даэрон создаёт кирт — руны, которые гномы позднее разносят по Средиземью",
+        "tr": "Daeron, cücelerin sonradan Orta Dünya'ya yaydığı rünleri, Cirth'i tasarlar",
+        "zh": "戴隆创制如尼文奇尔斯，后来矮人将其传遍中洲"
+      }
+    },
+    {
+      "when": "FA 20",
+      "text": {
+        "en": "Daeron and Mablung bring Thingol's greetings to Fingolfin at the Mereth Aderthad",
+        "de": "Daeron und Mablung überbringen Fingolfin beim Mereth Aderthad Thingols Grüße",
+        "es": "Daeron y Mablung llevan los saludos de Thingol a Fingolfin en la Mereth Aderthad",
+        "fr": "Daeron et Mablung apportent à Fingolfin les salutations de Thingol lors de la Mereth Aderthad",
+        "it": "Al Mereth Aderthad Daeron e Mablung portano a Fingolfin i saluti di Thingol",
+        "ja": "ダイロンとマブルングが、メレス・アデルサドでフィンゴルフィンにシンゴルの挨拶を伝える",
+        "ko": "다에론과 마블룽이 메레스 아데르사드에서 핑골핀에게 싱골의 인사를 전한다",
+        "pt": "Daeron e Mablung levam a Fingolfin as saudações de Thingol na Mereth Aderthad",
+        "ru": "Даэрон и Маблунг передают Финголфину приветствие Тингола на пиру Мерет Адертад",
+        "tr": "Daeron ile Mablung, Mereth Aderthad'da Thingol'ün selamını Fingolfin'e iletir",
+        "zh": "戴隆与玛布隆出席美瑞斯·阿德萨德，向芬国昐转达辛葛的问候"
+      }
+    },
+    {
+      "text": {
+        "en": "Daeron spies on Lúthien and Beren and reports their secret love to King Thingol",
+        "de": "Daeron belauscht Lúthien und Beren und verrät König Thingol ihre heimliche Liebe",
+        "es": "Daeron espía a Lúthien y Beren y revela su amor secreto al rey Thingol",
+        "fr": "Daeron épie Lúthien et Beren et révèle leur amour secret au roi Thingol",
+        "it": "Daeron spia Lúthien e Beren e rivela a Re Thingol il loro amore segreto",
+        "ja": "ダイロンがルーシエンとベレンの様子をひそかに窺い、二人の秘めた恋をシンゴル王に告げる",
+        "ko": "다에론이 루시엔과 베렌을 엿보고 둘의 은밀한 사랑을 싱골 왕에게 알린다",
+        "pt": "Daeron espiona Lúthien e Beren e revela ao rei Thingol o amor secreto dos dois",
+        "ru": "Даэрон выслеживает Лутиэн и Берена и доносит королю Тинголу об их тайной любви",
+        "tr": "Daeron, Lúthien ile Beren'i gözetler ve gizli aşklarını Kral Thingol'e bildirir",
+        "zh": "戴隆窥见露西恩与贝伦相会，将两人的秘密恋情禀告辛葛王"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien asks Daeron for help to save Beren, but he betrays her plan to her father",
+        "de": "Lúthien bittet Daeron um Hilfe bei Berens Rettung, doch er verrät ihren Plan an ihren Vater",
+        "es": "Lúthien pide ayuda a Daeron para salvar a Beren, pero él delata el plan a su padre",
+        "fr": "Lúthien prie Daeron de l'aider à sauver Beren, mais il la trahit et révèle son plan à Thingol, son père",
+        "it": "Lúthien chiede aiuto a Daeron per salvare Beren, ma lui ne svela il piano al padre",
+        "ja": "ルーシエンがベレンを救うため助けを求めるが、ダイロンはその計画を彼女の父に漏らす",
+        "ko": "루시엔이 베렌을 구하려 도움을 청하지만, 다에론은 그 계획을 그녀의 아버지에게 일러바친다",
+        "pt": "Lúthien pede ajuda a Daeron para salvar Beren, mas ele denuncia o plano ao pai dela",
+        "ru": "Лутиэн просит Даэрона помочь ей спасти Берена, но он выдаёт её замысел отцу",
+        "tr": "Lúthien, Beren'i kurtarmak için Daeron'dan yardım ister, ama o, planı Lúthien'in babasına haber verir",
+        "zh": "露西恩请戴隆帮忙营救贝伦，他却把她的计划透露给她父亲"
+      }
+    },
+    {
+      "text": {
+        "en": "Daeron repents and leaves Doriath to search in vain for the missing Lúthien",
+        "de": "Daeron bereut und verlässt Doriath, um vergeblich nach der verschwundenen Lúthien zu suchen",
+        "es": "Daeron se arrepiente y abandona Doriath para buscar en vano a la desaparecida Lúthien",
+        "fr": "Pris de remords, Daeron quitte Doriath et cherche en vain Lúthien, disparue",
+        "it": "Daeron si pente e lascia il Doriath per cercare invano la scomparsa Lúthien",
+        "ja": "ダイロンが悔いてドリアスを去り、行方の知れないルーシエンをむなしく探し歩く",
+        "ko": "다에론이 뉘우치고 도리아스를 떠나 사라진 루시엔을 찾아 헤매지만 끝내 찾지 못한다",
+        "pt": "Daeron se arrepende e deixa Doriath numa busca vã pela desaparecida Lúthien",
+        "ru": "Раскаявшись, Даэрон покидает Дориат и тщетно ищет пропавшую Лутиэн",
+        "tr": "Daeron pişman olur, Doriath'tan ayrılıp kayıp Lúthien'i arar ama bulamaz",
+        "zh": "戴隆心生悔恨，离开多瑞亚斯寻找失踪的露西恩，却徒劳无功"
+      }
+    },
+    {
+      "text": {
+        "en": "Daeron crosses the Blue Mountains and laments Lúthien beside dark waters in the East",
+        "de": "Daeron überquert die Blauen Berge und beklagt Lúthien an dunklen Wassern im Osten",
+        "es": "Daeron cruza las Montañas Azules y llora a Lúthien junto a unas aguas oscuras del Este",
+        "fr": "Daeron franchit les Montagnes Bleues et pleure Lúthien au bord d'eaux sombres, dans l'Est",
+        "it": "Daeron varca i Monti Azzurri e in Oriente piange Lúthien in riva ad acque scure",
+        "ja": "ダイロンが青の山脈を越え、東方の暗い水のほとりでルーシエンを思って嘆く",
+        "ko": "다에론이 청색산맥을 넘어 동쪽의 어두운 물가에서 루시엔을 그리며 애가를 부른다",
+        "pt": "Daeron atravessa as Montanhas Azuis e lamenta Lúthien junto a águas escuras no Leste",
+        "ru": "Даэрон переходит Синие горы и на Востоке, у тёмных вод, оплакивает Лутиэн",
+        "tr": "Daeron Mavi Dağlar'ı aşar ve Doğu'da, karanlık suların kıyısında Lúthien'e ağıt yakar",
+        "zh": "戴隆越过蓝色山脉，在东方的幽暗水畔哀悼露西恩"
+      }
+    }
+  ]
+}

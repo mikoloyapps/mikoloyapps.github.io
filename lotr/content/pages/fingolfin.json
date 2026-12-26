@@ -1,0 +1,228 @@
+{
+  "sentence": {
+    "en": "Fingolfin, High King of the Ñoldor, rode alone to the gates of Angband and challenged Morgoth to single combat; he wounded the Dark Lord seven times before he fell.",
+    "de": "Fingolfin, Hochkönig der Noldor, ritt allein vor die Tore von Angband und forderte Morgoth zum Zweikampf; siebenmal verwundete er den Dunklen Herrscher, ehe er fiel.",
+    "es": "Fingolfin, Rey Supremo de los Noldor, cabalgó solo hasta las puertas de Angband y retó a Morgoth a combate singular; hirió siete veces al Señor Oscuro antes de caer.",
+    "fr": "Fingolfin, Haut Roi des Noldor, chevaucha seul jusqu'aux portes d'Angband et défia Morgoth en combat singulier ; il blessa sept fois le Seigneur Ténébreux avant de succomber.",
+    "it": "Fingolfin, Re Supremo dei Noldor, cavalcò da solo fino alle porte di Angband e sfidò Morgoth a duello: ferì sette volte l'Oscuro Signore prima di cadere.",
+    "ja": "ノルドールの上級王フィンゴルフィンは、単騎アングバンドの門に乗りつけてモルゴスに一騎打ちを挑み、倒れるまでに冥王に七度の傷を負わせた。",
+    "ko": "놀도르의 대왕 핑골핀은 홀로 앙반드 정문으로 말을 달려 모르고스에게 일대일 결투를 청했고, 암흑의 군주에게 일곱 번 상처를 입힌 뒤 쓰러졌다.",
+    "pt": "Fingolfin, Alto Rei dos Noldor, cavalgou sozinho até os portões de Angband e desafiou Morgoth para um combate singular; feriu o Senhor do Escuro sete vezes antes de tombar.",
+    "ru": "Финголфин, Верховный король нолдор, в одиночку прискакал к вратам Ангбанда и вызвал Моргота на поединок; прежде чем пасть, он семь раз ранил Тёмного Властелина.",
+    "tr": "Noldor'un Yüce Kralı Fingolfin, Angband'ın kapılarına tek başına at sürüp Morgoth'u teke tek dövüşe çağırdı; ölmeden önce Karanlıklar Efendisi'ni yedi kez yaraladı.",
+    "zh": "诺多族至高王芬国昐单骑驰至安格班门前，向魔苟斯挑战，要与他一对一决斗；他七度刺伤黑暗魔君，最终力竭陨落。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "First High King of the Ñoldor in exile",
+        "de": "Erster Hochkönig der Noldor im Exil",
+        "es": "Primer Rey Supremo Noldor en el exilio",
+        "fr": "Premier Haut Roi des Noldor en exil",
+        "it": "Primo Re Supremo dei Noldor in esilio",
+        "ja": "流謫のノルドールの初代上級王",
+        "ko": "망명 놀도르의 초대 대왕",
+        "pt": "Primeiro Alto Rei dos Noldor no exílio",
+        "ru": "Первый Верховный король изгнанных нолдор",
+        "tr": "Sürgündeki Noldor'un ilk Yüce Kralı",
+        "zh": "流亡诺多族的首位至高王"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Morgoth, in single combat",
+        "de": "Morgoth, im Zweikampf",
+        "es": "Morgoth, en combate singular",
+        "fr": "Morgoth, en combat singulier",
+        "it": "Morgoth, in duello",
+        "ja": "モルゴス（一騎打ちにて）",
+        "ko": "일대일 결투를 벌인 모르고스",
+        "pt": "Morgoth, em combate singular",
+        "ru": "Моргот, в поединке",
+        "tr": "Morgoth, teke tek dövüşte",
+        "zh": "魔苟斯，于一对一决斗中"
+      },
+      "wiki": "morgoth"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Finwë and Indis",
+        "de": "Finwe und Indis",
+        "es": "Finwë e Indis",
+        "fr": "Finwë et Indis",
+        "it": "Finwë e Indis",
+        "ja": "フィンウェとインディス",
+        "ko": "핀웨와 인디스",
+        "pt": "Finwë e Indis",
+        "ru": "Финвэ и Индис",
+        "tr": "Finwë ve Indis",
+        "zh": "芬威与茵迪丝"
+      },
+      "wiki": "finwe"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Fingon, Turgon and Aredhel",
+        "de": "Fingon, Turgon und Aredhel",
+        "es": "Fingon, Turgon y Aredhel",
+        "fr": "Fingon, Turgon et Aredhel",
+        "it": "Fingon, Turgon e Aredhel",
+        "ja": "フィンゴン、トゥアゴン、アレゼル",
+        "ko": "핑곤, 투르곤, 아레델",
+        "pt": "Fingon, Turgon e Aredhel",
+        "ru": "Фингон, Тургон и Арэдель",
+        "tr": "Fingon, Turgon ve Aredhel",
+        "zh": "芬巩、图尔巩与阿瑞蒂尔"
+      }
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "The sword Ringil",
+        "de": "Das Schwert Ringil",
+        "es": "La espada Ringil",
+        "fr": "L'épée Ringil",
+        "it": "La spada Ringil",
+        "ja": "剣リンギル",
+        "ko": "검 링길",
+        "pt": "A espada Ringil",
+        "ru": "Меч Рингиль",
+        "tr": "Ringil adlı kılıç",
+        "zh": "宝剑凛吉尔"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Fëanor threatens Fingolfin with a drawn sword in Tirion and is banished to Formenos",
+        "de": "Feanor bedroht Fingolfin in Tirion mit gezogenem Schwert und wird nach Formenos verbannt",
+        "es": "Fëanor amenaza a Fingolfin en Tirion con la espada desenvainada y es desterrado a Formenos",
+        "fr": "À Tirion, Fëanor menace Fingolfin de son épée nue et se voit banni à Formenos",
+        "it": "A Tirion Fëanor minaccia Fingolfin con la spada sguainata ed è bandito a Formenos",
+        "ja": "ティリオンで抜き身の剣をかざしてフィンゴルフィンを脅したフェアノールが、フォルメノスへ追放される",
+        "ko": "페아노르가 티리온에서 핑골핀에게 칼을 빼 들고 위협했다가 포르메노스로 추방된다",
+        "pt": "Em Tirion, Fëanor ameaça Fingolfin de espada em punho e é banido para Formenos",
+        "ru": "В Тирионе Феанор угрожает Финголфину обнажённым мечом и отправляется в изгнание в Форменос",
+        "tr": "Fëanor, Tirion'da Fingolfin'i yalın kılıç tehdit eder ve Formenos'a sürülür",
+        "zh": "费艾诺在提力安拔剑威胁芬国昐，被放逐到佛米诺斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Fingolfin leads his host across the ice of the Helcaraxë after Fëanor burns the ships",
+        "de": "Nachdem Feanor die Schiffe verbrannt hat, führt Fingolfin sein Heer über das Eis der Helcaraxe",
+        "es": "Fingolfin guía a su hueste a través del hielo del Helcaraxë después de que Fëanor queme los barcos",
+        "fr": "Fingolfin conduit son peuple à travers les glaces de l'Helcaraxë après que Fëanor a brûlé les navires",
+        "it": "Fingolfin guida la sua schiera tra i ghiacci dell'Helcaraxë dopo che Fëanor ha bruciato le navi",
+        "ja": "フェアノールが船を焼いた後、フィンゴルフィンが民を率いてヘルカラクセの氷原を渡る",
+        "ko": "페아노르가 배를 불태운 뒤, 핑골핀이 무리를 이끌고 헬카락세의 얼음을 건넌다",
+        "pt": "Fingolfin conduz sua hoste pelo gelo do Helcaraxë depois que Fëanor queima os navios",
+        "ru": "Феанор сжигает корабли, и Финголфин ведёт своё войско через льды Хелкараксэ",
+        "tr": "Fëanor gemileri yakınca Fingolfin, halkını Helcaraxë'nin buzlarından geçirir",
+        "zh": "费艾诺焚毁船只后，芬国昐率众穿越赫尔卡拉克西的坚冰"
+      }
+    },
+    {
+      "when": "FA 7",
+      "text": {
+        "en": "Maedhros, Fëanor's eldest son, gives up the kingship, and Fingolfin becomes High King of the Ñoldor",
+        "de": "Maedhros, Feanors ältester Sohn, verzichtet auf die Königswürde, und Fingolfin wird Hochkönig der Noldor",
+        "es": "Maedhros, hijo mayor de Fëanor, renuncia a la corona, y Fingolfin pasa a ser Rey Supremo de los Noldor",
+        "fr": "Maedhros, fils aîné de Fëanor, renonce à la royauté, et Fingolfin devient Haut Roi des Noldor",
+        "it": "Maedhros, primogenito di Fëanor, rinuncia alla corona e Fingolfin diviene Re Supremo dei Noldor",
+        "ja": "フェアノールの長子マイズロスが王位を譲り、フィンゴルフィンがノルドールの上級王となる",
+        "ko": "페아노르의 맏아들 마에드로스가 왕위를 양보하고, 핑골핀이 놀도르의 대왕이 된다",
+        "pt": "Maedhros, filho mais velho de Fëanor, abre mão da realeza, e Fingolfin se torna Alto Rei dos Noldor",
+        "ru": "Маэдрос, старший сын Феанора, отказывается от короны, и Финголфин становится Верховным королём нолдор",
+        "tr": "Fëanor'un en büyük oğlu Maedhros krallıktan vazgeçer ve Fingolfin, Noldor'un Yüce Kralı olur",
+        "zh": "费艾诺的长子迈兹洛斯让出王位，芬国昐成为诺多族至高王"
+      }
+    },
+    {
+      "when": "FA 20",
+      "text": {
+        "en": "Fingolfin holds the feast of Mereth Aderthad for the Elves of Beleriand",
+        "de": "Fingolfin richtet für die Elben von Beleriand das Fest Mereth Aderthad aus",
+        "es": "Fingolfin celebra la fiesta de Mereth Aderthad para los Elfos de Beleriand",
+        "fr": "Fingolfin donne la fête de Mereth Aderthad pour les Elfes du Beleriand",
+        "it": "Fingolfin tiene la festa di Mereth Aderthad per gli Elfi del Beleriand",
+        "ja": "フィンゴルフィンがベレリアンドのエルフのためにメレス・アデルサドの宴を開く",
+        "ko": "핑골핀이 벨레리안드의 요정들을 위해 메레스 아데르사드 잔치를 연다",
+        "pt": "Fingolfin realiza a festa de Mereth Aderthad para os elfos de Beleriand",
+        "ru": "Финголфин устраивает для эльфов Белерианда пир Мерет Адертад",
+        "tr": "Fingolfin, Beleriand elfleri için Mereth Aderthad şölenini düzenler",
+        "zh": "芬国昐为贝烈瑞安德的精灵举办盛宴美瑞斯·阿德萨德"
+      }
+    },
+    {
+      "when": "FA 60",
+      "text": {
+        "en": "Fingolfin begins the Siege of Angband after the victory of Dagor Aglareb",
+        "de": "Nach dem Sieg in der Dagor Aglareb beginnt Fingolfin die Belagerung von Angband",
+        "es": "Fingolfin inicia el Sitio de Angband tras la victoria de la Dagor Aglareb",
+        "fr": "Fingolfin entame le Siège d'Angband après la victoire de la Dagor Aglareb",
+        "it": "Dopo la vittoria della Dagor Aglareb, Fingolfin dà inizio all'Assedio di Angband",
+        "ja": "ダゴール・アグラレブの勝利の後、フィンゴルフィンがアングバンドの包囲を始める",
+        "ko": "핑골핀이 다고르 아글라레브에서 승리한 뒤 앙반드 공성을 시작한다",
+        "pt": "Após a vitória na Dagor Aglareb, Fingolfin inicia o Cerco de Angband",
+        "ru": "После победы в Дагор Аглареб Финголфин начинает Осаду Ангбанда",
+        "tr": "Fingolfin, Dagor Aglareb zaferinin ardından Angband Kuşatması'nı başlatır",
+        "zh": "达戈·阿格拉瑞卜告捷后，芬国昐开始安格班合围"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Morgoth's armies break the siege in the Dagor Bragollach and overrun the Elven defenses",
+        "de": "Morgoths Heere sprengen in der Dagor Bragollach den Belagerungsring und überrennen die Stellungen der Elben",
+        "es": "Los ejércitos de Morgoth rompen el sitio en la Dagor Bragollach y arrollan las defensas élficas",
+        "fr": "Les armées de Morgoth brisent le siège lors de la Dagor Bragollach et submergent les défenses elfiques",
+        "it": "Nella Dagor Bragollach gli eserciti di Morgoth rompono l'assedio e travolgono le difese elfiche",
+        "ja": "ダゴール・ブラゴルラハでモルゴスの軍勢が包囲を破り、エルフの防衛線を蹂躙する",
+        "ko": "모르고스의 군대가 다고르 브라골라크에서 포위를 뚫고 요정의 방어선을 휩쓴다",
+        "pt": "Os exércitos de Morgoth rompem o cerco na Dagor Bragollach e arrasam as defesas élficas",
+        "ru": "Войска Моргота прорывают осаду в Дагор Браголлах и сметают оборону эльфов",
+        "tr": "Morgoth'un orduları Dagor Bragollach'ta kuşatmayı yarar ve elflerin savunmasını çökertir",
+        "zh": "魔苟斯的大军在达戈·布拉戈拉赫中突破合围，攻陷精灵的防线"
+      }
+    },
+    {
+      "when": "FA 456",
+      "text": {
+        "en": "Fingolfin challenges Morgoth at the gates of Angband, wounds him seven times and is killed",
+        "de": "Fingolfin fordert Morgoth vor den Toren von Angband heraus, verwundet ihn siebenmal und wird getötet",
+        "es": "Fingolfin desafía a Morgoth a las puertas de Angband, lo hiere siete veces y muere",
+        "fr": "Fingolfin défie Morgoth aux portes d'Angband, le blesse sept fois et meurt sous ses coups",
+        "it": "Fingolfin sfida Morgoth alle porte di Angband, lo ferisce sette volte e viene ucciso",
+        "ja": "フィンゴルフィンがアングバンドの門前でモルゴスに挑み、七度傷を負わせた末に討たれる",
+        "ko": "핑골핀이 앙반드 정문에서 모르고스에게 도전해 일곱 번 상처를 입히고 죽임을 당한다",
+        "pt": "Fingolfin desafia Morgoth nos portões de Angband, fere-o sete vezes e é morto",
+        "ru": "Финголфин вызывает Моргота на бой у врат Ангбанда, семь раз ранит его и гибнет",
+        "tr": "Fingolfin, Angband'ın kapılarında Morgoth'a meydan okur, onu yedi kez yaralar ve öldürülür",
+        "zh": "芬国昐在安格班门前挑战魔苟斯，七度将其刺伤，最终被杀"
+      }
+    },
+    {
+      "when": "FA 456",
+      "text": {
+        "en": "Thorondor carries Fingolfin's body to a mountaintop, where Turgon builds a cairn over it",
+        "de": "Thorondor trägt Fingolfins Leichnam auf einen Berggipfel, wo Turgon ein Steingrab über ihm errichtet",
+        "es": "Thorondor lleva el cuerpo de Fingolfin a la cima de una montaña, donde Turgon le levanta un túmulo de piedras",
+        "fr": "Thorondor emporte le corps de Fingolfin au sommet d'une montagne, où Turgon le recouvre d'un cairn",
+        "it": "Thorondor porta il corpo di Fingolfin in cima a un monte, dove Turgon gli innalza un tumulo di pietre",
+        "ja": "ソロンドールがフィンゴルフィンの亡骸を山頂へ運び、トゥアゴンがその上に石塚を築く",
+        "ko": "소론도르가 핑골핀의 시신을 산꼭대기로 옮기고, 투르곤이 그 위에 돌무덤을 쌓는다",
+        "pt": "Thorondor leva o corpo de Fingolfin ao alto de uma montanha, onde Turgon o cobre com um túmulo de pedras",
+        "ru": "Торондор уносит тело Финголфина на вершину горы, где Тургон возводит над ним каменный курган",
+        "tr": "Thorondor, Fingolfin'in naaşını bir dağın doruğuna taşır; Turgon orada üstüne taştan bir höyük yapar",
+        "zh": "梭隆多将芬国昐的遗体带到一座山顶，图尔巩在那里为他垒起石冢"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](valinor/1.jpg)
+![Ein weißes Elbenschiff vor einem Hafen mit goldenen Kuppeln](valinor/1.jpg)
 
 > *„Weiße Strände und dahinter ein fernes grünes Land unter einer rasch aufgehenden Sonne.“*
 >> \- Gandalf zu Pippin in Minas Tirith, in „Die Rückkehr des Königs“ (Film)
@@ -10,7 +10,7 @@
 # Geografie
 ---
 
-![](valinor/2.jpg)
+![Die Höhen von Valinor über den Wolken](valinor/2.jpg)
 
 #### Die Höhen Valinors über den Wolken
 

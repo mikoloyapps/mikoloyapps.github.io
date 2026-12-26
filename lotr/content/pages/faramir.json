@@ -1,0 +1,209 @@
+{
+  "sentence": {
+    "en": "Faramir, the less favoured son of the Steward of Gondor, had the One Ring within reach in a cave in Ithilien and let it go.",
+    "de": "Faramir, der weniger geliebte Sohn des Truchsessen von Gondor, hatte in einer Höhle in Ithilien den Einen Ring zum Greifen nah und ließ ihn ziehen.",
+    "es": "Faramir, el hijo menos querido del Senescal de Gondor, tuvo el Anillo Único al alcance de la mano en una cueva de Ithilien y lo dejó marchar.",
+    "fr": "Faramir, le moins aimé des fils de l'Intendant du Gondor, eut l'Anneau Unique à portée de main dans une grotte d'Ithilien, et le laissa partir.",
+    "it": "Faramir, il figlio meno amato del Sovrintendente di Gondor, ebbe l'Unico Anello a portata di mano in una grotta dell'Ithilien e lo lasciò andare.",
+    "ja": "兄ほど父に目をかけられなかったゴンドールの執政の息子ファラミアは、イシリアンの洞窟で一つの指輪を手の届くところにしながら、それを見送った。",
+    "ko": "곤도르 섭정의 아들이지만 형만큼 사랑받지 못한 파라미르는 이실리엔의 한 동굴에서 절대반지를 손에 넣을 수 있었으나 그대로 보내 주었다.",
+    "pt": "Faramir, o filho menos querido do Regente de Gondor, teve o Um Anel ao alcance da mão numa caverna em Ithilien e o deixou partir.",
+    "ru": "Фарамир, менее любимый из сыновей Наместника Гондора, мог протянуть руку и взять Кольцо Всевластья в пещере Итилиэна — но отказался от него.",
+    "tr": "Gondor Vekilharcı'nın daha az sevilen oğlu Faramir, Ithilien'deki bir mağarada Tek Yüzük elinin altındayken gitmesine izin verdi.",
+    "zh": "法拉米尔是刚铎宰相不受偏爱的那个儿子；在伊希利恩的一处洞穴里，至尊戒曾经唾手可得，他却放手任它离去。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Prince of Ithilien, Steward of Gondor",
+        "de": "Fürst von Ithilien, Truchsess von Gondor",
+        "es": "Príncipe de Ithilien, Senescal de Gondor",
+        "fr": "Prince d'Ithilien, Intendant du Gondor",
+        "it": "Principe dell'Ithilien e Sovrintendente",
+        "ja": "イシリアンの大公、ゴンドールの執政",
+        "ko": "이실리엔의 대공, 곤도르의 섭정",
+        "pt": "Príncipe de Ithilien, Regente de Gondor",
+        "ru": "Князь Итилиэна, Наместник Гондора",
+        "tr": "Ithilien Prensi, Gondor Vekilharcı",
+        "zh": "伊希利恩亲王、刚铎宰相"
+      }
+    },
+    {
+      "label": "brother",
+      "wiki": "boromir"
+    },
+    {
+      "label": "father",
+      "wiki": "denethorII"
+    },
+    {
+      "label": "spouse",
+      "wiki": "eowyn"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "David Wenham",
+        "de": "David Wenham",
+        "es": "David Wenham",
+        "fr": "David Wenham",
+        "it": "David Wenham",
+        "ja": "デヴィッド・ウェンハム",
+        "ko": "데이비드 웬햄",
+        "pt": "David Wenham",
+        "ru": "Дэвид Уэнэм",
+        "tr": "David Wenham",
+        "zh": "大卫·文翰"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "A dream tells Faramir to seek a broken sword in Rivendell, but Boromir goes in his place",
+        "de": "Ein Traum heißt Faramir in Bruchtal ein zerbrochenes Schwert suchen, doch Boromir geht an seiner Stelle",
+        "es": "Un sueño insta a Faramir a buscar una espada rota en Rivendel, pero Boromir parte en su lugar",
+        "fr": "Un rêve enjoint à Faramir de chercher une épée brisée à Fondcombe, mais Boromir part à sa place",
+        "it": "Un sogno esorta Faramir a cercare una spada spezzata a Gran Burrone, ma al suo posto parte Boromir",
+        "ja": "夢がファラミアに、裂け谷で折れた剣を求めよと告げるが、代わりにボロミアが旅立つ",
+        "ko": "파라미르가 깊은골에서 부러진 검을 찾으라는 꿈을 꾸지만, 보로미르가 대신 길을 떠난다",
+        "pt": "Um sonho manda Faramir buscar uma espada quebrada em Valfenda, mas Boromir vai em seu lugar",
+        "ru": "Сон велит Фарамиру искать в Ривенделле сломанный меч, но вместо него в путь отправляется Боромир",
+        "tr": "Bir düş Faramir'e Ayrıkvadi'de kırık bir kılıcı aramasını söyler, ama onun yerine Boromir gider",
+        "zh": "法拉米尔在梦中得到指引，要去幽谷寻找一把断剑，但波洛米尔代他前往"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Faramir sees his dead brother drift past in a grey boat on the Anduin",
+        "de": "Faramir sieht seinen toten Bruder in einem grauen Boot auf dem Anduin vorübertreiben",
+        "es": "Faramir ve pasar a su hermano muerto en una barca gris, a la deriva por el Anduin",
+        "fr": "Faramir voit son frère mort passer au fil de l'Anduin dans une barque grise",
+        "it": "Faramir vede il fratello morto passare alla deriva sull'Anduin in una barca grigia",
+        "ja": "ファラミアが、亡き兄を乗せた灰色の小舟がアンドゥインを流れてゆくのを見る",
+        "ko": "파라미르가 잿빛 배에 실려 안두인을 떠내려가는 죽은 형을 본다",
+        "pt": "Faramir vê o irmão morto passar à deriva pelo Anduin num barco cinzento",
+        "ru": "Фарамир видит, как мимо по Андуину проплывает серая лодка с телом его брата",
+        "tr": "Faramir, ölü ağabeyinin gri bir kayıkta Anduin boyunca sürüklenip gittiğini görür",
+        "zh": "法拉米尔看见亡兄躺在一条灰色小船中，沿安都因河漂过"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Faramir learns that Frodo carries the One Ring and lets him go on",
+        "de": "Faramir erfährt, dass Frodo den Einen Ring trägt, und lässt ihn weiterziehen",
+        "es": "Faramir descubre que Frodo lleva el Anillo Único y lo deja seguir su camino",
+        "fr": "Faramir apprend que Frodon porte l'Anneau Unique et le laisse poursuivre sa route",
+        "it": "Faramir scopre che Frodo porta l'Unico Anello e lo lascia proseguire",
+        "ja": "ファラミアは、フロドが一つの指輪を運んでいると知るが、そのまま先へ行かせる",
+        "ko": "프로도가 절대반지를 지녔음을 알게 된 파라미르가 그를 보내 준다",
+        "pt": "Faramir descobre que Frodo carrega o Um Anel e deixa o hobbit seguir viagem",
+        "ru": "Фарамир узнаёт, что Фродо несёт Кольцо Всевластья, и позволяет ему идти дальше",
+        "tr": "Faramir, Frodo'nun Tek Yüzük'ü taşıdığını öğrenir ve yoluna devam etmesine izin verir",
+        "zh": "法拉米尔得知弗罗多身负至尊戒，仍放他继续前行"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "An arrow strikes Faramir down as he covers the retreat to Minas Tirith",
+        "de": "Ein Pfeil streckt Faramir nieder, als er den Rückzug nach Minas Tirith deckt",
+        "es": "Una flecha derriba a Faramir mientras cubre la retirada hacia Minas Tirith",
+        "fr": "Une flèche terrasse Faramir alors qu'il couvre la retraite vers Minas Tirith",
+        "it": "Una freccia abbatte Faramir mentre copre la ritirata verso Minas Tirith",
+        "ja": "ミナス・ティリスへの退却を援護するファラミアが、矢を受けて倒れる",
+        "ko": "파라미르가 미나스 티리스로 퇴각하는 군대를 엄호하다 화살에 맞아 쓰러진다",
+        "pt": "Uma flecha derruba Faramir enquanto ele cobre a retirada para Minas Tirith",
+        "ru": "Прикрывая отступление к Минас Тириту, Фарамир падает, сражённый стрелой",
+        "tr": "Faramir, Minas Tirith'e çekilişi korurken bir okla vurulup yere yığılır",
+        "zh": "法拉米尔掩护部队撤回米那斯提力斯，中箭倒下"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Pippin and Gandalf save Faramir from the pyre on which Denethor burns",
+        "de": "Pippin und Gandalf retten Faramir vor dem Scheiterhaufen, auf dem Denethor verbrennt",
+        "es": "Pippin y Gandalf salvan a Faramir de la pira en la que arde Denethor",
+        "fr": "Pippin et Gandalf sauvent Faramir du bûcher où Denethor périt dans les flammes",
+        "it": "Pipino e Gandalf salvano Faramir dal rogo su cui arde Denethor",
+        "ja": "ピピンとガンダルフが、デネソールが身を焼く薪の山からファラミアを救い出す",
+        "ko": "피핀과 간달프가 데네소르가 몸을 불사르는 장작더미에서 파라미르를 구해 낸다",
+        "pt": "Pippin e Gandalf salvam Faramir da pira em que Denethor morre queimado",
+        "ru": "Пиппин и Гэндальф спасают Фарамира с костра, на котором сжигает себя Денетор",
+        "tr": "Pippin ile Gandalf, Faramir'i Denethor'un yanarak öldüğü odun yığınından kurtarır",
+        "zh": "德内梭尔在火葬柴堆上自焚，皮平和甘道夫从那里救下法拉米尔"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn calls Faramir back from the Black Breath, and Faramir greets him as king",
+        "de": "Aragorn ruft Faramir aus dem Schwarzen Atem zurück, und Faramir begrüßt ihn als König",
+        "es": "Aragorn rescata a Faramir del Hálito Negro, y este lo saluda como rey",
+        "fr": "Aragorn arrache Faramir au Souffle Noir, et Faramir le salue comme son roi",
+        "it": "Aragorn richiama Faramir dall'Alito Nero, e Faramir lo saluta come re",
+        "ja": "アラゴルンが黒の息に冒されたファラミアを呼び戻し、ファラミアは彼を王として迎える",
+        "ko": "아라고른이 검은 숨결에서 파라미르를 불러내고, 파라미르는 그를 왕으로 맞이한다",
+        "pt": "Aragorn traz Faramir de volta do Hálito Negro, e Faramir o saúda como rei",
+        "ru": "Арагорн вырывает Фарамира из власти Чёрного дыхания, и тот приветствует его как короля",
+        "tr": "Aragorn, Faramir'i Kara Nefes'ten geri çağırır; Faramir de onu kral olarak selamlar",
+        "zh": "阿拉贡将法拉米尔从黑息中唤回，法拉米尔醒来便尊他为王"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Faramir and Éowyn stand hand in hand on the walls as Sauron falls",
+        "de": "Faramir und Éowyn stehen Hand in Hand auf den Mauern, als Sauron stürzt",
+        "es": "Faramir y Éowyn permanecen cogidos de la mano en las murallas mientras cae Sauron",
+        "fr": "Faramir et Éowyn se tiennent main dans la main sur les remparts au moment où Sauron tombe",
+        "it": "Faramir ed Éowyn sono sulle mura, mano nella mano, quando Sauron cade",
+        "ja": "サウロンが滅びるとき、ファラミアとエオウィンは手を取り合って城壁に立つ",
+        "ko": "사우론이 몰락하는 순간, 파라미르와 에오윈이 성벽 위에 손을 맞잡고 서 있다",
+        "pt": "Faramir e Éowyn estão de mãos dadas sobre as muralhas no momento em que Sauron cai",
+        "ru": "Фарамир и Эовин стоят рука об руку на стенах города в час падения Саурона",
+        "tr": "Sauron yıkılırken Faramir ile Éowyn surların üzerinde el ele durur",
+        "zh": "索隆覆灭之际，法拉米尔与伊奥温携手立于城墙之上"
+      }
+    },
+    {
+      "when": "FO 82",
+      "text": {
+        "en": "Faramir, Prince of Ithilien, dies at the age of 120",
+        "de": "Faramir, Fürst von Ithilien, stirbt im Alter von 120 Jahren",
+        "es": "Faramir, Príncipe de Ithilien, muere a los 120 años",
+        "fr": "Faramir, Prince d'Ithilien, meurt à l'âge de 120 ans",
+        "it": "Faramir, Principe dell'Ithilien, muore all'età di 120 anni",
+        "ja": "イシリアンの大公ファラミアが120歳で世を去る",
+        "ko": "이실리엔의 대공 파라미르가 120세를 일기로 세상을 떠난다",
+        "pt": "Faramir, Príncipe de Ithilien, morre aos 120 anos",
+        "ru": "Фарамир, Князь Итилиэна, умирает в возрасте 120 лет",
+        "tr": "Ithilien Prensi Faramir 120 yaşında ölür",
+        "zh": "伊希利恩亲王法拉米尔逝世，享年120岁"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "faramir",
+      "occasion": {
+        "en": "to Frodo in Ithilien, before he knows what the hobbit carries",
+        "de": "zu Frodo in Ithilien, ehe er weiß, was der Hobbit bei sich trägt",
+        "es": "a Frodo en Ithilien, antes de saber qué lleva el hobbit",
+        "fr": "à Frodon, en Ithilien, avant de savoir ce que porte le Hobbit",
+        "it": "a Frodo nell'Ithilien, prima di sapere che cosa porti lo Hobbit",
+        "ja": "イシリアンでフロドに、その携えるものをまだ知らずに",
+        "ko": "이실리엔에서 프로도에게, 그가 무엇을 지녔는지 알기 전",
+        "pt": "a Frodo, em Ithilien, antes de saber o que o hobbit carrega",
+        "ru": "Фродо в Итилиэне, ещё не зная, что несёт хоббит",
+        "tr": "Ithilien'de Frodo'ya, hobbitin ne taşıdığını henüz bilmezken",
+        "zh": "在伊希利恩对弗罗多所说，当时他还不知道这个霍比特人带着什么"
+      }
+    }
+  ]
+}

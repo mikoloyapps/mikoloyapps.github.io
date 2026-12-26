@@ -1,4 +1,4 @@
-![](valinor/2.jpg)
+![Las cumbres de Valinor sobre las nubes](valinor/2.jpg)
 
 > *"Por caros se tendrán esos cantos, y aun así por bien comprados."*
 >> \- Manwë, al oír la respuesta de Fëanor a su heraldo, en El Silmarillion

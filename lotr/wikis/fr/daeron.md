@@ -1,4 +1,4 @@
-![](daeron/1.jpg)
+![Daeron le ménestrel joue de la flûte, couronné de fougères et de fleurs](daeron/1.jpg)
 
 <53>**Daeron** était un Elfe sindarin de Doriath, maître du savoir et ménestrel du roi Thingol. En raison de son amour pour Lúthien, il était jaloux de Beren Erchamion, et il joua un rôle clé dans la trahison qui livra à Thingol le secret de leur amour.
 

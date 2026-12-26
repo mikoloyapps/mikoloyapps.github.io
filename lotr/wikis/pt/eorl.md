@@ -1,4 +1,4 @@
-![](rohan/8.jpg)
+![Cavaleiros com lanças longas e estandartes verdes nas planícies](rohan/8.jpg)
 
 > *"Venha cá, Ruína dos Homens, e receba um novo nome!"*
 >> \- Eorl, ao cavalo selvagem que matou seu pai, em O Retorno do Rei, Apêndice A

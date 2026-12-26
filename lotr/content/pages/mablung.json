@@ -1,0 +1,201 @@
+{
+  "sentence": {
+    "en": "Mablung of the Heavy Hand, chief captain of King Thingol, cut a Silmaril from the belly of a wolf and fell years later before the treasury doors of Menegroth.",
+    "de": "Mablung von der Schweren Hand, oberster Hauptmann König Thingols, schnitt einen Silmaril aus dem Bauch eines Wolfs und fiel Jahre später vor den Türen der Schatzkammer von Menegroth.",
+    "es": "Mablung de la Mano Pesada, primer capitán del rey Thingol, sacó un Silmaril del vientre de un lobo y cayó años después ante las puertas del tesoro de Menegroth.",
+    "fr": "Mablung à la Main Lourde, grand capitaine du roi Thingol, tira un Silmaril du ventre d'un loup et tomba, des années plus tard, devant les portes du trésor de Menegroth.",
+    "it": "Mablung dalla Mano Pesante, primo capitano di re Thingol, estrasse un Silmaril dal ventre di un lupo e cadde anni dopo davanti alle porte del tesoro di Menegroth.",
+    "ja": "シンゴル王の大将の筆頭、重い手のマブルングは、狼の腹を裂いてシルマリルを取り出し、その何年ものち、メネグロスの宝庫の扉の前で斃れた。",
+    "ko": "싱골 왕의 으뜸가는 대장 무거운손 마블룽은 늑대의 배를 갈라 실마릴을 꺼냈고, 여러 해 뒤 메네그로스의 보물 창고 문 앞에서 쓰러졌다.",
+    "pt": "Mablung da Mão Pesada, principal capitão do Rei Thingol, retirou uma Silmaril do ventre aberto de um lobo e tombou anos depois diante das portas do tesouro de Menegroth.",
+    "ru": "Маблунг Тяжёлая Рука, главный военачальник короля Тингола, вырезал Сильмарилл из волчьего брюха, а годы спустя пал у дверей сокровищницы Менегрота.",
+    "tr": "Kral Thingol'ün başkomutanı Ağır Elli Mablung, bir kurdun karnını yarıp içinden bir Silmaril çıkardı; yıllar sonra da Menegroth'ta, hazine dairesinin kapıları önünde can verdi.",
+    "zh": "重手玛布隆是辛葛王麾下的首席统领，曾从恶狼腹中剖出一颗精灵宝钻，多年后倒在明霓国斯的宝库门前。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Chief captain of King Thingol",
+        "de": "Oberster Hauptmann König Thingols",
+        "es": "Primer capitán del rey Thingol",
+        "fr": "Grand capitaine du roi Thingol",
+        "it": "Primo capitano di re Thingol",
+        "ja": "シンゴル王の大将の筆頭",
+        "ko": "싱골 왕의 으뜸가는 대장",
+        "pt": "Principal capitão do Rei Thingol",
+        "ru": "Главный военачальник короля Тингола",
+        "tr": "Kral Thingol'ün başkomutanı",
+        "zh": "辛葛王的首席统领"
+      },
+      "wiki": "thingol"
+    },
+    {
+      "label": "people",
+      "wiki": "sindar"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Menegroth in Doriath",
+        "de": "Menegroth in Doriath",
+        "es": "Menegroth, en Doriath",
+        "fr": "Menegroth, en Doriath",
+        "it": "Menegroth, nel Doriath",
+        "ja": "ドリアスのメネグロス",
+        "ko": "도리아스의 메네그로스",
+        "pt": "Menegroth, em Doriath",
+        "ru": "Менегрот в Дориате",
+        "tr": "Doriath'taki Menegroth",
+        "zh": "多瑞亚斯的明霓国斯"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Cutting the Silmaril from Carcharoth",
+        "de": "Bergung des Silmaril aus Carcharoth",
+        "es": "Extraer el Silmaril de Carcharoth",
+        "fr": "Avoir tiré le Silmaril de Carcharoth",
+        "it": "Il Silmaril estratto da Carcharoth",
+        "ja": "カルハロスからシルマリルを切り出したこと",
+        "ko": "카르카로스의 배에서 실마릴을 꺼냄",
+        "pt": "Retirar a Silmaril de Carcharoth",
+        "ru": "Извлёк Сильмарилл из чрева Кархарота",
+        "tr": "Silmaril'i Carcharoth'tan kesip alması",
+        "zh": "从卡哈洛斯腹中剖出精灵宝钻"
+      },
+      "wiki": "silmarils"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Dwarves of Nogrod",
+        "de": "Zwerge von Nogrod",
+        "es": "Enanos de Nogrod",
+        "fr": "Nains de Nogrod",
+        "it": "Nani di Nogrod",
+        "ja": "ノグロドのドワーフ",
+        "ko": "노그로드의 난쟁이",
+        "pt": "Anões de Nogrod",
+        "ru": "Гномы Ногрода",
+        "tr": "Nogrod Cüceleri",
+        "zh": "诺格罗德的矮人"
+      },
+      "wiki": "dwarves"
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 20",
+      "text": {
+        "en": "Mablung and Daeron come from Doriath to Fingolfin's feast, the Mereth Aderthad",
+        "de": "Mablung und Daeron kommen aus Doriath zu Fingolfins Fest, dem Mereth Aderthad",
+        "es": "Mablung y Daeron acuden desde Doriath a la fiesta de Fingolfin, la Mereth Aderthad",
+        "fr": "Mablung et Daeron viennent de Doriath au Mereth Aderthad, la fête donnée par Fingolfin",
+        "it": "Mablung e Daeron giungono dal Doriath alla festa di Fingolfin, la Mereth Aderthad",
+        "ja": "マブルングとダイロンが、フィンゴルフィンの宴メレス・アデルサドにドリアスから加わる",
+        "ko": "마블룽과 다에론이 도리아스에서 핑골핀의 잔치 메레스 아데르사드를 찾아온다",
+        "pt": "Mablung e Daeron vêm de Doriath para a festa de Fingolfin, a Mereth Aderthad",
+        "ru": "Маблунг и Даэрон прибывают из Дориата на Мерет Адертад — пир, устроенный Финголфином",
+        "tr": "Mablung ile Daeron, Fingolfin'in şöleni Mereth Aderthad'a Doriath'tan gelir",
+        "zh": "玛布隆与戴隆从多瑞亚斯前来，出席芬国昐举办的盛宴美瑞斯·阿德萨德"
+      }
+    },
+    {
+      "when": "FA 466",
+      "text": {
+        "en": "Mablung cuts the Silmaril from the belly of the dead wolf Carcharoth",
+        "de": "Mablung schneidet den Silmaril aus dem Bauch des toten Wolfs Carcharoth",
+        "es": "Mablung abre el vientre del lobo Carcharoth, ya muerto, y saca el Silmaril",
+        "fr": "Mablung ouvre le ventre du loup Carcharoth, mort, et en retire le Silmaril",
+        "it": "Mablung squarcia il ventre del lupo Carcharoth, ormai morto, e ne estrae il Silmaril",
+        "ja": "マブルングが、死んだ狼カルハロスの腹からシルマリルを切り出す",
+        "ko": "마블룽이 죽은 늑대 카르카로스의 배를 갈라 실마릴을 꺼낸다",
+        "pt": "Mablung abre o ventre do lobo Carcharoth, já morto, e retira a Silmaril",
+        "ru": "Маблунг вырезает Сильмарилл из брюха мёртвого волка Кархарота",
+        "tr": "Mablung, ölü kurt Carcharoth'un karnını yararak Silmaril'i çıkarır",
+        "zh": "巨狼卡哈洛斯死后，玛布隆剖开狼腹，取出精灵宝钻"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Mablung and Beleg alone of Doriath's Elves fight in the Nirnaeth Arnoediad",
+        "de": "Als einzige Elben aus Doriath kämpfen Mablung und Beleg in der Nirnaeth Arnoediad",
+        "es": "Mablung y Beleg son los únicos elfos de Doriath que combaten en la Nirnaeth Arnoediad",
+        "fr": "De tous les Elfes de Doriath, seuls Mablung et Beleg combattent à la Nirnaeth Arnoediad",
+        "it": "Mablung e Beleg sono i soli Elfi del Doriath a combattere nella Nirnaeth Arnoediad",
+        "ja": "ドリアスのエルフではマブルングとベレグだけが、ニルナイス・アルノイディアドで戦う",
+        "ko": "도리아스의 요정 중 마블룽과 벨레그만이 니르나에스 아르노에디아드에 참전한다",
+        "pt": "Dentre os elfos de Doriath, só Mablung e Beleg lutam na Nirnaeth Arnoediad",
+        "ru": "Из всех эльфов Дориата лишь Маблунг и Белег сражаются в Нирнаэт Арноэдиад",
+        "tr": "Doriath elflerinden yalnızca Mablung ile Beleg, Nirnaeth Arnoediad'da savaşır",
+        "zh": "多瑞亚斯的精灵中，唯有玛布隆与贝烈格参加尼尔耐斯·阿诺迪亚德"
+      }
+    },
+    {
+      "when": "FA 484",
+      "text": {
+        "en": "Mablung tells Thingol how Saeros died while fleeing from Túrin",
+        "de": "Mablung berichtet Thingol, wie Saeros auf der Flucht vor Túrin ums Leben kam",
+        "es": "Mablung cuenta a Thingol cómo murió Saeros mientras huía de Túrin",
+        "fr": "Mablung raconte à Thingol comment Saeros est mort en fuyant Túrin",
+        "it": "Mablung racconta a Thingol come Saeros è morto fuggendo da Túrin",
+        "ja": "マブルングがシンゴルに、サイロスがトゥーリンから逃げる途中で死んだ次第を語る",
+        "ko": "마블룽이 사에로스가 투린을 피해 달아나다 죽은 경위를 싱골에게 고한다",
+        "pt": "Mablung conta a Thingol como Saeros morreu ao fugir de Túrin",
+        "ru": "Маблунг рассказывает Тинголу, как погиб Саэрос, убегая от Турина",
+        "tr": "Mablung, Saeros'un Túrin'den kaçarken nasıl öldüğünü Thingol'e anlatır",
+        "zh": "玛布隆向辛葛禀明，赛罗斯是在逃避图林追赶时丧命的"
+      }
+    },
+    {
+      "when": "FA 496",
+      "text": {
+        "en": "Mablung is leading the spellbound Niënor to Doriath when Orcs startle her and she flees",
+        "de": "Mablung führt die verzauberte Nienor nach Doriath, als Orks sie erschrecken und sie davonläuft",
+        "es": "Mablung conduce a Doriath a Niënor, hechizada, cuando unos orcos la asustan y ella huye",
+        "fr": "Mablung mène Niënor ensorcelée vers Doriath quand des Orques l'effraient et la font fuir",
+        "it": "Mablung guida verso il Doriath Niënor, vittima di un incantesimo, ma degli Orchi la spaventano e lei fugge",
+        "ja": "マブルングが呪縛されたニエノールをドリアスへ導く途中、オークに驚いた彼女が逃げ去る",
+        "ko": "마블룽이 주문에 걸린 니에노르를 도리아스로 데려가던 중 니에노르가 오르크에 놀라 달아난다",
+        "pt": "Mablung conduz a enfeitiçada Niënor para Doriath quando orcs a assustam e ela foge",
+        "ru": "Маблунг ведёт зачарованную Ниэнор в Дориат, но орки вспугивают её, и она убегает",
+        "tr": "Mablung, büyü altındaki Niënor'u Doriath'a götürürken Niënor orklardan ürküp kaçar",
+        "zh": "玛布隆带着身中魔咒的涅诺尔前往多瑞亚斯，途中奥克来袭，她受惊逃走"
+      }
+    },
+    {
+      "when": "FA 499",
+      "text": {
+        "en": "Mablung's news of Niënor makes Túrin see that he has married his own sister",
+        "de": "Durch Mablungs Nachricht über Nienor erkennt Túrin, dass er seine eigene Schwester geheiratet hat",
+        "es": "Las noticias de Mablung sobre Niënor hacen ver a Túrin que se ha casado con su propia hermana",
+        "fr": "Les nouvelles que Mablung apporte de Niënor révèlent à Túrin qu'il a épousé sa propre sœur",
+        "it": "Dalle notizie di Mablung su Niënor, Túrin comprende di aver sposato la propria sorella",
+        "ja": "マブルングのもたらしたニエノールの知らせで、トゥーリンは実の妹を妻にしたことを悟る",
+        "ko": "마블룽이 전한 니에노르의 소식에 투린은 자신이 친누이와 결혼했음을 깨닫는다",
+        "pt": "As notícias de Mablung sobre Niënor fazem Túrin perceber que se casou com a própria irmã",
+        "ru": "Вести Маблунга о Ниэнор открывают Турину, что он женился на родной сестре",
+        "tr": "Mablung'un Niënor hakkında verdiği haberle Túrin, öz kız kardeşiyle evlendiğini anlar",
+        "zh": "玛布隆带来涅诺尔的消息，图林这才明白自己娶了亲妹妹"
+      }
+    },
+    {
+      "text": {
+        "en": "Dwarves of Nogrod kill Mablung before the treasury doors in Menegroth",
+        "de": "Zwerge von Nogrod erschlagen Mablung vor den Türen der Schatzkammer in Menegroth",
+        "es": "Unos enanos de Nogrod matan a Mablung ante las puertas del tesoro, en Menegroth",
+        "fr": "Des Nains de Nogrod tuent Mablung devant les portes du trésor, à Menegroth",
+        "it": "I Nani di Nogrod uccidono Mablung davanti alle porte del tesoro, a Menegroth",
+        "ja": "ノグロドのドワーフが、メネグロスの宝庫の扉の前でマブルングを殺す",
+        "ko": "노그로드의 난쟁이들이 메네그로스의 보물 창고 문 앞에서 마블룽을 죽인다",
+        "pt": "Anões de Nogrod matam Mablung diante das portas do tesouro, em Menegroth",
+        "ru": "Гномы Ногрода убивают Маблунга у дверей сокровищницы Менегрота",
+        "tr": "Nogrod Cüceleri, Mablung'u Menegroth'ta hazine dairesinin kapıları önünde öldürür",
+        "zh": "诺格罗德的矮人在明霓国斯的宝库门前杀死玛布隆"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](argon/1.jpg)
+![Argon con armadura de plata y capa forrada de piel en un bosque nevado](argon/1.jpg)
 
 <53>**Argon** fue el cuarto hijo de Fingolfin, el Rey Supremo de los Noldor en Beleriand, y el menor de los varones. Fue uno de los poderosos príncipes de los Noldor en Tirion, Valinor. Además, Argon creció en Valinor, hasta que, más tarde, los Noldor partieron al exilio hacia la Tierra Media, adonde viajó con su padre, Fingolfin, y sus hermanos.
 

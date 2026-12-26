@@ -1,0 +1,168 @@
+{
+  "sentence": {
+    "en": "Dáin I was the last King of Durin's Folk to live in the Grey Mountains: a Cold-drake killed him and his son Frór at the doors of their own hall.",
+    "de": "Dáin I. war der letzte König von Durins Volk, der im Grauen Gebirge lebte: Ein Kaltdrache tötete ihn und seinen Sohn Frór am Tor ihrer eigenen Halle.",
+    "es": "Dáin I fue el último Rey del Pueblo de Durin que vivió en las Montañas Grises: un Dragón frío lo mató junto a su hijo Frór a las puertas de su propia morada.",
+    "fr": "Dáin I fut le dernier Roi du Peuple de Durin à vivre dans les Montagnes Grises : un dragon froid le tua avec son fils Frór aux portes mêmes de leur demeure.",
+    "it": "Dáin I fu l'ultimo Re del Popolo di Durin a vivere nelle Montagne Grigie: un Drago Freddo uccise lui e il figlio Frór alle porte della loro stessa sala.",
+    "ja": "ドゥリンの一族の王として最後に灰色山脈に住んだダイン一世は、自らの館の扉の前で、息子フロールとともに冷血竜に殺された。",
+    "ko": "다인 1세는 회색산맥에 산 마지막 두린 일족의 왕으로, 자기 궁전 문 앞에서 아들 프로르와 함께 냉룡에게 목숨을 잃었다.",
+    "pt": "Dáin I foi o último Rei do Povo de Durin a viver nas Montanhas Cinzentas: um dragão frio matou a ele e a seu filho Frór às portas do próprio palácio.",
+    "ru": "Даин I был последним Королём народа Дурина, жившим в Серых горах: холодный дракон убил его и его сына Фрора у дверей их собственного чертога.",
+    "tr": "I. Dáin, Durin'in Halkı'nın Gri Dağlar'da yaşayan son kralıydı: Bir Soğuk Ejderha, onu ve oğlu Frór'u kendi salonlarının kapısında öldürdü.",
+    "zh": "戴因一世是最后一位居于灰色山脉的都林一族之王：一条冷龙在他自家殿堂的门前，杀死了他和儿子弗罗尔。"
+  },
+  "facts": [
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "A Cold-drake, at the doors of his hall",
+        "de": "Kaltdrache, am Tor von Dáins Halle",
+        "es": "Un Dragón frío, a las puertas de su sala",
+        "fr": "Un dragon froid, aux portes de sa salle",
+        "it": "Un Drago Freddo, alle porte della sala",
+        "ja": "冷血竜（自らの館の扉の前で）",
+        "ko": "냉룡(자신의 궁전 문 앞에서)",
+        "pt": "Um dragão frio, às portas de seu palácio",
+        "ru": "Холодный дракон, у дверей чертога Даина",
+        "tr": "Salonunun kapısında bir Soğuk Ejderha",
+        "zh": "一条冷龙，于其殿堂门前"
+      },
+      "wiki": "dragons"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Grey Mountains",
+        "de": "Graues Gebirge",
+        "es": "Montañas Grises",
+        "fr": "Montagnes Grises",
+        "it": "Montagne Grigie",
+        "ja": "灰色山脈",
+        "ko": "회색산맥",
+        "pt": "Montanhas Cinzentas",
+        "ru": "Серые горы",
+        "tr": "Gri Dağlar",
+        "zh": "灰色山脉"
+      }
+    },
+    {
+      "label": "reigned",
+      "when": "TA 2585-2589"
+    },
+    {
+      "label": "father",
+      "text": {
+        "en": "Náin II",
+        "de": "Náin II",
+        "es": "Náin II",
+        "fr": "Náin II",
+        "it": "Náin II",
+        "ja": "ナイン二世",
+        "ko": "나인 2세",
+        "pt": "Náin II",
+        "ru": "Наин II",
+        "tr": "II. Náin",
+        "zh": "纳因二世"
+      }
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Thrór, Frór and Grór",
+        "de": "Thrór, Frór und Grór",
+        "es": "Thrór, Frór y Grór",
+        "fr": "Thrór, Frór et Grór",
+        "it": "Thrór, Frór e Grór",
+        "ja": "スロール、フロール、グロール",
+        "ko": "스로르, 프로르, 그로르",
+        "pt": "Thrór, Frór e Grór",
+        "ru": "Трор, Фрор и Грор",
+        "tr": "Thrór, Frór ve Grór",
+        "zh": "瑟罗尔、弗罗尔与格罗尔"
+      },
+      "wiki": "thror"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2585",
+      "text": {
+        "en": "Dáin I succeeds his father Náin II as King of Durin's Folk",
+        "de": "Dáin I. folgt seinem Vater Náin II. als König von Durins Volk nach",
+        "es": "Dáin I sucede a su padre, Náin II, como Rey del Pueblo de Durin",
+        "fr": "Dáin I succède à son père Náin II comme Roi du Peuple de Durin",
+        "it": "Dáin I succede al padre Náin II come Re del Popolo di Durin",
+        "ja": "ダイン一世が父ナイン二世の跡を継ぎ、ドゥリンの一族の王となる",
+        "ko": "다인 1세가 아버지 나인 2세의 뒤를 이어 두린 일족의 왕이 된다",
+        "pt": "Dáin I sucede ao pai, Náin II, como Rei do Povo de Durin",
+        "ru": "Даин I наследует своему отцу Наину II и становится Королём народа Дурина",
+        "tr": "I. Dáin, babası II. Náin'in ardından Durin'in Halkı'nın Kralı olur",
+        "zh": "戴因一世继承父亲纳因二世之位，成为都林一族之王"
+      }
+    },
+    {
+      "text": {
+        "en": "Dragons attack the Dwarves of the Grey Mountains again and again during Dáin's reign",
+        "de": "Während Dáins Herrschaft greifen Drachen die Zwerge des Grauen Gebirges immer wieder an",
+        "es": "Los Dragones atacan una y otra vez a los Enanos de las Montañas Grises durante el reinado de Dáin",
+        "fr": "Les dragons attaquent sans relâche les Nains des Montagnes Grises sous le règne de Dáin",
+        "it": "Durante il regno di Dáin i Draghi assalgono più e più volte i Nani delle Montagne Grigie",
+        "ja": "ダインの治世に、灰色山脈のドワーフが幾度となく竜に襲われる",
+        "ko": "다인의 치세에 용들이 회색산맥의 난쟁이들을 거듭 공격한다",
+        "pt": "Dragões atacam repetidas vezes os anões das Montanhas Cinzentas durante o reinado de Dáin",
+        "ru": "В правление Даина драконы снова и снова нападают на гномов Серых гор",
+        "tr": "Dáin'in hükümdarlığı boyunca ejderhalar Gri Dağlar'ın cücelerine defalarca saldırır",
+        "zh": "戴因在位期间，恶龙屡屡袭击灰色山脉的矮人"
+      }
+    },
+    {
+      "when": "TA 2589",
+      "text": {
+        "en": "A Cold-drake kills Dáin I and his second son Frór at the doors of their hall",
+        "de": "Ein Kaltdrache tötet Dáin I. und seinen zweiten Sohn Frór am Tor ihrer Halle",
+        "es": "Un Dragón frío mata a Dáin I y a su segundo hijo, Frór, a las puertas de su morada",
+        "fr": "Un dragon froid tue Dáin I et son deuxième fils, Frór, aux portes de leur demeure",
+        "it": "Un Drago Freddo uccide Dáin I e il suo secondogenito Frór alle porte della loro sala",
+        "ja": "冷血竜が、ダイン一世と次男フロールを館の扉の前で殺す",
+        "ko": "냉룡이 궁전 문 앞에서 다인 1세와 그의 둘째 아들 프로르를 죽인다",
+        "pt": "Um dragão frio mata Dáin I e seu segundo filho, Frór, às portas do palácio",
+        "ru": "Холодный дракон убивает Даина I и его второго сына Фрора у дверей их чертога",
+        "tr": "Bir Soğuk Ejderha, I. Dáin ile ikinci oğlu Frór'u salonlarının kapısında öldürür",
+        "zh": "一条冷龙在殿堂门前杀死戴因一世和他的次子弗罗尔"
+      }
+    },
+    {
+      "when": "TA 2590",
+      "text": {
+        "en": "Dáin's heir Thrór leaves the Grey Mountains and returns to the Lonely Mountain",
+        "de": "Dáins Erbe Thrór verlässt das Graue Gebirge und kehrt zum Einsamen Berg zurück",
+        "es": "Thrór, heredero de Dáin, deja las Montañas Grises y regresa a la Montaña Solitaria",
+        "fr": "Thrór, héritier de Dáin, quitte les Montagnes Grises et regagne la Montagne Solitaire",
+        "it": "Thrór, erede di Dáin, lascia le Montagne Grigie e torna alla Montagna Solitaria",
+        "ja": "ダインの世継ぎスロールが灰色山脈を去り、はなれ山に帰還する",
+        "ko": "다인의 후계자 스로르가 회색산맥을 떠나 외로운 산으로 돌아간다",
+        "pt": "Thrór, herdeiro de Dáin, deixa as Montanhas Cinzentas e retorna à Montanha Solitária",
+        "ru": "Наследник Даина Трор покидает Серые горы и возвращается к Одинокой горе",
+        "tr": "Dáin'in vârisi Thrór, Gri Dağlar'dan ayrılıp Yalnız Dağ'a döner",
+        "zh": "戴因的继承人瑟罗尔离开灰色山脉，重返孤山"
+      }
+    },
+    {
+      "when": "TA 2590",
+      "text": {
+        "en": "Dáin's youngest son Grór founds a realm of his own in the Iron Hills",
+        "de": "Dáins jüngster Sohn Grór gründet in den Eisenbergen ein eigenes Reich",
+        "es": "Grór, el hijo menor de Dáin, funda su propio reino en las Colinas de Hierro",
+        "fr": "Grór, le plus jeune fils de Dáin, fonde son propre royaume dans les Monts de Fer",
+        "it": "Grór, il figlio minore di Dáin, fonda un proprio regno nei Colli Ferrosi",
+        "ja": "ダインの末子グロールが、くろがね連山に自らの王国を築く",
+        "ko": "다인의 막내아들 그로르가 철산에 자신의 왕국을 세운다",
+        "pt": "Grór, o filho mais novo de Dáin, funda seu próprio reino nas Colinas de Ferro",
+        "ru": "Младший сын Даина Грор основывает собственное королевство в Железных холмах",
+        "tr": "Dáin'in en küçük oğlu Grór, Demir Tepeler'de kendi diyarını kurar",
+        "zh": "戴因的幼子格罗尔在铁丘陵建立自己的王国"
+      }
+    }
+  ]
+}

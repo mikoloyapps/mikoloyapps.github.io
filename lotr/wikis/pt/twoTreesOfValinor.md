@@ -1,4 +1,4 @@
-![](twoTreesOfValinor/1.jpg)
+![Telperion, a Árvore Branca de Valinor, brilha com luz prateada](twoTreesOfValinor/1.jpg)
 
 > *"enquanto a Árvore Branca e a Dourada estavam ambas em flor!"*
 >> \- Gandalf, a Pippin, na cavalgada para Minas Tirith, em As Duas Torres

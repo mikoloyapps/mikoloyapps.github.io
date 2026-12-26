@@ -1,4 +1,4 @@
-![](erestor/1.jpg)
+![Erestor speaks in council at a table in Rivendell](erestor/1.jpg)
 
 > *"That is the path of despair. Of folly I would say, if the long wisdom of Elrond did not forbid me."*
 >> \- The Fellowship of the Ring

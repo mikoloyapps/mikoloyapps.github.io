@@ -1,4 +1,4 @@
-![](downfallOfNumenor/1.jpg)
+![The great wave breaks over Númenor (series)](downfallOfNumenor/1.jpg)
 
 > *"the great dark wave climbing over the green lands and above the hills"*
 >> \- Faramir, to Éowyn on the walls of Minas Tirith, in The Return of the King
@@ -48,7 +48,7 @@
 
 ## **The Wave**
 
-![](valinor/2.jpg)
+![The heights of Valinor above the clouds](valinor/2.jpg)
 
 #### The heights of the Undying Lands above the clouds
 

@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Frodo Baggins carried the One Ring to the fires of Mount Doom and saved the Shire, but his wounds never let him live there in peace.",
+    "de": "Frodo Beutlin trug den Einen Ring zu den Feuern des Schicksalsbergs und rettete das Auenland, doch seine Wunden ließen ihn dort nie mehr in Frieden leben.",
+    "es": "Frodo Bolsón llevó el Anillo Único hasta los fuegos del Monte del Destino y salvó la Comarca, pero sus heridas nunca lo dejaron vivir allí en paz.",
+    "fr": "Frodon Sacquet porta l'Anneau Unique jusqu'aux feux de la Montagne du Destin et sauva la Comté, mais ses blessures ne le laissèrent jamais y vivre en paix.",
+    "it": "Frodo Baggins portò l'Unico Anello fino ai fuochi del Monte Fato e salvò la Contea, ma le ferite non gli permisero mai più di viverci in pace.",
+    "ja": "フロド・バギンズは一つの指輪を滅びの山の火まで運び、ホビット庄を救ったが、負った傷のために、故郷で安らかに暮らすことはついにかなわなかった。",
+    "ko": "골목쟁이네 프로도는 절대반지를 운명의 산 불길까지 가져가 샤이어를 구했지만, 상처 때문에 그곳에서 끝내 평온히 살지 못했다.",
+    "pt": "Frodo Bolseiro levou o Um Anel ao fogo da Montanha da Perdição e salvou o Condado, mas suas feridas nunca o deixaram viver lá em paz.",
+    "ru": "Фродо Бэггинс донёс Кольцо Всевластья до огня Роковой горы и спас Шир, но раны так и не дали ему жить там в покое.",
+    "tr": "Tek Yüzük'ü Hüküm Dağı'nın ateşlerine taşıyan Frodo Baggins Shire'ı kurtardı, ama yaraları orada huzur içinde yaşamasına asla izin vermedi.",
+    "zh": "弗罗多·巴金斯带着至尊戒走到末日山的烈火前,拯救了夏尔,身上的创伤却让他再也无法在那里安宁度日。"
+  },
+  "facts": [
+    {
+      "label": "home",
+      "text": {
+        "en": "Bag End in the Shire",
+        "de": "Beutelsend im Auenland",
+        "es": "Bolsón Cerrado, en la Comarca",
+        "fr": "Cul-de-Sac, dans la Comté",
+        "it": "Casa Baggins, nella Contea",
+        "ja": "ホビット庄の袋小路屋敷",
+        "ko": "샤이어의 골목쟁이집",
+        "pt": "Bolsão, no Condado",
+        "ru": "Бэг-Энд в Шире",
+        "tr": "Shire'daki Çıkın Çıkmazı",
+        "zh": "夏尔的袋底洞"
+      },
+      "wiki": "theShire"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Drogo Baggins and Primula Brandybuck",
+        "de": "Drogo Beutlin und Primula Brandybock",
+        "es": "Drogo Bolsón y Prímula Brandigamo",
+        "fr": "Drogon Sacquet et Primula Brandebouc",
+        "it": "Drogo Baggins e Primula Brandibuck",
+        "ja": "ドロゴとプリムラ・ブランディバック",
+        "ko": "골목쟁이네 드로고와 강노루네 프리뮬라",
+        "pt": "Drogo Bolseiro e Prímula Brandebuque",
+        "ru": "Дрого Бэггинс и Примула Брендибак",
+        "tr": "Drogo Baggins ve Primula Brandybuck",
+        "zh": "德罗戈·巴金斯与普莉缪拉·白兰地鹿"
+      }
+    },
+    {
+      "label": "friend",
+      "wiki": "samwiseGamgee"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Sailed to the Undying Lands",
+        "de": "Fahrt in die Unsterblichen Lande",
+        "es": "Zarpó hacia las Tierras Imperecederas",
+        "fr": "Embarqué pour les Terres Immortelles",
+        "it": "Salpato per le Terre Imperiture",
+        "ja": "不死の国へ船出",
+        "ko": "배를 타고 불사의 땅으로 떠남",
+        "pt": "Partiu para as Terras Imortais",
+        "ru": "Уплыл в Бессмертные земли",
+        "tr": "Ölümsüz Topraklar'a yelken açtı",
+        "zh": "渡海前往不死之地"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Elijah Wood",
+        "de": "Elijah Wood",
+        "es": "Elijah Wood",
+        "fr": "Elijah Wood",
+        "it": "Elijah Wood",
+        "ja": "イライジャ・ウッド",
+        "ko": "일라이저 우드",
+        "pt": "Elijah Wood",
+        "ru": "Элайджа Вуд",
+        "tr": "Elijah Wood",
+        "zh": "伊莱贾·伍德"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2980",
+      "text": {
+        "en": "Frodo's parents drown in the Brandywine River when he is only twelve years old",
+        "de": "Frodos Eltern ertrinken im Brandywein, als er erst zwölf Jahre alt ist",
+        "es": "Los padres de Frodo se ahogan en el río Brandivino cuando él tiene solo doce años",
+        "fr": "Les parents de Frodon se noient dans le Brandevin alors qu'il n'a que douze ans",
+        "it": "I genitori di Frodo annegano nel Fiume Brandivino quando lui ha solo dodici anni",
+        "ja": "フロドがわずか12歳のとき、両親がブランディワイン川で溺死する",
+        "ko": "프로도가 겨우 열두 살 때 부모가 브랜디와인강에서 익사한다",
+        "pt": "Os pais de Frodo morrem afogados no Rio Brandevin quando ele tem apenas doze anos",
+        "ru": "Родители Фродо тонут в реке Брендивайн, когда ему всего двенадцать лет",
+        "tr": "Frodo'nun annesiyle babası, o daha on iki yaşındayken Brendibadesi Nehri'nde boğulur",
+        "zh": "弗罗多年仅十二岁时,父母在白兰地河溺水身亡"
+      }
+    },
+    {
+      "when": "TA 2989",
+      "text": {
+        "en": "Bilbo adopts Frodo, brings him to Bag End and makes him his heir",
+        "de": "Bilbo adoptiert Frodo, holt ihn nach Beutelsend und setzt ihn als Erben ein",
+        "es": "Bilbo adopta a Frodo, se lo lleva a Bolsón Cerrado y lo nombra su heredero",
+        "fr": "Bilbon adopte Frodon, l'installe à Cul-de-Sac et fait de lui son héritier",
+        "it": "Bilbo adotta Frodo, lo porta a Casa Baggins e ne fa il suo erede",
+        "ja": "ビルボがフロドを養子に迎え、袋小路屋敷に引き取って跡継ぎにする",
+        "ko": "빌보가 프로도를 양자로 들여 골목쟁이집으로 데려오고 상속자로 삼는다",
+        "pt": "Bilbo adota Frodo, leva-o para morar em Bolsão e faz dele seu herdeiro",
+        "ru": "Бильбо усыновляет Фродо, забирает его в Бэг-Энд и делает своим наследником",
+        "tr": "Bilbo, Frodo'yu evlat edinir, Çıkın Çıkmazı'na getirir ve vârisi yapar",
+        "zh": "比尔博收养弗罗多,把他接到袋底洞,并立他为继承人"
+      }
+    },
+    {
+      "when": "TA 3001",
+      "text": {
+        "en": "Bilbo leaves the Shire after his birthday party and Frodo inherits his magic Ring",
+        "de": "Bilbo verlässt nach seinem Geburtstagsfest das Auenland, und Frodo erbt dessen Zauberring",
+        "es": "Bilbo deja la Comarca tras su fiesta de cumpleaños y Frodo hereda su anillo mágico",
+        "fr": "Bilbon quitte la Comté après sa fête d'anniversaire et Frodon hérite de son Anneau magique",
+        "it": "Bilbo lascia la Contea dopo la sua festa di compleanno e Frodo ne eredita l'Anello magico",
+        "ja": "ビルボが誕生祝いの後にホビット庄を去り、フロドが魔法の指輪を受け継ぐ",
+        "ko": "빌보가 생일잔치를 마치고 샤이어를 떠나고, 프로도는 그의 마법 반지를 물려받는다",
+        "pt": "Bilbo deixa o Condado após sua festa de aniversário, e Frodo herda seu Anel mágico",
+        "ru": "После праздника в честь дня рождения Бильбо покидает Шир, и его волшебное Кольцо достаётся Фродо",
+        "tr": "Bilbo doğum günü partisinin ardından Shire'dan ayrılır, sihirli Yüzük Frodo'ya miras kalır",
+        "zh": "比尔博在生日宴会后离开夏尔,弗罗多继承了他的魔法戒指"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Witch-king stabs Frodo with a Morgul-knife at Weathertop",
+        "de": "Der Hexenkönig verwundet Frodo auf der Wetterspitze mit einem Morgul-Messer",
+        "es": "El Rey Brujo hiere a Frodo con un puñal de Morgul en la Cima de los Vientos",
+        "fr": "Le Roi-Sorcier frappe Frodon d'un Poignard de Morgul au Mont Venteux",
+        "it": "Il Re Stregone trafigge Frodo con un Pugnale Morgul a Colle Vento",
+        "ja": "風見が丘で、魔王がモルグルの短剣でフロドを刺す",
+        "ko": "마술사왕이 바람마루에서 모르굴 칼로 프로도를 찌른다",
+        "pt": "O Rei dos Bruxos apunhala Frodo com uma faca de Morgul no Topo do Vento",
+        "ru": "На Заверти Король-чародей ранит Фродо моргульским ножом",
+        "tr": "Cadı Kral, Fırtınabaşı'nda Frodo'yu Morgul Bıçağı'yla yaralar",
+        "zh": "巫王在风云顶用魔古尔刀刺伤弗罗多"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Frodo volunteers at the Council of Elrond to carry the One Ring to Mordor",
+        "de": "Frodo erbietet sich im Rat von Elrond, den Einen Ring nach Mordor zu tragen",
+        "es": "Frodo se ofrece en el Concilio de Elrond a llevar el Anillo Único a Mordor",
+        "fr": "Au Conseil d'Elrond, Frodon se propose pour porter l'Anneau Unique en Mordor",
+        "it": "Al Consiglio di Elrond, Frodo si offre di portare l'Unico Anello a Mordor",
+        "ja": "エルロンドの会議で、フロドが一つの指輪をモルドールへ運ぶ役目を買って出る",
+        "ko": "프로도가 엘론드의 회의에서 절대반지를 모르도르로 가져가겠다고 나선다",
+        "pt": "No Conselho de Elrond, Frodo se oferece para levar o Um Anel a Mordor",
+        "ru": "На Совете Элронда Фродо вызывается отнести Кольцо Всевластья в Мордор",
+        "tr": "Frodo, Elrond'un Divanı'nda Tek Yüzük'ü Mordor'a götürmeye gönüllü olur",
+        "zh": "弗罗多在埃尔隆德的会议上自愿携带至尊戒前往魔多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Shelob stings Frodo, and Orcs carry him off to the Tower of Cirith Ungol",
+        "de": "Kankra sticht Frodo, und Orks verschleppen ihn in den Turm von Cirith Ungol",
+        "es": "Ella-Laraña clava su aguijón a Frodo, y unos orcos se lo llevan a la Torre de Cirith Ungol",
+        "fr": "Arachne pique Frodon, et des Orques l'emportent à la Tour de Cirith Ungol",
+        "it": "Shelob punge Frodo, e gli Orchi lo portano via nella Torre di Cirith Ungol",
+        "ja": "シェロブがフロドを刺し、オークが彼をキリス・ウンゴルの塔へ運び去る",
+        "ko": "쉴로브가 프로도를 독침으로 찌르고, 오르크들이 그를 키리스 웅골 탑으로 끌고 간다",
+        "pt": "Laracna pica Frodo, e orcs o levam para a Torre de Cirith Ungol",
+        "ru": "Шелоб жалит Фродо, и орки уносят его в башню Кирит Унгола",
+        "tr": "Shelob Frodo'yu sokar, orklar da onu Cirith Ungol Kulesi'ne götürür",
+        "zh": "希洛布蜇伤弗罗多,奥克将他抬进奇立斯乌苟之塔"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Frodo claims the Ring at Mount Doom, but Gollum bites off his finger and falls with it into the fire",
+        "de": "Frodo beansprucht am Schicksalsberg den Ring, doch Gollum beißt ihm den Finger ab und stürzt damit ins Feuer",
+        "es": "Frodo reclama el Anillo en el Monte del Destino; Gollum le corta el dedo de un mordisco y cae con él al fuego",
+        "fr": "Frodon s'arroge l'Anneau à la Montagne du Destin ; Gollum lui tranche le doigt des dents et tombe au feu avec",
+        "it": "Al Monte Fato Frodo rivendica l'Anello, ma Gollum gli stacca il dito con un morso e cade con esso nel fuoco",
+        "ja": "滅びの山でフロドが指輪を我が物と宣言するが、ゴクリがその指を食いちぎり、指輪もろとも火に落ちる",
+        "ko": "운명의 산에서 프로도가 반지를 제 것이라 하자, 골룸이 손가락을 물어뜯고 반지와 함께 불에 떨어진다",
+        "pt": "Frodo reivindica o Anel na Montanha da Perdição, mas Gollum lhe decepa o dedo a dentadas e cai com ele no fogo",
+        "ru": "На Роковой горе Фродо объявляет Кольцо своим, но Голлум откусывает ему палец и падает с Кольцом в огонь",
+        "tr": "Frodo Hüküm Dağı'nda Yüzük'ü sahiplenir, ama Gollum parmağını ısırıp koparır ve Yüzük'le ateşe düşer",
+        "zh": "弗罗多在末日山宣称魔戒归己所有,咕噜却咬下他的手指,连同魔戒一起坠入烈火"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Frodo sails from the Grey Havens with Bilbo, Gandalf, Elrond and Galadriel",
+        "de": "Frodo segelt mit Bilbo, Gandalf, Elrond und Galadriel von den Grauen Anfurten fort",
+        "es": "Frodo zarpa de los Puertos Grises con Bilbo, Gandalf, Elrond y Galadriel",
+        "fr": "Frodon prend la mer aux Havres Gris avec Bilbon, Gandalf, Elrond et Galadriel",
+        "it": "Frodo salpa dai Porti Grigi con Bilbo, Gandalf, Elrond e Galadriel",
+        "ja": "フロドがビルボ、ガンダルフ、エルロンド、ガラドリエルとともに灰色港から船出する",
+        "ko": "프로도가 빌보, 간달프, 엘론드, 갈라드리엘과 함께 회색항구에서 배를 타고 떠난다",
+        "pt": "Frodo zarpa dos Portos Cinzentos com Bilbo, Gandalf, Elrond e Galadriel",
+        "ru": "Фродо отплывает из Серых Гаваней с Бильбо, Гэндальфом, Элрондом и Галадриэлью",
+        "tr": "Frodo; Bilbo, Gandalf, Elrond ve Galadriel'le birlikte Gri Limanlar'dan denize açılır",
+        "zh": "弗罗多与比尔博、甘道夫、埃尔隆德和加拉德瑞尔一同从灰港启航"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "frodoBaggins",
+      "occasion": {
+        "en": "to the Council of Elrond in Rivendell, after a long silence",
+        "de": "im Rat von Elrond in Bruchtal, nach langem Schweigen",
+        "es": "al Concilio de Elrond en Rivendel, tras un largo silencio",
+        "fr": "au Conseil d'Elrond, à Fondcombe, après un long silence",
+        "it": "al Consiglio di Elrond a Gran Burrone, dopo un lungo silenzio",
+        "ja": "長い沈黙の後、裂け谷のエルロンドの会議の一同に",
+        "ko": "긴 침묵 끝에 깊은골 엘론드의 회의 참석자들에게",
+        "pt": "ao Conselho de Elrond, em Valfenda, após um longo silêncio",
+        "ru": "Совету Элронда в Ривенделле, после долгого молчания",
+        "tr": "Ayrıkvadi'de, uzun bir sessizliğin ardından Elrond'un Divanı'na",
+        "zh": "长久的沉默之后,在幽谷对埃尔隆德的会议众人"
+      }
+    }
+  ]
+}

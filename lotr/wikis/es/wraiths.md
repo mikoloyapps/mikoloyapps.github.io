@@ -1,4 +1,4 @@
-![](wraiths/0.jpg)
+![Los Espectros del Anillo, tal como los ve quien lleva el Anillo](wraiths/0.jpg)
 
 <53>Un **espectro** es alguien que se ha desvanecido o ha sido asesinado, pero que sigue viviendo por obra de alguna hechicería oscura (la nigromancia o una hoja de Morgul), o bien alguien que murió en la oscuridad o en grave deshonra (estos últimos son comparables a la noción de fantasma de la cultura popular).
 

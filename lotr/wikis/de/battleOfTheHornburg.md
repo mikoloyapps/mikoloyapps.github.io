@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai erklimmen beim nächtlichen Angriff den Klammwall auf Leitern (Film)](battleOfTheHornburg/1.jpg)
 
 > *„Und doch ist die Morgendämmerung stets die Hoffnung der Menschen.“*
 >> \- Aragorn zu Gamling während der Schlacht, in „Die zwei Türme“

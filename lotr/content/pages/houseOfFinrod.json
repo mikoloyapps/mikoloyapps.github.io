@@ -1,0 +1,138 @@
+{
+  "sentence": {
+    "en": "The wandering Elves of the House of Finrod sheltered Frodo for a night in the Shire, yet Finrod Felagund himself left no children in Middle-earth to carry on his name.",
+    "de": "Die wandernden Elben aus dem Haus Finrods gaben Frodo im Auenland eine Nacht lang Schutz, doch Finrod Felagund selbst hinterließ in Mittelerde keine Kinder, die seinen Namen weitertrugen.",
+    "es": "Los elfos errantes de la Casa de Finrod dieron cobijo a Frodo una noche en la Comarca, pero el propio Finrod Felagund no dejó en la Tierra Media hijos que perpetuaran su nombre.",
+    "fr": "Les Elfes errants de la Maison de Finrod abritèrent Frodon une nuit dans la Comté, mais Finrod Felagund lui-même ne laissa en Terre du Milieu aucun enfant pour perpétuer son nom.",
+    "it": "Gli Elfi erranti della Casa di Finrod ospitarono Frodo per una notte nella Contea, ma lo stesso Finrod Felagund non lasciò nella Terra di Mezzo figli che portassero avanti il suo nome.",
+    "ja": "フィンロド家のさすらいのエルフたちはホビット庄でフロドを一夜かくまったが、フィンロド・フェラグンドその人は、中つ国（なかつくに）に名を継ぐ子を残さなかった。",
+    "ko": "핀로드 가문의 떠돌이 요정들은 샤이어에서 프로도에게 하룻밤 쉴 곳을 내주었지만, 정작 핀로드 펠라군드 자신은 가운데땅에 이름을 이을 자식을 남기지 않았다.",
+    "pt": "Os elfos errantes da Casa de Finrod abrigaram Frodo por uma noite no Condado, mas o próprio Finrod Felagund não deixou na Terra-média filhos que levassem adiante seu nome.",
+    "ru": "Странствующие эльфы из Дома Финрода приютили Фродо на ночь в Шире, но сам Финрод Фелагунд не оставил в Средиземье детей, которые продолжили бы его род.",
+    "tr": "Finrod Hanedanı'nın gezgin elfleri Frodo'yu Shire'da bir gece barındırdı; oysa Finrod Felagund'un kendisi, Orta Dünya'da adını yaşatacak bir çocuk bırakmadı.",
+    "zh": "芬罗德家族的漫游精灵曾在夏尔庇护弗罗多一夜，然而芬罗德·费拉贡德本人并未在中洲留下子嗣来延续他的名号。"
+  },
+  "facts": [
+    {
+      "label": "leader",
+      "wiki": "gildor"
+    },
+    {
+      "label": "people",
+      "text": {
+        "en": "Exiled Ñoldor",
+        "de": "Verbannte Noldor",
+        "es": "Noldor exiliados",
+        "fr": "Noldor exilés",
+        "it": "Noldor in esilio",
+        "ja": "流謫のノルドール",
+        "ko": "망명한 놀도르",
+        "pt": "Noldor exilados",
+        "ru": "Нолдор-изгнанники",
+        "tr": "Sürgündeki Noldor",
+        "zh": "流亡的诺多族"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "None, mostly wanderers in Middle-earth",
+        "de": "Keine, meist Wanderer in Mittelerde",
+        "es": "Ninguno fijo; vagan por la Tierra Media",
+        "fr": "Aucune, erre surtout en Terre du Milieu",
+        "it": "Nessuna, erranti nella Terra di Mezzo",
+        "ja": "なし、多くは中つ国を放浪",
+        "ko": "없음, 주로 가운데땅을 유랑",
+        "pt": "Nenhuma; vagam em geral pela Terra-média",
+        "ru": "Нет, в основном странники Средиземья",
+        "tr": "Yok, çoğu Orta Dünya'da gezgin",
+        "zh": "无定居之所，多在中洲漫游"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Sheltering Frodo, Sam and Pippin",
+        "de": "Schutz für Frodo, Sam und Pippin",
+        "es": "Dar cobijo a Frodo, Sam y Pippin",
+        "fr": "Avoir abrité Frodon, Sam et Pippin",
+        "it": "L'ospitalità a Frodo, Sam e Pipino",
+        "ja": "フロド、サム、ピピンをかくまったこと",
+        "ko": "프로도, 샘, 피핀을 재워 준 일",
+        "pt": "Abrigar Frodo, Sam e Pippin",
+        "ru": "Приют для Фродо, Сэма и Пиппина",
+        "tr": "Frodo, Sam ve Pippin'i barındırması",
+        "zh": "庇护弗罗多、山姆和皮平"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Perhaps the House of Finarfin",
+        "de": "Vielleicht das Haus Finarfins",
+        "es": "Quizá la Casa de Finarfin",
+        "fr": "Peut-être la Maison de Finarfin",
+        "it": "Forse la Casa di Finarfin",
+        "ja": "おそらくフィナルフィン家",
+        "ko": "피나르핀 가문으로 추정",
+        "pt": "Talvez a Casa de Finarfin",
+        "ru": "Возможно, Дом Финарфина",
+        "tr": "Belki Finarfin Hanedanı",
+        "zh": "可能出自菲纳芬家族"
+      },
+      "wiki": "houseOfFinarfin"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gildor's company meets Frodo, Sam and Pippin in the Shire and shelters them for the night",
+        "de": "Gildors Schar begegnet Frodo, Sam und Pippin im Auenland und gewährt ihnen Schutz für die Nacht",
+        "es": "La compañía de Gildor encuentra a Frodo, Sam y Pippin en la Comarca y les da cobijo por una noche",
+        "fr": "La compagnie de Gildor rencontre Frodon, Sam et Pippin dans la Comté et les abrite pour la nuit",
+        "it": "La compagnia di Gildor incontra Frodo, Sam e Pipino nella Contea e li ospita per la notte",
+        "ja": "ギルドールの一行がホビット庄でフロド、サム、ピピンに出会い、一夜の宿りを与える",
+        "ko": "길도르 일행이 샤이어에서 프로도, 샘, 피핀을 만나 하룻밤 보호해 준다",
+        "pt": "A comitiva de Gildor encontra Frodo, Sam e Pippin no Condado e lhes dá abrigo por uma noite",
+        "ru": "Отряд Гилдора встречает в Шире Фродо, Сэма и Пиппина и даёт им приют на ночь",
+        "tr": "Gildor'un grubu Shire'da Frodo, Sam ve Pippin'e rastlar ve onları o gece barındırır",
+        "zh": "吉尔多一行在夏尔遇见弗罗多、山姆和皮平，庇护他们过夜"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Gildor sends word of the hobbits to Tom Bombadil, Aragorn and Glorfindel",
+        "de": "Gildor lässt Tom Bombadil, Aragorn und Glorfindel Nachricht von den Hobbits zukommen",
+        "es": "Gildor envía noticias de los hobbits a Tom Bombadil, Aragorn y Glorfindel",
+        "fr": "Gildor fait parvenir des nouvelles des Hobbits à Tom Bombadil, à Aragorn et à Glorfindel",
+        "it": "Gildor manda notizia degli Hobbit a Tom Bombadil, Aragorn e Glorfindel",
+        "ja": "ギルドールがホビットたちのことをトム・ボンバディル、アラゴルン、グロールフィンデルに知らせる",
+        "ko": "길도르가 톰 봄바딜, 아라고른, 글로르핀델에게 호빗들의 소식을 전한다",
+        "pt": "Gildor envia notícias dos hobbits a Tom Bombadil, Aragorn e Glorfindel",
+        "ru": "Гилдор шлёт весть о хоббитах Тому Бомбадилу, Арагорну и Глорфинделю",
+        "tr": "Gildor, hobbitlerin haberini Tom Bombadil'e, Aragorn'a ve Glorfindel'e ulaştırır",
+        "zh": "吉尔多将霍比特人的消息传给汤姆·邦巴迪尔、阿拉贡和格罗芬德尔"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Gildor joins Elrond, Galadriel and the Ring-bearers on the ride to the Grey Havens",
+        "de": "Gildor schließt sich Elrond, Galadriel und den Ringträgern auf dem Ritt zu den Grauen Anfurten an",
+        "es": "Gildor se une a Elrond, Galadriel y los Portadores del Anillo en el viaje a los Puertos Grises",
+        "fr": "Gildor se joint à Elrond, à Galadriel et aux Porteurs de l'Anneau qui chevauchent vers les Havres Gris",
+        "it": "Gildor si unisce a Elrond, Galadriel e ai Portatori dell'Anello nella cavalcata verso i Porti Grigi",
+        "ja": "ギルドールが、エルロンド、ガラドリエル、指輪所持者たちの灰色港への騎馬の旅に加わる",
+        "ko": "길도르가 엘론드, 갈라드리엘, 반지의 사자들과 함께 말을 타고 회색항구로 향한다",
+        "pt": "Gildor junta-se a Elrond, a Galadriel e aos Portadores do Anel na cavalgada até os Portos Cinzentos",
+        "ru": "Гилдор присоединяется к Элронду, Галадриэли и Хранителям Кольца на пути в Серые Гавани",
+        "tr": "Gri Limanlar'a at süren Elrond, Galadriel ve Yüzük Taşıyıcıları'na Gildor da katılır",
+        "zh": "吉尔多与埃尔隆德、加拉德瑞尔及持戒人同行，骑马前往灰港"
+      }
+    }
+  ]
+}

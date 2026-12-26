@@ -1,4 +1,4 @@
-![](earwen/1.jpg)
+![Eärwen contempla las estrellas desde una orilla cubierta de hierba junto al Mar](earwen/1.jpg)
 
 <53>**Eärwen** era hija de Olwë y tenía varios hermanos cuyos nombres no se mencionan. Era la esposa de Finarfin y madre de Finrod, Angrod, Aegnor y Galadriel.
 

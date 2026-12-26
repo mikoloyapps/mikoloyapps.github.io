@@ -1,0 +1,153 @@
+{
+  "sentence": {
+    "en": "The Morgul-knife that stabbed Frodo at Weathertop soon dissolved, but a shard stayed in the wound and crept toward his heart to turn him into a wraith.",
+    "de": "Das Morgul-Messer, das Frodo auf der Wetterspitze traf, zerging bald, doch ein Splitter blieb in der Wunde und wanderte auf sein Herz zu, um ihn in einen Geist zu verwandeln.",
+    "es": "El Puñal de Morgul que hirió a Frodo en la Cima de los Vientos se deshizo pronto, pero una esquirla quedó en la herida y fue avanzando hacia su corazón para convertirlo en espectro.",
+    "fr": "Le Poignard de Morgul qui frappa Frodon au Mont Venteux fut vite dissous, mais un éclat resté dans la plaie cheminait vers son cœur pour faire de lui un Spectre.",
+    "it": "Il Pugnale Morgul che trafisse Frodo a Colle Vento si dissolse presto, ma una scheggia rimase nella ferita e avanzò verso il cuore, per trasformarlo in uno Spettro.",
+    "ja": "風見が丘でフロドを刺したモルグルの短剣はまもなく溶け去ったが、傷に残ったかけらは、彼を幽鬼に変えようと心臓へじわじわ迫っていった。",
+    "ko": "바람마루에서 프로도를 찌른 모르굴 칼은 곧 녹아 없어졌지만, 상처에 남은 칼날 조각은 그를 악령으로 만들려고 심장을 향해 파고들었다.",
+    "pt": "A Faca de Morgul que feriu Frodo no Topo do Vento logo se desfez, mas um fragmento ficou na ferida e foi avançando rumo ao coração para transformá-lo em espectro.",
+    "ru": "Моргульский нож, которым Фродо ранили на Заверти, вскоре истаял, но осколок остался в ране и подбирался к сердцу, чтобы превратить хоббита в призрака.",
+    "tr": "Fırtınabaşı'nda Frodo'ya saplanan Morgul Bıçağı kısa sürede eriyip gitti; ama yarada kalan bir parça, onu bir tayfa dönüştürmek üzere sinsice kalbine doğru ilerledi.",
+    "zh": "在风云顶刺伤弗罗多的魔古尔刀很快便消融了，却有一块碎片留在伤口里，一点点向他的心脏逼近，要把他变成幽灵。"
+  },
+  "facts": [
+    {
+      "label": "bearers",
+      "wiki": "witchKing"
+    },
+    {
+      "label": "power",
+      "text": {
+        "en": "Turns its victim into a wraith",
+        "de": "Macht sein Opfer zum Geist",
+        "es": "Convierte a su víctima en espectro",
+        "fr": "Change sa victime en Spectre",
+        "it": "Trasforma la vittima in uno Spettro",
+        "ja": "刺した相手を幽鬼に変える",
+        "ko": "찔린 자를 악령으로 만듦",
+        "pt": "Transforma a vítima em espectro",
+        "ru": "Превращает жертву в призрака",
+        "tr": "Kurbanını tayfa dönüştürmek",
+        "zh": "将受害者变成幽灵"
+      },
+      "wiki": "wraiths"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Wounding Frodo at Weathertop",
+        "de": "Frodos Verwundung auf der Wetterspitze",
+        "es": "Herir a Frodo en la Cima de los Vientos",
+        "fr": "Blessure de Frodon au Mont Venteux",
+        "it": "Il ferimento di Frodo a Colle Vento",
+        "ja": "風見が丘でフロドを傷つけたこと",
+        "ko": "바람마루에서 프로도를 찌름",
+        "pt": "Ferir Frodo no Topo do Vento",
+        "ru": "Рана Фродо на Заверти",
+        "tr": "Frodo'yu Fırtınabaşı'nda yaralaması",
+        "zh": "在风云顶刺伤弗罗多"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "destroyed",
+      "text": {
+        "en": "Blade melted in Aragorn's hand at dawn",
+        "de": "Klinge schmolz morgens in Aragorns Hand",
+        "es": "Hoja deshecha al alba en mano de Aragorn",
+        "fr": "Lame fondue à l'aube, tenue par Aragorn",
+        "it": "Lama fusa all'alba in mano ad Aragorn",
+        "ja": "夜明けにアラゴルンの手中で刃が溶ける",
+        "ko": "새벽에 아라고른 손에서 칼날이 녹음",
+        "pt": "Desfez-se na mão de Aragorn ao amanhecer",
+        "ru": "Клинок истаял на заре в руке Арагорна",
+        "tr": "Ağzı, şafakta Aragorn'un elinde eridi",
+        "zh": "黎明时刀刃在阿拉贡手中消融"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The Witch-king stabs Frodo Baggins with the Morgul-knife at Weathertop",
+        "de": "Der Hexenkönig verwundet Frodo Beutlin auf der Wetterspitze mit dem Morgul-Messer",
+        "es": "El Rey Brujo hiere a Frodo Bolsón con el Puñal de Morgul en la Cima de los Vientos",
+        "fr": "Le Roi-Sorcier frappe Frodon Sacquet du Poignard de Morgul au Mont Venteux",
+        "it": "Il Re Stregone trafigge Frodo Baggins con il Pugnale Morgul a Colle Vento",
+        "ja": "魔王が風見が丘でフロド・バギンズをモルグルの短剣で刺す",
+        "ko": "마술사왕이 바람마루에서 골목쟁이네 프로도를 모르굴 칼로 찌른다",
+        "pt": "O Rei dos Bruxos apunhala Frodo Bolseiro com a Faca de Morgul no Topo do Vento",
+        "ru": "Король-чародей ранит Фродо Бэггинса моргульским ножом на Заверти",
+        "tr": "Cadı Kral, Fırtınabaşı'nda Frodo Baggins'e Morgul Bıçağı'nı saplar",
+        "zh": "巫王在风云顶用魔古尔刀刺伤弗罗多·巴金斯"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The knife's blade dissolves, but a shard in Frodo's wound works its way toward his heart",
+        "de": "Die Klinge des Messers zergeht, doch ein Splitter in Frodos Wunde wandert auf sein Herz zu",
+        "es": "La hoja del puñal se deshace, pero una esquirla avanza desde la herida de Frodo hacia su corazón",
+        "fr": "La lame du poignard se dissout, mais un éclat resté dans la plaie de Frodon chemine vers son cœur",
+        "it": "La lama del pugnale si dissolve, ma una scheggia nella ferita di Frodo si fa strada verso il cuore",
+        "ja": "短剣の刃は溶け去るが、フロドの傷に残ったかけらが心臓へ向かって進んでいく",
+        "ko": "칼날은 녹아 사라지지만, 프로도의 상처에 남은 조각이 심장을 향해 파고든다",
+        "pt": "A lâmina da faca se desfaz, mas um fragmento na ferida de Frodo avança rumo ao coração",
+        "ru": "Клинок ножа истаивает, но осколок в ране Фродо пробирается всё ближе к сердцу",
+        "tr": "Bıçağın ağzı eriyip yok olur, ama Frodo'nun yarasında kalan bir parça kalbine doğru ilerler",
+        "zh": "刀刃消融，但留在弗罗多伤口中的碎片渐渐向心脏移动"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Elrond removes the shard in Rivendell and saves Frodo from becoming a wraith",
+        "de": "Elrond entfernt in Bruchtal den Splitter und bewahrt Frodo davor, ein Geist zu werden",
+        "es": "Elrond extrae la esquirla en Rivendel y evita que Frodo se convierta en espectro",
+        "fr": "À Fondcombe, Elrond retire l'éclat et évite à Frodon de devenir un Spectre",
+        "it": "Elrond estrae la scheggia a Gran Burrone e salva Frodo dal diventare uno Spettro",
+        "ja": "エルロンドが裂け谷でかけらを取り除き、フロドを幽鬼になる運命から救う",
+        "ko": "엘론드가 깊은골에서 칼날 조각을 빼내어 프로도가 악령이 되는 것을 막는다",
+        "pt": "Elrond retira o fragmento em Valfenda e salva Frodo de se tornar um espectro",
+        "ru": "В Ривенделле Элронд извлекает осколок и спасает Фродо от превращения в призрака",
+        "tr": "Elrond, Ayrıkvadi'de parçayı çıkarır ve Frodo'yu tayfa dönüşmekten kurtarır",
+        "zh": "埃尔隆德在幽谷取出碎片，使弗罗多免于沦为幽灵"
+      }
+    },
+    {
+      "when": "TA 3020",
+      "text": {
+        "en": "Frodo falls ill again on the anniversary of his wound",
+        "de": "Am Jahrestag seiner Verwundung erkrankt Frodo erneut",
+        "es": "Frodo vuelve a caer enfermo en el aniversario de su herida",
+        "fr": "Frodon retombe malade au jour anniversaire de sa blessure",
+        "it": "Frodo si ammala di nuovo nell'anniversario del ferimento",
+        "ja": "傷を負った日が再びめぐり、フロドはまた病に苦しむ",
+        "ko": "상처 입은 날이 다시 돌아오자 프로도가 또 앓는다",
+        "pt": "Frodo volta a adoecer no aniversário do ferimento",
+        "ru": "В годовщину ранения Фродо снова заболевает",
+        "tr": "Frodo, yaralanmasının yıldönümünde yeniden hastalanır",
+        "zh": "弗罗多在受伤的周年之日再度病倒"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Frodo sails from the Grey Havens to the Undying Lands to be healed",
+        "de": "Frodo segelt von den Grauen Anfurten zu den Unsterblichen Landen, um Heilung zu finden",
+        "es": "Frodo zarpa de los Puertos Grises hacia las Tierras Imperecederas en busca de curación",
+        "fr": "Frodon s'embarque aux Havres Gris pour les Terres Immortelles, afin d'y être guéri",
+        "it": "Frodo salpa dai Porti Grigi verso le Terre Imperiture per trovarvi la guarigione",
+        "ja": "フロドが癒しを求め、灰色港から不死の国へ船出する",
+        "ko": "프로도가 상처를 치유하고자 회색항구에서 배를 타고 불사의 땅으로 떠난다",
+        "pt": "Frodo parte de navio dos Portos Cinzentos para as Terras Imortais, em busca de cura",
+        "ru": "Фродо отплывает из Серых Гаваней в Бессмертные земли, чтобы исцелиться",
+        "tr": "Frodo, şifa bulmak için Gri Limanlar'dan Ölümsüz Topraklar'a yelken açar",
+        "zh": "弗罗多从灰港启航，前往不死之地接受医治"
+      }
+    }
+  ]
+}

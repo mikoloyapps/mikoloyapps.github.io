@@ -1,4 +1,4 @@
-![](minasMorgul/1.jpg)
+![Statue di pietra a guardia del ponte davanti alla porta di Minas Morgul (film)](minasMorgul/1.jpg)
 
 > *"una luce cadaverica, una luce che non illuminava nulla."*
 >> \- Il narratore, quando Frodo vede la città per la prima volta, in Le due torri

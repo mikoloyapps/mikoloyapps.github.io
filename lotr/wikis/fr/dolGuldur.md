@@ -1,4 +1,4 @@
-![](dolGuldur/1.jpg)
+![La forteresse en ruine de Dol Guldur, sur sa colline de la Forêt Noire (film)](dolGuldur/1.jpg)
 
 > *« Nous craignons qu'elle ne soit à présent de nouveau habitée, et avec une puissance septuple. »*
 >> \- Haldir, s'adressant à Frodon dans La Communauté de l'Anneau

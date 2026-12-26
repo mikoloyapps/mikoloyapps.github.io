@@ -1,0 +1,244 @@
+{
+  "sentence": {
+    "en": "Orcs march, dig and die for every Dark Lord of Middle-earth, and Tolkien never settled what they had been before evil twisted them.",
+    "de": "Orks marschieren, graben und sterben für jeden Dunklen Herrscher von Mittelerde, und Tolkien hat nie endgültig geklärt, was sie waren, bevor das Böse sie entstellte.",
+    "es": "Los Orcos marchan, cavan y mueren por cada Señor Oscuro de la Tierra Media, y Tolkien nunca llegó a decidir qué habían sido antes de que el mal los corrompiera.",
+    "fr": "Les Orques marchent, creusent et meurent pour chaque Seigneur Ténébreux de la Terre du Milieu, et Tolkien n'a jamais décidé pour de bon ce qu'ils étaient avant que le mal ne les pervertisse.",
+    "it": "Gli Orchi marciano, scavano e muoiono per ogni Oscuro Signore della Terra di Mezzo, e Tolkien non stabilì mai che cosa fossero prima che il male li deformasse.",
+    "ja": "オークは中つ国（なかつくに）のあらゆる冥王のために行軍し、穴を掘り、死んでいくが、悪に歪められる前は何者であったのか、トールキンはついに結論を出さなかった。",
+    "ko": "오르크는 가운데땅의 모든 암흑의 군주를 위해 행군하고 땅을 파고 죽어 가지만, 악에 뒤틀리기 전에 그들이 무엇이었는지는 톨킨도 끝내 결론짓지 못했다.",
+    "pt": "Os orcs marcham, cavam e morrem por cada Senhor do Escuro da Terra-média, e Tolkien nunca decidiu o que eles tinham sido antes que o mal os deformasse.",
+    "ru": "Орки маршируют, роют и гибнут за каждого Тёмного Властелина Средиземья, а кем они были, пока их не извратило зло, Толкин так и не решил.",
+    "tr": "Orklar, Orta Dünya'nın her Karanlıklar Efendisi için sefere çıkar, toprağı kazar ve ölür; kötülük onları çarpıtmadan önce ne olduklarını ise Tolkien hiçbir zaman kesin bir karara bağlamadı.",
+    "zh": "奥克为中洲的每一位黑暗魔君行军、挖掘、送命，而他们被邪恶扭曲之前究竟是什么，托尔金始终没有定论。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Captive Elves, in The Silmarillion",
+        "de": "Gefangene Elben (im Silmarillion)",
+        "es": "Elfos cautivos, según El Silmarillion",
+        "fr": "Elfes captifs, selon Le Silmarillion",
+        "it": "Elfi catturati, secondo Il Silmarillion",
+        "ja": "囚われのエルフ（『シルマリルの物語』）",
+        "ko": "붙잡힌 요정(『실마릴리온』)",
+        "pt": "Elfos cativos, em O Silmarillion",
+        "ru": "Пленные эльфы, по «Сильмариллиону»",
+        "tr": "Tutsak elfler (Silmarillion'a göre)",
+        "zh": "被俘的精灵（据《精灵宝钻》）"
+      },
+      "wiki": "elves"
+    },
+    {
+      "label": "serves",
+      "text": {
+        "en": "Morgoth, Sauron and Saruman",
+        "de": "Morgoth, Sauron und Saruman",
+        "es": "Morgoth, Sauron y Saruman",
+        "fr": "Morgoth, Sauron et Saroumane",
+        "it": "Morgoth, Sauron e Saruman",
+        "ja": "モルゴス、サウロン、サルマン",
+        "ko": "모르고스, 사우론, 사루만",
+        "pt": "Morgoth, Sauron e Saruman",
+        "ru": "Моргот, Саурон и Саруман",
+        "tr": "Morgoth, Sauron ve Saruman",
+        "zh": "魔苟斯、索隆和萨茹曼"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Angband, Misty Mountains and Mordor",
+        "de": "Angband, Nebelgebirge und Mordor",
+        "es": "Angband, Montañas Nubladas y Mordor",
+        "fr": "Angband, Monts Brumeux et Mordor",
+        "it": "Angband, Montagne Nebbiose e Mordor",
+        "ja": "アングバンド、霧ふり山脈、モルドール",
+        "ko": "앙반드, 안개산맥, 모르도르",
+        "pt": "Angband, Montanhas Sombrias e Mordor",
+        "ru": "Ангбанд, Мглистые горы и Мордор",
+        "tr": "Angband, Dumanlı Dağlar ve Mordor",
+        "zh": "安格班、迷雾山脉和魔多"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Skilled tunnelling, dread of sunlight",
+        "de": "Tunnelbaukunst, Furcht vor Sonnenlicht",
+        "es": "Destreza en los túneles y horror al sol",
+        "fr": "Art des tunnels, horreur du soleil",
+        "it": "Abilità nello scavo, terrore del sole",
+        "ja": "巧みな穴掘りと日光への恐れ",
+        "ko": "뛰어난 굴착 솜씨, 햇빛 공포",
+        "pt": "Perícia em túneis e pavor da luz do sol",
+        "ru": "Умелое рытьё ходов, боязнь солнца",
+        "tr": "Usta tünelcilik, güneş ışığı korkusu",
+        "zh": "擅长挖掘地道，惧怕阳光"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Goblins, or yrch among the Elves",
+        "de": "Goblins, bei den Elben Yrch",
+        "es": "Trasgos, o yrch entre los Elfos",
+        "fr": "Gobelins, ou yrch chez les Elfes",
+        "it": "Goblin, o yrch per gli Elfi",
+        "ja": "ゴブリン、エルフの間ではイルヒ",
+        "ko": "고블린, 요정어로 위르크",
+        "pt": "Goblins, ou yrch entre os elfos",
+        "ru": "Гоблины, у эльфов — ирх",
+        "tr": "Goblinler, elfler arasında yrch",
+        "zh": "半兽人，精灵称之为伊尔赫"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Melkor, later Morgoth, seizes Elves who stray from Cuiviénen and breeds the first Orcs from them",
+        "de": "Melkor, später Morgoth, fängt Elben, die sich von Cuiviénen entfernen, und züchtet aus ihnen die ersten Orks",
+        "es": "Melkor, luego Morgoth, apresa a elfos que se alejan de Cuiviénen y de ellos cría a los primeros orcos",
+        "fr": "Melkor, futur Morgoth, capture des Elfes égarés loin de Cuiviénen et en tire les premiers Orques",
+        "it": "Melkor, il futuro Morgoth, cattura gli Elfi che si allontanano da Cuiviénen e ne trae i primi Orchi",
+        "ja": "メルコール（のちのモルゴス）がクイヴィエーネンからはぐれたエルフを捕らえ、最初のオークを生み出す",
+        "ko": "훗날의 모르고스 멜코르가 쿠이비에넨을 벗어난 요정들을 붙잡아 최초의 오르크를 길러 낸다",
+        "pt": "Melkor, o futuro Morgoth, captura elfos que se afastam de Cuiviénen e deles cria os primeiros orcs",
+        "ru": "Мелькор, будущий Моргот, хватает эльфов, забредших далеко от Куивиэнен, и выводит из них первых орков",
+        "tr": "Melkor (sonraki adıyla Morgoth), Cuiviénen'den uzaklaşan elfleri yakalar ve onlardan ilk orkları türetir",
+        "zh": "米尔寇（即后来的魔苟斯）掳走从奎维耶能走散的精灵，用他们育出最早的奥克"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Morgoth's Orcs help shatter the alliance of his enemies in the Battle of Unnumbered Tears",
+        "de": "Morgoths Orks helfen, das Bündnis seiner Feinde in der Schlacht der Ungezählten Tränen zu zerschlagen",
+        "es": "Los Orcos de Morgoth ayudan a deshacer la alianza enemiga en la Batalla de las Lágrimas Innumerables",
+        "fr": "Les Orques de Morgoth aident à briser l'alliance de ses ennemis à la Bataille des Larmes Innombrables",
+        "it": "Nella Battaglia delle Innumerevoli Lacrime gli Orchi di Morgoth aiutano a spezzare la lega dei suoi nemici",
+        "ja": "モルゴスのオークが涙尽きざる合戦で、敵の同盟を打ち砕く一翼を担う",
+        "ko": "모르고스의 오르크가 한없는 눈물의 전투에서 적의 연합군을 무너뜨리는 데 한몫한다",
+        "pt": "Os orcs de Morgoth ajudam a destroçar a aliança inimiga na Batalha das Lágrimas Incontáveis",
+        "ru": "Орки Моргота помогают разгромить союз его врагов в Битве Бессчётных Слёз",
+        "tr": "Morgoth'un orkları, Sayısız Gözyaşı Savaşı'nda onun düşmanlarının ittifakını dağıtmaya yardım eder",
+        "zh": "魔苟斯的奥克在泪雨之战中助他击溃敌方联盟"
+      }
+    },
+    {
+      "text": {
+        "en": "The army of the Valar sweeps nearly all Orcs away in the War of Wrath",
+        "de": "Das Heer der Valar fegt im Krieg des Zorns fast alle Orks hinweg",
+        "es": "El ejército de los Valar barre a casi todos los Orcos en la Guerra de la Cólera",
+        "fr": "L'armée des Valar balaie presque tous les Orques lors de la Guerre de la Colère",
+        "it": "L'esercito dei Valar spazza via quasi tutti gli Orchi nella Guerra d'Ira",
+        "ja": "ヴァラールの軍勢が怒りの戦いでオークをほぼ一掃する",
+        "ko": "분노의 전쟁에서 발라들의 군대가 오르크를 거의 모두 쓸어버린다",
+        "pt": "O exército dos Valar varre da terra quase todos os orcs na Guerra da Ira",
+        "ru": "Войско валар сметает почти всех орков в Войне Гнева",
+        "tr": "Valar'ın ordusu, Gazap Savaşı'nda orkların neredeyse tamamını silip süpürür",
+        "zh": "维拉大军在愤怒之战中将奥克几乎扫荡殆尽"
+      }
+    },
+    {
+      "when": "TA 2",
+      "text": {
+        "en": "Orcs ambush Isildur near the Gladden Fields, and the One Ring is lost in the Anduin",
+        "de": "Orks überfallen Isildur nahe den Schwertelfeldern, und der Eine Ring geht im Anduin verloren",
+        "es": "Unos orcos emboscan a Isildur cerca de los Campos Gladios, y el Anillo Único se pierde en el Anduin",
+        "fr": "Des Orques tendent une embuscade à Isildur près des Champs d'Iris, et l'Anneau Unique se perd dans l'Anduin",
+        "it": "Gli Orchi tendono un agguato a Isildur presso i Campi Iridati, e l'Unico Anello si perde nell'Anduin",
+        "ja": "オークがあやめ野の近くでイシルドゥアを待ち伏せて襲い、一つの指輪がアンドゥインに失われる",
+        "ko": "오르크가 창포벌판 근처에서 이실두르를 습격하고, 절대반지는 안두인에 잠겨 사라진다",
+        "pt": "Orcs emboscam Isildur perto dos Campos de Lis, e o Um Anel se perde no Anduin",
+        "ru": "Орки нападают из засады на Исилдура близ Ирисной низины, и Кольцо Всевластья теряется в Андуине",
+        "tr": "Orklar, Ferah Çayırlar yakınında Isildur'u pusuya düşürür ve Tek Yüzük Anduin'de kaybolur",
+        "zh": "奥克在金鸢尾沼地附近伏击伊熙尔杜，至尊戒失落于安都因河"
+      }
+    },
+    {
+      "when": "TA 2475",
+      "text": {
+        "en": "Uruks, a large new breed of Orc, pour out of Mordor and take Osgiliath",
+        "de": "Uruks, eine neue, große Orkrasse, strömen aus Mordor hervor und nehmen Osgiliath ein",
+        "es": "Los Uruks, una nueva raza de orcos de gran tamaño, salen en tropel de Mordor y toman Osgiliath",
+        "fr": "Les Uruks, nouvelle race de grands Orques, déferlent du Mordor et prennent Osgiliath",
+        "it": "Gli Uruk, una nuova razza di Orchi di grande statura, dilagano da Mordor e conquistano Osgiliath",
+        "ja": "大型の新種のオークであるウルクがモルドールからあふれ出し、オスギリアスを奪う",
+        "ko": "새로운 대형 오르크 종족인 우루크들이 모르도르에서 쏟아져 나와 오스길리아스를 점령한다",
+        "pt": "Os Uruks, uma nova raça de orcs de grande porte, irrompem de Mordor e tomam Osgiliath",
+        "ru": "Уруки, новая порода рослых орков, вырываются из Мордора и захватывают Осгилиат",
+        "tr": "Orkların iri ve yeni bir soyu olan Uruklar, Mordor'dan akın edip Osgiliath'ı ele geçirir",
+        "zh": "乌鲁克这一高大的奥克新种从魔多涌出，攻占欧斯吉利亚斯"
+      }
+    },
+    {
+      "when": "TA 2790",
+      "text": {
+        "en": "The Orc chieftain Azog kills King Thrór in Moria and brands his own name on the dead king's brow",
+        "de": "Der Orkhäuptling Azog tötet König Thrór in Moria und brennt dem Toten seinen eigenen Namen in die Stirn",
+        "es": "El caudillo orco Azog mata al rey Thrór en Moria y marca a fuego su nombre en la frente del muerto",
+        "fr": "Le chef orque Azog tue le roi Thrór dans la Moria et marque son propre nom au fer sur le front du mort",
+        "it": "Azog, capo degli Orchi, uccide re Thrór a Moria e marchia il proprio nome sulla fronte del cadavere",
+        "ja": "オークの首領アゾグがモリアでスロール王を殺し、亡き王の額に自分の名を焼き印で刻む",
+        "ko": "오르크 우두머리 아조그가 모리아에서 스로르를 죽이고 죽은 왕의 이마에 자기 이름을 낙인찍는다",
+        "pt": "O chefe orc Azog mata o Rei Thrór em Moria e marca a fogo o próprio nome na testa do morto",
+        "ru": "Вождь орков Азог убивает в Мории короля Трора и выжигает своё имя на лбу мертвеца",
+        "tr": "Ork reisi Azog, Moria'da Kral Thrór'u öldürür ve ölü kralın alnına kendi adını dağlar",
+        "zh": "奥克头领阿佐格在墨瑞亚杀死国王瑟罗尔，并在死者额上烙下自己的名字"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Azog's son Bolg leads the goblins to the Lonely Mountain and falls to Beorn",
+        "de": "Azogs Sohn Bolg führt die Orks zum Einsamen Berg und fällt durch Beorn",
+        "es": "Bolg, hijo de Azog, conduce a los trasgos a la Montaña Solitaria y cae a manos de Beorn",
+        "fr": "Bolg, fils d'Azog, mène les Gobelins à la Montagne Solitaire et tombe sous les coups de Beorn",
+        "it": "Bolg, figlio di Azog, guida i Goblin alla Montagna Solitaria e cade per mano di Beorn",
+        "ja": "アゾグの息子ボルグがゴブリンを率いてはなれ山に攻め寄せ、ビヨルンに討たれる",
+        "ko": "아조그의 아들 볼그가 고블린을 이끌고 외로운 산으로 진격했다가 베오른에게 쓰러진다",
+        "pt": "Bolg, filho de Azog, lidera os goblins até a Montanha Solitária e é morto por Beorn",
+        "ru": "Болг, сын Азога, ведёт гоблинов к Одинокой горе и гибнет от руки Беорна",
+        "tr": "Azog'un oğlu Bolg, goblinleri Yalnız Dağ'a götürür ve Beorn'un elinde can verir",
+        "zh": "阿佐格之子博尔格率半兽人进攻孤山，死于贝奥恩之手"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The One Ring is destroyed, and Sauron's Orcs scatter without the will that drove them",
+        "de": "Der Eine Ring wird vernichtet, und Saurons Orks zerstreuen sich ohne den Willen, der sie antrieb",
+        "es": "El Anillo Único es destruido, y los Orcos de Sauron se dispersan sin la voluntad que los impulsaba",
+        "fr": "L'Anneau Unique est détruit, et les Orques de Sauron se dispersent, privés de la volonté qui les menait",
+        "it": "L'Unico Anello è distrutto, e gli Orchi di Sauron si disperdono, privi della volontà che li spingeva",
+        "ja": "一つの指輪が滅び、駆り立てていた意志を失ったサウロンのオークは散り散りになる",
+        "ko": "절대반지가 파괴되자 사우론의 오르크가 자신들을 몰아대던 의지를 잃고 흩어진다",
+        "pt": "O Um Anel é destruído, e os orcs de Sauron se dispersam sem a vontade que os impelia",
+        "ru": "Кольцо Всевластья уничтожено, и орки Саурона разбегаются, лишившись воли, что ими двигала",
+        "tr": "Tek Yüzük yok olur; Sauron'un orkları, onları güden irade ortadan kalkınca dağılır",
+        "zh": "至尊戒被毁，索隆的奥克失去驱使他们的意志，四散奔逃"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "frodoBaggins",
+      "occasion": {
+        "en": "to Sam in the Tower of Cirith Ungol",
+        "de": "zu Sam im Turm von Cirith Ungol",
+        "es": "a Sam, en la Torre de Cirith Ungol",
+        "fr": "à Sam, dans la Tour de Cirith Ungol",
+        "it": "a Sam, nella Torre di Cirith Ungol",
+        "ja": "キリス・ウンゴルの塔でサムに",
+        "ko": "키리스 웅골 탑에서 샘에게",
+        "pt": "a Sam, na Torre de Cirith Ungol",
+        "ru": "Сэму в башне Кирит Унгола",
+        "tr": "Cirith Ungol Kulesi'nde Sam'e",
+        "zh": "在奇立斯乌苟之塔，对山姆"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](nerdanel/1.jpg)
+![Nerdanel y Fëanor se besan en su boda ante los invitados reunidos](nerdanel/1.jpg)
 
 <53>**Nerdanel**, también conocida como **Nerdanel la Sabia**, era hija del herrero noldorin Mahtan y esposa del tristemente célebre Fëanor, el hijo mayor del rey Finwë.
 

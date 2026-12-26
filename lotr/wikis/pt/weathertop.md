@@ -1,4 +1,4 @@
-![](weathertop/1.jpg)
+![As ruínas de Amon Sûl no Topo do Vento, sob um céu escuro de tempestade (filme)](weathertop/1.jpg)
 
 > *"Esta era a grande torre de vigia de Amon Sûl. Vamos descansar aqui esta noite."*
 >> \- Passolargo, aos hobbits, em A Sociedade do Anel (filme)

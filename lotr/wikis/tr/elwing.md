@@ -1,4 +1,4 @@
-![](elwing/1.jpg)
+![Ak Elwing, yanı başında bulutların arasında uçan ak kuşlarla](elwing/1.jpg)
 
 <53>**Elwing** ya da diğer adıyla **Ak Elwing**, Güzel Dior ile eşi Nimloth'un kızıydı. İkiz kardeşler Eluréd ve Elurín'in küçük kız kardeşiydi. Denizci Eärendil'in eşi oldu; Elrond ile Elros'un annesiydi.
 

@@ -1,4 +1,4 @@
-![](maeglin/1.jpg)
+![Maeglin, hijo de Eöl, con una espada de hoja oscura](maeglin/1.jpg)
 
 <53>**Maeglin** fue un elfo, hijo de Eöl, el "Elfo Oscuro", y de Aredhel, hija de Fingolfin. Vivió durante la Primera Edad del Sol en la Tierra Media y fue un señor del reino élfico oculto de Gondolin. Se hizo tristemente célebre por revelar a traición la ubicación de Gondolin al Señor Oscuro Morgoth.
 

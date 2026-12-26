@@ -1,0 +1,121 @@
+{
+  "sentence": {
+    "en": "Rúmil guards the western border of Lórien with his brothers Haldir and Orophin, but speaks too little Westron to say much to the Fellowship he helps to guide.",
+    "de": "Rúmil bewacht mit seinen Brüdern Haldir und Orophin die Westgrenze Lóriens, spricht aber zu wenig Westron, um mit der Gemeinschaft, die er führen hilft, viele Worte zu wechseln.",
+    "es": "Rúmil guarda la frontera occidental de Lórien con sus hermanos Haldir y Orophin, pero habla demasiado poco oestron para decirle gran cosa a la Comunidad que ayuda a guiar.",
+    "fr": "Rúmil garde la frontière occidentale de la Lórien avec ses frères Haldir et Orophin, mais il parle trop peu l'ouistrain pour dire grand-chose à la Communauté qu'il aide à guider.",
+    "it": "Rúmil sorveglia il confine occidentale di Lórien con i fratelli Haldir e Orophin, ma parla troppo poco Ovestron per dire molto alla Compagnia che aiuta a guidare.",
+    "ja": "ルーミルは兄弟のハルディア、オロフィンとロリアンの西の国境を守る。旅の仲間の道案内を助けるが、西方語をほとんど話せず、彼らとはろくに言葉を交わせない。",
+    "ko": "루밀은 형제 할디르, 오로핀과 함께 로리엔의 서쪽 경계를 지키지만, 서부어가 몹시 서툴러 자신이 길 안내를 돕는 원정대와는 말을 거의 나누지 못한다.",
+    "pt": "Rúmil guarda a fronteira oeste de Lórien com os irmãos Haldir e Orophin, mas seu westron é escasso demais para que diga muita coisa à Sociedade que ajuda a guiar.",
+    "ru": "Румил с братьями Халдиром и Орофином охраняет западную границу Лориэна, но слишком плохо знает вестрон, чтобы толком поговорить с Братством, которое помогает вести.",
+    "tr": "Rúmil, kardeşleri Haldir ve Orophin'le Lórien'in batı sınırını korur ama Westron'u, yol göstermeye yardım ettiği Kardeşlik'le pek konuşamayacak kadar az bilir.",
+    "zh": "儒米尔与兄弟哈尔迪尔、欧洛芬一同守卫罗瑞恩的西部边境，他协助为魔戒同盟带路，却因不大会说西部语，和他们说不上几句话。"
+  },
+  "facts": [
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Haldir and Orophin",
+        "de": "Haldir und Orophin",
+        "es": "Haldir y Orophin",
+        "fr": "Haldir et Orophin",
+        "it": "Haldir e Orophin",
+        "ja": "ハルディアとオロフィン",
+        "ko": "할디르와 오로핀",
+        "pt": "Haldir e Orophin",
+        "ru": "Халдир и Орофин",
+        "tr": "Haldir ve Orophin",
+        "zh": "哈尔迪尔和欧洛芬"
+      },
+      "wiki": "haldir"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Marchwarden of Lórien",
+        "de": "Grenzwächter von Lórien",
+        "es": "Guardián de la Frontera de Lórien",
+        "fr": "Gardien des Marches de Lórien",
+        "it": "Guardiano dei Confini di Lórien",
+        "ja": "ロリアンの国境の守り手",
+        "ko": "로리엔의 국경 수호자",
+        "pt": "Guardião da Fronteira de Lórien",
+        "ru": "Страж границ Лориэна",
+        "tr": "Lórien Sınır Muhafızı",
+        "zh": "罗瑞恩的边境守卫"
+      },
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "people",
+      "wiki": "galadhrim"
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Elvish, very little Westron",
+        "de": "Elbisch, sehr wenig Westron",
+        "es": "Élfico, muy poco oestron",
+        "fr": "Elfique, très peu d'ouistrain",
+        "it": "Elfico, pochissimo Ovestron",
+        "ja": "エルフ語、西方語はごくわずか",
+        "ko": "요정어, 아주 약간의 서부어",
+        "pt": "Élfico, pouquíssimo westron",
+        "ru": "Эльфийский, вестрон — совсем немного",
+        "tr": "Elfçe, çok az Westron",
+        "zh": "精灵语，只会极少的西部语"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Rúmil and his brothers meet the Fellowship of the Ring at the border of Lórien",
+        "de": "Rúmil und seine Brüder treffen an der Grenze Lóriens auf die Gemeinschaft des Ringes",
+        "es": "Rúmil y sus hermanos se encuentran con la Comunidad del Anillo en la frontera de Lórien",
+        "fr": "Rúmil et ses frères rencontrent la Communauté de l'Anneau à la frontière de la Lórien",
+        "it": "Rúmil e i suoi fratelli incontrano la Compagnia dell'Anello al confine di Lórien",
+        "ja": "ルーミルと兄弟たちがロリアンの国境で旅の仲間に出会う",
+        "ko": "루밀과 형제들이 로리엔의 경계에서 반지 원정대와 마주친다",
+        "pt": "Rúmil e seus irmãos encontram a Sociedade do Anel na fronteira de Lórien",
+        "ru": "Румил и его братья встречают Братство Кольца на границе Лориэна",
+        "tr": "Rúmil ile kardeşleri, Lórien sınırında Yüzük Kardeşliği'yle karşılaşır",
+        "zh": "儒米尔和兄弟们在罗瑞恩边境遇见魔戒同盟"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Rúmil and Haldir guide the Fellowship to the crossing of the Silverlode",
+        "de": "Rúmil und Haldir führen die Gemeinschaft zum Übergang über den Silberlauf",
+        "es": "Rúmil y Haldir guían a la Comunidad hasta el paso del Cauce de Plata",
+        "fr": "Rúmil et Haldir guident la Communauté jusqu'au passage du Cours d'Argent",
+        "it": "Rúmil e Haldir guidano la Compagnia al punto di attraversamento dell'Argentaroggia",
+        "ja": "ルーミルとハルディアが旅の仲間を銀筋川の渡り場へ案内する",
+        "ko": "루밀과 할디르가 은물길강을 건너는 곳까지 원정대를 안내한다",
+        "pt": "Rúmil e Haldir guiam a Sociedade até o ponto de travessia do Veio de Prata",
+        "ru": "Румил и Халдир провожают Братство к переправе через Серебрянку",
+        "tr": "Rúmil ile Haldir, Gümüşdamarı'nın geçiş yerine kadar Kardeşlik'e kılavuzluk eder",
+        "zh": "儒米尔和哈尔迪尔带领魔戒同盟前往银脉河的渡口"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Rúmil leaves the Fellowship at the Silverlode and goes back to keep watch on the Nimrodel",
+        "de": "Rúmil verlässt die Gemeinschaft am Silberlauf und kehrt auf seinen Wachposten am Nimrodel zurück",
+        "es": "Rúmil deja a la Comunidad en el Cauce de Plata y vuelve a montar guardia en el Nimrodel",
+        "fr": "Rúmil quitte la Communauté au Cours d'Argent et retourne monter la garde sur la Nimrodel",
+        "it": "Rúmil lascia la Compagnia all'Argentaroggia e torna a fare la guardia sul Nimrodel",
+        "ja": "ルーミルが銀筋川で旅の仲間と別れ、ニムロデルの見張りに戻る",
+        "ko": "루밀이 은물길강에서 원정대와 헤어져 님로델을 지키러 돌아간다",
+        "pt": "Rúmil deixa a Sociedade no Veio de Prata e volta para vigiar o Nimrodel",
+        "ru": "У Серебрянки Румил расстаётся с Братством и возвращается нести стражу на Нимродели",
+        "tr": "Rúmil, Gümüşdamarı'nda Kardeşlik'ten ayrılır ve Nimrodel'de nöbet tutmak üzere geri döner",
+        "zh": "儒米尔在银脉河畔告别魔戒同盟，返回宁姆洛德尔河继续守望"
+      }
+    }
+  ]
+}

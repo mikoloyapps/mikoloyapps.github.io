@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "The War of Wrath began with one sailor's plea for mercy, overthrew Morgoth, the first Dark Lord, and left most of Beleriand at the bottom of the sea.",
+    "de": "Der Krieg des Zorns begann mit der Bitte eines Seefahrers um Gnade, stürzte Morgoth, den ersten Dunklen Herrscher, und ließ den größten Teil Beleriands auf dem Meeresgrund zurück.",
+    "es": "La Guerra de la Cólera comenzó con la súplica de clemencia de un solo marinero, derrocó a Morgoth, el primer Señor Oscuro, y dejó la mayor parte de Beleriand en el fondo del mar.",
+    "fr": "Née d'un appel à la pitié lancé par un seul marin, la Guerre de la Colère renversa Morgoth, le premier Seigneur Ténébreux, et laissa la plus grande partie du Beleriand au fond de la mer.",
+    "it": "Un solo marinaio invocò pietà, e fu l'inizio della Guerra d'Ira, che abbatté Morgoth, il primo Oscuro Signore, e lasciò gran parte del Beleriand in fondo al mare.",
+    "ja": "怒りの戦いは、一人の船乗りが慈悲を乞うたことに始まり、初代の冥王モルゴスを打ち倒し、ベレリアンドの大半を海の底に沈めた。",
+    "ko": "분노의 전쟁은 자비를 구하는 한 뱃사람의 간청에서 시작되어, 최초의 암흑의 군주 모르고스를 무너뜨리고 벨레리안드 대부분을 바다 밑에 가라앉혔다.",
+    "pt": "A Guerra da Ira começou com o apelo de um só marinheiro por misericórdia, derrubou Morgoth, o primeiro Senhor do Escuro, e deixou quase toda Beleriand no fundo do mar.",
+    "ru": "Война Гнева началась с мольбы одного морехода о милосердии, сокрушила Моргота, первого Тёмного Властелина, и оставила большую часть Белерианда на дне моря.",
+    "tr": "Gazap Savaşı tek bir denizcinin merhamet dileğiyle başladı, ilk Karanlıklar Efendisi Morgoth'u devirdi ve Beleriand'ın büyük bölümünü denizin dibine gömdü.",
+    "zh": "愤怒之战始于一位航海者祈求怜悯的恳请，它推翻了第一代黑暗魔君魔苟斯，也让贝烈瑞安德的大部分土地沉入海底。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "when": "FA 545-587"
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Vanyar, Noldor and Edain against Morgoth",
+        "de": "Vanyar, Noldor und Edain gegen Morgoth",
+        "es": "Vanyar, Noldor y Edain contra Morgoth",
+        "fr": "Vanyar, Noldor et Edain contre Morgoth",
+        "it": "Vanyar, Noldor ed Edain contro Morgoth",
+        "ja": "エルフの二氏族とエダイン対モルゴス",
+        "ko": "바냐르·놀도르·에다인 대 모르고스",
+        "pt": "Vanyar, Noldor e Edain contra Morgoth",
+        "ru": "Ваньяр, нолдор и эдайн против Моргота",
+        "tr": "Morgoth'a karşı Vanyar, Noldor ve Edain",
+        "zh": "凡雅族、诺多族、伊甸人对阵魔苟斯"
+      },
+      "wiki": "morgoth"
+    },
+    {
+      "label": "victor",
+      "text": {
+        "en": "The Valar's host, led by Eönwë",
+        "de": "Das Heer der Valar, geführt von Eonwe",
+        "es": "Hueste de los Valar, al mando de Eönwë",
+        "fr": "L'armée des Valar, menée par Eönwë",
+        "it": "L'esercito dei Valar, guidato da Eönwë",
+        "ja": "エオンウェ率いるヴァラールの軍勢",
+        "ko": "에온웨가 이끄는 발라들의 군대",
+        "pt": "A hoste dos Valar, liderada por Eönwë",
+        "ru": "Войско валар во главе с Эонвэ",
+        "tr": "Eönwë önderliğindeki Valar ordusu",
+        "zh": "埃昂威统率的维拉大军"
+      }
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Ancalagon and nearly all the dragons",
+        "de": "Ancalagon und fast alle Drachen",
+        "es": "Ancalagon y casi todos los dragones",
+        "fr": "Ancalagon et presque tous les dragons",
+        "it": "Ancalagon e quasi tutti i draghi",
+        "ja": "アンカラゴンとほぼすべての竜",
+        "ko": "앙칼라곤과 거의 모든 용",
+        "pt": "Ancalagon e quase todos os dragões",
+        "ru": "Анкалагон и почти все драконы",
+        "tr": "Ancalagon ve neredeyse tüm ejderhalar",
+        "zh": "安卡拉刚及几乎所有的龙"
+      },
+      "wiki": "dragons"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Beleriand, west of the Blue Mountains",
+        "de": "Beleriand, westlich der Blauen Berge",
+        "es": "Beleriand, oeste de las Montañas Azules",
+        "fr": "Beleriand, ouest des Montagnes Bleues",
+        "it": "Beleriand, a ovest dei Monti Azzurri",
+        "ja": "青の山脈の西、ベレリアンド",
+        "ko": "청색산맥 서쪽 벨레리안드",
+        "pt": "Beleriand, a oeste das Montanhas Azuis",
+        "ru": "Белерианд, к западу от Синих гор",
+        "tr": "Beleriand, Mavi Dağlar'ın batısı",
+        "zh": "蓝色山脉以西的贝烈瑞安德"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Eärendil reaches Valinor with a Silmaril and wins the Valar's help for Elves and Men",
+        "de": "Earendil erreicht mit einem Silmaril Valinor und gewinnt die Hilfe der Valar für Elben und Menschen",
+        "es": "Eärendil llega a Valinor con un Silmaril y obtiene la ayuda de los Valar para Elfos y Hombres",
+        "fr": "Eärendil atteint Valinor avec un Silmaril et obtient l'aide des Valar pour les Elfes et les Hommes",
+        "it": "Eärendil raggiunge Valinor con un Silmaril e ottiene l'aiuto dei Valar per Elfi e Uomini",
+        "ja": "エアレンディルがシルマリルを携えてヴァリノールに至り、エルフと人間のためにヴァラールの助力を得る",
+        "ko": "에아렌딜이 실마릴을 지니고 발리노르에 이르러 요정과 인간을 위한 발라들의 도움을 얻어 낸다",
+        "pt": "Eärendil chega a Valinor com uma Silmaril e obtém a ajuda dos Valar para elfos e homens",
+        "ru": "Эарендиль с Сильмариллом достигает Валинора и добивается помощи валар для эльфов и людей",
+        "tr": "Eärendil bir Silmaril'le Valinor'a ulaşır, elfler ve insanlar için Valar'ın yardımını sağlar",
+        "zh": "埃雅仁迪尔携一颗精灵宝钻抵达维林诺，为精灵和人类求得维拉的援助"
+      }
+    },
+    {
+      "when": "FA 545",
+      "text": {
+        "en": "Eönwë leads the host of the Valar over the Sea to make war on Morgoth",
+        "de": "Eonwe führt das Heer der Valar übers Meer in den Krieg gegen Morgoth",
+        "es": "Eönwë conduce la hueste de los Valar a través del Mar para hacer la guerra a Morgoth",
+        "fr": "Eönwë conduit l'armée des Valar par-delà la Mer pour faire la guerre à Morgoth",
+        "it": "Eönwë guida l'esercito dei Valar oltre il Mare per muovere guerra a Morgoth",
+        "ja": "エオンウェがヴァラールの軍勢を率いて大海を渡り、モルゴスに戦いを挑む",
+        "ko": "에온웨가 발라들의 군대를 이끌고 바다를 건너 모르고스와 전쟁을 벌인다",
+        "pt": "Eönwë conduz a hoste dos Valar através do Mar para guerrear contra Morgoth",
+        "ru": "Эонвэ ведёт войско валар за Море, на войну с Морготом",
+        "tr": "Eönwë, Morgoth'a savaş açmak üzere Valar ordusunun başında Deniz'i aşar",
+        "zh": "埃昂威率领维拉的大军渡过大海，向魔苟斯开战"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth sends out winged dragons and drives back the army of the West",
+        "de": "Morgoth schickt geflügelte Drachen aus und drängt das Heer des Westens zurück",
+        "es": "Morgoth lanza a los dragones alados y hace retroceder al Ejército del Oeste",
+        "fr": "Morgoth lâche des dragons ailés et fait reculer l'Armée de l'Ouest",
+        "it": "Morgoth scatena i draghi alati e respinge l'Esercito dell'Ovest",
+        "ja": "モルゴスが翼ある竜を放ち、西軍を押し戻す",
+        "ko": "모르고스가 날개 달린 용들을 내보내 서부군을 밀어낸다",
+        "pt": "Morgoth lança dragões alados e faz recuar o Exército do Oeste",
+        "ru": "Моргот выпускает крылатых драконов и отбрасывает Армию Запада",
+        "tr": "Morgoth kanatlı ejderhaları salar ve Batı Ordusu'nu geri püskürtür",
+        "zh": "魔苟斯放出有翼的龙，逼退西方大军"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil kills Ancalagon the Black, whose fall shatters Thangorodrim",
+        "de": "Earendil tötet Ancalagon den Schwarzen, dessen Sturz Thangorodrim zerschmettert",
+        "es": "Eärendil mata a Ancalagon el Negro, que al caer destroza Thangorodrim",
+        "fr": "Eärendil tue Ancalagon le Noir, dont la chute fracasse le Thangorodrim",
+        "it": "Eärendil uccide Ancalagon il Nero, che cadendo frantuma Thangorodrim",
+        "ja": "エアレンディルが黒竜アンカラゴンを討ち、その墜落がサンゴロドリムを打ち砕く",
+        "ko": "에아렌딜이 흑룡 앙칼라곤을 죽이고, 추락한 용이 상고로드림을 부순다",
+        "pt": "Eärendil mata Ancalagon, o Negro, cuja queda despedaça Thangorodrim",
+        "ru": "Эарендиль убивает Анкалагона Чёрного, и тот, рухнув, сокрушает Тангородрим",
+        "tr": "Eärendil, Kara Ancalagon'u öldürür; ejderhanın düşüşü Thangorodrim'i paramparça eder",
+        "zh": "埃雅仁迪尔杀死黑龙安卡拉刚，巨龙坠落，砸碎了桑戈洛锥姆"
+      }
+    },
+    {
+      "when": "FA 587",
+      "text": {
+        "en": "The victors seize Morgoth in his deepest mine and bind him with the chain Angainor",
+        "de": "Die Sieger ergreifen Morgoth in seinem tiefsten Stollen und binden ihn mit der Kette Angainor",
+        "es": "Los vencedores apresan a Morgoth en la más profunda de sus minas y lo atan con la cadena Angainor",
+        "fr": "Les vainqueurs capturent Morgoth au plus profond de ses mines et le lient avec la chaîne Angainor",
+        "it": "I vincitori catturano Morgoth nella più profonda delle sue miniere e lo legano con la catena Angainor",
+        "ja": "勝者たちが最も深い坑道でモルゴスを捕らえ、鎖アンガイノールで縛り上げる",
+        "ko": "승자들이 가장 깊은 갱도에서 모르고스를 붙잡아 앙가이노르 사슬로 결박한다",
+        "pt": "Os vencedores capturam Morgoth em sua mina mais profunda e o prendem com a corrente Angainor",
+        "ru": "Победители хватают Моргота в глубочайшем из его подземелий и сковывают цепью Ангайнор",
+        "tr": "Galipler Morgoth'u en derin madeninde yakalar ve Angainor zinciriyle bağlar",
+        "zh": "胜利者在最深的矿坑里擒住魔苟斯，用锁链安盖诺尔将他捆缚"
+      }
+    },
+    {
+      "text": {
+        "en": "Maedhros and Maglor steal the last two Silmarils, but the jewels burn their hands",
+        "de": "Maedhros und Maglor stehlen die beiden letzten Silmaril, doch die Juwelen verbrennen ihnen die Hände",
+        "es": "Maedhros y Maglor roban los dos últimos Silmarils, pero las joyas les queman las manos",
+        "fr": "Maedhros et Maglor volent les deux derniers Silmarils, mais les joyaux leur brûlent les mains",
+        "it": "Maedhros e Maglor rubano gli ultimi due Silmaril, ma i gioielli bruciano loro le mani",
+        "ja": "マイズロスとマグロールが最後に残る二つのシルマリルを盗み出すが、宝玉は二人の手を焼く",
+        "ko": "마에드로스와 마글로르가 마지막 두 실마릴을 훔치지만, 보석이 두 사람의 손을 태운다",
+        "pt": "Maedhros e Maglor roubam as duas últimas Silmarils, mas as joias lhes queimam as mãos",
+        "ru": "Маэдрос и Маглор похищают два последних Сильмарилла, но камни жгут им руки",
+        "tr": "Maedhros ile Maglor son iki Silmaril'i çalar, ama mücevherler ellerini yakar",
+        "zh": "迈兹洛斯与玛格洛尔盗走最后两颗精灵宝钻，双手却被宝钻灼伤"
+      }
+    },
+    {
+      "text": {
+        "en": "The Sea pours over Beleriand and leaves little more than Lindon above water",
+        "de": "Das Meer bricht über Beleriand herein und lässt kaum mehr als Lindon über Wasser",
+        "es": "El Mar inunda Beleriand y apenas deja sobre las aguas algo más que Lindon",
+        "fr": "La Mer submerge le Beleriand et ne laisse guère que le Lindon hors de l'eau",
+        "it": "Il Mare si riversa sul Beleriand e lascia emerso poco più del Lindon",
+        "ja": "大海がベレリアンドになだれ込み、リンドンのほかはほとんどが水面下に没する",
+        "ko": "바다가 벨레리안드를 덮쳐 린돈 정도만 물 위에 남는다",
+        "pt": "O Mar avança sobre Beleriand e deixa pouco mais que Lindon acima das águas",
+        "ru": "Море заливает Белерианд, и над водой остаётся почти один лишь Линдон",
+        "tr": "Deniz Beleriand'ı kaplar, su üstünde Lindon'dan başka pek az yer kalır",
+        "zh": "大海漫过贝烈瑞安德，留在水面之上的几乎只剩林顿"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron refuses to go before Manwë for judgement and hides in Middle-earth",
+        "de": "Sauron weigert sich, zum Gericht vor Manwe zu treten, und verbirgt sich in Mittelerde",
+        "es": "Sauron se niega a comparecer ante Manwë para ser juzgado y se oculta en la Tierra Media",
+        "fr": "Sauron refuse de comparaître devant Manwë pour être jugé et se cache en Terre du Milieu",
+        "it": "Sauron rifiuta di presentarsi al giudizio di Manwë e si nasconde nella Terra di Mezzo",
+        "ja": "サウロンがマンウェの前に出て裁きを受けることを拒み、中つ国（なかつくに）に身を隠す",
+        "ko": "사우론이 만웨 앞에 나아가 심판받기를 거부하고 가운데땅에 숨는다",
+        "pt": "Sauron recusa-se a comparecer diante de Manwë para ser julgado e se esconde na Terra-média",
+        "ru": "Саурон отказывается предстать перед судом Манвэ и скрывается в Средиземье",
+        "tr": "Sauron yargılanmak üzere Manwë'nin huzuruna çıkmayı reddeder ve Orta Dünya'da saklanır",
+        "zh": "索隆不肯到曼威面前接受审判，在中洲藏匿起来"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "elrond",
+      "occasion": {
+        "en": "to the Council in Rivendell, recalling the breaking of Thangorodrim",
+        "de": "zum Rat in Bruchtal, als er sich an die Zerstörung Thangorodrims erinnert",
+        "es": "al Concilio en Rivendel, al rememorar la destrucción de Thangorodrim",
+        "fr": "au Conseil, à Fondcombe, en évoquant la destruction du Thangorodrim",
+        "it": "al Consiglio di Gran Burrone, rievocando la distruzione di Thangorodrim",
+        "ja": "裂け谷の会議の一同に、サンゴロドリムの崩壊を回想して",
+        "ko": "깊은골 회의 참석자들에게, 상고로드림의 붕괴를 회상하며",
+        "pt": "ao Conselho em Valfenda, ao recordar a destruição de Thangorodrim",
+        "ru": "Совету в Ривенделле, вспоминая крушение Тангородрима",
+        "tr": "Ayrıkvadi'deki Divan'a, Thangorodrim'in yıkılışını anarken",
+        "zh": "在幽谷的会议上，忆起桑戈洛锥姆崩毁之时"
+      }
+    }
+  ]
+}

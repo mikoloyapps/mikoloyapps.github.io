@@ -1,4 +1,4 @@
-![](boromir/1.jpg)
+![Boromir von Gondor im Reisemantel mit geflügelten Spangen (Film)](boromir/1.jpg)
 
 > *„Leb wohl, Aragorn! Geh nach Minas Tirith und rette mein Volk! Ich habe versagt.“*
 >> \- Boromir zu Aragorn bei Parth Galen, in „Die zwei Türme“
@@ -12,7 +12,7 @@
 
 ## **Der Erbe des Truchsesses**
 
-![](gondor/1.jpg)
+![Die weißen Mauern und Türme von Minas Tirith über den Pelennor-Feldern (Film)](gondor/1.jpg)
 
 #### Minas Tirith, die Stadt, zu deren Verteidigung Boromir geboren wurde
 

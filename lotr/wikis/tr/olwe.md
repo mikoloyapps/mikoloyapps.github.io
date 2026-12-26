@@ -1,4 +1,4 @@
-![](olwe/1.jpg)
+![Teleri'nin Kralı Olwë, başında inci tacıyla Deniz'in kıyısında](olwe/1.jpg)
 
 <53>**Olwë**, Aman'daki Teleri'den bir elfti. O ve akrabaları Aman'a ulaştığında, Aman'ın diğer elflerinden ayrı olarak hem Tol Eressëa'da hem de Alqualondë'de kalmayı seçtiler. Olwë, Alqualondë Efendisi ve Teleri'nin Kralı oldu.
 

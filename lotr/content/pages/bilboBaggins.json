@@ -1,0 +1,266 @@
+{
+  "sentence": {
+    "en": "Bilbo Baggins left Bag End as a burglar for thirteen Dwarves, came home with the One Ring in his pocket, and was the first bearer to give it up of his own will.",
+    "de": "Als Meisterdieb für dreizehn Zwerge verließ Bilbo Beutlin Beutelsend, kam mit dem Einen Ring in der Tasche heim und gab ihn als erster Träger aus freien Stücken wieder her.",
+    "es": "Bilbo Bolsón salió de Bolsón Cerrado como saqueador de trece enanos, volvió a casa con el Anillo Único en el bolsillo y fue el primer Portador que renunció a él por voluntad propia.",
+    "fr": "Parti de Cul-de-Sac comme cambrioleur pour treize Nains, Bilbon Sacquet rentra chez lui l'Anneau Unique en poche et fut le premier porteur à y renoncer de son plein gré.",
+    "it": "Bilbo Baggins lasciò Casa Baggins come scassinatore al servizio di tredici Nani, tornò con l'Unico Anello in tasca e fu il primo Portatore a rinunciarvi di sua spontanea volontà.",
+    "ja": "ドワーフ十三人の忍びの者として袋小路屋敷を旅立ち、一つの指輪をポケットに入れて帰ってきたビルボ・バギンズは、自らの意志で指輪を手放した最初の所持者となった。",
+    "ko": "골목쟁이네 빌보는 열세 난쟁이의 좀도둑이 되어 골목쟁이집을 떠났다가 절대반지를 주머니에 넣고 돌아왔으며, 훗날 반지를 스스로 내놓은 첫 보유자가 되었다.",
+    "pt": "Bilbo Bolseiro saiu de Bolsão como ladrão a serviço de treze anões, voltou para casa com o Um Anel no bolso e foi o primeiro portador a abrir mão dele por vontade própria.",
+    "ru": "Бильбо Бэггинс ушёл из Бэг-Энда взломщиком при тринадцати гномах, вернулся с Кольцом Всевластья в кармане и первым из его хранителей отказался от него по доброй воле.",
+    "tr": "Bilbo Baggins, on üç cücenin hırsızı olarak ayrıldığı Çıkın Çıkmazı'na cebinde Tek Yüzük'le döndü ve onu kendi isteğiyle bırakan ilk taşıyıcı oldu.",
+    "zh": "比尔博·巴金斯以飞贼的身份随十三个矮人离开袋底洞，归来时口袋里揣着至尊戒，后来又成为第一个自愿放弃它的持戒人。"
+  },
+  "facts": [
+    {
+      "label": "home",
+      "text": {
+        "en": "Bag End in Hobbiton",
+        "de": "Beutelsend in Hobbingen",
+        "es": "Bolsón Cerrado, en Hobbiton",
+        "fr": "Cul-de-Sac, à Hobbitebourg",
+        "it": "Casa Baggins, a Hobbiville",
+        "ja": "ホビット村の袋小路屋敷",
+        "ko": "호빗골의 골목쟁이집",
+        "pt": "Bolsão, na Vila dos Hobbits",
+        "ru": "Бэг-Энд в Хоббитоне",
+        "tr": "Hobbitköy'deki Çıkın Çıkmazı",
+        "zh": "霍比屯的袋底洞"
+      },
+      "wiki": "theShire"
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Bungo Baggins and Belladonna Took",
+        "de": "Bungo Beutlin und Belladonna Tuk",
+        "es": "Bungo Bolsón y Belladonna Tuk",
+        "fr": "Bungon Sacquet et Belladone Touque",
+        "it": "Bungo Baggins e Belladonna Tuc",
+        "ja": "バンゴ・バギンズとベラドンナ・トゥック",
+        "ko": "골목쟁이네 붕고와 툭네 벨라돈나",
+        "pt": "Bungo Bolseiro e Beladona Tûk",
+        "ru": "Банго Бэггинс и Белладонна Тук",
+        "tr": "Bungo Baggins ve Belladonna Took",
+        "zh": "邦果·巴金斯与贝拉多娜·图克"
+      }
+    },
+    {
+      "label": "heir",
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Sailed to the Undying Lands at 131",
+        "de": "Fuhr mit 131 in die Unsterblichen Lande",
+        "es": "Tierras Imperecederas, a los 131 años",
+        "fr": "Parti en Terres Immortelles à 131 ans",
+        "it": "Salpa a 131 anni per le Terre Imperiture",
+        "ja": "131歳で不死の国へ船出",
+        "ko": "131세에 불사의 땅으로 떠남",
+        "pt": "Partiu para as Terras Imortais aos 131",
+        "ru": "Уплыл в Бессмертные земли в 131 год",
+        "tr": "131 yaşında Ölümsüz Topraklar'a açıldı",
+        "zh": "131岁时渡海前往不死之地"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Ian Holm, Martin Freeman",
+        "de": "Ian Holm, Martin Freeman",
+        "es": "Ian Holm, Martin Freeman",
+        "fr": "Ian Holm, Martin Freeman",
+        "it": "Ian Holm, Martin Freeman",
+        "ja": "イアン・ホルム、マーティン・フリーマン",
+        "ko": "이언 홈, 마틴 프리먼",
+        "pt": "Ian Holm, Martin Freeman",
+        "ru": "Иэн Холм, Мартин Фриман",
+        "tr": "Ian Holm, Martin Freeman",
+        "zh": "伊恩·霍尔姆、马丁·弗里曼"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2890",
+      "text": {
+        "en": "Bilbo Baggins is born in the Shire on September 22",
+        "de": "Bilbo Beutlin wird am 22. September im Auenland geboren",
+        "es": "Bilbo Bolsón nace en la Comarca el 22 de septiembre",
+        "fr": "Bilbon Sacquet naît dans la Comté le 22 septembre",
+        "it": "Bilbo Baggins nasce nella Contea il 22 settembre",
+        "ja": "9月22日、ビルボ・バギンズがホビット庄に生まれる",
+        "ko": "골목쟁이네 빌보가 9월 22일 샤이어에서 태어난다",
+        "pt": "Bilbo Bolseiro nasce no Condado em 22 de setembro",
+        "ru": "22 сентября в Шире рождается Бильбо Бэггинс",
+        "tr": "Bilbo Baggins 22 Eylül'de Shire'da doğar",
+        "zh": "9月22日，比尔博·巴金斯在夏尔出生"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Gandalf sends thirteen Dwarves to Bag End, and Bilbo joins them as their burglar",
+        "de": "Gandalf schickt dreizehn Zwerge nach Beutelsend, und Bilbo schließt sich ihnen als Meisterdieb an",
+        "es": "Gandalf envía a trece enanos a Bolsón Cerrado y Bilbo se une a ellos como saqueador",
+        "fr": "Gandalf envoie treize Nains à Cul-de-Sac, et Bilbon se joint à eux comme cambrioleur",
+        "it": "Gandalf manda tredici Nani a Casa Baggins e Bilbo si unisce a loro come scassinatore",
+        "ja": "ガンダルフが十三人のドワーフを袋小路屋敷に送り込み、ビルボは忍びの者として一行に加わる",
+        "ko": "간달프가 열세 난쟁이를 골목쟁이집으로 보내고, 빌보가 좀도둑으로 일행에 합류한다",
+        "pt": "Gandalf manda treze anões a Bolsão, e Bilbo junta-se a eles como ladrão",
+        "ru": "Гэндальф посылает в Бэг-Энд тринадцать гномов, и Бильбо отправляется с ними как взломщик",
+        "tr": "Gandalf on üç cüceyi Çıkın Çıkmazı'na yollar; Bilbo da hırsızları olarak onlara katılır",
+        "zh": "甘道夫让十三个矮人来到袋底洞，比尔博以飞贼的身份加入他们"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo finds the One Ring under the Misty Mountains and beats Gollum in a game of riddles",
+        "de": "Bilbo findet unter dem Nebelgebirge den Einen Ring und besiegt Gollum im Rätselspiel",
+        "es": "Bilbo encuentra el Anillo Único bajo las Montañas Nubladas y vence a Gollum en un duelo de acertijos",
+        "fr": "Bilbon trouve l'Anneau Unique sous les Monts Brumeux et bat Gollum au jeu des énigmes",
+        "it": "Bilbo trova l'Unico Anello sotto le Montagne Nebbiose e batte Gollum in una gara di indovinelli",
+        "ja": "ビルボが霧ふり山脈の地下で一つの指輪を見つけ、なぞなぞ問答でゴクリに勝つ",
+        "ko": "빌보가 안개산맥 땅속에서 절대반지를 발견하고 수수께끼 대결에서 골룸을 이긴다",
+        "pt": "Bilbo encontra o Um Anel sob as Montanhas Sombrias e vence Gollum num jogo de adivinhas",
+        "ru": "Бильбо находит под Мглистыми горами Кольцо Всевластья и побеждает Голлума в игре в загадки",
+        "tr": "Bilbo, Dumanlı Dağlar'ın altında Tek Yüzük'ü bulur ve bilmece oyununda Gollum'u yener",
+        "zh": "比尔博在迷雾山脉地底找到至尊戒，并在猜谜游戏中胜过咕噜"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo steals a cup from Smaug and spots the bare patch on the dragon's belly",
+        "de": "Bilbo stiehlt Smaug einen Becher und entdeckt die ungeschützte Stelle am Bauch des Drachen",
+        "es": "Bilbo le roba una copa a Smaug y descubre la zona desnuda en el vientre del dragón",
+        "fr": "Bilbon vole une coupe à Smaug et repère un endroit sans protection sur le ventre du dragon",
+        "it": "Bilbo ruba una coppa a Smaug e nota la chiazza scoperta sul ventre del drago",
+        "ja": "ビルボがスマウグのもとから杯を盗み、竜の腹にむき出しの箇所があるのを見つける",
+        "ko": "빌보가 스마우그의 잔을 훔치고 용의 배에서 맨살이 드러난 틈을 알아챈다",
+        "pt": "Bilbo rouba uma taça de Smaug e descobre o ponto desprotegido no ventre do dragão",
+        "ru": "Бильбо крадёт у Смауга чашу и замечает незащищённое место на брюхе дракона",
+        "tr": "Bilbo, Smaug'dan bir kupa çalar ve ejderhanın karnındaki çıplak noktayı fark eder",
+        "zh": "比尔博从斯毛格那里偷走一只杯子，并发现恶龙腹部有一处没有护甲"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo hands the Arkenstone to Bard and Thranduil in the hope of avoiding a battle",
+        "de": "Bilbo übergibt Bard und Thranduil den Arkenstein, in der Hoffnung, eine Schlacht zu verhindern",
+        "es": "Bilbo entrega la Piedra del Arca a Bardo y Thranduil con la esperanza de evitar una batalla",
+        "fr": "Bilbon remet l'Arkenstone à Bard et à Thranduil dans l'espoir d'éviter une bataille",
+        "it": "Bilbo consegna l'Arkengemma a Bard e Thranduil nella speranza di evitare una battaglia",
+        "ja": "ビルボが合戦を避けようと、アーケン石をバルドとスランドゥイルに渡す",
+        "ko": "빌보가 전투를 피하려는 바람으로 바르드와 스란두일에게 아르켄스톤을 넘긴다",
+        "pt": "Bilbo entrega a Pedra Arken a Bard e Thranduil na esperança de evitar uma batalha",
+        "ru": "Бильбо отдаёт Аркенстон Барду и Трандуилу в надежде предотвратить битву",
+        "tr": "Bilbo, savaşı önleme umuduyla Arkentaşı'nı Bard ile Thranduil'e verir",
+        "zh": "比尔博把阿肯宝石交给巴德和瑟兰杜伊，希望避免一场战斗"
+      }
+    },
+    {
+      "when": "TA 3001",
+      "text": {
+        "en": "Bilbo vanishes at his birthday party and leaves the Ring to Frodo",
+        "de": "Bilbo verschwindet auf seinem Geburtstagsfest und hinterlässt Frodo den Ring",
+        "es": "Bilbo desaparece en su fiesta de cumpleaños y le deja el Anillo a Frodo",
+        "fr": "Bilbon disparaît lors de sa fête d'anniversaire et laisse l'Anneau à Frodon",
+        "it": "Bilbo scompare durante la sua festa di compleanno e lascia l'Anello a Frodo",
+        "ja": "ビルボが誕生祝いの席で姿を消し、指輪をフロドに残す",
+        "ko": "빌보가 생일잔치에서 홀연히 사라지고 프로도에게 반지를 남긴다",
+        "pt": "Bilbo desaparece em sua festa de aniversário e deixa o Anel para Frodo",
+        "ru": "Бильбо исчезает на празднике в честь своего дня рождения и оставляет Кольцо Фродо",
+        "tr": "Bilbo, doğum günü partisinde ortadan kaybolur ve Yüzük'ü Frodo'ya bırakır",
+        "zh": "比尔博在自己的生日宴会上凭空消失，将魔戒留给弗罗多"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Bilbo gives Frodo his sword Sting and his mithril shirt in Rivendell",
+        "de": "Bilbo schenkt Frodo in Bruchtal sein Schwert Stich und sein Mithrilhemd",
+        "es": "Bilbo regala a Frodo en Rivendel su espada Dardo y su cota de mithril",
+        "fr": "À Fondcombe, Bilbon donne à Frodon son épée Dard et sa cotte de mithril",
+        "it": "A Gran Burrone Bilbo dona a Frodo la spada Pungolo e la cotta di mithril",
+        "ja": "ビルボが裂け谷で、愛剣つらぬき丸とミスリルの鎖かたびらをフロドに贈る",
+        "ko": "빌보가 깊은골에서 프로도에게 자신의 검 스팅과 미스릴 갑옷을 준다",
+        "pt": "Em Valfenda, Bilbo dá a Frodo sua espada, Ferroada, e sua camisa de mithril",
+        "ru": "В Ривенделле Бильбо дарит Фродо свой меч Жало и мифриловую кольчугу",
+        "tr": "Bilbo, Ayrıkvadi'de kılıcı Sting'i ve mithril gömleğini Frodo'ya verir",
+        "zh": "比尔博在幽谷将自己的刺叮剑和秘银衫赠予弗罗多"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Bilbo sails from the Grey Havens with Frodo, Gandalf, Elrond and Galadriel",
+        "de": "Bilbo segelt mit Frodo, Gandalf, Elrond und Galadriel von den Grauen Anfurten ab",
+        "es": "Bilbo zarpa de los Puertos Grises con Frodo, Gandalf, Elrond y Galadriel",
+        "fr": "Bilbon s'embarque aux Havres Gris avec Frodon, Gandalf, Elrond et Galadriel",
+        "it": "Bilbo salpa dai Porti Grigi con Frodo, Gandalf, Elrond e Galadriel",
+        "ja": "ビルボがフロド、ガンダルフ、エルロンド、ガラドリエルとともに灰色港から船出する",
+        "ko": "빌보가 프로도, 간달프, 엘론드, 갈라드리엘과 함께 회색항구에서 배를 타고 떠난다",
+        "pt": "Bilbo zarpa dos Portos Cinzentos com Frodo, Gandalf, Elrond e Galadriel",
+        "ru": "Бильбо отплывает из Серых Гаваней вместе с Фродо, Гэндальфом, Элрондом и Галадриэлью",
+        "tr": "Bilbo; Frodo, Gandalf, Elrond ve Galadriel'le birlikte Gri Limanlar'dan denize açılır",
+        "zh": "比尔博与弗罗多、甘道夫、埃尔隆德和加拉德瑞尔一同从灰港扬帆出海"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "thorinII",
+      "occasion": {
+        "en": "to Bilbo, on his deathbed after the Battle of Five Armies",
+        "de": "zu Bilbo, auf dem Sterbebett nach der Schlacht der Fünf Heere",
+        "es": "a Bilbo, desde su lecho de muerte, tras la Batalla de los Cinco Ejércitos",
+        "fr": "à Bilbon, sur son lit de mort, après la Bataille des Cinq Armées",
+        "it": "dal letto di morte, a Bilbo, dopo la Battaglia delle Cinque Armate",
+        "ja": "五軍の合戦の後、死の床でビルボに",
+        "ko": "다섯 군대 전투 후 임종의 자리에서 빌보에게",
+        "pt": "a Bilbo, no leito de morte, após a Batalha dos Cinco Exércitos",
+        "ru": "на смертном одре после Битвы пяти воинств, обращаясь к Бильбо",
+        "tr": "ölüm döşeğinde Bilbo'ya, Beş Ordunun Savaşı'ndan sonra",
+        "zh": "五军之战后临终之际，对比尔博"
+      }
+    },
+    {
+      "speaker": "thorinII",
+      "occasion": {
+        "en": "a dying farewell to Bilbo after the Battle of Five Armies",
+        "de": "sterbend zum Abschied an Bilbo, nach der Schlacht der Fünf Heere",
+        "es": "adiós a Bilbo antes de morir, tras la Batalla de los Cinco Ejércitos",
+        "fr": "adieux d'un mourant à Bilbon, après la Bataille des Cinq Armées",
+        "it": "addio in punto di morte a Bilbo, dopo la Battaglia delle Cinque Armate",
+        "ja": "五軍の合戦の後、ビルボへのいまわの別れの言葉",
+        "ko": "다섯 군대 전투 후 숨을 거두며 빌보에게 건넨 작별 인사",
+        "pt": "moribundo, ao se despedir de Bilbo após a Batalha dos Cinco Exércitos",
+        "ru": "прощаясь с Бильбо перед смертью, после Битвы пяти воинств",
+        "tr": "ölürken Bilbo'ya veda sözleri, Beş Ordunun Savaşı'ndan sonra",
+        "zh": "五军之战后，与比尔博临终诀别"
+      }
+    },
+    {
+      "speaker": "bilboBaggins",
+      "occasion": {
+        "en": "to Gandalf at Bag End, on the night of the farewell party in TA 3001",
+        "de": "zu Gandalf in Beutelsend, am Abend des Abschiedsfestes im Jahr 3001 D. Z.",
+        "es": "a Gandalf en Bolsón Cerrado, la noche de la fiesta de despedida de 3001 T. E.",
+        "fr": "à Gandalf, à Cul-de-Sac, le soir de la fête d'adieu, en T.A. 3001",
+        "it": "a Gandalf, a Casa Baggins, la sera della festa d'addio, nel 3001 T.E.",
+        "ja": "第三紀3001年、別れの宴の夜、袋小路屋敷でガンダルフに",
+        "ko": "제3시대 3001년 작별 잔치 날 밤, 골목쟁이집에서 간달프에게",
+        "pt": "a Gandalf, em Bolsão, na noite da festa de despedida, em 3001 T.E.",
+        "ru": "обращаясь к Гэндальфу в Бэг-Энде в вечер прощального праздника, 3001 г. Т. Э.",
+        "tr": "Gandalf'a, Çıkın Çıkmazı'nda, Ü.Ç. 3001'deki veda partisi gecesinde",
+        "zh": "第三纪元3001年告别宴会当晚，在袋底洞对甘道夫"
+      }
+    }
+  ]
+}

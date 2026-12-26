@@ -1,4 +1,4 @@
-![](twoTreesOfValinor/1.jpg)
+![Telperion, the White Tree of Valinor, shines with silver light](twoTreesOfValinor/1.jpg)
 
 > *"while both the White Tree and the Golden were in flower!"*
 >> \- Gandalf, to Pippin on the ride to Minas Tirith, in The Two Towers

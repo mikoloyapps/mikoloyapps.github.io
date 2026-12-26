@@ -1,4 +1,4 @@
-![](fellbeast/1.jpg)
+![Frodo vor einem Nazgûl auf Geflügelter Bestie im zerstörten Osgiliath (Film)](fellbeast/1.jpg)
 
 <53>Der Begriff „**Geflügelte Bestie**“ bezeichnet die fliegenden Kreaturen, auf denen die Nazgûl im Herrn der Ringe ritten, nachdem sie an der Bruinenfurt ihre Pferde verloren hatten.
 

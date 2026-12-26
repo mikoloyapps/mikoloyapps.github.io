@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Thorin Oakenshield earned his name with an oak branch for a shield, then led twelve Dwarves and a Hobbit to take back the Lonely Mountain from the dragon Smaug.",
+    "de": "Thorin Eichenschild verdankt seinen Namen einem Eichenast, der ihm als Schild diente; mit zwölf Zwergen und einem Hobbit zog er aus, dem Drachen Smaug den Einsamen Berg wieder zu entreißen.",
+    "es": "Thorin Escudo de Roble debe su nombre a la rama que usó como escudo; después guio a doce enanos y un hobbit para recuperar la Montaña Solitaria del dragón Smaug.",
+    "fr": "Thorin Écu-de-Chêne doit son nom à la branche de chêne qui lui servit de bouclier ; avec douze Nains et un Hobbit, il partit reprendre la Montagne Solitaire au dragon Smaug.",
+    "it": "Thorin Scudodiquercia si guadagnò il nome usando come scudo un ramo di quercia, poi guidò dodici Nani e uno Hobbit a riprendere la Montagna Solitaria al drago Smaug.",
+    "ja": "樫の枝を盾としてその名を得たトーリン・オーケンシールドは、のちに十二人のドワーフと一人のホビットを率い、竜スマウグからはなれ山を奪い返す旅に出た。",
+    "ko": "참나무방패 소린은 참나무 가지를 방패로 삼아 그 이름을 얻었고, 훗날 난쟁이 열둘과 호빗 하나를 이끌고 용 스마우그에게서 외로운 산을 되찾으러 나섰다.",
+    "pt": "Thorin Escudo de Carvalho ganhou o nome ao usar um galho de carvalho como escudo e, mais tarde, liderou doze anões e um hobbit para retomar do dragão Smaug a Montanha Solitária.",
+    "ru": "Торин Дубощит получил прозвище за дубовую ветвь, что послужила ему щитом, а позже повёл двенадцать гномов и хоббита отвоёвывать Одинокую гору у дракона Смауга.",
+    "tr": "Thorin Meşekalkan, adını kalkan yaptığı bir meşe dalıyla kazandı; sonra Yalnız Dağ'ı ejderha Smaug'dan geri almak için on iki cüceyle bir hobbitin başına geçti.",
+    "zh": "梭林·橡木盾曾以橡树枝为盾，由此得名；后来他率领十二个矮人和一个霍比特人，要从恶龙斯毛格手中夺回孤山。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of Durin's Folk in exile",
+        "de": "König von Durins Volk im Exil",
+        "es": "Rey del Pueblo de Durin en el exilio",
+        "fr": "Roi du Peuple de Durin en exil",
+        "it": "Re del Popolo di Durin in esilio",
+        "ja": "流浪のドゥリンの一族の王",
+        "ko": "망명 중인 두린 일족의 왕",
+        "pt": "Rei do Povo de Durin no exílio",
+        "ru": "Король народа Дурина в изгнании",
+        "tr": "Sürgündeki Durin'in Halkı'nın Kralı",
+        "zh": "流亡中的都林一族之王"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "thrainII"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Orcrist, a sword from a troll-hoard",
+        "de": "Orcrist, Schwert aus einem Trollhort",
+        "es": "Orcrist, espada de un tesoro de trolls",
+        "fr": "Orcrist, épée d'un trésor de Trolls",
+        "it": "Orcrist, spada dal tesoro dei Troll",
+        "ja": "オルクリスト（トロルの宝にあった剣）",
+        "ko": "트롤 소굴에서 얻은 검 오르크리스트",
+        "pt": "Orcrist, espada de um tesouro de trolls",
+        "ru": "Оркрист, меч из клада троллей",
+        "tr": "Orcrist, trol hazinesinden bir kılıç",
+        "zh": "奥克锐斯特，得自食人妖藏宝的剑"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Mortally wounded, Battle of Five Armies",
+        "de": "Todwund in der Schlacht der Fünf Heere",
+        "es": "Herido de muerte en los Cinco Ejércitos",
+        "fr": "Blessé à mort, Bataille des Cinq Armées",
+        "it": "Cade nella Battaglia delle Cinque Armate",
+        "ja": "五軍の合戦で致命傷を負う",
+        "ko": "다섯 군대 전투에서 치명상을 입음",
+        "pt": "Morto na Batalha dos Cinco Exércitos",
+        "ru": "Смертельно ранен в Битве пяти воинств",
+        "tr": "Beş Ordunun Savaşı'nda ölümcül yara aldı",
+        "zh": "在五军之战中受致命伤"
+      },
+      "wiki": "battleOfFiveArmies"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Richard Armitage",
+        "de": "Richard Armitage",
+        "es": "Richard Armitage",
+        "fr": "Richard Armitage",
+        "it": "Richard Armitage",
+        "ja": "リチャード・アーミティッジ",
+        "ko": "리처드 아미티지",
+        "pt": "Richard Armitage",
+        "ru": "Ричард Армитидж",
+        "tr": "Richard Armitage",
+        "zh": "理查德·阿米蒂奇"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2746",
+      "text": {
+        "en": "Thorin is born in the Lonely Mountain, a grandson of King Thrór",
+        "de": "Thorin, ein Enkel König Thrórs, wird im Einsamen Berg geboren",
+        "es": "Thorin, nieto del rey Thrór, nace en la Montaña Solitaria",
+        "fr": "Thorin, petit-fils du roi Thrór, naît dans la Montagne Solitaire",
+        "it": "Thorin, nipote del re Thrór, nasce nella Montagna Solitaria",
+        "ja": "トーリンがスロール王の孫としてはなれ山に生まれる",
+        "ko": "소린이 스로르 왕의 손자로 외로운 산에서 태어난다",
+        "pt": "Thorin, neto do Rei Thrór, nasce na Montanha Solitária",
+        "ru": "В Одинокой горе рождается Торин, внук короля Трора",
+        "tr": "Thorin, Kral Thrór'un torunu olarak Yalnız Dağ'da doğar",
+        "zh": "梭林生于孤山，是瑟罗尔王的孙子"
+      }
+    },
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug seizes the Lonely Mountain and drives young Thorin and his people into exile",
+        "de": "Smaug bemächtigt sich des Einsamen Berges und treibt den jungen Thorin und sein Volk ins Exil",
+        "es": "Smaug se apodera de la Montaña Solitaria y empuja al exilio al joven Thorin y a su pueblo",
+        "fr": "Smaug s'empare de la Montagne Solitaire et contraint le jeune Thorin et son peuple à l'exil",
+        "it": "Smaug s'impadronisce della Montagna Solitaria e costringe all'esilio il giovane Thorin e il suo popolo",
+        "ja": "スマウグがはなれ山を奪い、若きトーリンとその民は流浪の身となる",
+        "ko": "스마우그가 외로운 산을 차지하고 젊은 소린과 그의 백성을 망명길로 내몬다",
+        "pt": "Smaug toma a Montanha Solitária e força o jovem Thorin e seu povo ao exílio",
+        "ru": "Смауг захватывает Одинокую гору и обрекает юного Торина и его народ на изгнание",
+        "tr": "Smaug, Yalnız Dağ'ı ele geçirir; genç Thorin'i ve halkını sürgüne mahkûm eder",
+        "zh": "斯毛格侵占孤山，年轻的梭林与族人被迫流亡"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Thorin fights at Azanulbizar with an oak branch for a shield and earns the name Oakenshield",
+        "de": "Thorin kämpft bei Azanulbizar mit einem Eichenast als Schild und erwirbt den Namen Eichenschild",
+        "es": "Thorin lucha en Azanulbizar con una rama de roble por escudo y se gana el nombre de Escudo de Roble",
+        "fr": "À Azanulbizar, Thorin combat avec une branche de chêne pour bouclier et y gagne le nom d'Écu-de-Chêne",
+        "it": "Thorin combatte ad Azanulbizar con un ramo di quercia per scudo e si guadagna il nome di Scudodiquercia",
+        "ja": "トーリンがアザヌルビザールで樫の枝を盾に戦い、オーケンシールドの名を得る",
+        "ko": "소린이 아자눌비자르에서 참나무 가지를 방패 삼아 싸우고 참나무방패라는 이름을 얻는다",
+        "pt": "Thorin luta em Azanulbizar com um galho de carvalho por escudo e ganha o nome Escudo de Carvalho",
+        "ru": "Торин сражается при Азанулбизаре с дубовой ветвью вместо щита и получает прозвище Дубощит",
+        "tr": "Thorin, Azanulbizar'da bir meşe dalını kalkan yaparak savaşır ve Meşekalkan adını kazanır",
+        "zh": "梭林在阿扎努比扎之战中以橡树枝为盾，赢得“橡木盾”之名"
+      }
+    },
+    {
+      "when": "TA 2850",
+      "text": {
+        "en": "Thorin becomes king in exile after his father Thráin dies in the dungeons of Dol Guldur",
+        "de": "Thorin wird König im Exil, nachdem sein Vater Thráin in den Verliesen von Dol Guldur gestorben ist",
+        "es": "Thorin se convierte en rey en el exilio tras morir su padre, Thráin, en las mazmorras de Dol Guldur",
+        "fr": "Thorin devient roi en exil après la mort de son père Thráin dans les cachots de Dol Guldur",
+        "it": "Thorin diventa re in esilio dopo la morte del padre Thráin nelle segrete di Dol Guldur",
+        "ja": "父スラインがドル・グルドゥアの地下牢で死に、トーリンが流浪の王となる",
+        "ko": "아버지 스라인이 돌 굴두르의 지하 감옥에서 죽은 뒤 소린이 망명 중인 왕이 된다",
+        "pt": "Thorin torna-se rei no exílio depois que seu pai, Thráin, morre nas masmorras de Dol Guldur",
+        "ru": "Торин становится королём в изгнании после смерти своего отца Траина в темницах Дол Гулдура",
+        "tr": "Babası Thráin, Dol Guldur zindanlarında ölünce Thorin sürgünde kral olur",
+        "zh": "父亲瑟莱因死于多古尔都的地牢，梭林成为流亡之王"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin hires Bilbo Baggins as a burglar and sets out with twelve Dwarves for the Lonely Mountain",
+        "de": "Thorin nimmt Bilbo Beutlin als Meisterdieb in Dienst und zieht mit zwölf Zwergen zum Einsamen Berg",
+        "es": "Thorin contrata a Bilbo Bolsón como saqueador y parte con doce enanos hacia la Montaña Solitaria",
+        "fr": "Thorin engage Bilbon Sacquet comme cambrioleur et part avec douze Nains pour la Montagne Solitaire",
+        "it": "Thorin ingaggia Bilbo Baggins come scassinatore e parte con dodici Nani per la Montagna Solitaria",
+        "ja": "トーリンがビルボ・バギンズを忍びの者として雇い、十二人のドワーフとはなれ山へ旅立つ",
+        "ko": "소린이 골목쟁이네 빌보를 좀도둑으로 고용하고 난쟁이 열둘과 함께 외로운 산으로 떠난다",
+        "pt": "Thorin contrata Bilbo Bolseiro como ladrão e parte com doze anões rumo à Montanha Solitária",
+        "ru": "Торин нанимает Бильбо Бэггинса взломщиком и с двенадцатью гномами отправляется к Одинокой горе",
+        "tr": "Thorin, Bilbo Baggins'i hırsız olarak tutar ve on iki cüceyle Yalnız Dağ'a doğru yola çıkar",
+        "zh": "梭林雇比尔博·巴金斯当飞贼，带着十二个矮人启程前往孤山"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "After Smaug's death Thorin refuses to share the treasure with the people of Lake-town",
+        "de": "Nach Smaugs Tod weigert sich Thorin, den Schatz mit den Menschen von Seestadt zu teilen",
+        "es": "Muerto Smaug, Thorin se niega a compartir el tesoro con la gente de Ciudad del Lago",
+        "fr": "Après la mort de Smaug, Thorin refuse de partager le trésor avec les habitants de Lacville",
+        "it": "Morto Smaug, Thorin rifiuta di spartire il tesoro con la gente di Pontelagolungo",
+        "ja": "スマウグの死後、トーリンは湖の町の人々に宝を分けることを拒む",
+        "ko": "스마우그가 죽은 뒤 소린이 호수마을 사람들에게 보물을 나눠 주기를 거부한다",
+        "pt": "Após a morte de Smaug, Thorin recusa-se a dividir o tesouro com o povo da Cidade do Lago",
+        "ru": "После гибели Смауга Торин отказывается делиться сокровищами с жителями Озёрного города",
+        "tr": "Smaug'un ölümünden sonra Thorin, hazineyi Göl Kasabası halkıyla paylaşmayı reddeder",
+        "zh": "斯毛格死后，梭林拒绝与长湖镇的居民分享财宝"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin charges out of the mountain in the Battle of Five Armies and is mortally wounded",
+        "de": "In der Schlacht der Fünf Heere stürmt Thorin aus dem Berg hervor und wird tödlich verwundet",
+        "es": "Thorin irrumpe desde la montaña en la Batalla de los Cinco Ejércitos y cae herido de muerte",
+        "fr": "Thorin s'élance hors de la Montagne dans la Bataille des Cinq Armées et y est mortellement blessé",
+        "it": "Nella Battaglia delle Cinque Armate Thorin si lancia fuori dalla Montagna ed è ferito a morte",
+        "ja": "五軍の合戦で、トーリンがはなれ山から打って出て、致命傷を負う",
+        "ko": "소린이 다섯 군대 전투에서 산 밖으로 돌격해 나가 치명상을 입는다",
+        "pt": "Thorin irrompe da montanha na Batalha dos Cinco Exércitos e é mortalmente ferido",
+        "ru": "Торин вырывается из горы в гущу Битвы пяти воинств и получает смертельную рану",
+        "tr": "Thorin, Beş Ordunun Savaşı'nda dağdan dışarı hücum eder ve ölümcül bir yara alır",
+        "zh": "五军之战中，梭林从孤山里冲杀而出，身受致命伤"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin makes his peace with Bilbo before he dies and is buried with the Arkenstone on his breast",
+        "de": "Thorin versöhnt sich vor seinem Tod mit Bilbo und wird mit dem Arkenstein auf der Brust begraben",
+        "es": "Thorin se reconcilia con Bilbo antes de morir y es enterrado con la Piedra del Arca sobre el pecho",
+        "fr": "Thorin se réconcilie avec Bilbon avant de mourir, puis est inhumé, l'Arkenstone sur la poitrine",
+        "it": "Thorin si riconcilia con Bilbo prima di morire ed è sepolto con l'Arkengemma sul petto",
+        "ja": "トーリンがビルボと和解して息を引き取り、アーケン石を胸に葬られる",
+        "ko": "소린이 빌보와 화해한 뒤 숨을 거두고, 아르켄스톤을 가슴에 얹은 채 묻힌다",
+        "pt": "Thorin reconcilia-se com Bilbo antes de morrer e é sepultado com a Pedra Arken sobre o peito",
+        "ru": "Перед смертью Торин мирится с Бильбо; его хоронят с Аркенстоном на груди",
+        "tr": "Thorin ölmeden önce Bilbo'yla barışır ve göğsünde Arkentaşı'yla gömülür",
+        "zh": "梭林临终前与比尔博和解，下葬时胸前放着阿肯宝石"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "thorinII",
+      "occasion": {
+        "en": "last words to Bilbo, after the Battle of Five Armies",
+        "de": "letzte Worte an Bilbo, nach der Schlacht der Fünf Heere",
+        "es": "últimas palabras a Bilbo, tras la Batalla de los Cinco Ejércitos",
+        "fr": "dernières paroles à Bilbon, après la Bataille des Cinq Armées",
+        "it": "ultime parole a Bilbo, dopo la Battaglia delle Cinque Armate",
+        "ja": "五軍の合戦ののち、ビルボへの最期の言葉",
+        "ko": "다섯 군대 전투 후 빌보에게 남긴 마지막 말",
+        "pt": "últimas palavras a Bilbo, após a Batalha dos Cinco Exércitos",
+        "ru": "последние слова, обращённые к Бильбо, после Битвы пяти воинств",
+        "tr": "Bilbo'ya son sözleri, Beş Ordunun Savaşı'ndan sonra",
+        "zh": "五军之战后，对比尔博的临终遗言"
+      }
+    }
+  ]
+}

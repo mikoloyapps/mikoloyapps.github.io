@@ -1,4 +1,4 @@
-![](faramir/1.jpg)
+![Faramir, Heermeister von Gondor und jüngerer Sohn Denethors (Film)](faramir/1.jpg)
 
 > *„Ich würde dieses Ding nicht nehmen, und wenn es am Wege läge.“*
 >> \- Faramir zu Frodo in Ithilien, in „Die zwei Türme“

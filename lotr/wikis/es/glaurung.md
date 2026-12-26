@@ -1,4 +1,4 @@
-![](glaurung/1.jpg)
+![Glaurung lanza fuego a los Enanos en la Batalla de las Lágrimas Innumerables](glaurung/1.jpg)
 
 > *"¡Salve, hijo de Húrin! ¡Feliz encuentro!"*
 >> \- Glaurung, a Túrin ante las puertas de Nargothrond, en El Silmarillion
@@ -58,7 +58,7 @@
 
 ## **Muerte en el barranco**
 
-![](turinTurambar/5.jpg)
+![Túrin yace sin sentido junto al moribundo Glaurung ante la mirada de Níniel](turinTurambar/5.jpg)
 
 #### Glaurung en el desfiladero, con Túrin tendido junto a su espada
 

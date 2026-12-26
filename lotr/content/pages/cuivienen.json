@@ -1,0 +1,207 @@
+{
+  "sentence": {
+    "en": "Cuiviénen is the starlit bay in the far east of Middle-earth where the first Elves awoke, and to which there is no returning.",
+    "de": "Cuiviénen ist die sternbeschienene Bucht im fernen Osten von Mittelerde, an der die ersten Elben erwachten und zu der es keine Rückkehr gibt.",
+    "es": "Cuiviénen es la bahía iluminada por las estrellas, en el lejano este de la Tierra Media, donde despertaron los primeros Elfos y a la que no hay regreso.",
+    "fr": "Cuiviénen est la baie baignée d'étoiles, à l'extrême orient de la Terre du Milieu, où s'éveillèrent les premiers Elfes, et vers laquelle il n'est point de retour.",
+    "it": "Cuiviénen è la baia illuminata dalle stelle, nell'estremo oriente della Terra di Mezzo, dove si destarono i primi Elfi e a cui non è dato fare ritorno.",
+    "ja": "クイヴィエーネンは、中つ国（なかつくに）の東の果て、最初のエルフたちが目覚めた星明かりの入り江であり、二度と帰ることのかなわぬ地である。",
+    "ko": "쿠이비에넨은 최초의 요정들이 눈을 뜬 가운데땅 머나먼 동쪽의 별빛 어린 만으로, 다시는 돌아갈 수 없는 곳이다.",
+    "pt": "Cuiviénen é a baía iluminada pelas estrelas, no extremo leste da Terra-média, onde os primeiros elfos despertaram e para a qual não há retorno.",
+    "ru": "Куивиэнен — озарённый звёздами залив на дальнем востоке Средиземья, где пробудились первые эльфы и куда нет возврата.",
+    "tr": "Cuiviénen, Orta Dünya'nın uzak doğusunda ilk elflerin uyandığı, yıldızların aydınlattığı koydur; oraya geri dönüş yoktur.",
+    "zh": "奎维耶能是中洲极东之地一处星光照耀的水湾，最初的精灵在此苏醒，而那里再也无法重返。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The awakening of the first Elves",
+        "de": "Das Erwachen der ersten Elben",
+        "es": "El despertar de los primeros Elfos",
+        "fr": "L'éveil des premiers Elfes",
+        "it": "Il risveglio dei primi Elfi",
+        "ja": "最初のエルフたちの目覚め",
+        "ko": "최초의 요정들이 눈뜬 곳",
+        "pt": "O despertar dos primeiros elfos",
+        "ru": "Пробуждение первых эльфов",
+        "tr": "İlk elflerin uyanışı",
+        "zh": "最初的精灵在此苏醒"
+      },
+      "wiki": "elves"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Eastern bay of the inland Sea of Helcar",
+        "de": "Ostbucht des Binnenmeers von Helcar",
+        "es": "Bahía este del Mar interior de Helcar",
+        "fr": "Baie orientale de la Mer de Helcar",
+        "it": "Baia orientale, Mare interno di Helcar",
+        "ja": "ヘルカールの内海の東の湾",
+        "ko": "내해 헬카르해의 동쪽 만",
+        "pt": "Baía oriental do Mar interior de Helcar",
+        "ru": "Восточный залив внутреннего моря Хелкар",
+        "tr": "İç deniz Helcar Denizi'nin doğu koyu",
+        "zh": "内陆的赫尔卡海东部水湾"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Water of Awakening",
+        "de": "Wasser des Erwachens",
+        "es": "Agua del Despertar",
+        "fr": "Eau de l'Éveil",
+        "it": "Acqua del Risveglio",
+        "ja": "目覚めの湖",
+        "ko": "눈뜸의 호수",
+        "pt": "Água do Despertar",
+        "ru": "Воды Пробуждения",
+        "tr": "Uyanış Suyu",
+        "zh": "苏醒之水"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "All Elves at first, then only the Avari",
+        "de": "Erst alle Elben, dann nur die Avari",
+        "es": "Todos los Elfos; luego, solo los Avari",
+        "fr": "Tous les Elfes, puis les seuls Avari",
+        "it": "Tutti gli Elfi, poi solo gli Avari",
+        "ja": "初めは全エルフ、のちにアヴァリのみ",
+        "ko": "처음엔 모든 요정, 이후 아바리만",
+        "pt": "Todos os elfos e, depois, só os Avari",
+        "ru": "Сначала все эльфы, затем лишь авари",
+        "tr": "Önce tüm elfler, sonra yalnızca Avari",
+        "zh": "起初为全体精灵，后来仅余阿瓦瑞"
+      },
+      "wiki": "avari"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Perhaps drained after the War of Wrath",
+        "de": "Nach dem Krieg des Zorns wohl versiegt",
+        "es": "Quizá seca tras la Guerra de la Cólera",
+        "fr": "Asséchée après la Guerre de la Colère ?",
+        "it": "Forse prosciugata dopo la Guerra d'Ira",
+        "ja": "怒りの戦いの後に干上がったか",
+        "ko": "분노의 전쟁 이후 물이 빠진 듯",
+        "pt": "Talvez drenada após a Guerra da Ira",
+        "ru": "Возможно, иссяк после Войны Гнева",
+        "tr": "Belki Gazap Savaşı'ndan sonra kurudu",
+        "zh": "可能在愤怒之战后干涸"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "YT 1050",
+      "text": {
+        "en": "The first Elves awake under the stars beside the waters of Cuiviénen",
+        "de": "Die ersten Elben erwachen unter den Sternen an den Wassern von Cuiviénen",
+        "es": "Los primeros Elfos despiertan bajo las estrellas junto a las aguas de Cuiviénen",
+        "fr": "Les premiers Elfes s'éveillent sous les étoiles au bord des eaux de Cuiviénen",
+        "it": "I primi Elfi si destano sotto le stelle, presso le acque di Cuiviénen",
+        "ja": "最初のエルフたちが星空の下、クイヴィエーネンの水辺で目覚める",
+        "ko": "최초의 요정들이 별빛 아래 쿠이비에넨 물가에서 깨어난다",
+        "pt": "Os primeiros elfos despertam sob as estrelas, junto às águas de Cuiviénen",
+        "ru": "Первые эльфы пробуждаются под звёздами у вод Куивиэнена",
+        "tr": "İlk elfler, Cuiviénen sularının kıyısında yıldızların altında uyanır",
+        "zh": "最初的精灵在星空下、奎维耶能的水边苏醒"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor finds the Elves before the other Valar do, and those who stray are taken or slain",
+        "de": "Melkor findet die Elben vor den anderen Valar, und wer sich zu weit entfernt, wird verschleppt oder getötet",
+        "es": "Melkor encuentra a los Elfos antes que los demás Valar, y quienes se alejan son capturados o muertos",
+        "fr": "Melkor trouve les Elfes avant les autres Valar, et ceux qui s'égarent sont capturés ou tués",
+        "it": "Melkor scopre gli Elfi prima degli altri Valar, e chi si allontana viene catturato o ucciso",
+        "ja": "メルコールが他のヴァラールに先んじてエルフを見つけ、はぐれた者は捕らわれるか殺される",
+        "ko": "멜코르가 다른 발라들보다 먼저 요정들을 발견하고, 무리를 벗어난 이들은 잡혀가거나 살해된다",
+        "pt": "Melkor encontra os elfos antes dos outros Valar, e os que se afastam são capturados ou mortos",
+        "ru": "Мелькор находит эльфов раньше других валар, и тех, кто отбился от своих, похищают или убивают",
+        "tr": "Melkor elfleri öteki Valar'dan önce bulur; uzağa gidenler kaçırılır ya da öldürülür",
+        "zh": "米尔寇先于其他维拉发现精灵，离群走远的精灵或被掳走，或遭杀害"
+      }
+    },
+    {
+      "text": {
+        "en": "Oromë comes upon the Elves on his travels and brings word of them to the Valar",
+        "de": "Orome stößt auf seinen Fahrten auf die Elben und bringt den Valar Kunde von ihnen",
+        "es": "Oromë descubre a los Elfos en uno de sus viajes y lleva la noticia a los Valar",
+        "fr": "Oromë découvre les Elfes au cours de ses voyages et en porte la nouvelle aux Valar",
+        "it": "Oromë s'imbatte negli Elfi durante i suoi viaggi e ne porta notizia ai Valar",
+        "ja": "オロメが旅の途中でエルフに出会い、その知らせをヴァラールにもたらす",
+        "ko": "오로메가 여행 중에 요정들을 우연히 만나고 발라들에게 그 소식을 전한다",
+        "pt": "Oromë depara com os elfos em suas viagens e leva aos Valar a notícia de sua existência",
+        "ru": "Оромэ в своих странствиях встречает эльфов и приносит валар весть о них",
+        "tr": "Oromë yolculukları sırasında elflere rastlar ve haberlerini Valar'a götürür",
+        "zh": "欧洛米在旅途中偶遇精灵，并将消息带给众维拉"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar decide that the Elves will be safer with them in Valinor",
+        "de": "Die Valar beschließen, dass die Elben bei ihnen in Valinor sicherer sind",
+        "es": "Los Valar deciden que los Elfos estarán más seguros con ellos en Valinor",
+        "fr": "Les Valar jugent que les Elfes seront plus en sûreté auprès d'eux, en Valinor",
+        "it": "I Valar decidono che gli Elfi saranno più al sicuro con loro a Valinor",
+        "ja": "ヴァラールが、エルフはヴァリノールで自分たちと暮らすほうが安全だと判断する",
+        "ko": "발라들이 요정들은 발리노르에서 자신들과 함께 지내는 편이 더 안전하다고 판단한다",
+        "pt": "Os Valar decidem que os elfos estarão mais seguros com eles em Valinor",
+        "ru": "Валар решают, что эльфам будет безопаснее рядом с ними в Валиноре",
+        "tr": "Valar, elflerin Valinor'da kendi yanlarında daha güvende olacağına karar verir",
+        "zh": "维拉认定，精灵到维林诺与他们同住会更安全"
+      }
+    },
+    {
+      "text": {
+        "en": "The Eldar leave Cuiviénen for Valinor, while the Avari refuse the journey and stay",
+        "de": "Die Eldar brechen von Cuiviénen nach Valinor auf, die Avari aber verweigern die Reise und bleiben",
+        "es": "Los Eldar parten de Cuiviénen hacia Valinor, mientras que los Avari rechazan el viaje y se quedan",
+        "fr": "Les Eldar quittent Cuiviénen pour Valinor, tandis que les Avari refusent le voyage et restent",
+        "it": "Gli Eldar lasciano Cuiviénen per Valinor, mentre gli Avari rifiutano il viaggio e restano",
+        "ja": "エルダールがクイヴィエーネンを発ってヴァリノールへ向かい、アヴァリは旅を拒んで残る",
+        "ko": "엘다르는 쿠이비에넨을 떠나 발리노르로 향하고, 아바리는 여정을 거부하고 남는다",
+        "pt": "Os Eldar deixam Cuiviénen rumo a Valinor, enquanto os Avari recusam a viagem e ficam",
+        "ru": "Эльдар уходят из Куивиэнена в Валинор, а авари отказываются от похода и остаются",
+        "tr": "Eldar Cuiviénen'den Valinor'a doğru yola çıkar, Avari ise yolculuğu reddedip kalır",
+        "zh": "埃尔达离开奎维耶能前往维林诺，阿瓦瑞则拒绝远行，留了下来"
+      }
+    },
+    {
+      "text": {
+        "en": "Fëanor recalls the sweet waters of Cuiviénen as he urges the Ñoldor to leave Aman",
+        "de": "Feanor beschwört die süßen Wasser von Cuiviénen, als er die Noldor drängt, Aman zu verlassen",
+        "es": "Fëanor evoca las dulces aguas de Cuiviénen al instar a los Noldor a abandonar Aman",
+        "fr": "Fëanor évoque les douces eaux de Cuiviénen en exhortant les Noldor à quitter Aman",
+        "it": "Fëanor rievoca le dolci acque di Cuiviénen mentre esorta i Noldor a lasciare Aman",
+        "ja": "フェアノールが、アマンを去るようノルドールに説きつつ、クイヴィエーネンの甘き水を思い起こす",
+        "ko": "페아노르가 놀도르에게 아만을 떠나자고 촉구하며 쿠이비에넨의 감미로운 물을 떠올린다",
+        "pt": "Fëanor evoca as doces águas de Cuiviénen ao exortar os Noldor a deixar Aman",
+        "ru": "Феанор вспоминает сладкие воды Куивиэнена, призывая нолдор покинуть Аман",
+        "tr": "Fëanor, Noldor'u Aman'dan ayrılmaya çağırırken Cuiviénen'in tatlı sularını anar",
+        "zh": "费艾诺力劝诺多族离开阿门洲，言语间追忆起奎维耶能的甘美之水"
+      }
+    },
+    {
+      "text": {
+        "en": "After the War of Wrath the Sea of Helcar drains away, it is thought, and Cuiviénen with it",
+        "de": "Nach dem Krieg des Zorns läuft das Meer von Helcar vermutlich ab, und mit ihm verschwindet Cuiviénen",
+        "es": "Tras la Guerra de la Cólera, el Mar de Helcar se vacía, según se cree, y Cuiviénen desaparece con él",
+        "fr": "Après la Guerre de la Colère, la Mer de Helcar se vide, croit-on, et Cuiviénen avec elle",
+        "it": "Dopo la Guerra d'Ira il Mare di Helcar si prosciuga, a quanto si crede, e con esso Cuiviénen",
+        "ja": "怒りの戦いの後、ヘルカールの内海が干上がり、クイヴィエーネンもともに失われたとみられる",
+        "ko": "분노의 전쟁 이후 헬카르해의 물이 빠지며 쿠이비에넨도 함께 사라진 것으로 여겨진다",
+        "pt": "Após a Guerra da Ira, o Mar de Helcar se esvai, ao que se supõe, e Cuiviénen com ele",
+        "ru": "После Войны Гнева море Хелкар, как полагают, иссякает, а с ним и Куивиэнен",
+        "tr": "Gazap Savaşı'ndan sonra Helcar Denizi'nin, onunla birlikte Cuiviénen'in de kuruduğu sanılır",
+        "zh": "据推测，愤怒之战后赫尔卡海的海水流尽，奎维耶能也随之消失"
+      }
+    }
+  ]
+}

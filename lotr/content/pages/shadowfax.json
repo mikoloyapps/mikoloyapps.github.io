@@ -1,0 +1,219 @@
+{
+  "sentence": {
+    "en": "Shadowfax, chief of the horses of Rohan, let no one ride him before Gandalf, and alone of all free horses he stood firm when the Witch-king entered Minas Tirith.",
+    "de": "Schattenfell, das Oberhaupt der Pferde Rohans, duldete vor Gandalf keinen Reiter und hielt als einziges aller freien Pferde stand, als der Hexenkönig in Minas Tirith einritt.",
+    "es": "Sombragrís, el primero entre los caballos de Rohan, no se dejó montar por nadie antes de Gandalf, y fue el único caballo libre que se mantuvo firme cuando el Rey Brujo entró en Minas Tirith.",
+    "fr": "Chef des chevaux de Rohan, Gripoil ne se laissa monter par personne avant Gandalf et, seul de tous les chevaux libres, il ne broncha pas quand le Roi-Sorcier entra dans Minas Tirith.",
+    "it": "Ombromanto, primo fra i cavalli di Rohan, non si lasciò montare da nessuno prima di Gandalf e, unico fra tutti i cavalli liberi, rimase saldo quando il Re Stregone entrò a Minas Tirith.",
+    "ja": "ローハンの馬の長、飛蔭（とびかげ）は、ガンダルフが現れるまで誰も背に乗せず、魔王がミナス・ティリスに入ったときも、自由な馬のなかでただ一頭、踏みとどまった。",
+    "ko": "로한 말들의 우두머리 샤두팍스는 간달프 이전에 누구도 등에 태우지 않았고, 마술사왕이 미나스 티리스에 들어설 때 자유로운 말 가운데 홀로 굳건히 버텨 섰다.",
+    "pt": "Scadufax, chefe dos cavalos de Rohan, não se deixou montar por ninguém antes de Gandalf e foi o único dos cavalos livres a se manter firme quando o Rei dos Bruxos entrou em Minas Tirith.",
+    "ru": "Светозар, вожак коней Рохана, до Гэндальфа никому не позволял на себя сесть и единственный из всех вольных коней не дрогнул, когда Король-чародей въехал в Минас Тирит.",
+    "tr": "Rohan atlarının başı Gölgeyele, Gandalf'tan önce kimseyi sırtına bindirmemişti; Cadı Kral Minas Tirith'e girdiğinde de özgür atlar içinde yerinden kıpırdamayan bir tek o oldu.",
+    "zh": "捷影是洛汗的群马之首，在甘道夫之前从不许任何人骑乘；巫王踏入米那斯提力斯时，自由的马匹中唯有它屹立不动。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Horse, chief of the Mearas of Rohan",
+        "de": "Pferd, Oberhaupt der Mearas von Rohan",
+        "es": "Caballo, señor de los mearas de Rohan",
+        "fr": "Cheval, chef des mearas de Rohan",
+        "it": "Cavallo, capo dei mearas di Rohan",
+        "ja": "ローハンの馬、メアラスの長",
+        "ko": "말, 로한 메아라스의 우두머리",
+        "pt": "Cavalo, chefe dos mearas de Rohan",
+        "ru": "Конь, вожак меаров Рохана",
+        "tr": "At, Rohan'ın mearas soyunun başı",
+        "zh": "马，洛汗美亚拉斯之首"
+      },
+      "wiki": "rohan"
+    },
+    {
+      "label": "master",
+      "wiki": "gandalf"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Outpacing the horses of the Ringwraiths",
+        "de": "Schneller als die Pferde der Ringgeister",
+        "es": "Dejar atrás a los caballos de los Nazgûl",
+        "fr": "Avoir distancé les chevaux des Nazgûl",
+        "it": "Aver distanziato i cavalli degli Spettri",
+        "ja": "指輪の幽鬼の馬をしのぐ駿足",
+        "ko": "반지악령들의 말을 앞지른 속도",
+        "pt": "Correr mais que os cavalos dos Nazgûl",
+        "ru": "Обогнал коней призраков Кольца",
+        "tr": "Yüzüktayflarının atlarını geçmesi",
+        "zh": "脚力胜过戒灵的坐骑"
+      },
+      "wiki": "nazgul"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Descended from Eorl's horse Felaróf",
+        "de": "Nachkomme von Eorls Pferd Felaróf",
+        "es": "Descendiente de Felaróf, caballo de Eorl",
+        "fr": "Descendant de Felaróf, cheval d'Eorl",
+        "it": "Stirpe di Felaróf, il cavallo di Eorl",
+        "ja": "エオルの愛馬フェラロフの末裔",
+        "ko": "에오를의 말 펠라로프의 후손",
+        "pt": "Linhagem de Felaróf, cavalo de Eorl",
+        "ru": "Потомок Феларофа, коня Эорла",
+        "tr": "Eorl'un atı Felaróf'un soyundan",
+        "zh": "埃奥尔的坐骑费拉罗夫的后裔"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Went West with Gandalf, Tolkien believed",
+        "de": "Laut Tolkien mit Gandalf in den Westen",
+        "es": "Fue al Oeste con Gandalf, según Tolkien",
+        "fr": "Suit Gandalf dans l'Ouest, selon Tolkien",
+        "it": "All'Ovest con Gandalf, secondo Tolkien",
+        "ja": "トールキンの考えではガンダルフと西方へ",
+        "ko": "간달프와 서녘행(톨킨의 견해)",
+        "pt": "O Oeste, com Gandalf, segundo Tolkien",
+        "ru": "По Толкину, ушёл с Гэндальфом на Запад",
+        "tr": "Tolkien'e göre Gandalf'la Batı'ya gitti",
+        "zh": "托尔金认为它随甘道夫去了西方"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Shadowfax lets Gandalf tame him on the third day of a chase across the plains of Rohan",
+        "de": "Schattenfell lässt sich am dritten Tag einer Jagd über die Ebenen von Rohan von Gandalf zähmen",
+        "es": "Sombragrís se deja domar por Gandalf al tercer día de persecución por las llanuras de Rohan",
+        "fr": "Gripoil se laisse dompter par Gandalf au troisième jour d'une poursuite à travers les plaines de Rohan",
+        "it": "Ombromanto si lascia domare da Gandalf al terzo giorno di inseguimento nelle pianure di Rohan",
+        "ja": "飛蔭はローハンの平原での追跡の三日目に、ガンダルフに心を許して馴らされる",
+        "ko": "로한 평원을 누비는 추격전 사흘째, 샤두팍스가 간달프에게 길들기를 허락한다",
+        "pt": "Scadufax deixa-se domar por Gandalf no terceiro dia de perseguição pelas planícies de Rohan",
+        "ru": "Светозар позволяет Гэндальфу укротить себя на третий день погони по равнинам Рохана",
+        "tr": "Rohan ovalarındaki kovalamacanın üçüncü gününde Gölgeyele, Gandalf'ın onu ehlileştirmesine razı olur",
+        "zh": "甘道夫在洛汗平原上追逐捷影，到第三天，捷影终于甘愿被他驯服"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Shadowfax carries Gandalf from Rohan to Hobbiton in six days",
+        "de": "Schattenfell trägt Gandalf in sechs Tagen von Rohan nach Hobbingen",
+        "es": "Sombragrís lleva a Gandalf de Rohan a Hobbiton en seis días",
+        "fr": "Gripoil porte Gandalf de Rohan à Hobbitebourg en six jours",
+        "it": "Ombromanto porta Gandalf da Rohan a Hobbiville in sei giorni",
+        "ja": "飛蔭はガンダルフを乗せ、ローハンからホビット村までを六日で駆け抜ける",
+        "ko": "샤두팍스가 간달프를 태우고 로한에서 호빗골까지 엿새 만에 달린다",
+        "pt": "Scadufax leva Gandalf de Rohan à Vila dos Hobbits em seis dias",
+        "ru": "Светозар за шесть дней доносит Гэндальфа из Рохана до Хоббитона",
+        "tr": "Gölgeyele, Gandalf'ı Rohan'dan Hobbitköy'e altı günde götürür",
+        "zh": "捷影载着甘道夫，六天内从洛汗赶到霍比屯"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Théoden, freed from his despair, gives Shadowfax to Gandalf as a gift",
+        "de": "Théoden, von seiner Verzweiflung befreit, macht Gandalf Schattenfell zum Geschenk",
+        "es": "Théoden, libre ya de su desesperación, regala Sombragrís a Gandalf",
+        "fr": "Théoden, délivré de son désespoir, fait don de Gripoil à Gandalf",
+        "it": "Théoden, liberato dalla disperazione, dona Ombromanto a Gandalf",
+        "ja": "絶望から解き放たれたセオデンが、飛蔭をガンダルフに贈る",
+        "ko": "절망에서 벗어난 세오덴이 간달프에게 샤두팍스를 선물한다",
+        "pt": "Théoden, liberto do desespero, dá Scadufax de presente a Gandalf",
+        "ru": "Теоден, избавленный от отчаяния, дарит Светозара Гэндальфу",
+        "tr": "Umutsuzluğundan kurtulan Théoden, Gölgeyele'yi Gandalf'a armağan eder",
+        "zh": "希奥顿摆脱绝望，将捷影赠予甘道夫"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Shadowfax springs down the slope at Helm's Deep with Gandalf, and Saruman's army breaks",
+        "de": "Schattenfell sprengt mit Gandalf in Helms Klamm den Hang hinab, und Sarumans Heer bricht auseinander",
+        "es": "Sombragrís se lanza ladera abajo con Gandalf en el Abismo de Helm, y el ejército de Saruman se desbanda",
+        "fr": "Au Gouffre de Helm, Gripoil dévale la pente avec Gandalf, et l'armée de Saroumane se débande",
+        "it": "Ombromanto si slancia giù per il pendio al Fosso di Helm con Gandalf, e l'esercito di Saruman va in rotta",
+        "ja": "飛蔭がガンダルフを乗せてヘルム峡谷の斜面を駆け下り、サルマンの軍勢は総崩れとなる",
+        "ko": "샤두팍스가 간달프를 태우고 헬름협곡의 비탈을 뛰어 내려오자 사루만의 군대가 무너진다",
+        "pt": "Scadufax desce a encosta aos saltos com Gandalf no Abismo de Helm, e o exército de Saruman debanda",
+        "ru": "Светозар мчит Гэндальфа вниз по склону у Хельмовой Пади, и войско Сарумана обращается в бегство",
+        "tr": "Gölgeyele, sırtında Gandalf'la Miğfer Dibi'nde yamaçtan aşağı atılır ve Saruman'ın ordusu bozguna uğrar",
+        "zh": "捷影载着甘道夫跃下海尔姆深谷的山坡，萨茹曼的大军溃败"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Shadowfax carries Gandalf and Pippin by night from Rohan to Minas Tirith",
+        "de": "Schattenfell trägt Gandalf und Pippin in nächtlichen Ritten von Rohan nach Minas Tirith",
+        "es": "Sombragrís lleva de noche a Gandalf y a Pippin desde Rohan hasta Minas Tirith",
+        "fr": "Gripoil emporte de nuit Gandalf et Pippin de Rohan jusqu'à Minas Tirith",
+        "it": "Ombromanto porta Gandalf e Pipino da Rohan a Minas Tirith, viaggiando di notte",
+        "ja": "飛蔭はガンダルフとピピンを乗せ、夜を駆けてローハンからミナス・ティリスへ向かう",
+        "ko": "샤두팍스가 간달프와 피핀을 태우고 밤길을 달려 로한에서 미나스 티리스로 간다",
+        "pt": "Viajando de noite, Scadufax leva Gandalf e Pippin de Rohan a Minas Tirith",
+        "ru": "Светозар ночами несёт Гэндальфа и Пиппина из Рохана в Минас Тирит",
+        "tr": "Gölgeyele, geceleri yol alarak Gandalf ile Pippin'i Rohan'dan Minas Tirith'e taşır",
+        "zh": "捷影载着甘道夫和皮平趁夜奔驰，从洛汗前往米那斯提力斯"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Shadowfax stands still beneath Gandalf as the Witch-king enters the Gate of Minas Tirith",
+        "de": "Schattenfell steht reglos unter Gandalf, als der Hexenkönig durch das Tor von Minas Tirith einreitet",
+        "es": "Sombragrís permanece inmóvil bajo Gandalf cuando el Rey Brujo cruza la Puerta de Minas Tirith",
+        "fr": "Gripoil reste immobile sous Gandalf quand le Roi-Sorcier franchit la Porte de Minas Tirith",
+        "it": "Ombromanto resta immobile sotto Gandalf mentre il Re Stregone varca il Cancello di Minas Tirith",
+        "ja": "魔王がミナス・ティリスの城門を入るなか、飛蔭はガンダルフを乗せたまま微動だにしない",
+        "ko": "마술사왕이 미나스 티리스 성문에 들어설 때 샤두팍스가 간달프를 태운 채 꼼짝 않고 서 있다",
+        "pt": "Scadufax permanece imóvel sob Gandalf quando o Rei dos Bruxos entra pelo Portão de Minas Tirith",
+        "ru": "Светозар недвижно стоит под Гэндальфом, когда Король-чародей въезжает во Врата Минас Тирита",
+        "tr": "Cadı Kral Minas Tirith'in Kapısı'ndan girerken Gölgeyele, Gandalf'ın altında kımıldamadan durur",
+        "zh": "巫王进入米那斯提力斯的城门，捷影载着甘道夫岿然不动"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Gandalf waits for Frodo at the Grey Havens with Shadowfax at his side",
+        "de": "Gandalf wartet an den Grauen Anfurten auf Frodo, Schattenfell an seiner Seite",
+        "es": "Gandalf espera a Frodo en los Puertos Grises con Sombragrís a su lado",
+        "fr": "Gandalf attend Frodon aux Havres Gris, Gripoil à ses côtés",
+        "it": "Gandalf attende Frodo ai Porti Grigi con Ombromanto al fianco",
+        "ja": "ガンダルフは飛蔭を傍らに、灰色港でフロドを待つ",
+        "ko": "간달프가 샤두팍스를 곁에 두고 회색항구에서 프로도를 기다린다",
+        "pt": "Gandalf espera por Frodo nos Portos Cinzentos com Scadufax ao seu lado",
+        "ru": "Гэндальф ждёт Фродо в Серых Гаванях, и рядом с ним стоит Светозар",
+        "tr": "Gandalf, yanında Gölgeyele'yle Gri Limanlar'da Frodo'yu bekler",
+        "zh": "甘道夫在灰港等候弗罗多，捷影伴在他身旁"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Legolas near Fangorn Forest, as Shadowfax answers his whistle",
+        "de": "zu Legolas nahe dem Fangorn-Wald, als Schattenfell seinem Pfiff folgt",
+        "es": "a Legolas, cerca del Bosque de Fangorn, cuando Sombragrís acude a su silbido",
+        "fr": "à Legolas, près de la Forêt de Fangorn, quand Gripoil répond à son sifflement",
+        "it": "a Legolas presso la Foresta di Fangorn, mentre Ombromanto risponde al fischio",
+        "ja": "レゴラスに、ファンゴルンの森の近くで、飛蔭が口笛に応えて現れたとき",
+        "ko": "팡고른숲 근처에서 샤두팍스가 휘파람에 답하자 레골라스에게",
+        "pt": "a Legolas, perto da Floresta de Fangorn, quando Scadufax atende ao seu assobio",
+        "ru": "Леголасу близ Леса Фангорн, когда Светозар откликается на свист",
+        "tr": "Fangorn Ormanı yakınlarında Legolas'a, Gölgeyele ıslığına karşılık verirken",
+        "zh": "捷影闻哨而来时，在范贡森林附近对莱戈拉斯说"
+      }
+    }
+  ]
+}

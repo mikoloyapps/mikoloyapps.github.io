@@ -1,0 +1,233 @@
+{
+  "sentence": {
+    "en": "The island kingdom of Númenor was raised from the sea to reward the Men who fought Morgoth, and drowned when its last king sailed west to seize immortality.",
+    "de": "Zum Lohn für die Menschen, die gegen Morgoth kämpften, stieg das Inselreich Númenor aus dem Meer; es versank, als sein letzter König gen Westen fuhr, um die Unsterblichkeit an sich zu reißen.",
+    "es": "El reino insular de Númenor surgió del mar como recompensa para los Hombres que lucharon contra Morgoth, y se hundió cuando su último rey navegó al oeste para apoderarse de la inmortalidad.",
+    "fr": "L'île-royaume de Númenor fut tirée de la mer pour récompenser les Hommes qui avaient combattu Morgoth, puis engloutie quand son dernier roi fit voile vers l'ouest pour ravir l'immortalité.",
+    "it": "Il regno insulare di Númenor fu sollevato dal mare in premio agli Uomini che avevano combattuto Morgoth, e s'inabissò quando il suo ultimo re salpò verso ovest per strappare l'immortalità.",
+    "ja": "モルゴスと戦った人間への褒賞として海中から引き上げられた島国ヌーメノールは、最後の王が不死を奪い取ろうと西へ船出したとき、海の底に沈んだ。",
+    "ko": "모르고스에 맞서 싸운 인간들에게 보답하고자 바다에서 솟아오르게 한 섬 왕국 누메노르는, 마지막 왕이 불멸을 움켜쥐려 서쪽으로 배를 몰았을 때 물에 잠겼다.",
+    "pt": "O reino insular de Númenor foi erguido do mar para recompensar os homens que lutaram contra Morgoth e submergiu quando seu último rei navegou para o oeste para arrebatar a imortalidade.",
+    "ru": "Островное королевство Нуменор подняли из моря в награду людям, сражавшимся с Морготом, а сгинуло оно в пучине, когда последний король отплыл на запад, чтобы силой взять бессмертие.",
+    "tr": "Morgoth'a karşı savaşan insanlara ödül olarak denizden yükseltilen ada krallığı Númenor, son kralı ölümsüzlüğü ele geçirmek için batıya yelken açınca sulara gömüldü.",
+    "zh": "岛国努门诺尔自大海中升起，是对抗击魔苟斯的人类的奖赏；末代国王西航强夺永生，它便葬身波涛。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "In the ocean west of Middle-earth",
+        "de": "Im Meer westlich von Mittelerde",
+        "es": "Océano al oeste de la Tierra Media",
+        "fr": "Océan à l'ouest de la Terre du Milieu",
+        "it": "Oceano a ovest della Terra di Mezzo",
+        "ja": "中つ国の西に広がる大海の中",
+        "ko": "가운데땅 서쪽 바다",
+        "pt": "No oceano, a oeste da Terra-média",
+        "ru": "Океан к западу от Средиземья",
+        "tr": "Orta Dünya'nın batısındaki okyanus",
+        "zh": "中洲以西的大洋之中"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "The Edain and their descendants",
+        "de": "Die Edain und ihre Nachkommen",
+        "es": "Los Edain y sus descendientes",
+        "fr": "Les Edain et leurs descendants",
+        "it": "Gli Edain e i loro discendenti",
+        "ja": "エダインとその子孫",
+        "ko": "에다인과 그 후손",
+        "pt": "Os Edain e seus descendentes",
+        "ru": "Эдайн и их потомки",
+        "tr": "Edain ve onların soyundan gelenler",
+        "zh": "伊甸人及其后裔"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Elros first, Ar-Pharazôn last",
+        "de": "Zuerst Elros, zuletzt Ar-Pharazôn",
+        "es": "Elros el primero, Ar-Pharazôn el último",
+        "fr": "Elros (premier), Ar-Pharazôn (dernier)",
+        "it": "Elros il primo, Ar-Pharazôn l'ultimo",
+        "ja": "初代エルロス、末代アル＝ファラゾーン",
+        "ko": "초대 엘로스, 마지막 아르파라존",
+        "pt": "Elros (primeiro), Ar-Pharazôn (último)",
+        "ru": "Первый — Элрос, последний — Ар-Фаразон",
+        "tr": "İlk kral Elros, son kral Ar-Pharazôn",
+        "zh": "首位埃尔洛斯，末位阿尔-法拉宗"
+      },
+      "wiki": "elros"
+    },
+    {
+      "label": "fell",
+      "when": "SA 3319"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Westernesse, Elenna, Akallabêth",
+        "de": "Westernis, Elenna, Akallabêth",
+        "es": "Oesternesse, Elenna, Akallabêth",
+        "fr": "Ouistrenesse, Elenna, Akallabêth",
+        "it": "Ovesturia, Elenna, Akallabêth",
+        "ja": "西方国、エレンナ、アカルラベース",
+        "ko": "서쪽나라, 엘렌나, 아칼라베스",
+        "pt": "Ponente, Elenna, Akallabêth",
+        "ru": "Вестернесс, Эленна, Акаллабет",
+        "tr": "Batıil, Elenna, Akallabêth",
+        "zh": "西方之地、埃兰娜、阿卡拉贝斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 32",
+      "text": {
+        "en": "Elros becomes the first king of the island that the Valar raised for the Edain",
+        "de": "Elros wird der erste König der Insel, die die Valar für die Edain aus dem Meer gehoben haben",
+        "es": "Elros se convierte en el primer rey de la isla que los Valar alzaron para los Edain",
+        "fr": "Elros devient le premier roi de l'île que les Valar ont fait surgir pour les Edain",
+        "it": "Elros diventa il primo re dell'isola che i Valar hanno innalzato per gli Edain",
+        "ja": "ヴァラールがエダインのために隆起させた島で、エルロスが初代の王となる",
+        "ko": "발라들이 에다인을 위해 솟아오르게 한 섬에서 엘로스가 초대 왕이 된다",
+        "pt": "Elros torna-se o primeiro rei da ilha que os Valar ergueram para os Edain",
+        "ru": "Элрос становится первым королём острова, который валар подняли из моря для эдайн",
+        "tr": "Elros, Valar'ın Edain için yükselttiği adanın ilk kralı olur",
+        "zh": "维拉为伊甸人升起一座岛屿，埃尔洛斯成为岛上的首位国王"
+      }
+    },
+    {
+      "when": "SA 600",
+      "text": {
+        "en": "Captain Vëantur reaches the Grey Havens and meets the Men of Middle-earth",
+        "de": "Kapitän Veantur erreicht die Grauen Anfurten und begegnet den Menschen von Mittelerde",
+        "es": "El capitán Vëantur llega a los Puertos Grises y conoce a los Hombres de la Tierra Media",
+        "fr": "Le capitaine Vëantur atteint les Havres Gris et rencontre les Hommes de la Terre du Milieu",
+        "it": "Il capitano Vëantur raggiunge i Porti Grigi e incontra gli Uomini della Terra di Mezzo",
+        "ja": "船長ヴェアントゥアが灰色港に到達し、中つ国の人間と出会う",
+        "ko": "선장 베안투르가 회색항구에 이르러 가운데땅의 인간들과 만난다",
+        "pt": "O capitão Vëantur chega aos Portos Cinzentos e encontra os homens da Terra-média",
+        "ru": "Капитан Веантур достигает Серых Гаваней и встречает людей Средиземья",
+        "tr": "Kaptan Vëantur Gri Limanlar'a ulaşır ve Orta Dünya'nın insanlarıyla karşılaşır",
+        "zh": "船长维安图尔抵达灰港，与中洲的人类相遇"
+      }
+    },
+    {
+      "when": "SA 1700",
+      "text": {
+        "en": "King Tar-Minastir sends a great fleet to help Gil-galad drive Sauron out of Eriador",
+        "de": "König Tar-Minastir schickt eine große Flotte, die Gil-galad hilft, Sauron aus Eriador zu vertreiben",
+        "es": "El rey Tar-Minastir envía una gran flota para ayudar a Gil-galad a expulsar a Sauron de Eriador",
+        "fr": "Le roi Tar-Minastir envoie une grande flotte aider Gil-galad à chasser Sauron de l'Eriador",
+        "it": "Re Tar-Minastir invia una grande flotta in aiuto di Gil-galad per cacciare Sauron dall'Eriador",
+        "ja": "タル＝ミナスティア王が大艦隊を派遣し、ギル＝ガラドがサウロンをエリアドールから駆逐するのを助ける",
+        "ko": "타르미나스티르 왕이 대함대를 보내 길갈라드가 사우론을 에리아도르에서 몰아내도록 돕는다",
+        "pt": "O rei Tar-Minastir envia uma grande frota para ajudar Gil-galad a expulsar Sauron de Eriador",
+        "ru": "Король Тар-Минастир посылает большой флот, чтобы помочь Гил-галаду изгнать Саурона из Эриадора",
+        "tr": "Kral Tar-Minastir, Sauron'u Eriador'dan sürmesine yardım için Gil-galad'a büyük bir donanma yollar",
+        "zh": "塔尔-米那斯提尔王派出庞大舰队，协助吉尔-加拉德将索隆逐出埃利阿多"
+      }
+    },
+    {
+      "when": "SA 3255",
+      "text": {
+        "en": "Ar-Pharazôn forces his cousin Míriel to marry him and seizes her throne",
+        "de": "Ar-Pharazôn zwingt seine Base Míriel zur Ehe und reißt ihren Thron an sich",
+        "es": "Ar-Pharazôn obliga a su prima Míriel a casarse con él y le usurpa el trono",
+        "fr": "Ar-Pharazôn épouse de force sa cousine Míriel et s'empare de son trône",
+        "it": "Ar-Pharazôn costringe la cugina Míriel a sposarlo e ne usurpa il trono",
+        "ja": "アル＝ファラゾーンがいとこのミーリエルに結婚を強い、その王座を奪う",
+        "ko": "아르파라존이 사촌 미리엘을 강제로 아내로 삼고 왕위를 빼앗는다",
+        "pt": "Ar-Pharazôn obriga a prima Míriel a se casar com ele e usurpa o trono dela",
+        "ru": "Ар-Фаразон силой берёт в жёны двоюродную сестру Мириэль и захватывает её трон",
+        "tr": "Ar-Pharazôn, kuzeni Míriel'i kendisiyle evlenmeye zorlar ve onun tahtını gasbeder",
+        "zh": "阿尔-法拉宗强娶堂姐弥瑞尔，夺取她的王位"
+      }
+    },
+    {
+      "when": "SA 3261",
+      "text": {
+        "en": "Ar-Pharazôn lands at Umbar, and Sauron surrenders to him without a fight",
+        "de": "Ar-Pharazôn landet in Umbar, und Sauron ergibt sich ihm kampflos",
+        "es": "Ar-Pharazôn desembarca en Umbar, y Sauron se rinde ante él sin luchar",
+        "fr": "Ar-Pharazôn débarque à Umbar, et Sauron se rend à lui sans combattre",
+        "it": "Ar-Pharazôn sbarca a Umbar e Sauron gli si arrende senza combattere",
+        "ja": "アル＝ファラゾーンがウンバールに上陸し、サウロンは戦わずして降伏する",
+        "ko": "아르파라존이 움바르에 상륙하자 사우론이 싸우지 않고 항복한다",
+        "pt": "Ar-Pharazôn desembarca em Umbar, e Sauron se rende a ele sem lutar",
+        "ru": "Ар-Фаразон высаживается в Умбаре, и Саурон сдаётся ему без боя",
+        "tr": "Ar-Pharazôn Umbar'da karaya çıkar, Sauron savaşmadan ona teslim olur",
+        "zh": "阿尔-法拉宗登陆乌姆巴尔，索隆不战而降"
+      }
+    },
+    {
+      "text": {
+        "en": "Isildur steals a fruit of the White Tree before it is felled and burned in Sauron's temple",
+        "de": "Isildur stiehlt eine Frucht des Weißen Baumes, ehe dieser gefällt und in Saurons Tempel verbrannt wird",
+        "es": "Isildur roba un fruto del Árbol Blanco antes de que lo talen y lo quemen en el templo de Sauron",
+        "fr": "Isildur dérobe un fruit de l'Arbre Blanc, bientôt abattu et brûlé dans le temple de Sauron",
+        "it": "Isildur ruba un frutto dell'Albero Bianco prima che questo sia abbattuto e arso nel tempio di Sauron",
+        "ja": "イシルドゥアが白の木の実を盗み出し、その後、木は切り倒されてサウロンの神殿で焼かれる",
+        "ko": "이실두르가 백색성수의 열매를 훔쳐 낸 뒤, 나무는 베여 사우론의 신전에서 불탄다",
+        "pt": "Isildur rouba um fruto da Árvore Branca antes que ela seja derrubada e queimada no templo de Sauron",
+        "ru": "Исилдур похищает плод Белого Древа, прежде чем Древо срубят и сожгут в храме Саурона",
+        "tr": "Isildur, Ak Ağaç kesilip Sauron'un tapınağında yakılmadan önce ondan bir meyve çalar",
+        "zh": "伊熙尔杜盗出白树的一颗果实，其后白树遭到砍伐，在索隆的神庙中焚毁"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Ar-Pharazôn sets foot in the Undying Lands, and Ilúvatar sinks Númenor beneath the sea",
+        "de": "Ar-Pharazôn betritt die Unsterblichen Lande, und Ilúvatar lässt Númenor im Meer versinken",
+        "es": "Ar-Pharazôn pisa las Tierras Imperecederas, e Ilúvatar hunde Númenor bajo el mar",
+        "fr": "Ar-Pharazôn pose le pied sur les Terres Immortelles, et Ilúvatar engloutit Númenor sous les flots",
+        "it": "Ar-Pharazôn mette piede nelle Terre Imperiture e Ilúvatar fa sprofondare Númenor in fondo al mare",
+        "ja": "アル＝ファラゾーンが不死の国に足を踏み入れ、イルーヴァタールがヌーメノールを海中に沈める",
+        "ko": "아르파라존이 불사의 땅에 발을 딛자 일루바타르가 누메노르를 바다 밑으로 가라앉힌다",
+        "pt": "Ar-Pharazôn pisa nas Terras Imortais, e Ilúvatar afunda Númenor no mar",
+        "ru": "Ар-Фаразон ступает на берег Бессмертных земель, и Илуватар погружает Нуменор в морскую пучину",
+        "tr": "Ar-Pharazôn Ölümsüz Topraklar'a ayak basar, Ilúvatar da Númenor'u denizin dibine gömer",
+        "zh": "阿尔-法拉宗踏上不死之地，伊露维塔令努门诺尔沉入海底"
+      }
+    },
+    {
+      "when": "SA 3320",
+      "text": {
+        "en": "Elendil and his sons, who escaped the drowning, establish the kingdoms of Arnor and Gondor",
+        "de": "Elendil und seine Söhne, dem Untergang entronnen, gründen die Königreiche Arnor und Gondor",
+        "es": "Elendil y sus hijos, salvados del hundimiento, fundan los reinos de Arnor y Gondor",
+        "fr": "Rescapés de l'engloutissement, Elendil et ses fils fondent les royaumes d'Arnor et de Gondor",
+        "it": "Elendil e i suoi figli, scampati all'inabissamento, fondano i regni di Arnor e Gondor",
+        "ja": "水没を逃れたエレンディルと息子たちが、アルノールとゴンドールの両王国を建てる",
+        "ko": "수몰을 피한 엘렌딜과 아들들이 아르노르와 곤도르 왕국을 세운다",
+        "pt": "Elendil e os filhos, que escaparam da submersão, fundam os reinos de Arnor e Gondor",
+        "ru": "Элендил и его сыновья, спасшиеся при гибели острова, основывают королевства Арнор и Гондор",
+        "tr": "Batıştan kurtulan Elendil ile oğulları, Arnor ve Gondor krallıklarını kurar",
+        "zh": "埃兰迪尔父子逃过沉没之灾，建立阿尔诺与刚铎两个王国"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "faramir",
+      "occasion": {
+        "en": "to Frodo and Sam at Henneth Annûn, on the custom of facing west before a meal",
+        "de": "zu Frodo und Sam in Henneth Annûn, zum Brauch, vor Tisch nach Westen zu blicken",
+        "es": "a Frodo y Sam en Henneth Annûn, sobre el rito de mirar al oeste antes de comer",
+        "fr": "à Frodon et Sam à Henneth Annûn, sur l'usage de regarder l'ouest avant le repas",
+        "it": "a Frodo e Sam a Henneth Annûn, sull'usanza di volgersi a ovest prima dei pasti",
+        "ja": "ヘンネス・アンヌーンでフロドとサムに、食前に西を向く習わしについて",
+        "ko": "헨네스 안눈에서 프로도와 샘에게, 식사 전 서쪽을 향하는 관습에 대해",
+        "pt": "a Frodo e Sam em Henneth Annûn, sobre o costume de fitar o oeste antes de comer",
+        "ru": "Фродо и Сэму в Хеннет Аннуне, об обычае обращаться лицом к западу перед едой",
+        "tr": "Frodo ile Sam'e, Henneth Annûn'da, yemekten önce batıya dönme âdeti üzerine",
+        "zh": "在汉奈斯安努恩对弗罗多和山姆说，谈餐前面向西方的习俗"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](rohan/1.jpg)
+![Cavaleiros de Rohan com longas lanças avançam por um vale entre montanhas](rohan/1.jpg)
 
 > *"Onde estão agora o cavalo e o cavaleiro? Onde está a trombeta que soava?"*
 >> \- Aragorn, a seus companheiros diante de Edoras, em As Duas Torres
@@ -82,7 +82,7 @@
 # Os Rohirrim
 ---
 
-![](rohan/8.jpg)
+![Cavaleiros com lanças longas e estandartes verdes nas planícies](rohan/8.jpg)
 
 #### Cavaleiros com lanças longas e estandartes verdes nas planícies
 
@@ -106,7 +106,7 @@
 # Nos Filmes
 ---
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai escalam a Muralha do Abismo com escadas no ataque noturno (filme)](battleOfTheHornburg/1.jpg)
 
 #### O Forte da Trombeta e a Muralha do Abismo sob a chuva (filme)
 

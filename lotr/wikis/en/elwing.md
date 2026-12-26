@@ -1,4 +1,4 @@
-![](elwing/1.jpg)
+![Elwing the White with white birds flying in the clouds beside her](elwing/1.jpg)
 
 <53>**Elwing**, also known as **Elwing the White**, was the daughter of Dior the Fair and his wife Nimloth. She was the younger sister of the twin brothers Eluréd and Elurín. She became the wife of Eärendil the Mariner, and was the mother of Elrond and Elros.
 

@@ -1,0 +1,62 @@
+{
+  "sentence": {
+    "en": "Anairë was the wife of Fingolfin, but when he and their four children left for Middle-earth, she stayed behind in Aman.",
+    "de": "Anaire war die Gemahlin Fingolfins, doch als er mit den vier gemeinsamen Kindern nach Mittelerde aufbrach, blieb sie in Aman zurück.",
+    "es": "Anairë fue la esposa de Fingolfin, pero cuando él y sus cuatro hijos partieron hacia la Tierra Media, ella se quedó en Aman.",
+    "fr": "Épouse de Fingolfin, Anairë demeura en Aman lorsque celui-ci et leurs quatre enfants partirent pour la Terre du Milieu.",
+    "it": "Anairë era la sposa di Fingolfin, ma quando lui e i loro quattro figli partirono per la Terra di Mezzo, lei rimase ad Aman.",
+    "ja": "アナイレはフィンゴルフィンの妻であったが、夫と四人の子が中つ国へ旅立ったとき、自らはアマンにとどまった。",
+    "ko": "아나이레는 핑골핀의 아내였으나, 남편과 네 자녀가 가운데땅으로 떠날 때 홀로 아만에 남았다.",
+    "pt": "Anairë era a esposa de Fingolfin, mas, quando ele e os quatro filhos do casal partiram para a Terra-média, ela permaneceu em Aman.",
+    "ru": "Анайрэ была женой Финголфина, но, когда он и четверо их детей ушли в Средиземье, она осталась в Амане.",
+    "tr": "Anairë, Fingolfin'in eşiydi; ama kocası ve dört çocuğu Orta Dünya'ya doğru yola çıktığında o, Aman'da kaldı.",
+    "zh": "阿奈瑞是芬国昐的妻子，但当丈夫和四个儿女动身前往中洲时，她却留在了阿门洲。"
+  },
+  "facts": [
+    {
+      "label": "spouse",
+      "wiki": "fingolfin"
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Four, among them Fingon and Turgon",
+        "de": "Vier, darunter Fingon und Turgon",
+        "es": "Cuatro, entre ellos Fingon y Turgon",
+        "fr": "Quatre, dont Fingon et Turgon",
+        "it": "Quattro, tra cui Fingon e Turgon",
+        "ja": "四人（フィンゴン、トゥアゴンら）",
+        "ko": "핑곤과 투르곤 등 넷",
+        "pt": "Quatro, entre eles Fingon e Turgon",
+        "ru": "Четверо, среди них Фингон и Тургон",
+        "tr": "Dört çocuk; Fingon ve Turgon dahil",
+        "zh": "四个，包括芬巩和图尔巩"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "home",
+      "wiki": "valinor"
+    },
+    {
+      "label": "friend",
+      "text": {
+        "en": "Eärwen, wife of Finarfin",
+        "de": "Earwen, Gemahlin Finarfins",
+        "es": "Eärwen, esposa de Finarfin",
+        "fr": "Eärwen, épouse de Finarfin",
+        "it": "Eärwen, moglie di Finarfin",
+        "ja": "フィナルフィンの妻エアルウェン",
+        "ko": "피나르핀의 아내 에아르웬",
+        "pt": "Eärwen, esposa de Finarfin",
+        "ru": "Эарвен, жена Финарфина",
+        "tr": "Finarfin'in eşi Eärwen",
+        "zh": "埃雅玟，菲纳芬之妻"
+      },
+      "wiki": "earwen"
+    }
+  ]
+}

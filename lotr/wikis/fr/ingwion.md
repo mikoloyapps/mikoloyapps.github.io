@@ -1,4 +1,4 @@
-![](ingwion/1.jpg)
+![Ingwion en armure d'or, avec l'Armée de Valinor, à la Guerre de la Colère](ingwion/1.jpg)
 
 <53>**Ingwion** était un Elfe vanyarin, fils d'Ingwë, Haut Roi des Elfes.
 

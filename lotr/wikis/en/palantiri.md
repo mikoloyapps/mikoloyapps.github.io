@@ -1,4 +1,4 @@
-![](pippin/5.jpg)
+![Saruman reaches over the palantír as the Eye of Sauron burns in it (film)](pippin/5.jpg)
 
 > *"The Stones of Seeing do not lie..."*
 >> \- Gandalf, to the captains of the West in The Return of the King
@@ -49,7 +49,7 @@
 
 <53>A Stone can show distant places and also scenes from the distant past. Walls and mountains do not block it, but darkness does, for it brings no light of its own. The lesser Stones must stand the right way up, and each side looks in one direction only, so that a viewer who wants to see the east has to sit to the west. A strong will can draw a single detail closer, though the effort is exhausting.
 
-![](saruman/1.jpg)
+![Saruman holds up the palantír atop Orthanc (film)](saruman/1.jpg)
 
 #### Saruman with the palantír of Orthanc (film)
 
@@ -66,7 +66,7 @@
 
 <53>On 5 March TA 3019, Wormtongue, Saruman's servant, hurled the Stone from the tower. It missed both Gandalf and Saruman, and Aragorn suspected that the thrower could not decide which of them he hated more. Pippin picked it up and from then on could think of nothing else. In the camp below Dol Baran he swapped it for an ordinary rock while Gandalf slept, bent over it and found Sauron. Asked who he was, he answered only that he was a hobbit.
 
-![](pippin/1.jpg)
+![Pippin and Merry side by side in their Elven-cloaks (film)](pippin/1.jpg)
 
 #### Merry and Pippin at Isengard, where Pippin finds the Stone (film)
 

@@ -1,0 +1,216 @@
+{
+  "sentence": {
+    "en": "Smaug destroyed a kingdom for its gold, slept on the heap for 171 years, and died because he could not resist showing a burglar his jewelled belly.",
+    "de": "Smaug zerstörte ein Königreich um seines Goldes willen, schlief 171 Jahre auf dem Schatz und starb, weil er es nicht lassen konnte, einem Meisterdieb seinen juwelenbesetzten Bauch zu zeigen.",
+    "es": "Smaug destruyó un reino por su oro, durmió 171 años sobre el botín y murió porque no pudo resistir la tentación de lucir ante un saqueador su vientre enjoyado.",
+    "fr": "Smaug anéantit un royaume pour son or, dormit 171 ans sur le butin et mourut de n'avoir pu s'empêcher de montrer à un cambrioleur son ventre cuirassé de joyaux.",
+    "it": "Smaug distrusse un regno per averne l'oro, dormì 171 anni sul mucchio e morì perché non seppe resistere alla tentazione di mostrare a uno scassinatore il ventre ingioiellato.",
+    "ja": "スマウグは黄金のために一つの王国を滅ぼし、その黄金の山の上で171年眠り、宝石をちりばめた腹を忍びの者に見せびらかさずにはいられなかったために命を落とした。",
+    "ko": "스마우그는 황금을 노려 왕국을 멸망시키고 171년 동안 보물 더미 위에서 잠잤으나, 보석 박힌 배를 좀도둑에게 자랑하고 싶은 마음을 이기지 못해 죽음을 맞았다.",
+    "pt": "Smaug destruiu um reino por causa do ouro, dormiu 171 anos sobre o tesouro e morreu porque não resistiu a exibir a um ladrão o ventre coberto de joias.",
+    "ru": "Смауг погубил целое королевство ради золота, 171 год проспал на груде сокровищ и погиб, потому что не удержался и похвастал перед взломщиком брюхом в самоцветах.",
+    "tr": "Smaug altını için bir krallığı yıktı, 171 yıl o altın yığınının üstünde uyudu ve mücevher kaplı karnını bir hırsıza göstermekten kendini alamadığı için öldü.",
+    "zh": "斯毛格为黄金毁掉一个王国，在财宝堆上睡了171年，最后却因忍不住向一个飞贼炫耀镶满宝石的肚腹而丧命。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Winged, fire-breathing dragon",
+        "de": "Geflügelter, feuerspeiender Drache",
+        "es": "Dragón alado que escupe fuego",
+        "fr": "Dragon ailé cracheur de feu",
+        "it": "Drago alato sputafuoco",
+        "ja": "翼をもち、火を吐く竜",
+        "ko": "불을 뿜는 날개 달린 용",
+        "pt": "Dragão alado que cospe fogo",
+        "ru": "Крылатый огнедышащий дракон",
+        "tr": "Kanatlı, ateş püskürten ejderha",
+        "zh": "有翼的喷火龙"
+      },
+      "wiki": "dragons"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Erebor, on the hoard of the Dwarves",
+        "de": "Erebor, auf dem Hort der Zwerge",
+        "es": "Erebor, sobre el tesoro de los Enanos",
+        "fr": "Erebor, sur le trésor des Nains",
+        "it": "Erebor, sul tesoro dei Nani",
+        "ja": "エレボールのドワーフの財宝の上",
+        "ko": "에레보르, 난쟁이의 보물 더미 위",
+        "pt": "Erebor, sobre o tesouro dos anões",
+        "ru": "Эребор, на груде гномьих сокровищ",
+        "tr": "Erebor, cücelerin hazinesinin üstü",
+        "zh": "埃瑞博，矮人的财宝堆上"
+      },
+      "wiki": "erebor"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Bard, with a black arrow",
+        "de": "Bard, mit einem schwarzen Pfeil",
+        "es": "Bardo, con una flecha negra",
+        "fr": "Bard, d'une flèche noire",
+        "it": "Bard, con la Freccia Nera",
+        "ja": "黒い矢を放ったバルド",
+        "ko": "검은 화살을 쏜 바르드",
+        "pt": "Bard, com uma flecha negra",
+        "ru": "Бард, сразивший его чёрной стрелой",
+        "tr": "Bard, kara bir okla",
+        "zh": "巴德，用一支黑箭"
+      },
+      "wiki": "bard"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Smaug the Golden",
+        "de": "Smaug der Goldene",
+        "es": "Smaug el Dorado",
+        "fr": "Smaug le Doré",
+        "it": "Smaug il Dorato",
+        "ja": "黄金のスマウグ",
+        "ko": "황금의 스마우그",
+        "pt": "Smaug, o Dourado",
+        "ru": "Смауг Золотой",
+        "tr": "Altın Smaug",
+        "zh": "金龙斯毛格"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Benedict Cumberbatch",
+        "de": "Benedict Cumberbatch",
+        "es": "Benedict Cumberbatch",
+        "fr": "Benedict Cumberbatch",
+        "it": "Benedict Cumberbatch",
+        "ja": "ベネディクト・カンバーバッチ",
+        "ko": "베네딕트 컴버배치",
+        "pt": "Benedict Cumberbatch",
+        "ru": "Бенедикт Камбербэтч",
+        "tr": "Benedict Cumberbatch",
+        "zh": "本尼迪克特·康伯巴奇"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug descends on the Lonely Mountain, ruins Dale and drives King Thrór's Dwarves from their halls",
+        "de": "Smaug fällt über den Einsamen Berg her, verwüstet Thal und vertreibt König Thrórs Zwerge aus ihren Hallen",
+        "es": "Smaug cae sobre la Montaña Solitaria, arrasa Valle y expulsa de sus salones a los enanos del rey Thrór",
+        "fr": "Smaug fond sur la Montagne Solitaire, ravage Dale et chasse de leurs salles les Nains du roi Thrór",
+        "it": "Smaug piomba sulla Montagna Solitaria, devasta Dale e scaccia i Nani di re Thrór dalle loro sale",
+        "ja": "スマウグがはなれ山を襲い、谷間の国を滅ぼし、スロール王のドワーフを館から追い出す",
+        "ko": "스마우그가 외로운 산을 덮쳐 너른골을 폐허로 만들고 스로르 왕의 난쟁이들을 궁전에서 몰아낸다",
+        "pt": "Smaug se abate sobre a Montanha Solitária, arrasa Valle e expulsa de seus salões os anões do Rei Thrór",
+        "ru": "Смауг обрушивается на Одинокую гору, разоряет Дейл и изгоняет гномов короля Трора из их чертогов",
+        "tr": "Smaug Yalnız Dağ'a çullanır, Dale'i yıkar ve Kral Thrór'un cücelerini salonlarından sürer",
+        "zh": "斯毛格从天而降，袭击孤山，摧毁河谷城，将瑟罗尔王的矮人逐出殿堂"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo steals a two-handled cup, and Smaug scorches the mountainside in search of the thief",
+        "de": "Bilbo stiehlt einen zweihenkligen Becher, und Smaug versengt auf der Suche nach dem Dieb die Berghänge",
+        "es": "Bilbo roba una copa de dos asas, y Smaug abrasa la ladera de la montaña en busca del ladrón",
+        "fr": "Bilbon vole une coupe à deux anses, et Smaug embrase les flancs de la Montagne en cherchant le voleur",
+        "it": "Bilbo ruba una coppa a due manici e Smaug brucia i fianchi della montagna in cerca del ladro",
+        "ja": "ビルボが取っ手の二つある杯を盗み、スマウグは盗人を捜して山腹を焼く",
+        "ko": "빌보가 손잡이 둘 달린 잔을 훔치자, 스마우그가 도둑을 찾아 산비탈을 불태운다",
+        "pt": "Bilbo rouba uma taça de duas alças, e Smaug calcina a encosta da montanha à procura do ladrão",
+        "ru": "Бильбо крадёт чашу с двумя ручками, и Смауг в поисках вора опаляет склоны горы",
+        "tr": "Bilbo iki kulplu bir kupa çalar, Smaug da hırsızı ararken dağın yamacını kavurur",
+        "zh": "比尔博偷走一只双耳杯，斯毛格为搜寻窃贼，把山坡烧得一片焦黑"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Smaug shows off his jewelled belly, and Bilbo spots a bare patch on the left of his chest",
+        "de": "Smaug prahlt mit seinem juwelenbesetzten Bauch, und Bilbo entdeckt links auf der Brust eine bloße Stelle",
+        "es": "Smaug presume de su vientre enjoyado, y Bilbo descubre un punto desnudo en el lado izquierdo del pecho",
+        "fr": "Smaug exhibe son ventre couvert de joyaux, et Bilbon repère une place nue à gauche du poitrail",
+        "it": "Smaug ostenta il ventre ingioiellato e Bilbo nota un punto scoperto sul lato sinistro del petto",
+        "ja": "スマウグが宝石をちりばめた腹を見せびらかし、ビルボが左胸にむき出しの箇所を見つける",
+        "ko": "스마우그가 보석 박힌 배를 뽐내자, 빌보가 왼쪽 가슴에서 맨살이 드러난 곳을 발견한다",
+        "pt": "Smaug exibe o ventre coberto de joias, e Bilbo nota um ponto desprotegido do lado esquerdo do peito",
+        "ru": "Смауг красуется брюхом в самоцветах, и Бильбо замечает голое место на левой стороне его груди",
+        "tr": "Smaug mücevherli karnını sergiler, Bilbo da ejderhanın göğsünün solunda çıplak bir nokta fark eder",
+        "zh": "斯毛格炫耀镶满宝石的肚腹，比尔博发现他左胸有一处毫无遮护"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Smaug burns Lake-town from the air, and Bard kills him with his last arrow",
+        "de": "Smaug setzt Seestadt aus der Luft in Brand, und Bard tötet ihn mit seinem letzten Pfeil",
+        "es": "Smaug incendia Ciudad del Lago desde el aire, y Bardo lo mata con su última flecha",
+        "fr": "Smaug incendie Lacville du haut des airs, et Bard l'abat de sa dernière flèche",
+        "it": "Smaug incendia dall'alto Pontelagolungo e Bard lo uccide con la sua ultima freccia",
+        "ja": "スマウグが空から湖の町を焼き、バルドが最後の矢で仕留める",
+        "ko": "스마우그가 하늘에서 호수마을을 불태우고, 바르드가 마지막 화살로 그를 죽인다",
+        "pt": "Smaug incendeia do ar a Cidade do Lago, e Bard o mata com sua última flecha",
+        "ru": "Смауг сжигает с воздуха Озёрный город, и Бард убивает его своей последней стрелой",
+        "tr": "Smaug, Göl Kasabası'nı havadan ateşe verir ve Bard onu son okuyla öldürür",
+        "zh": "斯毛格从空中焚毁长湖镇，巴德用最后一支箭将他射杀"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin is mortally wounded in the Battle of Five Armies after the quarrel over Smaug's hoard",
+        "de": "Nach dem Streit um Smaugs Hort wird Thorin in der Schlacht der Fünf Heere tödlich verwundet",
+        "es": "Thorin cae herido de muerte en la Batalla de los Cinco Ejércitos, tras la disputa por el tesoro de Smaug",
+        "fr": "Après la querelle du trésor de Smaug, Thorin est blessé à mort à la Bataille des Cinq Armées",
+        "it": "Thorin è ferito a morte nella Battaglia delle Cinque Armate, dopo la contesa per il tesoro di Smaug",
+        "ja": "スマウグの財宝をめぐる争いの後、トーリンが五軍の合戦で致命傷を負う",
+        "ko": "스마우그의 보물을 둘러싼 다툼 끝에 다섯 군대 전투가 벌어져 소린이 치명상을 입는다",
+        "pt": "Thorin é mortalmente ferido na Batalha dos Cinco Exércitos, após a disputa pelo tesouro de Smaug",
+        "ru": "Торин получает смертельную рану в Битве пяти воинств после раздора из-за сокровищ Смауга",
+        "tr": "Smaug'un hazinesi yüzünden çıkan çekişmenin ardından Thorin, Beş Ordunun Savaşı'nda ölümcül yara alır",
+        "zh": "斯毛格的财宝引发争端，梭林随后在五军之战中身负致命伤"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Sauron's allies attack Dale and Erebor, but the dragon Gandalf feared he might use is long dead",
+        "de": "Saurons Verbündete greifen Thal und Erebor an; Smaug, den Gandalf als dessen Waffe fürchtete, ist längst tot",
+        "es": "Los aliados de Sauron atacan Valle y Erebor, pero el dragón que Gandalf temía que usara lleva años muerto",
+        "fr": "Les alliés de Sauron attaquent Dale et Erebor ; le dragon, arme que craignait Gandalf, est mort de longue date",
+        "it": "Gli alleati di Sauron attaccano Dale ed Erebor, ma il drago che Gandalf temeva in mano sua è morto da tempo",
+        "ja": "サウロンの同盟軍が谷間の国とエレボールを攻めるが、ガンダルフが悪用を恐れた竜はとうに亡い",
+        "ko": "사우론의 동맹군이 너른골과 에레보르를 치지만, 간달프가 악용될까 염려했던 용은 죽은 지 오래다",
+        "pt": "Aliados de Sauron atacam Valle e Erebor, mas há muito morreu o dragão que Gandalf temia ver a serviço dele",
+        "ru": "Союзники Саурона атакуют Дейл и Эребор, но дракон, которого Гэндальф опасался как орудия врага, давно мёртв",
+        "tr": "Sauron'un müttefikleri Dale'e ve Erebor'a saldırır; Gandalf'ın ona yarar diye korktuğu ejderha çoktan ölmüştür",
+        "zh": "索隆的盟军进攻河谷城与埃瑞博，而甘道夫曾担心会为索隆所用的恶龙早已死去"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "smaug",
+      "occasion": {
+        "en": "to Bilbo in the treasure hall under the Lonely Mountain",
+        "de": "zu Bilbo in der Schatzhalle unter dem Einsamen Berg",
+        "es": "a Bilbo, en la sala del tesoro bajo la Montaña Solitaria",
+        "fr": "à Bilbon, dans la salle du trésor, sous la Montagne Solitaire",
+        "it": "a Bilbo, nella sala del tesoro sotto la Montagna Solitaria",
+        "ja": "はなれ山の地下の宝の広間でビルボに",
+        "ko": "외로운 산 아래 보물의 방에서 빌보에게",
+        "pt": "a Bilbo, na sala do tesouro sob a Montanha Solitária",
+        "ru": "обращаясь к Бильбо в сокровищнице под Одинокой горой",
+        "tr": "Bilbo'ya, Yalnız Dağ'ın altındaki hazine salonunda",
+        "zh": "在孤山之下的藏宝大厅，对比尔博"
+      }
+    }
+  ]
+}

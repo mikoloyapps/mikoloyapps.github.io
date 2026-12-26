@@ -1,4 +1,4 @@
-![](ringsOfPower/1.jpg)
+![Les Trois Anneaux des Elfes (série)](ringsOfPower/1.jpg)
 
 > *« Un Anneau pour les gouverner tous, Un Anneau pour les trouver »*
 >> \- Gandalf, récitant à Frodon les vers de l'Anneau, à Cul-de-Sac, dans La Communauté de l'Anneau

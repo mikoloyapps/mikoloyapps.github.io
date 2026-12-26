@@ -1,4 +1,4 @@
-![](amroth/1.jpg)
+![Amroth und Nimrodel gemeinsam an einer geschnitzten Balustrade](amroth/1.jpg)
 
 <53>**Amroth** war ein Elbenkönig von Lothlórien.
 
@@ -27,7 +27,7 @@
 
 <53>Auf ihrer Reise wurden sie jedoch auf irgendeine Weise voneinander getrennt. Amroth suchte nach Nimrodel, doch seine Suche blieb erfolglos, weshalb er weiter nach Süden in Richtung der Trennenden Meere zog.
 
-![](amroth/0.jpg)
+![Amroth wartet am Ufer unter den Sternen auf Nimrodel](amroth/0.jpg)
 
 ## Schicksal
 

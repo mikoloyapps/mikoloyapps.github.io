@@ -1,4 +1,4 @@
-![](durinVI/1.jpg)
+![Ein Zwerg mit großem Kriegshammer vor gerüsteten Kriegern in einer Steinhalle](durinVI/1.jpg)
 
 <53>**Durin VI.** war der sechste Zwergenkönig, der den Namen Durin trug. Zu seinen Lebzeiten herrschte er von der Stadt Khazad-dûm aus über Durins Volk.
 

@@ -1,4 +1,4 @@
-![](galadhrim/1.jpg)
+![Haldir et les archers galadhrim sur le mur du Gouffre de Helm (film)](galadhrim/1.jpg)
 
 <53>Les **Galadhrim** (S. : « Peuple des Arbres ») étaient le peuple elfique d'ascendance mixte, à la fois nandorine, avarine et sindarine, qui vivait dans la forêt de Lothlórien, gouvernée à l'origine par les rois Amdír et Amroth, et plus tard par Galadriel et Celeborn.
 

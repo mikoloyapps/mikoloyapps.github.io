@@ -1,4 +1,4 @@
-![](blueWizards/1.jpg)
+![Los dos Magos Azules caminan con sus varas junto a un lago de montaña](blueWizards/1.jpg)
 
 > *"Su tarea era burlar a Sauron: llevar ayuda a las pocas tribus de Hombres que se habían rebelado contra el culto a Melkor, fomentar la rebelión... y, después de su primera caída, buscar su escondite (en lo que fracasaron) y sembrar la discordia y el desorden en el oscuro Este... Debieron de tener una influencia muy grande en la historia de la Segunda Edad y de la Tercera Edad, debilitando y desorganizando a las fuerzas del Este... que de otro modo, tanto en la Segunda Edad como en la Tercera Edad, habrían... superado en número a las del Oeste."*
 >> \- J. R. R. Tolkien

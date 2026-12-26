@@ -1,4 +1,4 @@
-![](angband/1.jpg)
+![Angband, fortezza di Morgoth, sotto i picchi infuocati di Thangorodrim](angband/1.jpg)
 
 > *"gli Elfi credettero che il male fosse finito per sempre, ma non era così"*
 >> \- Elrond, al suo Consiglio a Gran Burrone, sulla caduta di Thangorodrim, in La Compagnia dell'Anello
@@ -73,7 +73,7 @@
 
 ## **I prigionieri**
 
-![](turinTurambar/2.jpg)
+![Húrin, prigioniero di Morgoth, sul seggio di pietra del Thangorodrim](turinTurambar/2.jpg)
 
 #### Húrin sul suo seggio di pietra, in alto su Thangorodrim
 

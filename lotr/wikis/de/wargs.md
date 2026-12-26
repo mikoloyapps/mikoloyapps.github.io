@@ -1,4 +1,4 @@
-![](wargs/1.jpg)
+![Ein knurrender Warg streift nachts durch die Kiefern (Film)](wargs/1.jpg)
 
 <53>**Warge** waren eine Wolfsrasse, die im Nebelgebirge lebte. Einige wurden im Dritten Zeitalter von Orks aus Isengart und Mordor eingesetzt, andere waren mit den nördlichen Orks verbündet. Sie tauchen zuerst im „Hobbit“ auf, wo sie Thorin und Kompanie angreifen, als diese vom Nebelgebirge aus nach Osten ziehen.
 

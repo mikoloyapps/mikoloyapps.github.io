@@ -1,4 +1,4 @@
-![](numenor/1.jpg)
+![Die Hauptstadt von Númenor von oben (Serie)](numenor/1.jpg)
 
 > *„wir blicken nach Númenor, das war, und darüber hinaus nach Elbenheim, das ist“*
 >> \- Faramir zu Frodo und Sam in Henneth Annûn, in „Die zwei Türme“

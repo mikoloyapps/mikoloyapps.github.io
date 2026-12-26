@@ -1,4 +1,4 @@
-![](battleOfAzanulbizar/1.jpg)
+![Ein Zwerg mit erhobener Axt trotzt den Orks vor einem großen Zwergentor](battleOfAzanulbizar/1.jpg)
 
 > *„Wenn dies ein Sieg ist, dann sind unsere Hände zu klein, um ihn zu halten.“*
 >> \- Die Zwerge zu Thráin nach der Schlacht, in „Die Rückkehr des Königs“, Anhang A

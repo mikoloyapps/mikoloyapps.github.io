@@ -1,4 +1,4 @@
-![](balin/1.jpg)
+![Balin son of Fundin (film)](balin/1.jpg)
 
 > *"BALIN SON OF FUNDIN LORD OF MORIA"*
 >> \- Gandalf, reading the runes on the tomb to the Fellowship, in The Fellowship of the Ring

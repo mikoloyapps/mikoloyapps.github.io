@@ -1,4 +1,4 @@
-![](beorn/1.jpg)
+![The Dwarves force the door shut against Beorn in bear form (film)](beorn/1.jpg)
 
 > *"He is very strong, and he is a skin-changer."*
 >> \- Gandalf, to Bilbo near the Carrock, in The Hobbit

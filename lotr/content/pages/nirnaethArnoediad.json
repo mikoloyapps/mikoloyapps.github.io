@@ -1,0 +1,222 @@
+{
+  "sentence": {
+    "en": "In the Battle of Unnumbered Tears the Elves beat on Morgoth's own doors, then lost their High King and the North when Men among their allies betrayed them.",
+    "de": "In der Schlacht der Ungezählten Tränen pochten die Elben an Morgoths eigene Tore, dann verloren sie ihren Hochkönig und den Norden, weil verbündete Menschen sie verrieten.",
+    "es": "En la Batalla de las Lágrimas Innumerables, los Elfos llegaron a golpear las puertas mismas de Morgoth, pero perdieron a su Rey Supremo y el Norte por la traición de algunos Hombres aliados.",
+    "fr": "À la Bataille des Larmes Innombrables, les Elfes frappèrent aux portes mêmes de Morgoth, puis perdirent leur Haut Roi et le Nord, trahis par des Hommes de leur propre camp.",
+    "it": "Nella Battaglia delle Innumerevoli Lacrime gli Elfi giunsero a battere alle porte stesse di Morgoth, poi persero il Re Supremo e il Nord, traditi da una parte degli Uomini loro alleati.",
+    "ja": "涙尽きざる合戦でエルフはモルゴスの居城の扉を打ち叩くまでに迫ったが、やがて味方の人間の一部に裏切られ、上級王と北方の地を失った。",
+    "ko": "한없는 눈물의 전투에서 요정은 모르고스의 문을 두드리기까지 했으나, 동맹이던 인간 일부의 배신으로 대왕과 북부를 잃었다.",
+    "pt": "Na Batalha das Lágrimas Incontáveis, os elfos golpearam as portas do próprio Morgoth, mas depois perderam seu Alto Rei e o Norte, traídos por homens que eram seus aliados.",
+    "ru": "В Битве Бессчётных Слёз эльфы уже колотили в двери самого Моргота, но измена части союзников-людей стоила им Верховного короля и всего Севера.",
+    "tr": "Sayısız Gözyaşı Savaşı'nda elfler Morgoth'un kapısını dövdü; sonra müttefikleri olan bazı insanların ihanetine uğrayıp Yüce Krallarını da Kuzey'i de yitirdi.",
+    "zh": "泪雨之战中，精灵一度擂响魔苟斯的大门，却因人类盟友中有人背叛，痛失至高王，也丢掉了北方。"
+  },
+  "facts": [
+    {
+      "label": "date",
+      "when": "FA 472"
+    },
+    {
+      "label": "sides",
+      "text": {
+        "en": "Elves, Men and Dwarves against Morgoth",
+        "de": "Elben, Menschen und Zwerge gegen Morgoth",
+        "es": "Elfos, Hombres y Enanos contra Morgoth",
+        "fr": "Elfes, Hommes et Nains contre Morgoth",
+        "it": "Elfi, Uomini e Nani contro Morgoth",
+        "ja": "エルフ・人間・ドワーフ対モルゴス",
+        "ko": "요정·인간·난쟁이 대 모르고스",
+        "pt": "Elfos, homens e anões contra Morgoth",
+        "ru": "Эльфы, люди и гномы против Моргота",
+        "tr": "Morgoth'a karşı elf, insan ve cüceler",
+        "zh": "精灵、人类和矮人对阵魔苟斯"
+      }
+    },
+    {
+      "label": "victor",
+      "wiki": "morgoth"
+    },
+    {
+      "label": "fallen",
+      "text": {
+        "en": "Fingon, Huor and Azaghâl",
+        "de": "Fingon, Huor und Azaghâl",
+        "es": "Fingon, Huor y Azaghâl",
+        "fr": "Fingon, Huor et Azaghâl",
+        "it": "Fingon, Huor e Azaghâl",
+        "ja": "フィンゴン、フオル、アザガール",
+        "ko": "핑곤, 후오르, 아자그할",
+        "pt": "Fingon, Huor e Azaghâl",
+        "ru": "Фингон, Хуор и Азагхал",
+        "tr": "Fingon, Huor ve Azaghâl",
+        "zh": "芬巩、胡奥和阿扎格哈尔"
+      },
+      "wiki": "fingon"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Anfauglith, the plain before Angband",
+        "de": "Anfauglith, die Ebene vor Angband",
+        "es": "Anfauglith, la llanura ante Angband",
+        "fr": "Anfauglith, la plaine devant Angband",
+        "it": "Anfauglith, la piana davanti ad Angband",
+        "ja": "アングバンド前面の平原アンファウグリス",
+        "ko": "앙반드 앞 평원 안파우글리스",
+        "pt": "Anfauglith, planície diante de Angband",
+        "ru": "Анфауглит, равнина перед Ангбандом",
+        "tr": "Angband'ın önündeki Anfauglith ovası",
+        "zh": "安法乌格利斯，安格班前的平原"
+      },
+      "wiki": "angband"
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Turgon comes unasked from hidden Gondolin with ten thousand Elves in shining mail",
+        "de": "Turgon kommt ungerufen aus dem verborgenen Gondolin, mit zehntausend Elben in schimmernden Rüstungen",
+        "es": "Turgon llega sin ser llamado desde la oculta Gondolin con diez mil elfos de relucientes cotas de malla",
+        "fr": "Sans être appelé, Turgon arrive de Gondolin la cachée avec dix mille Elfes aux mailles étincelantes",
+        "it": "Non chiamato, Turgon giunge dalla nascosta Gondolin con diecimila Elfi in lucenti cotte di maglia",
+        "ja": "トゥアゴンが輝く鎖鎧をまとった一万のエルフを率い、隠された都ゴンドリンから要請もなく馳せ参じる",
+        "ko": "투르곤이 빛나는 갑옷의 요정 1만 명을 이끌고 숨은 도시 곤돌린에서 자진해 달려온다",
+        "pt": "Turgon chega da oculta Gondolin, sem ser chamado, com dez mil elfos em malhas reluzentes",
+        "ru": "Тургон без зова приходит из потаённого Гондолина с десятью тысячами эльфов в сияющих кольчугах",
+        "tr": "Turgon, gizli Gondolin'den ışıl ışıl zırhlar içinde on bin elfle çağrılmadan çıkagelir",
+        "zh": "图尔巩不召自来，率一万名铠甲闪亮的精灵走出隐匿的刚多林"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Morgoth's heralds butcher the captive Gelmir, and his brother Gwindor charges to the gate of Angband",
+        "de": "Morgoths Herolde metzeln den gefangenen Gelmir nieder; sein Bruder Gwindor stürmt bis ans Tor von Angband",
+        "es": "Los heraldos de Morgoth despedazan al cautivo Gelmir, y su hermano Gwindor carga hasta la puerta de Angband",
+        "fr": "Les hérauts de Morgoth massacrent le captif Gelmir ; son frère Gwindor charge jusqu'à la porte d'Angband",
+        "it": "Gli araldi di Morgoth trucidano il prigioniero Gelmir; il fratello Gwindor carica fino alla porta di Angband",
+        "ja": "モルゴスの伝令が捕虜ゲルミアを惨殺し、その兄弟グウィンドールがアングバンドの門へ突撃する",
+        "ko": "모르고스의 전령이 포로 겔미르를 참살하자, 형제 귄도르가 앙반드 정문으로 돌격한다",
+        "pt": "Arautos de Morgoth trucidam o cativo Gelmir, e seu irmão Gwindor investe até o portão de Angband",
+        "ru": "Глашатаи Моргота зверски убивают пленного Гельмира, и его брат Гвиндор прорывается к вратам Ангбанда",
+        "tr": "Morgoth'un habercileri tutsak Gelmir'i doğrar, kardeşi Gwindor Angband'ın kapısına dek hücum eder",
+        "zh": "魔苟斯的传令官残杀俘虏盖尔米尔，他的兄弟格温多冲向安格班大门"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Turgon cuts his way through the Orcs to his brother Fingon as Maedhros arrives at last",
+        "de": "Turgon schlägt sich durch die Orks zu seinem Bruder Fingon durch, als Maedhros endlich eintrifft",
+        "es": "Turgon se abre paso entre los Orcos hasta su hermano Fingon cuando por fin llega Maedhros",
+        "fr": "Turgon se fraie un chemin parmi les Orques jusqu'à son frère Fingon, alors que Maedhros arrive enfin",
+        "it": "Turgon si apre un varco tra gli Orchi fino al fratello Fingon, mentre Maedhros finalmente arriva",
+        "ja": "マイズロスがついに到着するなか、トゥアゴンがオークを斬り破って兄フィンゴンのもとへたどり着く",
+        "ko": "마에드로스가 마침내 도착할 무렵, 투르곤이 오르크를 뚫고 형 핑곤에게 다다른다",
+        "pt": "Turgon abre caminho entre os orcs até seu irmão Fingon, enquanto Maedhros enfim chega",
+        "ru": "Тургон прорубается сквозь орков к брату Фингону, и в это время наконец подходит Маэдрос",
+        "tr": "Maedhros nihayet yetişirken Turgon orkları yara yara kardeşi Fingon'a ulaşır",
+        "zh": "图尔巩杀穿奥克的阵列，与兄长芬巩会合，迈兹洛斯也终于赶到"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "The Easterling sons of Ulfang turn on Maedhros from the rear, and the eastern army falls apart",
+        "de": "Die Söhne des Ostlings Ulfang fallen Maedhros in den Rücken, und das östliche Heer löst sich auf",
+        "es": "Los hijos del Oriental Ulfang atacan a Maedhros por la retaguardia, y el ejército del este se desmorona",
+        "fr": "Les fils d'Ulfang, des Orientaux, trahissent Maedhros et l'attaquent à revers ; l'armée de l'est se disloque",
+        "it": "Gli Esterling figli di Ulfang assalgono Maedhros alle spalle, e l'esercito orientale si sfalda",
+        "ja": "ウルファングの息子である東夷がマイズロスを背後から襲い、東の軍勢が総崩れとなる",
+        "ko": "동부인 울팡의 아들들이 배신해 마에드로스의 배후를 치고, 동쪽 군대가 무너진다",
+        "pt": "Os orientais filhos de Ulfang voltam-se contra Maedhros pela retaguarda, e o exército do leste se desfaz",
+        "ru": "Вастаки, сыновья Ульфанга, бьют Маэдросу в тыл, и восточное войско рассыпается",
+        "tr": "Ulfang'ın Doğulu oğulları Maedhros'a arkadan saldırır, doğu ordusu dağılır",
+        "zh": "东夷乌尔方诸子倒戈，从背后攻击迈兹洛斯，东路大军土崩瓦解"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "The dying Dwarf king Azaghâl stabs the dragon Glaurung, who flees with his brood",
+        "de": "Sterbend sticht der Zwergenkönig Azaghâl auf den Drachen Glaurung ein, der mit seiner Brut flieht",
+        "es": "Azaghâl, el moribundo rey enano, apuñala al dragón Glaurung, que huye con su prole",
+        "fr": "Le roi nain Azaghâl, mourant, poignarde le dragon Glaurung, qui s'enfuit avec sa progéniture",
+        "it": "Il re dei Nani Azaghâl, morente, pugnala il drago Glaurung, che fugge con la sua progenie",
+        "ja": "瀕死のドワーフ王アザガールが竜グラウルングを刺し、竜は眷属を連れて逃げ去る",
+        "ko": "난쟁이 왕 아자그할이 죽어 가며 글라우룽을 찌르자, 용은 제 족속을 이끌고 달아난다",
+        "pt": "Agonizante, Azaghâl, rei dos anões, apunhala o dragão Glaurung, que foge com sua prole",
+        "ru": "Умирающий король гномов Азагхал вонзает клинок в дракона Глаурунга, и тот бежит со своим выводком",
+        "tr": "Can çekişen cüce kralı Azaghâl ejderha Glaurung'u hançerler; Glaurung yavrularıyla birlikte kaçar",
+        "zh": "垂死的矮人王阿扎格哈尔刺伤恶龙格劳龙，格劳龙带着龙子龙孙逃走"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Gothmog, Lord of Balrogs, kills High King Fingon after a second Balrog snares him",
+        "de": "Gothmog, Fürst der Balrogs, tötet Hochkönig Fingon, nachdem ein zweiter Balrog diesen umschlungen hat",
+        "es": "Gothmog, Señor de los Balrogs, mata al Rey Supremo Fingon después de que otro Balrog lo atrape",
+        "fr": "Gothmog, Seigneur des Balrogs, tue le Haut Roi Fingon, qu'un second Balrog vient d'entraver",
+        "it": "Gothmog, Signore dei Balrog, uccide il Re Supremo Fingon dopo che un altro Balrog lo ha preso al laccio",
+        "ja": "もう一体のバルログが上級王フィンゴンを絡め取り、バルログの王ゴスモグがこれを討つ",
+        "ko": "다른 발로그가 대왕 핑곤을 옭아매자, 발로그의 군주 고스모그가 그를 죽인다",
+        "pt": "Gothmog, Senhor dos Balrogs, mata o Alto Rei Fingon, enlaçado por um segundo Balrog",
+        "ru": "Готмог, Повелитель балрогов, убивает Верховного короля Фингона, которого опутал второй балрог",
+        "tr": "Balrogların Efendisi Gothmog, ikinci bir Balrog'un kıskıvrak yakaladığı Yüce Kral Fingon'u öldürür",
+        "zh": "另一只炎魔缠住至高王芬巩，炎魔之首勾斯魔格随即将他杀死"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "The Men of Dor-lómin cover Turgon's retreat and die until only Húrin is left",
+        "de": "Die Menschen von Dor-lómin decken Turgons Rückzug und fallen, bis nur noch Húrin übrig ist",
+        "es": "Los Hombres de Dor-lómin cubren la retirada de Turgon y mueren hasta que solo queda Húrin",
+        "fr": "Les Hommes de Dor-lómin couvrent la retraite de Turgon et tombent jusqu'à ce qu'il ne reste que Húrin",
+        "it": "Gli Uomini del Dor-lómin coprono la ritirata di Turgon e muoiono finché non resta che Húrin",
+        "ja": "ドル＝ローミンの人間がトゥアゴンの退却を援護し、フーリンただ一人を残して討ち死にする",
+        "ko": "도르로민의 인간들이 투르곤의 퇴각을 엄호하다 후린 한 사람만 남기고 모두 전사한다",
+        "pt": "Os homens de Dor-lómin cobrem a retirada de Turgon e tombam até restar apenas Húrin",
+        "ru": "Люди Дор-ломина прикрывают отход Тургона и гибнут один за другим, пока не остаётся лишь Хурин",
+        "tr": "Dor-lómin İnsanları Turgon'un geri çekilişini korur ve geriye yalnız Húrin kalana dek can verir",
+        "zh": "多尔-罗明的人类掩护图尔巩撤退，相继战死，最后只剩胡林一人"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth sets Húrin in a stone chair on Thangorodrim to watch his family's fate",
+        "de": "Morgoth setzt Húrin auf Thangorodrim in einen Steinsessel, wo er das Schicksal der Seinen mit ansehen muss",
+        "es": "Morgoth sienta a Húrin en una silla de piedra en Thangorodrim para que contemple el destino de su familia",
+        "fr": "Sur le Thangorodrim, Morgoth assoit Húrin dans un siège de pierre pour qu'il voie le destin des siens",
+        "it": "Morgoth pone Húrin su un seggio di pietra su Thangorodrim, perché assista al destino dei suoi cari",
+        "ja": "モルゴスがフーリンをサンゴロドリムの石の椅子に座らせ、家族の運命を見届けさせる",
+        "ko": "모르고스가 후린을 상고로드림의 돌의자에 앉혀 가족의 운명을 지켜보게 한다",
+        "pt": "Morgoth põe Húrin numa cadeira de pedra no alto de Thangorodrim para que veja o destino da família",
+        "ru": "Моргот сажает Хурина в каменное кресло на Тангородриме, чтобы тот наблюдал за судьбой своей семьи",
+        "tr": "Morgoth Húrin'i, ailesinin akıbetini izlemesi için Thangorodrim'de taş bir koltuğa oturtur",
+        "zh": "魔苟斯把胡林困在桑戈洛锥姆高处的石椅上，要他目睹家人的命运"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "hurin",
+      "occasion": {
+        "en": "to the trolls of Gothmog's guard, in his last stand by the Fen of Serech",
+        "de": "zu den Trollen von Gothmogs Wache, in seinem letzten Kampf am Fenn von Serech",
+        "es": "a la guardia troll de Gothmog, en su última defensa junto al Marjal de Serech",
+        "fr": "aux trolls de la garde de Gothmog, à son dernier combat près du Marais de Serech",
+        "it": "ai Troll di guardia a Gothmog, nell'ultima difesa presso la Palude di Serech",
+        "ja": "セレヒの沼沢地のほとりで最後の奮戦のさなか、ゴスモグの護衛のトロルに",
+        "ko": "세레크 습지 곁 최후의 항전에서, 고스모그의 트롤 호위대에게",
+        "pt": "aos trolls da guarda de Gothmog, no último combate, junto ao Pântano de Serech",
+        "ru": "троллям из стражи Готмога, в последнем бою у топей Сереха",
+        "tr": "Serech Bataklığı'ndaki son direnişinde, Gothmog'un muhafız trollerine",
+        "zh": "在色瑞赫沼泽旁死战到底时，对勾斯魔格的食人妖护卫所说"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](battleOfFiveArmies/1.jpg)
+![Azog rallies his Orc army on the march to Erebor (film)](battleOfFiveArmies/1.jpg)
 
 > *"The Eagles are coming!"*
 >> \- Bilbo Baggins, to the defenders on Ravenhill, in The Hobbit

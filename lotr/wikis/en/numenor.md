@@ -1,4 +1,4 @@
-![](numenor/1.jpg)
+![The capital of Númenor, seen from above (series)](numenor/1.jpg)
 
 > *"we look towards Númenor that was, and beyond to Elvenhome that is"*
 >> \- Faramir, to Frodo and Sam at Henneth Annûn, in The Two Towers

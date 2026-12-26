@@ -1,4 +1,4 @@
-![](weathertop/1.jpg)
+![Die Ruinen von Amon Sûl auf der Wetterspitze unter dunklem Sturmhimmel (Film)](weathertop/1.jpg)
 
 > *„Dies war der große Wachturm von Amon Sûl. Hier werden wir heute Nacht rasten.“*
 >> \- Streicher zu den Hobbits in „Die Gefährten“ (Film)

@@ -1,4 +1,4 @@
-![](galadriel/1.jpg)
+![Galadriel sob a lua crescente em Valfenda (filme)](galadriel/1.jpg)
 
 > *"Este é Nenya, o Anel de Adamante, e eu sou sua guardiã."* 
 >> \- Galadriel para Frodo Bolseiro

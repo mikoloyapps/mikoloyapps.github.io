@@ -1,4 +1,4 @@
-![](radagast/1.jpg)
+![Radagast il Bruno con il suo bastone nella foresta (film)](radagast/1.jpg)
 
 > *"Penso che sia un grandissimo Stregone, a modo suo. È un'anima gentile che preferisce la compagnia degli animali a quella degli altri."*
 >> \- Gandalf su Radagast, *"Lo Hobbit: Un viaggio inaspettato"*

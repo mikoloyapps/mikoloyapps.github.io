@@ -1,4 +1,4 @@
-![](mordor/4.jpg)
+![Barad-dûr y el Ojo de Sauron junto al Monte del Destino en erupción (película)](mordor/4.jpg)
 
 > *"Barad-dûr, Fortaleza de Sauron. Perdió toda esperanza."*
 >> \- El narrador, sobre la visión de Frodo desde Amon Hen, en La Comunidad del Anillo
@@ -73,7 +73,7 @@
 
 <53>En lo alto de la fortaleza estaba la Ventana del Ojo, orientada hacia la puerta del Monte del Destino. En el libro, el Ojo es el emblema de Sauron, que llevan sus orcos, y también su voluntad escrutadora. Frodo la siente en Amon Hen, cuando se pone el Anillo y algo despierta en la torre y trata de alcanzarlo. Sauron mismo tiene cuerpo. Gollum, que había estado ante él, recuerda que la Mano Negra solo tiene cuatro dedos, de modo que la herida que le infligió Isildur nunca llegó a repararse.
 
-![](pippin/5.jpg)
+![Saruman tiende la mano sobre el palantír, donde arde el Ojo de Sauron (película)](pippin/5.jpg)
 
 #### El palantír, a través del cual Sauron hablaba desde su torre (película)
 

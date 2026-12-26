@@ -1,4 +1,4 @@
-![](trolls/1.jpg)
+![Un troll junto a un Balrog con un hacha negra](trolls/1.jpg)
 
 > *"Tienen un troll de las cavernas."*
 >> \- Boromir, a la Comunidad en la tumba de Balin, en La Comunidad del Anillo (película)

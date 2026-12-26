@@ -1,4 +1,4 @@
-![](galadhrim/1.jpg)
+![Haldir e gli arcieri Galadhrim sulle mura del Fosso di Helm (film)](galadhrim/1.jpg)
 
 <53>I **Galadhrim** (S.: "Popolo degli Alberi") erano il popolo elfico di discendenza mista Nandorin, Avarin e Sindarin che viveva nella foresta di Lothlórien, governata in origine dai re Amdír e Amroth e in seguito da Galadriel e Celeborn.
 

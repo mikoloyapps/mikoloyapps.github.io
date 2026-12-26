@@ -1,4 +1,4 @@
-![](shadowfax/1.jpg)
+![Schattenfell trägt Gandalf und Pippin Minas Tirith entgegen](shadowfax/1.jpg)
 
 > *„Schimmert er nicht wie Silber und läuft so geschmeidig wie ein schneller Fluss?“*
 >> \- Gandalf zu Legolas nahe dem Fangorn-Wald, in „Die zwei Türme“

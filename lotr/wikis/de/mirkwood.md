@@ -1,4 +1,4 @@
-![](mirkwood/1.jpg)
+![Riesenspinnen lauern in ihren Netzen zwischen den Bäumen des Düsterwalds (Film)](mirkwood/1.jpg)
 
 > *„In diesem Teil der Welt gibt es keine sicheren Wege.“*
 >> \- Gandalf zu Bilbo am Rand des Waldes, im „Hobbit“

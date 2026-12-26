@@ -1,0 +1,135 @@
+{
+  "sentence": {
+    "en": "Argon, Fingolfin's youngest and tallest son, crossed the ice to Middle-earth and fell in his first battle there, after cutting his way to the Orc captain and killing him.",
+    "de": "Argon, Fingolfins jüngster und größter Sohn, kam über das Eis nach Mittelerde und fiel dort in seiner ersten Schlacht, nachdem er sich zum Orkhauptmann durchgeschlagen und ihn getötet hatte.",
+    "es": "Argon, el hijo menor y más alto de Fingolfin, cruzó los hielos hasta la Tierra Media y cayó allí en su primera batalla, tras abrirse paso hasta el capitán de los orcos y darle muerte.",
+    "fr": "Le plus jeune et le plus grand des fils de Fingolfin, Argon gagna la Terre du Milieu par les glaces et y périt dès son premier combat, après avoir percé jusqu'au capitaine orque et l'avoir tué.",
+    "it": "Argon, il figlio minore e più alto di Fingolfin, varcò i ghiacci fino alla Terra di Mezzo e vi cadde alla prima battaglia, dopo essersi fatto largo fino al capitano degli Orchi e averlo ucciso.",
+    "ja": "フィンゴルフィンの末子で、兄弟のうち最も背の高いアルゴンは、氷原を越えて中つ国に渡り、その地での初陣で敵中を斬り進んでオークの隊長を討ち取ったのち、倒れた。",
+    "ko": "핑골핀의 막내이자 가장 키가 큰 아들 아르곤은 얼음을 건너 가운데땅에 이르렀고, 그곳에서 치른 첫 전투에서 적진을 뚫고 오르크 대장을 죽인 뒤 전사했다.",
+    "pt": "Argon, o mais novo e mais alto dos filhos de Fingolfin, cruzou o gelo até a Terra-média e tombou em sua primeira batalha ali, depois de abrir caminho até o capitão dos orcs e matá-lo.",
+    "ru": "Аргон, младший и самый высокий из сыновей Финголфина, по льдам добрался до Средиземья и пал там в первом же бою, прорубившись к предводителю орков и сразив его.",
+    "tr": "Fingolfin'in en küçük ve en uzun boylu oğlu Argon, buzları aşıp Orta Dünya'ya geçti; oradaki ilk savaşında ork komutanına kadar yol açıp onu öldürdükten sonra can verdi.",
+    "zh": "阿尔巩是芬国昐最年幼也最高大的儿子，他越过坚冰来到中洲，在当地的首场战斗中杀开血路，击毙奥克首领，随后战死。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "wiki": "fingolfin"
+    },
+    {
+      "label": "mother",
+      "wiki": "anaire"
+    },
+    {
+      "label": "siblings",
+      "text": {
+        "en": "Fingon, Turgon and Aredhel",
+        "de": "Fingon, Turgon und Aredhel",
+        "es": "Fingon, Turgon y Aredhel",
+        "fr": "Fingon, Turgon et Aredhel",
+        "it": "Fingon, Turgon e Aredhel",
+        "ja": "フィンゴン、トゥアゴン、アレゼル",
+        "ko": "핑곤, 투르곤, 아레델",
+        "pt": "Fingon, Turgon e Aredhel",
+        "ru": "Фингон, Тургон и Арэдель",
+        "tr": "Fingon, Turgon ve Aredhel",
+        "zh": "芬巩、图尔巩与阿瑞蒂尔"
+      }
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "Slain in the Battle of the Lammoth",
+        "de": "Gefallen in der Schlacht von Lammoth",
+        "es": "Caído en la Batalla del Lammoth",
+        "fr": "Tué à la Bataille du Lammoth",
+        "it": "Caduto nella Battaglia del Lammoth",
+        "ja": "ランモスの合戦で討ち死に",
+        "ko": "람모스 전투에서 전사",
+        "pt": "Morto na Batalha de Lammoth",
+        "ru": "Пал в Битве при Ламмоте",
+        "tr": "Lammoth Savaşı'nda öldürüldü",
+        "zh": "于拉莫斯之战中阵亡"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Arakáno, \"High Commander\" in Quenya",
+        "de": "Arakáno, Quenya für „Oberbefehlshaber“",
+        "es": "Arakáno, «Alto Comandante» en quenya",
+        "fr": "Arakáno, « Haut Commandant » en quenya",
+        "it": "Arakáno, \"Comandante Supremo\" in Quenya",
+        "ja": "アラカーノ（クウェンヤで「最高司令官」）",
+        "ko": "아라카노(퀘냐로 ‘최고사령관’)",
+        "pt": "Arakáno, “Alto Comandante” em quenya",
+        "ru": "Аракано (кв. «Верховный командующий»)",
+        "tr": "Arakáno, Quenya dilinde \"Başkomutan\"",
+        "zh": "阿拉卡诺，昆雅语意为“最高统帅”"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Argon leaves Valinor with his father Fingolfin when the Ñoldor go into exile",
+        "de": "Argon verlässt Valinor mit seinem Vater Fingolfin, als die Noldor in die Verbannung gehen",
+        "es": "Argon abandona Valinor con su padre Fingolfin cuando los Noldor parten al exilio",
+        "fr": "Argon quitte Valinor avec son père Fingolfin quand les Noldor partent en exil",
+        "it": "Argon lascia Valinor con il padre Fingolfin quando i Noldor partono per l'esilio",
+        "ja": "ノルドールが流謫の身となり、アルゴンが父フィンゴルフィンとともにヴァリノールを去る",
+        "ko": "놀도르가 망명길에 오르자 아르곤이 아버지 핑골핀과 함께 발리노르를 떠난다",
+        "pt": "Argon deixa Valinor com o pai, Fingolfin, quando os Noldor partem para o exílio",
+        "ru": "Аргон покидает Валинор вместе с отцом Финголфином, когда нолдор уходят в изгнание",
+        "tr": "Noldor sürgüne çıkarken Argon, babası Fingolfin'le birlikte Valinor'dan ayrılır",
+        "zh": "诺多族踏上流亡之路，阿尔巩随父亲芬国昐离开维林诺"
+      }
+    },
+    {
+      "text": {
+        "en": "Argon follows Fingolfin across the Helcaraxë and sets foot on Middle-earth",
+        "de": "Argon folgt Fingolfin über die Helcaraxe und betritt den Boden Mittelerdes",
+        "es": "Argon sigue a Fingolfin a través del Helcaraxë y pisa la Tierra Media",
+        "fr": "Argon suit Fingolfin à travers l'Helcaraxë et pose le pied en Terre du Milieu",
+        "it": "Argon segue Fingolfin attraverso l'Helcaraxë e mette piede nella Terra di Mezzo",
+        "ja": "アルゴンがフィンゴルフィンに従ってヘルカラクセを渡り、中つ国の地を踏む",
+        "ko": "아르곤이 핑골핀을 따라 헬카락세를 건너 가운데땅에 발을 디딘다",
+        "pt": "Argon segue Fingolfin através da Helcaraxë e pisa na Terra-média",
+        "ru": "Аргон вслед за Финголфином переходит Хелкараксэ и ступает на землю Средиземья",
+        "tr": "Argon, Fingolfin'in ardından Helcaraxë'yi aşar ve Orta Dünya'ya ayak basar",
+        "zh": "阿尔巩跟随芬国昐越过赫尔卡拉克西，踏上中洲的土地"
+      }
+    },
+    {
+      "text": {
+        "en": "At the Battle of the Lammoth, Argon hews a path through the foes and kills the Orc captain",
+        "de": "In der Schlacht von Lammoth schlägt sich Argon eine Bahn durch die Feinde und tötet den Orkhauptmann",
+        "es": "En la Batalla del Lammoth, Argon se abre paso a tajos entre los enemigos y mata al capitán de los orcos",
+        "fr": "À la Bataille du Lammoth, Argon se taille un chemin parmi les ennemis et tue le capitaine des Orques",
+        "it": "Nella Battaglia del Lammoth Argon si apre un varco tra i nemici e uccide il capitano degli Orchi",
+        "ja": "ランモスの合戦でアルゴンが敵勢を斬り払って道を開き、オークの隊長を討ち取る",
+        "ko": "람모스 전투에서 아르곤이 적진을 베어 길을 열고 오르크 대장을 죽인다",
+        "pt": "Na Batalha de Lammoth, Argon abre caminho a golpes entre os inimigos e mata o capitão dos orcs",
+        "ru": "В Битве при Ламмоте Аргон прорубается сквозь ряды врагов и убивает предводителя орков",
+        "tr": "Argon, Lammoth Savaşı'nda düşmanları biçerek kendine yol açar ve ork komutanını öldürür",
+        "zh": "拉莫斯之战中，阿尔巩在敌阵中杀开一条路，击毙奥克首领"
+      }
+    },
+    {
+      "text": {
+        "en": "Orcs surround and slay Argon, but his deed dismays them and the Ñoldor drive them off",
+        "de": "Orks umringen und töten Argon, doch seine Tat entmutigt sie, und die Noldor schlagen sie in die Flucht",
+        "es": "Los orcos rodean y matan a Argon, pero su hazaña los amedrenta y los Noldor los ponen en fuga",
+        "fr": "Les Orques cernent et tuent Argon, mais son exploit les ébranle et les Noldor les repoussent",
+        "it": "Gli Orchi circondano e uccidono Argon, ma la sua impresa li sgomenta e i Noldor li mettono in fuga",
+        "ja": "アルゴンはオークに囲まれて討たれるが、その武勲に敵はひるみ、ノルドールがこれを撃退する",
+        "ko": "아르곤이 오르크에게 에워싸여 전사하나, 그 용맹에 적이 겁을 먹고 놀도르가 이들을 몰아낸다",
+        "pt": "Orcs cercam e matam Argon, mas seu feito os deixa consternados, e os Noldor os põem em fuga",
+        "ru": "Орки окружают и убивают Аргона, но его подвиг приводит их в смятение, и нолдор обращают их в бегство",
+        "tr": "Orklar Argon'u kuşatıp öldürür, ama bu yiğitlik gözlerini korkutur ve Noldor onları püskürtür",
+        "zh": "阿尔巩遭奥克围攻而死，但他的壮举令敌人胆寒，诺多族将其击退"
+      }
+    }
+  ]
+}

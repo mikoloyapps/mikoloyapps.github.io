@@ -1,4 +1,4 @@
-![](shelob/1.jpg)
+![Laracna se ergue atrás de Frodo junto aos rochedos de Cirith Ungol (filme)](shelob/1.jpg)
 
 > *"não servia a ninguém a não ser a si mesma, bebendo o sangue de elfos e homens"*
 >> \- O narrador, ao descrever Laracna, em As Duas Torres

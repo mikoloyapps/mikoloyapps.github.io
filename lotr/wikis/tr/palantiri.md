@@ -1,4 +1,4 @@
-![](pippin/5.jpg)
+![Saruman, içinde Sauron'un Gözü yanan palantírin üzerine elini uzatırken (film)](pippin/5.jpg)
 
 > *"Görü Taşları yalan söylemez..."*
 >> \- Gandalf, Kralın Dönüşü'nde Batı'nın Komutanlarına
@@ -49,7 +49,7 @@
 
 <53>Bir Taş uzak yerleri, ayrıca uzak geçmişten sahneleri gösterebilir. Duvarlar ve dağlar ona engel olmaz, ama karanlık olur, çünkü Taş baktığı yere kendi ışığını götürmez. Küçük Taşların altı üstü doğru gelecek biçimde yerleştirilmesi gerekir ve her yüzleri tek bir yöne bakar; bu yüzden doğuyu görmek isteyen kişi batı tarafına oturmalıdır. Güçlü bir irade tek bir ayrıntıyı yakına getirebilir, ama bu çaba insanı tüketir.
 
-![](saruman/1.jpg)
+![Saruman, Orthanc'ın tepesinde palantíri havaya kaldırıyor (film)](saruman/1.jpg)
 
 #### Saruman ve Orthanc'ın palantíri (film)
 
@@ -66,7 +66,7 @@
 
 <53>Üçüncü Çağ'ın 3019 yılında, 5 Mart günü, Saruman'ın uşağı Solucandil Taş'ı kuleden aşağı fırlattı. Taş hem Gandalf'ı hem Saruman'ı ıskaladı; Aragorn, Solucandil'in hangisinden daha çok nefret ettiğine karar verememiş olabileceğini düşündü. Taş'ı yerden Pippin aldı ve o andan sonra başka hiçbir şey düşünemez oldu. Dol Baran'ın eteğindeki kampta, Gandalf uyurken onu sıradan bir kaya parçasıyla değiştirdi, üzerine eğildi ve karşısında Sauron'u buldu. Kim olduğu sorulunca yalnızca bir hobbit olduğunu söyledi.
 
-![](pippin/1.jpg)
+![Pippin ve Merry, elf pelerinleriyle yan yana (film)](pippin/1.jpg)
 
 #### Merry ile Pippin, Pippin'in Taş'ı bulduğu Isengard'da (film)
 

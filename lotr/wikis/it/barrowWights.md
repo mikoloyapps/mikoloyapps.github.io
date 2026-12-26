@@ -1,4 +1,4 @@
-![](barrowWights/1.jpg)
+![Un tumulo con rune lucenti e una pallida luce verde sulla soglia](barrowWights/1.jpg)
 
 > *"Freddi siano mano e cuore e osso, e freddo sia il sonno sotto il sasso"*
 >> \- Lo Spettro dei Tumuli, mentre salmodia sugli Hobbit prigionieri ne La Compagnia dell'Anello

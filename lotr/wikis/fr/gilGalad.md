@@ -1,4 +1,4 @@
-![](gilGalad/1.jpg)
+![Le Haut Roi Gil-galad en robe dorée, avec sa lance Aeglos (série)](gilGalad/1.jpg)
 
 <53>**Gil-galad**, né Artanáro, était un Elfe noldorin, fils d'Orodreth. Il fut le dernier Haut Roi des Noldor en Terre du Milieu et porta de nombreux titres, notamment ceux de Haut Roi des Elfes de l'Ouest, Roi des Eldar, Roi du Lindon, Seigneur des Hauts Elfes et Seigneur d'Eriador.
 

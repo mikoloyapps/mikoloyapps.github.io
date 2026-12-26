@@ -1,0 +1,197 @@
+{
+  "sentence": {
+    "en": "Oropher, grandfather of Legolas, was a Sinda of Doriath who became king of the Silvan Elves of Greenwood and died charging Mordor without waiting for Gil-galad's order.",
+    "de": "Oropher, der Großvater von Legolas, war ein Sinda aus Doriath, wurde König der Waldelben des Grünwalds und fiel beim Sturm auf Mordor, weil er Gil-galads Befehl nicht abwartete.",
+    "es": "Oropher, abuelo de Legolas, fue un sinda de Doriath que llegó a ser rey de los Elfos Silvanos del Bosque Verde y murió al cargar contra Mordor sin esperar la orden de Gil-galad.",
+    "fr": "Grand-père de Legolas, Oropher, Sinda de Doriath devenu roi des Elfes Sylvains de Vert-Bois, mourut en se lançant à l'assaut du Mordor sans attendre l'ordre de Gil-galad.",
+    "it": "Nonno di Legolas e Sinda del Doriath, Oropher divenne re degli Elfi Silvani di Boscoverde e morì caricando Mordor senza attendere l'ordine di Gil-galad.",
+    "ja": "レゴラスの祖父オロフェアは、ドリアスのシンダから緑森のシルヴァン・エルフの王となり、ギル＝ガラドの命令を待たずにモルドールへ突撃して命を落とした。",
+    "ko": "레골라스의 할아버지 오로페르는 도리아스 출신의 신다로, 초록숲 숲요정의 왕이 되었으나 길갈라드의 명령을 기다리지 않고 모르도르로 돌격하다 전사했다.",
+    "pt": "Avô de Legolas, Oropher era um Sinda de Doriath que se tornou rei dos elfos silvestres da Floresta Verde e morreu ao investir contra Mordor sem esperar a ordem de Gil-galad.",
+    "ru": "Орофер, дед Леголаса, синда из Дориата, стал королём лесных эльфов Зеленолесья и погиб, бросившись на Мордор и не дождавшись приказа Гил-галада.",
+    "tr": "Legolas'ın büyükbabası Oropher, Yeşilorman'daki Silvan Elflerinin kralı olan Doriathlı bir Sinda'ydı; Gil-galad'ın emrini beklemeden Mordor'a hücum ederken can verdi.",
+    "zh": "欧洛斐尔是莱戈拉斯的祖父，这位来自多瑞亚斯的辛达精灵成了绿林西尔凡精灵的王，后来不等吉尔-加拉德下令便冲向魔多，战死沙场。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "King of the Silvan Elves of Greenwood",
+        "de": "König der Waldelben des Grünwalds",
+        "es": "Rey de los Elfos Silvanos: Bosque Verde",
+        "fr": "Roi des Elfes Sylvains de Vert-Bois",
+        "it": "Re degli Elfi Silvani di Boscoverde",
+        "ja": "緑森のシルヴァン・エルフの王",
+        "ko": "초록숲 숲요정의 왕",
+        "pt": "Rei dos elfos da Floresta Verde",
+        "ru": "Король лесных эльфов Зеленолесья",
+        "tr": "Yeşilorman Silvan Elflerinin Kralı",
+        "zh": "绿林西尔凡精灵之王"
+      },
+      "wiki": "silvanElves"
+    },
+    {
+      "label": "people",
+      "text": {
+        "en": "Sindar of Doriath",
+        "de": "Sindar aus Doriath",
+        "es": "Sindar de Doriath",
+        "fr": "Sindar de Doriath",
+        "it": "Sindar del Doriath",
+        "ja": "ドリアスのシンダール",
+        "ko": "도리아스의 신다르",
+        "pt": "Sindar de Doriath",
+        "ru": "Синдар Дориата",
+        "tr": "Doriathlı Sindar",
+        "zh": "多瑞亚斯的辛达族"
+      },
+      "wiki": "sindar"
+    },
+    {
+      "label": "son",
+      "wiki": "thranduil"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Amon Lanc, the later Dol Guldur",
+        "de": "Amon Lanc, das spätere Dol Guldur",
+        "es": "Amon Lanc, la posterior Dol Guldur",
+        "fr": "Amon Lanc, le futur Dol Guldur",
+        "it": "Amon Lanc, la futura Dol Guldur",
+        "ja": "アモン・ランク（後のドル・グルドゥア）",
+        "ko": "아몬 랑크(훗날의 돌 굴두르)",
+        "pt": "Amon Lanc, a futura Dol Guldur",
+        "ru": "Амон Ланк, позднее Дол Гулдур",
+        "tr": "Amon Lanc (sonraki Dol Guldur)",
+        "zh": "阿蒙蓝克，即后来的多古尔都"
+      },
+      "wiki": "dolGuldur"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Slain in the first assault upon Mordor",
+        "de": "Gefallen beim ersten Sturm auf Mordor",
+        "es": "Muerto en el primer asalto a Mordor",
+        "fr": "Tué au premier assaut contre le Mordor",
+        "it": "Ucciso nel primo assalto a Mordor",
+        "ja": "モルドールへの最初の攻撃で戦死",
+        "ko": "모르도르 첫 공격에서 전사",
+        "pt": "Morto no primeiro ataque a Mordor",
+        "ru": "Погиб при первом штурме Мордора",
+        "tr": "Mordor'a ilk hücumda öldürüldü",
+        "zh": "在对魔多的首轮进攻中阵亡"
+      },
+      "wiki": "warOfTheLastAlliance"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Oropher stays in Middle-earth after the War of Wrath and crosses the Blue Mountains",
+        "de": "Nach dem Krieg des Zorns bleibt Oropher in Mittelerde und überquert die Blauen Berge",
+        "es": "Oropher se queda en la Tierra Media tras la Guerra de la Cólera y cruza las Montañas Azules",
+        "fr": "Après la Guerre de la Colère, Oropher reste en Terre du Milieu et franchit les Montagnes Bleues",
+        "it": "Dopo la Guerra d'Ira Oropher resta nella Terra di Mezzo e valica i Monti Azzurri",
+        "ja": "オロフェアが怒りの戦いの後も中つ国にとどまり、青の山脈を越える",
+        "ko": "오로페르가 분노의 전쟁 이후 가운데땅에 남아 청색산맥을 넘는다",
+        "pt": "Oropher permanece na Terra-média após a Guerra da Ira e atravessa as Montanhas Azuis",
+        "ru": "После Войны Гнева Орофер остаётся в Средиземье и переходит Синие горы",
+        "tr": "Oropher, Gazap Savaşı'ndan sonra Orta Dünya'da kalır ve Mavi Dağlar'ı aşar",
+        "zh": "愤怒之战后，欧洛斐尔留在中洲，越过蓝色山脉"
+      }
+    },
+    {
+      "text": {
+        "en": "The Silvan Elves of Greenwood the Great take Oropher as their lord",
+        "de": "Die Waldelben des Großen Grünwalds nehmen Oropher als ihren Herrn an",
+        "es": "Los Elfos Silvanos del Gran Bosque Verde toman a Oropher por señor",
+        "fr": "Les Elfes Sylvains de Vert-Bois-le-Grand prennent Oropher pour seigneur",
+        "it": "Gli Elfi Silvani di Boscoverde il Grande accolgono Oropher come loro signore",
+        "ja": "緑森大森林のシルヴァン・エルフがオロフェアを主君に迎える",
+        "ko": "초록큰숲의 숲요정들이 오로페르를 군주로 받든다",
+        "pt": "Os elfos silvestres da Grande Floresta Verde aceitam Oropher como seu senhor",
+        "ru": "Лесные эльфы Великого Зеленолесья признают Орофера своим владыкой",
+        "tr": "Büyük Yeşilorman'ın Silvan Elfleri, Oropher'i efendileri olarak kabul eder",
+        "zh": "大绿林的西尔凡精灵奉欧洛斐尔为主君"
+      }
+    },
+    {
+      "text": {
+        "en": "Oropher leaves Amon Lanc and in three moves leads his people north to the Emyn Duir",
+        "de": "Oropher verlässt Amon Lanc und führt sein Volk in drei Etappen nordwärts zu den Emyn Duir",
+        "es": "Oropher deja Amon Lanc y, en tres traslados, conduce a su pueblo al norte, hasta las Emyn Duir",
+        "fr": "Oropher quitte Amon Lanc et, en trois étapes, conduit son peuple au nord jusqu'aux Emyn Duir",
+        "it": "Oropher lascia Amon Lanc e in tre spostamenti guida il suo popolo a nord, fino agli Emyn Duir",
+        "ja": "オロフェアがアモン・ランクを去り、三度の移動で民を北のエミン・ドゥイアへ導く",
+        "ko": "오로페르가 아몬 랑크를 떠나 세 차례에 걸쳐 백성을 이끌고 북쪽 에뮌 두이르로 옮겨 간다",
+        "pt": "Oropher deixa Amon Lanc e, em três migrações, conduz seu povo para o norte, até as Emyn Duir",
+        "ru": "Орофер покидает Амон Ланк и, трижды переселяясь, уводит свой народ на север, к Эмин Дуир",
+        "tr": "Oropher, Amon Lanc'tan ayrılır ve halkını üç göçle kuzeye, Emyn Duir'e götürür",
+        "zh": "欧洛斐尔离开阿蒙蓝克，先后三次迁徙，率族人北上至埃敏都伊尔"
+      }
+    },
+    {
+      "text": {
+        "en": "Oropher answers the summons of the Last Alliance but marches as an independent force",
+        "de": "Oropher folgt dem Ruf des Letzten Bündnisses, zieht aber mit einem eigenständigen Heer ins Feld",
+        "es": "Oropher acude a la llamada de la Última Alianza, pero marcha como fuerza independiente",
+        "fr": "Oropher répond à l'appel de la Dernière Alliance, mais fait marcher ses troupes en toute indépendance",
+        "it": "Oropher risponde all'appello dell'Ultima Alleanza, ma marcia con un esercito indipendente",
+        "ja": "オロフェアが最後の同盟の召集に応じるが、独立した軍勢として進軍する",
+        "ko": "오로페르가 최후의 동맹의 부름에 응하지만 독자적인 군대로 진군한다",
+        "pt": "Oropher atende ao chamado da Última Aliança, mas marcha como força independente",
+        "ru": "Орофер откликается на призыв Последнего союза, но ведёт своё войско независимо от других",
+        "tr": "Oropher, Son İttifak'ın çağrısına uyar ama bağımsız bir kuvvet olarak yürür",
+        "zh": "欧洛斐尔响应最后联盟的召集，但率军独立行动"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "Oropher fights at Dagorlad, where Amdír of Lórien is slain with more than half of his following",
+        "de": "Oropher kämpft bei Dagorlad, wo Amdír von Lórien mit mehr als der Hälfte seines Gefolges fällt",
+        "es": "Oropher combate en Dagorlad, donde Amdír de Lórien cae con más de la mitad de los suyos",
+        "fr": "Oropher combat à Dagorlad, où Amdír de Lórien est tué avec plus de la moitié des siens",
+        "it": "Oropher combatte a Dagorlad, dove Amdír di Lórien è ucciso con più di metà del suo seguito",
+        "ja": "オロフェアがダゴルラドで戦い、ロリアンのアムディーアは手勢の半数以上とともに討たれる",
+        "ko": "오로페르가 다고를라드에서 싸우고, 로리엔의 암디르는 그곳에서 절반이 넘는 병력과 함께 전사한다",
+        "pt": "Oropher luta em Dagorlad, onde Amdír de Lórien é morto com mais da metade de seus seguidores",
+        "ru": "Орофер сражается при Дагорладе, где гибнут Амдир из Лориэна и более половины его воинов",
+        "tr": "Oropher, Dagorlad'da savaşır; Lórienli Amdír, askerlerinin yarısından fazlasıyla birlikte orada ölür",
+        "zh": "欧洛斐尔在达戈拉德作战，罗瑞恩的阿姆迪尔与麾下过半部众在此役阵亡"
+      }
+    },
+    {
+      "text": {
+        "en": "Oropher charges the enemy in Mordor without Gil-galad's order and falls",
+        "de": "Oropher stürmt in Mordor ohne Gil-galads Befehl gegen den Feind an und fällt",
+        "es": "Oropher carga contra el enemigo en Mordor sin la orden de Gil-galad y cae",
+        "fr": "Au Mordor, Oropher charge l'ennemi sans l'ordre de Gil-galad et tombe au combat",
+        "it": "Oropher carica il nemico a Mordor senza l'ordine di Gil-galad e cade",
+        "ja": "オロフェアがギル＝ガラドの命令を待たずにモルドールで敵に突撃し、討ち死にする",
+        "ko": "오로페르가 길갈라드의 명령 없이 모르도르의 적진으로 돌격하다 전사한다",
+        "pt": "Em Mordor, Oropher investe contra o inimigo sem a ordem de Gil-galad e tomba",
+        "ru": "В Мордоре Орофер бросается на врага без приказа Гил-галада и гибнет",
+        "tr": "Oropher, Gil-galad'ın emrini beklemeden Mordor'da düşmana hücum eder ve can verir",
+        "zh": "欧洛斐尔未等吉尔-加拉德下令便在魔多冲击敌军，战死沙场"
+      }
+    },
+    {
+      "text": {
+        "en": "Thranduil leads the shattered remnants of his father's army home to the forest",
+        "de": "Thranduil führt die zerschlagenen Reste des väterlichen Heeres heim in den Wald",
+        "es": "Thranduil conduce de vuelta al bosque los restos del maltrecho ejército de su padre",
+        "fr": "Thranduil ramène dans la forêt les restes décimés de l'armée de son père",
+        "it": "Thranduil riconduce alla foresta i resti decimati dell'esercito paterno",
+        "ja": "スランドゥイルが打ち砕かれた父の軍の生き残りを率いて森へ帰る",
+        "ko": "스란두일이 아버지의 군대에서 살아남은 패잔병을 이끌고 숲으로 돌아간다",
+        "pt": "Thranduil conduz de volta à floresta o que restou do exército destroçado de seu pai",
+        "ru": "Трандуил уводит домой, в лес, остатки разбитого отцовского войска",
+        "tr": "Thranduil, babasının ordusundan geriye kalan perişan birlikleri ormandaki yurtlarına götürür",
+        "zh": "瑟兰杜伊率领父亲大军的残部返回森林家园"
+      }
+    }
+  ]
+}

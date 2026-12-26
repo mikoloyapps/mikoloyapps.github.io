@@ -1,4 +1,4 @@
-![](theShire/1.jpg)
+![La Colina de Hobbiton y Bolsón Cerrado, bajo el árbol de la cima (set de rodaje)](theShire/1.jpg)
 
 > *"Me gustaría salvar la Comarca, si pudiera"*
 >> \- Frodo a Gandalf en Bolsón Cerrado, en La Comunidad del Anillo

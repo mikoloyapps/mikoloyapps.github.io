@@ -1,4 +1,4 @@
-![](glorfindel/1.jpg)
+![Glorfindel se enfrenta a los Jinetes Negros en el Vado del Bruinen](glorfindel/1.jpg)
 
 > *"Glorfindel era alto y erguido; su cabello era de oro resplandeciente; su rostro, hermoso, joven, intrépido y lleno de alegría; sus ojos eran brillantes y penetrantes, y su voz, como la música; en su frente se asentaba la sabiduría, y en su mano había fuerza."* 
 >> \- La Comunidad del Anillo

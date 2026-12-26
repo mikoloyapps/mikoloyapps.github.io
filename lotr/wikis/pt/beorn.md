@@ -1,4 +1,4 @@
-![](beorn/1.jpg)
+![Os anões forçam a porta para fechá-la contra Beorn em forma de urso (filme)](beorn/1.jpg)
 
 > *"Ele é muito forte, e é um troca-peles."*
 >> \- Gandalf, a Bilbo, perto da Carrocha, em O Hobbit

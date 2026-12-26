@@ -1,4 +1,4 @@
-![](nienna/1.jpg)
+![Nienna, die Vala des Mitleids und der Trauer, in Tränen](nienna/1.jpg)
 
 <53>**Nienna** war eine Ainu, eine der Aratar und eine Vala, die für das Erbarmen und die Trauer verantwortlich war, die sich über Arda verbreiteten. Sie war die Schwester von Mandos und Irmo und hatte keinen Gatten. Ihr Part in der Musik der Ainur war von tiefer Traurigkeit erfüllt, und daraus gelangte der Kummer schon zu Anbeginn in die Welt. Sie herrschte über die Hallen Niennas, die am westlichen Rand Valinors lagen und auf das Meer hinausblickten.
 

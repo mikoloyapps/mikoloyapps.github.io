@@ -1,4 +1,4 @@
-![](morgoth/1.jpg)
+![Morgoth in armatura nera, con i tre Silmaril che splendono sulla corona](morgoth/1.jpg)
 
 > *"Moriranno senza speranza, maledicendo la vita e la morte."*
 >> \- Morgoth a Húrin, ne I figli di Húrin

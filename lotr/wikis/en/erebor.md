@@ -1,4 +1,4 @@
-![](erebor/1.jpg)
+![The Front Gate of Erebor between its giant statues (film)](erebor/1.jpg)
 
 > *"The mountain smoked beneath the moon; The dwarves, they heard the tramp of doom."*
 >> \- The Dwarves, singing to Bilbo in Bag End, in The Hobbit
@@ -73,7 +73,7 @@
 
 <53>Dáin came from the Iron Hills with more than five hundred warriors, and the first arrows were already flying when Goblins and wolves poured in from the north. Dwarves, Elves and Men turned together against them. Thorin burst out of the Gate and cut his way towards the Goblin leader Bolg, until spears brought him down; his nephews Fíli and Kíli died defending him. The Eagles and the shape-changer Beorn decided the day.
 
-![](battleOfFiveArmies/1.jpg)
+![Azog rallies his Orc army on the march to Erebor (film)](battleOfFiveArmies/1.jpg)
 
 #### Azog and his armies before the Mountain (film)
 
@@ -88,7 +88,7 @@
 # In the films
 ---
 
-![](thror/1.jpg)
+![King Thrór on his throne in Erebor (film)](thror/1.jpg)
 
 #### King Thrór on his throne (film)
 

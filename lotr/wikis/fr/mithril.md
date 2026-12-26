@@ -1,4 +1,4 @@
-![](mithril/1.jpg)
+![Elrond examine un morceau de mithril sous le regard du prince Durin (série)](mithril/1.jpg)
 
 > *« Le mithril ! Tout le monde le désirait. »*
 >> \- Gandalf, à la Communauté, dans la Moria, dans La Communauté de l'Anneau

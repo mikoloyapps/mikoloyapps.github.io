@@ -1,4 +1,4 @@
-![](fingon/1.jpg)
+![Fingon le Vaillant, un oiseau de proie sur sa main gantée](fingon/1.jpg)
 
 <53>**Fingon** le « Vaillant » était un Elfe noldorin, fils aîné de Fingolfin et frère aîné de Turgon, d'Aredhel et d'Argon.
 

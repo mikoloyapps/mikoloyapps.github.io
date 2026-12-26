@@ -1,0 +1,233 @@
+{
+  "sentence": {
+    "en": "Erebor, the Lonely Mountain, lost its Dwarves to a dragon in a single attack; 171 years later a hobbit slipped in by a secret door and helped them win it back.",
+    "de": "Erebor, der Einsame Berg, ging den Zwergen durch einen einzigen Drachenangriff verloren; 171 Jahre später schlich ein Hobbit durch eine Geheimtür hinein und half ihnen, den Berg zurückzugewinnen.",
+    "es": "Erebor, la Montaña Solitaria, les fue arrebatada a los Enanos por un dragón en un solo ataque; 171 años después, un hobbit se coló por una puerta secreta y los ayudó a recuperarla.",
+    "fr": "Erebor, la Montagne Solitaire, fut ravie aux Nains par un dragon en une seule attaque ; 171 ans plus tard, un Hobbit s'y glissa par une porte secrète et les aida à la reconquérir.",
+    "it": "Erebor, la Montagna Solitaria, fu strappata ai Nani da un drago in un solo attacco; 171 anni dopo uno Hobbit vi entrò da una porta segreta e li aiutò a riconquistarla.",
+    "ja": "はなれ山ことエレボールは、竜のただ一度の襲撃でドワーフの手から失われた。だが171年後、一人のホビットが秘密の扉から忍び込み、その奪還を助けることになる。",
+    "ko": "외로운 산 에레보르는 용의 습격 한 번에 난쟁이들을 잃었지만, 171년 뒤 한 호빗이 비밀 문으로 숨어들어 그들이 산을 되찾도록 도왔다.",
+    "pt": "Erebor, a Montanha Solitária, foi tomada aos anões por um dragão num único ataque; 171 anos depois, um hobbit entrou às escondidas por uma porta secreta e os ajudou a reconquistá-la.",
+    "ru": "Эребор, Одинокую гору, дракон отнял у гномов одним ударом, но 171 год спустя хоббит проскользнул туда через потайную дверь и помог им её вернуть.",
+    "tr": "Erebor, yani Yalnız Dağ, tek bir saldırıda cücelerin elinden çıkıp bir ejderhaya kaldı; 171 yıl sonra bir hobbit gizli bir kapıdan içeri süzüldü ve dağı geri almalarına yardım etti.",
+    "zh": "孤山埃瑞博在龙的一次突袭中陷落，矮人就此失去家园；171年后，一个霍比特人从密门潜入，帮助他们夺回了故土。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Alone in the lands east of Mirkwood",
+        "de": "Freistehend östlich des Düsterwalds",
+        "es": "Aislada, al este del Bosque Negro",
+        "fr": "Isolée à l'est de la Forêt Noire",
+        "it": "Isolata nelle terre a est di Bosco Atro",
+        "ja": "闇の森の東方にそびえる孤峰",
+        "ko": "어둠숲 동쪽 땅에 홀로 솟은 산",
+        "pt": "Isolada, a leste da Floresta das Trevas",
+        "ru": "Одиноко стоит к востоку от Лихолесья",
+        "tr": "Kuyutorman'ın doğusunda, tek başına",
+        "zh": "黑森林以东，孤峰独立"
+      },
+      "wiki": "mirkwood"
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Dwarves of Durin's Folk",
+        "de": "Zwerge aus Durins Volk",
+        "es": "Enanos del Pueblo de Durin",
+        "fr": "Nains du Peuple de Durin",
+        "it": "Nani del Popolo di Durin",
+        "ja": "ドゥリンの一族のドワーフ",
+        "ko": "두린 일족의 난쟁이",
+        "pt": "Anões do Povo de Durin",
+        "ru": "Гномы народа Дурина",
+        "tr": "Durin'in Halkı'ndan cüceler",
+        "zh": "都林一族的矮人"
+      },
+      "wiki": "dwarves"
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Thráin I, in TA 1999",
+        "de": "Thráin I., 1999 D. Z.",
+        "es": "Thráin I, en 1999 T. E.",
+        "fr": "Thráin Ier, en T.A. 1999",
+        "it": "Thráin I, nel 1999 T.E.",
+        "ja": "スライン一世（第三紀1999年）",
+        "ko": "스라인 1세, 제3시대 1999년",
+        "pt": "Thráin I, em 1999 T.E.",
+        "ru": "Траин I, в 1999 г. Т. Э.",
+        "tr": "I. Thráin, Ü.Ç. 1999",
+        "zh": "瑟莱因一世，第三纪元1999年"
+      }
+    },
+    {
+      "label": "fell",
+      "text": {
+        "en": "Taken by Smaug in TA 2770",
+        "de": "Eroberung durch Smaug, 2770 D. Z.",
+        "es": "Tomada por Smaug en 2770 T. E.",
+        "fr": "Prise par Smaug en T.A. 2770",
+        "it": "Presa da Smaug nel 2770 T.E.",
+        "ja": "第三紀2770年（スマウグによる占領）",
+        "ko": "제3시대 2770년 스마우그가 점령",
+        "pt": "Tomada por Smaug em 2770 T.E.",
+        "ru": "Захвачен Смаугом в 2770 г. Т. Э.",
+        "tr": "Smaug'un istilası, Ü.Ç. 2770",
+        "zh": "第三纪元2770年被斯毛格攻占"
+      },
+      "wiki": "smaug"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The Arkenstone and a dragon's hoard",
+        "de": "Der Arkenstein und ein Drachenhort",
+        "es": "Piedra del Arca y tesoro de un dragón",
+        "fr": "L'Arkenstone et le trésor d'un dragon",
+        "it": "L'Arkengemma e il tesoro di un drago",
+        "ja": "アーケン石と竜の財宝",
+        "ko": "아르켄스톤과 용의 보물 더미",
+        "pt": "A Pedra Arken e o tesouro de um dragão",
+        "ru": "Аркенстон и сокровища дракона",
+        "tr": "Arkentaşı ve bir ejderhanın hazinesi",
+        "zh": "阿肯宝石与龙的宝藏"
+      },
+      "wiki": "arkenstone"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 1999",
+      "text": {
+        "en": "Thráin I leads survivors from Moria to the Lonely Mountain and founds a kingdom there",
+        "de": "Thráin I. führt Überlebende aus Moria zum Einsamen Berg und gründet dort ein Königreich",
+        "es": "Thráin I conduce a supervivientes de Moria hasta la Montaña Solitaria y funda allí un reino",
+        "fr": "Thráin Ier conduit des survivants de la Moria à la Montagne Solitaire et y fonde un royaume",
+        "it": "Thráin I guida i superstiti di Moria alla Montagna Solitaria e vi fonda un regno",
+        "ja": "スライン一世がモリアの生き残りを率いてはなれ山に至り、王国を築く",
+        "ko": "스라인 1세가 모리아의 생존자들을 이끌고 외로운 산으로 가 왕국을 세운다",
+        "pt": "Thráin I conduz sobreviventes de Moria à Montanha Solitária e ali funda um reino",
+        "ru": "Траин I приводит уцелевших из Мории к Одинокой горе и основывает там королевство",
+        "tr": "I. Thráin, Moria'dan sağ kurtulanları Yalnız Dağ'a götürür ve orada bir krallık kurar",
+        "zh": "瑟莱因一世率领墨瑞亚的幸存者来到孤山，在此建立王国"
+      }
+    },
+    {
+      "when": "TA 2210",
+      "text": {
+        "en": "Thorin I leaves Erebor for the Grey Mountains, where most of his people are gathering",
+        "de": "Thorin I. verlässt Erebor und zieht ins Graue Gebirge, wo sich der Großteil seines Volkes sammelt",
+        "es": "Thorin I deja Erebor por las Montañas Grises, donde se está reuniendo la mayor parte de su pueblo",
+        "fr": "Thorin Ier quitte Erebor pour les Montagnes Grises, où se rassemble la majeure partie de son peuple",
+        "it": "Thorin I lascia Erebor per le Montagne Grigie, dove si sta radunando gran parte del suo popolo",
+        "ja": "トーリン一世がエレボールを去り、一族の大半が集まりつつある灰色山脈へ移る",
+        "ko": "소린 1세가 에레보르를 떠나 동족 대부분이 모여들고 있는 회색산맥으로 향한다",
+        "pt": "Thorin I troca Erebor pelas Montanhas Cinzentas, onde a maior parte de seu povo está se reunindo",
+        "ru": "Торин I покидает Эребор ради Серых гор, где собирается большая часть его народа",
+        "tr": "I. Thorin, Erebor'dan ayrılıp halkının büyük bölümünün toplanmakta olduğu Gri Dağlar'a gider",
+        "zh": "梭林一世离开埃瑞博，前往大部分族人正在聚集的灰色山脉"
+      }
+    },
+    {
+      "when": "TA 2590",
+      "text": {
+        "en": "Thrór brings the Arkenstone back to Erebor after a dragon kills his father Dáin I",
+        "de": "Thrór bringt den Arkenstein nach Erebor zurück, nachdem ein Drache seinen Vater Dáin I. getötet hat",
+        "es": "Thrór devuelve la Piedra del Arca a Erebor después de que un dragón mate a su padre, Dáin I",
+        "fr": "Un dragon ayant tué son père Dáin I, Thrór rapporte l'Arkenstone à Erebor",
+        "it": "Thrór riporta l'Arkengemma a Erebor dopo che un drago ha ucciso suo padre Dáin I",
+        "ja": "父ダイン一世を竜に殺されたスロールが、アーケン石をエレボールに持ち帰る",
+        "ko": "아버지 다인 1세가 용에게 죽자 스로르가 아르켄스톤을 가지고 에레보르로 돌아온다",
+        "pt": "Thrór leva a Pedra Arken de volta a Erebor depois que um dragão mata seu pai, Dáin I",
+        "ru": "Дракон убивает Даина I, и его сын Трор возвращает Аркенстон в Эребор",
+        "tr": "Babası I. Dáin'i bir ejderha öldürünce Thrór, Arkentaşı'nı Erebor'a geri getirir",
+        "zh": "父亲戴因一世被龙杀死后，瑟罗尔带着阿肯宝石重返埃瑞博"
+      }
+    },
+    {
+      "when": "TA 2770",
+      "text": {
+        "en": "Smaug descends on the Mountain, clears its halls and drives the surviving Dwarves into exile",
+        "de": "Smaug fällt über den Berg her, fegt die Hallen leer und treibt die überlebenden Zwerge in die Verbannung",
+        "es": "Smaug se abate sobre la Montaña, vacía sus salas y empuja al exilio a los enanos supervivientes",
+        "fr": "Smaug fond sur la Montagne, vide ses salles et contraint à l'exil les Nains survivants",
+        "it": "Smaug piomba sulla Montagna, ne svuota le aule e costringe all'esilio i Nani superstiti",
+        "ja": "スマウグがはなれ山に舞い降りて館を一掃し、生き残ったドワーフは流浪の身となる",
+        "ko": "스마우그가 산을 덮쳐 궁정을 휩쓸고, 살아남은 난쟁이들을 망명길로 내몬다",
+        "pt": "Smaug se abate sobre a Montanha, esvazia seus salões e força os anões sobreviventes ao exílio",
+        "ru": "Смауг обрушивается на Гору, опустошает её залы и обрекает уцелевших гномов на изгнание",
+        "tr": "Smaug Dağ'ın üzerine çöker, salonları boşaltır ve hayatta kalan cüceleri sürgüne yollar",
+        "zh": "斯毛格扑向孤山，扫荡各处厅堂，幸存的矮人被迫流亡"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo spots the bare patch on Smaug's breast, and Bard's black arrow strikes it over Lake-town",
+        "de": "Bilbo entdeckt die ungeschützte Stelle an Smaugs Brust, und Bards Schwarzer Pfeil trifft sie über Seestadt",
+        "es": "Bilbo ve el hueco en el pecho de Smaug, y allí se clava la flecha negra de Bardo sobre la Ciudad del Lago",
+        "fr": "Bilbon repère l'endroit nu au poitrail de Smaug ; la Flèche Noire de Bard l'y frappe au-dessus de Lacville",
+        "it": "Bilbo nota il punto scoperto sul petto di Smaug, e la Freccia Nera di Bard lo colpisce sopra Pontelagolungo",
+        "ja": "ビルボがスマウグの胸にむき出しの箇所を見つけ、湖の町の上空でバルドの黒い矢がそこを射抜く",
+        "ko": "빌보가 스마우그 가슴의 맨살을 알아채고, 호수마을 위에서 바르드의 검은 화살이 그곳을 맞힌다",
+        "pt": "Bilbo nota o ponto desprotegido no peito de Smaug, e a flecha negra de Bard o atinge sobre a Cidade do Lago",
+        "ru": "Бильбо замечает голое место на груди Смауга, и над Озёрным городом туда вонзается Чёрная стрела Барда",
+        "tr": "Bilbo, Smaug'un göğsündeki çıplak noktayı fark eder; Bard'ın Kara Ok'u Göl Kasabası üzerinde orayı bulur",
+        "zh": "比尔博发现斯毛格胸口有一处没有护甲，巴德的黑箭在长湖镇上空正中此处"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin is mortally wounded in the Battle of Five Armies, and Dáin becomes king",
+        "de": "Thorin wird in der Schlacht der Fünf Heere tödlich verwundet, und Dáin wird König",
+        "es": "Thorin cae herido de muerte en la Batalla de los Cinco Ejércitos y Dáin se convierte en rey",
+        "fr": "Thorin est mortellement blessé à la Bataille des Cinq Armées, et Dáin devient roi",
+        "it": "Thorin è ferito a morte nella Battaglia delle Cinque Armate e Dáin diventa re",
+        "ja": "五軍の合戦でトーリンが致命傷を負い、ダインが王となる",
+        "ko": "다섯 군대 전투에서 소린이 치명상을 입고 다인이 왕위에 오른다",
+        "pt": "Thorin é mortalmente ferido na Batalha dos Cinco Exércitos, e Dáin se torna rei",
+        "ru": "В Битве пяти воинств Торин смертельно ранен, и королём становится Даин",
+        "tr": "Thorin, Beş Ordunun Savaşı'nda ölümcül yara alır ve Dáin kral olur",
+        "zh": "梭林在五军之战中身受致命伤，戴因继位为王"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Dáin falls before the Gate defending the body of King Brand of Dale, but the Easterlings are driven off",
+        "de": "Vor dem Tor fällt Dáin im Kampf um den Leichnam König Brands von Thal, doch die Ostlinge werden vertrieben",
+        "es": "Dáin cae ante la Puerta defendiendo el cuerpo del rey Brand de Valle, pero los Orientales son rechazados",
+        "fr": "Dáin tombe devant la Porte en défendant le corps du roi Brand de Dale, mais les Orientaux sont repoussés",
+        "it": "Dáin cade davanti alla Porta difendendo il corpo di re Brand di Dale, ma gli Esterling sono respinti",
+        "ja": "ダインが谷間の国の王ブランドの亡骸を守って表門の前で討ち死にするが、東夷は撃退される",
+        "ko": "다인이 정문 앞에서 너른골 왕 브란드의 시신을 지키다 쓰러지지만, 동부인은 격퇴된다",
+        "pt": "Dáin tomba diante do Portão defendendo o corpo do Rei Brand de Valle, mas os orientais são rechaçados",
+        "ru": "Даин гибнет у Врат, защищая тело Бранда, короля Дейла, но вастаков удаётся отбросить",
+        "tr": "Dáin, Dale Kralı Brand'in naaşını savunurken Kapı'nın önünde can verir, ama Doğulular püskürtülür",
+        "zh": "戴因为守护河谷城国王布兰德的遗体，在大门前战死，但东夷终被击退"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "dwarves",
+      "occasion": {
+        "en": "sung to Bilbo in Bag End, the evening before the quest sets out",
+        "de": "für Bilbo in Beutelsend gesungen, am Abend vor dem Aufbruch zur Fahrt",
+        "es": "cantando ante Bilbo en Bolsón Cerrado, la noche antes de emprender la misión",
+        "fr": "chanté à Bilbon, à Cul-de-Sac, le soir précédant le départ pour la quête",
+        "it": "cantato a Bilbo a Casa Baggins, la sera prima dell'inizio della Cerca",
+        "ja": "遠征に発つ前夜、袋小路屋敷でビルボに聞かせた歌",
+        "ko": "원정을 떠나기 전날 저녁, 골목쟁이집에서 빌보에게 들려준 노래",
+        "pt": "cantado a Bilbo em Bolsão, na noite anterior à partida da expedição",
+        "ru": "в песне для Бильбо в Бэг-Энде, вечером накануне похода",
+        "tr": "Bilbo'ya şarkıyla, Çıkın Çıkmazı'nda, yola çıkılmadan önceki akşam",
+        "zh": "远征启程前夜，在袋底洞唱给比尔博听"
+      }
+    }
+  ]
+}

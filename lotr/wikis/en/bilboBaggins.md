@@ -1,4 +1,4 @@
-![](bilboBaggins/1.jpg)
+![Bilbo runs through Hobbiton with his contract to join the Dwarves (film)](bilboBaggins/1.jpg)
 
 > *"If more of us valued food and cheer and song above hoarded gold, it would be a merrier world."*
 >> \- Thorin, to (and about) Bilbo

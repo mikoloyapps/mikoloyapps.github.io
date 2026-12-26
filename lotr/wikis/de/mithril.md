@@ -1,4 +1,4 @@
-![](mithril/1.jpg)
+![Elrond untersucht ein Stück Mithril, Prinz Durin sieht ihm zu (Serie)](mithril/1.jpg)
 
 > *„Mithril! Alle Völker begehrten es.“*
 >> \- Gandalf zur Gemeinschaft in Moria, in „Die Gefährten“

@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![Los Uruk-hai suben con escalas al Muro del Bajo en el asalto nocturno (película)](battleOfTheHornburg/1.jpg)
 
 > *"Sin embargo, el amanecer es siempre una esperanza para los hombres."*
 >> \- Aragorn, a Gamling durante la batalla, en Las dos torres

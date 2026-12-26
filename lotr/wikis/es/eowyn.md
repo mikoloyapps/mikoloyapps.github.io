@@ -1,4 +1,4 @@
-![](eowyn/1.jpg)
+![Éowyn, sonriente, con una diadema dorada de flores en el pelo (película)](eowyn/1.jpg)
 
 > *"¡Es que no soy ningún hombre viviente! Lo que tus ojos ven es una mujer."*
 >> \- Éowyn, al Rey Brujo en los Campos del Pelennor, en El retorno del Rey

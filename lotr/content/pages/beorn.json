@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "Beorn talks to his ponies, keeps bees larger than hornets and turns into a huge black bear, the shape in which he decided the Battle of Five Armies.",
+    "de": "Beorn spricht mit seinen Ponys, hält Bienen, größer als Hornissen, und verwandelt sich in einen riesigen schwarzen Bären – in dieser Gestalt entschied er die Schlacht der Fünf Heere.",
+    "es": "Beorn habla con sus ponis, cría abejas más grandes que avispones y se transforma en un enorme oso negro, la forma con la que decidió la Batalla de los Cinco Ejércitos.",
+    "fr": "Beorn parle à ses poneys, élève des abeilles plus grosses que des frelons et se change en un énorme ours noir, forme sous laquelle il décida du sort de la Bataille des Cinq Armées.",
+    "it": "Beorn parla con i suoi pony, alleva api più grosse dei calabroni e si trasforma in un enorme orso nero, la forma in cui decise le sorti della Battaglia delle Cinque Armate.",
+    "ja": "ビヨルンは小馬と言葉を交わし、スズメバチより大きな蜂を飼い、巨大な黒熊に姿を変えるが、五軍の合戦の勝敗を決したのもその熊の姿であった。",
+    "ko": "베오른은 조랑말과 이야기하고 말벌보다 큰 벌을 치며, 거대한 검은 곰으로 변신해 다섯 군대 전투의 승패를 가른 인물이다.",
+    "pt": "Beorn conversa com seus pôneis, cria abelhas maiores que vespões e se transforma num enorme urso negro, forma em que decidiu a Batalha dos Cinco Exércitos.",
+    "ru": "Беорн беседует со своими пони, держит пчёл крупнее шершней и превращается в огромного чёрного медведя — в этом облике он и решил исход Битвы пяти воинств.",
+    "tr": "Beorn midillileriyle konuşur, eşekarılarından iri arılar besler ve dev bir kara ayıya dönüşür; Beş Ordunun Savaşı'nın kaderini de bu kılıkta belirlemiştir.",
+    "zh": "贝奥恩会跟自己的小马说话，养的蜜蜂比大黄蜂还大，更能化身为巨大的黑熊，正是以这副形貌，他决定了五军之战的胜负。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Man who can take the shape of a bear",
+        "de": "Mensch, der Bärengestalt annehmen kann",
+        "es": "Hombre capaz de convertirse en oso",
+        "fr": "Homme capable de se changer en ours",
+        "it": "Uomo capace di mutarsi in orso",
+        "ja": "熊に変身できる人間",
+        "ko": "곰으로 변신할 수 있는 인간",
+        "pt": "Homem que pode assumir a forma de urso",
+        "ru": "Человек, умеющий превращаться в медведя",
+        "tr": "Ayı kılığına girebilen insan",
+        "zh": "能化身为熊的人类"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Wooden hall east of the Anduin",
+        "de": "Hölzerne Halle östlich des Anduin",
+        "es": "Casa de madera al este del Anduin",
+        "fr": "Maison de bois à l'est de l'Anduin",
+        "it": "Grande casa di legno a est dell'Anduin",
+        "ja": "アンドゥインの東にある木造の館",
+        "ko": "안두인강 동쪽의 목조 저택",
+        "pt": "Salão de madeira a leste do Anduin",
+        "ru": "Деревянный чертог к востоку от Андуина",
+        "tr": "Anduin'in doğusunda ahşap bir konak",
+        "zh": "安都因河以东的木造大厅"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Killing Bolg, the Goblin commander",
+        "de": "Tötung Bolgs, des Anführers der Orks",
+        "es": "Matar a Bolg, el jefe de los trasgos",
+        "fr": "Avoir tué Bolg, le chef des Gobelins",
+        "it": "Aver ucciso Bolg, il capo dei Goblin",
+        "ja": "ゴブリンの大将ボルグを討ったこと",
+        "ko": "고블린 대장 볼그를 죽임",
+        "pt": "Matar Bolg, o comandante dos goblins",
+        "ru": "Убил Болга, предводителя гоблинов",
+        "tr": "Goblin komutanı Bolg'u öldürmesi",
+        "zh": "杀死半兽人统帅博尔格"
+      },
+      "wiki": "battleOfFiveArmies"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Chieftain of the Beornings",
+        "de": "Häuptling der Beorninger",
+        "es": "Jefe de los Beórnidas",
+        "fr": "Chef des Beornides",
+        "it": "Capo dei Beorniani",
+        "ja": "ビヨルン一党の長",
+        "ko": "베오른족의 족장",
+        "pt": "Chefe dos beornings",
+        "ru": "Вождь беорнингов",
+        "tr": "Beorninglerin Reisi",
+        "zh": "贝奥恩族人的首领"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Mikael Persbrandt",
+        "de": "Mikael Persbrandt",
+        "es": "Mikael Persbrandt",
+        "fr": "Mikael Persbrandt",
+        "it": "Mikael Persbrandt",
+        "ja": "ミカエル・パーシュブラント",
+        "ko": "미카엘 페르스브란트",
+        "pt": "Mikael Persbrandt",
+        "ru": "Микаэль Персбрандт",
+        "tr": "Mikael Persbrandt",
+        "zh": "米卡埃尔·佩斯布兰特"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Beorn takes in Bilbo, Gandalf and thirteen Dwarves after their escape from the Goblins",
+        "de": "Beorn nimmt Bilbo, Gandalf und dreizehn Zwerge nach ihrer Flucht vor den Orks bei sich auf",
+        "es": "Beorn acoge a Bilbo, a Gandalf y a trece enanos tras su huida de los trasgos",
+        "fr": "Beorn accueille Bilbon, Gandalf et treize Nains qui viennent d'échapper aux Gobelins",
+        "it": "Beorn accoglie Bilbo, Gandalf e tredici Nani dopo la loro fuga dai Goblin",
+        "ja": "ビヨルンは、ゴブリンから逃れてきたビルボ、ガンダルフと十三人のドワーフを館に迎え入れる",
+        "ko": "베오른이 고블린에게서 도망친 빌보와 간달프, 열세 난쟁이를 집에 맞아들인다",
+        "pt": "Beorn acolhe Bilbo, Gandalf e treze anões depois que eles escapam dos goblins",
+        "ru": "Беорн даёт приют Бильбо, Гэндальфу и тринадцати гномам, спасшимся от гоблинов",
+        "tr": "Beorn, goblinlerden kaçan Bilbo'yu, Gandalf'ı ve on üç cüceyi evinde ağırlar",
+        "zh": "贝奥恩收留从半兽人手中逃脱的比尔博、甘道夫和十三个矮人"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Beorn catches a Warg and a Goblin and learns that the Dwarves' story is true",
+        "de": "Beorn fängt einen Warg und einen Ork und erfährt, dass die Geschichte der Zwerge wahr ist",
+        "es": "Beorn captura a un huargo y a un trasgo y comprueba que la historia de los enanos es cierta",
+        "fr": "Beorn capture un Warg et un Gobelin et apprend que l'histoire des Nains est vraie",
+        "it": "Beorn cattura un Mannaro e un Goblin e scopre che la storia dei Nani è vera",
+        "ja": "ビヨルンはワーグとゴブリンを捕らえ、ドワーフの話が真実だと知る",
+        "ko": "베오른이 와르그와 고블린을 하나씩 붙잡아 난쟁이들의 이야기가 사실임을 알아낸다",
+        "pt": "Beorn captura um warg e um goblin e descobre que a história dos anões é verdadeira",
+        "ru": "Беорн ловит варга и гоблина и узнаёт, что гномы рассказали правду",
+        "tr": "Beorn bir warg ile bir goblin yakalar ve cücelerin anlattıklarının doğru olduğunu öğrenir",
+        "zh": "贝奥恩抓住一头座狼和一个半兽人，得知矮人所言属实"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Beorn lends the Company his ponies and warns them never to leave the path in Mirkwood",
+        "de": "Beorn leiht der Gemeinschaft seine Ponys und warnt sie davor, im Düsterwald je den Pfad zu verlassen",
+        "es": "Beorn presta sus ponis a la Compañía y le advierte que no abandone nunca el sendero del Bosque Negro",
+        "fr": "Beorn prête ses poneys à la Compagnie et l'avertit de ne jamais quitter le sentier dans la Forêt Noire",
+        "it": "Beorn presta i suoi pony alla Compagnia e la ammonisce a non lasciare mai il sentiero nel Bosco Atro",
+        "ja": "ビヨルンは一行に小馬を貸し、闇の森では決して道を外れるなと戒める",
+        "ko": "베오른이 원정대에 조랑말을 빌려주며 어둠숲에서 절대 길을 벗어나지 말라고 경고한다",
+        "pt": "Beorn empresta seus pôneis à Comitiva e a adverte a nunca sair da trilha na Floresta das Trevas",
+        "ru": "Беорн одалживает Отряду своих пони и предостерегает: в Лихолесье нельзя сходить с тропы",
+        "tr": "Beorn, Grup'a midillilerini ödünç verir ve Kuyutorman'da yoldan asla ayrılmamaları için onları uyarır",
+        "zh": "贝奥恩把小马借给远征队，并告诫他们在黑森林中绝不可离开小路"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Beorn carries the wounded Thorin out of the Battle of Five Armies",
+        "de": "Beorn trägt den verwundeten Thorin aus der Schlacht der Fünf Heere",
+        "es": "Beorn saca a Thorin, herido, de la Batalla de los Cinco Ejércitos",
+        "fr": "Beorn emporte Thorin, blessé, hors de la Bataille des Cinq Armées",
+        "it": "Beorn porta Thorin ferito via dalla Battaglia delle Cinque Armate",
+        "ja": "ビヨルンは傷ついたトーリンを五軍の合戦の戦場から運び出す",
+        "ko": "베오른이 다친 소린을 다섯 군대 전투의 싸움터 밖으로 옮긴다",
+        "pt": "Beorn carrega Thorin, ferido, para fora da Batalha dos Cinco Exércitos",
+        "ru": "Беорн выносит раненого Торина с поля Битвы пяти воинств",
+        "tr": "Beorn, yaralı Thorin'i Beş Ordunun Savaşı'ndan taşıyıp çıkarır",
+        "zh": "贝奥恩将受伤的梭林抱离五军之战的战场"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Beorn crushes Bolg, and the leaderless Goblins lose heart and run",
+        "de": "Beorn zermalmt Bolg, und die führerlosen Orks verlieren den Mut und fliehen",
+        "es": "Beorn aplasta a Bolg, y los trasgos, sin jefe, se desaniman y huyen",
+        "fr": "Beorn écrase Bolg, et les Gobelins, privés de chef, perdent courage et s'enfuient",
+        "it": "Beorn schiaccia Bolg, e i Goblin, rimasti senza capo, si perdono d'animo e fuggono",
+        "ja": "ビヨルンがボルグを押しつぶし、大将を失ったゴブリンは戦意をなくして逃げ出す",
+        "ko": "베오른이 볼그를 짓이기자 우두머리를 잃은 고블린들이 사기가 꺾여 달아난다",
+        "pt": "Beorn esmaga Bolg, e os goblins, sem líder, perdem o ânimo e fogem",
+        "ru": "Беорн сокрушает Болга, и гоблины, лишившись вожака, падают духом и бегут",
+        "tr": "Beorn Bolg'u ezer; başsız kalan goblinler yılgınlığa kapılıp kaçar",
+        "zh": "贝奥恩碾死博尔格，半兽人群龙无首，丧胆奔逃"
+      }
+    },
+    {
+      "text": {
+        "en": "Beorn rules a broad country beside the Anduin, and its people become the Beornings",
+        "de": "Beorn herrscht über ein weites Land am Anduin, und dessen Bewohner werden zu den Beorningern",
+        "es": "Beorn gobierna una extensa región junto al Anduin, y sus gentes pasan a ser los Beórnidas",
+        "fr": "Beorn règne sur un vaste pays au bord de l'Anduin, et son peuple devient celui des Beornides",
+        "it": "Beorn governa un vasto territorio lungo l'Anduin, e la sua gente prende il nome di Beorniani",
+        "ja": "ビヨルンはアンドゥインのほとりの広い土地を治め、その民がビヨルン一党となる",
+        "ko": "베오른이 안두인강 가의 넓은 땅을 다스리고, 그곳 사람들은 베오른족이 된다",
+        "pt": "Beorn governa uma vasta região às margens do Anduin, e seus habitantes se tornam os beornings",
+        "ru": "Беорн правит обширным краем у Андуина, а его жители становятся беорнингами",
+        "tr": "Beorn, Anduin kıyısında geniş bir ülkeye hükmeder; ülkenin halkı Beorningler olur",
+        "zh": "贝奥恩统治安都因河畔的广阔土地，当地居民成为贝奥恩族人"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Glóin tells Frodo at Rivendell that Beorn's son Grimbeorn now leads the Beornings",
+        "de": "Glóin erzählt Frodo in Bruchtal, dass nun Beorns Sohn Grimbeorn die Beorninger anführt",
+        "es": "Glóin cuenta a Frodo en Rivendel que Grimbeorn, hijo de Beorn, encabeza ahora a los Beórnidas",
+        "fr": "À Fondcombe, Glóin apprend à Frodon que Grimbeorn, fils de Beorn, est désormais à la tête des Beornides",
+        "it": "A Gran Burrone Glóin racconta a Frodo che a guidare i Beorniani è ora Grimbeorn, figlio di Beorn",
+        "ja": "グローインは裂け谷で、ビヨルンの息子グリムビヨルンが今やビヨルン一党を率いているとフロドに語る",
+        "ko": "글로인이 깊은골에서 프로도에게 베오른의 아들 그림베오른이 이제 베오른족을 이끈다고 전한다",
+        "pt": "Em Valfenda, Glóin conta a Frodo que Grimbeorn, filho de Beorn, agora lidera os beornings",
+        "ru": "Глоин рассказывает Фродо в Ривенделле, что беорнингов теперь возглавляет Гримбеорн, сын Беорна",
+        "tr": "Glóin, Ayrıkvadi'de Frodo'ya Beorninglerin başında artık Beorn'un oğlu Grimbeorn'un olduğunu anlatır",
+        "zh": "格罗因在幽谷告诉弗罗多，贝奥恩之子格里姆贝奥恩如今统领贝奥恩族人"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Bilbo near the Carrock, on the way to Beorn's house",
+        "de": "zu Bilbo nahe dem Carrock, auf dem Weg zu Beorns Haus",
+        "es": "a Bilbo, cerca de la Carroca, de camino a la casa de Beorn",
+        "fr": "à Bilbon, près du Carrock, en route vers la maison de Beorn",
+        "it": "a Bilbo presso la Carroccia, sulla strada per la casa di Beorn",
+        "ja": "カロックの近くで、ビヨルンの館へ向かう道中、ビルボに",
+        "ko": "베오른의 집으로 가는 길에 카르록 근처에서 빌보에게",
+        "pt": "a Bilbo, perto da Carrocha, a caminho da casa de Beorn",
+        "ru": "Бильбо, неподалёку от Каррока, по дороге к дому Беорна",
+        "tr": "Carrock yakınlarında Bilbo'ya, Beorn'un evine giderken",
+        "zh": "前往贝奥恩家途中，在卡尔岩附近对比尔博说"
+      }
+    }
+  ]
+}

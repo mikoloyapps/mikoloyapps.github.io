@@ -1,4 +1,4 @@
-![](rohan/1.jpg)
+![Reiter von Rohan rücken mit langen Speeren durch ein Gebirgstal vor](rohan/1.jpg)
 
 > *„Wo sind Reiter und Ross und das Horn, das weithin hallende?“*
 >> \- Aragorn zu seinen Gefährten vor Edoras, in „Die zwei Türme“
@@ -82,7 +82,7 @@
 # Die Rohirrim
 ---
 
-![](rohan/8.jpg)
+![Reiter mit langen Speeren und grünen Bannern auf der Ebene](rohan/8.jpg)
 
 #### Reiter mit langen Speeren und grünen Bannern auf den Ebenen
 
@@ -106,7 +106,7 @@
 # In den Filmen
 ---
 
-![](battleOfTheHornburg/1.jpg)
+![Uruk-hai erklimmen beim nächtlichen Angriff den Klammwall auf Leitern (Film)](battleOfTheHornburg/1.jpg)
 
 #### Die Hornburg und der Klammwall im Regen (Film)
 

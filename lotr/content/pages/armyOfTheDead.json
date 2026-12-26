@@ -1,0 +1,227 @@
+{
+  "sentence": {
+    "en": "The Dead Men of Dunharrow broke their oath to Isildur, and his curse kept them from rest for three thousand years, until his heir came to claim the debt.",
+    "de": "Die Toten von Dunharg brachen ihren Eid gegenüber Isildur, und sein Fluch ließ sie dreitausend Jahre lang nicht ruhen, bis sein Erbe kam, um die Schuld einzufordern.",
+    "es": "Los Hombres Muertos del Sagrario faltaron a su juramento a Isildur, y su maldición les negó el descanso durante tres mil años, hasta que el heredero de este acudió a reclamar la deuda.",
+    "fr": "Les Hommes Morts de Dunharrow trahirent leur serment à Isildur, et sa malédiction les priva de repos trois mille ans durant, jusqu'à ce que son héritier vienne réclamer la dette.",
+    "it": "Gli Uomini Morti di Dunclivo tradirono il giuramento fatto a Isildur, e la sua maledizione negò loro il riposo per tremila anni, finché il suo erede non venne a riscuotere il debito.",
+    "ja": "馬鍬砦（まぐわとりで）の死者はイシルドゥアへの誓いを破り、その呪いによって三千年のあいだ安らぎを得られずにいたが、ついに彼の世継ぎが誓いの負債を取り立てに現れた。",
+    "ko": "검산오름의 사자들은 이실두르에게 한 맹세를 어겨 저주를 받았고, 그의 후계자가 빚을 받으러 올 때까지 삼천 년 동안 안식을 얻지 못했다.",
+    "pt": "Os Homens Mortos do Templo da Colina quebraram o juramento feito a Isildur, cuja maldição lhes negou o descanso por três mil anos, até que o herdeiro dele veio cobrar a dívida.",
+    "ru": "Мёртвые из Дунхарроу нарушили клятву, данную Исилдуру, и его проклятие три тысячи лет не давало им покоя, пока взыскать долг не явился его наследник.",
+    "tr": "Dunharrow'un Ölü İnsanları Isildur'a ettikleri yemini bozdu; onun laneti de, vârisi gelip bu borcu isteyene dek üç bin yıl boyunca onlara huzur vermedi.",
+    "zh": "黑蛮祠的亡者背弃了对伊熙尔杜立下的誓言，在他的诅咒下三千年不得安息，直到他的继承人前来讨还这笔旧债。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Men of the White Mountains",
+        "de": "Menschen des Weißen Gebirges",
+        "es": "Hombres de las Montañas Blancas",
+        "fr": "Hommes des Montagnes Blanches",
+        "it": "Uomini delle Montagne Bianche",
+        "ja": "白の山脈の人間",
+        "ko": "백색산맥의 인간",
+        "pt": "Homens das Montanhas Brancas",
+        "ru": "Люди Белых гор",
+        "tr": "Ak Dağlar'ın insanları",
+        "zh": "白色山脉的人类"
+      }
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Beneath the Dwimorberg, by Harrowdale",
+        "de": "Unter dem Dwimorberg, beim Hargtal",
+        "es": "Bajo el Dwimorberg, en el Valle Sagrado",
+        "fr": "Sous le Dwimorberg, près de Harrowdale",
+        "it": "Sotto il Dwimorberg, presso Clivovalle",
+        "ja": "馬鍬谷に近いドウィモルベルグの地下",
+        "ko": "검산골 옆 드위모르베르그 아래",
+        "pt": "Sob o Dwimorberg, junto ao Vale Harg",
+        "ru": "Под Двиморбергом, близ Харроудейла",
+        "tr": "Harrowdale yakını, Dwimorberg'in altı",
+        "zh": "德维莫伯格山下，祠边谷旁"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Taking the Corsair fleet at Pelargir",
+        "de": "Kaperung der Korsarenflotte bei Pelargir",
+        "es": "Tomar la flota corsaria en Pelargir",
+        "fr": "Prise de la flotte corsaire à Pelargir",
+        "it": "Aver preso la flotta corsara a Pelargir",
+        "ja": "ペラルギアでの海賊船団の奪取",
+        "ko": "펠라르기르에서 해적 함대를 빼앗음",
+        "pt": "Tomar a frota dos corsários em Pelargir",
+        "ru": "Захват флота корсаров в Пеларгире",
+        "tr": "Pelargir'deki Korsan filosunu alması",
+        "zh": "在佩拉基尔夺取海盗舰队"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Released from the curse by Aragorn",
+        "de": "Von Aragorn vom Fluch erlöst",
+        "es": "Libres de la maldición gracias a Aragorn",
+        "fr": "Délivrés de la malédiction par Aragorn",
+        "it": "Sciolti dalla maledizione da Aragorn",
+        "ja": "アラゴルンにより呪いから解放",
+        "ko": "아라고른이 저주에서 풀어 줌",
+        "pt": "Libertado da maldição por Aragorn",
+        "ru": "Освобождены от проклятия Арагорном",
+        "tr": "Aragorn tarafından lanetten kurtarıldı",
+        "zh": "由阿拉贡解除诅咒，得到解脱"
+      },
+      "wiki": "aragorn"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Grey Host, Shadow Host, Oathbreakers",
+        "de": "Graues Heer, Schattenheer, Eidbrecher",
+        "es": "Hueste Gris o de las Sombras, Perjuros",
+        "fr": "Armée Grise, Armée des Ombres, Parjures",
+        "it": "Grigia Schiera o delle Ombre, Spergiuri",
+        "ja": "灰色の軍勢、影の軍勢、誓言破り",
+        "ko": "회색군대, 그림자군대, 맹세파기자",
+        "pt": "Exército Cinzento/das Sombras, Perjuros",
+        "ru": "Серое Воинство, Воинство Теней",
+        "tr": "Gri Ordu, Gölge Ordusu, Yeminbozanlar",
+        "zh": "灰色大军、幽影大军、背誓者"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The King of the Mountains swears allegiance to Isildur on the black stone of Erech",
+        "de": "Der König der Berge schwört Isildur auf dem Schwarzen Stein von Erech die Treue",
+        "es": "El Rey de las Montañas jura lealtad a Isildur sobre la piedra negra de Erech",
+        "fr": "Le Roi des Montagnes jure allégeance à Isildur sur la Pierre Noire d'Erech",
+        "it": "Il Re delle Montagne giura fedeltà a Isildur sulla Pietra Nera di Erech",
+        "ja": "山々の王がエレヒの黒い石の上でイシルドゥアに忠誠を誓う",
+        "ko": "산맥의 왕이 에레크의 검은 돌 위에서 이실두르에게 충성을 맹세한다",
+        "pt": "O Rei das Montanhas jura lealdade a Isildur sobre a Pedra Negra de Erech",
+        "ru": "Король гор присягает на верность Исилдуру на Чёрном Камне Эреха",
+        "tr": "Dağların Kralı, Erech'teki Kara Taş'ın üzerinde Isildur'a bağlılık yemini eder",
+        "zh": "山中之王在埃瑞赫的黑石上向伊熙尔杜宣誓效忠"
+      }
+    },
+    {
+      "text": {
+        "en": "Isildur curses the mountain people to find no rest after they refuse his call to war",
+        "de": "Das Bergvolk verweigert Isildur die Heerfolge, und er verflucht es, niemals Ruhe zu finden",
+        "es": "Isildur condena al pueblo de las montañas a no hallar descanso cuando este desoye su llamada a la guerra",
+        "fr": "Isildur maudit le peuple des montagnes, qui refuse son appel à la guerre, et le prive de tout repos",
+        "it": "Isildur maledice il popolo delle montagne, che rifiuta la chiamata alle armi: non avrà riposo",
+        "ja": "戦への召集を拒んだ山の民に、イシルドゥアが安らぎを得られぬ呪いをかける",
+        "ko": "이실두르가 참전 요구를 거부한 산사람들에게 안식을 얻지 못하리라는 저주를 내린다",
+        "pt": "Isildur amaldiçoa o povo das montanhas, que recusou seu chamado à guerra, a jamais encontrar descanso",
+        "ru": "Исилдур проклинает горцев, не откликнувшихся на его призыв к войне: им не будет покоя",
+        "tr": "Isildur, savaş çağrısını reddeden dağ halkını asla huzur bulamasınlar diye lanetler",
+        "zh": "山中之民拒绝应召出战，伊熙尔杜诅咒他们不得安息"
+      }
+    },
+    {
+      "text": {
+        "en": "Malbeth the seer foretells that an heir from the North will rouse the oathbreakers at Erech",
+        "de": "Malbeth der Seher weissagt, dass ein Erbe aus dem Norden die Eidbrecher in Erech wecken wird",
+        "es": "Malbeth el Vidente predice que un heredero venido del Norte convocará a los perjuros en Erech",
+        "fr": "Malbeth le Voyant prédit qu'un héritier venu du Nord réveillera les parjures à Erech",
+        "it": "Malbeth il Veggente predice che un erede venuto dal Nord ridesterà gli spergiuri a Erech",
+        "ja": "予見者マルベスが、北方から来る世継ぎがエレヒで誓言破りを呼び起こすと予言する",
+        "ko": "예언자 말베스가 북부에서 온 후계자가 에레크에서 맹세파기자들을 깨우리라고 예언한다",
+        "pt": "Malbeth, o Vidente, prediz que um herdeiro vindo do Norte despertará os perjuros em Erech",
+        "ru": "Малбет Провидец предрекает, что наследник с Севера поднимет клятвопреступников у Эреха",
+        "tr": "Kâhin Malbeth, Kuzey'den gelecek bir vârisin yeminbozanları Erech'te uyandıracağını önceden bildirir",
+        "zh": "先知玛尔贝斯预言，一位来自北方的继承人将在埃瑞赫唤起背誓者"
+      }
+    },
+    {
+      "when": "TA 2570",
+      "text": {
+        "en": "Baldor of Rohan enters the Paths of the Dead to keep a vow and never comes home",
+        "de": "Baldor von Rohan betritt, um ein Gelübde zu erfüllen, die Pfade der Toten und kehrt nie heim",
+        "es": "Baldor de Rohan entra en los Senderos de los Muertos para cumplir un voto y nunca regresa",
+        "fr": "Baldor de Rohan s'engage sur les Chemins des Morts pour tenir un vœu et ne revient jamais",
+        "it": "Baldor di Rohan entra nei Sentieri dei Morti per tener fede a un voto e non fa più ritorno",
+        "ja": "ローハンのバルドールが誓いを果たすため死者の道に入り、二度と帰らない",
+        "ko": "로한의 발도르가 맹세를 지키려고 사자의 길에 들어가 영영 돌아오지 않는다",
+        "pt": "Baldor de Rohan entra nas Sendas dos Mortos para cumprir um voto e nunca mais volta para casa",
+        "ru": "Балдор из Рохана, верный обету, вступает на Тропу Мёртвых и не возвращается домой",
+        "tr": "Rohanlı Baldor, bir yeminini tutmak için Ölülerin Yolları'na girer ve bir daha evine dönmez",
+        "zh": "洛汗的巴尔多为践行誓言踏入亡者之路，从此一去不返"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn leads the Grey Company through the Dark Door and summons the Dead to Erech",
+        "de": "Aragorn führt die Graue Schar durch die Dunkle Tür und ruft die Toten nach Erech",
+        "es": "Aragorn guía a la Compañía Gris por la Puerta Oscura y convoca a los Muertos en Erech",
+        "fr": "Aragorn mène la Compagnie Grise par la Porte Sombre et convoque les Morts à Erech",
+        "it": "Aragorn guida la Grigia Compagnia oltre la Porta Oscura e convoca i Morti a Erech",
+        "ja": "アラゴルンが灰色の一行を率いて暗黒の扉をくぐり、死者をエレヒに召集する",
+        "ko": "아라고른이 회색부대를 이끌고 어둠의 문을 지나 사자들을 에레크로 소집한다",
+        "pt": "Aragorn conduz a Companhia Cinzenta pela Porta Escura e convoca os Mortos a Erech",
+        "ru": "Арагорн проводит Серую Дружину через Тёмную дверь и созывает Мёртвых к Эреху",
+        "tr": "Aragorn, Gri Bölük'ü Karanlık Kapı'dan geçirir ve Ölüleri Erech'e çağırır",
+        "zh": "阿拉贡率领灰衣劲旅穿过黑暗之门，召唤亡者前往埃瑞赫"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Dead sweep over the black ships at Pelargir, and the Corsairs leap overboard in panic",
+        "de": "Die Toten fegen über die schwarzen Schiffe bei Pelargir, und die Korsaren springen in Panik über Bord",
+        "es": "Los Muertos invaden las naves negras en Pelargir, y los Corsarios saltan por la borda presas del pánico",
+        "fr": "Les Morts déferlent sur les navires noirs à Pelargir, et les Corsaires affolés se jettent à l'eau",
+        "it": "I Morti dilagano sulle navi nere a Pelargir, e i Corsari, in preda al panico, si gettano in acqua",
+        "ja": "死者がペラルギアの黒い船団に押し寄せ、海賊は恐慌をきたして船から身を投げる",
+        "ko": "사자들이 펠라르기르의 검은 배들을 휩쓸고 해적들은 겁에 질려 배 밖으로 뛰어내린다",
+        "pt": "Os Mortos varrem os navios negros em Pelargir, e os corsários, em pânico, se atiram na água",
+        "ru": "Мёртвые захлёстывают чёрные корабли у Пеларгира, и корсары в ужасе прыгают за борт",
+        "tr": "Ölüler Pelargir'deki kara gemilerin üzerinden sel gibi geçer, Korsanlar panik içinde suya atlar",
+        "zh": "亡者席卷佩拉基尔的黑船，海盗惊恐万状，纷纷跳船"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn releases the Dead, and their king breaks his spear, bows and vanishes with his host",
+        "de": "Aragorn entlässt die Toten; ihr König zerbricht seinen Speer, verneigt sich und verschwindet mit seinem Heer",
+        "es": "Aragorn libera a los Muertos; su rey quiebra la lanza, se inclina y se desvanece con su hueste",
+        "fr": "Aragorn libère les Morts ; leur roi brise sa lance, s'incline et disparaît avec son armée",
+        "it": "Aragorn libera i Morti, e il loro re spezza la lancia, s'inchina e svanisce con la sua schiera",
+        "ja": "アラゴルンが死者を解き放ち、死者の王は槍を折って一礼し、軍勢とともに消え去る",
+        "ko": "아라고른이 사자들을 풀어 주자 그들의 왕이 창을 꺾고 절한 뒤 군대와 함께 사라진다",
+        "pt": "Aragorn liberta os Mortos, e o rei deles quebra a lança, faz uma reverência e desaparece com seu exército",
+        "ru": "Арагорн отпускает Мёртвых, и их король ломает копьё, кланяется и исчезает вместе с войском",
+        "tr": "Aragorn Ölüleri azat eder; kralları mızrağını kırar, eğilerek selam verir ve ordusuyla birlikte yok olur",
+        "zh": "阿拉贡解除亡者的誓约，亡者之王折断长矛，躬身行礼，随即与大军一同消散"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gimli",
+      "occasion": {
+        "en": "to Merry and Pippin in the Houses of Healing, about the ride to Pelargir",
+        "de": "zu Merry und Pippin in den Häusern der Heilung, über den Ritt nach Pelargir",
+        "es": "a Merry y Pippin en las Casas de Curación, sobre la cabalgata a Pelargir",
+        "fr": "à Merry et Pippin, aux Maisons de Guérison, sur la chevauchée vers Pelargir",
+        "it": "a Merry e Pipino nelle Case di Guarigione, sulla cavalcata verso Pelargir",
+        "ja": "療病院でメリーとピピンに、ペラルギアへの騎行について",
+        "ko": "치유의 집에서 메리와 피핀에게, 펠라르기르로 달린 일을 두고",
+        "pt": "a Merry e Pippin, nas Casas de Cura, sobre a cavalgada até Pelargir",
+        "ru": "Мерри и Пиппину в Палатах Врачевания, о походе к Пеларгиру",
+        "tr": "Şifa Evleri'nde Merry ile Pippin'e, Pelargir yolculuğu hakkında",
+        "zh": "在诊疗院对梅里和皮平讲述奔赴佩拉基尔的经过"
+      }
+    }
+  ]
+}

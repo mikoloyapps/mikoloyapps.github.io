@@ -1,0 +1,137 @@
+{
+  "sentence": {
+    "en": "Galdor came to Rivendell on an errand for Círdan, and at the Council of Elrond he was the one who asked for proof that Frodo's ring was truly the One Ring.",
+    "de": "Galdor kam in Círdans Auftrag nach Bruchtal, und im Rat von Elrond war er es, der einen Beweis dafür verlangte, dass Frodos Ring wirklich der Eine Ring sei.",
+    "es": "Galdor llegó a Rivendel con un encargo de Círdan, y en el Concilio de Elrond fue él quien pidió pruebas de que el anillo de Frodo era en verdad el Anillo Único.",
+    "fr": "Venu à Fondcombe en mission pour Círdan, Galdor fut celui qui, au Conseil d'Elrond, demanda la preuve que l'anneau de Frodon était bien l'Anneau Unique.",
+    "it": "Galdor giunse a Gran Burrone con un incarico di Círdan, e al Consiglio di Elrond fu lui a chiedere la prova che l'anello di Frodo fosse davvero l'Unico Anello.",
+    "ja": "キーアダンの使いで裂け谷に来たガルドールこそ、エルロンドの会議で、フロドの指輪がまことに一つの指輪であるという証拠を求めた者である。",
+    "ko": "갈도르는 키르단의 심부름으로 깊은골에 왔다가, 엘론드의 회의에서 프로도의 반지가 정말 절대반지라는 증거를 요구한 인물이다.",
+    "pt": "Galdor foi a Valfenda em missão a mando de Círdan e, no Conselho de Elrond, foi ele quem pediu provas de que o anel de Frodo era mesmo o Um Anel.",
+    "ru": "Галдор прибыл в Ривенделл с поручением от Кирдана, и именно он на Совете Элронда попросил доказательств, что кольцо Фродо — действительно Кольцо Всевластья.",
+    "tr": "Círdan'ın verdiği bir görevle Ayrıkvadi'ye gelen Galdor, Elrond'un Divanı'nda Frodo'nun yüzüğünün gerçekten Tek Yüzük olduğuna dair kanıt isteyen kişiydi.",
+    "zh": "加尔多受奇尔丹差遣来到幽谷,在埃尔隆德的会议上,正是他要求证明弗罗多的戒指确实就是至尊戒。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Elf",
+        "de": "Elb",
+        "es": "Elfo",
+        "fr": "Elfe",
+        "it": "Elfo",
+        "ja": "エルフ",
+        "ko": "요정",
+        "pt": "Elfo",
+        "ru": "Эльф",
+        "tr": "Elf",
+        "zh": "精灵"
+      },
+      "wiki": "elves"
+    },
+    {
+      "label": "home",
+      "wiki": "greyHavens"
+    },
+    {
+      "label": "serves",
+      "text": {
+        "en": "Círdan the Shipwright",
+        "de": "Círdan der Schiffbauer",
+        "es": "Círdan el Carpintero de Barcos",
+        "fr": "Círdan le Charpentier de Navires",
+        "it": "Círdan il Carpentiere",
+        "ja": "船造りのキーアダン",
+        "ko": "조선공 키르단",
+        "pt": "Círdan, o Armador",
+        "ru": "Кирдан Корабел",
+        "tr": "Gemi Yapımcısı Círdan",
+        "zh": "造船者奇尔丹"
+      },
+      "wiki": "cirdan"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "His questions at the Council of Elrond",
+        "de": "Seine Fragen im Rat von Elrond",
+        "es": "Sus preguntas en el Concilio de Elrond",
+        "fr": "Ses questions au Conseil d'Elrond",
+        "it": "Le domande al Consiglio di Elrond",
+        "ja": "エルロンドの会議での問いかけ",
+        "ko": "엘론드의 회의에서 던진 질문들",
+        "pt": "Suas perguntas no Conselho de Elrond",
+        "ru": "Вопросы на Совете Элронда",
+        "tr": "Elrond'un Divanı'ndaki soruları",
+        "zh": "在埃尔隆德的会议上提出疑问"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Círdan sends Galdor from the Grey Havens to Rivendell on an errand",
+        "de": "Círdan schickt Galdor mit einem Auftrag von den Grauen Anfurten nach Bruchtal",
+        "es": "Círdan envía a Galdor desde los Puertos Grises a Rivendel con un encargo",
+        "fr": "Círdan envoie Galdor en mission des Havres Gris à Fondcombe",
+        "it": "Círdan manda Galdor dai Porti Grigi a Gran Burrone con un incarico",
+        "ja": "キーアダンがガルドールを使いに立て、灰色港から裂け谷へ送る",
+        "ko": "키르단이 갈도르에게 심부름을 맡겨 회색항구에서 깊은골로 보낸다",
+        "pt": "Círdan envia Galdor dos Portos Cinzentos a Valfenda em missão",
+        "ru": "Кирдан отправляет Галдора из Серых Гаваней в Ривенделл с поручением",
+        "tr": "Círdan, Galdor'u bir iş için Gri Limanlar'dan Ayrıkvadi'ye gönderir",
+        "zh": "奇尔丹派加尔多从灰港前往幽谷办事"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "At the Council of Elrond, Galdor asks for proof that Frodo bears the One Ring",
+        "de": "Im Rat von Elrond verlangt Galdor einen Beweis dafür, dass Frodo den Einen Ring trägt",
+        "es": "En el Concilio de Elrond, Galdor pide pruebas de que Frodo lleva el Anillo Único",
+        "fr": "Au Conseil d'Elrond, Galdor demande la preuve que Frodon porte bien l'Anneau Unique",
+        "it": "Al Consiglio di Elrond, Galdor chiede la prova che Frodo porti l'Unico Anello",
+        "ja": "エルロンドの会議で、ガルドールがフロドの持つ指輪が一つの指輪である証拠を求める",
+        "ko": "엘론드의 회의에서 갈도르가 프로도의 반지가 절대반지라는 증거를 요구한다",
+        "pt": "No Conselho de Elrond, Galdor pede provas de que Frodo porta o Um Anel",
+        "ru": "На Совете Элронда Галдор просит доказать, что у Фродо действительно Кольцо Всевластья",
+        "tr": "Galdor, Elrond'un Divanı'nda Frodo'nun taşıdığının Tek Yüzük olduğuna dair kanıt ister",
+        "zh": "加尔多在埃尔隆德的会议上要求证明弗罗多持有的正是至尊戒"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Galdor doubts that Tom Bombadil, Rivendell or even the Havens could keep the Ring safe",
+        "de": "Galdor bezweifelt, dass Tom Bombadil, Bruchtal oder selbst die Anfurten den Ring sicher verwahren könnten",
+        "es": "Galdor duda de que Tom Bombadil, Rivendel o incluso los Puertos puedan mantener a salvo el Anillo",
+        "fr": "Galdor doute que Tom Bombadil, Fondcombe ou même les Havres puissent garder l'Anneau en sûreté",
+        "it": "Galdor dubita che Tom Bombadil, Gran Burrone o persino i Porti possano tenere al sicuro l'Anello",
+        "ja": "トム・ボンバディルや裂け谷、灰色港でさえ指輪を守り切れるかどうか、ガルドールが疑問を呈する",
+        "ko": "갈도르가 톰 봄바딜이나 깊은골, 심지어 항구조차 반지를 지켜 낼 수 있을지 의심한다",
+        "pt": "Galdor duvida que Tom Bombadil, Valfenda ou mesmo os Portos possam manter o Anel a salvo",
+        "ru": "Галдор сомневается, что Кольцо смогут уберечь Том Бомбадил, Ривенделл или даже Гавани",
+        "tr": "Galdor; Tom Bombadil'in, Ayrıkvadi'nin, hatta Limanlar'ın bile Yüzük'ü koruyabileceğinden şüphe duyar",
+        "zh": "加尔多怀疑汤姆·邦巴迪尔、幽谷乃至灰港都无法保魔戒周全"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Galdor warns the Council that Sauron will closely watch the road west to the Sea",
+        "de": "Galdor warnt den Rat, dass Sauron die Straße nach Westen zum Meer scharf überwachen wird",
+        "es": "Galdor advierte al Concilio de que Sauron vigilará de cerca el camino que va al oeste, hacia el Mar",
+        "fr": "Galdor avertit le Conseil que Sauron surveillera de près la route de l'ouest, vers la Mer",
+        "it": "Galdor avverte il Consiglio che Sauron sorveglierà da vicino la strada che va a ovest, verso il Mare",
+        "ja": "ガルドールが会議の席で、大海へ向かう西への道はサウロンに厳しく見張られると警告する",
+        "ko": "갈도르가 바다로 가는 서쪽 길을 사우론이 철저히 감시할 것이라고 회의에서 경고한다",
+        "pt": "Galdor alerta o Conselho de que Sauron vigiará de perto a estrada para o oeste, rumo ao Mar",
+        "ru": "Галдор предупреждает Совет, что Саурон будет зорко следить за дорогой на запад, к Морю",
+        "tr": "Galdor, Sauron'un batıya, Deniz'e giden yolu yakından gözleyeceği konusunda Divan'ı uyarır",
+        "zh": "加尔多警告与会众人,索隆必会严密监视西去大海的道路"
+      }
+    }
+  ]
+}

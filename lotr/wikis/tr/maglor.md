@@ -1,4 +1,4 @@
-![](maglor/1.jpg)
+![Maglor, deniz kıyısında arp çalıp yitirdiği Silmaril'e ağıt yakarken](maglor/1.jpg)
 
 <53>**Maglor**, Fëanor ve Nerdanel'in ikinci oğluydu. Noldor'un en büyük şairi ve ozanıydı; annesinin yumuşak mizacından daha çok pay aldığı söylenirdi.
 

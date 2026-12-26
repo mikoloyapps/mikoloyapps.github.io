@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![İki gözcü kulesi arasında kapalı duran Kara Kapı, Mordor (film)](battleOfTheBlackGate/1.jpg)
 
 > *"Kendimizi yem yapmalıyız, çeneleri üzerimize kapanacak olsa bile."*
 >> \- Gandalf, Batı'nın Komutanları'na, Kralın Dönüşü'nde

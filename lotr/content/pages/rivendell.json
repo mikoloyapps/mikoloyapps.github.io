@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Rivendell began as a refuge in a losing war; more than four thousand years later, a hobbit offered there to carry the One Ring to Mordor.",
+    "de": "Bruchtal entstand als Zuflucht in einem Krieg, der verloren zu gehen drohte; mehr als viertausend Jahre später erbot sich dort ein Hobbit, den Einen Ring nach Mordor zu tragen.",
+    "es": "Rivendel nació como refugio en una guerra que se perdía; más de cuatro mil años después, un hobbit se ofreció allí a llevar el Anillo Único a Mordor.",
+    "fr": "Refuge né d'une guerre qui tournait au désastre, Fondcombe vit, plus de quatre mille ans plus tard, un Hobbit s'offrir à porter l'Anneau Unique en Mordor.",
+    "it": "Gran Burrone nacque come rifugio in una guerra che si stava perdendo; oltre quattromila anni dopo, fu lì che uno Hobbit si offrì di portare l'Unico Anello a Mordor.",
+    "ja": "裂け谷は、敗色濃い戦いのさなかに避難所として生まれ、それから四千年以上ののち、一人のホビットがこの地で、一つの指輪をモルドールへ運ぶと申し出た。",
+    "ko": "패색 짙은 전쟁의 피난처로 세워진 깊은골, 그로부터 4천 년도 더 지나 한 호빗이 이곳에서 절대반지를 모르도르로 가져가겠다고 나선다.",
+    "pt": "Valfenda nasceu como refúgio numa guerra que se perdia; mais de quatro mil anos depois, foi ali que um hobbit se ofereceu para levar o Um Anel a Mordor.",
+    "ru": "Ривенделл возник как убежище, когда война шла к поражению, а четыре с лишним тысячи лет спустя хоббит вызвался здесь отнести Кольцо Всевластья в Мордор.",
+    "tr": "Ayrıkvadi, kaybedilmekte olan bir savaşta sığınak olarak kuruldu; dört bin yılı aşkın bir süre sonra bir hobbit, Tek Yüzük'ü Mordor'a götürmeye orada talip oldu.",
+    "zh": "幽谷起初只是一场败局中的避难所；四千多年后，一个霍比特人在这里挺身而出，愿将至尊戒带往魔多。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "Eriador, close under the Misty Mountains",
+        "de": "Eriador, dicht am Nebelgebirge",
+        "es": "Eriador, al pie de las Montañas Nubladas",
+        "fr": "Eriador, au pied des Monts Brumeux",
+        "it": "Eriador, sotto le Montagne Nebbiose",
+        "ja": "エリアドール、霧ふり山脈のすぐ麓",
+        "ko": "에리아도르, 안개산맥 바로 아래",
+        "pt": "Eriador, ao pé das Montanhas Sombrias",
+        "ru": "Эриадор, у самых Мглистых гор",
+        "tr": "Eriador, Dumanlı Dağlar'ın hemen dibi",
+        "zh": "埃利阿多，紧靠迷雾山脉脚下"
+      }
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Elrond, its lord for over 4,000 years",
+        "de": "Elrond, über 4000 Jahre Herr des Tals",
+        "es": "Elrond, su señor por más de 4000 años",
+        "fr": "Elrond, qui y régna plus de 4 000 ans",
+        "it": "Elrond, suo signore per oltre 4000 anni",
+        "ja": "エルロンド（4000年以上にわたる主）",
+        "ko": "4천 년 넘게 다스린 영주 엘론드",
+        "pt": "Elrond, seu senhor por mais de 4000 anos",
+        "ru": "Элронд, правивший здесь более 4000 лет",
+        "tr": "Elrond, 4000 yılı aşkın süre efendisi",
+        "zh": "埃尔隆德，四千余年的幽谷之主"
+      },
+      "wiki": "elrond"
+    },
+    {
+      "label": "founded",
+      "when": "SA 1697"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The Council that decided the Ring's fate",
+        "de": "Der Rat, der über den Ring entschied",
+        "es": "Concilio que fijó el destino del Anillo",
+        "fr": "Conseil qui scella le sort de l'Anneau",
+        "it": "Consiglio sul destino dell'Anello",
+        "ja": "指輪の運命を決した会議",
+        "ko": "반지의 운명을 결정한 회의",
+        "pt": "O Conselho que decidiu o destino do Anel",
+        "ru": "Совет, решивший судьбу Кольца",
+        "tr": "Yüzük'ün kaderini belirleyen Divan",
+        "zh": "决定魔戒命运的那场会议"
+      },
+      "wiki": "oneRing"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Imladris, the Last Homely House",
+        "de": "Imladris, Letztes Heimeliges Haus",
+        "es": "Imladris, la Última Morada",
+        "fr": "Imladris, la Dernière Maison Simple",
+        "it": "Imladris, Ultima Casa Accogliente",
+        "ja": "イムラドリス、最後の憩い館",
+        "ko": "임라드리스, 최후의 아늑한 집",
+        "pt": "Imladris, a Última Casa Amiga",
+        "ru": "Имладрис, Последний Домашний Приют",
+        "tr": "Imladris, Son Sıcak Yuva",
+        "zh": "伊姆拉缀斯、最后家园"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Elrond retreats north from the ruin of Eregion and fortifies a deep valley, the later Rivendell",
+        "de": "Aus dem zerstörten Eregion weicht Elrond nach Norden und befestigt ein tiefes Tal, das spätere Bruchtal",
+        "es": "Elrond se retira al norte tras la ruina de Eregion y fortifica un valle profundo, el futuro Rivendel",
+        "fr": "Elrond se replie au nord après la ruine d'Eregion et fortifie une vallée profonde, la future Fondcombe",
+        "it": "Elrond ripiega a nord dall'Eregion in rovina e fortifica una valle profonda, la futura Gran Burrone",
+        "ja": "エルロンドが廃墟と化したエレギオンから北へ退き、のちに裂け谷となる深い谷の守りを固める",
+        "ko": "엘론드가 폐허가 된 에레기온에서 북쪽으로 퇴각해 훗날 깊은골이 될 깊은 골짜기에 요새를 세운다",
+        "pt": "Elrond recua da ruína de Eregion para o norte e fortifica um vale profundo, a futura Valfenda",
+        "ru": "Элронд отступает на север из разорённого Эрегиона и укрепляет глубокую долину — будущий Ривенделл",
+        "tr": "Elrond, yıkılan Eregion'dan kuzeye çekilir ve sonradan Ayrıkvadi olacak derin vadiyi tahkim eder",
+        "zh": "埃尔隆德从沦为废墟的埃瑞吉安北撤，在一处深谷筑垒固守，这里便是后来的幽谷"
+      }
+    },
+    {
+      "when": "SA 1700",
+      "text": {
+        "en": "A great fleet from Númenor turns the war against Sauron, whose troops are besieging Rivendell",
+        "de": "Eine große Flotte aus Númenor wendet den Krieg gegen Sauron, dessen Truppen Bruchtal belagern",
+        "es": "Una gran flota de Númenor cambia el curso de la guerra contra Sauron, cuyas tropas asedian Rivendel",
+        "fr": "Une grande flotte de Númenor change le cours de la guerre contre Sauron, dont l'armée assiège Fondcombe",
+        "it": "Una grande flotta da Númenor ribalta la guerra contro Sauron, le cui truppe assediano Gran Burrone",
+        "ja": "ヌーメノールから大艦隊が到来し、裂け谷を包囲しているサウロンとの戦いの形勢が逆転する",
+        "ko": "깊은골이 사우론군에 포위된 가운데, 누메노르의 대함대가 당도해 전세를 뒤집는다",
+        "pt": "Uma grande frota de Númenor vira a guerra contra Sauron, cujas tropas sitiam Valfenda",
+        "ru": "Огромный флот из Нуменора переламывает ход войны с Сауроном, чьи войска осаждают Ривенделл",
+        "tr": "Númenor'dan gelen büyük donanma, birlikleri Ayrıkvadi'yi kuşatan Sauron'a karşı savaşın seyrini değiştirir",
+        "zh": "努门诺尔的庞大舰队扭转了对抗索隆的战局，此时索隆的军队正围困幽谷"
+      }
+    },
+    {
+      "when": "TA 3",
+      "text": {
+        "en": "Ohtar brings the shards of Narsil to Rivendell, where Isildur's youngest son Valandil lives",
+        "de": "Ohtar bringt die Bruchstücke von Narsil nach Bruchtal, wo Isildurs jüngster Sohn Valandil lebt",
+        "es": "Ohtar lleva los fragmentos de Narsil a Rivendel, donde vive Valandil, el hijo menor de Isildur",
+        "fr": "Ohtar apporte les fragments de Narsil à Fondcombe, où vit Valandil, le plus jeune fils d'Isildur",
+        "it": "Ohtar porta i frammenti di Narsil a Gran Burrone, dove vive Valandil, ultimogenito di Isildur",
+        "ja": "オホタールがナルシルの破片を、イシルドゥアの末子ヴァランディルの暮らす裂け谷に届ける",
+        "ko": "오흐타르가 이실두르의 막내아들 발란딜이 사는 깊은골로 나르실의 파편을 가져온다",
+        "pt": "Ohtar leva os fragmentos de Narsil a Valfenda, onde vive Valandil, o filho caçula de Isildur",
+        "ru": "Охтар приносит обломки Нарсила в Ривенделл, где живёт Валандил, младший сын Исилдура",
+        "tr": "Ohtar, Narsil'in Parçaları'nı Isildur'un en küçük oğlu Valandil'in yaşadığı Ayrıkvadi'ye getirir",
+        "zh": "欧赫塔将纳熙尔的碎片带到幽谷，伊熙尔杜的幼子维蓝迪尔就住在那里"
+      }
+    },
+    {
+      "when": "TA 1975",
+      "text": {
+        "en": "Glorfindel leads a force from Rivendell to the battle that destroys Angmar",
+        "de": "Glorfindel führt ein Heer aus Bruchtal in die Schlacht, in der Angmar vernichtet wird",
+        "es": "Glorfindel acude desde Rivendel, al frente de una hueste, a la batalla que acaba con Angmar",
+        "fr": "À la tête d'une troupe de Fondcombe, Glorfindel prend part à la bataille qui anéantit l'Angmar",
+        "it": "Glorfindel guida un esercito da Gran Burrone alla battaglia che annienta Angmar",
+        "ja": "グロールフィンデルが裂け谷から軍勢を率いて出陣し、アングマールを滅ぼす合戦に加わる",
+        "ko": "글로르핀델이 깊은골의 군대를 이끌고 앙그마르를 멸망시키는 전투에 나선다",
+        "pt": "À frente de uma tropa de Valfenda, Glorfindel parte para a batalha que destrói Angmar",
+        "ru": "Глорфиндель ведёт войско из Ривенделла на битву, которая кладёт конец Ангмару",
+        "tr": "Glorfindel, Angmar'ı yok eden savaşa Ayrıkvadi'den bir kuvvetin başında katılır",
+        "zh": "格罗芬德尔从幽谷率军出征，投入覆灭安格玛的一战"
+      }
+    },
+    {
+      "when": "TA 2933",
+      "text": {
+        "en": "Aragorn, two years old and fatherless, is taken into Elrond's house and named Estel",
+        "de": "Der zweijährige, vaterlose Aragorn wird in Elronds Haus aufgenommen und erhält den Namen Estel",
+        "es": "Aragorn, huérfano de padre a los dos años, es acogido en casa de Elrond y recibe el nombre de Estel",
+        "fr": "Aragorn, orphelin de père à deux ans, est recueilli dans la maison d'Elrond et reçoit le nom d'Estel",
+        "it": "Aragorn, due anni e orfano di padre, è accolto nella casa di Elrond e riceve il nome di Estel",
+        "ja": "父を亡くした二歳のアラゴルンがエルロンドの館に引き取られ、エステルと名づけられる",
+        "ko": "아버지를 여읜 두 살배기 아라고른이 엘론드의 집에 맡겨져 에스텔이라는 이름을 얻는다",
+        "pt": "Aragorn, órfão de pai aos dois anos, é acolhido na casa de Elrond e recebe o nome de Estel",
+        "ru": "Двухлетнего Арагорна, оставшегося без отца, принимают в доме Элронда и нарекают Эстелем",
+        "tr": "Babasını yitiren iki yaşındaki Aragorn, Elrond'un evine alınır ve ona Estel adı verilir",
+        "zh": "年仅两岁便失去父亲的阿拉贡被接到埃尔隆德家中，取名埃斯泰尔"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Elrond finds the hidden moon-letters on Thrór's map for Thorin's company",
+        "de": "Elrond entdeckt für Thorins Gemeinschaft die verborgenen Mondbuchstaben auf Thrórs Karte",
+        "es": "Elrond descubre para la Compañía de Thorin las letras lunares ocultas en el Mapa de Thrór",
+        "fr": "Elrond découvre pour la compagnie de Thorin les lettres lunaires cachées sur la Carte de Thrór",
+        "it": "Elrond scopre per la Compagnia di Thorin le lettere lunari nascoste sulla Mappa di Thrór",
+        "ja": "エルロンドがトーリン一行のために、スロールの地図に隠された月光文字を見つけ出す",
+        "ko": "엘론드가 소린의 원정대를 위해 스로르의 지도에 숨은 달문자를 찾아낸다",
+        "pt": "Elrond descobre para a comitiva de Thorin as letras da lua ocultas no Mapa de Thrór",
+        "ru": "Элронд обнаруживает для отряда Торина тайные лунные буквы на карте Трора",
+        "tr": "Elrond, Thorin'in Grubu için Thrór'un Haritası'ndaki gizli ay harflerini bulur",
+        "zh": "埃尔隆德为梭林的远征队找出瑟罗尔的地图上隐藏的月亮文字"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Frodo offers at the Council of Elrond to take the One Ring to Mordor",
+        "de": "Im Rat von Elrond erbietet sich Frodo, den Einen Ring nach Mordor zu bringen",
+        "es": "Frodo se ofrece en el Concilio de Elrond a llevar el Anillo Único a Mordor",
+        "fr": "Au Conseil d'Elrond, Frodon se propose pour porter l'Anneau Unique en Mordor",
+        "it": "Al Consiglio di Elrond, Frodo si offre di portare l'Unico Anello a Mordor",
+        "ja": "フロドがエルロンドの会議で、一つの指輪をモルドールへ運ぶと申し出る",
+        "ko": "프로도가 엘론드의 회의에서 절대반지를 모르도르로 가져가겠다고 나선다",
+        "pt": "No Conselho de Elrond, Frodo se oferece para levar o Um Anel a Mordor",
+        "ru": "На Совете Элронда Фродо вызывается отнести Кольцо Всевластья в Мордор",
+        "tr": "Frodo, Elrond'un Divanı'nda Tek Yüzük'ü Mordor'a götürmeye gönüllü olur",
+        "zh": "弗罗多在埃尔隆德的会议上主动提出，由他将至尊戒带往魔多"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Elrond leaves Rivendell and takes ship at the Grey Havens",
+        "de": "Elrond verlässt Bruchtal und geht an den Grauen Anfurten an Bord eines Schiffes",
+        "es": "Elrond deja Rivendel y se embarca en los Puertos Grises",
+        "fr": "Elrond quitte Fondcombe et s'embarque aux Havres Gris",
+        "it": "Elrond lascia Gran Burrone e s'imbarca ai Porti Grigi",
+        "ja": "エルロンドが裂け谷を去り、灰色港から船出する",
+        "ko": "엘론드가 깊은골을 떠나 회색항구에서 배에 오른다",
+        "pt": "Elrond deixa Valfenda e embarca nos Portos Cinzentos",
+        "ru": "Элронд покидает Ривенделл и отплывает из Серых Гаваней",
+        "tr": "Elrond, Ayrıkvadi'den ayrılır ve Gri Limanlar'dan gemiyle denize açılır",
+        "zh": "埃尔隆德离开幽谷，在灰港登船远航"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "on the house of Elrond, after Frodo has woken there",
+        "de": "über Elronds Haus, nachdem Frodo dort erwacht ist",
+        "es": "sobre la casa de Elrond, cuando Frodo ya ha despertado en ella",
+        "fr": "à propos de la maison d'Elrond, où Frodon vient de se réveiller",
+        "it": "sulla casa di Elrond, dopo che Frodo vi si è risvegliato",
+        "ja": "エルロンドの館を評して、フロドがそこで目覚めたあとに",
+        "ko": "엘론드의 집에 대해, 프로도가 그곳에서 깨어난 뒤",
+        "pt": "sobre a casa de Elrond, depois que Frodo desperta ali",
+        "ru": "о доме Элронда, после того как Фродо в нём очнулся",
+        "tr": "Elrond'un evi hakkında, Frodo orada uyandıktan sonra",
+        "zh": "弗罗多在埃尔隆德之家醒来后，谈及这座宅邸"
+      }
+    }
+  ]
+}

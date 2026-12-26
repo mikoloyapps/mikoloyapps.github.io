@@ -1,4 +1,4 @@
-![](doriath/1.jpg)
+![The bridge and the gate of Menegroth under the trees of Doriath](doriath/1.jpg)
 
 > *"Bring to me in your hand a Silmaril from Morgoth's crown"*
 >> \- Thingol, speaking to Beren in Menegroth, in The Silmarillion
@@ -20,7 +20,7 @@
 
 <53>The king's city was cut into a rocky hill on the southern bank of the Esgalduin, and a single stone bridge led to its gates. Melian had foreseen that the calm of the early days would not last, so Thingol asked the Dwarves of Belegost, a city in the Blue Mountains, to help him build a stronghold. He paid them partly in pearls. The finest, Nimphelos, was the size of a dove's egg.
 
-![](beren/1.jpg)
+![Beren and Lúthien before King Thingol in Menegroth](beren/1.jpg)
 
 #### The court of Thingol and Melian in Menegroth
 

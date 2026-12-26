@@ -1,4 +1,4 @@
-![](turinTurambar/5.jpg)
+![Níniel blickt auf Túrin, der besinnungslos neben dem sterbenden Glaurung liegt](turinTurambar/5.jpg)
 
 > *„Meister des Schicksals, vom Schicksal gemeistert!“*
 >> \- Nienor zum bewusstlosen Túrin, im „Silmarillion“
@@ -14,7 +14,7 @@
 
 <53>Túrin wurde im Jahr 464 des Ersten Zeitalters in Dor-lómin geboren, einem kalten Land im Norden, über das sein Vater Húrin herrschte. Von seiner Mutter Morwen hatte er das dunkle Haar, den Stolz und die Schweigsamkeit. Die Fröhliche war seine kleine Schwester Urwen, und alle nannten sie Lalaith, was „Lachen“ bedeutet. Eine Seuche, die aus Morgoths Festung Angband gesandt war, raffte sie im Alter von drei Jahren dahin. Auch Túrin erkrankte daran und genas in einem Haus, in dem der Name Lalaith nicht mehr ausgesprochen werden durfte.
 
-![](turinTurambar/2.jpg)
+![Húrin als Morgoths Gefangener im steinernen Stuhl auf Thangorodrim](turinTurambar/2.jpg)
 
 #### Húrin im steinernen Stuhl auf Thangorodrim
 

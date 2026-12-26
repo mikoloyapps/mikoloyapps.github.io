@@ -1,4 +1,4 @@
-![](dolGuldur/1.jpg)
+![La fortezza in rovina di Dol Guldur sul suo colle a Bosco Atro (film)](dolGuldur/1.jpg)
 
 > *"Temiamo che ora sia di nuovo abitato, e con potenza sette volte maggiore."*
 >> \- Haldir a Frodo, ne La Compagnia dell'Anello

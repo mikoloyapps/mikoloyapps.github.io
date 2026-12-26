@@ -1,4 +1,4 @@
-![](elladanAndElrohir/1.jpg)
+![Los hermanos gemelos Elladan y Elrohir bajo un cielo nocturno estrellado](elladanAndElrohir/1.jpg)
 
 <53>**Elladan** y **Elrohir** fueron los hijos gemelos de Elrond el Medio Elfo y Celebrían de Rivendel, y fueron conocidos por su estrecha amistad y cooperación con los Dúnedain del Norte, los Montaraces del Norte y los Hombres en general, y por sus hazañas durante la Guerra del Anillo.
 

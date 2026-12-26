@@ -1,4 +1,4 @@
-![](moria/1.jpg)
+![Cüce muhafızlar Elrond'u hayat dolu Khazad-dûm şehrine götürüyor (dizi)](moria/1.jpg)
 
 > *"fazla açgözlülükle, fazla derine kazdılar ve önünden kaçtıkları şeyi rahatsız ettiler"*
 >> \- Gandalf, Moria'nın salonlarında Kardeşlik'e hitaben, Yüzük Kardeşliği
@@ -34,7 +34,7 @@
 
 ## **Durin'in Felaketi**
 
-![](moria/4.jpg)
+![Durin'in Felaketi, Moria'nın Balrog'u, ateş ve duman içinde kükrüyor (dizi)](moria/4.jpg)
 
 #### Balrog en derin madenlerde uyanıyor
 

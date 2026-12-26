@@ -1,4 +1,4 @@
-![](thror/1.jpg)
+![Kral Thrór, Erebor'daki tahtında (film)](thror/1.jpg)
 
 <53>**Thrór**, Durin'in Halkı'nın Kralı, I. Dáin'in oğlu, Frór ile Grór'un kardeşiydi ve Yalnız Dağ'daki Erebor'u yönetmesiyle bilinirdi. II. Thráin'in babasıydı; Thráin'in oğlu da II. Thorin Meşekalkan'dı.
 

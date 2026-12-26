@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![ミナス・ティリスを囲むオークに突撃するロヒアリム](battleOfThePelennorFields/1.jpg)
 
 > *「立て、立て、セオデンの乗手らよ！　凄まじき業が目を覚ます、火と殺戮ぞ！」*
 >> \- 突撃を前に、セオデンがロヒアリムに向けて。『王の帰還』より

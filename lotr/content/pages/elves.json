@@ -1,0 +1,224 @@
+{
+  "sentence": {
+    "en": "The Elves, eldest of the Children of Ilúvatar, awoke under the stars before there was a Sun or Moon; they do not age, yet a wound or despair can kill them.",
+    "de": "Die Elben, die ältesten der Kinder Ilúvatars, erwachten unter den Sternen, ehe es Sonne und Mond gab; sie altern nicht, doch eine Wunde oder Verzweiflung kann sie töten.",
+    "es": "Los Elfos, los mayores de los Hijos de Ilúvatar, despertaron bajo las estrellas antes de que hubiera Sol o Luna; no envejecen, pero una herida o la desesperación pueden matarlos.",
+    "fr": "Aînés des Enfants d'Ilúvatar, les Elfes s'éveillèrent sous les étoiles avant le Soleil et la Lune ; l'âge ne les atteint pas, mais une blessure ou le désespoir peut les tuer.",
+    "it": "Gli Elfi, i più anziani dei Figli di Ilúvatar, si destarono sotto le stelle prima che esistessero Sole e Luna; non invecchiano, eppure una ferita o la disperazione possono ucciderli.",
+    "ja": "エルフはイルーヴァタールの子らの長子で、まだ太陽も月もない時代に星空の下で目覚めた。老いることはないが、深手や絶望によって命を落とすことはある。",
+    "ko": "일루바타르의 자손 가운데 맏이인 요정은 해와 달이 생기기 전 별빛 아래 깨어났으며, 늙지 않지만 상처나 절망으로 죽을 수 있다.",
+    "pt": "Os elfos, os mais velhos dos Filhos de Ilúvatar, despertaram sob as estrelas antes que houvesse Sol ou Lua; não envelhecem, mas um ferimento ou o desespero pode matá-los.",
+    "ru": "Эльфы, старшие из Детей Илуватара, пробудились под звёздами, когда ещё не было ни Солнца, ни Луны; они не стареют, но рана или отчаяние могут их погубить.",
+    "tr": "Ilúvatar'ın Çocukları'nın en büyükleri olan elfler, Güneş ile Ay daha yokken yıldızların altında uyandı; yaşlanmazlar, ama bir yara ya da umutsuzluk onları öldürebilir.",
+    "zh": "精灵是伊露维塔的儿女中最年长的一支，早在日月出现之前便于星光下苏醒；他们不会衰老，却会因创伤或绝望而死。"
+  },
+  "facts": [
+    {
+      "label": "origin",
+      "text": {
+        "en": "Awoke at Cuiviénen, in the far east",
+        "de": "Erwacht in Cuiviénen, im fernen Osten",
+        "es": "Cuiviénen, en el lejano este",
+        "fr": "Éveillés à Cuiviénen, à l'extrême est",
+        "it": "Risveglio a Cuiviénen, all'estremo est",
+        "ja": "東の果てクイヴィエーネンでの目覚め",
+        "ko": "먼 동쪽 쿠이비에넨에서 깨어남",
+        "pt": "Despertar em Cuiviénen, no extremo leste",
+        "ru": "Воды Куивиэнен на дальнем востоке",
+        "tr": "Uzak doğudaki Cuiviénen'de uyanış",
+        "zh": "在遥远东方的奎维耶能苏醒"
+      },
+      "wiki": "cuivienen"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Song, keen sight and fine craft",
+        "de": "Gesang, scharfe Augen, feines Handwerk",
+        "es": "Canto, vista aguda y fina artesanía",
+        "fr": "Chant, vue perçante et bel artisanat",
+        "it": "Canto, vista acuta e arte raffinata",
+        "ja": "歌、鋭い視力、優れた工芸",
+        "ko": "노래, 밝은 눈, 정교한 솜씨",
+        "pt": "Canto, visão aguçada e fino artesanato",
+        "ru": "Песни, зоркость и тонкое мастерство",
+        "tr": "Şarkı, keskin göz ve ince zanaat",
+        "zh": "歌谣、敏锐的目力与精湛的工艺"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Valinor, Lindon and Rivendell",
+        "de": "Valinor, Lindon und Bruchtal",
+        "es": "Valinor, Lindon y Rivendel",
+        "fr": "Valinor, Lindon et Fondcombe",
+        "it": "Valinor, Lindon e Gran Burrone",
+        "ja": "ヴァリノール、リンドン、裂け谷",
+        "ko": "발리노르, 린돈, 깊은골",
+        "pt": "Valinor, Lindon e Valfenda",
+        "ru": "Валинор, Линдон и Ривенделл",
+        "tr": "Valinor, Lindon ve Ayrıkvadi",
+        "zh": "维林诺、林顿与幽谷"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Ingwë, High King of the Elves",
+        "de": "Ingwe, Hochkönig der Elben",
+        "es": "Ingwë, Rey Supremo de los Elfos",
+        "fr": "Ingwë, Haut Roi des Elfes",
+        "it": "Ingwë, Re Supremo degli Elfi",
+        "ja": "エルフの上級王イングウェ",
+        "ko": "요정의 대왕 잉궤",
+        "pt": "Ingwë, Alto Rei dos Elfos",
+        "ru": "Ингвэ, Верховный король эльфов",
+        "tr": "Ingwë, Elflerin Yüce Kralı",
+        "zh": "精灵至高王英格威"
+      },
+      "wiki": "ingwe"
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Quenya and Sindarin, among others",
+        "de": "Quenya, Sindarin und andere",
+        "es": "Quenya y sindarin, entre otras",
+        "fr": "Quenya et sindarin, entre autres",
+        "it": "Quenya, Sindarin e altre",
+        "ja": "クウェンヤ、シンダール語など",
+        "ko": "퀘냐, 신다린 등",
+        "pt": "Quenya e sindarin, entre outras",
+        "ru": "Квенья, синдарин и другие",
+        "tr": "Quenya, Sindarin ve başka diller",
+        "zh": "昆雅语、辛达语等"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The first Elves awake in starlight beside the water of Cuiviénen",
+        "de": "Die ersten Elben erwachen im Sternenlicht am Wasser von Cuiviénen",
+        "es": "Los primeros Elfos despiertan a la luz de las estrellas junto a las aguas de Cuiviénen",
+        "fr": "Les premiers Elfes s'éveillent à la lueur des étoiles, au bord des eaux de Cuiviénen",
+        "it": "I primi Elfi si destano alla luce delle stelle presso le acque di Cuiviénen",
+        "ja": "最初のエルフたちが、クイヴィエーネンの水辺で星明かりの中に目覚める",
+        "ko": "최초의 요정들이 쿠이비에넨 물가에서 별빛 속에 깨어난다",
+        "pt": "Os primeiros elfos despertam à luz das estrelas, junto às águas de Cuiviénen",
+        "ru": "Первые эльфы пробуждаются при свете звёзд у вод Куивиэнен",
+        "tr": "İlk elfler, Cuiviénen suyunun kıyısında, yıldız ışığı altında uyanır",
+        "zh": "最早的精灵在奎维耶能的水边苏醒，头顶星光闪耀"
+      }
+    },
+    {
+      "text": {
+        "en": "Oromë comes upon the Elves on a journey through Middle-earth and names them Eldar",
+        "de": "Orome stößt auf einer Fahrt durch Mittelerde auf die Elben und nennt sie Eldar",
+        "es": "Oromë encuentra a los Elfos durante un viaje por la Tierra Media y les da el nombre de Eldar",
+        "fr": "Au cours d'un voyage en Terre du Milieu, Oromë découvre les Elfes et les nomme Eldar",
+        "it": "Durante un viaggio nella Terra di Mezzo, Oromë s'imbatte negli Elfi e li chiama Eldar",
+        "ja": "中つ国を旅するオロメがエルフに出会い、エルダールと名づける",
+        "ko": "오로메가 가운데땅을 여행하다 요정들을 발견하고 엘다르라 이름 짓는다",
+        "pt": "Oromë encontra os elfos em uma viagem pela Terra-média e lhes dá o nome de Eldar",
+        "ru": "Оромэ, странствуя по Средиземью, встречает эльфов и даёт им имя эльдар",
+        "tr": "Oromë, Orta Dünya'daki bir yolculuğunda elflere rastlar ve onlara Eldar adını verir",
+        "zh": "欧洛米在中洲旅行时遇见精灵，为他们取名埃尔达"
+      }
+    },
+    {
+      "text": {
+        "en": "The Eldar set out for Valinor on the Great Journey, while the Avari stay behind",
+        "de": "Die Eldar brechen zur Großen Wanderung nach Valinor auf, während die Avari zurückbleiben",
+        "es": "Los Eldar parten hacia Valinor en el Gran Viaje, mientras que los Avari se quedan atrás",
+        "fr": "Les Eldar entreprennent le Grand Voyage vers Valinor, tandis que les Avari restent sur place",
+        "it": "Gli Eldar partono per Valinor nel Grande Viaggio, mentre gli Avari restano indietro",
+        "ja": "エルダールがヴァリノールを目指して大いなる旅に出発し、アヴァリは後に残る",
+        "ko": "엘다르는 발리노르를 향해 대장정에 오르고, 아바리는 뒤에 남는다",
+        "pt": "Os Eldar partem para Valinor na Grande Viagem, enquanto os Avari ficam para trás",
+        "ru": "Эльдар отправляются в Валинор, в Великое странствие, а авари остаются",
+        "tr": "Eldar, Büyük Yolculuk'la Valinor'a doğru yola çıkar; Avari ise geride kalır",
+        "zh": "埃尔达踏上前往维林诺的伟大旅程，阿瓦瑞则留在原地"
+      }
+    },
+    {
+      "text": {
+        "en": "Melkor steals the Silmarils, and Fëanor stirs the Ñoldor to pursue him to Middle-earth",
+        "de": "Melkor raubt die Silmaril, und Feanor stachelt die Noldor an, ihn bis nach Mittelerde zu verfolgen",
+        "es": "Melkor roba los Silmarils, y Fëanor incita a los Noldor a perseguirlo hasta la Tierra Media",
+        "fr": "Melkor vole les Silmarils, et Fëanor soulève les Noldor pour le poursuivre jusqu'en Terre du Milieu",
+        "it": "Melkor ruba i Silmaril e Fëanor incita i Noldor a inseguirlo fino alla Terra di Mezzo",
+        "ja": "メルコールがシルマリルを盗み、フェアノールがノルドールを奮い立たせて中つ国へと追う",
+        "ko": "멜코르가 실마릴들을 훔치자 페아노르가 놀도르를 선동해 가운데땅으로 그를 뒤쫓는다",
+        "pt": "Melkor rouba as Silmarils, e Fëanor incita os Noldor a persegui-lo até a Terra-média",
+        "ru": "Мелькор похищает Сильмариллы, и Феанор поднимает нолдор в погоню за ним в Средиземье",
+        "tr": "Melkor Silmarilleri çalar; Fëanor, onun peşinden Orta Dünya'ya gitmeleri için Noldor'u ayaklandırır",
+        "zh": "米尔寇盗走精灵宝钻，费艾诺鼓动诺多族追击他，直至中洲"
+      }
+    },
+    {
+      "when": "FA 545-587",
+      "text": {
+        "en": "The War of Wrath brings Morgoth down but destroys Beleriand",
+        "de": "Der Krieg des Zorns bringt Morgoth zu Fall, zerstört aber Beleriand",
+        "es": "La Guerra de la Cólera derriba a Morgoth, pero destruye Beleriand",
+        "fr": "La Guerre de la Colère abat Morgoth, mais détruit le Beleriand",
+        "it": "La Guerra d'Ira abbatte Morgoth ma distrugge il Beleriand",
+        "ja": "怒りの戦いでモルゴスが倒されるが、ベレリアンドは崩壊する",
+        "ko": "분노의 전쟁으로 모르고스가 몰락하지만 벨레리안드도 파괴된다",
+        "pt": "A Guerra da Ira derruba Morgoth, mas destrói Beleriand",
+        "ru": "Война Гнева сокрушает Моргота, но губит Белерианд",
+        "tr": "Gazap Savaşı Morgoth'u devirir, ama Beleriand'ı da yok eder",
+        "zh": "愤怒之战推翻了魔苟斯，却也毁灭了贝烈瑞安德"
+      }
+    },
+    {
+      "text": {
+        "en": "Celebrimbor completes the Three Rings in secret, untouched by Sauron",
+        "de": "Celebrimbor vollendet insgeheim die Drei Ringe, unberührt von Sauron",
+        "es": "Celebrimbor termina en secreto los Tres Anillos, que Sauron nunca llega a tocar",
+        "fr": "Celebrimbor achève en secret les Trois Anneaux, que Sauron n'a jamais touchés",
+        "it": "Celebrimbor completa in segreto i Tre Anelli, mai toccati da Sauron",
+        "ja": "ケレブリンボールが、サウロンの手に触れられることなく三つの指輪を密かに完成させる",
+        "ko": "켈레브림보르가 사우론의 손이 닿지 않은 세 반지를 은밀히 완성한다",
+        "pt": "Celebrimbor conclui em segredo os Três Anéis, jamais tocados por Sauron",
+        "ru": "Келебримбор втайне завершает Три кольца, которых не коснулась рука Саурона",
+        "tr": "Celebrimbor, Üç Yüzük'ü Sauron'un eli değmeden, gizlice tamamlar",
+        "zh": "凯勒布林博秘密铸成三戒，索隆从未染指"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Gil-galad and Elendil overthrow Sauron with the Last Alliance of Elves and Men",
+        "de": "Gil-galad und Elendil stürzen Sauron mit dem Letzten Bündnis von Elben und Menschen",
+        "es": "Gil-galad y Elendil derrocan a Sauron con la Última Alianza de Elfos y Hombres",
+        "fr": "Gil-galad et Elendil terrassent Sauron avec la Dernière Alliance des Elfes et des Hommes",
+        "it": "Gil-galad ed Elendil sconfiggono Sauron con l'Ultima Alleanza tra Elfi e Uomini",
+        "ja": "ギル＝ガラドとエレンディルが、エルフと人間の最後の同盟を率いてサウロンを倒す",
+        "ko": "길갈라드와 엘렌딜이 요정과 인간의 최후의 동맹을 이끌고 사우론을 쓰러뜨린다",
+        "pt": "Gil-galad e Elendil derrotam Sauron com a Última Aliança de Elfos e Homens",
+        "ru": "Гил-галад и Элендил во главе Последнего союза эльфов и людей повергают Саурона",
+        "tr": "Gil-galad ile Elendil, Elfler ve İnsanların Son İttifakı'yla Sauron'u alt eder",
+        "zh": "吉尔-加拉德与埃兰迪尔率精灵与人类的最后联盟推翻索隆"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Elrond and Galadriel sail into the West from the Grey Havens",
+        "de": "Elrond und Galadriel segeln von den Grauen Anfurten in den Westen",
+        "es": "Elrond y Galadriel zarpan hacia el Oeste desde los Puertos Grises",
+        "fr": "Elrond et Galadriel s'embarquent aux Havres Gris et font voile vers l'Ouest",
+        "it": "Elrond e Galadriel salpano dai Porti Grigi verso l'Ovest",
+        "ja": "エルロンドとガラドリエルが灰色港から西方へ船出する",
+        "ko": "엘론드와 갈라드리엘이 회색항구에서 배를 타고 서녘으로 떠난다",
+        "pt": "Elrond e Galadriel zarpam dos Portos Cinzentos rumo ao Oeste",
+        "ru": "Элронд и Галадриэль отплывают на Запад из Серых Гаваней",
+        "tr": "Elrond ile Galadriel, Gri Limanlar'dan Batı'ya yelken açar",
+        "zh": "埃尔隆德与加拉德瑞尔从灰港启航，前往西方"
+      }
+    }
+  ]
+}

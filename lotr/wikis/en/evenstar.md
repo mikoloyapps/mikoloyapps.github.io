@@ -1,4 +1,4 @@
-![](evenstar/1.jpg)
+![Arwen wearing the Evenstar pendant, bathed in pale light (film)](evenstar/1.jpg)
 
 > *"wear this now in memory of Elfstone and Evenstar"*
 >> \- Arwen, to Frodo in The Return of the King

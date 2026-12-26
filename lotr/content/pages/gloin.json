@@ -1,0 +1,204 @@
+{
+  "sentence": {
+    "en": "Glóin lit the campfires on Thorin's road to the Lonely Mountain, and 77 years later he brought his son Gimli to the Council of Elrond.",
+    "de": "Glóin entfachte auf Thorins Fahrt zum Einsamen Berg die Lagerfeuer, und 77 Jahre später brachte er seinen Sohn Gimli mit zum Rat von Elrond.",
+    "es": "Glóin encendía las hogueras en el viaje de Thorin a la Montaña Solitaria; 77 años después llevó a su hijo Gimli al Concilio de Elrond.",
+    "fr": "Sur la route de la Montagne Solitaire, Glóin allumait les feux de camp de la compagnie de Thorin ; 77 ans plus tard, il amena son fils Gimli au Conseil d'Elrond.",
+    "it": "Glóin accese i fuochi da campo lungo la strada di Thorin verso la Montagna Solitaria e, 77 anni dopo, condusse il figlio Gimli al Consiglio di Elrond.",
+    "ja": "はなれ山を目指すトーリンの旅で焚き火の火おこしを受け持ったグローインは、その77年後、息子ギムリを伴ってエルロンドの会議に臨んだ。",
+    "ko": "글로인은 외로운 산으로 가는 소린의 여정에서 모닥불을 피웠고, 77년 뒤에는 아들 김리를 데리고 엘론드의 회의에 참석했다.",
+    "pt": "Glóin acendia as fogueiras do acampamento na viagem de Thorin à Montanha Solitária e, 77 anos depois, levou o filho Gimli ao Conselho de Elrond.",
+    "ru": "Глоин разводил костры на пути Торина к Одинокой горе, а 77 лет спустя привёл своего сына Гимли на Совет Элронда.",
+    "tr": "Glóin, Thorin'in Yalnız Dağ yolculuğunda kamp ateşlerini yaktı; 77 yıl sonra da oğlu Gimli'yi Elrond'un Divanı'na getirdi.",
+    "zh": "在梭林前往孤山的路上，格罗因负责生起营火；77年后，他带着儿子吉姆利出席了埃尔隆德的会议。"
+  },
+  "facts": [
+    {
+      "label": "son",
+      "wiki": "gimli"
+    },
+    {
+      "label": "brother",
+      "text": {
+        "en": "Óin, also of Thorin's company",
+        "de": "Óin, ebenfalls in Thorins Gemeinschaft",
+        "es": "Óin, también de la Compañía de Thorin",
+        "fr": "Óin, lui aussi compagnon de Thorin",
+        "it": "Óin, anche lui nella Compagnia di Thorin",
+        "ja": "オイン（同じくトーリンの一行）",
+        "ko": "오인(역시 소린의 원정대원)",
+        "pt": "Óin, também da Comitiva de Thorin",
+        "ru": "Оин, тоже из отряда Торина",
+        "tr": "Óin, o da Thorin'in grubundan",
+        "zh": "欧因，同为梭林远征队成员"
+      }
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Blue Mountains, then Erebor",
+        "de": "Blaue Berge, später Erebor",
+        "es": "Montañas Azules; después, Erebor",
+        "fr": "Montagnes Bleues, puis Erebor",
+        "it": "Monti Azzurri, poi Erebor",
+        "ja": "青の山脈、のちにエレボール",
+        "ko": "청색산맥, 이후 에레보르",
+        "pt": "Montanhas Azuis, depois Erebor",
+        "ru": "Синие горы, затем Эребор",
+        "tr": "Mavi Dağlar, sonra Erebor",
+        "zh": "蓝色山脉，后迁至埃瑞博"
+      },
+      "wiki": "erebor"
+    },
+    {
+      "label": "died",
+      "when": "FO 15"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Peter Hambleton",
+        "de": "Peter Hambleton",
+        "es": "Peter Hambleton",
+        "fr": "Peter Hambleton",
+        "it": "Peter Hambleton",
+        "ja": "ピーター・ハンブルトン",
+        "ko": "피터 햄블턴",
+        "pt": "Peter Hambleton",
+        "ru": "Питер Хэмблтон",
+        "tr": "Peter Hambleton",
+        "zh": "彼得·汉布尔顿"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2783",
+      "text": {
+        "en": "Glóin is born as the younger son of Gróin, after Smaug has laid Erebor waste",
+        "de": "Glóin wird als jüngerer Sohn Gróins geboren, nachdem Smaug Erebor verwüstet hat",
+        "es": "Glóin, hijo menor de Gróin, nace cuando Smaug ya ha asolado Erebor",
+        "fr": "Glóin, fils cadet de Gróin, naît après la dévastation d'Erebor par Smaug",
+        "it": "Glóin, figlio minore di Gróin, nasce dopo che Smaug ha devastato Erebor",
+        "ja": "スマウグがエレボールを荒廃させた後、グローインが父グローインの次男として生まれる",
+        "ko": "스마우그가 에레보르를 폐허로 만든 뒤, 글로인이 그로인의 작은아들로 태어난다",
+        "pt": "Glóin, filho caçula de Gróin, nasce quando Erebor já foi devastada por Smaug",
+        "ru": "Глоин, младший сын Гроина, рождается уже после того, как Смауг опустошил Эребор",
+        "tr": "Glóin, Smaug'un Erebor'u yakıp yıkmasından sonra Gróin'in küçük oğlu olarak doğar",
+        "zh": "斯毛格将埃瑞博化为废墟之后，格罗因（Glóin）出生，是格罗因（Gróin）的次子"
+      }
+    },
+    {
+      "when": "TA 2879",
+      "text": {
+        "en": "Glóin's son Gimli is born in the Blue Mountains, far from Erebor",
+        "de": "Glóins Sohn Gimli kommt in den Blauen Bergen zur Welt, fern von Erebor",
+        "es": "Gimli, hijo de Glóin, nace en las Montañas Azules, lejos de Erebor",
+        "fr": "Gimli, fils de Glóin, naît dans les Montagnes Bleues, loin d'Erebor",
+        "it": "Gimli, figlio di Glóin, nasce sui Monti Azzurri, lontano da Erebor",
+        "ja": "エレボールから遠く離れた青の山脈で、グローインの息子ギムリが生まれる",
+        "ko": "글로인의 아들 김리가 에레보르에서 멀리 떨어진 청색산맥에서 태어난다",
+        "pt": "Gimli, filho de Glóin, nasce nas Montanhas Azuis, longe de Erebor",
+        "ru": "В Синих горах, вдали от Эребора, у Глоина рождается сын Гимли",
+        "tr": "Glóin'in oğlu Gimli, Erebor'dan uzakta, Mavi Dağlar'da doğar",
+        "zh": "格罗因之子吉姆利在远离埃瑞博的蓝色山脉出生"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Glóin calls Hobbits simpletons when Gandalf speaks of them in Thorin's halls",
+        "de": "Glóin nennt die Hobbits Einfaltspinsel, als Gandalf in Thorins Hallen von ihnen spricht",
+        "es": "Glóin llama simplones a los hobbits cuando Gandalf habla de ellos en las estancias de Thorin",
+        "fr": "Glóin traite les Hobbits de nigauds quand Gandalf parle d'eux dans les salles de Thorin",
+        "it": "Glóin dà dei sempliciotti agli Hobbit quando Gandalf ne parla nelle sale di Thorin",
+        "ja": "トーリンの館でガンダルフがホビットの話をすると、グローインは彼らを間抜け呼ばわりする",
+        "ko": "소린의 궁에서 간달프가 호빗 이야기를 꺼내자 글로인이 그들을 얼간이라 부른다",
+        "pt": "Glóin chama os hobbits de simplórios quando Gandalf fala deles nos salões de Thorin",
+        "ru": "Глоин называет хоббитов простаками, когда Гэндальф заводит о них речь в чертогах Торина",
+        "tr": "Gandalf, Thorin'in salonlarında hobbitlerden söz edince Glóin onlara budala der",
+        "zh": "甘道夫在梭林的厅堂里谈起霍比特人，格罗因称他们是傻瓜"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Glóin sets out with Thorin and his brother Óin to win back the Lonely Mountain",
+        "de": "Glóin zieht mit seinem Bruder Óin und Thorin aus, um den Einsamen Berg zurückzugewinnen",
+        "es": "Glóin parte con Thorin y con su hermano Óin para recuperar la Montaña Solitaria",
+        "fr": "Glóin et son frère Óin partent avec Thorin reconquérir la Montagne Solitaire",
+        "it": "Glóin parte con il fratello Óin e con Thorin per riconquistare la Montagna Solitaria",
+        "ja": "グローインがトーリンや兄オインとともに、はなれ山の奪還に旅立つ",
+        "ko": "글로인이 외로운 산을 되찾으러 소린, 형 오인과 함께 길을 떠난다",
+        "pt": "Glóin e seu irmão Óin partem com Thorin para reconquistar a Montanha Solitária",
+        "ru": "Глоин отправляется с Торином и своим братом Оином отвоёвывать Одинокую гору",
+        "tr": "Glóin, Thorin ve ağabeyi Óin'le birlikte Yalnız Dağ'ı geri almak üzere yola çıkar",
+        "zh": "格罗因与梭林及兄长欧因一同启程，誓要夺回孤山"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Glóin fights in the Battle of Five Armies and then makes his home in Erebor",
+        "de": "Glóin kämpft in der Schlacht der Fünf Heere und lässt sich danach in Erebor nieder",
+        "es": "Glóin combate en la Batalla de los Cinco Ejércitos y después se establece en Erebor",
+        "fr": "Glóin combat à la Bataille des Cinq Armées, puis s'établit à Erebor",
+        "it": "Glóin combatte nella Battaglia delle Cinque Armate e poi si stabilisce a Erebor",
+        "ja": "グローインが五軍の合戦で戦い、その後エレボールに居を定める",
+        "ko": "글로인이 다섯 군대 전투에서 싸운 뒤 에레보르에 정착한다",
+        "pt": "Glóin luta na Batalha dos Cinco Exércitos e depois se estabelece em Erebor",
+        "ru": "Глоин сражается в Битве пяти воинств, а затем поселяется в Эреборе",
+        "tr": "Glóin, Beş Ordunun Savaşı'nda çarpışır, ardından Erebor'a yerleşir",
+        "zh": "格罗因参加五军之战，此后在埃瑞博安家"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Glóin sits beside Frodo at the feast in Rivendell and tells him the news of Erebor and Dale",
+        "de": "Glóin sitzt beim Festmahl in Bruchtal neben Frodo und erzählt ihm Neues aus Erebor und Thal",
+        "es": "Glóin se sienta junto a Frodo en el banquete de Rivendel y le cuenta las nuevas de Erebor y Valle",
+        "fr": "Au festin de Fondcombe, Glóin, assis à côté de Frodon, lui donne des nouvelles d'Erebor et de Dale",
+        "it": "Al banchetto di Gran Burrone Glóin siede accanto a Frodo e gli porta notizie di Erebor e di Dale",
+        "ja": "グローインが裂け谷の宴でフロドの隣に座り、エレボールと谷間の国の近況を語る",
+        "ko": "글로인이 깊은골 연회에서 프로도 곁에 앉아 에레보르와 너른골의 소식을 들려준다",
+        "pt": "No banquete em Valfenda, Glóin senta-se ao lado de Frodo e lhe conta as novas de Erebor e Valle",
+        "ru": "На пиру в Ривенделле Глоин сидит рядом с Фродо и рассказывает ему новости Эребора и Дейла",
+        "tr": "Glóin, Ayrıkvadi'deki şölende Frodo'nun yanında oturur ve ona Erebor ile Dale'den haberler verir",
+        "zh": "格罗因在幽谷的宴席上坐在弗罗多身旁，向他讲述埃瑞博和河谷城的近况"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Glóin warns the Council of Elrond that Mordor's messengers are asking Dáin about Bilbo and the Ring",
+        "de": "Glóin warnt den Rat von Elrond, dass Mordors Boten Dáin nach Bilbo und dem Ring ausfragen",
+        "es": "Glóin advierte al Concilio de Elrond de que emisarios de Mordor preguntan a Dáin por Bilbo y el Anillo",
+        "fr": "Glóin avertit le Conseil d'Elrond que des messagers du Mordor interrogent Dáin sur Bilbon et l'Anneau",
+        "it": "Glóin avverte il Consiglio di Elrond che i messi di Mordor interrogano Dáin su Bilbo e sull'Anello",
+        "ja": "グローインがエルロンドの会議で、モルドールの使者がダインにビルボと指輪のことを尋ねていると警告する",
+        "ko": "글로인이 엘론드의 회의에서 모르도르의 사자들이 다인에게 빌보와 반지에 대해 캐묻는다고 경고한다",
+        "pt": "Glóin avisa ao Conselho de Elrond que mensageiros de Mordor interrogam Dáin sobre Bilbo e o Anel",
+        "ru": "Глоин предупреждает Совет Элронда: посланцы Мордора выспрашивают у Даина о Бильбо и Кольце",
+        "tr": "Glóin, Elrond'un Divanı'nı uyarır: Mordor'un ulakları Dáin'e Bilbo'yu ve Yüzük'ü sormaktadır",
+        "zh": "格罗因在埃尔隆德的会议上示警：魔多的信使正向戴因打听比尔博和魔戒"
+      }
+    },
+    {
+      "when": "FO 15",
+      "text": {
+        "en": "Glóin dies at the age of 253, having outlived the War of the Ring",
+        "de": "Glóin stirbt im Alter von 253 Jahren, nachdem er den Ringkrieg überlebt hat",
+        "es": "Glóin muere a los 253 años, tras haber sobrevivido a la Guerra del Anillo",
+        "fr": "Glóin, qui a survécu à la Guerre de l'Anneau, meurt à l'âge de 253 ans",
+        "it": "Glóin muore a 253 anni, dopo aver visto la fine della Guerra dell'Anello",
+        "ja": "指輪戦争を生き延びたグローインが、253歳で世を去る",
+        "ko": "글로인이 반지전쟁이 끝난 뒤까지 살다가 253세로 세상을 떠난다",
+        "pt": "Glóin morre aos 253 anos, tendo sobrevivido à Guerra do Anel",
+        "ru": "Глоин умирает в возрасте 253 лет, пережив Войну Кольца",
+        "tr": "Yüzük Savaşı'nın sonunu da gören Glóin, 253 yaşında ölür",
+        "zh": "格罗因在魔戒大战结束后去世，享年253岁"
+      }
+    }
+  ]
+}

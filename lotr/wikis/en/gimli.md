@@ -1,4 +1,4 @@
-![](gimli/1.jpg)
+![Gimli, son of Glóin, in his helmet and braided red beard (film)](gimli/1.jpg)
 
 > *"Faithless is he that says farewell when the road darkens."*
 >> \- Gimli, to Elrond at Rivendell, in The Fellowship of the Ring
@@ -74,7 +74,7 @@
 
 ## **After the War**
 
-![](gondor/12.jpg)
+![Gandalf rides Shadowfax across the fields towards Minas Tirith (film)](gondor/12.jpg)
 
 #### Minas Tirith, whose gate Gimli's people later rebuilt (film)
 

@@ -1,4 +1,4 @@
-![](khamul/1.jpg)
+![Khamûl a cavalo, de espada em punho, ante uma fortaleza com tochas, ao luar](khamul/1.jpg)
 
 > *"Condado... Bolseiro..."*
 >> \- Khamûl, para o Fazendeiro Magote (filme)

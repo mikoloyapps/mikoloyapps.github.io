@@ -1,4 +1,4 @@
-![](morgoth/1.jpg)
+![Morgoth en armure noire, les trois Silmarils étincelant à sa couronne](morgoth/1.jpg)
 
 > *« Ils mourront sans espoir, en maudissant et la vie et la mort. »*
 >> \- Morgoth, à Húrin dans Les Enfants de Húrin

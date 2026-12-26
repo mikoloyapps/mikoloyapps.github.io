@@ -1,4 +1,4 @@
-![](daeron/1.jpg)
+![O menestrel Daeron toca sua flauta, coroado de samambaias e flores](daeron/1.jpg)
 
 <53>**Daeron** foi um elfo sindarin de Doriath, mestre das tradições e menestrel do Rei Thingol. Devido ao seu amor por Lúthien, tinha ciúmes de Beren Erchamion e foi uma figura-chave na delação do amor dos dois a Thingol.
 

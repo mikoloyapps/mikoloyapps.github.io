@@ -1,4 +1,4 @@
-![](elves/1.jpg)
+![Rivendel, el refugio élfico entre las cascadas de su valle escondido](elves/1.jpg)
 
 <53>Los **Elfos** fueron los primeros y los mayores de los Hijos de Ilúvatar, y se los consideraba la más hermosa y sabia de las razas terrenales de Arda. Se llamaban a sí mismos los **Quendi**, en referencia a que, en el momento de su creación, eran los únicos seres vivos dotados de habla que conocían.
 

@@ -1,4 +1,4 @@
-![](edoras/1.jpg)
+![Edoras und die Goldene Halle am Fuß des Weißen Gebirges](edoras/1.jpg)
 
 > *„Ihr Schein leuchtet weit über das Land.“*
 >> \- Legolas zu Gandalf, Aragorn und Gimli, in „Die zwei Türme“

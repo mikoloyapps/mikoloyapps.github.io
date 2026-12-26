@@ -1,4 +1,4 @@
-![](rivendell/1.jpg)
+![La Communauté quitte Fondcombe par le pont de pierre (film)](rivendell/1.jpg)
 
 > *« Le simple fait de se trouver là était un remède à la fatigue, à la peur et à la tristesse. »*
 >> \- Le narrateur, à propos de la maison d'Elrond, dans La Communauté de l'Anneau

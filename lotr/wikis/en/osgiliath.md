@@ -1,4 +1,4 @@
-![](osgiliath/1.jpg)
+![Gondor's soldiers in the ruins of Osgiliath, Minas Tirith far behind (film)](osgiliath/1.jpg)
 
 > *"Their chief city was Osgiliath, Citadel of the Stars"*
 >> \- Elrond, to the Council in Rivendell, in The Fellowship of the Ring
@@ -83,7 +83,7 @@
 
 <53>Elendil's people had saved seven palantíri from Númenor, stones that showed distant things and let their users speak mind to mind. The one at Osgiliath, kept beneath the Dome of Stars, was the chief of them all. It was too heavy for one man to lift, and it alone could look in on the exchanges between the others.
 
-![](pippin/5.jpg)
+![Saruman reaches over the palantír as the Eye of Sauron burns in it (film)](pippin/5.jpg)
 
 #### Saruman with a palantír, one of the seven seeing-stones (film)
 

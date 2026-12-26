@@ -1,0 +1,212 @@
+{
+  "sentence": {
+    "en": "Dior, son of Beren and Lúthien, was the first of the Half-elven and the last King of Doriath, slain after he gave the Sons of Fëanor no answer about a Silmaril.",
+    "de": "Dior, Sohn von Beren und Lúthien, war der erste Halbelb und der letzte König von Doriath, erschlagen, nachdem er den Söhnen Feanors wegen eines Silmaril keine Antwort gegeben hatte.",
+    "es": "Dior, hijo de Beren y Lúthien, fue el primero de los Medio Elfos y el último Rey de Doriath; murió tras dejar sin respuesta a los Hijos de Fëanor, que reclamaban un Silmaril.",
+    "fr": "Dior, fils de Beren et Lúthien, fut le premier des Semi-elfes et le dernier Roi de Doriath, tué pour avoir laissé sans réponse les Fils de Fëanor qui réclamaient un Silmaril.",
+    "it": "Dior, figlio di Beren e Lúthien, fu il primo dei Mezzelfi e l'ultimo Re del Doriath, ucciso dopo aver lasciato senza risposta i Figli di Fëanor a proposito di un Silmaril.",
+    "ja": "ベレンとルーシエンの息子ディオルは、最初の半エルフにしてドリアス最後の王であり、シルマリルをめぐるフェアノールの息子たちの要求に返答せず、のちに討たれた。",
+    "ko": "베렌과 루시엔의 아들 디오르는 최초의 반요정이자 도리아스의 마지막 왕으로, 실마릴을 요구하는 페아노르의 아들들에게 답하지 않았다가 죽임을 당했다.",
+    "pt": "Dior, filho de Beren e Lúthien, foi o primeiro dos meio-elfos e o último Rei de Doriath, morto após deixar os Filhos de Fëanor sem resposta sobre uma Silmaril.",
+    "ru": "Диор, сын Берена и Лутиэн, был первым из полуэльфов и последним Королём Дориата; его убили после того, как он не дал Сыновьям Феанора ответа о Сильмарилле.",
+    "tr": "Beren ile Lúthien'in oğlu Dior, Yarımelflerin ilki ve Doriath'ın son kralıydı; bir Silmaril konusunda Fëanor'un Oğulları'nı yanıtsız bırakınca öldürüldü.",
+    "zh": "贝伦与露西恩之子迪奥是第一位半精灵，也是多瑞亚斯的末代国王；费艾诺众子前来索要一颗精灵宝钻，他未予答复，终遭杀害。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Beren and Lúthien",
+        "de": "Beren und Lúthien",
+        "es": "Beren y Lúthien",
+        "fr": "Beren et Lúthien",
+        "it": "Beren e Lúthien",
+        "ja": "ベレンとルーシエン",
+        "ko": "베렌과 루시엔",
+        "pt": "Beren e Lúthien",
+        "ru": "Берен и Лутиэн",
+        "tr": "Beren ile Lúthien",
+        "zh": "贝伦与露西恩"
+      },
+      "wiki": "luthien"
+    },
+    {
+      "label": "race",
+      "text": {
+        "en": "First of the Half-elven",
+        "de": "Erster der Halbelben",
+        "es": "Primero de los Medio Elfos",
+        "fr": "Premier des Semi-elfes",
+        "it": "Primo dei Mezzelfi",
+        "ja": "最初の半エルフ",
+        "ko": "최초의 반요정",
+        "pt": "Primeiro dos meio-elfos",
+        "ru": "Первый из полуэльфов",
+        "tr": "Yarımelflerin ilki",
+        "zh": "首位半精灵"
+      }
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Second and last King of Doriath",
+        "de": "Zweiter und letzter König von Doriath",
+        "es": "Segundo y último Rey de Doriath",
+        "fr": "Deuxième et dernier Roi de Doriath",
+        "it": "Secondo e ultimo Re del Doriath",
+        "ja": "ドリアスの第二代にして最後の王",
+        "ko": "도리아스의 두 번째이자 마지막 왕",
+        "pt": "Segundo e último Rei de Doriath",
+        "ru": "Второй и последний Король Дориата",
+        "tr": "Doriath'ın ikinci ve son Kralı",
+        "zh": "多瑞亚斯第二任暨末代国王"
+      }
+    },
+    {
+      "label": "children",
+      "text": {
+        "en": "Eluréd, Elurín and Elwing",
+        "de": "Eluréd, Elurín und Elwing",
+        "es": "Eluréd, Elurín y Elwing",
+        "fr": "Eluréd, Elurín et Elwing",
+        "it": "Eluréd, Elurín e Elwing",
+        "ja": "エルレード、エルリーン、エルウィング",
+        "ko": "엘루레드, 엘루린, 엘윙",
+        "pt": "Eluréd, Elurín e Elwing",
+        "ru": "Элуред, Элурин и Эльвинг",
+        "tr": "Eluréd, Elurín ve Elwing",
+        "zh": "埃路瑞德、埃路林与埃尔汶"
+      },
+      "wiki": "elwing"
+    },
+    {
+      "label": "killedBy",
+      "wiki": "sonsOfFeanor"
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 470",
+      "text": {
+        "en": "Dior is born to Beren and Lúthien on Tol Galen in East Beleriand",
+        "de": "Dior kommt auf Tol Galen in Ost-Beleriand als Sohn von Beren und Lúthien zur Welt",
+        "es": "Dior, hijo de Beren y Lúthien, nace en Tol Galen, en Beleriand Oriental",
+        "fr": "Dior, fils de Beren et Lúthien, naît à Tol Galen, dans le Beleriand Oriental",
+        "it": "Dior nasce da Beren e Lúthien a Tol Galen, nel Beleriand Orientale",
+        "ja": "ディオルが東ベレリアンドのトル・ガレンで、ベレンとルーシエンの子として生まれる",
+        "ko": "디오르가 동벨레리안드의 톨 갈렌에서 베렌과 루시엔의 아들로 태어난다",
+        "pt": "Dior, filho de Beren e Lúthien, nasce em Tol Galen, em Beleriand Oriental",
+        "ru": "У Берена и Лутиэн на Тол Галене в Восточном Белерианде рождается сын Диор",
+        "tr": "Dior, Doğu Beleriand'daki Tol Galen'de Beren ile Lúthien'in oğlu olarak doğar",
+        "zh": "贝伦与露西恩之子迪奥在东贝烈瑞安德的托尔嘉兰出生"
+      }
+    },
+    {
+      "when": "FA 497",
+      "text": {
+        "en": "Dior marries Nimloth, a princess of Doriath and niece of Celeborn",
+        "de": "Dior heiratet Nimloth, eine Prinzessin aus Doriath und Nichte Celeborns",
+        "es": "Dior se casa con Nimloth, princesa de Doriath y sobrina de Celeborn",
+        "fr": "Dior épouse Nimloth, princesse de Doriath et nièce de Celeborn",
+        "it": "Dior sposa Nimloth, principessa del Doriath e nipote di Celeborn",
+        "ja": "ディオルが、ドリアスの公女でケレボルンの姪にあたるニムロスを妻に迎える",
+        "ko": "디오르가 도리아스의 공주이자 켈레보른의 조카딸인 님로스와 결혼한다",
+        "pt": "Dior se casa com Nimloth, princesa de Doriath e sobrinha de Celeborn",
+        "ru": "Диор берёт в жёны Нимлот, принцессу Дориата и племянницу Келеборна",
+        "tr": "Dior, Doriath prensesi ve Celeborn'un yeğeni Nimloth'la evlenir",
+        "zh": "迪奥迎娶多瑞亚斯的公主、凯勒博恩的侄女宁洛丝"
+      }
+    },
+    {
+      "text": {
+        "en": "Dwarves kill Thingol for the Nauglamír, and Dior becomes King of Doriath",
+        "de": "Zwerge töten Thingol wegen des Nauglamír, und Dior wird König von Doriath",
+        "es": "Unos enanos matan a Thingol por el Nauglamír, y Dior se convierte en Rey de Doriath",
+        "fr": "Des Nains tuent Thingol pour s'emparer du Nauglamír, et Dior devient Roi de Doriath",
+        "it": "I Nani uccidono Thingol per il Nauglamír, e Dior diventa Re del Doriath",
+        "ja": "ドワーフがナウグラミーアを狙ってシンゴルを殺し、ディオルがドリアスの王となる",
+        "ko": "난쟁이들이 나우글라미르를 노려 싱골을 죽이고, 디오르가 도리아스의 왕이 된다",
+        "pt": "Anões matam Thingol para ficar com o Nauglamír, e Dior se torna Rei de Doriath",
+        "ru": "Гномы убивают Тингола из-за Наугламира, и Диор становится Королём Дориата",
+        "tr": "Cüceler Nauglamír için Thingol'ü öldürür ve Dior, Doriath Kralı olur",
+        "zh": "矮人为夺取瑙格拉弥尔杀害辛葛，迪奥成为多瑞亚斯国王"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior inherits the Silmaril that Beren and Lúthien had kept",
+        "de": "Dior erbt den Silmaril, den Beren und Lúthien gehütet hatten",
+        "es": "Dior hereda el Silmaril que habían guardado Beren y Lúthien",
+        "fr": "Dior hérite du Silmaril que Beren et Lúthien avaient conservé",
+        "it": "Dior eredita il Silmaril che Beren e Lúthien avevano custodito",
+        "ja": "ベレンとルーシエンが手元に置いていたシルマリルを、ディオルが受け継ぐ",
+        "ko": "디오르가 베렌과 루시엔이 간직하던 실마릴을 물려받는다",
+        "pt": "Dior herda a Silmaril que Beren e Lúthien haviam guardado",
+        "ru": "Диор наследует Сильмарилл, который хранили Берен и Лутиэн",
+        "tr": "Beren ile Lúthien'in sakladığı Silmaril, Dior'a miras kalır",
+        "zh": "迪奥继承贝伦与露西恩保有的精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior gives no answer when the Sons of Fëanor claim the Silmaril",
+        "de": "Dior gibt keine Antwort, als die Söhne Feanors den Silmaril fordern",
+        "es": "Dior no da respuesta alguna cuando los Hijos de Fëanor reclaman el Silmaril",
+        "fr": "Dior ne donne aucune réponse aux Fils de Fëanor qui réclament le Silmaril",
+        "it": "Dior non dà risposta quando i Figli di Fëanor rivendicano il Silmaril",
+        "ja": "フェアノールの息子たちがシルマリルの引き渡しを求めるが、ディオルは返答しない",
+        "ko": "페아노르의 아들들이 실마릴을 요구하지만 디오르는 답하지 않는다",
+        "pt": "Dior não dá resposta quando os Filhos de Fëanor reivindicam a Silmaril",
+        "ru": "Сыновья Феанора требуют Сильмарилл, но Диор оставляет их без ответа",
+        "tr": "Fëanor'un Oğulları Silmaril'de hak iddia edince Dior onlara yanıt vermez",
+        "zh": "费艾诺众子索要精灵宝钻，迪奥不予答复"
+      }
+    },
+    {
+      "when": "FA 506",
+      "text": {
+        "en": "Dior kills Celegorm when the Sons of Fëanor attack Menegroth, but he and Nimloth are slain",
+        "de": "Dior tötet Celegorm beim Angriff der Söhne Feanors auf Menegroth, wird aber mit Nimloth erschlagen",
+        "es": "Dior mata a Celegorm cuando los Hijos de Fëanor atacan Menegroth, pero él y Nimloth también mueren",
+        "fr": "Les Fils de Fëanor attaquent Menegroth ; Dior tue Celegorm, mais il est tué à son tour, ainsi que Nimloth",
+        "it": "Dior uccide Celegorm quando i Figli di Fëanor assalgono Menegroth, ma cade insieme a Nimloth",
+        "ja": "フェアノールの息子たちがメネグロスを襲い、ディオルはケレゴルムを討つも、ニムロスとともに殺される",
+        "ko": "페아노르의 아들들이 메네그로스를 치자 디오르는 켈레고름을 죽이지만 님로스와 함께 목숨을 잃는다",
+        "pt": "Dior mata Celegorm quando os Filhos de Fëanor atacam Menegroth, mas ele e Nimloth são mortos",
+        "ru": "Сыновья Феанора нападают на Менегрот; Диор убивает Келегорма, но гибнет и сам вместе с Нимлот",
+        "tr": "Fëanor'un Oğulları Menegroth'a saldırınca Dior, Celegorm'u öldürür ama Nimloth'la birlikte öldürülür",
+        "zh": "费艾诺众子进攻明霓国斯，迪奥杀死凯勒巩，但他与宁洛丝也双双遇害"
+      }
+    },
+    {
+      "text": {
+        "en": "Servants of Celegorm leave Dior's young sons Eluréd and Elurín to die in the woods",
+        "de": "Diener Celegorms setzen Diors kleine Söhne Eluréd und Elurín im Wald aus und überlassen sie dem Tod",
+        "es": "Los sirvientes de Celegorm abandonan a Eluréd y Elurín, los hijos pequeños de Dior, a morir en el bosque",
+        "fr": "Des serviteurs de Celegorm abandonnent à la mort dans les bois Eluréd et Elurín, les jeunes fils de Dior",
+        "it": "I servi di Celegorm abbandonano a morire nei boschi Eluréd e Elurín, i figlioletti di Dior",
+        "ja": "ケレゴルムの召使いたちが、ディオルの幼い息子エルレードとエルリーンを森に捨てて見殺しにする",
+        "ko": "켈레고름의 부하들이 디오르의 어린 아들 엘루레드와 엘루린을 숲에 버려 죽게 한다",
+        "pt": "Servos de Celegorm abandonam Eluréd e Elurín, os filhos pequenos de Dior, para morrer na floresta",
+        "ru": "Слуги Келегорма бросают малолетних сыновей Диора, Элуреда и Элурина, умирать в лесу",
+        "tr": "Celegorm'un hizmetkârları, Dior'un küçük oğulları Eluréd ve Elurín'i ormanda ölüme terk eder",
+        "zh": "凯勒巩的仆从将迪奥的幼子埃路瑞德与埃路林丢弃在森林中等死"
+      }
+    },
+    {
+      "text": {
+        "en": "Dior's daughter Elwing escapes with the Silmaril to the Havens of Sirion",
+        "de": "Diors Tochter Elwing entkommt mit dem Silmaril zu den Häfen des Sirion",
+        "es": "Elwing, hija de Dior, escapa con el Silmaril a los Puertos del Sirion",
+        "fr": "Elwing, fille de Dior, s'enfuit avec le Silmaril jusqu'aux Havres du Sirion",
+        "it": "Elwing, figlia di Dior, fugge con il Silmaril ai Porti del Sirion",
+        "ja": "ディオルの娘エルウィングが、シルマリルを携えてシリオンの港へ逃れる",
+        "ko": "디오르의 딸 엘윙이 실마릴을 지니고 시리온 항구로 피신한다",
+        "pt": "Elwing, filha de Dior, foge com a Silmaril para os Portos do Sirion",
+        "ru": "Дочь Диора Эльвинг спасается бегством в Гавани Сириона и уносит с собой Сильмарилл",
+        "tr": "Dior'un kızı Elwing, Silmaril'le birlikte Sirion Limanları'na kaçar",
+        "zh": "迪奥之女埃尔汶带着精灵宝钻逃往西瑞安港"
+      }
+    }
+  ]
+}

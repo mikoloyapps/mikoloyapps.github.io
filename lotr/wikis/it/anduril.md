@@ -1,4 +1,4 @@
-![](aragorn/9.jpg)
+![Aragorn, Legolas e Gimli di fronte a una schiera armata, di notte](aragorn/9.jpg)
 
 > *"Nuova sarà la lama ora rotta, E re quel ch'è senza corona."*
 >> \- Gandalf, nella lettera a Frodo a Brea, da La Compagnia dell'Anello
@@ -36,7 +36,7 @@
 
 ## **Riforgiata**
 
-![](rivendell/1.jpg)
+![La Compagnia lascia Gran Burrone attraversando il ponte di pietra (film)](rivendell/1.jpg)
 
 #### Gran Burrone, dove i fabbri elfici forgiarono di nuovo la spada (film)
 

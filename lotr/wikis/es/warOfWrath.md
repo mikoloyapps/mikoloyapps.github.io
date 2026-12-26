@@ -1,4 +1,4 @@
-![](warOfWrath/1.jpg)
+![Los dragones alados se abaten sobre la hueste de los Valar](warOfWrath/1.jpg)
 
 > *"los Elfos creyeron que el mal había terminado para siempre, y no era así"*
 >> \- Elrond, ante el Concilio en Rivendel, en La Comunidad del Anillo
@@ -12,7 +12,7 @@
 
 ## **Una súplica al otro lado del Mar**
 
-![](elwing/1.jpg)
+![Elwing la Blanca, con aves blancas que vuelan a su lado entre las nubes](elwing/1.jpg)
 
 #### Elwing entre las aves blancas del Mar
 

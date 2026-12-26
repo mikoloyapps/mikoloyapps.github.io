@@ -1,0 +1,182 @@
+{
+  "sentence": {
+    "en": "The grandson of Fëanor who forged the Three Rings of the Elves, Celebrimbor died under torture without telling Sauron where they were.",
+    "de": "Celebrimbor, der Enkel Feanors, schmiedete die Drei Ringe der Elben und starb unter der Folter, ohne Sauron zu verraten, wo sie waren.",
+    "es": "Nieto de Fëanor y forjador de los Tres Anillos de los Elfos, Celebrimbor murió bajo tortura sin revelar a Sauron dónde estaban.",
+    "fr": "Petit-fils de Fëanor, Celebrimbor forgea les Trois Anneaux des Elfes et mourut sous la torture sans révéler à Sauron où ils se trouvaient.",
+    "it": "Nipote di Fëanor e artefice dei Tre Anelli degli Elfi, Celebrimbor morì sotto tortura senza rivelare a Sauron dove fossero.",
+    "ja": "エルフの三つの指輪を鍛えたフェアノールの孫ケレブリンボールは、拷問を受けて命を落としながらも、そのありかをサウロンに明かさなかった。",
+    "ko": "페아노르의 손자로 요정의 세 반지를 벼려 낸 켈레브림보르는 모진 고문 속에서도 반지의 행방을 사우론에게 끝내 말하지 않고 죽었다.",
+    "pt": "Neto de Fëanor e forjador dos Três Anéis dos elfos, Celebrimbor morreu sob tortura sem revelar a Sauron onde eles estavam.",
+    "ru": "Внук Феанора Келебримбор выковал Три кольца эльфов и умер под пытками, так и не открыв Саурону, где они находятся.",
+    "tr": "Fëanor'un torunu Celebrimbor, elflerin Üç Yüzük'ünü dövdü ve işkence altında can verirken bile yerlerini Sauron'a söylemedi.",
+    "zh": "费艾诺之孙凯勒布林博铸成了精灵的三戒，他受尽酷刑而死，也没有向索隆吐露三戒的下落。"
+  },
+  "facts": [
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Forging the Three Rings of the Elves",
+        "de": "Schmied der Drei Ringe der Elben",
+        "es": "Forjar los Tres Anillos de los Elfos",
+        "fr": "La forge des Trois Anneaux des Elfes",
+        "it": "La forgiatura dei Tre Anelli degli Elfi",
+        "ja": "エルフの三つの指輪を鍛えたこと",
+        "ko": "요정의 세 반지 제작",
+        "pt": "A forja dos Três Anéis dos elfos",
+        "ru": "Создание Трёх колец эльфов",
+        "tr": "Elflerin Üç Yüzük'ünü dövmesi",
+        "zh": "铸造精灵三戒"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "curufin"
+    },
+    {
+      "label": "realm",
+      "text": {
+        "en": "Eregion, near Khazad-dûm",
+        "de": "Eregion, nahe Khazad-dûm",
+        "es": "Eregion, cerca de Khazad-dûm",
+        "fr": "Eregion, près de Khazad-dûm",
+        "it": "Eregion, presso Khazad-dûm",
+        "ja": "カザド＝ドゥムに近いエレギオン",
+        "ko": "크하잣둠 인근의 에레기온",
+        "pt": "Eregion, perto de Khazad-dûm",
+        "ru": "Эрегион, близ Кхазад-дума",
+        "tr": "Khazad-dûm yakınındaki Eregion",
+        "zh": "埃瑞吉安，邻近卡扎督姆"
+      }
+    },
+    {
+      "label": "killedBy",
+      "wiki": "sauron"
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Charles Edwards",
+        "de": "Charles Edwards",
+        "es": "Charles Edwards",
+        "fr": "Charles Edwards",
+        "it": "Charles Edwards",
+        "ja": "チャールズ・エドワーズ",
+        "ko": "찰스 에드워즈",
+        "pt": "Charles Edwards",
+        "ru": "Чарльз Эдвардс",
+        "tr": "Charles Edwards",
+        "zh": "查尔斯·爱德华兹"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Celebrimbor stays in Nargothrond when his father Curufin is driven out",
+        "de": "Celebrimbor bleibt in Nargothrond, als sein Vater Curufin vertrieben wird",
+        "es": "Celebrimbor se queda en Nargothrond cuando expulsan a su padre, Curufin",
+        "fr": "Celebrimbor reste à Nargothrond lorsque son père, Curufin, en est chassé",
+        "it": "Celebrimbor resta a Nargothrond quando suo padre Curufin ne viene scacciato",
+        "ja": "父クルフィンがナルゴスロンドを追われるが、ケレブリンボールは同地にとどまる",
+        "ko": "아버지 쿠루핀이 쫓겨날 때 켈레브림보르는 나르고스론드에 남는다",
+        "pt": "Celebrimbor permanece em Nargothrond quando seu pai, Curufin, é expulso",
+        "ru": "Келебримбор остаётся в Нарготронде, когда его отца Куруфина изгоняют",
+        "tr": "Babası Curufin Nargothrond'dan kovulunca Celebrimbor orada kalır",
+        "zh": "父亲库茹芬被逐出纳国斯隆德，凯勒布林博留了下来"
+      }
+    },
+    {
+      "text": {
+        "en": "Celebrimbor settles in Eregion and befriends the Dwarves of Khazad-dûm",
+        "de": "Celebrimbor lässt sich in Eregion nieder und schließt Freundschaft mit den Zwergen von Khazad-dûm",
+        "es": "Celebrimbor se establece en Eregion y traba amistad con los Enanos de Khazad-dûm",
+        "fr": "Celebrimbor s'établit en Eregion et se lie d'amitié avec les Nains de Khazad-dûm",
+        "it": "Celebrimbor si stabilisce nell'Eregion e stringe amicizia con i Nani di Khazad-dûm",
+        "ja": "ケレブリンボールがエレギオンに移り住み、カザド＝ドゥムのドワーフと親交を結ぶ",
+        "ko": "켈레브림보르가 에레기온에 정착해 크하잣둠의 난쟁이들과 친구가 된다",
+        "pt": "Celebrimbor se estabelece em Eregion e faz amizade com os anões de Khazad-dûm",
+        "ru": "Келебримбор поселяется в Эрегионе и заводит дружбу с гномами Кхазад-дума",
+        "tr": "Celebrimbor Eregion'a yerleşir ve Khazad-dûm cüceleriyle dostluk kurar",
+        "zh": "凯勒布林博定居埃瑞吉安，与卡扎督姆的矮人结下友谊"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron comes to Eregion as Annatar and teaches Celebrimbor's smiths to make rings",
+        "de": "Sauron kommt als Annatar nach Eregion und lehrt Celebrimbors Schmiede die Kunst des Ringmachens",
+        "es": "Sauron llega a Eregion como Annatar y enseña a los herreros de Celebrimbor a hacer anillos",
+        "fr": "Sauron vient en Eregion sous le nom d'Annatar et apprend aux forgerons de Celebrimbor à créer des anneaux",
+        "it": "Sauron giunge nell'Eregion come Annatar e insegna ai fabbri di Celebrimbor a creare anelli",
+        "ja": "サウロンがアンナタールと名乗ってエレギオンを訪れ、ケレブリンボールの工人たちに指輪の作り方を教える",
+        "ko": "사우론이 안나타르로 가장해 에레기온에 와서 켈레브림보르의 장인들에게 반지 제작술을 가르친다",
+        "pt": "Sauron chega a Eregion como Annatar e ensina os ferreiros de Celebrimbor a fazer anéis",
+        "ru": "Саурон приходит в Эрегион под именем Аннатар и учит кузнецов Келебримбора делать кольца",
+        "tr": "Sauron, Annatar adıyla Eregion'a gelir ve Celebrimbor'un demircilerine yüzük yapmayı öğretir",
+        "zh": "索隆化名安纳塔来到埃瑞吉安，向凯勒布林博手下的工匠传授铸戒之法"
+      }
+    },
+    {
+      "text": {
+        "en": "Celebrimbor forges Vilya, Narya and Nenya without Sauron's help",
+        "de": "Celebrimbor schmiedet Vilya, Narya und Nenya ohne Saurons Hilfe",
+        "es": "Celebrimbor forja Vilya, Narya y Nenya sin la ayuda de Sauron",
+        "fr": "Celebrimbor forge Vilya, Narya et Nenya sans l'aide de Sauron",
+        "it": "Celebrimbor forgia Vilya, Narya e Nenya senza l'aiuto di Sauron",
+        "ja": "ケレブリンボールがサウロンの手を借りずにヴィルヤ、ナルヤ、ネンヤを鍛える",
+        "ko": "켈레브림보르가 사우론의 도움 없이 빌랴, 나랴, 네냐를 벼려 낸다",
+        "pt": "Celebrimbor forja Vilya, Narya e Nenya sem a ajuda de Sauron",
+        "ru": "Келебримбор куёт Вилью, Нарью и Нэнью без помощи Саурона",
+        "tr": "Celebrimbor; Vilya, Narya ve Nenya'yı Sauron'un yardımı olmadan döver",
+        "zh": "凯勒布林博不借索隆之力，独自铸成维雅、纳雅和南雅"
+      }
+    },
+    {
+      "text": {
+        "en": "Sauron puts on the One Ring, and the Elves of Eregion see who he is",
+        "de": "Sauron steckt sich den Einen Ring an, und die Elben von Eregion erkennen, wer er ist",
+        "es": "Sauron se pone el Anillo Único y los Elfos de Eregion descubren quién es",
+        "fr": "Sauron passe l'Anneau Unique à son doigt, et les Elfes d'Eregion découvrent qui il est",
+        "it": "Sauron si mette al dito l'Unico Anello e gli Elfi dell'Eregion capiscono chi è",
+        "ja": "サウロンが一つの指輪をはめ、エレギオンのエルフたちがその正体を悟る",
+        "ko": "사우론이 절대반지를 끼자 에레기온의 요정들이 그의 정체를 알아차린다",
+        "pt": "Sauron põe o Um Anel no dedo, e os elfos de Eregion percebem quem ele é",
+        "ru": "Саурон надевает Кольцо Всевластья, и эльфы Эрегиона понимают, кто он такой",
+        "tr": "Sauron Tek Yüzük'ü takar ve Eregion elfleri onun kim olduğunu anlar",
+        "zh": "索隆戴上至尊戒，埃瑞吉安的精灵识破了他的真面目"
+      }
+    },
+    {
+      "when": "SA 1693",
+      "text": {
+        "en": "Celebrimbor sends the Three Rings away to Gil-galad and Galadriel",
+        "de": "Celebrimbor schickt die Drei Ringe fort zu Gil-galad und Galadriel",
+        "es": "Celebrimbor pone a salvo los Tres Anillos enviándolos a Gil-galad y Galadriel",
+        "fr": "Celebrimbor éloigne les Trois Anneaux en les envoyant à Gil-galad et à Galadriel",
+        "it": "Celebrimbor manda lontano i Tre Anelli, affidandoli a Gil-galad e Galadriel",
+        "ja": "ケレブリンボールが三つの指輪をギル＝ガラドとガラドリエルのもとへ送り出す",
+        "ko": "켈레브림보르가 세 반지를 길갈라드와 갈라드리엘에게 멀리 보낸다",
+        "pt": "Celebrimbor envia os Três Anéis para longe, aos cuidados de Gil-galad e Galadriel",
+        "ru": "Келебримбор отсылает Три кольца Гил-галаду и Галадриэли",
+        "tr": "Celebrimbor Üç Yüzük'ü uzağa, Gil-galad ile Galadriel'e gönderir",
+        "zh": "凯勒布林博将三戒送走，交给吉尔-加拉德和加拉德瑞尔"
+      }
+    },
+    {
+      "when": "SA 1697",
+      "text": {
+        "en": "Sauron lays waste to Eregion, and Celebrimbor dies under torture without betraying the Three",
+        "de": "Sauron verwüstet Eregion, und Celebrimbor stirbt unter der Folter, ohne die Drei zu verraten",
+        "es": "Sauron arrasa Eregion y Celebrimbor muere bajo tortura sin delatar el paradero de los Tres",
+        "fr": "Sauron ravage l'Eregion, et Celebrimbor meurt sous la torture sans trahir le secret des Trois",
+        "it": "Sauron devasta l'Eregion e Celebrimbor muore sotto tortura senza tradire il segreto dei Tre",
+        "ja": "サウロンがエレギオンを蹂躙し、ケレブリンボールは拷問を受けても三つの指輪のことを明かさずに死ぬ",
+        "ko": "사우론이 에레기온을 초토화하고, 켈레브림보르는 고문에도 세 반지의 비밀을 지킨 채 죽는다",
+        "pt": "Sauron devasta Eregion, e Celebrimbor morre sob tortura sem trair o segredo dos Três",
+        "ru": "Саурон опустошает Эрегион, а Келебримбор умирает под пытками, не выдав Трёх колец",
+        "tr": "Sauron Eregion'u yakıp yıkar, Celebrimbor ise Üçler'i ele vermeden işkence altında ölür",
+        "zh": "索隆将埃瑞吉安夷为废墟，凯勒布林博受酷刑而死，始终没有泄露三戒的秘密"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](theShire/1.jpg)
+![La Colline à Hobbitebourg, et Cul-de-Sac sous l'arbre du sommet (décor de film)](theShire/1.jpg)
 
 > *« J'aimerais sauver la Comté, si je le pouvais »*
 >> \- Frodon, à Gandalf, à Cul-de-Sac, dans La Communauté de l'Anneau

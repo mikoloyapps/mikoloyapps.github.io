@@ -1,4 +1,4 @@
-![](erestor/1.jpg)
+![Erestor prend la parole lors d'un conseil, autour d'une table à Fondcombe](erestor/1.jpg)
 
 > *« C'est là le chemin du désespoir. De la folie, dirais-je, si la longue sagesse d'Elrond ne me l'interdisait. »*
 >> \- La Communauté de l'Anneau

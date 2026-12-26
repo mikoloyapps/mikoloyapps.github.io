@@ -1,4 +1,4 @@
-![](sonsOfFeanor/2.jpg)
+![Fëanor'un yedi oğlu, otlarla kaplı bir ovada at sırtında](sonsOfFeanor/2.jpg)
 
 <53>Büyük Noldorin Kral Fëanor'un yedi oğlu, yani **Fëanor'un Oğulları**, halklarını Valinor'dan çıkarıp Beleriand'ın kuzeydoğusuna götürdüler ve oradaki krallıkları yönettiler:
 

@@ -1,0 +1,173 @@
+{
+  "sentence": {
+    "en": "Orodreth took up the crown of Nargothrond that Finrod laid down, and lost the hidden city after Túrin talked him into open war against Morgoth.",
+    "de": "Orodreth nahm die Krone Nargothronds auf, die Finrod niedergelegt hatte, und verlor die verborgene Stadt, nachdem Túrin ihn zum offenen Krieg gegen Morgoth überredet hatte.",
+    "es": "Orodreth ciñó la corona de Nargothrond a la que Finrod había renunciado, y perdió la ciudad escondida cuando Túrin lo convenció de librar una guerra abierta contra Morgoth.",
+    "fr": "Orodreth ceignit la couronne de Nargothrond à laquelle Finrod avait renoncé, puis perdit la cité cachée pour avoir écouté Túrin, qui le poussait à la guerre ouverte contre Morgoth.",
+    "it": "Orodreth cinse la corona di Nargothrond deposta da Finrod e perse la città nascosta dopo che Túrin lo ebbe convinto alla guerra aperta contro Morgoth.",
+    "ja": "フィンロドが置いた王冠を継いでナルゴスロンドの王となるが、トゥーリンに説かれてモルゴスとの公然たる戦いに踏み切り、隠れ都市を失ったオロドレス。その治世をたどる。",
+    "ko": "오로드레스는 핀로드가 내려놓은 나르고스론드의 왕관을 이어받았으나, 모르고스와 전면전을 벌이자는 투린의 설득에 넘어가 은둔의 도시를 잃고 말았다.",
+    "pt": "Orodreth assumiu a coroa de Nargothrond, que Finrod havia deposto, e perdeu a cidade oculta depois que Túrin o convenceu a travar guerra aberta contra Morgoth.",
+    "ru": "Ородрет принял корону Нарготронда, которую сложил с себя Финрод, и потерял сокрытый город, когда Турин склонил его к открытой войне с Морготом.",
+    "tr": "Orodreth, Finrod'un bıraktığı Nargothrond tacını devraldı; Túrin'in sözüne uyup Morgoth'a karşı açık savaşa girince de saklı şehri yitirdi.",
+    "zh": "欧洛德瑞斯接过芬罗德放下的纳国斯隆德王冠，后来听从图林的劝说，与魔苟斯公开交战，终致这座隐匿之城沦陷。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Second King of Nargothrond",
+        "de": "Zweiter König von Nargothrond",
+        "es": "Segundo Rey de Nargothrond",
+        "fr": "Second Roi de Nargothrond",
+        "it": "Secondo Re di Nargothrond",
+        "ja": "ナルゴスロンドの第二代の王",
+        "ko": "나르고스론드의 2대 왕",
+        "pt": "Segundo Rei de Nargothrond",
+        "ru": "Второй король Нарготронда",
+        "tr": "Nargothrond'un İkinci Kralı",
+        "zh": "第二任纳国斯隆德国王"
+      }
+    },
+    {
+      "label": "father",
+      "wiki": "finarfin"
+    },
+    {
+      "label": "brother",
+      "wiki": "finrod"
+    },
+    {
+      "label": "daughter",
+      "wiki": "finduilas"
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "Battle of Tumhalad, FA 495",
+        "de": "Schlacht von Tumhalad, 495 E. Z.",
+        "es": "Batalla de Tumhalad, 495 P. E.",
+        "fr": "Bataille de Tumhalad, P.A. 495",
+        "it": "Battaglia di Tumhalad, 495 P.E.",
+        "ja": "第一紀495年、トゥムハラドの合戦",
+        "ko": "제1시대 495년 툼할라드 전투",
+        "pt": "Batalha de Tumhalad, 495 P.E.",
+        "ru": "Битва при Тумхаладе, 495 г. П. Э.",
+        "tr": "Tumhalad Savaşı, B.Ç. 495",
+        "zh": "第一纪元495年，图姆哈拉德之战"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Orodreth goes on to Middle-earth with Fingolfin's host when Finarfin turns back to Valinor",
+        "de": "Orodreth zieht mit Fingolfins Heer weiter nach Mittelerde, als Finarfin nach Valinor umkehrt",
+        "es": "Orodreth sigue hacia la Tierra Media con la hueste de Fingolfin cuando Finarfin regresa a Valinor",
+        "fr": "Orodreth poursuit sa route vers la Terre du Milieu avec l'ost de Fingolfin quand Finarfin regagne Valinor",
+        "it": "Orodreth prosegue verso la Terra di Mezzo con la schiera di Fingolfin quando Finarfin torna a Valinor",
+        "ja": "フィナルフィンがヴァリノールへ引き返し、オロドレスはフィンゴルフィンの軍勢と中つ国へ進む",
+        "ko": "피나르핀이 발리노르로 돌아가자 오로드레스는 핑골핀의 무리와 함께 가운데땅으로 향한다",
+        "pt": "Orodreth segue para a Terra-média com a hoste de Fingolfin quando Finarfin volta a Valinor",
+        "ru": "Ородрет идёт дальше в Средиземье с войском Финголфина, а Финарфин поворачивает назад, в Валинор",
+        "tr": "Finarfin Valinor'a geri dönünce Orodreth, Fingolfin'in ordusuyla Orta Dünya'ya doğru yoluna devam eder",
+        "zh": "菲纳芬折返维林诺，欧洛德瑞斯则随芬国昐的大军继续前往中洲"
+      }
+    },
+    {
+      "when": "FA 457",
+      "text": {
+        "en": "Sauron overruns the isle of Minas Tirith, and Orodreth flees south to Nargothrond",
+        "de": "Sauron überrennt die Insel von Minas Tirith, und Orodreth flieht südwärts nach Nargothrond",
+        "es": "Sauron conquista la isla de Minas Tirith, y Orodreth huye al sur, a Nargothrond",
+        "fr": "Sauron s'empare de l'île de Minas Tirith, et Orodreth s'enfuit au sud, à Nargothrond",
+        "it": "Sauron espugna l'isola di Minas Tirith e Orodreth fugge a sud, a Nargothrond",
+        "ja": "サウロンがミナス・ティリスの島を攻め落とし、オロドレスは南のナルゴスロンドへ逃れる",
+        "ko": "사우론이 미나스 티리스 섬을 함락하고, 오로드레스는 남쪽 나르고스론드로 피신한다",
+        "pt": "Sauron toma a ilha de Minas Tirith, e Orodreth foge para o sul, rumo a Nargothrond",
+        "ru": "Саурон захватывает остров с крепостью Минас Тирит, и Ородрет бежит на юг, в Нарготронд",
+        "tr": "Sauron, Minas Tirith adasını ele geçirir; Orodreth güneye, Nargothrond'a kaçar",
+        "zh": "索隆攻占米那斯提力斯所在的岛屿，欧洛德瑞斯南逃至纳国斯隆德"
+      }
+    },
+    {
+      "when": "FA 465",
+      "text": {
+        "en": "Finrod lays down his crown to join Beren's quest, and Orodreth rules as regent",
+        "de": "Finrod legt die Krone nieder, um Beren auf seiner Fahrt zu begleiten, und Orodreth herrscht als Regent",
+        "es": "Finrod renuncia a la corona para unirse a la misión de Beren, y Orodreth gobierna como regente",
+        "fr": "Finrod dépose sa couronne pour se joindre à la quête de Beren, et Orodreth assure la régence",
+        "it": "Finrod depone la corona per unirsi alla Cerca di Beren e Orodreth governa come reggente",
+        "ja": "フィンロドがベレンの探索に加わるため王冠を置き、オロドレスが摂政として治める",
+        "ko": "핀로드가 베렌의 원정에 함께하려 왕관을 내려놓고, 오로드레스가 섭정을 맡는다",
+        "pt": "Finrod renuncia à coroa para se juntar à busca de Beren, e Orodreth governa como regente",
+        "ru": "Финрод слагает с себя корону, чтобы отправиться в поход с Береном, и Ородрет правит как наместник",
+        "tr": "Finrod, Beren'in görevine katılmak için tacını bırakır; Orodreth naip olarak hüküm sürer",
+        "zh": "芬罗德放下王冠，加入贝伦的远征，欧洛德瑞斯摄政"
+      }
+    },
+    {
+      "when": "FA 465",
+      "text": {
+        "en": "Orodreth becomes king after Finrod's death and drives out Celegorm and Curufin",
+        "de": "Nach Finrods Tod wird Orodreth König und vertreibt Celegorm und Curufin",
+        "es": "Orodreth se convierte en rey tras la muerte de Finrod y expulsa a Celegorm y Curufin",
+        "fr": "Devenu roi à la mort de Finrod, Orodreth chasse Celegorm et Curufin",
+        "it": "Morto Finrod, Orodreth diventa re e scaccia Celegorm e Curufin",
+        "ja": "フィンロドの死後、オロドレスが王となり、ケレゴルムとクルフィンを追放する",
+        "ko": "핀로드가 죽은 뒤 오로드레스가 왕위에 올라 켈레고름과 쿠루핀을 추방한다",
+        "pt": "Orodreth torna-se rei após a morte de Finrod e expulsa Celegorm e Curufin",
+        "ru": "После гибели Финрода Ородрет становится королём и изгоняет Келегорма и Куруфина",
+        "tr": "Finrod'un ölümünün ardından kral olan Orodreth, Celegorm ile Curufin'i kovar",
+        "zh": "芬罗德死后，欧洛德瑞斯继位为王，逐走凯勒巩和库茹芬"
+      }
+    },
+    {
+      "text": {
+        "en": "Túrin persuades Orodreth to build a bridge at Nargothrond and wage open war",
+        "de": "Túrin überredet Orodreth, bei Nargothrond eine Brücke zu bauen und offen Krieg zu führen",
+        "es": "Túrin convence a Orodreth de construir un puente en Nargothrond y librar una guerra abierta",
+        "fr": "Túrin persuade Orodreth de bâtir un pont à Nargothrond et de mener une guerre ouverte",
+        "it": "Túrin convince Orodreth a costruire un ponte a Nargothrond e a muovere guerra aperta",
+        "ja": "トゥーリンがオロドレスを説き、ナルゴスロンドに橋を架けさせ、公然たる戦いに向かわせる",
+        "ko": "투린이 오로드레스를 설득해 나르고스론드에 다리를 놓고 전면전에 나서게 한다",
+        "pt": "Túrin convence Orodreth a construir uma ponte em Nargothrond e a travar guerra aberta",
+        "ru": "Турин убеждает Ородрета построить мост у Нарготронда и вести открытую войну",
+        "tr": "Túrin, Orodreth'i Nargothrond'a bir köprü yaptırmaya ve açık savaşa girmeye ikna eder",
+        "zh": "图林说服欧洛德瑞斯在纳国斯隆德建造大桥，公开宣战"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Orodreth dies at Tumhalad fighting the hosts of Morgoth and the dragon Glaurung",
+        "de": "Orodreth fällt bei Tumhalad im Kampf gegen Morgoths Heere und den Drachen Glaurung",
+        "es": "Orodreth muere en Tumhalad luchando contra las huestes de Morgoth y el dragón Glaurung",
+        "fr": "Orodreth périt à Tumhalad en combattant les armées de Morgoth et le dragon Glaurung",
+        "it": "Orodreth cade a Tumhalad combattendo contro le schiere di Morgoth e il drago Glaurung",
+        "ja": "オロドレスがトゥムハラドでモルゴスの軍勢と竜グラウルングを相手に戦い、討ち死にする",
+        "ko": "오로드레스가 툼할라드에서 모르고스의 대군과 용 글라우룽에 맞서 싸우다 전사한다",
+        "pt": "Orodreth morre em Tumhalad, lutando contra as hostes de Morgoth e o dragão Glaurung",
+        "ru": "Ородрет гибнет при Тумхаладе в бою с войсками Моргота и драконом Глаурунгом",
+        "tr": "Orodreth, Tumhalad'da Morgoth'un ordularına ve ejderha Glaurung'a karşı savaşırken ölür",
+        "zh": "欧洛德瑞斯在图姆哈拉德迎战魔苟斯的大军与恶龙格劳龙，战死沙场"
+      }
+    },
+    {
+      "when": "FA 495",
+      "text": {
+        "en": "Glaurung and the Orcs cross Túrin's bridge and sack Nargothrond",
+        "de": "Glaurung und die Orks überqueren Túrins Brücke und plündern Nargothrond",
+        "es": "Glaurung y los Orcos cruzan el puente de Túrin y saquean Nargothrond",
+        "fr": "Glaurung et les Orques franchissent le pont de Túrin et mettent Nargothrond à sac",
+        "it": "Glaurung e gli Orchi attraversano il ponte di Túrin e saccheggiano Nargothrond",
+        "ja": "グラウルングとオークがトゥーリンの橋を渡り、ナルゴスロンドを略奪する",
+        "ko": "글라우룽과 오르크들이 투린의 다리를 건너 나르고스론드를 약탈한다",
+        "pt": "Glaurung e os orcs atravessam a ponte de Túrin e saqueiam Nargothrond",
+        "ru": "Глаурунг и орки переходят мост Турина и разоряют Нарготронд",
+        "tr": "Glaurung ile orklar Túrin'in köprüsünden geçip Nargothrond'u yağmalar",
+        "zh": "格劳龙和奥克越过图林所建的大桥，洗劫纳国斯隆德"
+      }
+    }
+  ]
+}

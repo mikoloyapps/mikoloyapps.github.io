@@ -1,4 +1,4 @@
-![](glaurung/1.jpg)
+![Glaurung sputa fuoco sui Nani nella Battaglia delle Innumerevoli Lacrime](glaurung/1.jpg)
 
 > *"Salute, figlio di Húrin. Ben trovato!"*
 >> \- Glaurung a Túrin, davanti alle porte di Nargothrond, in Il Silmarillion
@@ -58,7 +58,7 @@
 
 ## **Morte nella gola**
 
-![](turinTurambar/5.jpg)
+![Túrin giace svenuto accanto a Glaurung morente, sotto gli occhi di Níniel](turinTurambar/5.jpg)
 
 #### Glaurung nella gola, con Túrin disteso accanto alla sua spada
 

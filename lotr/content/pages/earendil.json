@@ -1,0 +1,229 @@
+{
+  "sentence": {
+    "en": "Eärendil the mariner sailed to Valinor to plead for Elves and Men against Morgoth, and ever since he has crossed the sky in his ship with a Silmaril as his star.",
+    "de": "Earendil der Seefahrer segelte nach Valinor, um für Elben und Menschen Hilfe gegen Morgoth zu erbitten; seither zieht er in seinem Schiff über den Himmel, und ein Silmaril ist sein Stern.",
+    "es": "Eärendil el Marinero navegó hasta Valinor para pedir ayuda contra Morgoth en nombre de Elfos y Hombres, y desde entonces surca el cielo en su barco con un Silmaril por estrella.",
+    "fr": "Eärendil le Marin gagna Valinor pour y plaider la cause des Elfes et des Hommes contre Morgoth ; depuis, il parcourt le ciel sur son navire, avec un Silmaril pour étoile.",
+    "it": "Eärendil il Marinaio navigò fino a Valinor per implorare aiuto per Elfi e Uomini contro Morgoth, e da allora solca il cielo sulla sua nave con un Silmaril come stella.",
+    "ja": "航海者エアレンディルは、エルフと人間をモルゴスから救ってほしいと訴えるためヴァリノールへ渡り、以来、シルマリルを星と輝かせながら、船で天空を渡りつづけている。",
+    "ko": "항해자 에아렌딜은 발리노르로 가 모르고스에 맞선 요정과 인간을 도와 달라고 간청했고, 그 뒤로 실마릴을 별처럼 빛내며 배를 타고 하늘을 건넌다.",
+    "pt": "Eärendil, o Marinheiro, navegou até Valinor para interceder por elfos e homens contra Morgoth e, desde então, cruza o céu em seu navio, tendo uma Silmaril como estrela.",
+    "ru": "Мореход Эарендиль приплыл в Валинор просить помощи эльфам и людям против Моргота, и с тех пор он бороздит небо на своём корабле, а Сильмарилл сияет его звездой.",
+    "tr": "Denizci Eärendil, elfler ve insanlar adına Morgoth'a karşı yardım dilemek için Valinor'a yelken açtı; o gün bugündür, yıldızı olan bir Silmaril'le, gemisinde gökleri aşar.",
+    "zh": "水手埃雅仁迪尔远航维林诺，为精灵和人类恳求援助，以对抗魔苟斯；从那以后，他便驾船横越天空，船上的精灵宝钻就是他的星辰。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Half-elven, counted among the Elves",
+        "de": "Halbelb, zu den Elben gezählt",
+        "es": "Medio Elfo, contado entre los Elfos",
+        "fr": "Semi-elfe, compté parmi les Elfes",
+        "it": "Mezzelfo, annoverato tra gli Elfi",
+        "ja": "半エルフ（エルフに数えられる）",
+        "ko": "반요정(요정에 속함)",
+        "pt": "Meio-elfo, contado entre os elfos",
+        "ru": "Полуэльф, причисленный к эльфам",
+        "tr": "Yarımelf, elflerden sayılır",
+        "zh": "半精灵，归入精灵一族"
+      }
+    },
+    {
+      "label": "parents",
+      "text": {
+        "en": "Tuor and Idril of Gondolin",
+        "de": "Tuor und Idril von Gondolin",
+        "es": "Tuor e Idril de Gondolin",
+        "fr": "Tuor et Idril de Gondolin",
+        "it": "Tuor e Idril di Gondolin",
+        "ja": "ゴンドリンのトゥオルとイドリル",
+        "ko": "곤돌린의 투오르와 이드릴",
+        "pt": "Tuor e Idril de Gondolin",
+        "ru": "Туор и Идриль из Гондолина",
+        "tr": "Gondolinli Tuor ve Idril",
+        "zh": "刚多林的图奥与伊缀尔"
+      },
+      "wiki": "tuor"
+    },
+    {
+      "label": "spouse",
+      "wiki": "elwing"
+    },
+    {
+      "label": "sons",
+      "text": {
+        "en": "Elros and Elrond",
+        "de": "Elros und Elrond",
+        "es": "Elros y Elrond",
+        "fr": "Elros et Elrond",
+        "it": "Elros ed Elrond",
+        "ja": "エルロスとエルロンド",
+        "ko": "엘로스와 엘론드",
+        "pt": "Elros e Elrond",
+        "ru": "Элрос и Элронд",
+        "tr": "Elros ve Elrond",
+        "zh": "埃尔洛斯与埃尔隆德"
+      }
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Sails the sky with a Silmaril",
+        "de": "Befährt den Himmel mit einem Silmaril",
+        "es": "Surca el cielo con un Silmaril",
+        "fr": "Vogue dans le ciel avec un Silmaril",
+        "it": "Solca il cielo con un Silmaril",
+        "ja": "シルマリルを携え天空を航海",
+        "ko": "실마릴을 지니고 하늘을 항해함",
+        "pt": "Navega pelo céu com uma Silmaril",
+        "ru": "Плывёт по небу с Сильмариллом",
+        "tr": "Bir Silmaril'le gökte yelken açar",
+        "zh": "携精灵宝钻航行于天空"
+      },
+      "wiki": "silmarils"
+    }
+  ],
+  "moments": [
+    {
+      "when": "FA 503",
+      "text": {
+        "en": "Eärendil is born in Gondolin, the son of Tuor and Idril",
+        "de": "Earendil wird als Sohn von Tuor und Idril in Gondolin geboren",
+        "es": "Eärendil, hijo de Tuor e Idril, nace en Gondolin",
+        "fr": "Eärendil, fils de Tuor et d’Idril, naît à Gondolin",
+        "it": "Eärendil, figlio di Tuor e Idril, nasce a Gondolin",
+        "ja": "エアレンディルが、トゥオルとイドリルの息子としてゴンドリンに生まれる",
+        "ko": "에아렌딜이 투오르와 이드릴의 아들로 곤돌린에서 태어난다",
+        "pt": "Eärendil, filho de Tuor e Idril, nasce em Gondolin",
+        "ru": "В Гондолине рождается Эарендиль, сын Туора и Идриль",
+        "tr": "Tuor ile Idril'in oğlu Eärendil, Gondolin'de doğar",
+        "zh": "图奥与伊缀尔之子埃雅仁迪尔在刚多林出生"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Seven-year-old Eärendil escapes the Sack of Gondolin with his parents",
+        "de": "Der siebenjährige Earendil entkommt mit seinen Eltern der Plünderung von Gondolin",
+        "es": "Con siete años, Eärendil escapa del Saqueo de Gondolin junto a sus padres",
+        "fr": "Âgé de sept ans, Eärendil échappe au Sac de Gondolin avec ses parents",
+        "it": "A sette anni Eärendil scampa con i genitori al Sacco di Gondolin",
+        "ja": "7歳のエアレンディルが、両親とともにゴンドリンの略奪を逃れる",
+        "ko": "일곱 살 난 에아렌딜이 부모와 함께 곤돌린 약탈에서 벗어난다",
+        "pt": "Aos sete anos, Eärendil escapa do Saque de Gondolin com os pais",
+        "ru": "Семилетний Эарендиль спасается с родителями при Разорении Гондолина",
+        "tr": "Yedi yaşındaki Eärendil, Gondolin'in Yağmalanması'ndan anne babasıyla birlikte kurtulur",
+        "zh": "七岁的埃雅仁迪尔随父母逃出刚多林之劫"
+      }
+    },
+    {
+      "when": "FA 530",
+      "text": {
+        "en": "Eärendil marries Elwing, the daughter of King Dior",
+        "de": "Earendil heiratet Elwing, die Tochter König Diors",
+        "es": "Eärendil se casa con Elwing, hija del rey Dior",
+        "fr": "Eärendil épouse Elwing, la fille du roi Dior",
+        "it": "Eärendil sposa Elwing, figlia di re Dior",
+        "ja": "エアレンディルが、ディオル王の娘エルウィングと結婚する",
+        "ko": "에아렌딜이 디오르 왕의 딸 엘윙과 결혼한다",
+        "pt": "Eärendil se casa com Elwing, filha do rei Dior",
+        "ru": "Эарендиль берёт в жёны Эльвинг, дочь короля Диора",
+        "tr": "Eärendil, Kral Dior'un kızı Elwing'le evlenir",
+        "zh": "埃雅仁迪尔迎娶国王迪奥之女埃尔汶"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil builds the ship Vingilótë with Círdan's help and sails in search of his parents",
+        "de": "Earendil baut mit Círdans Hilfe das Schiff Vingilóte und sticht auf der Suche nach seinen Eltern in See",
+        "es": "Eärendil construye el barco Vingilótë con ayuda de Círdan y zarpa en busca de sus padres",
+        "fr": "Eärendil construit le navire Vingilótë avec l’aide de Círdan et part à la recherche de ses parents",
+        "it": "Eärendil costruisce la nave Vingilótë con l'aiuto di Círdan e salpa alla ricerca dei genitori",
+        "ja": "エアレンディルがキーアダンの助けで船ヴィンギローテを造り、両親を捜して船出する",
+        "ko": "에아렌딜이 키르단의 도움으로 배 빙길로테를 짓고, 부모를 찾아 항해에 나선다",
+        "pt": "Eärendil constrói o navio Vingilótë com a ajuda de Círdan e se faz ao mar em busca dos pais",
+        "ru": "С помощью Кирдана Эарендиль строит корабль «Вингилотэ» и уплывает на поиски родителей",
+        "tr": "Eärendil, Círdan'ın yardımıyla Vingilótë gemisini yapar ve anne babasını aramak üzere denize açılır",
+        "zh": "埃雅仁迪尔在奇尔丹的帮助下造出汶基洛特，扬帆出海寻找父母"
+      }
+    },
+    {
+      "text": {
+        "en": "Elwing leaps into the Sea with the Silmaril to escape the Sons of Fëanor",
+        "de": "Elwing springt mit dem Silmaril ins Meer, um den Söhnen Feanors zu entkommen",
+        "es": "Elwing se arroja al Mar con el Silmaril para escapar de los Hijos de Fëanor",
+        "fr": "Elwing se jette dans la Mer avec le Silmaril pour échapper aux Fils de Fëanor",
+        "it": "Elwing si getta nel Mare con il Silmaril per sfuggire ai Figli di Fëanor",
+        "ja": "エルウィングが、フェアノールの息子たちから逃れるため、シルマリルとともに大海へ身を投げる",
+        "ko": "엘윙이 페아노르의 아들들을 피해 실마릴을 지닌 채 바다로 뛰어든다",
+        "pt": "Elwing se lança ao Mar com a Silmaril para escapar dos Filhos de Fëanor",
+        "ru": "Спасаясь от Сыновей Феанора, Эльвинг бросается в Море с Сильмариллом",
+        "tr": "Elwing, Fëanor'un Oğulları'ndan kaçmak için Silmaril'le birlikte Deniz'e atlar",
+        "zh": "埃尔汶为躲避费艾诺众子，带着精灵宝钻纵身跃入大海"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil reaches Valinor and begs the Valar to help Elves and Men against Morgoth",
+        "de": "Earendil erreicht Valinor und bittet die Valar, Elben und Menschen gegen Morgoth beizustehen",
+        "es": "Eärendil llega a Valinor y suplica a los Valar que ayuden a Elfos y Hombres contra Morgoth",
+        "fr": "Eärendil atteint Valinor et implore les Valar d’aider les Elfes et les Hommes contre Morgoth",
+        "it": "Eärendil raggiunge Valinor e implora i Valar di aiutare Elfi e Uomini contro Morgoth",
+        "ja": "エアレンディルがヴァリノールに至り、モルゴスと戦うエルフと人間への助けをヴァラールに懇願する",
+        "ko": "에아렌딜이 발리노르에 이르러 모르고스에 맞선 요정과 인간을 도와 달라고 발라들에게 간청한다",
+        "pt": "Eärendil chega a Valinor e suplica aos Valar que ajudem elfos e homens contra Morgoth",
+        "ru": "Эарендиль достигает Валинора и молит валар помочь эльфам и людям в борьбе с Морготом",
+        "tr": "Eärendil Valinor'a ulaşır ve Morgoth'a karşı elflerle insanlara yardım etmeleri için Valar'a yalvarır",
+        "zh": "埃雅仁迪尔抵达维林诺，恳求维拉援助精灵和人类对抗魔苟斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil chooses to be one of the Elves for the sake of Elwing",
+        "de": "Earendil entscheidet sich Elwing zuliebe, zu den Elben zu gehören",
+        "es": "Eärendil elige contarse entre los Elfos por amor a Elwing",
+        "fr": "Eärendil choisit d’être compté parmi les Elfes, par amour pour Elwing",
+        "it": "Eärendil sceglie di appartenere agli Elfi per amore di Elwing",
+        "ja": "エアレンディルが、エルウィングのためにエルフの一員となることを選ぶ",
+        "ko": "에아렌딜이 엘윙을 위해 요정의 일원이 되기를 택한다",
+        "pt": "Eärendil escolhe ser um dos elfos por amor a Elwing",
+        "ru": "Ради Эльвинг Эарендиль избирает участь эльфов",
+        "tr": "Eärendil, Elwing'in hatırı için elflerden biri olmayı seçer",
+        "zh": "埃雅仁迪尔为了埃尔汶，选择归入精灵一族"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil slays the winged dragon Ancalagon the Black in the War of Wrath",
+        "de": "Earendil erschlägt im Krieg des Zorns den geflügelten Drachen Ancalagon den Schwarzen",
+        "es": "Eärendil mata al dragón alado Ancalagon el Negro en la Guerra de la Cólera",
+        "fr": "Eärendil tue le dragon ailé Ancalagon le Noir lors de la Guerre de la Colère",
+        "it": "Eärendil uccide il drago alato Ancalagon il Nero nella Guerra d'Ira",
+        "ja": "エアレンディルが怒りの戦いで、翼をもつ黒竜アンカラゴンを討ち果たす",
+        "ko": "에아렌딜이 분노의 전쟁에서 날개 달린 용, 흑룡 앙칼라곤을 죽인다",
+        "pt": "Eärendil mata o dragão alado Ancalagon, o Negro, na Guerra da Ira",
+        "ru": "В Войне Гнева Эарендиль убивает крылатого дракона Анкалагона Чёрного",
+        "tr": "Eärendil, Gazap Savaşı'nda kanatlı ejderha Kara Ancalagon'u öldürür",
+        "zh": "埃雅仁迪尔在愤怒之战中斩杀有翼巨龙黑龙安卡拉刚"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "occasion": {
+        "en": "describing the infant Eärendil in Gondolin",
+        "de": "über Earendil als Säugling in Gondolin",
+        "es": "al describir a Eärendil, recién nacido, en Gondolin",
+        "fr": "décrivant Eärendil tout enfant à Gondolin",
+        "it": "descrivendo il piccolo Eärendil a Gondolin",
+        "ja": "ゴンドリンの幼子エアレンディルを評して",
+        "ko": "곤돌린에서 갓난아기 에아렌딜을 묘사하며",
+        "pt": "descrevendo Eärendil ainda bebê, em Gondolin",
+        "ru": "описывая младенца Эарендиля в Гондолине",
+        "tr": "Gondolin'deki bebek Eärendil'i anlatırken",
+        "zh": "描述刚多林的幼儿埃雅仁迪尔"
+      }
+    }
+  ]
+}

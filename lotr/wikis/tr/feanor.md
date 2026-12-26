@@ -1,4 +1,4 @@
-![](feanor/1.jpg)
+![Fëanor, ellerinin üzerinde parıldayan üç Silmaril'le](feanor/1.jpg)
 
 <53>**Fëanor**, Noldorin bir elf, Noldor'un ikinci Kralı ve Aman diyarında, Valar'la birlikte yaşadıkları Valinor'dan ayrılan elflerden biriydi.
 

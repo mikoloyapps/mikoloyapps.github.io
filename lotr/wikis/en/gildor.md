@@ -1,4 +1,4 @@
-![](gildor/1.jpg)
+![Gildor Inglorion in the woods at night](gildor/1.jpg)
 
 > *"Courage is found in unlikely places."* 
 >> \- Gildor to Frodo

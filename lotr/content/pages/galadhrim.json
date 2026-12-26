@@ -1,0 +1,200 @@
+{
+  "sentence": {
+    "en": "The Galadhrim are the tree-people of Lothlórien, mostly Silvan Elves, whose golden wood fell silent soon after Galadriel left for the Undying Lands.",
+    "de": "Die Galadhrim sind das Baumvolk von Lothlórien, zumeist Waldelben, deren Goldener Wald verstummte, bald nachdem Galadriel in die Unsterblichen Lande aufgebrochen war.",
+    "es": "Los Galadhrim son el Pueblo de los Árboles de Lothlórien, en su mayoría Elfos Silvanos, cuyo Bosque de Oro quedó en silencio poco después de que Galadriel partiera a las Tierras Imperecederas.",
+    "fr": "Peuple des Arbres de la Lothlórien, les Galadhrim sont surtout des Elfes Sylvains, dont le Bois d'Or se tut peu après le départ de Galadriel pour les Terres Immortelles.",
+    "it": "I Galadhrim sono il Popolo degli Alberi di Lothlórien, per lo più Elfi Silvani, il cui Bosco d'Oro ammutolì poco dopo la partenza di Galadriel per le Terre Imperiture.",
+    "ja": "ガラズリムは、大半がシルヴァン・エルフからなるロスロリアンの木の民で、その黄金の森は、ガラドリエルが不死の国へ去ると間もなく静寂に包まれた。",
+    "ko": "갈라드림은 로스로리엔에 사는 나무 사람들로 대부분 숲요정이며, 이들의 황금숲은 갈라드리엘이 불사의 땅으로 떠난 뒤 얼마 지나지 않아 적막에 잠겼다.",
+    "pt": "Os Galadhrim são o povo das árvores de Lothlórien, em sua maioria elfos silvestres, cuja Floresta Dourada silenciou pouco depois que Galadriel partiu para as Terras Imortais.",
+    "ru": "Галадрим — древесный народ Лотлориэна, в основном лесные эльфы, чей золотой лес умолк вскоре после ухода Галадриэли в Бессмертные земли.",
+    "tr": "Çoğu Silvan Elfi olan Galadhrim, Lothlórien'in ağaç halkıdır; yurtları Altın Orman, Galadriel Ölümsüz Topraklar'a gittikten kısa süre sonra sessizliğe gömüldü.",
+    "zh": "加拉兹民是洛丝罗瑞恩的树民,大多为西尔凡精灵;加拉德瑞尔前往不死之地后不久,他们的金色森林便归于沉寂。"
+  },
+  "facts": [
+    {
+      "label": "home",
+      "wiki": "lothlorien"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Mostly Silvan Elves",
+        "de": "Überwiegend Waldelben",
+        "es": "Elfos Silvanos en su mayoría",
+        "fr": "Elfes Sylvains pour la plupart",
+        "it": "Per lo più Elfi Silvani",
+        "ja": "大半がシルヴァン・エルフ",
+        "ko": "대부분 숲요정",
+        "pt": "Em sua maioria, elfos silvestres",
+        "ru": "В основном лесные эльфы",
+        "tr": "Çoğunlukla Silvan Elfleri",
+        "zh": "大多为西尔凡精灵"
+      },
+      "wiki": "silvanElves"
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Amdír, Amroth, then Galadriel",
+        "de": "Amdír, Amroth, dann Galadriel",
+        "es": "Amdír, Amroth y, después, Galadriel",
+        "fr": "Amdír, Amroth, puis Galadriel",
+        "it": "Amdír, Amroth, poi Galadriel",
+        "ja": "アムディーア、アムロス、後にガラドリエル",
+        "ko": "암디르, 암로스, 이후 갈라드리엘",
+        "pt": "Amdír, Amroth e, depois, Galadriel",
+        "ru": "Амдир, Амрот, затем Галадриэль",
+        "tr": "Amdír, Amroth, ardından Galadriel",
+        "zh": "阿姆迪尔、阿姆洛斯,后为加拉德瑞尔"
+      },
+      "wiki": "galadriel"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Dwellings high in the mallorn trees",
+        "de": "Behausungen hoch in den Mallorn-Bäumen",
+        "es": "Moradas en lo alto de los mallorn",
+        "fr": "Demeures haut perchées dans les mallorns",
+        "it": "Dimore in alto, tra i rami dei mallorn",
+        "ja": "マルローンの樹上高くに構えた住まい",
+        "ko": "말로른나무 높이 지은 거처",
+        "pt": "Moradas no alto das árvores mallorn",
+        "ru": "Жилища высоко в кронах мэллорнов",
+        "tr": "Mallorn ağaçlarının tepesindeki evleri",
+        "zh": "瑁珑树高处的居所"
+      }
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "A dialect of Sindarin",
+        "de": "Ein Dialekt des Sindarin",
+        "es": "Un dialecto del sindarin",
+        "fr": "Un dialecte du sindarin",
+        "it": "Un dialetto del Sindarin",
+        "ja": "シンダール語の方言",
+        "ko": "신다린 방언",
+        "pt": "Um dialeto do sindarin",
+        "ru": "Диалект синдарина",
+        "tr": "Sindarin'in bir lehçesi",
+        "zh": "辛达语的一种方言"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Silvan Elves of Lórien take the Sindarin Elf Amdír as their king in the Second Age",
+        "de": "Im Zweiten Zeitalter nehmen die Waldelben von Lórien den Sindar-Elben Amdír zum König",
+        "es": "Los Elfos Silvanos de Lórien toman por rey al elfo sindarin Amdír en la Segunda Edad",
+        "fr": "Au Second Âge, les Elfes Sylvains de la Lórien prennent pour roi l'Elfe sindarin Amdír",
+        "it": "Nella Seconda Era gli Elfi Silvani di Lórien prendono come re l'Elfo Sindarin Amdír",
+        "ja": "第二紀、ロリアンのシルヴァン・エルフが、シンダールのエルフであるアムディーアを王に迎える",
+        "ko": "제2시대에 로리엔의 숲요정이 신다린 요정 암디르를 왕으로 맞이한다",
+        "pt": "Os elfos silvestres de Lórien adotam como rei o elfo sindarin Amdír, na Segunda Era",
+        "ru": "Во Вторую Эпоху лесные эльфы Лориэна признают своим королём Амдира, эльфа из синдар",
+        "tr": "Lórien'in Silvan Elfleri, İkinci Çağ'da Sindar elfi Amdír'i kral edinir",
+        "zh": "第二纪元,罗瑞恩的西尔凡精灵拥立辛达族精灵阿姆迪尔为王"
+      }
+    },
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "King Amdír is slain with many of his people in the Battle of Dagorlad",
+        "de": "König Amdír fällt mit vielen seines Volkes in der Schlacht auf der Dagorlad",
+        "es": "El rey Amdír cae con muchos de los suyos en la Batalla de Dagorlad",
+        "fr": "Le roi Amdír est tué avec nombre des siens à la Bataille de Dagorlad",
+        "it": "Re Amdír cade con molti dei suoi nella Battaglia di Dagorlad",
+        "ja": "アムディーア王が、ダゴルラドの合戦で多くの民とともに討ち死にする",
+        "ko": "암디르 왕이 다고를라드 전투에서 수많은 백성과 함께 전사한다",
+        "pt": "O rei Amdír é morto com muitos dos seus na Batalha de Dagorlad",
+        "ru": "В Битве на Дагорладе гибнет король Амдир, а с ним и многие из его народа",
+        "tr": "Kral Amdír, Dagorlad Savaşı'nda halkından pek çok kişiyle birlikte öldürülür",
+        "zh": "国王阿姆迪尔与许多族人在达戈拉德之战中阵亡"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "A Balrog is freed in Khazad-dûm and brings terror to nearby Lórien",
+        "de": "In Khazad-dûm wird ein Balrog befreit und bringt Schrecken über das nahe Lórien",
+        "es": "Un Balrog queda libre en Khazad-dûm y lleva el terror a la vecina Lórien",
+        "fr": "Un Balrog est libéré à Khazad-dûm et sème la terreur dans la Lórien voisine",
+        "it": "A Khazad-dûm viene liberato un Balrog, che porta il terrore nella vicina Lórien",
+        "ja": "カザド＝ドゥムでバルログが解き放たれ、近くのロリアンを恐怖に陥れる",
+        "ko": "크하잣둠에서 발로그가 풀려나 인근의 로리엔까지 공포에 몰아넣는다",
+        "pt": "Um Balrog é libertado em Khazad-dûm e leva o terror à vizinha Lórien",
+        "ru": "В Кхазад-думе вырывается на волю балрог и наводит ужас на соседний Лориэн",
+        "tr": "Khazad-dûm'da bir Balrog serbest kalır ve yakındaki Lórien'e dehşet salar",
+        "zh": "一只炎魔在卡扎督姆脱困而出,给邻近的罗瑞恩带来恐惧"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "Many Galadhrim flee south towards Edhellond, and their king Amroth is lost at sea",
+        "de": "Viele Galadhrim fliehen nach Süden in Richtung Edhellond, und ihr König Amroth kommt auf See um",
+        "es": "Muchos Galadhrim huyen al sur, hacia Edhellond, y su rey, Amroth, se pierde en el mar",
+        "fr": "Nombre de Galadhrim fuient au sud vers Edhellond, et leur roi Amroth se perd en mer",
+        "it": "Molti Galadhrim fuggono a sud verso Edhellond, e il loro re Amroth si perde in mare",
+        "ja": "多くのガラズリムが南のエゼルロンド方面へ逃れ、王アムロスは海に消える",
+        "ko": "많은 갈라드림이 남쪽 에델론드로 피란하고, 그들의 왕 암로스는 바다에서 실종된다",
+        "pt": "Muitos Galadhrim fogem para o sul, rumo a Edhellond, e seu rei, Amroth, perde-se no mar",
+        "ru": "Многие галадрим бегут на юг, к Эделлонду, а их король Амрот гибнет в море",
+        "tr": "Pek çok Galadhrim güneye, Edhellond'a doğru kaçar; kralları Amroth denizde kaybolur",
+        "zh": "许多加拉兹民南逃,前往埃德尔隆德,国王阿姆洛斯葬身大海"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "Galadriel and Celeborn take up the rule of Lothlórien after Amroth",
+        "de": "Nach Amroth übernehmen Galadriel und Celeborn die Herrschaft über Lothlórien",
+        "es": "Galadriel y Celeborn asumen el gobierno de Lothlórien después de Amroth",
+        "fr": "Galadriel et Celeborn prennent le gouvernement de la Lothlórien après Amroth",
+        "it": "Dopo Amroth, Galadriel e Celeborn assumono il governo di Lothlórien",
+        "ja": "アムロスの後を受け、ガラドリエルとケレボルンがロスロリアンの統治を担う",
+        "ko": "암로스의 뒤를 이어 갈라드리엘과 켈레보른이 로스로리엔을 다스리기 시작한다",
+        "pt": "Galadriel e Celeborn assumem o governo de Lothlórien depois de Amroth",
+        "ru": "После Амрота правление Лотлориэном принимают Галадриэль и Келеборн",
+        "tr": "Amroth'un ardından Lothlórien'in yönetimini Galadriel ile Celeborn üstlenir",
+        "zh": "加拉德瑞尔与凯勒博恩继阿姆洛斯之后执掌洛丝罗瑞恩"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Galadhrim beat back three assaults on Lórien from Dol Guldur",
+        "de": "Die Galadhrim schlagen drei Angriffe aus Dol Guldur auf Lórien zurück",
+        "es": "Los Galadhrim rechazan tres ataques contra Lórien lanzados desde Dol Guldur",
+        "fr": "Les Galadhrim repoussent trois assauts lancés de Dol Guldur contre la Lórien",
+        "it": "I Galadhrim respingono tre assalti a Lórien sferrati da Dol Guldur",
+        "ja": "ガラズリムが、ドル・グルドゥアからのロリアン攻撃を3度にわたって退ける",
+        "ko": "갈라드림이 돌 굴두르에서 로리엔으로 쳐들어온 적을 세 차례 물리친다",
+        "pt": "Os Galadhrim repelem três ataques a Lórien vindos de Dol Guldur",
+        "ru": "Галадрим отбивают три нападения на Лориэн из Дол Гулдура",
+        "tr": "Galadhrim, Dol Guldur'dan Lórien'e yapılan üç saldırıyı püskürtür",
+        "zh": "加拉兹民三度击退多古尔都对罗瑞恩的进攻"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Galadriel departs for the Undying Lands, and Lórien is soon nearly deserted",
+        "de": "Galadriel bricht in die Unsterblichen Lande auf, und bald ist Lórien fast verlassen",
+        "es": "Galadriel parte a las Tierras Imperecederas, y Lórien no tarda en quedar casi desierta",
+        "fr": "Galadriel part pour les Terres Immortelles, et la Lórien est bientôt presque déserte",
+        "it": "Galadriel parte per le Terre Imperiture, e Lórien resta presto quasi deserta",
+        "ja": "ガラドリエルが不死の国へ去り、ロリアンは間もなくほとんど無人となる",
+        "ko": "갈라드리엘이 불사의 땅으로 떠나고, 로리엔은 머지않아 거의 버려진 땅이 된다",
+        "pt": "Galadriel parte para as Terras Imortais, e Lórien logo fica quase deserta",
+        "ru": "Галадриэль уплывает в Бессмертные земли, и вскоре Лориэн почти пустеет",
+        "tr": "Galadriel Ölümsüz Topraklar'a gider, Lórien de kısa süre sonra neredeyse ıssız kalır",
+        "zh": "加拉德瑞尔启程前往不死之地,罗瑞恩不久便几乎空无一人"
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "sentence": {
+    "en": "Balrogs are spirits of Gandalf's own order who became demons of fire for Morgoth; they killed two kings of the Noldor, and one still waited in Moria when Gandalf came.",
+    "de": "Balrogs sind Geister von Gandalfs eigener Art, die für Morgoth zu Feuerdämonen wurden; sie töteten zwei Könige der Noldor, und einer wartete noch in Moria, als Gandalf kam.",
+    "es": "Espíritus del mismo orden que Gandalf, los Balrogs se hicieron demonios de fuego por Morgoth; mataron a dos reyes de los Noldor, y uno aún aguardaba en Moria cuando llegó el mago.",
+    "fr": "Esprits du même ordre que Gandalf, les Balrogs devinrent pour Morgoth des démons de feu ; ils tuèrent deux rois des Noldor, et l'un d'eux attendait encore dans la Moria quand Gandalf y vint.",
+    "it": "I Balrog sono spiriti della stessa stirpe di Gandalf, divenuti demoni di fuoco al servizio di Morgoth: uccisero due re dei Noldor, e a Moria uno di loro attendeva ancora quando arrivò Gandalf.",
+    "ja": "ガンダルフと同族の精霊でありながら、モルゴスに仕える炎の悪鬼と化したバルログは、ノルドールの王を二人まで討ち、その一体はガンダルフが訪れたときもなおモリアで待ち受けていた。",
+    "ko": "발로그는 본래 간달프와 같은 부류의 영이었으나 모르고스를 따라 불의 악마가 되었고, 놀도르의 두 왕을 죽였으며, 간달프가 갔을 때 모리아에는 아직 하나가 기다리고 있었다.",
+    "pt": "Os Balrogs são espíritos da mesma ordem de Gandalf que se tornaram demônios de fogo a serviço de Morgoth; mataram dois reis dos Noldor, e um deles ainda esperava em Moria quando Gandalf chegou.",
+    "ru": "Балроги — духи того же чина, что и Гэндальф, ставшие огненными демонами Моргота; они убили двух королей нолдор, а один всё ещё ждал в Мории, когда туда пришёл Гэндальф.",
+    "tr": "Balroglar, Gandalf'la aynı mertebeden gelen ama Morgoth'un hizmetinde ateş iblislerine dönüşen ruhlardır; iki Noldor kralını öldürdüler, biri de Gandalf geldiğinde hâlâ Moria'da bekliyordu.",
+    "zh": "炎魔本是与甘道夫同类的神灵，却为魔苟斯效力，化作烈火恶魔；它们曾杀死两位诺多族的王，而当甘道夫来到墨瑞亚时，还有一个等在那里。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Maiar, like Sauron and the Wizards",
+        "de": "Maiar, wie Sauron und die Zauberer",
+        "es": "Maiar, como Sauron y los Magos",
+        "fr": "Maiar, comme Sauron et les magiciens",
+        "it": "Maiar, come Sauron e gli Stregoni",
+        "ja": "マイアール（サウロンや魔法使いと同族）",
+        "ko": "사우론, 마법사들과 같은 마이아",
+        "pt": "Maiar, como Sauron e os magos",
+        "ru": "Майар, как Саурон и волшебники",
+        "tr": "Sauron ve büyücüler gibi Maiar",
+        "zh": "迈雅，与索隆和巫师同类"
+      }
+    },
+    {
+      "label": "master",
+      "wiki": "morgoth"
+    },
+    {
+      "label": "leader",
+      "text": {
+        "en": "Gothmog, Lord of Balrogs",
+        "de": "Gothmog, Fürst der Balrogs",
+        "es": "Gothmog, Señor de los Balrogs",
+        "fr": "Gothmog, Seigneur des Balrogs",
+        "it": "Gothmog, Signore dei Balrog",
+        "ja": "バルログの王ゴスモグ",
+        "ko": "발로그의 군주 고스모그",
+        "pt": "Gothmog, Senhor dos Balrogs",
+        "ru": "Готмог, Повелитель балрогов",
+        "tr": "Balrogların Efendisi Gothmog",
+        "zh": "炎魔之首勾斯魔格"
+      }
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Durin's Bane, the Balrog of Moria",
+        "de": "Durins Fluch, der Balrog von Moria",
+        "es": "Daño de Durin, el Balrog de Moria",
+        "fr": "Le Fléau de Durin, Balrog de la Moria",
+        "it": "Flagello di Durin, il Balrog di Moria",
+        "ja": "モリアのバルログ「ドゥリンの禍」",
+        "ko": "두린의 재앙, 모리아의 발로그",
+        "pt": "Ruína de Durin, o Balrog de Moria",
+        "ru": "Погибель Дурина, балрог Мории",
+        "tr": "Durin'in Felaketi, Moria'nın Balrog'u",
+        "zh": "都林的克星，即墨瑞亚的炎魔"
+      },
+      "wiki": "durinsBane"
+    },
+    {
+      "label": "size",
+      "text": {
+        "en": "Three or at most seven, in a late note",
+        "de": "Drei oder höchstens sieben (späte Notiz)",
+        "es": "Tres o, a lo sumo, siete (nota tardía)",
+        "fr": "Trois, au plus sept (note tardive)",
+        "it": "Tre o al più sette, in una nota tarda",
+        "ja": "後年の覚書では三体、多くて七体",
+        "ko": "셋 또는 많아야 일곱(후기 메모)",
+        "pt": "Três ou no máximo sete, em nota tardia",
+        "ru": "Три, от силы семь (поздняя заметка)",
+        "tr": "Geç tarihli bir notta üç, en çok yedi",
+        "zh": "三个，至多七个（据后期笔记）"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Balrogs slash Ungoliant's webs with their whips and save Morgoth from being strangled",
+        "de": "Die Balrogs zerfetzen Ungolianths Netze mit ihren Peitschen und retten Morgoth vor dem Erdrosseln",
+        "es": "Los Balrogs rasgan a latigazos las redes de Ungoliant y salvan a Morgoth de morir estrangulado",
+        "fr": "À coups de fouet, les Balrogs lacèrent les toiles d'Ungoliant et sauvent Morgoth de l'étranglement",
+        "it": "I Balrog squarciano a colpi di frusta le tele di Ungoliant e salvano Morgoth dallo strangolamento",
+        "ja": "バルログが鞭でウンゴリアントの蜘蛛の糸を断ち切り、絞め殺されかけたモルゴスを救う",
+        "ko": "발로그들이 채찍으로 웅골리안트의 거미줄을 끊어 목 졸려 죽을 뻔한 모르고스를 구한다",
+        "pt": "Os Balrogs cortam as teias de Ungoliant com seus chicotes e impedem que ela estrangule Morgoth",
+        "ru": "Балроги рассекают бичами паутину Унголиант и не дают ей задушить Моргота",
+        "tr": "Balroglar, kırbaçlarıyla Ungoliant'ın ağlarını parçalayıp Morgoth'u boğulmaktan kurtarır",
+        "zh": "炎魔挥鞭斩断乌苟立安特的蛛网，救下险些被勒死的魔苟斯"
+      }
+    },
+    {
+      "text": {
+        "en": "Gothmog, the Lord of Balrogs, strikes down Fëanor within sight of Angband",
+        "de": "Gothmog, der Fürst der Balrogs, streckt Feanor in Sichtweite von Angband nieder",
+        "es": "Gothmog, Señor de los Balrogs, abate a Fëanor a la vista de Angband",
+        "fr": "Gothmog, Seigneur des Balrogs, abat Fëanor en vue d'Angband",
+        "it": "Gothmog, Signore dei Balrog, abbatte Fëanor in vista di Angband",
+        "ja": "バルログの王ゴスモグが、アングバンドを望む地でフェアノールを打ち倒す",
+        "ko": "발로그의 군주 고스모그가 앙반드가 보이는 곳에서 페아노르를 쓰러뜨린다",
+        "pt": "Gothmog, o Senhor dos Balrogs, abate Fëanor à vista de Angband",
+        "ru": "Готмог, Повелитель балрогов, сражает Феанора в виду Ангбанда",
+        "tr": "Balrogların Efendisi Gothmog, Fëanor'u Angband'ın göründüğü yerde yere serer",
+        "zh": "炎魔之首勾斯魔格在望得见安格班的地方击倒费艾诺"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Balrogs pour out behind the dragon Glaurung and end the long siege of Angband",
+        "de": "Hinter dem Drachen Glaurung stürmen Balrogs hervor und beenden die lange Belagerung von Angband",
+        "es": "Los Balrogs irrumpen tras el dragón Glaurung y ponen fin al largo Sitio de Angband",
+        "fr": "Les Balrogs déferlent derrière le dragon Glaurung et mettent fin au long Siège d'Angband",
+        "it": "I Balrog irrompono al seguito del drago Glaurung e mettono fine al lungo Assedio di Angband",
+        "ja": "バルログが竜グラウルングに続いて押し寄せ、長きにわたるアングバンドの包囲を終わらせる",
+        "ko": "발로그들이 용 글라우룽을 뒤따라 쏟아져 나와 오랜 앙반드 공성을 끝낸다",
+        "pt": "Balrogs irrompem atrás do dragão Glaurung e põem fim ao longo Cerco de Angband",
+        "ru": "Балроги вырываются вслед за драконом Глаурунгом и кладут конец долгой осаде Ангбанда",
+        "tr": "Balroglar, ejderha Glaurung'un ardından akın edip uzun Angband Kuşatması'na son verir",
+        "zh": "炎魔跟在巨龙格劳龙身后蜂拥而出，终结漫长的安格班合围"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Gothmog kills the High King Fingon in the Battle of Unnumbered Tears",
+        "de": "Gothmog tötet den Hochkönig Fingon in der Schlacht der Ungezählten Tränen",
+        "es": "Gothmog mata al Rey Supremo Fingon en la Batalla de las Lágrimas Innumerables",
+        "fr": "Gothmog tue le Haut Roi Fingon à la Bataille des Larmes Innombrables",
+        "it": "Gothmog uccide il Re Supremo Fingon nella Battaglia delle Innumerevoli Lacrime",
+        "ja": "ゴスモグが涙尽きざる合戦で上級王フィンゴンを討ち取る",
+        "ko": "고스모그가 한없는 눈물의 전투에서 대왕 핑곤을 죽인다",
+        "pt": "Gothmog mata o Alto Rei Fingon na Batalha das Lágrimas Incontáveis",
+        "ru": "Готмог убивает Верховного короля Фингона в Битве Бессчётных Слёз",
+        "tr": "Gothmog, Sayısız Gözyaşı Savaşı'nda Yüce Kral Fingon'u öldürür",
+        "zh": "勾斯魔格在泪雨之战中杀死至高王芬巩"
+      }
+    },
+    {
+      "when": "FA 510",
+      "text": {
+        "en": "Ecthelion and Gothmog kill each other in the fall of Gondolin",
+        "de": "Ecthelion und Gothmog töten einander beim Fall von Gondolin",
+        "es": "Ecthelion y Gothmog se dan muerte mutuamente en la Caída de Gondolin",
+        "fr": "Ecthelion et Gothmog s'entretuent lors de la Chute de Gondolin",
+        "it": "Ecthelion e Gothmog si uccidono a vicenda nella Caduta di Gondolin",
+        "ja": "ゴンドリンの陥落のさなか、エクセリオンとゴスモグが相討ちとなる",
+        "ko": "곤돌린의 몰락 때 엑셀리온과 고스모그가 서로의 손에 죽는다",
+        "pt": "Ecthelion e Gothmog matam um ao outro na Queda de Gondolin",
+        "ru": "Эктелион и Готмог убивают друг друга при падении Гондолина",
+        "tr": "Ecthelion ile Gothmog, Gondolin'in Düşüşü'nde birbirini öldürür",
+        "zh": "刚多林陷落时，埃克塞理安与勾斯魔格同归于尽"
+      }
+    },
+    {
+      "text": {
+        "en": "Most Balrogs die in the Valar's war against Morgoth, and a few hide deep underground",
+        "de": "Die meisten Balrogs fallen im Krieg der Valar gegen Morgoth, wenige verbergen sich tief unter der Erde",
+        "es": "Casi todos los Balrogs caen en la guerra de los Valar contra Morgoth; unos pocos se ocultan en lo más hondo",
+        "fr": "La guerre des Valar contre Morgoth tue la plupart des Balrogs ; quelques-uns se terrent dans les profondeurs",
+        "it": "Quasi tutti i Balrog cadono nella guerra dei Valar contro Morgoth; pochi si rintanano in fondo alla terra",
+        "ja": "モルゴスに対するヴァラールの戦いでバルログの大半が滅び、わずかな数が地の底深くに隠れる",
+        "ko": "발라들과 모르고스의 전쟁에서 발로그 대부분이 죽고, 몇몇은 땅속 깊이 숨는다",
+        "pt": "A maioria dos Balrogs morre na guerra dos Valar contra Morgoth, e uns poucos se escondem nas profundezas",
+        "ru": "Большинство балрогов гибнет в войне валар против Моргота, немногие прячутся глубоко под землёй",
+        "tr": "Balrogların çoğu Valar'ın Morgoth'a karşı savaşında ölür, birkaçı yerin derinliklerine gizlenir",
+        "zh": "炎魔大多死于维拉讨伐魔苟斯的战争，少数躲入地底深处"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "Dwarves mining mithril let out a Balrog in Khazad-dûm, and it kills King Durin VI",
+        "de": "Beim Mithrilabbau setzen Zwerge in Khazad-dûm einen Balrog frei, der König Durin VI. tötet",
+        "es": "Al extraer mithril, los Enanos liberan en Khazad-dûm a un Balrog, que mata al rey Durin VI",
+        "fr": "Des Nains en quête de mithril libèrent à Khazad-dûm un Balrog, qui tue le roi Durin VI",
+        "it": "Scavando mithril, i Nani liberano un Balrog a Khazad-dûm, e questo uccide re Durin VI",
+        "ja": "カザド＝ドゥムでミスリルを掘るドワーフがバルログを解き放ち、王ドゥリン六世が殺される",
+        "ko": "크하잣둠에서 미스릴을 캐던 난쟁이들이 발로그를 풀어놓고, 두린 6세 왕이 그 손에 죽는다",
+        "pt": "Ao minerar mithril, os anões libertam um Balrog em Khazad-dûm, e ele mata o Rei Durin VI",
+        "ru": "Гномы, добывая мифрил, выпускают на волю балрога в Кхазад-думе, и тот убивает короля Дурина VI",
+        "tr": "Mithril çıkaran cüceler Khazad-dûm'da bir Balrog'u serbest bırakır; Balrog, Kral VI. Durin'i öldürür",
+        "zh": "矮人在卡扎督姆开采秘银时放出一个炎魔，国王都林六世被它杀死"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf falls with the Balrog from the bridge in Moria, kills it on Zirakzigil and dies himself",
+        "de": "Gandalf stürzt mit dem Balrog in Moria von der Brücke, tötet ihn auf dem Zirakzigil und stirbt selbst",
+        "es": "Gandalf cae con el Balrog desde el puente de Moria, lo mata en el Zirakzigil y muere él también",
+        "fr": "Gandalf tombe du pont de la Moria avec le Balrog, le tue sur le Zirakzigil et meurt à son tour",
+        "it": "Gandalf precipita con il Balrog dal ponte di Moria, lo uccide su Zirakzigil e muore a sua volta",
+        "ja": "ガンダルフがモリアの橋からバルログもろとも落ち、ジラクジギルで相手を倒して自らも息絶える",
+        "ko": "간달프가 발로그와 함께 모리아의 다리에서 떨어져 지라크지길에서 놈을 죽이고 자신도 숨진다",
+        "pt": "Gandalf cai com o Balrog da ponte de Moria, mata-o em Zirakzigil e também morre",
+        "ru": "Гэндальф срывается с балрогом с моста в Мории, убивает его на Зиракзигиле и погибает сам",
+        "tr": "Gandalf, Moria'daki köprüden Balrog'la birlikte düşer, onu Zirakzigil'de öldürür ve kendisi de ölür",
+        "zh": "甘道夫与炎魔一同从墨瑞亚的桥上坠落，在齐拉克齐吉尔将其杀死，自己也随之死去"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the Balrog on the Bridge of Khazad-dûm, 15 January TA 3019",
+        "de": "zum Balrog auf der Brücke von Khazad-dûm, am 15. Januar 3019 D. Z.",
+        "es": "al Balrog en el Puente de Khazad-dûm, 15 de enero de 3019 T. E.",
+        "fr": "au Balrog, sur le Pont de Khazad-dûm, le 15 janvier 3019 TA",
+        "it": "al Balrog sul Ponte di Khazad-dûm, 15 gennaio 3019 T.E.",
+        "ja": "第三紀3019年1月15日、カザド＝ドゥムの橋でバルログに",
+        "ko": "제3시대 3019년 1월 15일, 크하잣둠의 다리에서 발로그에게",
+        "pt": "ao Balrog, na Ponte de Khazad-dûm, em 15 de janeiro de 3019 T.E.",
+        "ru": "балрогу на мосту Кхазад-дума, 15 января 3019 г. Т. Э.",
+        "tr": "Khazad-dûm Köprüsü'nde Balrog'a, 15 Ocak Ü.Ç. 3019",
+        "zh": "第三纪元3019年1月15日，在卡扎督姆桥上对炎魔"
+      }
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "sentence": {
+    "en": "Beleg Strongbow guarded the borders of Doriath for King Thingol, and died by the hand of Túrin, the friend he had just cut free from his bonds.",
+    "de": "Beleg Starkbogen hütete für König Thingol die Grenzen von Doriath und starb durch die Hand Túrins, des Freundes, den er eben erst von seinen Fesseln befreit hatte.",
+    "es": "Beleg Arcofirme guardó las fronteras de Doriath para el rey Thingol y murió a manos de Túrin, el amigo al que acababa de librar de sus ataduras.",
+    "fr": "Beleg Arc-Fort gardait les frontières de Doriath pour le roi Thingol ; il mourut de la main de Túrin, l'ami qu'il venait de délivrer de ses liens.",
+    "it": "Beleg Arcoforte vegliava sui confini del Doriath per re Thingol e morì per mano di Túrin, l'amico che aveva appena liberato dai lacci.",
+    "ja": "強弓のベレグはシンゴル王のためにドリアスの国境を守り、縛めを解いてやったばかりの友トゥーリンの手にかかって命を落とした。",
+    "ko": "센활 벨레그는 싱골 왕을 위해 도리아스의 국경을 지켰으나, 결박에서 막 풀어 준 친구 투린의 손에 목숨을 잃었다.",
+    "pt": "Beleg Arcoforte guardava as fronteiras de Doriath para o Rei Thingol e morreu pela mão de Túrin, o amigo que acabara de libertar das amarras.",
+    "ru": "Белег Могучий Лук хранил границы Дориата для короля Тингола и погиб от руки Турина — друга, которого только что освободил от пут.",
+    "tr": "Doriath sınırlarını Kral Thingol adına koruyan Beleg Güçlüyay, bağlarını daha yeni kestiği dostu Túrin'in eliyle öldü.",
+    "zh": "强弓贝烈格为辛葛王守卫多瑞亚斯的边境，最终却死在好友图林手中，而他才刚刚割断图林身上的束缚。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "Chief Marchwarden of Doriath",
+        "de": "Oberster Grenzwächter von Doriath",
+        "es": "Jefe de los Guardianes de la Frontera",
+        "fr": "Chef des Gardiens des Marches de Doriath",
+        "it": "Capo dei Guardiani dei Confini (Doriath)",
+        "ja": "ドリアスの国境警備隊長",
+        "ko": "도리아스의 국경수비대장",
+        "pt": "Chefe dos Guardiões da Fronteira",
+        "ru": "Главный страж границ Дориата",
+        "tr": "Doriath Baş Sınır Muhafızı",
+        "zh": "多瑞亚斯边境守卫统领"
+      }
+    },
+    {
+      "label": "people",
+      "wiki": "sindar"
+    },
+    {
+      "label": "serves",
+      "wiki": "thingol"
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Túrin, who took him for an Orc",
+        "de": "Túrin, der ihn für einen Ork hielt",
+        "es": "Túrin, que lo tomó por un orco",
+        "fr": "Túrin, qui le prit pour un Orque",
+        "it": "Túrin, che lo scambiò per un Orco",
+        "ja": "彼をオークと見誤ったトゥーリン",
+        "ko": "그를 오르크로 오인한 투린",
+        "pt": "Túrin, que o tomou por um orc",
+        "ru": "Турин, принявший его за орка",
+        "tr": "Onu ork sanan Túrin",
+        "zh": "图林，误将他当作奥克"
+      },
+      "wiki": "turinTurambar"
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Bow Belthronding, sword Anglachel",
+        "de": "Bogen Belthronding, Schwert Anglachel",
+        "es": "Arco Belthronding, espada Anglachel",
+        "fr": "Arc Belthronding, épée Anglachel",
+        "it": "Arco Belthronding, spada Anglachel",
+        "ja": "弓ベルスロンディング、剣アングラヘル",
+        "ko": "활 벨스론딩, 검 앙글라켈",
+        "pt": "Arco Belthronding, espada Anglachel",
+        "ru": "Лук Белтрондинг, меч Англахель",
+        "tr": "Belthronding yayı, Anglachel kılıcı",
+        "zh": "贝尔斯隆丁弓、安格拉赫尔剑"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Beleg and the Haladin destroy an Orc-legion in the Forest of Brethil",
+        "de": "Beleg und die Haladin vernichten im Wald von Brethil eine Legion Orks",
+        "es": "Beleg y los Haladin aniquilan una legión de orcos en el Bosque de Brethil",
+        "fr": "Beleg et les Haladin anéantissent une légion d'Orques dans la Forêt de Brethil",
+        "it": "Beleg e gli Haladin annientano una legione di Orchi nella Foresta di Brethil",
+        "ja": "ベレグとハラディンがブレシルの森でオークの軍団を滅ぼす",
+        "ko": "벨레그와 할라딘이 브레실숲에서 오르크 군단을 섬멸한다",
+        "pt": "Beleg e os Haladin destroem uma legião de orcs na Floresta de Brethil",
+        "ru": "Белег и халадины уничтожают легион орков в лесу Бретиль",
+        "tr": "Beleg ile Haladin, Brethil Ormanı'nda bir ork lejyonunu yok eder",
+        "zh": "贝烈格与哈拉丁人在布瑞希尔森林歼灭一支奥克大军"
+      }
+    },
+    {
+      "text": {
+        "en": "Beleg joins the hunt for the great wolf Carcharoth",
+        "de": "Beleg schließt sich der Jagd auf den großen Wolf Carcharoth an",
+        "es": "Beleg se suma a la caza del gran lobo Carcharoth",
+        "fr": "Beleg se joint à la chasse au grand loup Carcharoth",
+        "it": "Beleg si unisce alla caccia al grande lupo Carcharoth",
+        "ja": "ベレグが巨狼カルハロスの狩りに加わる",
+        "ko": "벨레그가 거대한 늑대 카르카로스 사냥에 합류한다",
+        "pt": "Beleg junta-se à caçada ao grande lobo Carcharoth",
+        "ru": "Белег присоединяется к охоте на огромного волка Кархарота",
+        "tr": "Beleg, büyük kurt Carcharoth'un avına katılır",
+        "zh": "贝烈格加入对巨狼卡哈洛斯的猎杀"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Beleg and Mablung alone of Doriath's Elves fight in the Nírnaeth Arnoediad",
+        "de": "Als einzige Elben aus Doriath kämpfen Beleg und Mablung in der Nirnaeth Arnoediad",
+        "es": "Beleg y Mablung son los únicos elfos de Doriath que combaten en la Nirnaeth Arnoediad",
+        "fr": "Seuls parmi les Elfes de Doriath, Beleg et Mablung combattent à la Nírnaeth Arnoediad",
+        "it": "Soli fra gli Elfi del Doriath, Beleg e Mablung combattono nella Nírnaeth Arnoediad",
+        "ja": "ドリアスのエルフのうちベレグとマブルングだけがニアナイス・アルノイディアドで戦う",
+        "ko": "도리아스의 요정 중 벨레그와 마블룽만이 니르나에스 아르노에디아드에 참전한다",
+        "pt": "Dos elfos de Doriath, só Beleg e Mablung lutam na Nirnaeth Arnoediad",
+        "ru": "Из всех эльфов Дориата лишь Белег и Маблунг сражаются в Нирнаэт Арноэдиад",
+        "tr": "Doriath elflerinden yalnızca Beleg ile Mablung, Nírnaeth Arnoediad'da savaşır",
+        "zh": "多瑞亚斯的精灵中，唯有贝烈格与玛布隆参加尼尔耐斯·阿诺迪亚德之战"
+      }
+    },
+    {
+      "text": {
+        "en": "Outlaws torture Beleg until their leader Túrin finds him and sets him free",
+        "de": "Geächtete foltern Beleg, bis ihr Anführer Túrin ihn findet und befreit",
+        "es": "Unos proscritos torturan a Beleg hasta que Túrin, jefe de la banda, lo encuentra y lo libera",
+        "fr": "Des hors-la-loi torturent Beleg jusqu'à ce que leur chef, Túrin, le découvre et le libère",
+        "it": "Alcuni fuorilegge torturano Beleg finché il loro capo Túrin non lo trova e lo libera",
+        "ja": "無法者たちがベレグを責めさいなむが、やがて頭領トゥーリンが彼を見つけて解き放つ",
+        "ko": "무법자들에게 고문당하던 벨레그를 그들의 두목 투린이 발견하고 풀어 준다",
+        "pt": "Proscritos torturam Beleg até que Túrin, seu líder, o encontra e o liberta",
+        "ru": "Изгои мучают Белега, пока их предводитель Турин не находит его и не освобождает",
+        "tr": "Haydutlar Beleg'e işkence eder; sonunda önderleri Túrin onu bulup serbest bırakır",
+        "zh": "一伙亡命之徒折磨贝烈格，直到首领图林发现并释放他"
+      }
+    },
+    {
+      "text": {
+        "en": "Beleg brings the sword Anglachel and the Dragon-helm to Túrin on Amon Rûdh",
+        "de": "Beleg bringt Túrin das Schwert Anglachel und den Drachenhelm auf den Amon Rûdh",
+        "es": "Beleg lleva la espada Anglachel y el Yelmo del Dragón a Túrin, en Amon Rûdh",
+        "fr": "Beleg apporte à Túrin, sur l'Amon Rûdh, l'épée Anglachel et le Heaume du Dragon",
+        "it": "Beleg porta a Túrin, su Amon Rûdh, la spada Anglachel e l'Elmo di Drago",
+        "ja": "ベレグがアモン・ルーズのトゥーリンに剣アングラヘルと竜の兜を届ける",
+        "ko": "벨레그가 아몬 루드에 있는 투린에게 검 앙글라켈과 용투구를 가져다준다",
+        "pt": "Beleg leva a espada Anglachel e o Elmo de Dragão a Túrin, em Amon Rûdh",
+        "ru": "Белег приносит Турину на Амон Руд меч Англахель и Драконий Шлем",
+        "tr": "Beleg, Amon Rûdh'daki Túrin'e Anglachel kılıcını ve Ejderha Miğferi'ni getirir",
+        "zh": "贝烈格将安格拉赫尔剑与龙盔带到阿蒙如兹，交给图林"
+      }
+    },
+    {
+      "text": {
+        "en": "Beleg and Túrin defend the Land of Bow and Helm against Morgoth",
+        "de": "Beleg und Túrin verteidigen das Land von Bogen und Helm gegen Morgoth",
+        "es": "Beleg y Túrin defienden la Tierra del Arco y el Yelmo frente a Morgoth",
+        "fr": "Beleg et Túrin défendent le Pays de l'Arc et du Heaume contre Morgoth",
+        "it": "Beleg e Túrin difendono la Terra dell'Arco e dell'Elmo da Morgoth",
+        "ja": "ベレグとトゥーリンが弓と兜の国をモルゴスから守る",
+        "ko": "벨레그와 투린이 모르고스에 맞서 활과 투구의 땅을 지킨다",
+        "pt": "Beleg e Túrin defendem a Terra do Arco e do Elmo contra Morgoth",
+        "ru": "Белег и Турин обороняют от Моргота Землю Лука и Шлема",
+        "tr": "Beleg ile Túrin, Yay ve Miğfer Ülkesi'ni Morgoth'a karşı savunur",
+        "zh": "贝烈格与图林守卫弓与盔之地，抵御魔苟斯"
+      }
+    },
+    {
+      "when": "FA 489",
+      "text": {
+        "en": "Túrin wakes in the dark, takes his rescuer Beleg for an Orc and kills him",
+        "de": "Túrin erwacht im Dunkeln, hält seinen Retter Beleg für einen Ork und tötet ihn",
+        "es": "Túrin despierta en la oscuridad, toma por un orco a Beleg, su salvador, y lo mata",
+        "fr": "Túrin s'éveille dans le noir, prend Beleg, son sauveur, pour un Orque et le tue",
+        "it": "Túrin si sveglia nel buio, scambia per un Orco Beleg, venuto a salvarlo, e lo uccide",
+        "ja": "闇の中で目覚めたトゥーリンが、救い手のベレグをオークと思い込んで殺す",
+        "ko": "어둠 속에서 깨어난 투린이 자신을 구하러 온 벨레그를 오르크로 착각해 죽인다",
+        "pt": "Túrin desperta no escuro, toma Beleg, seu salvador, por um orc e o mata",
+        "ru": "Турин просыпается в темноте, принимает своего спасителя Белега за орка и убивает его",
+        "tr": "Karanlıkta uyanan Túrin, kendisini kurtaran Beleg'i ork sanıp öldürür",
+        "zh": "图林在黑暗中惊醒，把前来营救的贝烈格当成奥克，将他杀死"
+      }
+    },
+    {
+      "text": {
+        "en": "Túrin makes the Song of the Great Bow for Beleg and sings it aloud, heedless of peril",
+        "de": "Túrin dichtet für Beleg das Lied vom Großen Bogen und singt es laut, ungeachtet aller Gefahr",
+        "es": "Túrin compone para Beleg La canción del Gran Arco y la canta en voz alta, sin cuidarse del peligro",
+        "fr": "Túrin compose pour Beleg Le Chant du Grand Arc et le chante à voix haute, au mépris du danger",
+        "it": "Túrin compone per Beleg Il canto del Grande Arco e lo intona a gran voce, incurante del pericolo",
+        "ja": "トゥーリンがベレグのために『大弓の歌』を作り、危険も顧みず声高く歌う",
+        "ko": "투린이 벨레그를 위해 큰활의 노래를 짓고 위험도 아랑곳없이 소리 높여 부른다",
+        "pt": "Túrin compõe para Beleg a Canção do Grande Arco e a canta em voz alta, sem se importar com o perigo",
+        "ru": "Турин слагает в память о Белеге «Песнь о Большом Луке» и поёт её вслух, не думая об опасности",
+        "tr": "Túrin, Beleg için Büyük Yay Şarkısı'nı yazar ve tehlikeye aldırmadan yüksek sesle söyler",
+        "zh": "图林为贝烈格作《大弓之歌》，不顾危险放声高唱"
+      }
+    }
+  ]
+}

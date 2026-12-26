@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Los Rohirrim cargan contra los orcos que asedian Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"¡De pie, de pie, Jinetes de Théoden! Un momento cruel se avecina: ¡fuego y matanza!"*
 >> \- Théoden, a los Rohirrim antes de la carga, en El retorno del Rey

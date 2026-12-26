@@ -1,4 +1,4 @@
-![](elves/1.jpg)
+![Ayrıkvadi, gizli vadisinin şelaleleri arasındaki elf sığınağı](elves/1.jpg)
 
 <53>**Elfler**, Ilúvatar'ın Çocukları'nın ilki ve en büyüğüydü; Arda'nın yeryüzünde yaşayan ırkları arasında en güzeli ve en bilgesi sayılırlardı. Kendilerine **Quendi** derlerdi; bu ad, yaratıldıkları sırada bildikleri canlılar arasında yalnızca kendilerinin konuşabilmesine gönderme yapıyordu.
 

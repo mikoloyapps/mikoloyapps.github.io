@@ -1,4 +1,4 @@
-![](anaire/1.jpg)
+![Anairë ile kocası Fingolfin, Valinor'da el ele](anaire/1.jpg)
 
 <53>**Anairë**, Valinorlu bir elfti ve Fingolfin'in eşiydi.
 

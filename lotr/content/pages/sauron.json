@@ -1,0 +1,281 @@
+{
+  "sentence": {
+    "en": "Sauron began as a craftsman who loved order and ended as a shadow blown away by the wind, because he had poured most of his power into a single ring.",
+    "de": "Sauron begann als Handwerker, der die Ordnung liebte, und endete als Schatten, den der Wind verwehte, weil er den Großteil seiner Macht in einen einzigen Ring gelegt hatte.",
+    "es": "Sauron empezó como un artesano amante del orden y acabó como una sombra que el viento se llevó, porque había vertido la mayor parte de su poder en un solo anillo.",
+    "fr": "Sauron fut d'abord un artisan épris d'ordre et finit en ombre emportée par le vent, pour avoir versé la plus grande part de son pouvoir dans un seul anneau.",
+    "it": "Sauron fu all'inizio un artefice che amava l'ordine e finì come un'ombra spazzata via dal vento, perché aveva riversato la maggior parte del suo potere in un solo anello.",
+    "ja": "秩序を愛する工人だったサウロンは、力の大半をただ一つの指輪に注ぎ込んだがために、最後は風に吹き払われる影と成り果てた。",
+    "ko": "사우론은 질서를 사랑하는 장인으로 시작했으나, 힘의 대부분을 반지 하나에 쏟아부은 탓에 끝내 바람에 흩날려 사라지는 그림자가 되었다.",
+    "pt": "Sauron começou como um artífice que amava a ordem e terminou como uma sombra levada pelo vento, pois havia posto a maior parte de seu poder num único anel.",
+    "ru": "Саурон начинал как мастер, любивший порядок, а кончил тенью, которую развеял ветер: большую часть своей силы он вложил в одно-единственное кольцо.",
+    "tr": "Sauron, düzeni seven bir zanaatkâr olarak başladı, rüzgârın savurduğu bir gölge olarak son buldu; çünkü gücünün çoğunu tek bir yüzüğe akıtmıştı.",
+    "zh": "索隆起初是热爱秩序的工匠，最终却成了一团被风吹散的魔影，只因他把自己的大半力量倾注进了一枚戒指。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Maia, once of Aulë's people",
+        "de": "Maia, einst aus Aules Gefolge",
+        "es": "Maia, antaño del pueblo de Aulë",
+        "fr": "Maia, jadis du peuple d'Aulë",
+        "it": "Maia, un tempo del popolo di Aulë",
+        "ja": "マイア（もとはアウレの民）",
+        "ko": "마이아, 본래 아울레를 섬김",
+        "pt": "Maia, outrora do povo de Aulë",
+        "ru": "Майа, некогда из народа Аулэ",
+        "tr": "Maia, bir zamanlar Aulë'nin halkından",
+        "zh": "迈雅，原为奥力的部属"
+      }
+    },
+    {
+      "label": "made",
+      "wiki": "oneRing"
+    },
+    {
+      "label": "master",
+      "wiki": "morgoth"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Barad-dûr in Mordor",
+        "de": "Barad-dûr in Mordor",
+        "es": "Barad-dûr, en Mordor",
+        "fr": "Barad-dûr, au Mordor",
+        "it": "Barad-dûr, a Mordor",
+        "ja": "モルドールのバラド＝ドゥア",
+        "ko": "모르도르의 바랏두르",
+        "pt": "Barad-dûr, em Mordor",
+        "ru": "Барад-дур в Мордоре",
+        "tr": "Mordor'daki Barad-dûr",
+        "zh": "魔多的巴拉督尔"
+      },
+      "wiki": "baradDur"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Mairon, Annatar, the Necromancer",
+        "de": "Mairon, Annatar, der Nekromant",
+        "es": "Mairon, Annatar, el Nigromante",
+        "fr": "Mairon, Annatar, le Nécromancien",
+        "it": "Mairon, Annatar, il Negromante",
+        "ja": "マイロン、アンナタール、死人占い師",
+        "ko": "마이론, 안나타르, 강령술사",
+        "pt": "Mairon, Annatar, o Necromante",
+        "ru": "Майрон, Аннатар, Некромант",
+        "tr": "Mairon, Annatar, Ölüçağıran",
+        "zh": "迈隆、安纳塔、死灵法师"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Sauron, then called Mairon, is ensnared by Melkor and becomes his chief agent",
+        "de": "Sauron, damals Mairon genannt, lässt sich von Melkor umgarnen und wird dessen wichtigster Helfer",
+        "es": "Sauron, llamado entonces Mairon, cae en las redes de Melkor y se convierte en su principal servidor",
+        "fr": "Sauron, alors nommé Mairon, tombe dans les rets de Melkor et devient son principal agent",
+        "it": "Sauron, allora chiamato Mairon, è irretito da Melkor e diventa il suo principale agente",
+        "ja": "当時マイロンと呼ばれていたサウロンが、メルコールに籠絡され、その第一の配下となる",
+        "ko": "당시 마이론이라 불리던 사우론이 멜코르의 꾐에 빠져 그의 으뜸가는 심복이 된다",
+        "pt": "Sauron, então chamado Mairon, é seduzido por Melkor e torna-se seu principal agente",
+        "ru": "Мелькор прельщает Саурона, тогда ещё Майрона, и тот становится его главным подручным",
+        "tr": "O sıralar Mairon diye anılan Sauron, Melkor'un ağına düşer ve onun baş hizmetkârı olur",
+        "zh": "当时名为迈隆的索隆受米尔寇诱惑，成为他的头号爪牙"
+      }
+    },
+    {
+      "text": {
+        "en": "The hound Huan overpowers Sauron in wolf shape, and Lúthien wins his tower",
+        "de": "Der Hund Huan bezwingt Sauron, der Wolfsgestalt angenommen hat, und Lúthien gewinnt dessen Turm",
+        "es": "El perro Huan vence a Sauron, que ha tomado forma de lobo, y Lúthien se adueña de su torre",
+        "fr": "Le chien Huan terrasse Sauron changé en loup, et Lúthien s'empare de sa tour",
+        "it": "Il segugio Huan sopraffà Sauron in forma di lupo, e Lúthien ne conquista la torre",
+        "ja": "猟犬フアンが狼の姿のサウロンをねじ伏せ、ルーシエンがその塔を手に入れる",
+        "ko": "사냥개 후안이 늑대로 변신한 사우론을 제압하고, 루시엔이 그의 탑을 차지한다",
+        "pt": "O cão Huan subjuga Sauron, que assumira a forma de lobo, e Lúthien conquista a torre do inimigo",
+        "ru": "Пёс Хуан одолевает Саурона, принявшего облик волка, и Лутиэн завладевает его башней",
+        "tr": "Tazı Huan, kurt kılığındaki Sauron'u alt eder, Lúthien de onun kulesini ele geçirir",
+        "zh": "猎犬胡安制伏化作狼形的索隆，露西恩夺得他的高塔"
+      }
+    },
+    {
+      "text": {
+        "en": "Around SA 1600 Sauron secretly forges the One Ring to rule the other Rings of Power",
+        "de": "Um 1600 Z. Z. schmiedet Sauron heimlich den Einen Ring, um die anderen Ringe der Macht zu beherrschen",
+        "es": "Hacia 1600 S. E., Sauron forja en secreto el Anillo Único para dominar los demás Anillos de Poder",
+        "fr": "Vers S.A. 1600, Sauron forge en secret l'Anneau Unique pour gouverner les autres Anneaux de Pouvoir",
+        "it": "Intorno al 1600 S.E. Sauron forgia in segreto l'Unico Anello per dominare gli altri Anelli del Potere",
+        "ja": "第二紀1600年頃、サウロンが他の力の指輪を統べる一つの指輪を密かに鍛える",
+        "ko": "제2시대 1600년경 사우론이 다른 힘의 반지들을 지배할 절대반지를 몰래 만든다",
+        "pt": "Por volta de 1600 S.E., Sauron forja em segredo o Um Anel para governar os outros Anéis de Poder",
+        "ru": "Около 1600 г. В. Э. Саурон тайно выковывает Кольцо Всевластья, чтобы подчинить остальные Кольца власти",
+        "tr": "Sauron, İ.Ç. 1600 dolaylarında öteki Güç Yüzükleri'ne hükmedecek Tek Yüzük'ü gizlice döver",
+        "zh": "约第二纪元1600年，索隆秘密铸造至尊戒，用以统御其他力量之戒"
+      }
+    },
+    {
+      "when": "SA 3319",
+      "text": {
+        "en": "Númenor drowns after Sauron persuades Ar-Pharazôn to attack Valinor",
+        "de": "Númenor versinkt im Meer, nachdem Sauron Ar-Pharazôn zum Angriff auf Valinor überredet hat",
+        "es": "Númenor se hunde en el mar después de que Sauron convenza a Ar-Pharazôn de atacar Valinor",
+        "fr": "Númenor est engloutie après que Sauron a persuadé Ar-Pharazôn d'attaquer Valinor",
+        "it": "Númenor sprofonda nel mare dopo che Sauron ha persuaso Ar-Pharazôn ad attaccare Valinor",
+        "ja": "サウロンがアル＝ファラゾーンを唆してヴァリノールを攻めさせ、ヌーメノールが海に没する",
+        "ko": "사우론의 꾐에 넘어간 아르파라존이 발리노르를 공격하자 누메노르가 바다에 잠긴다",
+        "pt": "Númenor é tragada pelo mar depois que Sauron convence Ar-Pharazôn a atacar Valinor",
+        "ru": "Саурон склоняет Ар-Фаразона напасть на Валинор, и Нуменор гибнет в морской пучине",
+        "tr": "Sauron, Ar-Pharazôn'u Valinor'a saldırmaya ikna eder, ardından Númenor sulara gömülür",
+        "zh": "索隆说服阿尔-法拉宗进攻维林诺，努门诺尔因而沉入大海"
+      }
+    },
+    {
+      "when": "SA 3441",
+      "text": {
+        "en": "Isildur cuts the One Ring from Sauron's hand with the broken sword Narsil",
+        "de": "Isildur schneidet Sauron mit dem zerbrochenen Schwert Narsil den Einen Ring von der Hand",
+        "es": "Isildur corta el Anillo Único de la mano de Sauron con Narsil, la espada rota",
+        "fr": "Avec l'épée brisée Narsil, Isildur tranche l'Anneau Unique de la main de Sauron",
+        "it": "Isildur recide l'Unico Anello dalla mano di Sauron con Narsil, la spada spezzata",
+        "ja": "イシルドゥアが折れた剣ナルシルで、サウロンの手から一つの指輪を切り取る",
+        "ko": "이실두르가 부러진 검 나르실로 사우론의 손에서 절대반지를 잘라 낸다",
+        "pt": "Isildur corta o Um Anel da mão de Sauron com Narsil, a espada partida",
+        "ru": "Исилдур срезает Кольцо Всевластья с руки Саурона обломком меча Нарсил",
+        "tr": "Isildur, kırık kılıç Narsil'le Tek Yüzük'ü Sauron'un elinden kesip alır",
+        "zh": "伊熙尔杜用断剑纳熙尔从索隆手上砍下至尊戒"
+      }
+    },
+    {
+      "when": "TA 2850",
+      "text": {
+        "en": "Gandalf enters Dol Guldur and finds that the Necromancer is Sauron",
+        "de": "Gandalf dringt in Dol Guldur ein und entdeckt, dass der Nekromant Sauron ist",
+        "es": "Gandalf entra en Dol Guldur y descubre que el Nigromante es Sauron",
+        "fr": "Gandalf pénètre dans Dol Guldur et découvre que le Nécromancien n'est autre que Sauron",
+        "it": "Gandalf penetra a Dol Guldur e scopre che il Negromante è Sauron",
+        "ja": "ガンダルフがドル・グルドゥアに入り込み、死人占い師の正体がサウロンだと突き止める",
+        "ko": "간달프가 돌 굴두르에 들어가 강령술사가 사우론임을 알아낸다",
+        "pt": "Gandalf entra em Dol Guldur e descobre que o Necromante é Sauron",
+        "ru": "Гэндальф проникает в Дол Гулдур и узнаёт, что Некромант — это Саурон",
+        "tr": "Gandalf, Dol Guldur'a girer ve Ölüçağıran'ın Sauron olduğunu anlar",
+        "zh": "甘道夫潜入多古尔都，发现死灵法师就是索隆"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "The White Council drives Sauron from Dol Guldur, but he has long prepared his return to Mordor",
+        "de": "Der Weiße Rat vertreibt Sauron aus Dol Guldur, doch der hat seine Rückkehr nach Mordor längst vorbereitet",
+        "es": "El Concilio Blanco expulsa a Sauron de Dol Guldur, pero él lleva mucho tiempo preparando su regreso a Mordor",
+        "fr": "Le Conseil Blanc chasse Sauron de Dol Guldur, mais celui-ci a préparé de longue date son retour au Mordor",
+        "it": "Il Bianco Consiglio scaccia Sauron da Dol Guldur, ma lui ha preparato da tempo il ritorno a Mordor",
+        "ja": "白の会議がサウロンをドル・グルドゥアから追い払うが、彼はとうにモルドール帰還の備えを整えている",
+        "ko": "백색회의가 사우론을 돌 굴두르에서 몰아내지만, 그는 오래전부터 모르도르 귀환을 준비해 왔다",
+        "pt": "O Conselho Branco expulsa Sauron de Dol Guldur, mas ele há muito preparara sua volta a Mordor",
+        "ru": "Белый Совет изгоняет Саурона из Дол Гулдура, но тот давно подготовил своё возвращение в Мордор",
+        "tr": "Ak Divan, Sauron'u Dol Guldur'dan sürer, ama o Mordor'a dönüşünü çoktan hazırlamıştır",
+        "zh": "白道会将索隆逐出多古尔都，但他早已为重返魔多做好准备"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gollum falls into the Cracks of Doom with the Ring, and Sauron loses his power forever",
+        "de": "Gollum stürzt mit dem Ring in die Schicksalsklüfte, und Sauron verliert seine Macht für immer",
+        "es": "Gollum cae con el Anillo en las Grietas del Destino, y Sauron pierde su poder para siempre",
+        "fr": "Gollum tombe avec l'Anneau dans les Crevasses du Destin, et Sauron perd à jamais son pouvoir",
+        "it": "Gollum cade con l'Anello nella Voragine del Fato, e Sauron perde per sempre il suo potere",
+        "ja": "ゴクリが指輪もろとも滅びの罅裂に落ち、サウロンは力を永久に失う",
+        "ko": "골룸이 반지와 함께 운명의 틈으로 떨어지고, 사우론은 영원히 힘을 잃는다",
+        "pt": "Gollum cai nas Fendas da Perdição com o Anel, e Sauron perde seu poder para sempre",
+        "ru": "Голлум падает с Кольцом в Роковую расселину, и Саурон навсегда теряет свою силу",
+        "tr": "Gollum, Yüzük'le birlikte Hüküm Çatlakları'na düşer ve Sauron gücünü sonsuza dek yitirir",
+        "zh": "咕噜带着魔戒坠入末日裂罅，索隆永远失去力量"
+      }
+    }
+  ],
+  "quotes": [
+    {},
+    {},
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to Frodo, at Bag End",
+        "de": "zu Frodo, in Beutelsend",
+        "es": "a Frodo, en Bolsón Cerrado",
+        "fr": "à Frodon, à Cul-de-Sac",
+        "it": "a Frodo, a Casa Baggins",
+        "ja": "フロドに、袋小路屋敷で",
+        "ko": "골목쟁이집에서 프로도에게",
+        "pt": "a Frodo, em Bolsão",
+        "ru": "в разговоре с Фродо в Бэг-Энде",
+        "tr": "Frodo'ya, Çıkın Çıkmazı'nda",
+        "zh": "对弗罗多，在袋底洞"
+      }
+    },
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "on parting from the company at the edge of Mirkwood",
+        "de": "beim Abschied von der Gemeinschaft am Rand des Düsterwalds",
+        "es": "al despedirse de la compañía en la linde del Bosque Negro",
+        "fr": "en prenant congé de la compagnie à l'orée de la Forêt Noire",
+        "it": "nel separarsi dalla Compagnia ai margini di Bosco Atro",
+        "ja": "闇の森の外れで一行と別れる際に",
+        "ko": "어둠숲 가장자리에서 원정대와 헤어지며",
+        "pt": "ao se despedir da comitiva na orla da Floresta das Trevas",
+        "ru": "при расставании с отрядом на опушке Лихолесья",
+        "tr": "Kuyutorman'ın kıyısında gruptan ayrılırken",
+        "zh": "在黑森林边缘与众人分别时"
+      }
+    },
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "at the council of the captains, before the march to the Black Gate",
+        "de": "bei der Beratung der Heerführer, vor dem Marsch zum Schwarzen Tor",
+        "es": "en el consejo de los capitanes, antes de la marcha hacia la Puerta Negra",
+        "fr": "au conseil des capitaines, avant la marche sur la Porte Noire",
+        "it": "al consiglio dei capitani, prima della marcia verso il Cancello Nero",
+        "ja": "黒門への進軍を前にした、大将たちの会議で",
+        "ko": "암흑의 성문으로 진군하기 전, 지휘관 회의에서",
+        "pt": "no conselho dos capitães, antes da marcha para o Portão Negro",
+        "ru": "на совете военачальников, перед походом к Чёрным вратам",
+        "tr": "komutanların divanında, Kara Kapı'ya yürüyüşten önce",
+        "zh": "在进军黑门之前的将领会议上"
+      }
+    },
+    {
+      "speaker": {
+        "en": "J.R.R. Tolkien",
+        "de": "J.R.R. Tolkien",
+        "es": "J.R.R. Tolkien",
+        "fr": "J.R.R. Tolkien",
+        "it": "J.R.R. Tolkien",
+        "ja": "J.R.R.トールキン",
+        "ko": "J.R.R. 톨킨",
+        "pt": "J.R.R. Tolkien",
+        "ru": "Дж. Р. Р. Толкин",
+        "tr": "J.R.R. Tolkien",
+        "zh": "J.R.R.托尔金"
+      },
+      "occasion": {
+        "en": "in one of his letters",
+        "de": "in einem seiner Briefe",
+        "es": "en una de sus cartas",
+        "fr": "dans une de ses lettres",
+        "it": "in una delle sue lettere",
+        "ja": "書簡の一つで",
+        "ko": "한 편지에서",
+        "pt": "em uma de suas cartas",
+        "ru": "в одном из писем",
+        "tr": "mektuplarından birinde",
+        "zh": "在他的一封书信中"
+      }
+    }
+  ]
+}

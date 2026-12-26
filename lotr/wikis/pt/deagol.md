@@ -1,4 +1,4 @@
-![](deagol/1.jpg)
+![Déagol contempla o Um Anel na mão enlameada (filme)](deagol/1.jpg)
 
 <53>**Déagol**, também conhecido como **Nahald**, foi um hobbit Grado dos Campos de Lis. Déagol era o primo e melhor amigo de Sméagol até descobrir o Anel.
 

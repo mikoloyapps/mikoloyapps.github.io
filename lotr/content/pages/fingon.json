@@ -1,0 +1,187 @@
+{
+  "sentence": {
+    "en": "Fingon the Valiant went to Thangorodrim to free his cousin Maedhros, and that rescue settled which house would rule the Ñoldor in Middle-earth.",
+    "de": "Fingon der Tapfere zog zum Thangorodrim, um seinen Vetter Maedhros zu befreien, und diese Rettung entschied, welches Haus über die Noldor in Mittelerde herrschen sollte.",
+    "es": "Fingon el Valiente fue a Thangorodrim a liberar a su primo Maedhros, y aquel rescate decidió qué casa gobernaría a los Noldor en la Tierra Media.",
+    "fr": "Fingon le Vaillant alla au Thangorodrim délivrer son cousin Maedhros, et ce sauvetage décida de la maison qui régnerait sur les Noldor en Terre du Milieu.",
+    "it": "Fingon il Valoroso si spinse fino al Thangorodrim per liberare il cugino Maedhros, e quel salvataggio decise quale casata avrebbe regnato sui Noldor nella Terra di Mezzo.",
+    "ja": "勇者フィンゴンは従兄マイズロスを救うべくサンゴロドリムへ赴き、この救出が、中つ国（なかつくに）でノルドールを治める王家を決することになった。",
+    "ko": "용맹한 핑곤은 사촌 마에드로스를 구하러 상고로드림으로 갔고, 이 구출로 가운데땅의 놀도르를 어느 가문이 다스릴지가 정해졌다.",
+    "pt": "Fingon, o Valente, foi até Thangorodrim libertar seu primo Maedhros, e esse resgate decidiu qual casa governaria os Noldor na Terra-média.",
+    "ru": "Фингон Доблестный отправился к Тангородриму, чтобы освободить своего двоюродного брата Маэдроса, и это спасение решило, какой дом будет править нолдор в Средиземье.",
+    "tr": "Yiğit Fingon, kuzeni Maedhros'u kurtarmak için Thangorodrim'e gitti; bu kurtarış, Orta Dünya'daki Noldor'u hangi hanedanın yöneteceğini belirledi.",
+    "zh": "英勇者芬巩前往桑戈洛锥姆解救堂兄迈兹洛斯，这次营救决定了诺多族在中洲将由哪个家族统治。"
+  },
+  "facts": [
+    {
+      "label": "title",
+      "text": {
+        "en": "High King of the Ñoldor",
+        "de": "Hochkönig der Noldor",
+        "es": "Rey Supremo de los Noldor",
+        "fr": "Haut Roi des Noldor",
+        "it": "Re Supremo dei Noldor",
+        "ja": "ノルドールの上級王",
+        "ko": "놀도르의 대왕",
+        "pt": "Alto Rei dos Noldor",
+        "ru": "Верховный король нолдор",
+        "tr": "Noldor'un Yüce Kralı",
+        "zh": "诺多族至高王"
+      },
+      "wiki": "noldor"
+    },
+    {
+      "label": "father",
+      "wiki": "fingolfin"
+    },
+    {
+      "label": "friend",
+      "wiki": "maedhros"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Dor-lómin, in the west of Hithlum",
+        "de": "Dor-lómin, im Westen von Hithlum",
+        "es": "Dor-lómin, en el oeste de Hithlum",
+        "fr": "Dor-lómin, dans l'ouest du Hithlum",
+        "it": "Dor-lómin, nell'ovest dello Hithlum",
+        "ja": "ヒスルム西部のドル＝ローミン",
+        "ko": "히슬룸 서부의 도르로민",
+        "pt": "Dor-lómin, no oeste de Hithlum",
+        "ru": "Дор-ломин, на западе Хитлума",
+        "tr": "Dor-lómin, Hithlum'un batısında",
+        "zh": "希斯路姆西部的多尔-罗明"
+      }
+    },
+    {
+      "label": "killedBy",
+      "text": {
+        "en": "Gothmog, Lord of Balrogs",
+        "de": "Gothmog, Fürst der Balrogs",
+        "es": "Gothmog, Señor de los Balrogs",
+        "fr": "Gothmog, Seigneur des Balrogs",
+        "it": "Gothmog, Signore dei Balrog",
+        "ja": "バルログの王ゴスモグ",
+        "ko": "발로그의 군주 고스모그",
+        "pt": "Gothmog, Senhor dos Balrogs",
+        "ru": "Готмог, Повелитель балрогов",
+        "tr": "Balrogların Efendisi Gothmog",
+        "zh": "炎魔之首勾斯魔格"
+      },
+      "wiki": "balrogs"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Fingon fights in the first Kinslaying, believing the Teleri mean to keep the Ñoldor in Aman by force",
+        "de": "Fingon kämpft beim Ersten Sippenmord, im Glauben, die Teleri wollten die Noldor mit Gewalt in Aman festhalten",
+        "es": "Fingon lucha en la Primera Matanza de los Hermanos: cree que los Teleri quieren retener a los Noldor en Aman",
+        "fr": "Fingon combat au Premier Massacre Fratricide, croyant les Teleri prêts à retenir de force les Noldor en Aman",
+        "it": "Fingon combatte nel Primo Fratricidio, convinto che i Teleri vogliano trattenere a forza i Noldor in Aman",
+        "ja": "フィンゴンが、テレリは力ずくでノルドールをアマンに留める気だと信じ、第一の同族殺害で戦う",
+        "ko": "핑곤이 텔레리가 놀도르를 아만에 강제로 붙잡아 두려 한다고 믿고 제1차 동족살해에 가담한다",
+        "pt": "Fingon luta no Primeiro Fratricídio, crendo que os Teleri querem reter os Noldor em Aman à força",
+        "ru": "Фингон сражается в Первом братоубийстве, полагая, что телери хотят силой удержать нолдор в Амане",
+        "tr": "Fingon, Teleri'nin Noldor'u Aman'da zorla tutmak istediğini sanarak Birinci Akraba Kıyımı'nda savaşır",
+        "zh": "芬巩以为泰勒瑞族要把诺多族强留在阿门洲，参与了第一次亲族残杀"
+      }
+    },
+    {
+      "text": {
+        "en": "Abandoned by Fëanor, Fingon crosses the ice of the Helcaraxë with his father Fingolfin",
+        "de": "Von Feanor im Stich gelassen, überquert Fingon mit seinem Vater Fingolfin das Eis der Helcaraxe",
+        "es": "Abandonado por Fëanor, Fingon cruza el hielo del Helcaraxë con su padre, Fingolfin",
+        "fr": "Abandonné par Fëanor, Fingon traverse les glaces de l'Helcaraxë avec son père Fingolfin",
+        "it": "Abbandonato da Fëanor, Fingon attraversa i ghiacci dell'Helcaraxë con il padre Fingolfin",
+        "ja": "フェアノールに見捨てられたフィンゴンが、父フィンゴルフィンと共にヘルカラクセの氷原を渡る",
+        "ko": "페아노르에게 버림받은 핑곤이 아버지 핑골핀과 함께 헬카락세의 얼음을 건넌다",
+        "pt": "Abandonado por Fëanor, Fingon atravessa o gelo do Helcaraxë com o pai, Fingolfin",
+        "ru": "Брошенный Феанором, Фингон вместе с отцом, Финголфином, переходит льды Хелкараксэ",
+        "tr": "Fëanor'un yüzüstü bıraktığı Fingon, babası Fingolfin'le birlikte Helcaraxë'nin buzlarını aşar",
+        "zh": "芬巩遭费艾诺抛弃，随父亲芬国昐穿越赫尔卡拉克西的坚冰"
+      }
+    },
+    {
+      "when": "FA 5",
+      "text": {
+        "en": "Fingon cuts off Maedhros's hand to free him from Thangorodrim, and the eagle Thorondor bears them back",
+        "de": "Fingon schlägt Maedhros am Thangorodrim die Hand ab und befreit ihn; der Adler Thorondor trägt beide zurück",
+        "es": "Fingon le corta la mano a Maedhros para librarlo de Thangorodrim, y el águila Thorondor los lleva de vuelta",
+        "fr": "Fingon tranche la main de Maedhros pour le libérer du Thangorodrim, et l'aigle Thorondor les ramène",
+        "it": "Fingon mozza la mano a Maedhros per liberarlo dal Thangorodrim, e l'aquila Thorondor li riporta indietro",
+        "ja": "フィンゴンがマイズロスの手を切り落としてサンゴロドリムから救い、大鷲ソロンドールが二人を運び帰る",
+        "ko": "핑곤이 마에드로스의 손을 잘라 상고로드림에서 구해 내고, 독수리 소론도르가 둘을 태우고 돌아온다",
+        "pt": "Fingon corta a mão de Maedhros para soltá-lo de Thangorodrim, e a águia Thorondor os leva de volta",
+        "ru": "Фингон отсекает Маэдросу кисть, чтобы снять его с Тангородрима, и орёл Торондор уносит обоих назад",
+        "tr": "Fingon, Maedhros'u elini keserek Thangorodrim'den kurtarır; kartal Thorondor ikisini geri taşır",
+        "zh": "芬巩砍断迈兹洛斯的手，将他救下桑戈洛锥姆，大鹰梭隆多载二人返回"
+      }
+    },
+    {
+      "when": "FA 260",
+      "text": {
+        "en": "Fingon is the first to fight the dragon Glaurung when he comes out of Angband",
+        "de": "Als der Drache Glaurung aus Angband hervorkommt, stellt sich ihm Fingon als Erster zum Kampf",
+        "es": "Fingon es el primero en combatir al dragón Glaurung cuando este sale de Angband",
+        "fr": "Fingon est le premier à affronter le dragon Glaurung, sorti d'Angband",
+        "it": "Fingon è il primo ad affrontare il drago Glaurung quando questi esce da Angband",
+        "ja": "アングバンドから現れた竜グラウルングに、フィンゴンが最初に立ち向かう",
+        "ko": "앙반드에서 나온 용 글라우룽에게 핑곤이 가장 먼저 맞서 싸운다",
+        "pt": "Fingon é o primeiro a combater o dragão Glaurung quando este sai de Angband",
+        "ru": "Фингон первым вступает в бой с драконом Глаурунгом, когда тот выходит из Ангбанда",
+        "tr": "Ejderha Glaurung Angband'dan çıktığında onunla ilk savaşan Fingon olur",
+        "zh": "恶龙格劳龙冲出安格班，芬巩率先迎战"
+      }
+    },
+    {
+      "when": "FA 456",
+      "text": {
+        "en": "Fingolfin dies in a duel with Morgoth, and Fingon becomes High King of the Ñoldor",
+        "de": "Fingolfin fällt im Zweikampf mit Morgoth, und Fingon wird Hochkönig der Noldor",
+        "es": "Fingolfin muere en duelo con Morgoth, y Fingon se convierte en Rey Supremo de los Noldor",
+        "fr": "Fingolfin meurt en duel contre Morgoth, et Fingon devient Haut Roi des Noldor",
+        "it": "Fingolfin muore in duello con Morgoth e Fingon diviene Re Supremo dei Noldor",
+        "ja": "フィンゴルフィンがモルゴスとの一騎打ちに倒れ、フィンゴンがノルドールの上級王となる",
+        "ko": "핑골핀이 모르고스와의 결투에서 죽고, 핑곤이 놀도르의 대왕이 된다",
+        "pt": "Fingolfin morre em duelo com Morgoth, e Fingon se torna Alto Rei dos Noldor",
+        "ru": "Финголфин гибнет в поединке с Морготом, и Фингон становится Верховным королём нолдор",
+        "tr": "Fingolfin, Morgoth'la teke tek dövüşte ölür ve Fingon, Noldor'un Yüce Kralı olur",
+        "zh": "芬国昐在与魔苟斯的决斗中阵亡，芬巩继任诺多族至高王"
+      }
+    },
+    {
+      "when": "FA 462",
+      "text": {
+        "en": "Círdan's ships sail up the Firth of Drengist and rescue Fingon's outnumbered army",
+        "de": "Círdans Schiffe segeln die Förde von Drengist hinauf und retten Fingons zahlenmäßig unterlegenes Heer",
+        "es": "Los barcos de Círdan remontan el Estuario de Drengist y salvan al ejército de Fingon, inferior en número",
+        "fr": "Les navires de Círdan remontent l'Estuaire de Drengist et secourent l'armée de Fingon, inférieure en nombre",
+        "it": "Le navi di Círdan risalgono il Fiordo di Drengist e salvano l'esercito di Fingon, inferiore di numero",
+        "ja": "キーアダンの船団がドレンギストの入江をさかのぼり、数で劣るフィンゴンの軍を救う",
+        "ko": "키르단의 함대가 드렝기스트하구를 거슬러 올라와 수적으로 밀리던 핑곤의 군대를 구한다",
+        "pt": "Os navios de Círdan sobem o Estuário de Drengist e socorrem o exército de Fingon, em menor número",
+        "ru": "Корабли Кирдана входят в залив Дренгист и спасают войско Фингона, уступающее врагу числом",
+        "tr": "Círdan'ın gemileri Drengist Halici'nden girip Fingon'un sayıca az kalan ordusunu kurtarır",
+        "zh": "奇尔丹的船队驶入专吉斯特狭湾，救援寡不敌众的芬巩大军"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Fingon falls to Gothmog, Lord of Balrogs, in the Nirnaeth Arnoediad, the Battle of Unnumbered Tears",
+        "de": "Gothmog, der Fürst der Balrogs, tötet Fingon in der Nirnaeth Arnoediad, der Schlacht der Ungezählten Tränen",
+        "es": "Fingon cae ante Gothmog, Señor de los Balrogs, en la Nirnaeth Arnoediad, Batalla de las Lágrimas Innumerables",
+        "fr": "Gothmog, Seigneur des Balrogs, tue Fingon lors de la Nirnaeth Arnoediad, la Bataille des Larmes Innombrables",
+        "it": "Gothmog, Signore dei Balrog, uccide Fingon nella Nirnaeth Arnoediad, la Battaglia delle Innumerevoli Lacrime",
+        "ja": "フィンゴンがニルナイス・アルノイディアド、すなわち涙尽きざる合戦でバルログの王ゴスモグに討たれる",
+        "ko": "핑곤이 니르나에스 아르노에디아드, 곧 한없는 눈물의 전투에서 발로그의 군주 고스모그에게 쓰러진다",
+        "pt": "Fingon tomba ante Gothmog, Senhor dos Balrogs, na Nirnaeth Arnoediad, a Batalha das Lágrimas Incontáveis",
+        "ru": "Фингон гибнет от руки Готмога, Повелителя балрогов, в Нирнаэт Арноэдиад, Битве Бессчётных Слёз",
+        "tr": "Fingon, Nirnaeth Arnoediad'da, yani Sayısız Gözyaşı Savaşı'nda Balrogların Efendisi Gothmog'un elinde ölür",
+        "zh": "芬巩在尼尔耐斯·阿诺迪亚德，即泪雨之战中，死于炎魔之首勾斯魔格之手"
+      }
+    }
+  ]
+}

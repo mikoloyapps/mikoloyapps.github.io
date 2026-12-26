@@ -1,0 +1,202 @@
+{
+  "sentence": {
+    "en": "Tolkien never named the winged steeds of the Nazgûl, featherless and foul-smelling; readers took his word \"fell\" and called them fellbeasts.",
+    "de": "Den geflügelten Reittieren der Nazgûl, federlos und übel riechend, gab Tolkien nie einen Namen; aus seinem englischen Wort „fell“ (grausam) machten Leser „fellbeasts“, Geflügelte Bestien.",
+    "es": "Tolkien nunca dio nombre a las monturas aladas de los Nazgûl, sin plumas y hediondas; los lectores tomaron su adjetivo \"fell\" y las llamaron \"fellbeasts\": nuestras bestias aladas.",
+    "fr": "Tolkien n'a jamais nommé les montures ailées des Nazgûl, sans plumes et fétides ; de son mot « fell » (« cruel »), les lecteurs ont tiré « fellbeasts », chez nous « bêtes ailées ».",
+    "it": "Tolkien non diede mai un nome alle cavalcature alate dei Nazgûl, implumi e fetide; dal suo \"fell\", \"feroce\", i lettori trassero \"fellbeasts\", in italiano bestie alate.",
+    "ja": "トールキンは、羽毛がなく悪臭を放つナズグルの翼ある乗騎に名を与えなかった。「恐るべき獣」とは、作中の「恐るべき（fell）」という語から読者がつけた呼び名である。",
+    "ko": "톨킨은 깃털 없이 악취를 풍기는 나즈굴의 날개 달린 탈것에 이름을 붙이지 않았고, 독자들이 그가 쓴 낱말 fell(흉포한)을 따서 fellbeast라고 불렀다.",
+    "pt": "Tolkien nunca deu nome às montarias aladas dos Nazgûl, sem penas e fétidas; da palavra “fell” (cruel), usada por ele, os leitores tiraram “fellbeasts”, as bestas aladas.",
+    "ru": "Толкин так и не дал имени крылатым скакунам назгулов, бесперым и зловонным; читатели подхватили его слово fell («лютый») и прозвали их fellbeasts, по-русски — крылатыми тварями.",
+    "tr": "Tolkien, Nazgûllerin tüysüz, pis kokulu kanatlı bineklerine hiç ad vermedi; okurlar onun İngilizce \"fell\" (korkunç) sözcüğünden yola çıkıp onlara \"fellbeast\" dedi.",
+    "zh": "那兹古尔的有翼坐骑没有羽毛，恶臭难闻，托尔金从未给它们命名；读者借他笔下“凶恶”（fell）一词，给它们起了“飞兽”（fellbeast）之名。"
+  },
+  "facts": [
+    {
+      "label": "master",
+      "wiki": "nazgul"
+    },
+    {
+      "label": "origin",
+      "text": {
+        "en": "Bred by Sauron as mounts for the Nine",
+        "de": "Saurons Zucht, Reittiere für die Neun",
+        "es": "Monturas de los Nueve criadas por Sauron",
+        "fr": "Montures des Neuf, élevées par Sauron",
+        "it": "Cavalcatura dei Nove allevata da Sauron",
+        "ja": "サウロンが九人の乗用に育てた獣",
+        "ko": "사우론이 기른 아홉 나즈굴의 탈것",
+        "pt": "Montarias dos Nove criadas por Sauron",
+        "ru": "Выведены Сауроном как скакуны Девятерых",
+        "tr": "Sauron'un Dokuzlar'a yetiştirdiği binek",
+        "zh": "索隆为九戒灵培育的坐骑"
+      },
+      "wiki": "sauron"
+    },
+    {
+      "label": "firstSeen",
+      "text": {
+        "en": "Over the Anduin, shot by Legolas",
+        "de": "Über dem Anduin, von Legolas erlegt",
+        "es": "Sobre el Anduin, abatida por Legolas",
+        "fr": "Anduin, abattue en vol par Legolas",
+        "it": "Sull'Anduin, abbattuta da Legolas",
+        "ja": "アンドゥイン上空、レゴラスが射落とす",
+        "ko": "안두인 상공, 레골라스가 격추",
+        "pt": "Sobre o Anduin, abatida por Legolas",
+        "ru": "Над Андуином, подстрелена Леголасом",
+        "tr": "Anduin üzerinde; Legolas vurdu",
+        "zh": "安都因河上空，被莱戈拉斯射落"
+      },
+      "wiki": "legolas"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Bearing the Witch-king to the Pelennor",
+        "de": "Ritt des Hexenkönigs zum Pelennor",
+        "es": "Llevar al Rey Brujo al Pelennor",
+        "fr": "Avoir porté le Roi-Sorcier au Pelennor",
+        "it": "Aver portato il Re Stregone al Pelennor",
+        "ja": "魔王を乗せてペレンノールへ飛来",
+        "ko": "마술사왕을 펠렌노르로 태워 감",
+        "pt": "Levar o Rei dos Bruxos ao Pelennor",
+        "ru": "Принесла Короля-чародея на Пеленнор",
+        "tr": "Cadı Kral'ı Pelennor'a taşıması",
+        "zh": "载着巫王飞临佩兰诺平野"
+      },
+      "wiki": "witchKing"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Destroyed as Mount Doom erupted",
+        "de": "Tod beim Ausbruch des Schicksalsbergs",
+        "es": "Muertas al estallar el Monte del Destino",
+        "fr": "Éruption fatale de la Montagne du Destin",
+        "it": "Distrutta nell'eruzione del Monte Fato",
+        "ja": "滅びの山の噴火とともに死滅",
+        "ko": "운명의 산이 폭발할 때 파멸",
+        "pt": "Morte na erupção da Montanha da Perdição",
+        "ru": "Погибли при извержении Роковой горы",
+        "tr": "Hüküm Dağı patlarken yok oldular",
+        "zh": "末日山喷发时覆灭"
+      },
+      "wiki": "mountDoom"
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "The flood at the Ford of Bruinen sweeps away the black horses of the Nine Nazgûl",
+        "de": "Die Flut an der Bruinenfurt reißt die schwarzen Pferde der neun Nazgûl fort",
+        "es": "La crecida en el Vado del Bruinen arrastra a los caballos negros de los nueve Nazgûl",
+        "fr": "La crue du Gué de Bruinen emporte les chevaux noirs des neuf Nazgûl",
+        "it": "La piena al Guado del Bruinen travolge i cavalli neri dei Nove Nazgûl",
+        "ja": "ブルイネンの浅瀬の大水が、九人のナズグルの黒い馬を押し流す",
+        "ko": "브루이넨여울의 홍수가 아홉 나즈굴의 검은 말들을 휩쓸어 간다",
+        "pt": "A enchente no Vau do Bruinen arrasta os cavalos negros dos nove Nazgûl",
+        "ru": "Поток у Бруиненского брода уносит чёрных коней девяти назгулов",
+        "tr": "Bruinen Geçidi'ndeki sel, dokuz Nazgûl'ün kara atlarını sürükleyip götürür",
+        "zh": "布茹伊能渡口的洪水卷走九戒灵的黑马"
+      }
+    },
+    {
+      "text": {
+        "en": "The Nazgûl return unseen to Mordor and receive winged beasts as their new mounts",
+        "de": "Die Nazgûl kehren unbemerkt nach Mordor zurück und erhalten Geflügelte Bestien als neue Reittiere",
+        "es": "Los Nazgûl regresan a Mordor sin ser vistos y reciben bestias aladas como nuevas monturas",
+        "fr": "Les Nazgûl regagnent le Mordor sans être vus et reçoivent de nouvelles montures, des bêtes ailées",
+        "it": "I Nazgûl tornano a Mordor non visti e ricevono bestie alate come nuove cavalcature",
+        "ja": "ナズグルが人知れずモルドールへ戻り、新たな乗騎として翼ある獣を与えられる",
+        "ko": "나즈굴이 눈에 띄지 않게 모르도르로 돌아가 날개 달린 짐승을 새 탈것으로 받는다",
+        "pt": "Os Nazgûl voltam a Mordor sem serem vistos e recebem bestas aladas como novas montarias",
+        "ru": "Назгулы незримо возвращаются в Мордор и получают новых скакунов — крылатых тварей",
+        "tr": "Kimseye görünmeden Mordor'a dönen Nazgûllere yeni binek olarak kanatlı yaratıklar verilir",
+        "zh": "那兹古尔暗中返回魔多，得到有翼的兽作为新坐骑"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Legolas shoots a winged beast out of the night sky above the Anduin",
+        "de": "Legolas schießt über dem Anduin eine Geflügelte Bestie vom Nachthimmel",
+        "es": "Legolas abate de un flechazo a una bestia alada en el cielo nocturno, sobre el Anduin",
+        "fr": "Legolas abat d'une flèche une bête ailée dans le ciel nocturne, au-dessus de l'Anduin",
+        "it": "Legolas abbatte con una freccia una bestia alata nel cielo notturno sopra l'Anduin",
+        "ja": "レゴラスがアンドゥインの夜空から翼ある獣を射落とす",
+        "ko": "레골라스가 안두인 위 밤하늘을 나는 날개 달린 짐승을 쏘아 떨어뜨린다",
+        "pt": "Legolas abate com uma flecha uma besta alada no céu noturno sobre o Anduin",
+        "ru": "Леголас выстрелом из лука сбивает крылатую тварь в ночном небе над Андуином",
+        "tr": "Legolas, Anduin üzerinde kanatlı bir yaratığı okuyla vurup gece göğünden düşürür",
+        "zh": "莱戈拉斯在安都因河上张弓，从夜空中射落一头有翼的兽"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "A winged Nazgûl terrifies Frodo, Sam and Gollum in the Dead Marshes",
+        "de": "Ein geflügelter Nazgûl versetzt Frodo, Sam und Gollum in den Totensümpfen in Angst und Schrecken",
+        "es": "Un Nazgûl alado aterroriza a Frodo, Sam y Gollum en la Ciénaga de los Muertos",
+        "fr": "Un Nazgûl ailé terrifie Frodon, Sam et Gollum dans les Marais des Morts",
+        "it": "Un Nazgûl alato terrorizza Frodo, Sam e Gollum nelle Paludi Morte",
+        "ja": "死者の沼地で、翼ある獣に乗ったナズグルがフロド、サム、ゴクリを恐怖に陥れる",
+        "ko": "날개 달린 나즈굴이 죽음늪에서 프로도와 샘, 골룸을 공포에 떨게 한다",
+        "pt": "Um Nazgûl alado aterroriza Frodo, Sam e Gollum nos Pântanos Mortos",
+        "ru": "Крылатый назгул наводит ужас на Фродо, Сэма и Голлума в Мёртвых топях",
+        "tr": "Kanatlı bir Nazgûl, Ölü Bataklıklar'da Frodo, Sam ve Gollum'u dehşete düşürür",
+        "zh": "在死亡沼泽，一个飞行的那兹古尔令弗罗多、山姆和咕噜惊恐万分"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf drives the winged Nazgûl away from Faramir with a shaft of white light",
+        "de": "Mit einem Strahl weißen Lichts treibt Gandalf die geflügelten Nazgûl von Faramir fort",
+        "es": "Con un rayo de luz blanca, Gandalf aleja de Faramir a los Nazgûl alados",
+        "fr": "D'un trait de lumière blanche, Gandalf chasse les Nazgûl ailés loin de Faramir",
+        "it": "Gandalf allontana i Nazgûl alati da Faramir con un raggio di luce bianca",
+        "ja": "ガンダルフが一条の白い光を放ち、翼あるナズグルをファラミアから追い払う",
+        "ko": "간달프가 한 줄기 흰 빛으로 날개 달린 나즈굴을 파라미르에게서 쫓아낸다",
+        "pt": "Com um raio de luz branca, Gandalf afasta de Faramir os Nazgûl alados",
+        "ru": "Гэндальф лучом белого света отгоняет крылатых назгулов от Фарамира",
+        "tr": "Gandalf, beyaz bir ışık huzmesiyle kanatlı Nazgûlleri Faramir'den uzaklaştırır",
+        "zh": "甘道夫射出一道白光，将飞行的那兹古尔从法拉米尔身边驱走"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Éowyn slays the Witch-king's winged steed on the Pelennor Fields",
+        "de": "Éowyn erschlägt auf den Pelennor-Feldern das geflügelte Reittier des Hexenkönigs",
+        "es": "Éowyn mata a la montura alada del Rey Brujo en los Campos del Pelennor",
+        "fr": "Éowyn tue la monture ailée du Roi-Sorcier aux Champs du Pelennor",
+        "it": "Éowyn uccide la cavalcatura alata del Re Stregone sui Campi del Pelennor",
+        "ja": "エオウィンがペレンノール野で魔王の翼ある乗騎を討つ",
+        "ko": "에오윈이 펠렌노르 평원에서 마술사왕의 날개 달린 탈것을 죽인다",
+        "pt": "Éowyn mata a montaria alada do Rei dos Bruxos nos Campos de Pelennor",
+        "ru": "Эовин убивает крылатого скакуна Короля-чародея на Пеленнорских полях",
+        "tr": "Éowyn, Pelennor Çayırları'nda Cadı Kral'ın kanatlı bineğini öldürür",
+        "zh": "伊奥温在佩兰诺平野斩杀巫王的有翼坐骑"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The last fellbeasts perish in the eruption of Mount Doom",
+        "de": "Die letzten Geflügelten Bestien kommen beim Ausbruch des Schicksalsbergs um",
+        "es": "Las últimas bestias aladas perecen en la erupción del Monte del Destino",
+        "fr": "Les dernières bêtes ailées périssent dans l'éruption de la Montagne du Destin",
+        "it": "Le ultime bestie alate periscono nell'eruzione del Monte Fato",
+        "ja": "最後の恐るべき獣たちが滅びの山の噴火で死に絶える",
+        "ko": "마지막 남은 날개 달린 짐승들이 운명의 산 폭발로 최후를 맞는다",
+        "pt": "As últimas bestas aladas perecem na erupção da Montanha da Perdição",
+        "ru": "Последние крылатые твари гибнут при извержении Роковой горы",
+        "tr": "Son kanatlı yaratıklar, Hüküm Dağı'nın patlamasında yok olur",
+        "zh": "最后的飞兽在末日山的喷发中灭亡"
+      }
+    }
+  ]
+}

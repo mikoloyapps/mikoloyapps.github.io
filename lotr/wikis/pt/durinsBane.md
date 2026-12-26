@@ -1,4 +1,4 @@
-![](durinsBane/1.jpg)
+![O Rei Durin III enfrenta o Balrog nas profundezas de Khazad-dûm (série)](durinsBane/1.jpg)
 
 > *"O fogo negro não vai lhe ajudar em nada, chama de Udûn."*
 >> \- Gandalf, ao Balrog, na Ponte de Khazad-dûm, em A Sociedade do Anel

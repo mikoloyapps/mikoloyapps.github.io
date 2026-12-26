@@ -1,4 +1,4 @@
-![](mirkwood/1.jpg)
+![Giant spiders lurk in their webs among the trees of Mirkwood (film)](mirkwood/1.jpg)
 
 > *"There are no safe paths in this part of the world."*
 >> \- Gandalf, to Bilbo at the edge of the forest, in The Hobbit

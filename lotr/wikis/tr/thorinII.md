@@ -1,4 +1,4 @@
-![](thorinII/1.jpg)
+![Thorin Meşekalkan, savrulan karın ortasında kürk yakalı paltosuyla (film)](thorinII/1.jpg)
 
 > *"İçimizden daha fazla kişi yemeğe, neşeye ve şarkıya istiflenmiş altından çok değer verseydi, dünya daha neşeli bir yer olurdu. Ama kederli de olsa neşeli de olsa, artık ondan ayrılmam gerek. Elveda."*
 >> \- *Hobbit*, Dönüş Yolculuğu
@@ -48,7 +48,7 @@
 
 ---
 
-![](thorinII/6.jpg)
+![Thorin, ışıldayan altın rengi bir taşı göğsünde tutuyor](thorinII/6.jpg)
 
 <53>Thorin zeki, gururlu, cesur, akıllı, kindar ve biraz da inatçıydı. Görgülü ve soylu biriydi, ama müttefiklerine genellikle eşiti gibi davranırdı. Orta Dünya'nın dört bir yanında pek çok kişiden saygı görürdü.
 

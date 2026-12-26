@@ -1,4 +1,4 @@
-![](ingwion/1.jpg)
+![Ingwion in golden armour with the Host of Valinor in the War of Wrath](ingwion/1.jpg)
 
 <53>**Ingwion** was a Vanyarin Elf and the son of Ingwë, High King of the Elves.
 

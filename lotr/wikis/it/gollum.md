@@ -1,4 +1,4 @@
-![](gollum/1.jpg)
+![Gollum con un ghigno furbo e obliquo nella sua grotta buia (film)](gollum/1.jpg)
 
 > *"Il mio tesoro!"*
 >> \- Gollum, parlando dell'Anello

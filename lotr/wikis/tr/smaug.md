@@ -1,4 +1,4 @@
-![](smaug/1.jpg)
+![Smaug, Erebor'un salonlarında dişlerini gösterirken (film)](smaug/1.jpg)
 
 > *"İstediğim yerde öldürürüm, kimse de karşı koymaya cesaret edemez."*
 >> \- Smaug, hazine salonunda Bilbo'ya, Hobbit

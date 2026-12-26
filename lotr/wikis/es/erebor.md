@@ -1,4 +1,4 @@
-![](erebor/1.jpg)
+![La Puerta Principal de Erebor entre sus estatuas gigantescas (película)](erebor/1.jpg)
 
 > *"La montaña humeó a la luz de la luna; los enanos oyeron los pasos del destino."*
 >> \- Los Enanos, cantando para Bilbo en Bolsón Cerrado, en El hobbit
@@ -73,7 +73,7 @@
 
 <53>Dáin acudió desde las Colinas de Hierro con más de quinientos guerreros, y ya volaban las primeras flechas cuando trasgos y lobos irrumpieron desde el norte. Enanos, Elfos y Hombres se volvieron juntos contra ellos. Thorin salió con ímpetu por la Puerta y se abrió paso hacia Bolg, el jefe de los trasgos, hasta que las lanzas lo derribaron; sus sobrinos Fíli y Kíli murieron defendiéndolo. Las Águilas y Beorn, el cambiapieles, decidieron la batalla.
 
-![](battleOfFiveArmies/1.jpg)
+![Azog arenga a su ejército de orcos en la marcha hacia Erebor (película)](battleOfFiveArmies/1.jpg)
 
 #### Azog y sus ejércitos ante la Montaña (película)
 
@@ -88,7 +88,7 @@
 # En las películas
 ---
 
-![](thror/1.jpg)
+![El rey Thrór en su trono de Erebor (película)](thror/1.jpg)
 
 #### El rey Thrór en su trono (película)
 

@@ -1,4 +1,4 @@
-![](fangornForest/1.jpg)
+![Fangorn'un yaşlı ağaçları altında, kayalık bir dere başında pelerinli iki kişi](fangornForest/1.jpg)
 
 > *"Yaşlı ve anılarla dolu."*
 >> \- Legolas, ormanın kıyısındaki ağaçların altında Aragorn ile Gimli'ye, İki Kule
@@ -99,7 +99,7 @@
 
 <53>En büyük değişiklik savaş kararıyla ilgilidir. Filmde Ent Meclisi savaşın dışında kalmayı seçer; Pippin, Ağaçsakal'ı onları Isengard'ın yanından geçirmeye ikna eder, Ağaçsakal da orada kesik kütüklerle dolu bir alanla karşılaşır ve kükreyerek halkını çağırır. Tolkien'in entleri ise ağaçların kesildiğini bilir ve kararlarına kendi başlarına varır. Film böylece ani bir dönüm noktası kazanır; kitap ise bir kez karar verdiler mi hiçbir şeyin durduramayacağı ağır yaratıkları gösterir.
 
-![](treebeard/1.jpg)
+![Ağaçsakal Isengard'da (film)](treebeard/1.jpg)
 
 #### Entlerin en yaşlısı Ağaçsakal (film)
 

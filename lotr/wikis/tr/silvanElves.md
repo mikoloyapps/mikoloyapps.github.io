@@ -1,4 +1,4 @@
-![](silvanElves/1.jpg)
+![Bir Silvan Elfi, ormanın çalıları arasında tetikte çömelmiş](silvanElves/1.jpg)
 
 <53>**Silvan Elfleri** ya da Sindarin'deki adıyla **Tawarwaith** (**Orman Elfleri** veya **Doğu Elfleri** olarak da bilinirler), Nandor'un bir alt koluydu ve soyları en nihayetinde Telerin kökenine dayanıyordu. Úmanyar olduklarından, Sindar gibi onlar da Büyük Yolculuk'a çıkmış ama yolculuğu tamamlamamışlardı. Üçüncü Çağ'da, geriye kalan Silvan Elflerinin çoğu ya Lothlórien'de ya da Orman Diyarı'nda yaşıyordu.
 
@@ -14,7 +14,7 @@
 
 <53>Silvan Elfleri Nandorin kökenliydi; Lenwë'nin, Dumanlı Dağlar'ın doğusundaki topraklara hayran kalan ve dağları aşmaya kalkışmaktan korkan takipçilerinin soyundan geliyorlardı. Böylece Büyük Yolculuk'u yarıda bırakıp geniş ormanlarda kalmayı seçtiler ve burada dağınık bir halk hâline geldiler.
 
-![](silvanElves/2.jpg)
+![Yüzü yeşile boyalı, eğri büğrü asalı bir Orman Elfi](silvanElves/2.jpg)
 
 <53>Nandor'un göçleri hakkında, yüzyıllar içinde Anduin Vadileri'nin dört bir yanına yayıldıkları dışında pek az şey bilinir. Bir kısmı Ulu Nehir'i güneye doğru izledi; bunlar sonunda ya Anduin Ağızları'na yerleşti ya da yeniden kuzeye dönüp Eriador'a girdi. Zamanla Denethor orada toplayabildiği kadarını bir araya getirdi ve Mavi Dağlar'ı aşarak Beleriand'a geçti. Bunlar sonradan Ossiriand'ın Yeşil Elfleri olarak tanındı ve Thingol tarafından uzun zaman önce yitirilmiş akrabalar olarak hoş karşılandı.
 

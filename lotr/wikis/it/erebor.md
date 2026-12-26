@@ -1,4 +1,4 @@
-![](erebor/1.jpg)
+![La Porta Principale di Erebor tra le sue statue gigantesche (film)](erebor/1.jpg)
 
 > *"Fumava il monte sotto la luna; I Nani udirono il passo della sventura."*
 >> \- I Nani, cantando per Bilbo a Casa Baggins, in Lo Hobbit
@@ -73,7 +73,7 @@
 
 <53>Dáin arrivò dai Colli Ferrosi con più di cinquecento guerrieri, e già volavano le prime frecce quando Goblin e lupi si riversarono da nord. Nani, Elfi e Uomini si volsero insieme contro di loro. Thorin irruppe fuori dalla Porta e si aprì un varco verso Bolg, il capo dei Goblin, finché le lance non lo abbatterono; i suoi nipoti Fíli e Kíli morirono difendendolo. A decidere le sorti della giornata furono le Aquile e il mutaforma Beorn.
 
-![](battleOfFiveArmies/1.jpg)
+![Azog incita il suo esercito di Orchi in marcia verso Erebor (film)](battleOfFiveArmies/1.jpg)
 
 #### Azog e i suoi eserciti davanti alla Montagna (film)
 
@@ -88,7 +88,7 @@
 # Nei film
 ---
 
-![](thror/1.jpg)
+![Re Thrór sul suo trono a Erebor (film)](thror/1.jpg)
 
 #### Re Thrór sul trono (film)
 

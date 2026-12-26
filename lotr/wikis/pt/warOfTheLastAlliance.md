@@ -1,4 +1,4 @@
-![](warOfTheLastAlliance/1.jpg)
+![As fileiras élficas resistem firmes à investida dos orcs de Sauron (filme)](warOfTheLastAlliance/1.jpg)
 
 > *"Eu presenciei o último combate nas encostas do Orodruin, onde Gil-galad morreu"*
 >> \- Elrond, a seu Conselho em Valfenda, em A Sociedade do Anel
@@ -12,7 +12,7 @@
 
 ## **Sauron ataca primeiro**
 
-![](minasMorgul/1.jpg)
+![Estátuas de pedra guardam a ponte que leva ao portão de Minas Morgul (filme)](minasMorgul/1.jpg)
 
 #### Minas Ithil em tempos posteriores, quando já havia se tornado Minas Morgul (filme)
 

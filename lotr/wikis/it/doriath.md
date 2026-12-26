@@ -1,4 +1,4 @@
-![](doriath/1.jpg)
+![Il ponte e la porta di Menegroth sotto gli alberi del Doriath](doriath/1.jpg)
 
 > *"Portami nella tua mano un Silmaril della corona di Morgoth"*
 >> \- Thingol, rivolto a Beren a Menegroth, in Il Silmarillion
@@ -20,7 +20,7 @@
 
 <53>La città del re era scavata in una collina rocciosa sulla riva meridionale dell'Esgalduin, e un unico ponte di pietra conduceva alle sue porte. Melian aveva previsto che la quiete dei primi tempi non sarebbe durata, perciò Thingol chiese ai Nani di Belegost, una città dei Monti Azzurri, di aiutarlo a costruire una roccaforte. Li pagò in parte con delle perle. La più bella, Nimphelos, era grande come un uovo di colomba.
 
-![](beren/1.jpg)
+![Beren e Lúthien al cospetto di re Thingol a Menegroth](beren/1.jpg)
 
 #### La corte di Thingol e Melian a Menegroth
 

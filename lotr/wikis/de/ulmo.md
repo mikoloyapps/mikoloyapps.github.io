@@ -1,4 +1,4 @@
-![](ulmo/1.jpg)
+![Ulmo steigt mit seinem Dreizack aus dem Meer, während eine große Woge bricht](ulmo/1.jpg)
 
 > *„Liebe nicht allzu sehr das Werk deiner Hände …“*
 >> \- Ulmo zu Turgon, im „Silmarillion“

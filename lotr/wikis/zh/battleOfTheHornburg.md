@@ -1,4 +1,4 @@
-![](battleOfTheHornburg/1.jpg)
+![夜袭中，乌鲁克族架起梯子攀登深谷墙（电影）](battleOfTheHornburg/1.jpg)
 
 > *“然而，黎明永远是人类的希望。”*
 >> \- 阿拉贡在战斗中对加姆林所说，《双塔殊途》

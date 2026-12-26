@@ -1,4 +1,4 @@
-![](gimli/1.jpg)
+![Gimli, filho de Glóin, com seu elmo e a barba ruiva trançada (filme)](gimli/1.jpg)
 
 > *"Desleal é aquele que diz adeus quando a estrada escurece."*
 >> \- Gimli, a Elrond, em Valfenda, em A Sociedade do Anel
@@ -74,7 +74,7 @@
 
 ## **Após a Guerra**
 
-![](gondor/12.jpg)
+![Gandalf cavalga Scadufax pelos campos rumo a Minas Tirith (filme)](gondor/12.jpg)
 
 #### Minas Tirith, cujo portão o povo de Gimli mais tarde reconstruiu (filme)
 

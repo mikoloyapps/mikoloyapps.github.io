@@ -1,4 +1,4 @@
-![](eomer/1.jpg)
+![Éomer devant des Cavaliers de Rohan casqués et leur bannière verte (film)](eomer/1.jpg)
 
 > *« Vous avez prêté des serments : accomplissez-les tous à présent, envers votre seigneur et votre terre ! »*
 >> \- Éomer, aux Cavaliers, à Edoras, dans Le Retour du Roi (film)
@@ -38,7 +38,7 @@
 
 <53>Pendant le siège nocturne de Fort le Cor, des Orques et des Hommes Sauvages du Pays de Dun lancèrent de grands troncs d'arbres contre la porte. Éomer et Aragorn se glissèrent dehors par une petite porte latérale avec une poignée d'hommes armés d'épées et balayèrent les assaillants de la chaussée. Comme ils faisaient demi-tour, des Orques qui faisaient le mort bondirent et jetèrent Éomer à terre. Gimli, qui les avait suivis sans qu'on le remarque, en tua deux de sa hache. Le Nain venait de sauver l'homme qui, quatre jours plus tôt, avait proposé de le décapiter.
 
-![](battleOfTheHornburg/1.jpg)
+![Assaut de nuit : des Uruk-hai escaladent le Mur du Gouffre à l'échelle (film)](battleOfTheHornburg/1.jpg)
 
 #### Fort le Cor assiégé sous la pluie (film)
 

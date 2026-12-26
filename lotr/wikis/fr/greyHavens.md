@@ -1,4 +1,4 @@
-![](greyHavens/1.jpg)
+![Un navire elfique sous voiles devant les tours blanches des Havres Gris](greyHavens/1.jpg)
 
 > *« Je ne dirai pas : ne pleurez pas, car toutes les larmes ne sont pas un mal. »*
 >> \- Gandalf, à Sam, Merry et Pippin, sur le quai, dans Le Retour du Roi

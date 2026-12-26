@@ -1,4 +1,4 @@
-![](pippin/5.jpg)
+![Saroumane tend la main au-dessus du palantír où brûle l'Œil de Sauron (film)](pippin/5.jpg)
 
 > *« Les Pierres de Vision ne mentent pas... »*
 >> \- Gandalf, aux Capitaines de l'Ouest, dans Le Retour du Roi
@@ -49,7 +49,7 @@
 
 <53>Une Pierre peut montrer des lieux éloignés, mais aussi des scènes d'un lointain passé. Ni les murs ni les montagnes ne l'arrêtent, mais l'obscurité, si, car elle n'apporte aucune lumière par elle-même. Les petites Pierres doivent être posées dans le bon sens, et chacune de leurs faces ne regarde que dans une seule direction, si bien que celui qui veut voir l'est doit s'asseoir à l'ouest. Une volonté forte peut rapprocher un détail précis, mais l'effort est épuisant.
 
-![](saruman/1.jpg)
+![Saroumane élève le palantír au sommet d'Orthanc (film)](saruman/1.jpg)
 
 #### Saroumane et le palantír d'Orthanc (film)
 
@@ -66,7 +66,7 @@
 
 <53>Le 5 mars 3019 du Troisième Âge, Langue de Serpent, le serviteur de Saroumane, lança la Pierre du haut de la tour. Elle manqua aussi bien Gandalf que Saroumane, et Aragorn soupçonna le lanceur de n'avoir pu décider lequel des deux il haïssait le plus. Pippin la ramassa et ne put dès lors penser à rien d'autre. Au campement, au pied de Dol Baran, il lui substitua une pierre ordinaire pendant que Gandalf dormait, se pencha sur la Pierre et y trouva Sauron. Interrogé sur son identité, il répondit seulement qu'il était un Hobbit.
 
-![](pippin/1.jpg)
+![Pippin et Merry côte à côte dans leurs capes elfiques (film)](pippin/1.jpg)
 
 #### Merry et Pippin en Isengard, où Pippin trouve la Pierre (film)
 

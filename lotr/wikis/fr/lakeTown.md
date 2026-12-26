@@ -1,4 +1,4 @@
-![](lakeTown/1.jpg)
+![Toits de bois, tours et canaux gelés de Lacville (film)](lakeTown/1.jpg)
 
 > *« Mais tout sombrera dans la tristesse, et le Lac brillera et brûlera. »*
 >> \- Bard, récitant l'ancienne prophétie à Lacville, dans Le Hobbit : La Désolation de Smaug (film)

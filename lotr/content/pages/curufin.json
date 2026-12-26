@@ -1,0 +1,222 @@
+{
+  "sentence": {
+    "en": "Curufin, the son most like Fëanor in face and skill, turned Nargothrond against its own king and lost his knife Angrist to Beren.",
+    "de": "Curufin, in Antlitz und Kunstfertigkeit Feanor ähnlicher als alle anderen Söhne, brachte Nargothrond gegen den eigenen König auf und verlor sein Messer Angrist an Beren.",
+    "es": "Curufin, el hijo más parecido a Fëanor en rostro y destreza, puso a Nargothrond en contra de su propio rey y perdió su cuchillo Angrist a manos de Beren.",
+    "fr": "Curufin, le fils le plus semblable à Fëanor par le visage et le talent, dressa Nargothrond contre son propre roi et se fit prendre son couteau Angrist par Beren.",
+    "it": "Curufin, il figlio più simile a Fëanor nel volto e nell'abilità, sobillò Nargothrond contro il suo stesso re e si vide togliere da Beren il coltello Angrist.",
+    "ja": "顔立ちも技もフェアノールに最もよく似た息子クルフィンは、ナルゴスロンドの民をその王に背かせ、自らの短剣アングリストをベレンに奪われた。",
+    "ko": "용모와 솜씨에서 페아노르를 가장 빼닮은 아들 쿠루핀은 나르고스론드가 자기네 왕에게 등을 돌리게 했고, 단검 앙그리스트를 베렌에게 빼앗겼다.",
+    "pt": "Curufin, o filho mais parecido com Fëanor no rosto e no talento, voltou Nargothrond contra seu próprio rei e perdeu para Beren a faca Angrist.",
+    "ru": "Куруфин, больше всех братьев похожий на Феанора лицом и мастерством, настроил Нарготронд против его же короля и лишился своего ножа Ангриста, доставшегося Берену.",
+    "tr": "Yüzüyle de hüneriyle de Fëanor'a en çok benzeyen oğul olan Curufin, Nargothrond'u kendi kralına karşı kışkırttı ve bıçağı Angrist'i Beren'e kaptırdı.",
+    "zh": "库茹芬的容貌与技艺在诸子中最像费艾诺，他煽动纳国斯隆德背弃自己的国王，后来又被贝伦夺去了宝刀安格锐斯特。"
+  },
+  "facts": [
+    {
+      "label": "father",
+      "text": {
+        "en": "Fëanor, whose fifth son he was",
+        "de": "Feanor, dessen fünfter Sohn er war",
+        "es": "Fëanor, de quien fue el quinto hijo",
+        "fr": "Fëanor, dont il fut le cinquième fils",
+        "it": "Fëanor, di cui era il quinto figlio",
+        "ja": "フェアノール（クルフィンは五男）",
+        "ko": "페아노르(쿠루핀은 다섯째 아들)",
+        "pt": "Fëanor, de quem foi o quinto filho",
+        "ru": "Феанор; Куруфин — его пятый сын",
+        "tr": "Fëanor (Curufin beşinci oğludur)",
+        "zh": "费艾诺（库茹芬是其第五子）"
+      },
+      "wiki": "feanor"
+    },
+    {
+      "label": "son",
+      "text": {
+        "en": "Celebrimbor, maker of the Three Rings",
+        "de": "Celebrimbor, Schmied der Drei Ringe",
+        "es": "Celebrimbor, autor de los Tres Anillos",
+        "fr": "Celebrimbor, créateur des Trois Anneaux",
+        "it": "Celebrimbor, artefice dei Tre Anelli",
+        "ja": "三つの指輪の作り手ケレブリンボール",
+        "ko": "세 반지를 만든 켈레브림보르",
+        "pt": "Celebrimbor, artífice dos Três Anéis",
+        "ru": "Келебримбор, создатель Трёх колец",
+        "tr": "Celebrimbor, Üç Yüzük'ün yapımcısı",
+        "zh": "凯勒布林博，三戒的铸造者"
+      },
+      "wiki": "celebrimbor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Curufin the Crafty, Atarinkë",
+        "de": "Curufin der Listige, Atarinke",
+        "es": "Curufin el Hábil, Atarinkë",
+        "fr": "Curufin l'Habile, Atarinkë",
+        "it": "Curufin l'Astuto, Atarinkë",
+        "ja": "技に長けたクルフィン、アタリンケ",
+        "ko": "재주꾼 쿠루핀, 아타링케",
+        "pt": "Curufin, o Habilidoso; Atarinkë",
+        "ru": "Куруфин Искусный, Атаринкэ",
+        "tr": "Hünerli Curufin, Atarinkë",
+        "zh": "灵巧的库茹芬，阿塔林凯"
+      }
+    },
+    {
+      "label": "weapon",
+      "text": {
+        "en": "Angrist, a knife made by Telchar",
+        "de": "Angrist, ein Messer von Telchar",
+        "es": "Angrist, cuchillo forjado por Telchar",
+        "fr": "Angrist, couteau forgé par Telchar",
+        "it": "Angrist, coltello forgiato da Telchar",
+        "ja": "テルハール作の短剣アングリスト",
+        "ko": "텔카르가 만든 단검 앙그리스트",
+        "pt": "Angrist, faca feita por Telchar",
+        "ru": "Ангрист, нож работы Тельхара",
+        "tr": "Angrist, Telchar'ın yaptığı bıçak",
+        "zh": "安格锐斯特，铁尔恰打造的刀"
+      }
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "In Doriath, in the Second Kinslaying",
+        "de": "In Doriath, beim Zweiten Sippenmord",
+        "es": "Doriath, Segunda Matanza de los Hermanos",
+        "fr": "Doriath, Second Massacre Fratricide",
+        "it": "Nel Doriath, nel Secondo Fratricidio",
+        "ja": "第二の同族殺害の折、ドリアスで",
+        "ko": "제2차 동족살해 때 도리아스에서",
+        "pt": "Em Doriath, no Segundo Fratricídio",
+        "ru": "В Дориате, во Втором братоубийстве",
+        "tr": "Doriath'ta, İkinci Akraba Kıyımı'nda",
+        "zh": "第二次亲族残杀中死于多瑞亚斯"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Curufin swears with his father and brothers to recover the stolen Silmarils",
+        "de": "Curufin schwört mit Vater und Brüdern, die geraubten Silmaril zurückzugewinnen",
+        "es": "Curufin jura con su padre y sus hermanos recuperar los Silmarils robados",
+        "fr": "Curufin jure avec son père et ses frères de reprendre les Silmarils volés",
+        "it": "Curufin giura con il padre e i fratelli di riconquistare i Silmaril rubati",
+        "ja": "クルフィンが父や兄弟とともに、奪われたシルマリルを取り戻すと誓う",
+        "ko": "쿠루핀이 아버지, 형제들과 함께 빼앗긴 실마릴들을 되찾겠다고 맹세한다",
+        "pt": "Curufin jura com o pai e os irmãos recuperar as Silmarils roubadas",
+        "ru": "Куруфин вместе с отцом и братьями клянётся вернуть похищенные Сильмариллы",
+        "tr": "Curufin, babası ve kardeşleriyle çalınan Silmarilleri geri almaya ant içer",
+        "zh": "库茹芬与父亲和兄弟一同立誓，要夺回被盗的精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Curufin helps his father Fëanor set the swan-ships aflame in Middle-earth",
+        "de": "Curufin hilft seinem Vater Feanor, in Mittelerde die Schwanenschiffe in Brand zu stecken",
+        "es": "Curufin ayuda a su padre, Fëanor, a prender fuego a los barcos cisne en la Tierra Media",
+        "fr": "Curufin aide son père, Fëanor, à incendier les navires-cygnes en Terre du Milieu",
+        "it": "Curufin aiuta il padre Fëanor a dare alle fiamme le navi cigno nella Terra di Mezzo",
+        "ja": "クルフィンが中つ国（なかつくに）で、父フェアノールに手を貸して白鳥の船に火を放つ",
+        "ko": "쿠루핀이 가운데땅에서 아버지 페아노르를 도와 백조 배들을 불태운다",
+        "pt": "Curufin ajuda o pai, Fëanor, a incendiar os navios-cisne na Terra-média",
+        "ru": "Куруфин помогает своему отцу Феанору поджечь лебединые корабли в Средиземье",
+        "tr": "Curufin, Orta Dünya'da kuğu gemilerini ateşe veren babası Fëanor'a yardım eder",
+        "zh": "库茹芬在中洲协助父亲费艾诺放火焚烧天鹅船"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Curufin and Celegorm flee to Finrod in Nargothrond after the Dagor Bragollach",
+        "de": "Curufin und Celegorm fliehen nach der Dagor Bragollach zu Finrod nach Nargothrond",
+        "es": "Curufin y Celegorm se refugian junto a Finrod en Nargothrond tras la Dagor Bragollach",
+        "fr": "Après la Dagor Bragollach, Curufin et Celegorm se réfugient auprès de Finrod à Nargothrond",
+        "it": "Dopo la Dagor Bragollach, Curufin e Celegorm si rifugiano presso Finrod a Nargothrond",
+        "ja": "ダゴール・ブラゴルラハの後、クルフィンとケレゴルムがナルゴスロンドのフィンロドのもとへ逃れる",
+        "ko": "다고르 브라골라크 이후 쿠루핀과 켈레고름이 나르고스론드의 핀로드에게 피신한다",
+        "pt": "Após a Dagor Bragollach, Curufin e Celegorm fogem para junto de Finrod, em Nargothrond",
+        "ru": "После Дагор Браголлах Куруфин и Келегорм бегут к Финроду в Нарготронд",
+        "tr": "Dagor Bragollach'ın ardından Curufin ile Celegorm Nargothrond'a, Finrod'un yanına kaçar",
+        "zh": "达戈·布拉戈拉赫之后，库茹芬和凯勒巩逃往纳国斯隆德投奔芬罗德"
+      }
+    },
+    {
+      "text": {
+        "en": "Curufin and Celegorm persuade the people of Nargothrond not to follow Finrod and Beren",
+        "de": "Curufin und Celegorm überreden das Volk von Nargothrond, Finrod und Beren nicht zu folgen",
+        "es": "Curufin y Celegorm convencen al pueblo de Nargothrond de que no siga a Finrod y Beren",
+        "fr": "Curufin et Celegorm persuadent le peuple de Nargothrond de ne pas suivre Finrod et Beren",
+        "it": "Curufin e Celegorm convincono il popolo di Nargothrond a non seguire Finrod e Beren",
+        "ja": "クルフィンとケレゴルムが、フィンロドとベレンに従わぬようナルゴスロンドの民を説き伏せる",
+        "ko": "쿠루핀과 켈레고름이 나르고스론드 백성에게 핀로드와 베렌을 따르지 말라고 설득한다",
+        "pt": "Curufin e Celegorm convencem o povo de Nargothrond a não seguir Finrod e Beren",
+        "ru": "Куруфин и Келегорм убеждают жителей Нарготронда не идти за Финродом и Береном",
+        "tr": "Curufin ile Celegorm, Nargothrond halkını Finrod ile Beren'in peşinden gitmemeye ikna eder",
+        "zh": "库茹芬和凯勒巩说服纳国斯隆德的子民不要追随芬罗德和贝伦"
+      }
+    },
+    {
+      "text": {
+        "en": "Curufin and Celegorm hold Lúthien captive in Nargothrond until Huan helps her flee",
+        "de": "Curufin und Celegorm halten Lúthien in Nargothrond gefangen, bis Huan ihr zur Flucht verhilft",
+        "es": "Curufin y Celegorm retienen a Lúthien en Nargothrond hasta que Huan la ayuda a huir",
+        "fr": "Curufin et Celegorm retiennent Lúthien captive à Nargothrond jusqu'à ce que Huan l'aide à fuir",
+        "it": "Curufin e Celegorm tengono prigioniera Lúthien a Nargothrond finché Huan non la aiuta a fuggire",
+        "ja": "クルフィンとケレゴルムがルーシエンをナルゴスロンドに監禁するが、やがてフアンが彼女を逃がす",
+        "ko": "쿠루핀과 켈레고름이 나르고스론드에 루시엔을 가두지만, 후안이 그녀의 탈출을 돕는다",
+        "pt": "Curufin e Celegorm mantêm Lúthien cativa em Nargothrond até que Huan a ajuda a fugir",
+        "ru": "Куруфин и Келегорм держат Лутиэн в плену в Нарготронде, пока Хуан не помогает ей бежать",
+        "tr": "Curufin ile Celegorm, Huan kaçmasına yardım edene dek Lúthien'i Nargothrond'da tutsak tutar",
+        "zh": "库茹芬和凯勒巩将露西恩囚禁在纳国斯隆德，直到胡安助她逃脱"
+      }
+    },
+    {
+      "text": {
+        "en": "Orodreth casts Curufin and Celegorm out of Nargothrond after news of Finrod's death",
+        "de": "Orodreth verstößt Curufin und Celegorm aus Nargothrond, nachdem die Kunde von Finrods Tod eingetroffen ist",
+        "es": "Orodreth expulsa a Curufin y Celegorm de Nargothrond al conocerse la muerte de Finrod",
+        "fr": "Orodreth chasse Curufin et Celegorm de Nargothrond à la nouvelle de la mort de Finrod",
+        "it": "Orodreth scaccia Curufin e Celegorm da Nargothrond dopo la notizia della morte di Finrod",
+        "ja": "フィンロドの死の知らせを受け、オロドレスがクルフィンとケレゴルムをナルゴスロンドから追放する",
+        "ko": "핀로드의 죽음이 알려지자 오로드레스가 쿠루핀과 켈레고름을 나르고스론드에서 내쫓는다",
+        "pt": "Orodreth expulsa Curufin e Celegorm de Nargothrond após a notícia da morte de Finrod",
+        "ru": "Ородрет изгоняет Куруфина и Келегорма из Нарготронда после вести о гибели Финрода",
+        "tr": "Finrod'un ölüm haberi gelince Orodreth, Curufin ile Celegorm'u Nargothrond'dan kovar",
+        "zh": "芬罗德的死讯传来，欧洛德瑞斯将库茹芬和凯勒巩逐出纳国斯隆德"
+      }
+    },
+    {
+      "text": {
+        "en": "Curufin loses his knife Angrist to Beren, then shoots at Lúthien and wounds Beren instead",
+        "de": "Curufin verliert sein Messer Angrist an Beren, schießt dann auf Lúthien und verwundet stattdessen Beren",
+        "es": "Curufin pierde su cuchillo Angrist ante Beren; luego dispara contra Lúthien, pero hiere a Beren",
+        "fr": "Beren prend à Curufin son couteau Angrist ; Curufin tire alors sur Lúthien, mais c'est Beren qu'il blesse",
+        "it": "Beren toglie a Curufin il coltello Angrist; Curufin scaglia una freccia contro Lúthien, ma ferisce Beren",
+        "ja": "クルフィンが短剣アングリストをベレンに奪われ、ルーシエンに矢を放つが、代わりにベレンを傷つける",
+        "ko": "쿠루핀이 베렌에게 단검 앙그리스트를 빼앗긴 뒤 루시엔에게 활을 쏘지만 베렌이 대신 다친다",
+        "pt": "Curufin perde a faca Angrist para Beren e depois dispara uma flecha contra Lúthien, mas fere Beren",
+        "ru": "Берен отнимает у Куруфина нож Ангрист; тот стреляет в Лутиэн, но ранит самого Берена",
+        "tr": "Curufin bıçağı Angrist'i Beren'e kaptırır, sonra Lúthien'e ok atar ama Beren'i yaralar",
+        "zh": "库茹芬被贝伦夺去佩刀安格锐斯特，随后放箭射向露西恩，却射伤了贝伦"
+      }
+    },
+    {
+      "text": {
+        "en": "Curufin falls with Celegorm and Caranthir as they attack Dior's realm of Doriath",
+        "de": "Curufin fällt mit Celegorm und Caranthir beim Angriff auf Diors Reich Doriath",
+        "es": "Curufin cae junto a Celegorm y Caranthir al atacar Doriath, el reino de Dior",
+        "fr": "Curufin tombe avec Celegorm et Caranthir lors de leur attaque contre Doriath, le royaume de Dior",
+        "it": "Curufin cade con Celegorm e Caranthir nell'assalto al Doriath, il regno di Dior",
+        "ja": "ディオルの王国ドリアスを攻めたクルフィンが、ケレゴルム、カランシアとともに討ち死にする",
+        "ko": "쿠루핀이 디오르의 왕국 도리아스를 공격하다 켈레고름, 카란시르와 함께 전사한다",
+        "pt": "Curufin tomba com Celegorm e Caranthir no ataque a Doriath, o reino de Dior",
+        "ru": "Куруфин гибнет вместе с Келегормом и Карантиром при нападении на Дориат, королевство Диора",
+        "tr": "Curufin, Dior'un ülkesi Doriath'a saldırırken Celegorm ve Caranthir'le birlikte can verir",
+        "zh": "库茹芬与凯勒巩、卡兰希尔进攻迪奥的王国多瑞亚斯，三人一同战死"
+      }
+    }
+  ]
+}

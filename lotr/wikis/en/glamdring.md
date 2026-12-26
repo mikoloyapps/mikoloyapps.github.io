@@ -1,4 +1,4 @@
-![](glamdring/1.jpg)
+![Gandalf examines the cobwebbed Glamdring in the trolls' cave (film)](glamdring/1.jpg)
 
 > *"This, Gandalf, was Glamdring, Foe-hammer that the king of Gondolin once wore."*
 >> \- Elrond, to Gandalf in Rivendell, in The Hobbit

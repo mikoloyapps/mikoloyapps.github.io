@@ -1,4 +1,4 @@
-![](silmarils/1.jpg)
+![Les trois Silmarils, brillant de la lumière des Deux Arbres](silmarils/1.jpg)
 
 > *« ...s'il me faut les briser, je briserai mon cœur... »*
 >> \- Fëanor, aux Valar, dans Le Silmarillion
@@ -75,7 +75,7 @@
 
 <53>La Guerre de la Colère brisa la puissance de Morgoth et engloutit la majeure partie du Beleriand, le pays où tout cela s'était passé. Eönwë, qui menait l'armée des Valar, retira de la couronne les deux autres Silmarils. Maedhros et Maglor, les seuls frères encore en vie, les réclamèrent, et Eönwë répondit que leurs crimes avaient anéanti leur droit. Maglor voulait se soumettre au jugement. Maedhros fit valoir que le serment les lierait même si les Valar disaient non ; ils tuèrent donc les gardes pendant la nuit et prirent chacun un joyau.
 
-![](maglor/1.jpg)
+![Maglor joue de la harpe au bord de la mer, pleurant la perte du Silmaril](maglor/1.jpg)
 
 #### Maglor et sa harpe au bord de la mer
 

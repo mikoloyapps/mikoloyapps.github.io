@@ -1,4 +1,4 @@
-![](mouthOfSauron/1.jpg)
+![Sauron'un Ağzı, gözleri uzun miğferinin altında gizli (film)](mouthOfSauron/1.jpg)
 
 > *"Ben Sauron'un Ağzı'yım."*
 >> \- Kralın Dönüşü'nün Kara Kapı bölümünde kendisini tanıttığı adla, Sauron'un Ağzı

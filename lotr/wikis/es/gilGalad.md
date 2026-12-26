@@ -1,4 +1,4 @@
-![](gilGalad/1.jpg)
+![El Rey Supremo Gil-galad, con vestiduras doradas y su lanza Aeglos (serie)](gilGalad/1.jpg)
 
 <53>**Gil-galad**, llamado Artanáro al nacer, fue un elfo noldorin, hijo de Orodreth. Fue el último Rey Supremo de los Noldor en la Tierra Media y ostentó muchos títulos, entre ellos los de Rey Supremo de los Elfos del Oeste, Rey de los Eldar, Rey de Lindon, Señor de los Altos Elfos y Señor de Eriador.
 

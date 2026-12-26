@@ -1,4 +1,4 @@
-![](ents/2.jpg)
+![Yavanna zwischen den Bäumen, die sie in die Welt gebracht hat](ents/2.jpg)
 
 > *„Könnten doch die Bäume sprechen für alles, was Wurzeln hat ...“*
 >> \- Yavanna zu Manwe in Valinor, im „Silmarillion“

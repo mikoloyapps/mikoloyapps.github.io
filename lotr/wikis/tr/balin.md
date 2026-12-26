@@ -1,4 +1,4 @@
-![](balin/1.jpg)
+![Fundin oğlu Balin (film)](balin/1.jpg)
 
 > *"FUNDIN OĞLU BALIN MORIA EFENDİSİ"*
 >> \- Gandalf, mezardaki rünleri Kardeşlik'e okurken, Yüzük Kardeşliği'nde

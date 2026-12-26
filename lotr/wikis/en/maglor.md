@@ -1,4 +1,4 @@
-![](maglor/1.jpg)
+![Maglor plays his harp by the sea, lamenting the loss of the Silmaril](maglor/1.jpg)
 
 <53>**Maglor** was the second son of Fëanor and Nerdanel. He was the greatest poet and minstrel of the Noldor and was said to have inherited more of his mother's gentler temperament.
 

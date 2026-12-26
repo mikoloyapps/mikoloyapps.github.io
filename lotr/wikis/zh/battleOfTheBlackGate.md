@@ -1,4 +1,4 @@
-![](battleOfTheBlackGate/1.jpg)
+![魔多紧闭的黑门，两侧耸立着瞭望塔（电影）](battleOfTheBlackGate/1.jpg)
 
 > *“我们必须以自身为饵，哪怕他的利颚会将我们一口咬住。”*
 >> \- 甘道夫对西方将领所言，出自《王者归来》

@@ -1,0 +1,150 @@
+{
+  "sentence": {
+    "en": "Galion, butler to the Elvenking Thranduil, loved his wine too well: while he slept it off, Bilbo Baggins freed thirteen dwarves from the king's prison.",
+    "de": "Galion, Kellermeister des Elbenkönigs Thranduil, liebte den Wein allzu sehr: Während er seinen Rausch ausschlief, befreite Bilbo Beutlin dreizehn Zwerge aus dem Kerker des Königs.",
+    "es": "A Galion, mayordomo del Rey Elfo Thranduil, le gustaba demasiado el vino: mientras dormía la borrachera, Bilbo Bolsón liberó a trece enanos de la prisión del rey.",
+    "fr": "Galion, majordome du Roi des Elfes Thranduil, aimait trop le vin : pendant qu'il cuvait le sien, Bilbon Sacquet libéra treize Nains des geôles royales.",
+    "it": "Galion, maggiordomo di Thranduil, Re degli Elfi, amava troppo il vino: mentre smaltiva la sbornia, Bilbo Baggins liberò tredici Nani dalle prigioni del re.",
+    "ja": "エルフ王スランドゥイルの執事ガリオンは無類の葡萄酒好きで、酔いつぶれて眠っている隙に、ビルボ・バギンズが王の牢から十三人のドワーフを逃がしてしまった。",
+    "ko": "요정왕 스란두일의 집사 갈리온은 포도주를 너무 좋아했고, 그가 술에 곯아떨어진 사이 골목쟁이네 빌보는 왕의 감옥에서 난쟁이 열셋을 풀어 주었다.",
+    "pt": "Galion, mordomo do Rei Élfico Thranduil, gostava demais de vinho: enquanto ele curava a bebedeira, Bilbo Bolseiro libertou treze anões da prisão do rei.",
+    "ru": "Галион, дворецкий короля эльфов Трандуила, слишком любил вино: пока он спал хмельным сном, Бильбо Бэггинс вызволил из королевской темницы тринадцать гномов.",
+    "tr": "Elf Kralı Thranduil'in kâhyası Galion şaraba biraz fazla düşkündü: O sızıp kalmışken Bilbo Baggins on üç cüceyi kralın zindanından kurtardı.",
+    "zh": "加里安是精灵王瑟兰杜伊的总管，偏偏太过贪杯：就在他醉酒酣睡之际，比尔博·巴金斯从国王的牢房里救走了十三个矮人。"
+  },
+  "facts": [
+    {
+      "label": "serves",
+      "text": {
+        "en": "Thranduil, as his butler",
+        "de": "Thranduil, als Kellermeister",
+        "es": "Thranduil, como mayordomo",
+        "fr": "Thranduil, dont il est le majordome",
+        "it": "Thranduil, di cui è maggiordomo",
+        "ja": "スランドゥイル（執事として仕える）",
+        "ko": "스란두일 (집사)",
+        "pt": "Thranduil, de quem é mordomo",
+        "ru": "Трандуил (служит у него дворецким)",
+        "tr": "Thranduil (kâhyası olarak)",
+        "zh": "瑟兰杜伊，任其总管"
+      },
+      "wiki": "thranduil"
+    },
+    {
+      "label": "people",
+      "text": {
+        "en": "Wood-elves, of Nandorin descent",
+        "de": "Waldelben von Nandorin-Herkunft",
+        "es": "Elfos del Bosque, de origen Nandorin",
+        "fr": "Elfes des Bois, de souche nandorine",
+        "it": "Elfi dei Boschi, di origine Nandorin",
+        "ja": "森のエルフ（ナンドール系）",
+        "ko": "난도린 계통의 숲요정",
+        "pt": "Elfos da floresta, de origem nandorin",
+        "ru": "Лесные эльфы нандорского происхождения",
+        "tr": "Nandorin kökenli Orman Elfleri",
+        "zh": "森林精灵，南多族后裔"
+      },
+      "wiki": "silvanElves"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "Woodland Realm in northern Mirkwood",
+        "de": "Waldlandreich im Nördlichen Düsterwald",
+        "es": "Reino del Bosque, norte del Bosque Negro",
+        "fr": "Royaume Sylvestre (Forêt Noire du Nord)",
+        "it": "Reame Boscoso, nel nord di Bosco Atro",
+        "ja": "闇の森北部の森の王国",
+        "ko": "어둠숲 북부의 숲속왕국",
+        "pt": "Reino da Floresta (Floresta das Trevas)",
+        "ru": "Лесное королевство в Северном Лихолесье",
+        "tr": "Kuzey Kuyutorman'daki Orman Diyarı",
+        "zh": "黑森林北部的林地王国"
+      },
+      "wiki": "mirkwood"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Sleeping while Bilbo freed the dwarves",
+        "de": "Schlief, als Bilbo die Zwerge befreite",
+        "es": "Dormir mientras Bilbo liberaba enanos",
+        "fr": "Dormir quand Bilbon libère les Nains",
+        "it": "Dormire mentre Bilbo liberava i Nani",
+        "ja": "ビルボがドワーフを逃がす間の居眠り",
+        "ko": "빌보가 난쟁이들을 풀 때 잠든 일",
+        "pt": "Dormir enquanto Bilbo soltava os anões",
+        "ru": "Проспал, как Бильбо освобождал гномов",
+        "tr": "Bilbo cüceleri kurtarırken uyuması",
+        "zh": "酣睡时让比尔博救走了矮人"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Craig Hall",
+        "de": "Craig Hall",
+        "es": "Craig Hall",
+        "fr": "Craig Hall",
+        "it": "Craig Hall",
+        "ja": "クレイグ・ホール",
+        "ko": "크레이그 홀",
+        "pt": "Craig Hall",
+        "ru": "Крэйг Холл",
+        "tr": "Craig Hall",
+        "zh": "克雷格·霍尔"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Galion drinks with the captain of the guard until both of them fall asleep",
+        "de": "Galion zecht mit dem Hauptmann der Wache, bis beide einschlafen",
+        "es": "Galion bebe con el capitán de la guardia hasta que ambos se quedan dormidos",
+        "fr": "Galion boit avec le capitaine des gardes jusqu'à ce que tous deux s'endorment",
+        "it": "Galion beve con il capitano delle guardie finché entrambi non si addormentano",
+        "ja": "ガリオンが衛兵隊長と酒を酌み交わし、二人とも眠り込む",
+        "ko": "갈리온이 경비대장과 술을 마시다 둘 다 잠든다",
+        "pt": "Galion bebe com o capitão da guarda até os dois caírem no sono",
+        "ru": "Галион пьёт с начальником стражи, пока оба не засыпают",
+        "tr": "Galion, muhafızların komutanıyla içer; sonunda ikisi de uyuyakalır",
+        "zh": "加里安与守卫队长对饮，直到两人双双醉倒睡去"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Bilbo Baggins steals the keys and frees Thorin and Company while Galion sleeps",
+        "de": "Bilbo Beutlin stiehlt die Schlüssel und befreit Thorin und Kompanie, während Galion schläft",
+        "es": "Bilbo Bolsón roba las llaves y libera a Thorin y Compañía mientras Galion duerme",
+        "fr": "Bilbon Sacquet vole les clefs et libère Thorin et Compagnie pendant que Galion dort",
+        "it": "Mentre Galion dorme, Bilbo Baggins ruba le chiavi e libera Thorin e Compagnia",
+        "ja": "ガリオンが眠る間に、ビルボ・バギンズが鍵を盗み、トーリン一行を解放する",
+        "ko": "갈리온이 잠든 사이 골목쟁이네 빌보가 열쇠를 훔쳐 소린과 그 일행을 풀어 준다",
+        "pt": "Bilbo Bolseiro rouba as chaves e liberta Thorin e Companhia enquanto Galion dorme",
+        "ru": "Пока Галион спит, Бильбо Бэггинс крадёт ключи и освобождает Торина и компанию",
+        "tr": "Galion uyurken Bilbo Baggins anahtarları çalar, Thorin ve Ortakları'nı serbest bırakır",
+        "zh": "比尔博·巴金斯趁加里安熟睡偷走钥匙，放出梭林及其同伴"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Galion wakes and has the barrels sent down the river, unaware that dwarves are hidden inside",
+        "de": "Galion erwacht und lässt die Fässer den Fluss hinabschicken, ohne zu ahnen, dass Zwerge darin stecken",
+        "es": "Galion despierta y hace echar los barriles al río, sin saber que dentro se esconden unos enanos",
+        "fr": "Galion se réveille et fait jeter les tonneaux à la rivière, sans savoir que des Nains y sont cachés",
+        "it": "Galion si sveglia e fa mandare i barili giù per il fiume, ignaro che dentro sono nascosti dei Nani",
+        "ja": "目を覚ましたガリオンが、ドワーフが中に隠れているとは知らずに樽を川へ流させる",
+        "ko": "잠에서 깬 갈리온이 난쟁이들이 숨은 줄도 모르고 통들을 강물에 띄워 보내게 한다",
+        "pt": "Galion acorda e manda lançar os barris ao rio, sem saber que há anões escondidos dentro deles",
+        "ru": "Галион просыпается и велит сплавить бочки по реке, не подозревая, что внутри спрятаны гномы",
+        "tr": "Galion uyanır ve içlerinde cücelerin saklandığından habersiz, fıçıları nehre bıraktırır",
+        "zh": "加里安醒来，命人将木桶投入河中顺流送走，浑然不知桶里藏着矮人"
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-![](denethorII/1.jpg)
+![Denethor na cadeira negra do Regente, abaixo do trono vazio (filme)](denethorII/1.jpg)
 
 > *"Meu Boromir! Agora precisamos de você."*
 >> \- Denethor, a Gandalf e Pippin, em O Retorno do Rei
@@ -14,7 +14,7 @@
 
 <53>Denethor nasceu em 2930 T.E., filho de Ecthelion II, o vigésimo quinto Regente Governante. Sua família governava Gondor desde que o Rei Eärnur cavalgara até Minas Morgul e desaparecera, quase nove séculos antes. Os Regentes detinham o poder de reis, mas sentavam-se numa cadeira negra e simples, abaixo de um trono vazio. Denethor cresceu alto, corajoso e instruído, com um porte mais régio do que qualquer outro que Gondor tivesse visto em gerações.
 
-![](gondor/12.jpg)
+![Gandalf cavalga Scadufax pelos campos rumo a Minas Tirith (filme)](gondor/12.jpg)
 
 #### Minas Tirith, a cidade dos Regentes
 
@@ -101,7 +101,7 @@
 # Nomes
 ---
 
-![](denethor/1.jpg)
+![Denethor, dos Laiquendi, agachado num galho com sua lança](denethor/1.jpg)
 
 #### O primeiro Denethor, líder dos elfos verdes
 

@@ -1,4 +1,4 @@
-![](pippin/1.jpg)
+![Pipino e Merry fianco a fianco nei loro manti elfici (film)](pippin/1.jpg)
 
 > *"No, il mio cuore non vuole ancora disperare."*
 >> \- Pipino a Beregond, a Minas Tirith, in Il ritorno del re
@@ -50,7 +50,7 @@
 
 <53>Da una finestra di Orthanc Gríma, il servo di Saruman, scagliò giù un pesante globo di cristallo. Pipino lo raccolse, e Gandalf si affrettò a toglierglielo. Era un palantír, una delle pietre veggenti degli antichi re, e Pipino, dopo averlo toccato, non ebbe più pace. Quella notte, all'accampamento, lo sfilò con cautela allo Stregone addormentato, mise al suo posto una pietra qualunque e guardò.
 
-![](pippin/5.jpg)
+![Saruman protende la mano sul palantír in cui arde l'Occhio di Sauron (film)](pippin/5.jpg)
 
 #### Il palantír di Orthanc, la pietra in cui guardò Pipino (film)
 

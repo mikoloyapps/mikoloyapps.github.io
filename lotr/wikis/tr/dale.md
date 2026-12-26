@@ -1,4 +1,4 @@
-![](dale/1.jpg)
+![Thorin'in Grubu Dale'in yıkıntılarına bakarken (film)](dale/1.jpg)
 
 > *"Vadide çanlar çalıyordu / Göğe bakan insanların yüzü solgundu"*
 >> \- Thorin'in cüceleri, Hobbit'te, Çıkın Çıkmazı'nda Bilbo'ya şarkı söylerken

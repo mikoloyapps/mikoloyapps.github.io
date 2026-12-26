@@ -1,4 +1,4 @@
-![](ringsOfPower/1.jpg)
+![I Tre Anelli degli Elfi (serie)](ringsOfPower/1.jpg)
 
 > *"Un Anello per domarli, un Anello per trovarli"*
 >> \- Gandalf recita a Frodo i versi dell'Anello a Casa Baggins ne La Compagnia dell'Anello

@@ -1,4 +1,4 @@
-![](armyOfTheDead/1.jpg)
+![Aragorn se lanza a la batalla seguido por el Ejército de los Muertos (película)](armyOfTheDead/1.jpg)
 
 > *"Los Muertos ya no necesitaban más arma que el miedo."*
 >> \- Gimli, a Merry y Pippin en El retorno del Rey

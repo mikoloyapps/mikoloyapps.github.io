@@ -1,4 +1,4 @@
-![](mahtan/1.jpg)
+![Círdan et Mahtan, deux des rares Elfes barbus](mahtan/1.jpg)
 
 <53>**Mahtan** était un célèbre métallurgiste noldorin d'Aman et le père de Nerdanel, l'épouse de Fëanor.
 

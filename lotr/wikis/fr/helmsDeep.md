@@ -1,4 +1,4 @@
-![](helmsDeep/1.jpg)
+![Un cavalier solitaire contemple Fort le Cor par-delà la vallée (film)](helmsDeep/1.jpg)
 
 > *« Il y a ici de la bonne roche. Ce pays a les os solides. »*
 >> \- Gimli, à Legolas sur le Mur du Gouffre, dans Les Deux Tours

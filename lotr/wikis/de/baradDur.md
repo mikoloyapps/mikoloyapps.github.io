@@ -1,4 +1,4 @@
-![](mordor/4.jpg)
+![Barad-dûr mit dem Auge Saurons neben dem ausbrechenden Schicksalsberg (Film)](mordor/4.jpg)
 
 > *„Barad-dûr, Saurons Festung. Alle Hoffnung verließ ihn.“*
 >> \- Der Erzähler über Frodos Vision auf dem Amon Hen, in „Die Gefährten“
@@ -73,7 +73,7 @@
 
 <53>Hoch oben in der Festung befand sich das Fenster des Auges, das der Pforte im Schicksalsberg zugewandt war. Im Buch ist das Auge Saurons Abzeichen, das seine Orks tragen, und zugleich sein suchender Wille. Frodo spürt es auf dem Amon Hen, als er den Ring ansteckt und etwas im Turm erwacht und nach ihm greift. Sauron selbst hat einen Körper. Gollum, der ihm begegnet war, weiß noch, dass die Schwarze Hand nur vier Finger hat; was Isildur ihm zugefügt hatte, war also nie wieder heil geworden.
 
-![](pippin/5.jpg)
+![Saruman hält die Hand über den Palantír, in dem das Auge Saurons lodert (Film)](pippin/5.jpg)
 
 #### Der Palantír, durch den Sauron von seinem Turm aus sprach (Film)
 

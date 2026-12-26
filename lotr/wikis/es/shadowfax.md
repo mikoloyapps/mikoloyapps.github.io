@@ -1,4 +1,4 @@
-![](shadowfax/1.jpg)
+![Sombragrís lleva a Gandalf y a Pippin hacia Minas Tirith](shadowfax/1.jpg)
 
 > *"¿No brilla como la plata y corre con la suavidad de un arroyo veloz?"*
 >> \- Gandalf, a Legolas, cerca del Bosque de Fangorn, en Las dos torres

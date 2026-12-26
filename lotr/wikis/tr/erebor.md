@@ -1,4 +1,4 @@
-![](erebor/1.jpg)
+![Dev heykellerin arasında Erebor'un Ön Kapısı (film)](erebor/1.jpg)
 
 > *"Dağ, ayın altında tütüyordu; Cüceler kıyametin ayak sesini duyuyordu."*
 >> \- Cüceler, Hobbit'te, Çıkın Çıkmazı'nda Bilbo'ya şarkı söylerken
@@ -73,7 +73,7 @@
 
 <53>Dáin, beş yüzden fazla savaşçıyla Demir Tepeler'den geldi; ilk oklar havada uçuşmaya başlamıştı ki kuzeyden goblinler ve kurtlar akın etti. Cüceler, elfler ve insanlar hep birlikte onlara karşı döndü. Thorin, Kapı'dan dışarı fırladı ve goblinlerin önderi Bolg'a doğru önüne çıkanları biçerek ilerledi; sonunda mızraklar onu yere serdi, yeğenleri Fíli ile Kíli de onu savunurken öldü. Günün kaderini Kartallar ile biçim değiştiren Beorn belirledi.
 
-![](battleOfFiveArmies/1.jpg)
+![Azog, Erebor'a yürüyen ork ordusunu coşturuyor (film)](battleOfFiveArmies/1.jpg)
 
 #### Azog ve orduları Dağ'ın önünde (film)
 
@@ -88,7 +88,7 @@
 # Filmlerde
 ---
 
-![](thror/1.jpg)
+![Kral Thrór, Erebor'daki tahtında (film)](thror/1.jpg)
 
 #### Kral Thrór tahtında (film)
 

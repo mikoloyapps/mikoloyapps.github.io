@@ -1,4 +1,4 @@
-![](tomBombadil/1.jpg)
+![Tom Bombadil dans les terres arides de Rhûn (série)](tomBombadil/1.jpg)
 
 > *« Tom se rappelle la première goutte de pluie et le premier gland. »*
 >> \- Tom Bombadil, à Frodon et à ses amis, chez lui, dans La Communauté de l'Anneau
@@ -73,7 +73,7 @@
 
 ## **Chapeau, barbe et bottes jaunes**
 
-![](tomBombadil/7.jpg)
+![Baie d'Or entraîne Tom Bombadil dans l'eau en le tirant par la barbe](tomBombadil/7.jpg)
 
 #### Tom avec sa veste bleue et ses bottes jaunes
 

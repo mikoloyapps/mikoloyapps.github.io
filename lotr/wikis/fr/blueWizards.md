@@ -1,4 +1,4 @@
-![](blueWizards/1.jpg)
+![Les deux Magiciens Bleus, bâton en main, longent un lac de montagne](blueWizards/1.jpg)
 
 > *« Leur tâche était de contrecarrer Sauron : d'apporter de l'aide aux quelques tribus d'Hommes qui s'étaient rebellées contre le culte de Melkor, de fomenter la rébellion... et, après sa première chute, de chercher sa cachette (ce en quoi ils échouèrent) et de semer la dissension et le désordre dans l'Est ténébreux... Ils ont dû avoir une très grande influence sur l'histoire du Second Âge et du Troisième Âge en affaiblissant et en désorganisant les forces de l'Est... qui, autrement, tant au Second Âge qu'au Troisième Âge, auraient... surpassé l'Ouest en nombre. »*
 >> \- J.R.R. Tolkien

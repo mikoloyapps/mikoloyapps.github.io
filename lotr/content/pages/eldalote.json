@@ -1,0 +1,62 @@
+{
+  "sentence": {
+    "en": "Eldalótë, whose name means 'Elf Flower', married Finarfin's son Angrod in Eldamar, yet no tale of Beleriand mentions her and her fate is unknown.",
+    "de": "Eldalóte, deren Name „Elbenblume“ bedeutet, heiratete in Eldamar Finarfins Sohn Angrod, doch keine Erzählung aus Beleriand erwähnt sie, und ihr Schicksal ist unbekannt.",
+    "es": "Eldalótë, cuyo nombre significa «Flor Élfica», se casó en Eldamar con Angrod, hijo de Finarfin, pero ningún relato de Beleriand la menciona y su destino se desconoce.",
+    "fr": "Eldalótë, dont le nom signifie « Fleur elfique », épousa Angrod, fils de Finarfin, en Eldamar, mais aucun récit du Beleriand ne la mentionne et son destin reste inconnu.",
+    "it": "Eldalótë, il cui nome significa \"Fiore Elfico\", sposò in Eldamar Angrod, figlio di Finarfin, ma nessun racconto del Beleriand la menziona e il suo destino è ignoto.",
+    "ja": "「エルフの花」を意味する名をもつエルダローテは、エルダマールでフィナルフィンの息子アングロドと結婚したが、ベレリアンドのどの物語にも登場せず、その運命は知られていない。",
+    "ko": "‘요정꽃’이라는 뜻의 이름을 지닌 엘달로테는 엘다마르에서 피나르핀의 아들 앙그로드와 혼인했으나, 벨레리안드의 어느 이야기에도 등장하지 않아 그 운명을 알 수 없다.",
+    "pt": "Eldalótë, cujo nome significa “Flor Élfica”, casou-se com Angrod, filho de Finarfin, em Eldamar, mas nenhuma história de Beleriand a menciona, e seu destino é desconhecido.",
+    "ru": "Эльдалотэ, чьё имя значит «Эльфийский цветок», вышла в Эльдамаре за Ангрода, сына Финарфина, но предания Белерианда о ней молчат, и судьба её неизвестна.",
+    "tr": "Adı \"Elf Çiçeği\" anlamına gelen Eldalótë, Eldamar'da Finarfin'in oğlu Angrod'la evlendi; ne var ki Beleriand'ın hiçbir öyküsünde adı geçmez, akıbeti de bilinmez.",
+    "zh": "埃尔达洛提之名意为“精灵花”，她在埃尔达玛嫁给菲纳芬之子安格罗德，然而贝烈瑞安德的故事从未提及她，她的结局也无人知晓。"
+  },
+  "facts": [
+    {
+      "label": "spouse",
+      "wiki": "angrod"
+    },
+    {
+      "label": "son",
+      "wiki": "orodreth"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Grandmother of Gil-galad and Finduilas",
+        "de": "Großmutter von Gil-galad und Finduilas",
+        "es": "Abuela de Gil-galad y Finduilas",
+        "fr": "Grand-mère de Gil-galad et Finduilas",
+        "it": "Nonna di Gil-galad e Finduilas",
+        "ja": "ギル＝ガラドとフィンドゥイラスの祖母",
+        "ko": "길갈라드와 핀두일라스의 할머니",
+        "pt": "Avó de Gil-galad e Finduilas",
+        "ru": "Бабушка Гил-галада и Финдуилас",
+        "tr": "Gil-galad ile Finduilas'ın büyükannesi",
+        "zh": "吉尔-加拉德与芬杜伊拉丝的祖母"
+      },
+      "wiki": "gilGalad"
+    },
+    {
+      "label": "people",
+      "wiki": "noldor"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Edhellos, in Sindarin",
+        "de": "Edhellos, auf Sindarin",
+        "es": "Edhellos, en sindarin",
+        "fr": "Edhellos, en sindarin",
+        "it": "Edhellos, in Sindarin",
+        "ja": "エゼルロス（シンダール語）",
+        "ko": "에델로스(신다린)",
+        "pt": "Edhellos, em sindarin",
+        "ru": "Эделлос (синдарин)",
+        "tr": "Edhellos (Sindarin)",
+        "zh": "埃德赫洛斯（辛达语）"
+      }
+    }
+  ]
+}

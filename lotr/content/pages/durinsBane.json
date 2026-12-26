@@ -1,0 +1,191 @@
+{
+  "sentence": {
+    "en": "Durin's Bane is the Balrog that Dwarves digging for mithril disturbed beneath Moria; it killed their king, emptied their greatest city and pulled Gandalf into the deep.",
+    "de": "Durins Fluch ist der Balrog, den Zwerge auf der Suche nach Mithril unter Moria aufstörten; er tötete ihren König, entvölkerte ihre größte Stadt und riss Gandalf in die Tiefe.",
+    "es": "El Daño de Durin es el Balrog que los enanos perturbaron bajo Moria al excavar en busca de mithril; mató a su rey, vació su mayor ciudad y arrastró a Gandalf al abismo.",
+    "fr": "Le Fléau de Durin est le Balrog que des Nains dérangèrent sous la Moria en extrayant du mithril ; il tua leur roi, vida leur plus grande cité et entraîna Gandalf dans l'abîme.",
+    "it": "Il Flagello di Durin è il Balrog che i Nani, scavando in cerca di mithril, destarono sotto Moria: uccise il loro re, svuotò la loro città più grande e trascinò Gandalf nell'abisso.",
+    "ja": "ドゥリンの禍とは、ミスリルを掘るドワーフがモリアの地の底で眠りを破ったバルログであり、彼らの王を殺し、その最大の都を無人にし、ガンダルフを奈落へ引きずり込んだ。",
+    "ko": "두린의 재앙은 미스릴을 캐던 난쟁이들이 모리아 밑에서 깨운 발로그로, 그들의 왕을 죽이고 가장 큰 도시를 텅 비웠으며 간달프를 심연으로 끌고 들어갔다.",
+    "pt": "A Ruína de Durin é o Balrog que os anões despertaram sob Moria ao escavar em busca de mithril; matou-lhes o rei, esvaziou a maior de suas cidades e arrastou Gandalf para o abismo.",
+    "ru": "Погибель Дурина — балрог, которого гномы потревожили в глубинах под Морией, добывая мифрил; он убил их короля, опустошил их величайший город и увлёк в бездну Гэндальфа.",
+    "tr": "Durin'in Felaketi, mithril arayan cücelerin Moria'nın altında rahatsız ettiği Balrog'dur; krallarını öldürmüş, en büyük şehirlerini boşaltmış, Gandalf'ı da derinlere çekmiştir.",
+    "zh": "都林的克星，是矮人挖掘秘银时在墨瑞亚地底惊动的炎魔；它杀死他们的国王，使他们最宏伟的城市人去城空，还把甘道夫拖入深渊。"
+  },
+  "facts": [
+    {
+      "label": "race",
+      "text": {
+        "en": "Balrog, a fallen Maia of fire and shadow",
+        "de": "Balrog, gefallener Maia des Feuers",
+        "es": "Balrog, Maia caído de fuego y sombra",
+        "fr": "Balrog, Maia déchu de feu et d'ombre",
+        "it": "Balrog, Maia caduto di fuoco e ombra",
+        "ja": "バルログ（火と影の堕ちたマイア）",
+        "ko": "발로그, 불과 그림자의 타락한 마이아",
+        "pt": "Balrog, um Maia caído de fogo e sombra",
+        "ru": "Балрог, падший майа огня и тени",
+        "tr": "Balrog, düşmüş bir ateş ve gölge Maia'sı",
+        "zh": "炎魔，火焰与阴影的堕落迈雅"
+      },
+      "wiki": "balrogs"
+    },
+    {
+      "label": "home",
+      "text": {
+        "en": "The depths beneath Khazad-dûm",
+        "de": "Die Tiefen unter Khazad-dûm",
+        "es": "Las profundidades bajo Khazad-dûm",
+        "fr": "Les profondeurs sous Khazad-dûm",
+        "it": "Le profondità sotto Khazad-dûm",
+        "ja": "カザド＝ドゥムの地下深く",
+        "ko": "크하잣둠 아래 깊은 곳",
+        "pt": "As profundezas sob Khazad-dûm",
+        "ru": "Глубины под Кхазад-думом",
+        "tr": "Khazad-dûm'un altındaki derinlikler",
+        "zh": "卡扎督姆的地底深处"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Killing King Durin VI",
+        "de": "Tötung von König Durin VI",
+        "es": "Matar al rey Durin VI",
+        "fr": "Avoir tué le roi Durin VI",
+        "it": "L'uccisione di Re Durin VI",
+        "ja": "ドゥリン六世王を殺したこと",
+        "ko": "두린 6세 왕을 죽임",
+        "pt": "Matar o Rei Durin VI",
+        "ru": "Убийство короля Дурина VI",
+        "tr": "Kral VI. Durin'i öldürmesi",
+        "zh": "杀死国王都林六世"
+      },
+      "wiki": "durinVI"
+    },
+    {
+      "label": "master",
+      "wiki": "morgoth"
+    },
+    {
+      "label": "killedBy",
+      "wiki": "gandalf"
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "The Balrog escapes the ruin of Morgoth's fortress and hides at the roots of the Misty Mountains",
+        "de": "Der Balrog entkommt dem Untergang von Morgoths Festung und verbirgt sich an den Wurzeln des Nebelgebirges",
+        "es": "El Balrog escapa de la ruina de la fortaleza de Morgoth y se oculta en las raíces de las Montañas Nubladas",
+        "fr": "Le Balrog échappe à la ruine de la forteresse de Morgoth et se cache aux racines des Monts Brumeux",
+        "it": "Il Balrog scampa alla rovina della fortezza di Morgoth e si cela alle radici delle Montagne Nebbiose",
+        "ja": "バルログがモルゴスの砦の滅亡を逃れ、霧ふり山脈の根元に身を潜める",
+        "ko": "발로그가 무너진 모르고스의 요새에서 달아나 안개산맥의 뿌리에 숨는다",
+        "pt": "O Balrog escapa da ruína da fortaleza de Morgoth e se esconde nas raízes das Montanhas Sombrias",
+        "ru": "Балрог спасается из разрушенной крепости Моргота и прячется у корней Мглистых гор",
+        "tr": "Balrog, Morgoth'un kalesinin yıkımından kaçar ve Dumanlı Dağlar'ın köklerine gizlenir",
+        "zh": "魔苟斯的堡垒覆灭，炎魔逃出生天，藏身于迷雾山脉的山根"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "Dwarves mining mithril under Caradhras disturb the Balrog, and it kills King Durin VI",
+        "de": "Zwerge stören beim Mithrilabbau unter dem Caradhras den Balrog auf, der König Durin VI. erschlägt",
+        "es": "Unos enanos que extraen mithril bajo el Caradhras perturban al Balrog, que mata al rey Durin VI",
+        "fr": "Des Nains extrayant du mithril sous le Caradhras dérangent le Balrog, qui tue le roi Durin VI",
+        "it": "I Nani che estraggono mithril sotto il Caradhras destano il Balrog, che uccide Re Durin VI",
+        "ja": "カラズラスの地下でミスリルを掘るドワーフがバルログの眠りを破り、ドゥリン六世王が殺される",
+        "ko": "카라드라스 밑에서 미스릴을 캐던 난쟁이들이 발로그를 깨우고, 발로그가 두린 6세 왕을 죽인다",
+        "pt": "Anões que extraem mithril sob Caradhras despertam o Balrog, que mata o Rei Durin VI",
+        "ru": "Гномы, добывая мифрил под Карадрасом, тревожат балрога, и он убивает короля Дурина VI",
+        "tr": "Caradhras'ın altında mithril çıkaran cüceler Balrog'u rahatsız eder; Balrog Kral VI. Durin'i öldürür",
+        "zh": "矮人在卡拉兹拉斯山下开采秘银，惊动炎魔，国王都林六世被它杀死"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "The Balrog kills Durin's son Náin I, and the last Dwarves of Khazad-dûm flee their city",
+        "de": "Der Balrog tötet Durins Sohn Náin I., und die letzten Zwerge von Khazad-dûm fliehen aus ihrer Stadt",
+        "es": "El Balrog mata al hijo de Durin, Náin I, y los últimos enanos de Khazad-dûm huyen de su ciudad",
+        "fr": "Le Balrog tue Náin I, fils de Durin, et les derniers Nains de Khazad-dûm fuient leur cité",
+        "it": "Il Balrog uccide Náin I, figlio di Durin, e gli ultimi Nani di Khazad-dûm fuggono dalla città",
+        "ja": "バルログがドゥリンの息子ナイン一世を殺し、カザド＝ドゥムの最後のドワーフが都を逃れる",
+        "ko": "발로그가 두린의 아들 나인 1세를 죽이고, 크하잣둠의 마지막 난쟁이들이 도시에서 달아난다",
+        "pt": "O Balrog mata Náin I, filho de Durin, e os últimos anões de Khazad-dûm fogem da cidade",
+        "ru": "Балрог убивает Наина I, сына Дурина, и последние гномы Кхазад-дума бегут из города",
+        "tr": "Balrog, Durin'in oğlu I. Náin'i öldürür; Khazad-dûm'un son cüceleri şehirlerinden kaçar",
+        "zh": "炎魔杀死都林之子纳因一世，卡扎督姆最后的矮人逃离家园"
+      }
+    },
+    {
+      "when": "TA 2799",
+      "text": {
+        "en": "Dáin Ironfoot looks through the East-gate and warns Thráin II that the Bane is still waiting",
+        "de": "Dáin Eisenfuß blickt durch das Osttor und warnt Thráin II., dass Durins Fluch dort noch immer lauert",
+        "es": "Dáin Pie de Hierro mira por la Puerta del Este y advierte a Thráin II de que el Daño de Durin sigue esperando",
+        "fr": "Dáin Pied d'Acier regarde par la Porte de l'Est et avertit Thráin II que le Fléau attend toujours",
+        "it": "Dáin Piediferro guarda oltre il Cancello Orientale e avverte Thráin II che il Flagello attende ancora",
+        "ja": "くろがね足のダインが東門の中をのぞき、禍がなお待ち受けているとスライン二世に警告する",
+        "ko": "무쇠발 다인이 동문 안을 들여다보고 스라인 2세에게 두린의 재앙이 아직 기다린다고 경고한다",
+        "pt": "Dáin Pé de Ferro olha pelo Portão Leste e avisa Thráin II de que a Ruína ainda está à espera",
+        "ru": "Даин Железностоп заглядывает в Восточные врата и предупреждает Траина II, что Погибель всё ещё ждёт",
+        "tr": "Dáin Demirayak, Doğu Kapısı'ndan içeri bakar ve II. Thráin'i Felaket'in hâlâ beklediği konusunda uyarır",
+        "zh": "戴因·铁足朝东门内望去，警告瑟莱因二世：都林的克星仍在里面等着"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf breaks the Bridge of Khazad-dûm, and the falling Balrog drags him down with its whip",
+        "de": "Gandalf zerbricht die Brücke von Khazad-dûm, und der stürzende Balrog reißt ihn mit der Peitsche hinab",
+        "es": "Gandalf rompe el Puente de Khazad-dûm, y el Balrog, al caer, lo arrastra consigo con el látigo",
+        "fr": "Gandalf brise le Pont de Khazad-dûm, et le Balrog, dans sa chute, l'entraîne avec son fouet",
+        "it": "Gandalf spezza il Ponte di Khazad-dûm e il Balrog, cadendo, lo trascina giù con la frusta",
+        "ja": "ガンダルフがカザド＝ドゥムの橋を砕き、落ちゆくバルログが鞭で彼を引きずり込む",
+        "ko": "간달프가 크하잣둠의 다리를 부수자, 추락하던 발로그가 채찍으로 그를 끌어내린다",
+        "pt": "Gandalf quebra a Ponte de Khazad-dûm, e o Balrog, ao cair, o arrasta consigo com o chicote",
+        "ru": "Гэндальф обрушивает мост Кхазад-дума, и падающий балрог бичом утягивает его за собой",
+        "tr": "Gandalf, Khazad-dûm Köprüsü'nü yıkar; düşen Balrog kırbacıyla onu da aşağı çeker",
+        "zh": "甘道夫击断卡扎督姆桥，炎魔坠落时挥鞭将他一同拖下深渊"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Gandalf hurls the Balrog from the peak of Zirakzigil and then dies himself",
+        "de": "Gandalf schleudert den Balrog vom Gipfel des Zirakzigil und stirbt dann selbst",
+        "es": "Gandalf arroja al Balrog desde la cima del Zirakzigil y después muere él también",
+        "fr": "Gandalf précipite le Balrog du sommet du Zirakzigil, puis meurt à son tour",
+        "it": "Gandalf scaglia il Balrog giù dalla vetta di Zirakzigil e poi muore a sua volta",
+        "ja": "ガンダルフがジラクジギルの頂からバルログを投げ落とし、やがて自らも息絶える",
+        "ko": "간달프가 지라크지길 정상에서 발로그를 내던진 뒤 자신도 숨을 거둔다",
+        "pt": "Gandalf lança o Balrog do pico de Zirakzigil e em seguida também morre",
+        "ru": "Гэндальф сбрасывает балрога с вершины Зиракзигила, а затем умирает сам",
+        "tr": "Gandalf, Balrog'u Zirakzigil'in doruğundan aşağı atar, ardından kendisi de ölür",
+        "zh": "甘道夫将炎魔从齐拉克齐吉尔峰顶抛下，随后自己也死去"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the Balrog, on the Bridge of Khazad-dûm",
+        "de": "zum Balrog, auf der Brücke von Khazad-dûm",
+        "es": "al Balrog, en el Puente de Khazad-dûm",
+        "fr": "au Balrog, sur le Pont de Khazad-dûm",
+        "it": "al Balrog, sul Ponte di Khazad-dûm",
+        "ja": "カザド＝ドゥムの橋の上で、バルログに",
+        "ko": "크하잣둠의 다리 위에서 발로그에게",
+        "pt": "ao Balrog, na Ponte de Khazad-dûm",
+        "ru": "балрогу, на мосту Кхазад-дума",
+        "tr": "Balrog'a, Khazad-dûm Köprüsü'nde",
+        "zh": "在卡扎督姆桥上，对炎魔"
+      }
+    }
+  ]
+}

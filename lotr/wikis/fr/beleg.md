@@ -1,4 +1,4 @@
-![](beleg/1.jpg)
+![Beleg Arc-Fort bande son arc dans les bois, un écureuil sur le bras](beleg/1.jpg)
 
 <53>**Beleg**, également connu sous le nom de **Beleg Cúthalion** ou **Beleg Arc-Fort** pour son talent d'archer, était un Elfe sindarin qui servit dans l'armée du roi Elu Thingol de Doriath en tant que Chef des Gardiens des Marches – et fut l'un des principaux compagnons de Túrin Turambar.
 

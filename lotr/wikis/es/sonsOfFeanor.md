@@ -1,4 +1,4 @@
-![](sonsOfFeanor/2.jpg)
+![Los siete Hijos de Fëanor a caballo en una llanura cubierta de hierba](sonsOfFeanor/2.jpg)
 
 <53>Los siete **Hijos de Fëanor**, el gran rey noldorin, condujeron a su pueblo desde Valinor para gobernar reinos en el nordeste de Beleriand:
 

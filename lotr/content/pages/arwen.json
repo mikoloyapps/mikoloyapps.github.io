@@ -1,0 +1,233 @@
+{
+  "sentence": {
+    "en": "Arwen, daughter of Elrond, gave up the immortal life of the Elves to marry Aragorn, and left her place on the ships into the West to Frodo.",
+    "de": "Arwen, Elronds Tochter, gab für die Ehe mit Aragorn das unsterbliche Leben der Elben auf und überließ Frodo ihren Platz auf den Schiffen in den Westen.",
+    "es": "Arwen, hija de Elrond, renunció a la vida inmortal de los Elfos para casarse con Aragorn y cedió a Frodo su lugar en los barcos que parten hacia el Oeste.",
+    "fr": "Fille d'Elrond, Arwen renonça à la vie immortelle des Elfes pour épouser Aragorn et céda à Frodon sa place sur les navires en partance pour l'Ouest.",
+    "it": "Arwen, figlia di Elrond, rinunciò alla vita immortale degli Elfi per sposare Aragorn e cedette a Frodo il suo posto sulle navi dirette verso l'Ovest.",
+    "ja": "エルロンドの娘アルウェンは、アラゴルンと結ばれるためにエルフの不死の命を捨て、西方へ向かう船の席をフロドに譲った。",
+    "ko": "엘론드의 딸 아르웬은 아라고른과 혼인하고자 요정의 불멸을 포기했고, 서녘으로 가는 배의 자기 자리를 프로도에게 내주었다.",
+    "pt": "Arwen, filha de Elrond, renunciou à vida imortal dos elfos para se casar com Aragorn e cedeu a Frodo seu lugar nos navios que rumavam para o Oeste.",
+    "ru": "Арвен, дочь Элронда, отказалась от бессмертия эльфов ради брака с Арагорном, а своё место на кораблях, уходящих на Запад, уступила Фродо.",
+    "tr": "Elrond'un kızı Arwen, Aragorn'la evlenmek için elflerin ölümsüz yaşamından vazgeçti ve Batı'ya giden gemilerdeki yerini Frodo'ya bıraktı.",
+    "zh": "埃尔隆德之女阿尔玟为嫁给阿拉贡，放弃了精灵的不朽生命，并把自己西渡航船上的位置让给了弗罗多。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Elrond and Celebrían",
+        "de": "Elrond und Celebrían",
+        "es": "Elrond y Celebrían",
+        "fr": "Elrond et Celebrían",
+        "it": "Elrond e Celebrían",
+        "ja": "エルロンドとケレブリアン",
+        "ko": "엘론드와 켈레브리안",
+        "pt": "Elrond e Celebrían",
+        "ru": "Элронд и Келебриан",
+        "tr": "Elrond ve Celebrían",
+        "zh": "埃尔隆德与凯勒布莉安"
+      },
+      "wiki": "elrond"
+    },
+    {
+      "label": "spouse",
+      "wiki": "aragorn"
+    },
+    {
+      "label": "title",
+      "text": {
+        "en": "Queen of the Reunited Kingdom",
+        "de": "Königin im Wiedervereinigten Königreich",
+        "es": "Reina del Reino Reunido",
+        "fr": "Reine du Royaume Réuni",
+        "it": "Regina del Regno Riunito",
+        "ja": "再統一王国の王妃",
+        "ko": "재통합왕국의 왕비",
+        "pt": "Rainha do Reino Reunido",
+        "ru": "Королева Воссоединённого королевства",
+        "tr": "Yeniden Birleşmiş Krallık Kraliçesi",
+        "zh": "重联王国王后"
+      }
+    },
+    {
+      "label": "died",
+      "text": {
+        "en": "Of a broken heart, at Cerin Amroth",
+        "de": "An gebrochenem Herzen, auf Cerin Amroth",
+        "es": "De pena, en Cerin Amroth",
+        "fr": "Le cœur brisé, à Cerin Amroth",
+        "it": "Crepacuore, a Cerin Amroth",
+        "ja": "ケリン・アムロスにて、悲嘆のあまり",
+        "ko": "케린 암로스에서 상심으로 죽음",
+        "pt": "De coração partido, em Cerin Amroth",
+        "ru": "От разбитого сердца, на Керин Амроте",
+        "tr": "Cerin Amroth'ta, kalp kırıklığından",
+        "zh": "在凯林阿姆洛斯心碎而逝"
+      }
+    },
+    {
+      "label": "actor",
+      "text": {
+        "en": "Liv Tyler",
+        "de": "Liv Tyler",
+        "es": "Liv Tyler",
+        "fr": "Liv Tyler",
+        "it": "Liv Tyler",
+        "ja": "リヴ・タイラー",
+        "ko": "리브 타일러",
+        "pt": "Liv Tyler",
+        "ru": "Лив Тайлер",
+        "tr": "Liv Tyler",
+        "zh": "丽芙·泰勒"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "TA 241",
+      "text": {
+        "en": "Arwen is born as the youngest child of Elrond and Celebrían",
+        "de": "Arwen wird als jüngstes Kind von Elrond und Celebrían geboren",
+        "es": "Nace Arwen, la menor de los hijos de Elrond y Celebrían",
+        "fr": "Arwen, dernier enfant d'Elrond et de Celebrían, vient au monde",
+        "it": "Nasce Arwen, ultima dei figli di Elrond e Celebrían",
+        "ja": "アルウェンがエルロンドとケレブリアンの末子として生まれる",
+        "ko": "아르웬이 엘론드와 켈레브리안의 막내로 태어난다",
+        "pt": "Nasce Arwen, a filha mais nova de Elrond e Celebrían",
+        "ru": "Рождается Арвен, младшая из детей Элронда и Келебриан",
+        "tr": "Arwen, Elrond ile Celebrían'ın en küçük çocuğu olarak doğar",
+        "zh": "阿尔玟出生，是埃尔隆德与凯勒布莉安最小的孩子"
+      }
+    },
+    {
+      "when": "TA 2951",
+      "text": {
+        "en": "Aragorn meets Arwen in Rivendell and at first takes her for Lúthien",
+        "de": "Aragorn begegnet Arwen in Bruchtal und hält sie zunächst für Lúthien",
+        "es": "Aragorn conoce a Arwen en Rivendel y al principio la toma por Lúthien",
+        "fr": "Aragorn rencontre Arwen à Fondcombe et la prend d'abord pour Lúthien",
+        "it": "Aragorn incontra Arwen a Gran Burrone e sulle prime la scambia per Lúthien",
+        "ja": "アラゴルンが裂け谷でアルウェンと出会い、初めはルーシエンと見まちがえる",
+        "ko": "아라고른이 깊은골에서 아르웬을 만나고 처음에는 루시엔으로 착각한다",
+        "pt": "Aragorn conhece Arwen em Valfenda e, a princípio, a toma por Lúthien",
+        "ru": "Арагорн встречает Арвен в Ривенделле и поначалу принимает её за Лутиэн",
+        "tr": "Aragorn, Ayrıkvadi'de Arwen'le karşılaşır ve onu önce Lúthien sanır",
+        "zh": "阿拉贡在幽谷遇见阿尔玟，起初将她误认作露西恩"
+      }
+    },
+    {
+      "when": "TA 2980",
+      "text": {
+        "en": "Arwen and Aragorn pledge themselves to each other on Cerin Amroth, and she chooses a mortal life",
+        "de": "Arwen und Aragorn geloben einander auf Cerin Amroth die Treue, und sie wählt ein sterbliches Leben",
+        "es": "Arwen y Aragorn se prometen en Cerin Amroth, y ella elige una vida mortal",
+        "fr": "Arwen et Aragorn se promettent l'un à l'autre sur Cerin Amroth, et elle choisit une vie mortelle",
+        "it": "Arwen e Aragorn si giurano fedeltà a Cerin Amroth, e lei sceglie una vita mortale",
+        "ja": "アルウェンとアラゴルンがケリン・アムロスで将来を誓い合い、アルウェンは死すべき命を選ぶ",
+        "ko": "아르웬과 아라고른이 케린 암로스에서 사랑을 맹세하고, 아르웬은 필멸의 삶을 택한다",
+        "pt": "Arwen e Aragorn juram-se um ao outro em Cerin Amroth, e ela escolhe a vida mortal",
+        "ru": "На Керин Амроте Арвен и Арагорн клянутся друг другу в верности, и она выбирает смертную жизнь",
+        "tr": "Arwen ile Aragorn, Cerin Amroth'ta birbirlerine söz verir ve Arwen ölümlü bir yaşamı seçer",
+        "zh": "阿尔玟与阿拉贡在凯林阿姆洛斯互许终身，她选择了凡人的生命"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Aragorn comes to the Battle of the Pelennor Fields under the banner Arwen made for him",
+        "de": "Aragorn kommt unter dem Banner, das Arwen für ihn gefertigt hat, zur Schlacht auf den Pelennor-Feldern",
+        "es": "Aragorn llega a la Batalla de los Campos del Pelennor bajo el estandarte que Arwen hizo para él",
+        "fr": "Aragorn arrive à la Bataille des Champs du Pelennor sous la bannière qu'Arwen a faite pour lui",
+        "it": "Aragorn giunge alla Battaglia dei Campi del Pelennor sotto il vessillo che Arwen ha fatto per lui",
+        "ja": "アラゴルンが、アルウェンの作った旗を掲げてペレンノール野の合戦に駆けつける",
+        "ko": "아라고른이 아르웬이 만들어 준 깃발을 휘날리며 펠렌노르 평원의 전투에 당도한다",
+        "pt": "Aragorn chega à Batalha dos Campos de Pelennor sob o estandarte que Arwen fez para ele",
+        "ru": "Арагорн вступает в Битву на Пеленнорских полях под знаменем, которое сделала для него Арвен",
+        "tr": "Aragorn, Arwen'in kendisi için yaptığı sancağın altında Pelennor Çayırları Savaşı'na gelir",
+        "zh": "阿拉贡擎着阿尔玟为他缝制的王旗，驰援佩兰诺平野之战"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Arwen marries King Aragorn in Minas Tirith on Midsummer's Day",
+        "de": "Arwen heiratet König Aragorn am Mittsommertag in Minas Tirith",
+        "es": "Arwen se casa con el rey Aragorn en Minas Tirith el Día del Solsticio de Verano",
+        "fr": "Arwen épouse le roi Aragorn à Minas Tirith le Jour du Solstice d'Été",
+        "it": "Arwen sposa re Aragorn a Minas Tirith nel Giorno di Mezza Estate",
+        "ja": "アルウェンが夏至の日にミナス・ティリスでアラゴルン王と結婚する",
+        "ko": "아르웬이 하짓날 미나스 티리스에서 아라고른 왕과 혼인한다",
+        "pt": "Arwen casa-se com o rei Aragorn em Minas Tirith, no Dia do Solstício de Verão",
+        "ru": "В День середины лета Арвен выходит замуж за короля Арагорна в Минас Тирите",
+        "tr": "Arwen, Yaz Ortası Günü'nde Minas Tirith'te Kral Aragorn'la evlenir",
+        "zh": "仲夏日，阿尔玟与阿拉贡王在米那斯提力斯成婚"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Arwen gives Frodo her place on the ships to Valinor",
+        "de": "Arwen überlässt Frodo ihren Platz auf den Schiffen nach Valinor",
+        "es": "Arwen cede a Frodo su lugar en los barcos que van a Valinor",
+        "fr": "Arwen donne à Frodon sa place sur les navires pour Valinor",
+        "it": "Arwen cede a Frodo il suo posto sulle navi per Valinor",
+        "ja": "アルウェンがヴァリノールへ向かう船の席をフロドに譲る",
+        "ko": "아르웬이 발리노르로 가는 배의 자기 자리를 프로도에게 내준다",
+        "pt": "Arwen cede a Frodo seu lugar nos navios para Valinor",
+        "ru": "Арвен уступает Фродо своё место на кораблях, уходящих в Валинор",
+        "tr": "Arwen, Valinor'a giden gemilerdeki yerini Frodo'ya verir",
+        "zh": "阿尔玟把自己在前往维林诺的航船上的位置赠予弗罗多"
+      }
+    },
+    {
+      "when": "FO 121",
+      "text": {
+        "en": "Arwen dies of a broken heart at Cerin Amroth after the death of Aragorn",
+        "de": "Nach Aragorns Tod stirbt Arwen auf Cerin Amroth an gebrochenem Herzen",
+        "es": "Arwen muere de pena en Cerin Amroth tras la muerte de Aragorn",
+        "fr": "Arwen meurt le cœur brisé à Cerin Amroth après la mort d'Aragorn",
+        "it": "Arwen muore di crepacuore a Cerin Amroth dopo la morte di Aragorn",
+        "ja": "アラゴルンの死後、アルウェンが悲嘆のあまりケリン・アムロスで息を引き取る",
+        "ko": "아라고른이 죽은 뒤 아르웬이 케린 암로스에서 상심하여 숨을 거둔다",
+        "pt": "Arwen morre de coração partido em Cerin Amroth, após a morte de Aragorn",
+        "ru": "После смерти Арагорна Арвен умирает от разбитого сердца на Керин Амроте",
+        "tr": "Aragorn'un ölümünün ardından Arwen, Cerin Amroth'ta kalp kırıklığından ölür",
+        "zh": "阿拉贡死后，阿尔玟在凯林阿姆洛斯心碎而逝"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "arwen",
+      "occasion": {
+        "en": "to Frodo in Minas Tirith, as she offers him her passage into the West",
+        "de": "zu Frodo in Minas Tirith, als sie ihm ihre Überfahrt in den Westen anbietet",
+        "es": "a Frodo en Minas Tirith, al ofrecerle su pasaje al Oeste",
+        "fr": "à Frodon, à Minas Tirith, en lui offrant son passage vers l'Ouest",
+        "it": "a Frodo, a Minas Tirith, offrendogli il suo passaggio verso l'Ovest",
+        "ja": "ミナス・ティリスで、西方への船路を譲ろうとフロドに",
+        "ko": "미나스 티리스에서 프로도에게, 서녘으로 갈 자리를 내주며",
+        "pt": "a Frodo, em Minas Tirith, ao lhe oferecer sua passagem para o Oeste",
+        "ru": "к Фродо в Минас Тирите, предлагая ему уплыть на Запад вместо неё",
+        "tr": "Minas Tirith'te Frodo'ya, Batı'ya yolculuk hakkını ona sunarken",
+        "zh": "在米那斯提力斯对弗罗多说，将自己西渡的机会赠予他"
+      }
+    },
+    {
+      "occasion": {
+        "en": "of Arwen, when Frodo first sees her at the feast in Rivendell",
+        "de": "über Arwen, als Frodo sie beim Festmahl in Bruchtal zum ersten Mal sieht",
+        "es": "sobre Arwen, cuando Frodo la ve por primera vez en el banquete de Rivendel",
+        "fr": "à propos d'Arwen, que Frodon voit pour la première fois au festin de Fondcombe",
+        "it": "su Arwen, quando Frodo la vede per la prima volta al banchetto di Gran Burrone",
+        "ja": "裂け谷の宴でフロドが初めて目にしたアルウェンについて",
+        "ko": "깊은골 연회에서 프로도가 처음 본 아르웬을 두고",
+        "pt": "sobre Arwen, quando Frodo a vê pela primeira vez, no banquete em Valfenda",
+        "ru": "об Арвен, когда Фродо впервые видит её на пиру в Ривенделле",
+        "tr": "Arwen hakkında, Frodo onu Ayrıkvadi'deki şölende ilk kez gördüğünde",
+        "zh": "描述阿尔玟，弗罗多在幽谷的宴会上初次见到她时"
+      }
+    }
+  ]
+}

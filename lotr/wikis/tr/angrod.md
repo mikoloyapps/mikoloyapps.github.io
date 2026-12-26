@@ -1,4 +1,4 @@
-![](angrod/1.jpg)
+![Angrod, uzun otlar ve çiçekler arasında beyaz bir atla](angrod/1.jpg)
 
 <53>**Angrod** Noldorin bir elf, Finarfin'in ikinci oğlu ve Dorthonion'daki Noldor'un efendisiydi. Orodreth'in babası ve dolayısıyla meşhur Gil-galad'ın büyükbabasıydı.
 

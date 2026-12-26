@@ -1,4 +1,4 @@
-![](nellas/1.jpg)
+![Nellas ruht zwischen den Wurzeln eines Baumes in den Wäldern von Doriath](nellas/1.jpg)
 
 <53>**Nellas** war eine Elbenmaid aus Doriath im Ersten Zeitalter.
 

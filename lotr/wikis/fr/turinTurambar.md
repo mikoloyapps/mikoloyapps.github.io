@@ -1,4 +1,4 @@
-![](turinTurambar/5.jpg)
+![Túrin gît sans connaissance près de Glaurung mourant, sous les yeux de Níniel](turinTurambar/5.jpg)
 
 > *« Maître du Destin par le destin maîtrisé ! »*
 >> \- Niënor, à Túrin inconscient, dans Le Silmarillion
@@ -14,7 +14,7 @@
 
 <53>Túrin naquit en 464 du Premier Âge en Dor-lómin, une froide terre du Nord que gouvernait son père, Húrin. De sa mère, Morwen, il tenait ses cheveux sombres, sa fierté et son silence. La joyeuse, c'était sa petite sœur Urwen, que tout le monde appelait Lalaith, ce qui signifie « rire ». Une peste envoyée d'Angband, la forteresse de Morgoth, l'emporta à l'âge de trois ans. Túrin en fut atteint lui aussi, et il guérit dans une maison où le nom de Lalaith ne devait plus être prononcé.
 
-![](turinTurambar/2.jpg)
+![Húrin sur le siège de pierre du Thangorodrim, captif de Morgoth](turinTurambar/2.jpg)
 
 #### Húrin sur le siège de pierre du Thangorodrim
 

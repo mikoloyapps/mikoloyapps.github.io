@@ -1,4 +1,4 @@
-![](gandalf/22.jpg)
+![Ein Adler holt Frodo und Sam von den Hängen des Schicksalsbergs](gandalf/22.jpg)
 
 > *„Die Adler kommen! Die Adler kommen!“*
 >> \- Die Soldaten des Westens vor dem Schwarzen Tor in „Die Rückkehr des Königs“

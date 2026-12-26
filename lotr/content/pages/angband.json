@@ -1,0 +1,227 @@
+{
+  "sentence": {
+    "en": "Angband, Morgoth's fortress under the Iron Mountains, was never taken by Elves or Men, yet two lovers walked in and cut a jewel from his crown.",
+    "de": "Angband, Morgoths Festung unter dem Eisengebirge, wurde nie von Elben oder Menschen erobert, und doch gingen zwei Liebende hinein und schnitten ein Juwel aus seiner Krone.",
+    "es": "Angband, la fortaleza de Morgoth bajo las Montañas de Hierro, nunca fue tomada por Elfos ni Hombres, pero dos enamorados entraron en ella y arrancaron una joya de la corona de su señor.",
+    "fr": "Angband, forteresse de Morgoth sous les Montagnes de Fer, ne fut jamais prise par les Elfes ni les Hommes ; deux amants y entrèrent pourtant et arrachèrent un joyau à la couronne de son maître.",
+    "it": "Angband, la fortezza di Morgoth sotto le Montagne di Ferro, non fu mai presa da Elfi o Uomini, eppure due innamorati vi entrarono e staccarono un gioiello dalla corona del suo signore.",
+    "ja": "鉄山脈の地下に築かれたモルゴスの砦アングバンドは、エルフにも人間にも一度として落とされなかったが、恋人二人がそこへ入り込み、その主の冠から宝玉を一つ切り取った。",
+    "ko": "강철산맥 밑에 자리한 모르고스의 요새 앙반드는 요정도 인간도 끝내 함락하지 못했지만, 두 연인은 그 안으로 걸어 들어가 그의 왕관에서 보석 하나를 잘라 냈다.",
+    "pt": "Angband, a fortaleza de Morgoth sob as Montanhas de Ferro, jamais foi tomada por elfos ou homens, mas dois apaixonados entraram nela e cortaram uma joia da coroa de seu senhor.",
+    "ru": "Ангбанд, крепость под Железными горами, так и не покорился ни эльфам, ни людям, но двое влюблённых вошли туда и вырезали самоцвет из короны его владыки Моргота.",
+    "tr": "Morgoth'un Demir Dağlar'ın altındaki kalesi Angband'ı ne elfler ne de insanlar ele geçirebildi; yine de iki âşık içeri girip efendisinin tacından bir mücevher kesip aldı.",
+    "zh": "安格班是魔苟斯建在铁山脉下的要塞，精灵和人类从未将它攻克，却有一对恋人走了进去，从他的王冠上撬下一颗宝钻。"
+  },
+  "facts": [
+    {
+      "label": "ruler",
+      "wiki": "morgoth"
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Far north, beneath the Iron Mountains",
+        "de": "Hoher Norden, unter dem Eisengebirge",
+        "es": "Norte, bajo las Montañas de Hierro",
+        "fr": "Grand Nord, sous les Montagnes de Fer",
+        "it": "Estremo Nord, sotto le Montagne di Ferro",
+        "ja": "はるか北方、鉄山脈の地下",
+        "ko": "머나먼 북쪽, 강철산맥 지하",
+        "pt": "Extremo norte, sob as Montanhas de Ferro",
+        "ru": "Крайний север, под Железными горами",
+        "tr": "Uzak kuzey, Demir Dağlar'ın altı",
+        "zh": "极北之地，铁山脉之下"
+      }
+    },
+    {
+      "label": "inhabitants",
+      "text": {
+        "en": "Balrogs, Orcs and dragons",
+        "de": "Balrogs, Orks und Drachen",
+        "es": "Balrogs, orcos y dragones",
+        "fr": "Balrogs, Orques et dragons",
+        "it": "Balrog, Orchi e draghi",
+        "ja": "バルログ、オーク、竜",
+        "ko": "발로그, 오르크, 용",
+        "pt": "Balrogs, orcs e dragões",
+        "ru": "Балроги, орки и драконы",
+        "tr": "Balroglar, orklar ve ejderhalar",
+        "zh": "炎魔、奥克和龙"
+      }
+    },
+    {
+      "label": "fell",
+      "text": {
+        "en": "War of Wrath, end of the First Age",
+        "de": "Krieg des Zorns, Ende des 1. Zeitalters",
+        "es": "Guerra de la Cólera, fin de la P. E.",
+        "fr": "Guerre de la Colère, fin du Premier Âge",
+        "it": "Guerra d'Ira, fine della Prima Era",
+        "ja": "怒りの戦い（第一紀末）",
+        "ko": "제1시대 말 분노의 전쟁",
+        "pt": "Guerra da Ira, no fim da Primeira Era",
+        "ru": "Война Гнева, конец Первой Эпохи",
+        "tr": "Gazap Savaşı, Birinci Çağ'ın sonu",
+        "zh": "愤怒之战，第一纪元末"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Angamando, Hell of Iron",
+        "de": "Angamando, die Eisenhölle",
+        "es": "Angamando, Infierno de Hierro",
+        "fr": "Angamando, l'Enfer de Fer",
+        "it": "Angamando, Inferno di Ferro",
+        "ja": "アンガマンド（鉄の地獄）",
+        "ko": "앙가만도, 강철지옥",
+        "pt": "Angamando, Inferno de Ferro",
+        "ru": "Ангамандо, Железная Преисподняя",
+        "tr": "Angamando, Demir Cehennem",
+        "zh": "安加曼督，意为“铁地狱”"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Morgoth, then still called Melkor, builds Angband against the Valar and puts Sauron in command",
+        "de": "Morgoth, der noch Melkor heißt, baut Angband gegen die Valar und überträgt Sauron den Befehl",
+        "es": "Morgoth, llamado aún Melkor, construye Angband contra los Valar y pone a Sauron al mando",
+        "fr": "Morgoth, qui s'appelle encore Melkor, bâtit Angband contre les Valar et en confie le commandement à Sauron",
+        "it": "Morgoth, allora ancora chiamato Melkor, erige Angband contro i Valar e ne affida il comando a Sauron",
+        "ja": "まだメルコールと呼ばれていたモルゴスが、ヴァラールに備えてアングバンドを築き、サウロンに指揮を委ねる",
+        "ko": "아직 멜코르라 불리던 모르고스가 발라들에 맞서 앙반드를 짓고 사우론에게 지휘를 맡긴다",
+        "pt": "Morgoth, ainda chamado Melkor, constrói Angband contra os Valar e entrega o comando a Sauron",
+        "ru": "Моргот, тогда ещё Мелькор, строит Ангбанд для борьбы с валар и ставит Саурона во главе крепости",
+        "tr": "O sırada hâlâ Melkor denen Morgoth, Valar'a karşı Angband'ı kurar ve başına Sauron'u geçirir",
+        "zh": "当时仍名米尔寇的魔苟斯为对抗维拉修建安格班，并命索隆统领此地"
+      }
+    },
+    {
+      "text": {
+        "en": "The Valar overrun Angband but miss the deepest vaults, where Balrogs lie hidden",
+        "de": "Die Valar überrennen Angband, übersehen aber die tiefsten Gewölbe, in denen sich Balrogs verbergen",
+        "es": "Los Valar toman Angband, pero pasan por alto las bóvedas más profundas, donde se ocultan Balrogs",
+        "fr": "Les Valar prennent Angband, mais les salles les plus profondes, où se tapissent des Balrogs, leur échappent",
+        "it": "I Valar espugnano Angband ma non scoprono le cripte più profonde, dove restano nascosti dei Balrog",
+        "ja": "ヴァラールがアングバンドを攻略するが、バルログの潜む最深部の地下房を見落とす",
+        "ko": "발라들이 앙반드를 함락하지만 발로그가 숨어 있는 가장 깊은 지하는 놓치고 만다",
+        "pt": "Os Valar tomam Angband, mas não descobrem os subterrâneos mais profundos, onde Balrogs se escondem",
+        "ru": "Валар захватывают Ангбанд, но не замечают глубочайших подземелий, где затаились балроги",
+        "tr": "Valar Angband'ı ele geçirir, ama Balrogların saklandığı en derin mahzenleri gözden kaçırır",
+        "zh": "维拉攻陷安格班，却漏过了最深处的地窖，那里还潜藏着炎魔"
+      }
+    },
+    {
+      "text": {
+        "en": "Morgoth returns with the stolen Silmarils, digs out the ruins and raises Thangorodrim",
+        "de": "Morgoth kehrt mit den geraubten Silmaril zurück, gräbt die Ruinen aus und türmt Thangorodrim auf",
+        "es": "Morgoth regresa con los Silmarils robados, excava entre las ruinas y levanta Thangorodrim",
+        "fr": "Morgoth revient avec les Silmarils volés, déblaie les ruines et dresse le Thangorodrim",
+        "it": "Morgoth torna con i Silmaril rubati, scava fra le rovine e innalza Thangorodrim",
+        "ja": "モルゴスが奪ったシルマリルを携えて戻り、廃墟を掘り起こしてサンゴロドリムを築き上げる",
+        "ko": "모르고스가 훔친 실마릴들을 가지고 돌아와 폐허를 파내고 상고로드림을 쌓아 올린다",
+        "pt": "Morgoth volta com as Silmarils roubadas, escava as ruínas e ergue Thangorodrim",
+        "ru": "Моргот возвращается с похищенными Сильмариллами, расчищает руины и воздвигает Тангородрим",
+        "tr": "Morgoth çaldığı Silmarillerle döner, yıkıntıları kazıp açar ve Thangorodrim'i yükseltir",
+        "zh": "魔苟斯带着盗来的精灵宝钻归来，重新掘开废墟，筑起桑戈洛锥姆"
+      }
+    },
+    {
+      "when": "FA 455",
+      "text": {
+        "en": "Rivers of fire burst from Thangorodrim and end the long siege by the Noldor",
+        "de": "Feuerströme brechen aus Thangorodrim hervor und beenden die lange Belagerung durch die Noldor",
+        "es": "Ríos de fuego brotan de Thangorodrim y ponen fin al largo asedio de los Noldor",
+        "fr": "Des fleuves de feu jaillissent du Thangorodrim et mettent fin au long siège des Noldor",
+        "it": "Fiumi di fuoco erompono da Thangorodrim e mettono fine al lungo assedio dei Noldor",
+        "ja": "サンゴロドリムから火の川がほとばしり、ノルドールによる長い包囲が破られる",
+        "ko": "상고로드림에서 불의 강들이 터져 나와 놀도르의 오랜 포위가 끝난다",
+        "pt": "Rios de fogo irrompem de Thangorodrim e põem fim ao longo cerco dos Noldor",
+        "ru": "Огненные реки вырываются из Тангородрима и кладут конец долгой осаде, которую вели нолдор",
+        "tr": "Thangorodrim'den fışkıran ateş nehirleri, Noldor'un uzun kuşatmasına son verir",
+        "zh": "一道道火河从桑戈洛锥姆奔涌而出，终结了诺多族的长期围困"
+      }
+    },
+    {
+      "text": {
+        "en": "Fingolfin fights Morgoth before the gate, wounds him seven times and dies",
+        "de": "Fingolfin kämpft vor dem Tor gegen Morgoth, verwundet ihn siebenmal und fällt",
+        "es": "Fingolfin lucha con Morgoth ante la puerta, lo hiere siete veces y muere",
+        "fr": "Fingolfin combat Morgoth devant la porte, le blesse sept fois et meurt",
+        "it": "Fingolfin affronta Morgoth davanti alla porta, lo ferisce sette volte e muore",
+        "ja": "フィンゴルフィンが門前でモルゴスと戦い、七度傷を負わせて果てる",
+        "ko": "핑골핀이 성문 앞에서 모르고스와 싸워 일곱 번 상처를 입히고 전사한다",
+        "pt": "Fingolfin enfrenta Morgoth diante do portão, fere-o sete vezes e morre",
+        "ru": "Финголфин сражается с Морготом перед вратами, наносит ему семь ран и погибает",
+        "tr": "Fingolfin kapının önünde Morgoth'la dövüşür, onu yedi kez yaralar ve ölür",
+        "zh": "芬国昐在大门前与魔苟斯决斗，七次将他刺伤，最终战死"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien sings Morgoth to sleep, and Beren cuts a Silmaril from the iron crown",
+        "de": "Lúthien singt Morgoth in den Schlaf, und Beren schneidet einen Silmaril aus der Eisernen Krone",
+        "es": "Lúthien duerme a Morgoth con su canto, y Beren arranca un Silmaril de la Corona de Hierro",
+        "fr": "Lúthien endort Morgoth par son chant, et Beren détache un Silmaril de la Couronne de Fer",
+        "it": "Lúthien addormenta Morgoth con il suo canto, e Beren stacca un Silmaril dalla Corona Ferrea",
+        "ja": "ルーシエンが歌でモルゴスを眠らせ、ベレンが鉄の冠からシルマリルを一つ切り取る",
+        "ko": "루시엔이 노래로 모르고스를 잠재우고, 베렌이 강철왕관에서 실마릴 하나를 잘라 낸다",
+        "pt": "Lúthien adormece Morgoth com seu canto, e Beren corta uma Silmaril da Coroa de Ferro",
+        "ru": "Лутиэн усыпляет Моргота песней, а Берен вырезает Сильмарилл из Железной Короны",
+        "tr": "Lúthien şarkısıyla Morgoth'u uyutur, Beren de Demir Taç'tan bir Silmaril kesip alır",
+        "zh": "露西恩以歌声令魔苟斯沉睡，贝伦从铁王冠上撬下一颗精灵宝钻"
+      }
+    },
+    {
+      "when": "FA 472",
+      "text": {
+        "en": "Gwindor's company breaks through the gate, but troops from hidden doors cut it off",
+        "de": "Gwindors Schar durchbricht das Tor, doch Truppen aus verborgenen Pforten schneiden ihr den Weg ab",
+        "es": "La compañía de Gwindor irrumpe por la puerta, pero tropas salidas de puertas ocultas le cortan la retirada",
+        "fr": "La compagnie de Gwindor force la porte, mais des troupes surgies d'issues secrètes lui coupent la retraite",
+        "it": "La schiera di Gwindor sfonda il cancello, ma truppe sbucate da porte nascoste la isolano",
+        "ja": "グウィンドールの一隊が門を突破するが、隠し扉から現れた軍勢に退路を断たれる",
+        "ko": "귄도르의 부대가 성문을 뚫고 들어가지만, 비밀 문에서 나온 군대에 퇴로가 끊긴다",
+        "pt": "A companhia de Gwindor arromba o portão, mas tropas saídas de portas ocultas a isolam",
+        "ru": "Отряд Гвиндора прорывается за ворота, но воины, вышедшие из потайных дверей, отрезают его",
+        "tr": "Gwindor'un birliği kapıyı yarıp girer, ama gizli kapılardan çıkan askerler geri dönüş yolunu keser",
+        "zh": "格温多的队伍攻破大门，却被暗门中涌出的敌军截断"
+      }
+    },
+    {
+      "text": {
+        "en": "Eärendil kills Ancalagon, whose fall shatters Thangorodrim, and Morgoth is cast into the Void",
+        "de": "Earendil tötet Ancalagon, dessen Sturz Thangorodrim zertrümmert, und Morgoth wird in die Leere gestoßen",
+        "es": "Eärendil mata a Ancalagon, cuya caída destroza Thangorodrim, y Morgoth es arrojado al Vacío",
+        "fr": "Eärendil tue Ancalagon, dont la chute fracasse le Thangorodrim, et Morgoth est jeté dans le Vide",
+        "it": "Eärendil uccide Ancalagon, che cadendo frantuma Thangorodrim, e Morgoth è scagliato nel Vuoto",
+        "ja": "エアレンディルがアンカラゴンを倒し、その墜落でサンゴロドリムが砕け、モルゴスは虚空に投げ込まれる",
+        "ko": "에아렌딜이 앙칼라곤을 죽이자 그 몸이 떨어져 상고로드림이 부서지고, 모르고스는 공허로 내던져진다",
+        "pt": "Eärendil mata Ancalagon, cuja queda despedaça Thangorodrim, e Morgoth é lançado no Vazio",
+        "ru": "Эарендиль убивает Анкалагона, тот, падая, сокрушает Тангородрим, а Моргота низвергают в Пустоту",
+        "tr": "Eärendil'in öldürdüğü Ancalagon düşerken Thangorodrim'i parçalar, Morgoth da Boşluk'a atılır",
+        "zh": "埃雅仁迪尔杀死安卡拉刚，巨龙坠落，砸碎桑戈洛锥姆，魔苟斯被逐入空虚之境"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "elrond",
+      "occasion": {
+        "en": "to his Council in Rivendell, on the fall of Thangorodrim",
+        "de": "vor seinem Rat in Bruchtal, über den Untergang von Thangorodrim",
+        "es": "a su Concilio en Rivendel, sobre la caída de Thangorodrim",
+        "fr": "à son Conseil, à Fondcombe, évoquant la chute du Thangorodrim",
+        "it": "al suo Consiglio a Gran Burrone, sulla caduta di Thangorodrim",
+        "ja": "自らが開いた裂け谷の会議で、サンゴロドリムの崩壊を語って",
+        "ko": "깊은골에서 자신의 회의에 모인 이들에게, 상고로드림의 붕괴를 두고",
+        "pt": "ao seu Conselho em Valfenda, sobre a queda de Thangorodrim",
+        "ru": "участникам своего Совета в Ривенделле, о падении Тангородрима",
+        "tr": "Ayrıkvadi'de topladığı Divan'a, Thangorodrim'in yıkılışını anlatırken",
+        "zh": "在幽谷对与会众人，谈及桑戈洛锥姆的崩毁"
+      }
+    }
+  ]
+}

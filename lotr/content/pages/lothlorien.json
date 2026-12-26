@@ -1,0 +1,234 @@
+{
+  "sentence": {
+    "en": "Galadriel's golden wood of Lothlórien keeps its leaves through the winter and holds off decay, but its magic is doomed whether Frodo fails or succeeds.",
+    "de": "Galadriels Goldener Wald Lothlórien behält den Winter über sein Laub und hält den Verfall auf, doch sein Zauber ist dem Untergang geweiht, ob Frodo nun scheitert oder siegt.",
+    "es": "El Bosque de Oro de Galadriel, Lothlórien, conserva las hojas todo el invierno y mantiene a raya la decadencia, pero su magia está condenada, tanto si Frodo fracasa como si triunfa.",
+    "fr": "Le Bois d'Or de Galadriel, la Lothlórien, garde ses feuilles tout l'hiver et tient le déclin en respect, mais sa magie est condamnée, que Frodon échoue ou réussisse.",
+    "it": "Il Bosco d'Oro di Galadriel, Lothlórien, conserva le foglie per tutto l'inverno e tiene lontano il declino, ma la sua magia è condannata, che Frodo fallisca o riesca.",
+    "ja": "ガラドリエルの黄金の森ロスロリアンは、冬にも葉を落とさず、衰えを寄せつけないが、その魔法は、フロドの使命が成ろうと潰えようと失われる定めにある。",
+    "ko": "갈라드리엘의 황금숲 로스로리엔은 겨우내 잎을 지키며 쇠락을 막아 내지만, 프로도가 실패하든 성공하든 그 마법은 사라질 운명이다.",
+    "pt": "Lothlórien, a Floresta Dourada de Galadriel, conserva as folhas durante o inverno e detém a decadência, mas sua magia está condenada, quer Frodo fracasse, quer triunfe.",
+    "ru": "Лотлориэн, золотой лес Галадриэли, всю зиму не роняет листвы и сдерживает увядание, но его волшебство обречено, проиграет Фродо или победит.",
+    "tr": "Galadriel'in Altın Orman'ı Lothlórien kış boyunca yapraklarını dökmez, çürümeyi uzak tutar; ama Frodo başarsa da başaramasa da büyüsü yok olmaya mahkûmdur.",
+    "zh": "加拉德瑞尔的金色森林洛丝罗瑞恩，树叶经冬不落，万物不易衰朽；然而无论弗罗多是成是败，这里的魔法都注定消逝。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "East of Moria, along the Silverlode",
+        "de": "Östlich von Moria, am Silberlauf",
+        "es": "Al este de Moria, en el Cauce de Plata",
+        "fr": "Est de la Moria, sur le Cours d'Argent",
+        "it": "A est di Moria, lungo l'Argentaroggia",
+        "ja": "モリアの東、銀筋川沿い",
+        "ko": "모리아 동쪽, 은물길강 유역",
+        "pt": "A leste de Moria, junto ao Veio de Prata",
+        "ru": "К востоку от Мории, вдоль Серебрянки",
+        "tr": "Moria'nın doğusu, Gümüşdamarı boyu",
+        "zh": "墨瑞亚以东，银脉河沿岸"
+      }
+    },
+    {
+      "label": "ruler",
+      "text": {
+        "en": "Galadriel and Celeborn",
+        "de": "Galadriel und Celeborn",
+        "es": "Galadriel y Celeborn",
+        "fr": "Galadriel et Celeborn",
+        "it": "Galadriel e Celeborn",
+        "ja": "ガラドリエルとケレボルン",
+        "ko": "갈라드리엘과 켈레보른",
+        "pt": "Galadriel e Celeborn",
+        "ru": "Галадриэль и Келеборн",
+        "tr": "Galadriel ve Celeborn",
+        "zh": "加拉德瑞尔和凯勒博恩"
+      },
+      "wiki": "galadriel"
+    },
+    {
+      "label": "inhabitants",
+      "wiki": "galadhrim"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Mallorn trees, golden all winter",
+        "de": "Mallornbäume, den Winter über golden",
+        "es": "Mallorns, dorados todo el invierno",
+        "fr": "Mallorns, dorés tout l'hiver",
+        "it": "Alberi mallorn, d'oro tutto l'inverno",
+        "ja": "冬じゅう金色に輝くマルローンの木",
+        "ko": "겨우내 금빛인 말로른 나무",
+        "pt": "Mallorns, dourados o inverno todo",
+        "ru": "Мэллорны, золотые всю зиму",
+        "tr": "Kış boyu altın rengi mallorn ağaçları",
+        "zh": "整个冬天一片金黄的瑁珑树"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Lórien, the Golden Wood, Dwimordene",
+        "de": "Lórien, Goldener Wald, Dwimordene",
+        "es": "Lórien, el Bosque de Oro, Dwimordene",
+        "fr": "Lórien, le Bois d'Or, Dwimordene",
+        "it": "Lórien, Bosco d'Oro, Dwimordene",
+        "ja": "ロリアン、黄金の森、ドウィモルデネ",
+        "ko": "로리엔, 황금숲, 드위모르데네",
+        "pt": "Lórien, Floresta Dourada, Dwimordene",
+        "ru": "Лориэн, Золотой лес, Двиморден",
+        "tr": "Lórien, Altın Orman, Dwimordene",
+        "zh": "罗瑞恩、金色森林、德维莫丁"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3434",
+      "text": {
+        "en": "King Amdír of Lórien dies with more than half his warriors in the marshes near Mordor",
+        "de": "König Amdír von Lórien fällt mit mehr als der Hälfte seiner Krieger in den Sümpfen nahe Mordor",
+        "es": "El rey Amdír de Lórien muere con más de la mitad de sus guerreros en las ciénagas cercanas a Mordor",
+        "fr": "Le roi Amdír de Lórien périt avec plus de la moitié de ses guerriers dans les marais voisins du Mordor",
+        "it": "Re Amdír di Lórien cade con più di metà dei suoi guerrieri nelle paludi vicino a Mordor",
+        "ja": "ロリアンのアムディーア王が、モルドール近くの沼地で、半数を超える兵とともに討ち死にする",
+        "ko": "로리엔의 암디르 왕이 모르도르 근처 늪지에서 절반이 넘는 휘하 전사와 함께 전사한다",
+        "pt": "O rei Amdír de Lórien morre com mais da metade de seus guerreiros nos pântanos próximos a Mordor",
+        "ru": "Король Лориэна Амдир и более половины его воинов гибнут в болотах близ Мордора",
+        "tr": "Lórien Kralı Amdír, Mordor yakınındaki bataklıklarda savaşçılarının yarısından fazlasıyla birlikte ölür",
+        "zh": "罗瑞恩之王阿姆迪尔与麾下过半战士一同战死在魔多附近的沼泽"
+      }
+    },
+    {
+      "when": "TA 1981",
+      "text": {
+        "en": "King Amroth is lost at sea swimming back to Nimrodel, and Galadriel and Celeborn take over his realm",
+        "de": "König Amroth versinkt im Meer, als er zu Nimrodel zurückschwimmt; Galadriel und Celeborn übernehmen das Reich",
+        "es": "El rey Amroth se pierde en el mar al volver a nado hacia Nimrodel, y Galadriel y Celeborn asumen su reino",
+        "fr": "Le roi Amroth périt en mer en revenant à la nage vers Nimrodel ; Galadriel et Celeborn reprennent son royaume",
+        "it": "Re Amroth scompare in mare tornando a nuoto verso Nimrodel; Galadriel e Celeborn assumono la guida del regno",
+        "ja": "アムロス王がニムロデルのもとへ泳ぎ戻ろうとして海に消え、ガラドリエルとケレボルンが国を引き継ぐ",
+        "ko": "암로스 왕이 님로델에게 헤엄쳐 돌아가다 바다에서 실종되고, 갈라드리엘과 켈레보른이 왕국을 맡는다",
+        "pt": "O rei Amroth se perde no mar ao nadar de volta para Nimrodel; Galadriel e Celeborn assumem seu reino",
+        "ru": "Король Амрот гибнет в море, вплавь возвращаясь к Нимродели, а его край переходит к Галадриэли и Келеборну",
+        "tr": "Kral Amroth Nimrodel'e dönmek için yüzerken denizde kaybolur; ülkesini Galadriel ile Celeborn devralır",
+        "zh": "国王阿姆洛斯为重返宁姆洛德尔身边，泅水时葬身大海，加拉德瑞尔和凯勒博恩接掌他的国度"
+      }
+    },
+    {
+      "when": "TA 2980",
+      "text": {
+        "en": "Aragorn and Arwen pledge themselves to each other on the hill of Cerin Amroth",
+        "de": "Aragorn und Arwen geloben einander auf dem Hügel Cerin Amroth die Treue",
+        "es": "Aragorn y Arwen se prometen en la colina de Cerin Amroth",
+        "fr": "Aragorn et Arwen se promettent l'un à l'autre sur la colline de Cerin Amroth",
+        "it": "Aragorn e Arwen si promettono l'uno all'altra sul colle di Cerin Amroth",
+        "ja": "アラゴルンとアルウェンが、ケリン・アムロスの丘で将来を誓い合う",
+        "ko": "아라고른과 아르웬이 케린 암로스 언덕에서 서로에게 장래를 약속한다",
+        "pt": "Aragorn e Arwen se comprometem um com o outro na colina de Cerin Amroth",
+        "ru": "Арагорн и Арвен дают друг другу обет на холме Керин Амрот",
+        "tr": "Aragorn ile Arwen, Cerin Amroth tepesinde birbirlerine söz verir",
+        "zh": "阿拉贡与阿尔玟在凯林阿姆洛斯山丘上互许终身"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Fellowship reaches the Golden Wood on the very day it loses Gandalf",
+        "de": "Die Gemeinschaft erreicht den Goldenen Wald noch am selben Tag, an dem sie Gandalf verliert",
+        "es": "La Comunidad llega al Bosque de Oro el mismo día en que pierde a Gandalf",
+        "fr": "La Communauté atteint le Bois d'Or le jour même où elle perd Gandalf",
+        "it": "La Compagnia raggiunge il Bosco d'Oro il giorno stesso in cui perde Gandalf",
+        "ja": "旅の仲間が、ガンダルフを失ったまさにその日に黄金の森へたどり着く",
+        "ko": "원정대가 간달프를 잃은 바로 그날 황금숲에 다다른다",
+        "pt": "A Sociedade chega à Floresta Dourada no mesmo dia em que perde Gandalf",
+        "ru": "Братство приходит в Золотой лес в тот самый день, когда теряет Гэндальфа",
+        "tr": "Kardeşlik, daha Gandalf'ı yitirdiği gün Altın Orman'a varır",
+        "zh": "魔戒同盟失去甘道夫，并于当天抵达金色森林"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Galadriel refuses the One Ring when Frodo offers it to her beside her Mirror",
+        "de": "Galadriel weist den Einen Ring zurück, als Frodo ihn ihr neben ihrem Spiegel anbietet",
+        "es": "Junto a su Espejo, Galadriel rechaza el Anillo Único que Frodo le ofrece",
+        "fr": "Galadriel refuse l'Anneau Unique que Frodon lui offre près de son Miroir",
+        "it": "Galadriel rifiuta l'Unico Anello quando Frodo glielo offre accanto al suo Specchio",
+        "ja": "フロドが鏡のかたわらで一つの指輪を差し出すが、ガラドリエルはこれを拒む",
+        "ko": "갈라드리엘이 자신의 거울 곁에서 프로도가 내민 절대반지를 거절한다",
+        "pt": "Galadriel recusa o Um Anel quando Frodo o oferece a ela ao lado de seu Espelho",
+        "ru": "Галадриэль отвергает Кольцо Всевластья, которое Фродо предлагает ей у её Зеркала",
+        "tr": "Galadriel, Ayna'sının başında Frodo'nun kendisine sunduğu Tek Yüzük'ü geri çevirir",
+        "zh": "弗罗多在水镜旁提出献上至尊戒，加拉德瑞尔拒绝接受"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Galadhrim beat back three attacks from Dol Guldur, and Celeborn captures the fortress",
+        "de": "Die Galadhrim schlagen drei Angriffe aus Dol Guldur zurück, und Celeborn nimmt die Festung ein",
+        "es": "Los Galadhrim rechazan tres ataques de Dol Guldur, y Celeborn toma la fortaleza",
+        "fr": "Les Galadhrim repoussent trois assauts venus de Dol Guldur, et Celeborn s'empare de la forteresse",
+        "it": "I Galadhrim respingono tre attacchi da Dol Guldur, e Celeborn espugna la fortezza",
+        "ja": "ガラズリムがドル・グルドゥアからの三度の攻撃を退け、ケレボルンが敵の砦を攻め落とす",
+        "ko": "갈라드림이 돌 굴두르의 공격을 세 차례 물리치고, 켈레보른이 그 요새를 점령한다",
+        "pt": "Os Galadhrim repelem três ataques de Dol Guldur, e Celeborn toma a fortaleza",
+        "ru": "Галадрим отражают три нападения из Дол Гулдура, и Келеборн берёт крепость",
+        "tr": "Galadhrim, Dol Guldur'dan gelen üç saldırıyı püskürtür, Celeborn da kaleyi ele geçirir",
+        "zh": "加拉兹民三度击退多古尔都的进攻，凯勒博恩攻占这座要塞"
+      }
+    },
+    {
+      "when": "TA 3021",
+      "text": {
+        "en": "Galadriel sails into the West and leaves the wood that her Ring can no longer preserve",
+        "de": "Galadriel segelt in den Westen und verlässt den Wald, den ihr Ring nicht länger bewahren kann",
+        "es": "Galadriel zarpa hacia el Oeste y deja el bosque que su Anillo ya no puede preservar",
+        "fr": "Galadriel s'embarque pour l'Ouest et quitte le bois que son Anneau ne peut plus préserver",
+        "it": "Galadriel salpa per l'Ovest e lascia il bosco che il suo Anello non può più preservare",
+        "ja": "ガラドリエルが、もはや自らの指輪では守れなくなった森をあとに、西方へ船出する",
+        "ko": "갈라드리엘이 자신의 반지로 더는 지킬 수 없는 숲을 떠나 서녘으로 항해한다",
+        "pt": "Galadriel parte pelo mar para o Oeste e deixa a floresta que seu Anel já não pode preservar",
+        "ru": "Галадриэль уплывает на Запад, покидая лес, который её кольцо больше не может сохранять",
+        "tr": "Galadriel, kendi yüzüğünün artık koruyamadığı ormanı ardında bırakıp Batı'ya yelken açar",
+        "zh": "加拉德瑞尔渡海前往西方，告别她的戒指再也无力保全的森林"
+      }
+    },
+    {
+      "when": "FO 120",
+      "text": {
+        "en": "After Aragorn's death, Arwen returns to the silent forest where she will die",
+        "de": "Nach Aragorns Tod kehrt Arwen in den stillen Wald zurück, in dem sie sterben wird",
+        "es": "Tras la muerte de Aragorn, Arwen regresa al bosque silencioso donde morirá",
+        "fr": "Après la mort d'Aragorn, Arwen retourne dans la forêt silencieuse où elle va mourir",
+        "it": "Dopo la morte di Aragorn, Arwen torna nella foresta silenziosa dove morirà",
+        "ja": "アラゴルンの死後、アルウェンが静まり返った森に戻り、やがてそこで生涯を閉じる",
+        "ko": "아라고른이 죽은 뒤 아르웬이 자신이 생을 마칠 고요한 숲으로 돌아온다",
+        "pt": "Após a morte de Aragorn, Arwen volta à floresta silenciosa onde morrerá",
+        "ru": "После смерти Арагорна Арвен возвращается в безмолвный лес, где ей суждено умереть",
+        "tr": "Aragorn'un ölümünden sonra Arwen, öleceği sessiz ormana döner",
+        "zh": "阿拉贡死后，阿尔玟回到寂静的森林，她将在这里离世"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "legolas",
+      "occasion": {
+        "en": "to the Fellowship on the road from Moria",
+        "de": "zur Gemeinschaft, auf dem Weg von Moria",
+        "es": "a la Comunidad, en el camino desde Moria",
+        "fr": "à la Communauté, sur la route venant de la Moria",
+        "it": "alla Compagnia, sulla strada da Moria",
+        "ja": "モリアからの道中、旅の仲間に",
+        "ko": "모리아에서 오는 길에 원정대에게",
+        "pt": "à Sociedade, no caminho que vem de Moria",
+        "ru": "Братству, по дороге из Мории",
+        "tr": "Moria'dan gelen yolda, Kardeşlik'e",
+        "zh": "离开墨瑞亚后的路上，对魔戒同盟众人"
+      }
+    }
+  ]
+}

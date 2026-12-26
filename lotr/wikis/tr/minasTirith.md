@@ -1,4 +1,4 @@
-![](gondor/12.jpg)
+![Gandalf, Gölgeyele'yi kırlardan Minas Tirith'e doğru sürüyor (film)](gondor/12.jpg)
 
 > *"Ak Şehir'in düşmesine de halkımızın yenilmesine de izin vermeyeceğim."*
 >> \- Aragorn, ölmekte olan Boromir'e, Yüzük Kardeşliği (film)

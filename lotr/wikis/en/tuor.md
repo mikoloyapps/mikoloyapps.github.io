@@ -1,4 +1,4 @@
-![](tuor/1.jpg)
+![Ulmo rises from the stormy sea before Tuor on the shore at Vinyamar](tuor/1.jpg)
 
 > *"from you and from me a new star shall arise"*
 >> \- Huor, Tuor's father, to King Turgon of Gondolin, in The Silmarillion

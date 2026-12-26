@@ -1,4 +1,4 @@
-![](orodreth/1.jpg)
+![Finarfin Hanedanı'ndan Finrod, Angrod, Aegnor, Galadriel ve Orodreth](orodreth/1.jpg)
 
 <53>**Orodreth**, Birinci Çağ'da yaşamış Noldorin bir elf ve Beleriand'ın batısındaki yeraltı şehri Nargothrond'un ikinci hükümdarıydı. Ağaçların Yılları'nda, Tirion şehrinde, Noldorin bir baba olan Finarfin ile Telerin bir anne olan Eärwen'in oğlu olarak dünyaya geldi; Finrod Felagund, Angrod, Aegnor ve Galadriel'in kardeşiydi. Orodreth'in, adı bilinmeyen eşinden olan tek çocuğu, kızı Finduilas'tı. Daha sonra Tumhalad Savaşı'nda öldürüldü.
 

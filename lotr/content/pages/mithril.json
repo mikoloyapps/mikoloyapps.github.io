@@ -1,0 +1,246 @@
+{
+  "sentence": {
+    "en": "Mithril, the silvery metal that made the Dwarves of Moria rich, led them down to a Balrog and, worked into a shirt, saved Frodo from spear, arrow and knife.",
+    "de": "Mithril, das silbrige Metall, das die Zwerge von Moria reich machte, führte sie hinab zu einem Balrog und rettete Frodo, zum Hemd verarbeitet, vor Speer, Pfeil und Messer.",
+    "es": "El mithril, el metal plateado que enriqueció a los Enanos de Moria, los llevó hasta un Balrog en las profundidades y, hecho cota, salvó a Frodo de lanza, flecha y cuchillo.",
+    "fr": "Métal argenté qui fit la richesse des Nains de la Moria, le mithril les mena jusqu'à un Balrog et, devenu cotte de mailles, sauva Frodon de la lance, de la flèche et du couteau.",
+    "it": "Il mithril, il metallo argenteo che arricchì i Nani di Moria, li condusse fino a un Balrog e, intessuto in una cotta, salvò Frodo da lancia, freccia e pugnale.",
+    "ja": "ミスリルはモリアのドワーフに富をもたらした銀色の金属で、彼らを地の底のバルログへと導く一方、鎖かたびらとなって槍と矢と短剣からフロドを救った。",
+    "ko": "모리아의 난쟁이들에게 부를 안긴 은빛 금속 미스릴은 그들을 땅속 깊이 발로그에게로 이끌었고, 갑옷이 되어서는 창과 화살과 칼로부터 프로도를 구했다.",
+    "pt": "O mithril, metal prateado que enriqueceu os anões de Moria, levou-os até um Balrog nas profundezas e, transformado em camisa, salvou Frodo de lança, flecha e faca.",
+    "ru": "Мифрил, серебристый металл, обогативший гномов Мории, завёл их в глубины, к балрогу, а став кольчугой, спас Фродо от копья, стрелы и ножа.",
+    "tr": "Moria cücelerini zengin eden gümüşsü metal mithril, onları derinlerdeki bir Balrog'a da götürdü; gömlek olup Frodo'yu mızraktan, oktan ve bıçaktan korudu.",
+    "zh": "秘银这种银亮的金属让墨瑞亚的矮人富甲一方，也引他们一路向下掘到了炎魔；而用它织成的一件衫子，曾从长矛、箭矢和匕首下救了弗罗多的命。"
+  },
+  "facts": [
+    {
+      "label": "power",
+      "text": {
+        "en": "Light, untarnished, harder than steel",
+        "de": "Leicht, nie anlaufend, härter als Stahl",
+        "es": "Leve, inalterable, más duro que el acero",
+        "fr": "Léger, inaltérable, plus dur que l'acier",
+        "it": "Lieve, mai opaco, più duro dell'acciaio",
+        "ja": "軽く、曇らず、鋼より硬い",
+        "ko": "가볍고 변색 없으며 강철보다 단단함",
+        "pt": "Leve, não escurece, mais duro que o aço",
+        "ru": "Лёгкий, не тускнеет, твёрже стали",
+        "tr": "Hafif, kararmaz, çelikten sert",
+        "zh": "轻盈，光泽不褪，比钢更坚硬"
+      }
+    },
+    {
+      "label": "location",
+      "text": {
+        "en": "Under Caradhras, in the mines of Moria",
+        "de": "Unter dem Caradhras, Minen von Moria",
+        "es": "Bajo Caradhras, en las Minas de Moria",
+        "fr": "Mines de la Moria, sous Caradhras",
+        "it": "Miniere di Moria, sotto il Caradhras",
+        "ja": "カラズラスの地下、モリアの坑道",
+        "ko": "카라드라스 아래 모리아광산",
+        "pt": "Sob Caradhras, nas Minas de Moria",
+        "ru": "Недра Карадраса, копи Мории",
+        "tr": "Caradhras'ın altı, Moria Madenleri",
+        "zh": "卡拉兹拉斯山底，墨瑞亚矿坑中"
+      },
+      "wiki": "moria"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "Frodo's mail shirt, a gift from Bilbo",
+        "de": "Frodos Kettenhemd, Geschenk von Bilbo",
+        "es": "La cota de Frodo, regalo de Bilbo",
+        "fr": "Cotte de Frodon, offerte par Bilbon",
+        "it": "La cotta di Frodo, dono di Bilbo",
+        "ja": "ビルボが贈ったフロドの鎖かたびら",
+        "ko": "빌보가 프로도에게 준 사슬갑옷",
+        "pt": "Camisa de malha de Frodo, dada por Bilbo",
+        "ru": "Кольчуга Фродо, подарок Бильбо",
+        "tr": "Frodo'nun zırhı, Bilbo'nun armağanı",
+        "zh": "弗罗多的锁子甲，比尔博所赠"
+      },
+      "wiki": "frodoBaggins"
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "True-silver, Moria-silver",
+        "de": "Wahrsilber, Moria-Silber",
+        "es": "Plata verdadera, plata de Moria",
+        "fr": "Vrai argent, argent de la Moria",
+        "it": "Vero argento, argento di Moria",
+        "ja": "まことの銀、モリア銀",
+        "ko": "진은, 모리아의 은",
+        "pt": "Prata verdadeira, prata de Moria",
+        "ru": "Истинное серебро, морийское серебро",
+        "tr": "Gerçek gümüş, Moria gümüşü",
+        "zh": "真银、墨瑞亚银"
+      }
+    },
+    {
+      "label": "language",
+      "text": {
+        "en": "Sindarin, from 'grey' and 'glitter'",
+        "de": "Sindarin, aus „grau“ und „Glitzern“",
+        "es": "Sindarin, de \"gris\" y \"brillo\"",
+        "fr": "Sindarin, de « gris » et « éclat »",
+        "it": "Sindarin, da \"grigio\" e \"luccichio\"",
+        "ja": "シンダール語、「灰色」と「輝き」から",
+        "ko": "신다린, ‘회색’과 ‘반짝임’에서",
+        "pt": "Sindarin, de “cinzento” e “brilho”",
+        "ru": "Синдарин, от слов «серый» и «блеск»",
+        "tr": "Sindarin (\"gri\" ve \"parıltı\" kökleri)",
+        "zh": "辛达语，源自“灰”与“闪光”"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 750",
+      "text": {
+        "en": "Noldor drawn by news of mithril found the realm of Eregion beside Khazad-dûm",
+        "de": "Angelockt von der Kunde vom Mithril, gründen Noldor neben Khazad-dûm das Reich Eregion",
+        "es": "Unos Noldor, atraídos por la noticia del mithril, fundan el reino de Eregion junto a Khazad-dûm",
+        "fr": "Attirés par la nouvelle du mithril, des Noldor fondent le royaume d'Eregion près de Khazad-dûm",
+        "it": "Noldor attirati dalla notizia del mithril fondano il regno di Eregion accanto a Khazad-dûm",
+        "ja": "ミスリル発見の知らせに引かれたノルドールが、カザド＝ドゥムの隣にエレギオンの国を築く",
+        "ko": "미스릴 소식에 이끌린 놀도르가 크하잣둠 곁에 에레기온 왕국을 세운다",
+        "pt": "Atraídos pela notícia do mithril, Noldor fundam o reino de Eregion ao lado de Khazad-dûm",
+        "ru": "Нолдор, привлечённые вестью о мифриле, основывают королевство Эрегион рядом с Кхазад-думом",
+        "tr": "Mithril haberinin çektiği Noldor, Khazad-dûm'un yanı başında Eregion ülkesini kurar",
+        "zh": "一批诺多族精灵被秘银的消息吸引而来，在卡扎督姆旁建立埃瑞吉安王国"
+      }
+    },
+    {
+      "text": {
+        "en": "Celebrimbor forges Nenya, the mithril ring that Galadriel will wear in Lothlórien",
+        "de": "Celebrimbor schmiedet Nenya, den Mithrilring, den Galadriel in Lothlórien tragen wird",
+        "es": "Celebrimbor forja Nenya, el anillo de mithril que Galadriel llevará en Lothlórien",
+        "fr": "Celebrimbor forge Nenya, l'anneau de mithril que Galadriel portera en Lothlórien",
+        "it": "Celebrimbor forgia Nenya, l'anello di mithril che Galadriel porterà a Lothlórien",
+        "ja": "ケレブリンボールが、のちにロスロリアンでガラドリエルがはめるミスリルの指輪ネンヤを鍛える",
+        "ko": "켈레브림보르가 훗날 갈라드리엘이 로스로리엔에서 낄 미스릴 반지 네냐를 벼린다",
+        "pt": "Celebrimbor forja Nenya, o anel de mithril que Galadriel usará em Lothlórien",
+        "ru": "Келебримбор выковывает Нэнью, мифриловое кольцо, которое Галадриэль будет носить в Лотлориэне",
+        "tr": "Celebrimbor, Galadriel'in Lothlórien'de takacağı mithril yüzük Nenya'yı döver",
+        "zh": "凯勒布林博铸成秘银戒指南雅，日后加拉德瑞尔将在洛丝罗瑞恩佩戴它"
+      }
+    },
+    {
+      "when": "TA 1980",
+      "text": {
+        "en": "The Dwarves of Khazad-dûm follow the mithril vein under Caradhras and meet a Balrog",
+        "de": "Die Zwerge von Khazad-dûm folgen der Mithrilader unter dem Caradhras und stoßen auf einen Balrog",
+        "es": "Los Enanos de Khazad-dûm siguen la veta de mithril bajo Caradhras y se topan con un Balrog",
+        "fr": "Les Nains de Khazad-dûm suivent le filon de mithril sous Caradhras et se heurtent à un Balrog",
+        "it": "I Nani di Khazad-dûm seguono la vena di mithril sotto il Caradhras e s'imbattono in un Balrog",
+        "ja": "カザド＝ドゥムのドワーフがカラズラスの地下でミスリルの鉱脈を掘り進み、バルログに出くわす",
+        "ko": "크하잣둠의 난쟁이들이 카라드라스 밑으로 미스릴 광맥을 좇다 발로그와 맞닥뜨린다",
+        "pt": "Os anões de Khazad-dûm seguem o veio de mithril sob Caradhras e se deparam com um Balrog",
+        "ru": "Гномы Кхазад-дума идут за мифриловой жилой под Карадрасом и натыкаются на балрога",
+        "tr": "Khazad-dûm cüceleri Caradhras'ın altında mithril damarını izler ve bir Balrog'la karşılaşır",
+        "zh": "卡扎督姆的矮人沿着秘银矿脉掘到卡拉兹拉斯山底，遭遇炎魔"
+      }
+    },
+    {
+      "when": "TA 2941",
+      "text": {
+        "en": "Thorin puts a mithril shirt from Smaug's hoard on Bilbo as a first part of his pay",
+        "de": "Thorin legt Bilbo ein Mithrilhemd aus Smaugs Hort an, als erste Anzahlung auf seinen Lohn",
+        "es": "Thorin le pone a Bilbo una cota de mithril del tesoro de Smaug como primera parte de su paga",
+        "fr": "Thorin revêt Bilbon d'une cotte de mithril tirée du trésor de Smaug, premier acompte sur son dû",
+        "it": "Thorin fa indossare a Bilbo una cotta di mithril del tesoro di Smaug come primo acconto sul compenso",
+        "ja": "トーリンがスマウグの宝の山から出たミスリルの鎖かたびらを、報酬の手始めとしてビルボに着せる",
+        "ko": "소린이 보수의 첫 몫으로 스마우그의 보물 더미에서 나온 미스릴 갑옷을 빌보에게 입힌다",
+        "pt": "Thorin veste em Bilbo uma camisa de mithril do tesouro de Smaug, primeira parte de seu pagamento",
+        "ru": "Торин надевает на Бильбо мифриловую кольчугу из сокровищ Смауга — первую часть его награды",
+        "tr": "Thorin, Smaug'un hazinesinden bir mithril gömleği, payının ilk bölümü olarak Bilbo'ya giydirir",
+        "zh": "梭林从斯毛格的宝藏中取出一件秘银衫，给比尔博穿上，作为头一笔酬劳"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Bilbo gives the mithril shirt and the sword Sting to Frodo in Rivendell",
+        "de": "Bilbo schenkt Frodo in Bruchtal das Mithrilhemd und das Schwert Stich",
+        "es": "Bilbo regala a Frodo la cota de mithril y la espada Dardo en Rivendel",
+        "fr": "À Fondcombe, Bilbon donne à Frodon la cotte de mithril et l'épée Dard",
+        "it": "A Gran Burrone Bilbo dona a Frodo la cotta di mithril e la spada Pungolo",
+        "ja": "ビルボが裂け谷で、ミスリルの鎖かたびらと剣つらぬき丸をフロドに譲る",
+        "ko": "빌보가 깊은골에서 프로도에게 미스릴 갑옷과 검 스팅을 준다",
+        "pt": "Bilbo dá a Frodo, em Valfenda, a camisa de mithril e a espada Ferroada",
+        "ru": "В Ривенделле Бильбо отдаёт Фродо мифриловую кольчугу и меч Жало",
+        "tr": "Bilbo, Ayrıkvadi'de mithril gömleği ve kılıcı Sting'i Frodo'ya verir",
+        "zh": "比尔博在幽谷将秘银衫和刺叮剑赠给弗罗多"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "An Orc-chieftain's spear pins Frodo to the wall in Moria, but the hidden shirt saves his life",
+        "de": "In Moria nagelt der Speer eines Orkhäuptlings Frodo an die Wand, doch das verborgene Hemd rettet ihn",
+        "es": "En Moria, la lanza de un cabecilla orco clava a Frodo contra la pared, pero la cota oculta le salva la vida",
+        "fr": "Dans la Moria, la lance d'un chef orque cloue Frodon au mur, mais la cotte cachée lui sauve la vie",
+        "it": "A Moria la lancia di un capo degli Orchi inchioda Frodo al muro, ma la cotta nascosta gli salva la vita",
+        "ja": "モリアでオークの首領の槍がフロドを壁に縫い止めるが、服の下の鎖かたびらが命を救う",
+        "ko": "모리아에서 오르크 대장의 창이 프로도를 벽에 꽂지만, 숨겨 입은 갑옷이 목숨을 구한다",
+        "pt": "A lança de um chefe orc prega Frodo à parede em Moria, mas a camisa oculta lhe salva a vida",
+        "ru": "В Мории копьё вождя орков пригвождает Фродо к стене, но скрытая под одеждой кольчуга спасает ему жизнь",
+        "tr": "Moria'da bir ork reisinin mızrağı Frodo'yu duvara mıhlar, ama gizli gömlek hayatını kurtarır",
+        "zh": "在墨瑞亚，奥克头领一矛将弗罗多钉在墙上，藏在衣下的秘银衫救了他的命"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Mouth of Sauron shows Frodo's shirt at the Black Gate, and Gandalf snatches it away",
+        "de": "Saurons Mund zeigt am Schwarzen Tor Frodos Hemd vor, und Gandalf entreißt es ihm",
+        "es": "La Boca de Sauron muestra la cota de Frodo ante la Puerta Negra, y Gandalf se la arrebata",
+        "fr": "À la Porte Noire, la Bouche de Sauron montre la cotte de Frodon, et Gandalf la lui arrache",
+        "it": "Al Cancello Nero la Bocca di Sauron mostra la cotta di Frodo e Gandalf gliela strappa di mano",
+        "ja": "サウロンの口が黒門でフロドの鎖かたびらを見せつけ、ガンダルフがそれを奪い取る",
+        "ko": "사우론의 입이 암흑의 성문에서 프로도의 갑옷을 내보이자 간달프가 이를 낚아챈다",
+        "pt": "A Boca de Sauron mostra a camisa de Frodo no Portão Negro, e Gandalf a arranca de suas mãos",
+        "ru": "У Чёрных врат Голос Саурона показывает кольчугу Фродо, и Гэндальф вырывает её у него из рук",
+        "tr": "Sauron'un Ağzı, Kara Kapı'da Frodo'nun gömleğini gösterir; Gandalf onu elinden kapar",
+        "zh": "索隆之口在黑门前亮出弗罗多的秘银衫，甘道夫一把夺过"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "Saruman stabs Frodo at the door of Bag End, and his knife snaps on the mithril mail",
+        "de": "Saruman sticht an der Tür von Beutelsend auf Frodo ein, und sein Messer zerbricht am Mithrilhemd",
+        "es": "Saruman apuñala a Frodo a la puerta de Bolsón Cerrado, y el cuchillo se parte contra la cota de mithril",
+        "fr": "À la porte de Cul-de-Sac, Saroumane poignarde Frodon, mais son couteau se brise sur les mailles de mithril",
+        "it": "Saruman pugnala Frodo sulla porta di Casa Baggins, ma la lama si spezza sulla cotta di mithril",
+        "ja": "袋小路屋敷の戸口でサルマンがフロドを刺すが、短剣はミスリルの鎖かたびらに当たって折れる",
+        "ko": "사루만이 골목쟁이집 문간에서 프로도를 찌르지만, 칼이 미스릴 갑옷에 부딪혀 부러진다",
+        "pt": "Saruman apunhala Frodo à porta de Bolsão, e a faca se parte na malha de mithril",
+        "ru": "У дверей Бэг-Энда Саруман бьёт Фродо ножом, но клинок ломается о мифриловую кольчугу",
+        "tr": "Saruman, Çıkın Çıkmazı'nın kapısında Frodo'yu bıçaklar, ama bıçağı mithril zırhta kırılır",
+        "zh": "萨茹曼在袋底洞门口行刺弗罗多，匕首却在秘银甲上折断"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "gandalf",
+      "occasion": {
+        "en": "to the Fellowship, on the way through Moria",
+        "de": "zur Gemeinschaft auf dem Weg durch Moria",
+        "es": "a la Comunidad, durante la travesía de Moria",
+        "fr": "à la Communauté, pendant la traversée de la Moria",
+        "it": "alla Compagnia, durante il cammino attraverso Moria",
+        "ja": "モリアを進む道中、旅の仲間に",
+        "ko": "모리아를 지나는 길에 원정대에게",
+        "pt": "à Sociedade, durante a travessia de Moria",
+        "ru": "Братству, на пути через Морию",
+        "tr": "Moria'dan geçerken Kardeşlik'e",
+        "zh": "穿行墨瑞亚途中，对魔戒同盟众人说"
+      }
+    }
+  ]
+}

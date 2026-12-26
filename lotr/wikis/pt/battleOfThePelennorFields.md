@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![Os Rohirrim investem contra os orcs que sitiam Minas Tirith](battleOfThePelennorFields/1.jpg)
 
 > *"De pé, de pé, Cavaleiros de Théoden! Feitos cruéis despertam: fogo e matança!"*
 >> \- Théoden, aos Rohirrim antes da carga, em O Retorno do Rei

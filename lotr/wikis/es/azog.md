@@ -1,4 +1,4 @@
-![](azog/1.jpg)
+![Azog, el Orco Pálido cubierto de cicatrices, bajo un cielo sombrío (película)](azog/1.jpg)
 
 > *"¡Yo lo escribí! ¡Yo lo maté! ¡Yo soy el amo!"*
 >> \- Azog, al enano Nár ante la puerta de Moria, en El Señor de los Anillos, Apéndice A

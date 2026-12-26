@@ -1,4 +1,4 @@
-![](rohan/8.jpg)
+![Cavaliers aux longues lances et aux bannières vertes dans la plaine](rohan/8.jpg)
 
 > *« Viens ici, Fléau de l'Homme, et reçois un nouveau nom ! »*
 >> \- Eorl, au cheval sauvage qui a tué son père, dans Le Retour du Roi, Appendice A

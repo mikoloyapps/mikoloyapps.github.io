@@ -1,0 +1,224 @@
+{
+  "sentence": {
+    "en": "Gondor's first capital spanned the Anduin with a bridge of towers and stone houses; by the War of the Ring, Osgiliath was a ruin where only soldiers lived and died.",
+    "de": "Gondors erste Hauptstadt überspannte den Anduin mit einer Brücke voller Türme und Steinhäuser; zur Zeit des Ringkriegs war Osgiliath eine Ruine, in der nur noch Soldaten lebten und starben.",
+    "es": "La primera capital de Gondor cruzaba el Anduin con un puente de torres y casas de piedra; en la Guerra del Anillo, Osgiliath era una ruina donde solo vivían y morían soldados.",
+    "fr": "Première capitale du Gondor, Osgiliath enjambait l'Anduin d'un pont chargé de tours et de maisons de pierre ; lors de la Guerre de l'Anneau, seuls des soldats vivaient et mouraient dans ses ruines.",
+    "it": "Prima capitale di Gondor, Osgiliath scavalcava l'Anduin con un ponte di torri e case di pietra; ai tempi della Guerra dell'Anello era una rovina dove solo i soldati vivevano e morivano.",
+    "ja": "ゴンドール最初の都オスギリアスは、塔と石造りの家々が並ぶ橋でアンドゥインをまたいでいたが、指輪戦争の頃には、兵士だけが暮らし、死んでいく廃墟となっていた。",
+    "ko": "곤도르의 첫 수도 오스길리아스는 탑과 돌집이 늘어선 다리로 안두인강 양안을 이었으나, 반지전쟁 무렵에는 병사들만이 살다 죽어 가는 폐허였다.",
+    "pt": "A primeira capital de Gondor cruzava o Anduin com uma ponte de torres e casas de pedra; na Guerra do Anel, Osgiliath era uma ruína onde só soldados viviam e morriam.",
+    "ru": "Мост с башнями и каменными домами соединял над Андуином берега первой столицы Гондора; к Войне Кольца Осгилиат лежал в руинах, где жили и умирали одни солдаты.",
+    "tr": "Gondor'un ilk başkenti, Anduin'i üstünde kuleler ve taş evler bulunan bir köprüyle aşardı; Yüzük Savaşı'na gelindiğinde Osgiliath, yalnızca askerlerin yaşayıp öldüğü bir harabeydi.",
+    "zh": "刚铎最初的都城欧斯吉利亚斯横跨安都因河，桥上塔楼与石屋林立；到魔戒大战时，这里已是一片废墟，只有士兵在此生活、死去。"
+  },
+  "facts": [
+    {
+      "label": "location",
+      "text": {
+        "en": "On both banks of the Anduin, in Gondor",
+        "de": "Beiderseits des Anduin, in Gondor",
+        "es": "A ambas orillas del Anduin, en Gondor",
+        "fr": "Les deux rives de l'Anduin, au Gondor",
+        "it": "Sulle due rive dell'Anduin, a Gondor",
+        "ja": "ゴンドール、アンドゥインの両岸",
+        "ko": "곤도르, 안두인강 양쪽 기슭",
+        "pt": "Nas duas margens do Anduin, em Gondor",
+        "ru": "На обоих берегах Андуина, в Гондоре",
+        "tr": "Gondor, Anduin'in iki yakası",
+        "zh": "刚铎境内，安都因河两岸"
+      },
+      "wiki": "gondor"
+    },
+    {
+      "label": "founder",
+      "text": {
+        "en": "Isildur and his brother Anárion",
+        "de": "Isildur und sein Bruder Anárion",
+        "es": "Isildur y su hermano Anárion",
+        "fr": "Isildur et son frère Anárion",
+        "it": "Isildur e suo fratello Anárion",
+        "ja": "イシルドゥアと弟アナーリオン",
+        "ko": "이실두르와 동생 아나리온",
+        "pt": "Isildur e seu irmão Anárion",
+        "ru": "Исилдур и его брат Анарион",
+        "tr": "Isildur ile kardeşi Anárion",
+        "zh": "伊熙尔杜与弟弟阿纳瑞安"
+      },
+      "wiki": "isildur"
+    },
+    {
+      "label": "founded",
+      "when": "SA 3320"
+    },
+    {
+      "label": "famousFor",
+      "text": {
+        "en": "The chief seeing-stone under its dome",
+        "de": "Oberster Sehender Stein unter der Kuppel",
+        "es": "La mayor piedra vidente, bajo su cúpula",
+        "fr": "La grande pierre de vision sous son dôme",
+        "it": "La somma pietra veggente sotto la cupola",
+        "ja": "円蓋の下に置かれた、要の見る石",
+        "ko": "돔 아래 놓인 으뜸 천리안의 돌",
+        "pt": "A principal pedra vidente, sob a cúpula",
+        "ru": "Главный видящий камень под куполом",
+        "tr": "Kubbesinin altındaki baş görü taşı",
+        "zh": "穹顶之下为首的真知晶石"
+      },
+      "wiki": "palantiri"
+    },
+    {
+      "label": "fell",
+      "when": "TA 2475"
+    }
+  ],
+  "moments": [
+    {
+      "when": "SA 3320",
+      "text": {
+        "en": "Isildur and Anárion found Gondor and lay out Osgiliath on both banks of the Anduin",
+        "de": "Isildur und Anárion gründen Gondor und legen Osgiliath zu beiden Seiten des Anduin an",
+        "es": "Isildur y Anárion fundan Gondor y trazan Osgiliath a ambas orillas del Anduin",
+        "fr": "Isildur et Anárion fondent le Gondor et tracent Osgiliath sur les deux rives de l'Anduin",
+        "it": "Isildur e Anárion fondano Gondor e tracciano la pianta di Osgiliath sulle due rive dell'Anduin",
+        "ja": "イシルドゥアとアナーリオンがゴンドールを建国し、アンドゥインの両岸にオスギリアスを築く",
+        "ko": "이실두르와 아나리온이 곤도르를 세우고 안두인강 양쪽에 오스길리아스를 건설한다",
+        "pt": "Isildur e Anárion fundam Gondor e traçam Osgiliath nas duas margens do Anduin",
+        "ru": "Исилдур и Анарион основывают Гондор и закладывают Осгилиат на обоих берегах Андуина",
+        "tr": "Isildur ile Anárion Gondor'u kurar ve Anduin'in iki yakasında Osgiliath'ın temellerini atar",
+        "zh": "伊熙尔杜与阿纳瑞安建立刚铎，在安都因河两岸规划兴建欧斯吉利亚斯"
+      }
+    },
+    {
+      "when": "SA 3429",
+      "text": {
+        "en": "Sauron takes Minas Ithil, but Anárion holds Osgiliath and forces the enemy back",
+        "de": "Sauron erobert Minas Ithil, doch Anárion hält Osgiliath und drängt den Feind zurück",
+        "es": "Sauron toma Minas Ithil, pero Anárion defiende Osgiliath y hace retroceder al Enemigo",
+        "fr": "Sauron prend Minas Ithil, mais Anárion tient Osgiliath et fait reculer l'ennemi",
+        "it": "Sauron prende Minas Ithil, ma Anárion tiene Osgiliath e respinge il Nemico",
+        "ja": "サウロンがミナス・イシルを奪うが、アナーリオンはオスギリアスを守り抜き、敵を押し返す",
+        "ko": "사우론이 미나스 이실을 빼앗지만, 아나리온은 오스길리아스를 지키고 적을 물리친다",
+        "pt": "Sauron toma Minas Ithil, mas Anárion defende Osgiliath e obriga o inimigo a recuar",
+        "ru": "Саурон берёт Минас Итиль, но Анарион удерживает Осгилиат и отбрасывает врага",
+        "tr": "Sauron Minas Ithil'i alır, ama Anárion Osgiliath'ı elinde tutar ve düşmanı geri püskürtür",
+        "zh": "索隆攻占米那斯伊希尔，阿纳瑞安却守住欧斯吉利亚斯，迫使敌军后退"
+      }
+    },
+    {
+      "when": "TA 1437",
+      "text": {
+        "en": "Rebels burn Osgiliath in the Kin-strife, and its seeing-stone is lost in the river",
+        "de": "Aufständische brennen Osgiliath im Sippenstreit nieder, und sein Sehender Stein geht im Fluss verloren",
+        "es": "Los rebeldes queman Osgiliath en la Lucha entre Parientes, y su piedra vidente se pierde en el río",
+        "fr": "Des rebelles brûlent Osgiliath pendant la Lutte Fratricide, et sa pierre de vision se perd dans le fleuve",
+        "it": "I ribelli incendiano Osgiliath durante la Lotta delle Stirpi, e la sua pietra veggente si perde nel fiume",
+        "ja": "同族の争いで反乱軍がオスギリアスを焼き、その見る石が川に失われる",
+        "ko": "친족분쟁 중 반란군이 오스길리아스를 불태우고, 천리안의 돌이 강물 속으로 사라진다",
+        "pt": "Rebeldes incendeiam Osgiliath na Contenda das Famílias, e a pedra vidente da cidade se perde no rio",
+        "ru": "Во время Распри родичей мятежники сжигают Осгилиат, и его видящий камень пропадает в реке",
+        "tr": "Akraba Kavgası'nda isyancılar Osgiliath'ı yakar, şehrin görü taşı nehirde kaybolur",
+        "zh": "叛军在亲族争斗中焚烧欧斯吉利亚斯，城中的真知晶石失落河中"
+      }
+    },
+    {
+      "when": "TA 1636",
+      "text": {
+        "en": "A plague kills King Telemnar with all his children and leaves Osgiliath half empty",
+        "de": "Eine Seuche tötet König Telemnar samt all seinen Kindern und lässt Osgiliath halb leer zurück",
+        "es": "Una peste mata al rey Telemnar y a todos sus hijos y deja Osgiliath medio vacía",
+        "fr": "Une peste emporte le roi Telemnar et tous ses enfants et laisse Osgiliath à moitié vide",
+        "it": "Una pestilenza uccide re Telemnar con tutti i suoi figli e lascia Osgiliath semideserta",
+        "ja": "疫病がテレムナール王とその子すべての命を奪い、オスギリアスは半ば無人となる",
+        "ko": "역병으로 텔렘나르 왕과 자녀가 모두 죽고, 오스길리아스는 절반쯤 비게 된다",
+        "pt": "Uma peste mata o Rei Telemnar e todos os seus filhos e deixa Osgiliath meio vazia",
+        "ru": "Чума уносит короля Телемнара и всех его детей, а Осгилиат остаётся полупустым",
+        "tr": "Veba, Kral Telemnar'ı bütün çocuklarıyla birlikte öldürür ve Osgiliath'ı yarı yarıya boşaltır",
+        "zh": "瘟疫夺去国王泰勒姆纳尔及其所有子女的性命，欧斯吉利亚斯半城皆空"
+      }
+    },
+    {
+      "when": "TA 1640",
+      "text": {
+        "en": "King Tarondor moves the royal house from Osgiliath to Minas Anor for good",
+        "de": "König Tarondor verlegt den Königssitz endgültig von Osgiliath nach Minas Anor",
+        "es": "El rey Tarondor traslada definitivamente la casa real de Osgiliath a Minas Anor",
+        "fr": "Le roi Tarondor transfère définitivement la maison royale d'Osgiliath à Minas Anor",
+        "it": "Re Tarondor trasferisce definitivamente la casa reale da Osgiliath a Minas Anor",
+        "ja": "タロンドール王が王家をオスギリアスからミナス・アノールへ永久に移す",
+        "ko": "타론도르 왕이 왕궁을 오스길리아스에서 미나스 아노르로 영구히 옮긴다",
+        "pt": "O Rei Tarondor transfere de vez a casa real de Osgiliath para Minas Anor",
+        "ru": "Король Тарондор навсегда переносит королевский двор из Осгилиата в Минас Анор",
+        "tr": "Kral Tarondor, kraliyet hanesini temelli olarak Osgiliath'tan Minas Anor'a taşır",
+        "zh": "国王塔隆多将王室从欧斯吉利亚斯永久迁往米那斯阿诺尔"
+      }
+    },
+    {
+      "when": "TA 2475",
+      "text": {
+        "en": "Uruks seize Osgiliath; an earlier Boromir drives them out, but the last townsfolk are gone",
+        "de": "Uruks besetzen Osgiliath; ein früherer Boromir vertreibt sie, doch die letzten Bewohner sind fort",
+        "es": "Los uruks toman Osgiliath; un Boromir anterior los expulsa, pero ya han desaparecido los últimos habitantes",
+        "fr": "Des Uruks prennent Osgiliath ; un premier Boromir les en chasse, mais les derniers habitants ont disparu",
+        "it": "Gli Uruk prendono Osgiliath; un Boromir più antico li scaccia, ma gli ultimi abitanti sono scomparsi",
+        "ja": "ウルクがオスギリアスを奪い、先の世のボロミアがこれを駆逐するが、最後の住民はもういない",
+        "ko": "우루크들이 오스길리아스를 점령하자 선대의 보로미르가 몰아내지만, 마지막 주민들은 떠나고 없다",
+        "pt": "Uruks tomam Osgiliath; um Boromir de outros tempos os expulsa, mas os últimos moradores já se foram",
+        "ru": "Уруки берут Осгилиат; Боромир, живший задолго до тёзки, выбивает их, но жителей в городе больше нет",
+        "tr": "Uruklar Osgiliath'ı ele geçirir; daha önceki bir Boromir onları kovar, ama son şehirliler de gitmiştir",
+        "zh": "乌鲁克占领欧斯吉利亚斯；一位更早的波洛米尔将其逐出，但城中最后的居民已经不在"
+      }
+    },
+    {
+      "when": "TA 3018",
+      "text": {
+        "en": "Mordor attacks the ruins, and Boromir and Faramir swim to safety after the bridge is thrown down",
+        "de": "Mordor greift die Ruinen an, die Brücke wird zerstört, und Boromir und Faramir retten sich schwimmend",
+        "es": "Mordor ataca las ruinas; derribado el puente, Boromir y Faramir se salvan a nado",
+        "fr": "Le Mordor attaque les ruines ; le pont abattu, Boromir et Faramir se sauvent à la nage",
+        "it": "Mordor attacca le rovine e, abbattuto il ponte, Boromir e Faramir si mettono in salvo a nuoto",
+        "ja": "モルドールが廃墟を襲い、橋が落とされたのち、ボロミアとファラミアは泳いで難を逃れる",
+        "ko": "모르도르가 폐허를 공격하고, 다리가 무너진 뒤 보로미르와 파라미르가 헤엄쳐 살아남는다",
+        "pt": "Mordor ataca as ruínas, e Boromir e Faramir se salvam a nado depois que a ponte é derrubada",
+        "ru": "Мордор нападает на руины; мост обрушен, и Боромир с Фарамиром спасаются вплавь",
+        "tr": "Mordor harabelere saldırır; köprü yıkılınca Boromir ile Faramir yüzerek kurtulur",
+        "zh": "魔多进攻废墟，桥梁被毁后，波洛米尔与法拉米尔泅水脱险"
+      }
+    },
+    {
+      "when": "TA 3019",
+      "text": {
+        "en": "The Witch-king storms the river crossing, and Faramir has to give up Osgiliath",
+        "de": "Der Hexenkönig erstürmt den Flussübergang, und Faramir muss Osgiliath aufgeben",
+        "es": "El Rey Brujo toma por asalto el paso del río, y Faramir tiene que abandonar Osgiliath",
+        "fr": "Le Roi-Sorcier force le passage du fleuve, et Faramir doit abandonner Osgiliath",
+        "it": "Il Re Stregone forza il passaggio del fiume, e Faramir deve abbandonare Osgiliath",
+        "ja": "魔王が川の渡しを強襲し、ファラミアはオスギリアスの放棄を余儀なくされる",
+        "ko": "마술사왕이 맹공으로 강을 건너고, 파라미르는 오스길리아스를 포기할 수밖에 없다",
+        "pt": "O Rei dos Bruxos toma de assalto a travessia do rio, e Faramir tem de abandonar Osgiliath",
+        "ru": "Король-чародей штурмом берёт переправу, и Фарамиру приходится оставить Осгилиат",
+        "tr": "Cadı Kral nehir geçidini hücumla alır, Faramir Osgiliath'ı bırakmak zorunda kalır",
+        "zh": "巫王强攻渡口，法拉米尔被迫放弃欧斯吉利亚斯"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "elrond",
+      "occasion": {
+        "en": "to the Council in Rivendell, recalling the early days of Gondor",
+        "de": "zum Rat in Bruchtal, im Rückblick auf die frühen Tage Gondors",
+        "es": "al Concilio, en Rivendel, al evocar los primeros tiempos de Gondor",
+        "fr": "au Conseil de Fondcombe, évoquant les premiers temps du Gondor",
+        "it": "al Consiglio di Gran Burrone, rievocando i primi tempi di Gondor",
+        "ja": "裂け谷の会議で一同に、ゴンドール草創の頃を振り返って",
+        "ko": "깊은골 회의 참석자들에게, 곤도르의 초창기를 회상하며",
+        "pt": "ao Conselho em Valfenda, ao relembrar os primeiros tempos de Gondor",
+        "ru": "Совету в Ривенделле, вспоминая ранние дни Гондора",
+        "tr": "Ayrıkvadi'deki Divan'a, Gondor'un ilk günlerini anarken",
+        "zh": "在幽谷的会议上，追忆刚铎早年的岁月"
+      }
+    }
+  ]
+}

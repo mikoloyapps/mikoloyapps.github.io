@@ -1,4 +1,4 @@
-![](battleOfFiveArmies/1.jpg)
+![Azog arenga a su ejército de orcos en la marcha hacia Erebor (película)](battleOfFiveArmies/1.jpg)
 
 > *"¡Vienen las Águilas!"*
 >> \- Bilbo Bolsón, a los defensores de la Colina del Cuervo, en El hobbit

@@ -1,4 +1,4 @@
-![](battleOfThePelennorFields/1.jpg)
+![洛希尔人冲向围攻米那斯提力斯的奥克](battleOfThePelennorFields/1.jpg)
 
 > *“奋起，奋起，希奥顿的骑手！凶暴已然苏醒：烈火与屠戮！”*
 >> \- 希奥顿在冲锋前对洛希尔人的呼喊，《王者归来》

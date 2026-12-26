@@ -1,4 +1,4 @@
-![](eowyn/1.jpg)
+![Gülümseyen Éowyn, saçında altın çiçeklerden bir taçla (film)](eowyn/1.jpg)
 
 > *"Ama ben yaşayan bir adam değilim! Karşında bir kadın var."*
 >> \- Éowyn'den Cadı Kral'a, Pelennor Çayırları'nda, Kralın Dönüşü

@@ -1,4 +1,4 @@
-![](warOfTheLastAlliance/1.jpg)
+![Die Reihen der Elben halten stand, als Saurons Orks angreifen (Film)](warOfTheLastAlliance/1.jpg)
 
 > *„Ich sah den letzten Kampf auf den Hängen des Orodruin, wo Gil-galad starb“*
 >> \- Elrond vor seinem Rat in Bruchtal, in „Die Gefährten“
@@ -12,7 +12,7 @@
 
 ## **Sauron schlägt zuerst zu**
 
-![](minasMorgul/1.jpg)
+![Steinerne Statuen bewachen die Brücke zum Tor von Minas Morgul (Film)](minasMorgul/1.jpg)
 
 #### Minas Ithil in späterer Zeit, als es zu Minas Morgul geworden war (Film)
 

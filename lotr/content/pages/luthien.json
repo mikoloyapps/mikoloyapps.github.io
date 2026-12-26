@@ -1,0 +1,208 @@
+{
+  "sentence": {
+    "en": "Daughter of an Elven king and a Maia, Lúthien of Doriath helped Beren win a Silmaril from Morgoth's crown, then gave up immortality to stay with him.",
+    "de": "Lúthien von Doriath, Tochter eines Elbenkönigs und einer Maia, half Beren, einen Silmaril aus Morgoths Krone zu erringen, und gab dann ihre Unsterblichkeit auf, um bei ihm zu bleiben.",
+    "es": "Hija de un rey elfo y una Maia, Lúthien de Doriath ayudó a Beren a arrebatar un Silmaril de la corona de Morgoth y renunció luego a la inmortalidad para seguir a su lado.",
+    "fr": "Fille d'un roi elfique et d'une Maia, Lúthien de Doriath aida Beren à ravir un Silmaril à la couronne de Morgoth, puis renonça à l'immortalité pour rester auprès de lui.",
+    "it": "Figlia di un re elfico e di una Maia, Lúthien del Doriath aiutò Beren a strappare un Silmaril dalla corona di Morgoth, poi rinunciò all'immortalità per restare con lui.",
+    "ja": "エルフの王とマイアのあいだに生まれたドリアスのルーシエンは、ベレンを助けてモルゴスの冠からシルマリルを奪い、やがて不死の命を捨てて彼と添い遂げた。",
+    "ko": "요정 왕과 마이아의 딸인 도리아스의 루시엔은 베렌을 도와 모르고스의 왕관에서 실마릴을 얻어 냈고, 그의 곁에 남으려 불멸의 삶을 버렸다.",
+    "pt": "Filha de um rei élfico e de uma Maia, Lúthien de Doriath ajudou Beren a conquistar uma Silmaril da coroa de Morgoth e depois renunciou à imortalidade para ficar com ele.",
+    "ru": "Дочь эльфийского короля и майа, Лутиэн из Дориата помогла Берену добыть Сильмарилл из короны Моргота, а затем отказалась от бессмертия, чтобы остаться с любимым.",
+    "tr": "Bir elf kralı ile bir Maia'nın kızı olan Doriathlı Lúthien, Beren'in Morgoth'un tacından bir Silmaril almasına yardım etti, sonra da onunla kalmak için ölümsüzlükten vazgeçti.",
+    "zh": "多瑞亚斯的露西恩是精灵君王与迈雅之女，她帮助贝伦从魔苟斯的王冠上夺得一颗精灵宝钻，又为与他相守而放弃了永生。"
+  },
+  "facts": [
+    {
+      "label": "parents",
+      "text": {
+        "en": "Thingol and Melian the Maia",
+        "de": "Thingol und Melian die Maia",
+        "es": "Thingol y Melian la Maia",
+        "fr": "Thingol et Melian la Maia",
+        "it": "Thingol e Melian la Maia",
+        "ja": "シンゴルとマイアのメリアン",
+        "ko": "싱골과 마이아 멜리안",
+        "pt": "Thingol e Melian, a Maia",
+        "ru": "Тингол и майа Мелиан",
+        "tr": "Thingol ve Maia Melian",
+        "zh": "辛葛与迈雅美丽安"
+      },
+      "wiki": "thingol"
+    },
+    {
+      "label": "spouse",
+      "text": {
+        "en": "Beren, a Man of the House of Bëor",
+        "de": "Beren, ein Mensch aus dem Haus Beors",
+        "es": "Beren, un hombre de la Casa de Bëor",
+        "fr": "Beren, Homme de la Maison de Bëor",
+        "it": "Beren, Uomo della Casa di Bëor",
+        "ja": "ベオル家の人間ベレン",
+        "ko": "베오르 가문의 인간 베렌",
+        "pt": "Beren, homem da Casa de Bëor",
+        "ru": "Берен, человек из Дома Беора",
+        "tr": "Beren, Bëor Hanedanı'ndan bir insan",
+        "zh": "贝伦，贝奥家族的人类"
+      }
+    },
+    {
+      "label": "alsoCalled",
+      "text": {
+        "en": "Tinúviel, \"Nightingale\"",
+        "de": "Tinúviel, „Nachtigall“",
+        "es": "Tinúviel, \"Ruiseñor\"",
+        "fr": "Tinúviel, « Rossignol »",
+        "it": "Tinúviel, \"Usignolo\"",
+        "ja": "ティヌーヴィエル（「小夜啼鳥」）",
+        "ko": "티누비엘, \"나이팅게일\"",
+        "pt": "Tinúviel, “Rouxinol”",
+        "ru": "Тинувиэль, «Соловей»",
+        "tr": "Tinúviel, \"Bülbül\"",
+        "zh": "缇努维尔，意为“夜莺”"
+      }
+    },
+    {
+      "label": "son",
+      "wiki": "dior"
+    },
+    {
+      "label": "fate",
+      "text": {
+        "en": "Became mortal and died the death of Men",
+        "de": "Wurde sterblich und starb wie ein Mensch",
+        "es": "Se hizo mortal y murió como los Hombres",
+        "fr": "Devenue mortelle, morte comme les Hommes",
+        "it": "Divenuta mortale, morì come gli Uomini",
+        "ja": "定命の者となり、人間の死を迎えた",
+        "ko": "필멸자가 되어 인간으로 죽음",
+        "pt": "Tornou-se mortal e teve a morte humana",
+        "ru": "Стала смертной и умерла, как все люди",
+        "tr": "Ölümlü oldu ve insanlar gibi öldü",
+        "zh": "成为凡人，如人类一般死去"
+      }
+    }
+  ],
+  "moments": [
+    {
+      "text": {
+        "en": "Beren sees Lúthien dancing in the woods of Doriath and falls in love with her",
+        "de": "Beren sieht Lúthien in den Wäldern von Doriath tanzen und verliebt sich in sie",
+        "es": "Beren ve a Lúthien bailar en los bosques de Doriath y se enamora de ella",
+        "fr": "Beren voit Lúthien danser dans les bois de Doriath et s'éprend d'elle",
+        "it": "Beren vede Lúthien danzare nei boschi del Doriath e se ne innamora",
+        "ja": "ベレンがドリアスの森で踊るルーシエンを目にし、恋に落ちる",
+        "ko": "베렌이 도리아스 숲에서 춤추는 루시엔을 보고 사랑에 빠진다",
+        "pt": "Beren vê Lúthien dançar nos bosques de Doriath e se apaixona por ela",
+        "ru": "Берен видит, как Лутиэн танцует в лесах Дориата, и влюбляется в неё",
+        "tr": "Beren, Doriath ormanlarında dans eden Lúthien'i görür ve ona âşık olur",
+        "zh": "贝伦在多瑞亚斯的林间看见露西恩起舞，对她一见倾心"
+      }
+    },
+    {
+      "text": {
+        "en": "Thingol demands a Silmaril from Morgoth's crown as the price for Lúthien's hand",
+        "de": "Als Preis für Lúthiens Hand verlangt Thingol einen Silmaril aus Morgoths Krone",
+        "es": "Thingol exige un Silmaril de la corona de Morgoth como precio por la mano de Lúthien",
+        "fr": "Thingol exige un Silmaril de la couronne de Morgoth pour prix de la main de Lúthien",
+        "it": "Thingol esige un Silmaril della corona di Morgoth come prezzo per la mano di Lúthien",
+        "ja": "シンゴルがルーシエンとの結婚の代償に、モルゴスの冠のシルマリルを求める",
+        "ko": "싱골이 루시엔을 내주는 대가로 모르고스의 왕관에 박힌 실마릴 하나를 요구한다",
+        "pt": "Thingol exige uma Silmaril da coroa de Morgoth como preço pela mão de Lúthien",
+        "ru": "Тингол требует за руку Лутиэн Сильмарилл из короны Моргота",
+        "tr": "Thingol, Lúthien'le evlenmenin bedeli olarak Morgoth'un tacından bir Silmaril ister",
+        "zh": "辛葛提出，要娶露西恩，须以魔苟斯王冠上的一颗精灵宝钻为聘"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien and the hound Huan defeat Sauron and free Beren from his dungeon",
+        "de": "Lúthien und der Hund Huan bezwingen Sauron und befreien Beren aus dessen Kerker",
+        "es": "Lúthien y el perro Huan derrotan a Sauron y liberan a Beren de sus mazmorras",
+        "fr": "Lúthien et le chien Huan triomphent de Sauron et délivrent Beren de ses cachots",
+        "it": "Lúthien e il segugio Huan sconfiggono Sauron e liberano Beren dalle sue segrete",
+        "ja": "ルーシエンと猟犬フアンがサウロンを破り、ベレンを地下牢から救い出す",
+        "ko": "루시엔과 사냥개 후안이 사우론을 물리치고 베렌을 지하 감옥에서 구해 낸다",
+        "pt": "Lúthien e o cão Huan derrotam Sauron e libertam Beren de sua masmorra",
+        "ru": "Лутиэн и пёс Хуан одолевают Саурона и вызволяют Берена из его подземелья",
+        "tr": "Lúthien ile av köpeği Huan, Sauron'u yener ve Beren'i onun zindanından kurtarır",
+        "zh": "露西恩与猎犬胡安击败索隆，将贝伦救出地牢"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien sings Morgoth to sleep, and Beren cuts a Silmaril from the Iron Crown",
+        "de": "Lúthien singt Morgoth in den Schlaf, und Beren schneidet einen Silmaril aus der Eisernen Krone",
+        "es": "Lúthien adormece a Morgoth con su canto, y Beren arranca un Silmaril de la Corona de Hierro",
+        "fr": "Lúthien endort Morgoth par son chant, et Beren détache un Silmaril de la Couronne de Fer",
+        "it": "Lúthien addormenta Morgoth con il canto e Beren stacca un Silmaril dalla Corona Ferrea",
+        "ja": "ルーシエンが歌でモルゴスを眠らせ、ベレンが鉄の冠からシルマリルを一つ切り取る",
+        "ko": "루시엔이 노래로 모르고스를 잠재우고, 베렌이 강철왕관에서 실마릴 하나를 잘라 낸다",
+        "pt": "Lúthien adormece Morgoth com seu canto, e Beren arranca uma Silmaril da Coroa de Ferro",
+        "ru": "Лутиэн усыпляет Моргота песней, и Берен вырезает Сильмарилл из Железной Короны",
+        "tr": "Lúthien şarkısıyla Morgoth'u uyutur, Beren de Demir Taç'tan bir Silmaril söker",
+        "zh": "露西恩以歌声令魔苟斯沉睡，贝伦从铁王冠上撬下一颗精灵宝钻"
+      }
+    },
+    {
+      "text": {
+        "en": "Beren dies once the quest is fulfilled, and Lúthien dies of grief",
+        "de": "Beren stirbt, als die Fahrt vollendet ist, und Lúthien stirbt vor Kummer",
+        "es": "Beren muere una vez cumplida la Misión, y Lúthien muere de pena",
+        "fr": "Beren meurt une fois la Quête accomplie, et Lúthien meurt de chagrin",
+        "it": "Compiuta la Cerca, Beren muore, e Lúthien si spegne di dolore",
+        "ja": "遠征を果たしたベレンが死に、ルーシエンも悲しみのあまり世を去る",
+        "ko": "원정을 완수한 베렌이 숨을 거두고, 루시엔도 슬픔에 겨워 죽는다",
+        "pt": "Beren morre assim que a busca se cumpre, e Lúthien morre de tristeza",
+        "ru": "Берен погибает, когда поход за Сильмариллом завершён, и Лутиэн умирает от горя",
+        "tr": "Görev tamamlanınca Beren ölür, Lúthien de kederinden can verir",
+        "zh": "贝伦完成使命后死去，露西恩也悲恸而逝"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien sings to Mandos, judge of the dead, and for the only time he is moved to pity",
+        "de": "Lúthien singt vor Mandos, dem Richter der Toten, und dieses einzige Mal rührt ihn das Mitleid",
+        "es": "Lúthien canta ante Mandos, juez de los muertos, y por única vez él se conmueve y siente piedad",
+        "fr": "Lúthien chante devant Mandos, juge des morts, qui, pour la seule et unique fois, est pris de pitié",
+        "it": "Lúthien canta davanti a Mandos, giudice dei morti, che per l'unica volta è mosso a pietà",
+        "ja": "ルーシエンが死者の審判者マンドスに歌い、彼はただ一度だけ憐れみに心を動かされる",
+        "ko": "루시엔이 노래를 부르자 사자들의 심판관 만도스가 처음이자 마지막으로 연민에 흔들린다",
+        "pt": "Lúthien canta para Mandos, juiz dos mortos, que pela única vez se deixa mover pela compaixão",
+        "ru": "Лутиэн поёт Мандосу, судье мёртвых, и тот в первый и последний раз проникается жалостью",
+        "tr": "Lúthien, ölülerin yargıcı Mandos'a şarkı söyler; Mandos ilk ve son kez merhamete gelir",
+        "zh": "露西恩在亡者的审判者曼督斯面前歌唱，他生平唯一一次动了怜悯之心"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien chooses a mortal life with Beren over endless bliss in Valmar",
+        "de": "Lúthien wählt ein sterbliches Leben mit Beren statt endloser Glückseligkeit in Valmar",
+        "es": "Lúthien elige una vida mortal con Beren antes que la dicha eterna en Valmar",
+        "fr": "Lúthien préfère une vie mortelle avec Beren à la félicité éternelle de Valmar",
+        "it": "Lúthien sceglie una vita mortale con Beren anziché la beatitudine eterna a Valmar",
+        "ja": "ルーシエンがヴァルマールでの終わりなき至福よりも、ベレンとの定命の生を選ぶ",
+        "ko": "루시엔이 발마르의 끝없는 복락 대신 베렌과 함께하는 필멸의 삶을 택한다",
+        "pt": "Lúthien prefere uma vida mortal com Beren à bem-aventurança sem fim em Valmar",
+        "ru": "Лутиэн предпочитает бесконечному блаженству в Валмаре смертную жизнь с Береном",
+        "tr": "Lúthien, Valmar'daki sonsuz mutluluk yerine Beren'le ölümlü bir hayatı seçer",
+        "zh": "露西恩放弃维尔玛的无尽福乐，选择与贝伦共度凡人的一生"
+      }
+    },
+    {
+      "text": {
+        "en": "Lúthien and Beren live again in Tol Galen and have a son, Dior",
+        "de": "Lúthien und Beren leben ein zweites Leben auf Tol Galen und bekommen einen Sohn, Dior",
+        "es": "Lúthien y Beren viven de nuevo en Tol Galen y tienen un hijo, Dior",
+        "fr": "Lúthien et Beren revivent à Tol Galen et ont un fils, Dior",
+        "it": "Tornati in vita, Lúthien e Beren dimorano a Tol Galen e hanno un figlio, Dior",
+        "ja": "ルーシエンとベレンがトル・ガレンで再び生き、息子ディオルをもうける",
+        "ko": "루시엔과 베렌이 톨 갈렌에서 다시 살아가며 아들 디오르를 얻는다",
+        "pt": "Lúthien e Beren voltam a viver, em Tol Galen, e têm um filho, Dior",
+        "ru": "Возвращённые к жизни, Лутиэн и Берен живут на Тол Галене, и у них рождается сын Диор",
+        "tr": "Lúthien ile Beren, Tol Galen'de yeniden yaşar ve Dior adında bir oğulları olur",
+        "zh": "露西恩与贝伦重返人世，住在托尔嘉兰，生下儿子迪奥"
+      }
+    }
+  ]
+}

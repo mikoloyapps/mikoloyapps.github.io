@@ -1,4 +1,4 @@
-![](dorthonion/1.jpg)
+![Os pinheirais do planalto de Dorthonion, com um castelo acima de um lago](dorthonion/1.jpg)
 
 <53>**Dorthonion**, posteriormente **Taur-nu-Fuin** (também chamado **Orod-na-Thôn** e **Deldúwath**), foi uma região de terras altas da Primeira Era, situada imediatamente ao norte de Beleriand e ao sul das planícies de Ard-galen (posteriormente Anfauglith), que faziam fronteira com Thangorodrim, a fortaleza de Morgoth.
 

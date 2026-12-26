@@ -1,4 +1,4 @@
-![](armyOfTheDead/1.jpg)
+![Aragorn si lancia in battaglia seguito dall'Esercito dei Morti (film)](armyOfTheDead/1.jpg)
 
 > *"I Morti non avevano più bisogno di altra arma che la paura."*
 >> \- Gimli, a Merry e Pipino in Il ritorno del re

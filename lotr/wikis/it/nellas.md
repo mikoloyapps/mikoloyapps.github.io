@@ -1,4 +1,4 @@
-![](nellas/1.jpg)
+![Nellas riposa tra le radici di un albero nei boschi del Doriath](nellas/1.jpg)
 
 <53>**Nellas** era una fanciulla elfica del Doriath durante la Prima Era.
 

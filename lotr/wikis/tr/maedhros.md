@@ -1,4 +1,4 @@
-![](maedhros/1.jpg)
+![Zırhlar içindeki Maedhros, kılıcını sol eliyle savururken](maedhros/1.jpg)
 
 <53>**Maedhros**, namıdiğer **Uzun Maedhros**, Noldor prenslerinden biriydi; Fëanor'un yedi oğlunun en büyüğüydü ve babasının Orta Dünya'daki ölümünün ardından Fëanor Hanedanı'nın başına geçmişti.
 

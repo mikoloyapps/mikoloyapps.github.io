@@ -1,4 +1,4 @@
-![](moria/1.jpg)
+![Elrond condotto da guardie naniche nella fiorente città di Khazad-dûm (serie)](moria/1.jpg)
 
 > *"scavarono con troppa avidità e troppo in profondità, e disturbarono ciò da cui fuggirono"*
 >> \- Gandalf, alla Compagnia nelle sale di Moria, in La Compagnia dell'Anello
@@ -34,7 +34,7 @@
 
 ## **Flagello di Durin**
 
-![](moria/4.jpg)
+![Il Flagello di Durin, il Balrog di Moria, ruggisce tra fuoco e fumo (serie)](moria/4.jpg)
 
 #### Il Balrog si desta nelle miniere più profonde
 

@@ -1,4 +1,4 @@
-![](dainII/1.jpg)
+![Dáin Pie de Hierro con la corona de Erebor (película)](dainII/1.jpg)
 
 > *"El tiempo que me lleve pensarlo es cosa mía."*
 >> \- Dáin, al mensajero de Sauron, en La Comunidad del Anillo

@@ -1,4 +1,4 @@
-![](turinTurambar/5.jpg)
+![Túrin, can çekişen Glaurung'un yanında baygın yatarken Níniel onlara bakıyor](turinTurambar/5.jpg)
 
 > *"Kaderin efendisi, kadere yenik düşen!"*
 >> \- Niënor, baygın yatan Túrin'e, Silmarillion
@@ -14,7 +14,7 @@
 
 <53>Túrin, Birinci Çağ'ın 464 yılında, babası Húrin'in yönettiği soğuk bir kuzey diyarı olan Dor-lómin'de doğdu. Koyu renk saçlarını, gururunu ve suskunluğunu annesi Morwen'den almıştı. Ailenin neşelisi küçük kız kardeşi Urwen'di; herkes ona kahkaha anlamına gelen Lalaith adıyla seslenirdi. Morgoth'un kalesi Angband'dan gönderilen bir salgın, onu üç yaşındayken öldürdü. Aynı hastalığa Túrin de yakalandı; iyileştiğinde, Lalaith adının artık ağza alınmayacağı bir evdeydi.
 
-![](turinTurambar/2.jpg)
+![Morgoth'un tutsağı Húrin, Thangorodrim'deki taş koltukta](turinTurambar/2.jpg)
 
 #### Húrin, Thangorodrim'deki taş koltukta
 
