@@ -1,4 +1,4 @@
-![Eärwen, Deniz kenarındaki çimenlik bir kıyıdan yıldızları seyrediyor](earwen/1.jpg)
+![Eärwen, Deniz'in çimenli kıyısından yıldızları seyrediyor](earwen/1.jpg)
 
 <53>**Eärwen**, Olwë'nin kızıydı ve adları belirtilmeyen birkaç erkek kardeşi vardı. Finarfin'in eşi ve Finrod, Angrod, Aegnor ve Galadriel'in annesiydi.
 

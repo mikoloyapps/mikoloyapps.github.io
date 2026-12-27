@@ -1,4 +1,4 @@
-![Círdan der Schiffbauer in der Takelage eines Schiffes, übers Meer weisend](cirdan/1.jpg)
+![Círdan der Schiffbauer zeigt aus der Takelage eines Schiffs aufs Meer hinaus](cirdan/1.jpg)
 
 <53>**Círdan**, auch bekannt als Nowe und Círdan der Schiffbauer, war einer der höchsten und edelsten Sindar, Herr der Falathrim während des Ersten Zeitalters und Herr der Grauen Anfurten im Zweiten, Dritten und Vierten Zeitalter. Er war einer der weisesten und vorausschauendsten Elben und spätestens im Zweiten Zeitalter der älteste bekannte Elb in Mittelerde, was er das ganze Zeitalter hindurch und bis ins Vierte Zeitalter hinein blieb. Von Gil-galad erhielt er außerdem Narya, einen der Drei Ringe, und behielt ihn, bis er ihn Gandalf überließ. Er war einer der letzten Elben, die Mittelerde verließen, und segelte eine unbekannte Zeit nach dem Tod König Elessars im Jahr 120 V. Z. in den Westen.
 

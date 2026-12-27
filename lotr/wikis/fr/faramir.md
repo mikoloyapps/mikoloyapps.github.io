@@ -1,4 +1,4 @@
-![Faramir, Capitaine du Gondor et fils cadet de Denethor (film)](faramir/1.jpg)
+![Faramir, capitaine du Gondor et fils cadet de Denethor (film)](faramir/1.jpg)
 
 > *« Je ne prendrais pas cet objet, fût-il au bord de la grand-route. »*
 >> \- Faramir, à Frodon, en Ithilien, dans Les Deux Tours

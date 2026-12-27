@@ -1,4 +1,4 @@
-![Un'Aquila giunge a salvare Frodo e Sam sulle pendici del Monte Fato](gandalf/22.jpg)
+![Un'Aquila viene a prendere Frodo e Sam sulle pendici del Monte Fato](gandalf/22.jpg)
 
 > *"Arrivano le Aquile! Arrivano le Aquile!"*
 >> \- I soldati dell'Ovest, davanti al Cancello Nero, in Il ritorno del re

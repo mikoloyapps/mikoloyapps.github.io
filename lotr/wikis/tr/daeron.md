@@ -1,4 +1,4 @@
-![Başında eğreltiotu ve çiçeklerden bir taçla flütünü çalan ozan Daeron](daeron/1.jpg)
+![Başında eğrelti otları ve çiçeklerden bir taçla flütünü çalan ozan Daeron](daeron/1.jpg)
 
 <53>**Daeron**, Doriathlı bir Sindarin elfiydi; Kral Thingol'ün irfan üstadı ve ozanıydı. Lúthien'e olan aşkı yüzünden Beren Erchamion'u kıskandı ve onların aşkının Thingol'e ihbar edilmesinde kilit rol oynadı.
 

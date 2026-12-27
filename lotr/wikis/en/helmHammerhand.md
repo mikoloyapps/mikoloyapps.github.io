@@ -1,4 +1,4 @@
-![Helm Hammerhand in armour and horned helm, warriors at his back](helmHammerhand/1.jpg)
+![Helm Hammerhand in armour and a horned helm, warriors at his back](helmHammerhand/1.jpg)
 
 <53>**Helm Hammerhand** was the ninth King of Rohan, and the last of the first line of its Kings. His rule was plagued by war with the Dunlendings that attempted to usurp his rule of Rohan.
 

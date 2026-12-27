@@ -64,7 +64,7 @@
 
 <53>Aragorn tornò con Gandalf nella primavera del 3018 della Terza Era, poi ripartì per un viaggio tutto suo e non poté essere d'aiuto quando Gandalf scoprì che i Nazgûl stavano cercando Frodo e l'Anello nella Contea. Dopo che Frodo ebbe lasciato Hobbiville, Gildor Inglorion informò Aragorn che i Nove lo stavano cercando e che Gandalf era scomparso. Aragorn continuò a sorvegliare la Grande Via Est finché Tom Bombadil e i quattro Hobbit non giunsero dai Tumulilande. Li seguì fino a Brea e incontrò Frodo alla locanda del Puledro Impennato, sotto il nome di "Grampasso", come lo chiamavano gli Uomini di Brea. Sebbene all'inizio gli Hobbit diffidassero di lui, Omorzo Cactaceo portò una lettera di Gandalf che li indusse a fidarsi. Aragorn aveva all'epoca 87 anni ed era prossimo al fiore dell'età per un uomo di stirpe reale númenóreana.
 
-![Aragorn e Arwen stretti l'uno all'altra (film)](aragorn/23.jpg)
+![Aragorn e Arwen vicini l'uno all'altra (film)](aragorn/23.jpg)
 
 <53>Dopo l'incursione a Brea, Aragorn guidò gli Hobbit fuori dalla Terra di Brea e attraverso le Chiane Ditteri. Mentre si trovava lì, vide da lontano la battaglia di Gandalf con i Nazgûl su Colle Vento. Quando giunsero a loro volta a Colle Vento, scoprirono che cinque dei Nazgûl li avevano seguiti, e durante il successivo attacco Aragorn respinse gli Spettri dell'Anello. Dopo aver tentato di curare Frodo con l'athelas, li guidò attraverso le Terre Solitarie verso i Boschi dei Troll. Incontrarono il signore elfico Glorfindel, che li condusse al Guado del Bruinen. Quando i Nazgûl li raggiunsero ed Elrond scatenò una piena, Aragorn e gli Hobbit accesero il fuoco e stanarono i Nazgûl che erano rimasti sulla riva occidentale. Egli accompagnò poi Frodo a Gran Burrone.
 

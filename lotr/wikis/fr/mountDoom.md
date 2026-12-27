@@ -12,7 +12,7 @@
 
 ## **La forge de l'Anneau**
 
-![L'Anneau Unique au doigt cuirassé de Sauron, inscription embrasée (film)](oneRing/1.jpg)
+![L'inscription de l'Anneau Unique luit au doigt cuirassé de Sauron (film)](oneRing/1.jpg)
 
 #### L'Anneau Unique et ses lettres de feu (film)
 

@@ -1,4 +1,4 @@
-![Gimli, son of Glóin, in his helmet and braided red beard (film)](gimli/1.jpg)
+![Gimli, son of Glóin, with his helmet and braided red beard (film)](gimli/1.jpg)
 
 > *"Faithless is he that says farewell when the road darkens."*
 >> \- Gimli, to Elrond at Rivendell, in The Fellowship of the Ring

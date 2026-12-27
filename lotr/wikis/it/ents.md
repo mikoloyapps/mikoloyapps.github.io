@@ -12,7 +12,7 @@
 
 ## **Il desiderio di Yavanna**
 
-![Yavanna tra gli alberi che ha portato nel mondo](ents/2.jpg)
+![Yavanna tra gli alberi che ha fatto nascere](ents/2.jpg)
 
 #### Yavanna tra gli alberi che ha portato nel mondo
 

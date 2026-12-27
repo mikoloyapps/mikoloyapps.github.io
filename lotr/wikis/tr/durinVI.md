@@ -1,4 +1,4 @@
-![Taş bir salonda, zırhlı savaşçıların önünde koca savaş çekiçli bir cüce](durinVI/1.jpg)
+![Taş salonda, zırhlı savaşçıların önünde dev bir savaş çekici taşıyan cüce](durinVI/1.jpg)
 
 <53>**VI. Durin**, Durin adını taşıyan altıncı cüce kralıydı. Yaşamı boyunca Durin'in Halkı'nı Khazad-dûm şehrinden yönetti.
 

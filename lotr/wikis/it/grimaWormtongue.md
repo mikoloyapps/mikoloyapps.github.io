@@ -1,4 +1,4 @@
-![Gríma Vermilinguo, l'infido consigliere di Re Théoden (film)](grimaWormtongue/1.jpg)
+![Gríma Vermilinguo, l'infido consigliere di re Théoden (film)](grimaWormtongue/1.jpg)
 
 > *"Láthspell io ti chiamo, Malanuova; e una mala nuova è un cattivo ospite, si dice."*
 >> \- Gríma, a Gandalf nella sala di Meduseld, in Le due torri

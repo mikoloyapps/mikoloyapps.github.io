@@ -1,4 +1,4 @@
-![Anão com grande martelo de guerra ante guerreiros de armadura em salão de pedra](durinVI/1.jpg)
+![Um anão com um malho de guerra ante guerreiros de armadura num salão de pedra](durinVI/1.jpg)
 
 <53>**Durin VI** foi o sexto rei anão a ter o nome de Durin. Durante sua vida, governou o Povo de Durin a partir da cidade de Khazad-dûm.
 

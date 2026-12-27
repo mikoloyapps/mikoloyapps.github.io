@@ -235,7 +235,7 @@
 
 <53>Eppure Sauron stesso cadde vittima della trappola di Gandalf. All'insaputa di tutti, Frodo e Sam erano riusciti a scalare il Monte Fato e, proprio mentre iniziava la Battaglia del Cancello Nero, Frodo si trovava presso la Voragine del Fato. Ma il potere e il richiamo dell'Anello vinsero infine la sua volontà, ed egli si infilò l'Anello al dito, rivendicandolo come proprio. Immediatamente i Nazgûl furono richiamati dal loro signore, che si era reso conto con terrore del proprio madornale errore: i suoi nemici intendevano distruggere il suo Anello.
 
-![Un'Aquila giunge a salvare Frodo e Sam sulle pendici del Monte Fato](gandalf/22.jpg)
+![Un'Aquila viene a prendere Frodo e Sam sulle pendici del Monte Fato](gandalf/22.jpg)
 
 #### Gandalf con Gwaihir salva Frodo e Sam
 

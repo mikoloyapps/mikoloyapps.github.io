@@ -18,7 +18,7 @@
 
 <53>Apenas dois dos Nove chegaram a ser nomeados: o Rei dos Bruxos de Angmar e Khamûl, o Oriental.
 
-![Um Espectro do Anel encapuzado ergue a espada na mão coberta de armadura (filme)](nazgul/3.jpg)
+![Um Espectro do Anel encapuzado ergue a espada com a mão encouraçada (filme)](nazgul/3.jpg)
 
 <53>Os Nove foram observados pela primeira vez por volta do ano 2251 da Segunda Era, e logo se tornaram os principais servos de Sauron. Apesar de seu grande poder e de sua posição como instrumentos da vontade de Sauron, não se sabe muito sobre suas atividades durante a Segunda Era. Eles foram temporariamente dispersos após a queda de Sauron em 3441 S.E., na Guerra da Última Aliança. Embora já não conseguissem manter uma forma física, tal como Sauron após perder o Um Anel, tanto os Nazgûl quanto Sauron puderam perdurar enquanto o Anel existisse.
 

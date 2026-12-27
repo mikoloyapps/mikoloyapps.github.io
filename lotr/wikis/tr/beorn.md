@@ -1,4 +1,4 @@
-![Cüceler, ayı kılığındaki Beorn'a karşı kapıyı zorla kapatırken (film)](beorn/1.jpg)
+![Cüceler, ayıya dönüşen Beorn içeri girmesin diye kapıyı zorla kapatırken (film)](beorn/1.jpg)
 
 > *"Çok güçlüdür ve bir deri değiştirendir."*
 >> \- Gandalf, Carrock yakınlarında Bilbo'ya, Hobbit'te

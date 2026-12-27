@@ -1,4 +1,4 @@
-![L'Anneau Unique au doigt cuirassé de Sauron, inscription embrasée (film)](oneRing/1.jpg)
+![L'inscription de l'Anneau Unique luit au doigt cuirassé de Sauron (film)](oneRing/1.jpg)
 
 > *« Un Anneau pour les gouverner tous, Un Anneau pour les trouver »*
 >> \- Gandalf, traduisant l'inscription pour Frodon à Cul-de-Sac, dans La Communauté de l'Anneau

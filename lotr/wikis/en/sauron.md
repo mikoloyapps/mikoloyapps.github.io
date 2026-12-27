@@ -1,4 +1,4 @@
-![Sauron strides out of the flames, crowned and with his mace in hand](sauron/1.jpg)
+![Sauron strides out of the flames, crown on his head and mace in hand](sauron/1.jpg)
 
 > *"Now Sauron's lust and pride increased, until he knew no bounds, and he determined to make himself master of all things in Middle-earth, and to destroy the Elves, and to compass, if he might, the downfall of Númenor. He brooked no freedom nor any rivalry, and he named himself Lord of the Earth. A mask he still could wear so that if he wished he might deceive the eyes of Men, seeming to them wise and fair. But he ruled rather by force and fear, if they might avail; and those who perceived his shadow spreading over the world called him the Dark Lord and named him the Enemy; and he gathered again under his government all the evil things of the days of Morgoth that remained on earth or beneath it, and the Orcs were at his command and multiplied like flies."*
 >> \- The Silmarillion
@@ -14,7 +14,7 @@
 
 ## **Years of the Lamps**
 
-![The helm of Sauron, seen close (film)](sauron/18.jpg)
+![A close-up of Sauron's helm (film)](sauron/18.jpg)
 
 <53>Sauron's original name was **Mairon**. He was the mightiest Maia of the Vala Aulë the Smith, and learned much from Aulë in the ways of smithing and handiwork, becoming a great craftsman, and "mighty in the lore of" Aulë's people. He was among the most powerful Maiar.
 

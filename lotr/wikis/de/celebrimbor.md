@@ -1,4 +1,4 @@
-![Celebrimbor in Rüstung, den Blick auf ein Leuchten in seiner erhobenen Hand](celebrimbor/1.jpg)
+![Celebrimbor in Rüstung blickt auf das Leuchten in seiner erhobenen Hand](celebrimbor/1.jpg)
 
 <53>**Celebrimbor** war ein Prinz der Noldor und der Letzte aus der Linie des Hauses Feanors, der in Mittelerde lebte. Er war im Zweiten Zeitalter ein Herrscher von Eregion und ein Meisterschmied. In Erinnerung geblieben ist er vor allem als Schöpfer der Drei Ringe der Macht: Nenya, Vilya und Narya. Er schuf aber (in einer Fassung) auch den zweiten Elbenstein für Galadriel, die ihn später an Aragorn weitergab.
 

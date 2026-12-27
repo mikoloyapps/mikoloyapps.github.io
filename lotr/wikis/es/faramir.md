@@ -1,4 +1,4 @@
-![Faramir, Capitán de Gondor e hijo menor de Denethor (película)](faramir/1.jpg)
+![Faramir, capitán de Gondor e hijo menor de Denethor (película)](faramir/1.jpg)
 
 > *"Yo no tomaría esa cosa ni aunque estuviera tirada a la orilla del camino."*
 >> \- Faramir, a Frodo en Ithilien, en Las dos torres

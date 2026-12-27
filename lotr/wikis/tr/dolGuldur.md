@@ -1,4 +1,4 @@
-![Kuyutorman'daki tepesinde yükselen Dol Guldur kalesinin yıkıntıları (film)](dolGuldur/1.jpg)
+![Kuyutorman'da bir tepenin üzerindeki Dol Guldur Kalesi'nin yıkıntıları (film)](dolGuldur/1.jpg)
 
 > *"Korkarız ki şimdi orada yine birileri oturuyor, hem de yedi kat güçle."*
 >> \- Haldir, Yüzük Kardeşliği'nde Frodo'yla konuşurken

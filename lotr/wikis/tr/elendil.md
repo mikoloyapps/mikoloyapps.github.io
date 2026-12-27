@@ -1,4 +1,4 @@
-![Anduin'e tepeden bakan dev taş krallardan, Argonath'tan biri (film)](elendil/1.jpg)
+![Argonath'ın Anduin'e tepeden bakan dev taş kral heykellerinden biri (film)](elendil/1.jpg)
 
 > *"Büyük Deniz'den çıkıp Orta Dünya'ya geldim."*
 >> \- Elendil, Orta Dünya'ya ayak basarken, Kralın Dönüşü

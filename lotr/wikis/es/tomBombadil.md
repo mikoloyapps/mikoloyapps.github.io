@@ -73,7 +73,7 @@
 
 ## **Sombrero, barba y botas amarillas**
 
-![Baya de Oro tira de la barba a Tom Bombadil y lo mete en el agua](tomBombadil/7.jpg)
+![Baya de Oro arrastra a Tom Bombadil al agua tirándole de la barba](tomBombadil/7.jpg)
 
 #### Tom con su chaqueta azul y sus botas amarillas
 

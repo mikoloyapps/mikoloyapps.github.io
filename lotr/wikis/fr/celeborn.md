@@ -1,4 +1,4 @@
-![Celeborn, Seigneur de Lothlórien, dans la lumière bleue de Caras Galadhon (film)](celeborn/1.jpg)
+![Celeborn, seigneur de Lothlórien, dans la lumière bleue de Caras Galadhon (film)](celeborn/1.jpg)
 
 <53>**Celeborn** était le Seigneur de Lothlórien et l'époux de Galadriel, Dame du Bois d'Or. On disait de lui qu'il était l'un des Elfes les plus sages de la Terre du Milieu à la fin du Troisième Âge.
 

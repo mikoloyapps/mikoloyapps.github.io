@@ -48,7 +48,7 @@
 
 ## **Guerra dell'Anello**
 
-![Uruk-hai salgono sulle Mura Fossato con le scale nell'assalto notturno (film)](battleOfTheHornburg/1.jpg)
+![Di notte gli Uruk-hai assaltano le Mura Fossato salendo sulle scale (film)](battleOfTheHornburg/1.jpg)
 
 #### Gli Uruk-hai assaltano le mura al Fosso di Helm (film)
 

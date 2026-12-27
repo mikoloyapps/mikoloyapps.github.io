@@ -1,4 +1,4 @@
-![Erestor habla en el concilio, ante una mesa de Rivendel](erestor/1.jpg)
+![Erestor habla ante la mesa del concilio en Rivendel](erestor/1.jpg)
 
 > *"Ese es el camino de la desesperación. De la locura, diría yo, si la larga sabiduría de Elrond no me lo impidiera."*
 >> \- La Comunidad del Anillo

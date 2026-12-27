@@ -1,4 +1,4 @@
-![Éomer davanti a Cavalieri di Rohan con l'elmo e al loro stendardo verde (film)](eomer/1.jpg)
+![Éomer davanti ai Cavalieri di Rohan con l'elmo e al loro stendardo verde (film)](eomer/1.jpg)
 
 > *"Avete prestato dei giuramenti: ora adempiteli tutti, al signore e alla terra!"*
 >> \- Éomer, ai Cavalieri a Edoras, ne Il ritorno del re (film)
@@ -38,7 +38,7 @@
 
 <53>Durante l'assedio notturno del Trombatorrione, Orchi e Uomini Selvaggi del Dunland si avventarono contro la porta con grandi tronchi d'albero. Éomer e Aragorn sgusciarono fuori da una porticina laterale con un pugno di spadaccini e li spazzarono via dalla rampa. Mentre rientravano, alcuni Orchi che si erano finti morti balzarono in piedi e trascinarono a terra Éomer. Gimli, che aveva seguito i compagni senza farsi notare, uccise due degli assalitori con l'ascia. Il Nano aveva salvato l'uomo che quattro giorni prima si era offerto di decapitarlo.
 
-![Uruk-hai salgono sulle Mura Fossato con le scale nell'assalto notturno (film)](battleOfTheHornburg/1.jpg)
+![Di notte gli Uruk-hai assaltano le Mura Fossato salendo sulle scale (film)](battleOfTheHornburg/1.jpg)
 
 #### Il Trombatorrione assediato sotto la pioggia (film)
 

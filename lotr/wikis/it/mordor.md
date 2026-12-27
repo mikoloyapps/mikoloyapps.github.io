@@ -1,4 +1,4 @@
-![Un Nazgûl alato vola tra Barad-dûr e Monte Fato in fiamme](mordor/1.jpg)
+![Un Nazgûl alato vola tra Barad-dûr e il Monte Fato in fiamme](mordor/1.jpg)
 
 <53>**Mordor** era una piana nera e vulcanica nel sud-est della Terra di Mezzo, a est di Gondor, dell'Ithilien e del grande fiume Anduin. Sauron la scelse come suo regno per via delle catene montuose che la circondavano su tre lati, creando una fortezza naturale contro i suoi nemici.
 
@@ -48,7 +48,7 @@
 
 ---
 
-![Barad-dûr con l'Occhio di Sauron accanto a Monte Fato in eruzione (film)](mordor/4.jpg)
+![Barad-dûr con l'Occhio di Sauron accanto al Monte Fato in eruzione (film)](mordor/4.jpg)
 
 #### Il Monte Fato e la Torre Oscura
 

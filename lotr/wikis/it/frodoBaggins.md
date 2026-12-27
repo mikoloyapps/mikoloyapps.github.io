@@ -1,4 +1,4 @@
-![L'Unico Anello, cadendo, si infila al dito di Frodo al Puledro Impennato (film)](frodoBaggins/1.jpg)
+![Al Puledro Impennato l'Unico Anello cade e si infila al dito di Frodo (film)](frodoBaggins/1.jpg)
 
 > *"Prenderò l'Anello, sebbene non conosca la via."*
 >> \- Frodo, al Consiglio di Elrond

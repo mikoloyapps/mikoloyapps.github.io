@@ -1,4 +1,4 @@
-![Yavanna tra gli alberi che ha portato nel mondo](ents/2.jpg)
+![Yavanna tra gli alberi che ha fatto nascere](ents/2.jpg)
 
 > *"Oh, se gli alberi potessero parlare in nome di tutte le cose che hanno radici..."*
 >> \- Yavanna a Manwë, in Valinor, nel Silmarillion

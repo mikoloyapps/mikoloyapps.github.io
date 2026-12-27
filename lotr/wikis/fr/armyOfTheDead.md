@@ -1,4 +1,4 @@
-![Aragorn charge au combat, l'Armée des Morts derrière lui (film)](armyOfTheDead/1.jpg)
+![Aragorn s'élance au combat, l'Armée des Morts derrière lui (film)](armyOfTheDead/1.jpg)
 
 > *« Les Morts n'avaient plus besoin d'autre arme que la peur. »*
 >> \- Gimli, à Merry et Pippin dans Le Retour du Roi

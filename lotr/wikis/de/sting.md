@@ -1,4 +1,4 @@
-![Bilbo Beutlin hält die leuchtende Klinge Stich (Film)](sting/1.jpg#1354x1108)
+![Bilbo Beutlin hält Stich in der Hand, die Klinge leuchtet (Film)](sting/1.jpg#1354x1108)
 
 > *„Ich will dir einen Namen geben ... und ich werde dich Stich nennen.“*
 >> \- Bilbo Beutlin zu seinem Schwert im Düsterwald, in „Der Hobbit“

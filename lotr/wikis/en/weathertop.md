@@ -1,4 +1,4 @@
-![The ruins of Amon Sûl on Weathertop under a dark, stormy sky (film)](weathertop/1.jpg)
+![The ruined Tower of Amon Sûl on Weathertop under a dark, stormy sky (film)](weathertop/1.jpg)
 
 > *"This was the great watchtower of Amon Sûl. We shall rest here tonight."*
 >> \- Strider, to the hobbits, in The Fellowship of the Ring (film)

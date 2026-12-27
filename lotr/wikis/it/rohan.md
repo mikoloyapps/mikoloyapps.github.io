@@ -106,7 +106,7 @@
 # Nei film
 ---
 
-![Uruk-hai salgono sulle Mura Fossato con le scale nell'assalto notturno (film)](battleOfTheHornburg/1.jpg)
+![Di notte gli Uruk-hai assaltano le Mura Fossato salendo sulle scale (film)](battleOfTheHornburg/1.jpg)
 
 #### Il Trombatorrione e le Mura Fossato sotto la pioggia (film)
 

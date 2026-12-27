@@ -1,4 +1,4 @@
-![Sauron'un orkları hücum ederken elf safları dimdik duruyor (film)](warOfTheLastAlliance/1.jpg)
+![Sauron'un orkları hücum ederken elfler saflarını bozmuyor (film)](warOfTheLastAlliance/1.jpg)
 
 > *"Orodruin'in yamaçlarındaki son cengi, Gil-galad'ın öldüğü o cengi gördüm"*
 >> \- Elrond, Ayrıkvadi'de topladığı Divan'a hitaben, Yüzük Kardeşliği

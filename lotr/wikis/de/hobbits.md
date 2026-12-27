@@ -24,7 +24,7 @@
 
 ## **Ein eigenes Land**
 
-![Der Bühl in Hobbingen, oben unter dem Baum Beutelsend (Filmkulisse)](theShire/1.jpg)
+![Der Bühl in Hobbingen mit Beutelsend unter dem Baum auf der Kuppe (Filmkulisse)](theShire/1.jpg)
 
 #### Grüne Hügel und runde Türen in Hobbingen
 

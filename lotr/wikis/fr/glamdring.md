@@ -1,4 +1,4 @@
-![Gandalf examine Glamdring, voilée de toiles, dans la caverne des Trolls (film)](glamdring/1.jpg)
+![Antre des Trolls : Gandalf scrute Glamdring couverte de toiles d'araignée (film)](glamdring/1.jpg)
 
 > *« Celle-ci, Gandalf, était Glamdring, Marteau à Ennemis, que portait jadis le roi de Gondolin. »*
 >> \- Elrond, à Gandalf, à Fondcombe, dans Le Hobbit

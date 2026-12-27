@@ -1,4 +1,4 @@
-![Die drei Silmaril, erstrahlend im Licht der Zwei Bäume](silmarils/1.jpg)
+![Aus den drei Silmaril strahlt das Licht der Zwei Bäume](silmarils/1.jpg)
 
 > *„... wenn ich sie zerbrechen muss, so zerbreche ich mein Herz ...“*
 >> \- Feanor zu den Valar, im „Silmarillion“

@@ -1,4 +1,4 @@
-![Pippin and Merry side by side in their Elven-cloaks (film)](pippin/1.jpg)
+![Pippin and Merry side by side in their Elven cloaks (film)](pippin/1.jpg)
 
 > *"No, my heart will not yet despair."*
 >> \- Pippin, to Beregond in Minas Tirith, in The Return of the King

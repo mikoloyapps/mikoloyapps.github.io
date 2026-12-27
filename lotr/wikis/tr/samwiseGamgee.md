@@ -13,7 +13,7 @@
 
 ## **Erken Dönem Yaşamı**
 
-![Elf pelerinine bürünmüş Sam, görev yolunda kayalık tepeler arasında (film)](samwiseGamgee/2.jpg)
+![Sam, yolculuk sırasında elf peleriniyle kayalık tepeler arasında (film)](samwiseGamgee/2.jpg)
 
 <53>Sam, Hamfast ve Bell Gamgee'nin en küçük oğluydu ve pek çok kardeşi vardı. Mesleği bahçıvanlık olan Sam, sade konuşan, basit bir hobbit gibi görünüyordu. Ancak elflere duyduğu sevgi, şiire olan yeteneği ve dünyanın çoğu hobbitin bildiğinden daha büyük harikalar barındırdığına olan inancı (bunların hepsini öğretmeni Bilbo Baggins beslemişti) onu en başından beri diğerlerinden ayırıyordu. J.R.R. Tolkien'in romanlarında elflerin Orta Dünya'dan denize açılıp gitmesi temasını ilk dile getiren Sam'di; bu, Bilbo ile Frodo'nun Gri Limanlar'dan yola çıkıp denizin ötesine yapacakları son yolculuğun ince bir habercisiydi. Shire'da, Çıkın Çıkmazı'nın yakınındaki Bagshot Sokağı'nda, herkesin "Babalık" diye bildiği babası Hamfast Gamgee ile birlikte yaşıyordu. Beş kardeşi vardı: Hamson, Halfred, Daisy, May ve Marigold.
 

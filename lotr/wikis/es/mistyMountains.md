@@ -1,4 +1,4 @@
-![Un paso elevado en las Montañas Nubladas (película)](mistyMountains/1.jpg)
+![Un paso en lo alto de las Montañas Nubladas (película)](mistyMountains/1.jpg)
 
 > *"Más allá de las frías y brumosas montañas, / a mazmorras profundas y cavernas antiguas"*
 >> \- Los enanos de Thorin, cantando en casa de Bilbo, en Bolsón Cerrado, en El hobbit

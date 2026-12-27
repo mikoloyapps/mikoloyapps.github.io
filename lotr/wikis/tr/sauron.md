@@ -14,7 +14,7 @@
 
 ## **Lambaların Yılları**
 
-![Sauron'un miğferi, yakından (film)](sauron/18.jpg)
+![Sauron'un miğferi yakın planda (film)](sauron/18.jpg)
 
 <53>Sauron'un asıl adı **Mairon**'du. Vala Demirci Aulë'nin en güçlü Maia'sıydı; demircilik ve el sanatları konusunda Aulë'den çok şey öğrenerek büyük bir zanaatkâr oldu ve Aulë halkının "irfanında kudretli" biri haline geldi. Maiar'ın en güçlülerinden biriydi.
 

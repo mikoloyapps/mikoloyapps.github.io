@@ -1,4 +1,4 @@
-![L'Anneau Unique tombe au doigt de Frodon au Poney Fringant (film)](frodoBaggins/1.jpg)
+![Au Poney Fringant, l'Anneau Unique glisse au doigt de Frodon en tombant (film)](frodoBaggins/1.jpg)
 
 > *« Je prendrai l'Anneau, bien que je ne connaisse pas le chemin. »*
 >> \- Frodon, au Conseil d'Elrond

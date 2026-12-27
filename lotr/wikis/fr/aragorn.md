@@ -35,7 +35,7 @@
 
 <53>Aragorn rencontra Gandalf le Gris en 2956 et ils devinrent des amis proches. Suivant les conseils de Gandalf, Aragorn et les Rôdeurs commencèrent à garder un petit pays nommé la Comté, habité par les Hobbits, peuple d'agriculteurs de petite taille, et il fut connu des peuples vivant juste au-delà des frontières de la Comté sous le nom de Grands-Pas.
 
-![Le Roi Elessar et Arwen, réunis le jour du couronnement (film)](aragorn/25.jpg)
+![Le roi Elessar et Arwen, réunis le jour du couronnement (film)](aragorn/25.jpg)
 
 <53>De 2957 à 2980 du Troisième Âge, Aragorn entreprit de grands voyages, servant dans les armées du Roi Thengel du Rohan et de l'Intendant Ecthelion II du Gondor. Nombre de ses missions contribuèrent à remonter le moral dans l'Ouest et à contrer la menace croissante de Sauron et de ses alliés, et il y acquit une expérience inestimable qu'il mettrait plus tard à profit lors de la Guerre de l'Anneau. Aragorn servit ces seigneurs sous une identité d'emprunt, et son nom au Gondor et au Rohan était alors Thorongil (« Aigle de l'Étoile »). À la tête d'une petite escadre du Gondor, il mena en 2980 un assaut contre Umbar, de longue date cité des Corsaires, brûlant nombre de leurs navires et terrassant de sa main le Capitaine du Havre lors d'un combat sur les quais. Après la victoire d'Umbar, « Thorongil » quitta le Gondor et, à la grande consternation de ses hommes, partit vers l'est.
 
@@ -47,7 +47,7 @@
 
 <53>Avant les événements proprement dits du Seigneur des Anneaux, Aragorn voyagea beaucoup à travers la Terre du Milieu, pénétrant dans les mines des Nains par la Porte de l'Est de la Moria, mais ressortant par le même chemin. Il se rendit également au Harad, où (selon ses propres mots) « les étoiles sont étranges ». Tolkien ne précise pas quand ces voyages eurent lieu ni ce qui se passa lors des visites d'Aragorn.
 
-![Le Roi Elessar et Arwen devant le peuple du Gondor (film)](aragorn/26.jpg)
+![Le roi Elessar et Arwen devant le peuple du Gondor (film)](aragorn/26.jpg)
 
 <53>En 3001 du Troisième Âge, Gandalf commença à avoir des soupçons sur l'origine de l'Anneau que possédait le Hobbit Bilbon Sacquet, et qui se révéla plus tard être l'Anneau Unique, la clé du pouvoir de Sauron, le Seigneur Ténébreux. Après avoir placé la Comté sous la garde de Rôdeurs, Aragorn se rendit à la demande de Gandalf au Rhovanion, à la recherche de Gollum, qui avait autrefois possédé l'Anneau. Il attrapa la créature dans les Marais des Morts, près du Mordor, et l'amena captive aux Salles de Thranduil, dans la Forêt Noire, où Gandalf l'interrogea. Gollum s'échappa cependant quelque temps plus tard avec l'aide des Orques de Sauron.
 
@@ -157,7 +157,7 @@
 
 <53>L'Intendant Denethor II déclara qu'il ne s'inclinerait pas devant un descendant d'Isildur (des années auparavant, il avait vu en « Thorongil » un rival dans la faveur de son père et avait vite découvert sa véritable identité) et s'immola par le feu pendant la bataille, désespérant de la victoire finale. Aragorn guérit Faramir, le dernier héritier de Denethor, ainsi qu'Éowyn et Merry, qui avaient ensemble tué le Roi-Sorcier, et beaucoup d'autres encore. Cela lui valut d'être aussitôt reconnu par Faramir comme l'héritier légitime du trône ; son humilité et son abnégation lui gagnèrent le cœur des habitants de la capitale du Gondor. De plus, les dons de guérisseur d'Aragorn furent pour le peuple du Gondor un signe de l'identité de son véritable roi ; comme le dit Ioreth : « Les mains du roi sont les mains d'un guérisseur. Et ainsi pouvait-on toujours reconnaître le roi légitime. » Le peuple l'acclama comme Roi le soir même.
 
-![Le Roi Elessar embrasse Arwen lors de son couronnement (film)](aragorn/27.jpg)
+![Le roi Elessar embrasse Arwen lors de son couronnement (film)](aragorn/27.jpg)
 
 <53>Cependant, malgré ce succès et cette popularité immédiats, et bien qu'il eût revendiqué le trône en levant la bannière royale, Aragorn décida de mettre pour le moment sa revendication de côté. Il savait que s'il la faisait valoir de manière agressive, l'apparition de prétendants rivaux ou des débats sur sa légitimité n'étaient pas exclus, et que cela pourrait détourner fatalement l'attention du Gondor à un moment où l'Ouest devait être uni contre Sauron. Pour éviter tout conflit, après avoir guéri des gens au cours de la nuit suivante, du 15 au 16 mars, il quitta donc Minas Tirith et refusa symboliquement d'y entrer à nouveau avant d'être couronné Roi le 1er mai.
 

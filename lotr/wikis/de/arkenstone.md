@@ -77,7 +77,7 @@
 # Die Silmaril-Theorie
 ---
 
-![Die drei Silmaril, erstrahlend im Licht der Zwei Bäume](silmarils/1.jpg)
+![Aus den drei Silmaril strahlt das Licht der Zwei Bäume](silmarils/1.jpg)
 
 #### Die drei Silmaril, wie ein Künstler sie sich vorgestellt hat
 

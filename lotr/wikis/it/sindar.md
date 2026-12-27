@@ -1,4 +1,4 @@
-![Thingol e Melian in trono tra la loro corte a Menegroth](sindar/1.jpg)
+![Thingol e Melian in trono a Menegroth con la loro corte](sindar/1.jpg)
 
 <53>I **Sindar** (Q.: "Grigi"), singolare **Sinda**, noti anche come **Elfi Grigi**, erano un sottogruppo degli Elfi Teleri che scelse di restare in Beleriand e quindi non completò il Grande Viaggio verso Aman. Questi Elfi erano probabilmente considerati "grigi" dagli Esuli Noldorin perché non erano né Elfi della Luce, non avendo mai messo piede nelle Terre Imperiture, né Avari, ossia Elfi dell'Oscurità, poiché avevano intrapreso il viaggio e quindi erano annoverati tra gli Eldar. In seguito i Sindar furono riconsiderati come Úmanyar, ossia Elfi del Crepuscolo, insieme ai loro fratelli Nandorin, alcuni dei quali divennero i Laiquendi di Ossiriand.
 

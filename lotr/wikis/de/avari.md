@@ -1,4 +1,4 @@
-![Ein Avarin-Elb mit Bogen und Köcher kauert in einem dunklen Wald](avari/1.jpg)
+![Ein Elb der Avari mit Bogen und Köcher kauert in einem dunklen Wald](avari/1.jpg)
 
 <53>Die **Avari** waren ein Zweig des Elbenvolkes in Mittelerde, jene Gruppe der Moriquendi („Elben der Dunkelheit“), die niemals nach Aman zog, sowie deren Nachkommen. Sie waren auch als **Avamanyar** (Quenya für „Jene, die nicht nach Aman gehen wollten“) bekannt, im Gegensatz zu den Amanyar („Jene von Aman“) und den Úmanyar („Nicht von Aman“).
 

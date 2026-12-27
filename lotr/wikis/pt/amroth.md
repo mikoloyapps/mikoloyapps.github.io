@@ -1,4 +1,4 @@
-![Amroth e Nimrodel juntos a uma balaustrada entalhada](amroth/1.jpg)
+![Amroth e Nimrodel juntos, ao lado de uma balaustrada entalhada](amroth/1.jpg)
 
 <53>**Amroth** foi um rei élfico de Lothlórien.
 

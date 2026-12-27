@@ -1,4 +1,4 @@
-![Barad-dûr con l'Occhio di Sauron accanto a Monte Fato in eruzione (film)](mordor/4.jpg)
+![Barad-dûr con l'Occhio di Sauron accanto al Monte Fato in eruzione (film)](mordor/4.jpg)
 
 > *"Barad-dûr, la Fortezza di Sauron. Ogni speranza lo abbandonò."*
 >> \- Il narratore, sulla visione di Frodo da Amon Hen, in La Compagnia dell'Anello

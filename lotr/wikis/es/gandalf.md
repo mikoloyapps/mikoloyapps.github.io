@@ -69,7 +69,7 @@
 
 ## *Al frente de la compañía*
 
-![Gandalf el Gris mira bajo el ala ancha de su sombrero (película)](gandalf/0.jpg)
+![Los ojos de Gandalf el Gris asoman bajo su sombrero de ala ancha (película)](gandalf/0.jpg)
 
 <53>Convencido de que debía participar un hobbit, Gandalf se acordó de Bilbo Bolsón. Al principio solo encontró a Holman Manoverde, ya que Bilbo se había marchado con motivo del año nuevo élfico, algo que convenció a Gandalf de que Bilbo era la persona adecuada para el trabajo. Visitó a Bilbo más tarde, llevando consigo a los parientes de Thorin. Al final, Gandalf convenció al reacio Bolsón para que se convirtiera en el saqueador de Thorin. Gandalf acompañó luego a Thorin y Compañía a Rivendel. Durante el viaje, su intervención fue decisiva para salvar la vida de los viajeros en varias calamidades. Los salvó de un trío de trolls de piedra, y más tarde obtuvo del tesoro de los trolls la legendaria espada Glamdring, que llevó desde entonces.
 

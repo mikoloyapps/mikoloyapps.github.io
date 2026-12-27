@@ -12,7 +12,7 @@
 
 ## **Forgiatura**
 
-![Barad-dûr con l'Occhio di Sauron accanto a Monte Fato in eruzione (film)](mordor/4.jpg)
+![Barad-dûr con l'Occhio di Sauron accanto al Monte Fato in eruzione (film)](mordor/4.jpg)
 
 #### Il Monte Fato e la Torre Oscura, dove l'Anello fu creato e distrutto (film)
 

@@ -1,4 +1,4 @@
-![Gollum karanlık mağarasında sinsi sinsi, yan yan sırıtırken (film)](gollum/1.jpg)
+![Gollum, karanlık mağarasında yan yan bakıp sinsice sırıtırken (film)](gollum/1.jpg)
 
 > *"Kıymetlim!"*
 >> \- Gollum, Yüzük'ten bahsederken
